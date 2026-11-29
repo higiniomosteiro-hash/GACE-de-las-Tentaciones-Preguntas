@@ -1,0 +1,39 @@
+# Acceso al empleo público y discapacidad
+
+**RRHH · Tema 2**
+
+**Normativa:** TREBEP arts. 55-59; RDL 6/2023 arts. 108, 112-113; RD 2271/2004; RDL 1/2013.
+
+## Desarrollo jurídico
+
+El acceso al empleo público se vincula a la igualdad de oportunidades, el mérito y la capacidad. El artículo 55 contiene garantías de publicidad, transparencia, imparcialidad y profesionalidad, independencia y discrecionalidad técnica, adecuación de pruebas y agilidad compatible con la objetividad. El desarrollo estatal añade énfasis en accesibilidad, eficiencia, especialización y confidencialidad. La publicidad debe permitir conocer las reglas del procedimiento, y la agilidad no permite prescindir de garantías. Los requisitos específicos no se establecen para favorecer individualmente a una persona: deben responder a las funciones y formularse de forma abstracta y general.
+
+En cuanto a los requisitos comunes, el Estatuto distingue nacionalidad, capacidad funcional, edad, habilitación y titulación. La edad mínima general son dieciséis años cumplidos y, en su caso, no debe excederse la edad máxima de jubilación forzosa. Solo una ley puede establecer otra edad máxima de acceso. La capacidad funcional se refiere a las tareas del puesto. En materia de habilitación, el artículo 56 comprende separación mediante expediente disciplinario de Administraciones u órganos constitucionales o estatutarios autonómicos e inhabilitación judicial en los términos establecidos. Para nacionales de otro Estado también se comprueba si existe situación equivalente que impida el acceso. Los requisitos han de reunirse al finalizar el plazo de solicitudes.
+
+La nacionalidad presenta distintos regímenes. Los nacionales de la Unión pueden acceder como funcionarios en igualdad de condiciones, salvo las excepciones por ejercicio del poder público y salvaguardia de intereses públicos. El artículo 57 extiende ese régimen a determinados familiares y personas amparadas por tratados de libre circulación. Los cónyuges no deben estar separados de derecho y los descendientes mayores del límite de edad deben ser dependientes. Para personal laboral la residencia legal de otros extranjeros constituye una vía distinta de acceso. Una dispensa por interés general del requisito de nacionalidad funcionarial requiere una ley.
+
+En discapacidad no deben mezclarse las cifras de reserva, el objetivo de presencia en efectivos y el grado reconocido. El cupo básico de la OEP es del siete por ciento y el específico estatal del diez por ciento; al menos el dos por ciento de todas las plazas ofertadas se destina a discapacidad intelectual. El objetivo de efectivos es también del dos por ciento, pero sobre la plantilla. El grado reconocido de referencia es del treinta y tres por ciento. Las pruebas independientes para discapacidad intelectual tienen una regulación específica estatal; la participación exige acreditar compatibilidad con las funciones. Los ajustes razonables de tiempos y medios no eliminan los requisitos de capacidad.
+
+En las convocatorias ordinarias las pruebas son iguales, sin perjuicio de adaptaciones, y se utilizan listas diferenciadas durante el procedimiento. La relación final se ordena de acuerdo con las reglas de puntuación. Puede haber convocatorias independientes. El Reglamento de acceso de personas con discapacidad prevé ajustes solicitados en la inscripción y permite requerir informes técnicos; contempla también la adaptación del puesto y la financiación por el ministerio u organismo de adscripción. El orden de elección de destino puede alterarse mínimamente por causas acreditadas como dependencia o dificultades de desplazamiento. En promoción interna las plazas reservadas desiertas se acumulan al turno ordinario de promoción interna. Cada regla debe aplicarse al turno y supuesto al que se refiere.
+
+## Síntesis de las reglas aplicables
+
+Los principios rectores del acceso al empleo público son igualdad, mérito y capacidad. La publicidad se refiere a las convocatorias y sus bases. Los órganos de selección actúan con independencia y discrecionalidad técnica. Las pruebas deben guardar adecuación con las funciones o tareas a desarrollar. La garantía que permite superar barreras de participación es accesibilidad.
+
+La edad mínima general de acceso es de 16 años cumplidos. Una edad máxima distinta de la jubilación forzosa solo puede establecerse por ley. La aptitud para desempeñar las tareas se denomina capacidad funcional. La sanción disciplinaria impeditiva de acceso expresamente prevista es separación del servicio. En materia académica se exige poseer la titulación exigida.
+
+En comunidades con dos lenguas oficiales debe preverse la selección de personal debidamente capacitado para esos puestos. Los requisitos específicos deben ser objetivos, proporcionados y formulados abstracta y generalmente. Los nacionales de la UE pueden acceder como funcionarios en igualdad con españoles, salvo excepciones legales. La excepción de acceso funcionarial de nacionales de la UE afecta a puestos vinculados a ejercicio del poder público o salvaguardia de intereses públicos. El cónyuge amparado por el artículo 57.2 debe no estar separado de derecho.
+
+Los descendientes pueden acogerse al régimen sin exigencia de dependencia si son menores de 21 años. La residencia legal de extranjeros no amparados por los apartados anteriores permite acceder como personal laboral. La dispensa por interés general de nacionalidad para acceso funcionarial requiere ley de las Cortes Generales o de asamblea legislativa autonómica. La reserva mínima básica de vacantes de OEP por discapacidad es del 7 %. El objetivo progresivo de personas con discapacidad sobre los efectivos totales es del 2 %.
+
+El grado de discapacidad reconocido de referencia es igual o superior al 33 %. En la selección se establecen ajustes razonables de tiempos y medios. Quien supera los ejercicios del cupo sin plaza y supera la puntuación de aspirantes del turno general puede integrarse en el turno general por puntuación. Las plazas reservadas desiertas de promoción interna se acumulan a el turno ordinario de promoción interna. Por dificultades acreditadas puede solicitarse una alteración mínima del orden de prelación en la elección de destino.
+
+## Clave de aplicación
+
+Las reglas básicas del Estatuto se aplican junto con el desarrollo estatal y reglamentario dentro de sus respectivos ámbitos. La solución de cada supuesto depende de identificar el instrumento, órgano, momento temporal o clase de personal que la norma regula. Las cifras y plazos no pueden trasladarse sin más entre normas diferentes. Cuando las bases particulares de una convocatoria precisan una regla, hay que distinguir esa previsión de la redacción literal del reglamento.
+
+## Compatibilidad y acceso efectivo
+
+La reserva de plazas no permite prescindir del procedimiento de selección ni de la acreditación de la compatibilidad funcional. Los ajustes razonables buscan eliminar obstáculos de participación y deben concretarse según las necesidades del aspirante. En el acceso estatal, la existencia de convocatorias independientes para discapacidad intelectual debe distinguirse de una convocatoria ordinaria con cupo reservado. El objetivo de representación en plantilla no es una cuota de cada convocatoria. Cuando se analiza el primer destino, la alteración mínima del orden de prelación no supone libertad ilimitada para elegir cualquier puesto: responde a dificultades concretas acreditadas en los términos reglamentarios.
+
+Al resolver un supuesto, resulta útil distinguir las condiciones generales de la norma de las particularidades del ámbito estatal. Por ejemplo, debe identificarse la clase de actuación que se está describiendo y comprobar si el precepto fija un límite mínimo, un máximo o una excepción. No se debe deducir una competencia de otra distinta por el mero hecho de que ambas correspondan a órganos de la misma Administración.

@@ -1,0 +1,37 @@
+# Convocatorias y procedimiento selectivo
+
+**RRHH · Tema 2**
+
+**Normativa:** TREBEP arts. 55, 61 y 70; RDL 6/2023 art. 114; RD 364/1995 arts. 15-25; Ley 39/2015; Ley 66/1997.
+
+## Desarrollo jurídico
+
+La convocatoria pública abre el procedimiento selectivo. Sus bases son vinculantes para la Administración, el órgano de selección y los aspirantes. Pueden establecerse bases generales para sucesivas convocatorias previo informe favorable de Función Pública. Una vez publicadas, su modificación debe respetar el procedimiento administrativo común. El contenido mínimo comprende plazas, órgano al que se dirigen solicitudes, requisitos, sistema selectivo, pruebas y méritos, órgano de selección, calificación, programa, duración y orden de actuación, además de las previsiones de cursos o prácticas cuando proceda. El marco estatal exige identificar las plazas y la oferta de procedencia.
+
+El sorteo de actuación de los aspirantes es público y se realiza una vez para las pruebas de ingreso de cada año. Tanto el anuncio como el resultado se publican en el BOE. En las solicitudes basta manifestar inicialmente que se reúnen las condiciones exigidas, referidas al cierre del plazo. El Reglamento General de Ingreso establece veinte días naturales desde el día siguiente de publicación. Las bases particulares pueden recoger plazos distintos, por ejemplo veinte días hábiles; es esencial leer cuál es el precepto o convocatoria preguntado. La exención de tasas por desempleo exige condiciones acumulativas: inscripción previa suficiente, no haber rechazado injustificadamente empleo o formación y cumplir los límites de rentas legalmente previstos.
+
+La resolución de admitidos y excluidos se aprueba en el plazo máximo de un mes tras el cierre de solicitudes. Debe publicarse en el BOE y señalar dónde consultar listas, inicio de ejercicios y, cuando corresponda, orden de actuación. El plazo de subsanación es de diez días hábiles. Cuando el procedimiento lo permite y la convocatoria lo prevé puede omitirse la exposición de admitidos, manteniendo la publicidad de excluidos y las demás indicaciones exigibles. Subsanar una solicitud no permite adquirir fuera del plazo los requisitos que debían cumplirse al cierre.
+
+La publicidad de las pruebas sucesivas puede hacerse fuera del BOE en los términos reglamentarios. Hay que distinguir antelación de anuncio e intervalo entre ejercicios: el anuncio del mismo ejercicio exige doce horas, el de uno nuevo veinticuatro; entre la conclusión total de una prueba y el comienzo de la siguiente se exige un mínimo de setenta y dos horas y máximo de cuarenta y cinco días naturales conforme al artículo 16.j. No son plazos alternativos. El anuncio de veinticuatro horas de un ejercicio nuevo no permite ignorar las setenta y dos horas entre pruebas.
+
+Terminada la calificación, se publica la relación por orden de puntuación y se eleva a la autoridad competente para su publicación oficial. Los actos que ponen fin a la selección han de motivarse. En principio no se propone el acceso a más aspirantes que plazas, salvo previsión de la convocatoria. Cuando se propusieron tantos como plazas y hay renuncias antes del nombramiento o toma de posesión, el convocante puede requerir relación complementaria; en el Estado los siguientes deben haber alcanzado la puntuación mínima. La documentación posterior acredita las condiciones exigidas. El artículo 23 fija veinte días naturales desde la publicación de la relación definitiva, sin confundirlo con bases que prevean días hábiles. Los funcionarios que ya acreditaron determinados requisitos para su nombramiento anterior tienen la exención documental prevista por el reglamento. La falta de documentación sin fuerza mayor impide el nombramiento. Si hay curso o prácticas, el nombramiento en prácticas y la evaluación preceden al nombramiento de carrera; la fuerza mayor justificada permite realizarlos después.
+
+## Síntesis de las reglas aplicables
+
+Las convocatorias y sus bases se publican en el BOE. Aprobar bases generales por el departamento convocante exige informe favorable de la Dirección General de la Función Pública. Las bases vinculan a la Administración, el órgano de selección y los aspirantes. Tras publicarse, las bases solo se modifican conforme a las reglas del procedimiento administrativo común. Las bases estatales identifican las plazas y la oferta de origen.
+
+El sorteo del orden de actuación corresponde a la Secretaría de Estado competente en función pública. Para las pruebas de ingreso del año se realiza un único sorteo público. El plazo literal reglamentario de solicitud es de 20 días naturales. El plazo de solicitud reglamentario se inicia el día siguiente a la publicación en el BOE. Los requisitos deben reunirse en la fecha de expiración del plazo de solicitudes.
+
+Para la admisión inicial basta manifestar en la solicitud que se reúnen las condiciones exigidas. La exención de tasas por desempleo exige inscripción como demandante de empleo durante al menos un mes antes de la convocatoria, además de otros requisitos. La resolución de admitidos y excluidos debe aprobarse en el plazo máximo de un mes desde el cierre de solicitudes. El plazo de subsanación de las exclusiones es de 10 días hábiles. La exposición de admitidos puede omitirse si el procedimiento lo permite y la convocatoria lo prevé.
+
+La antelación mínima del anuncio del mismo ejercicio es de 12 horas. La antelación mínima del anuncio de un ejercicio nuevo es de 24 horas. El intervalo mínimo entre la conclusión total de un ejercicio y el inicio del siguiente es de 72 horas. El intervalo máximo literal reglamentario entre ejercicios es de 45 días naturales. La relación de aprobados se publica por orden de puntuación.
+
+La relación complementaria por renuncias puede requerirla el órgano convocante. Los aspirantes siguientes de la relación complementaria estatal han de haber alcanzado la puntuación mínima de la convocatoria. El plazo literal reglamentario de aportación documental es de 20 días naturales desde la publicación en el BOE de la relación definitiva. No presentar la documentación en plazo sin fuerza mayor comporta imposibilidad de nombramiento y anulación de actuaciones. La fuerza mayor justificada y apreciada que impide realizar el curso permite realizarlo posteriormente según la puntuación.
+
+## Clave de aplicación
+
+Las reglas básicas del Estatuto se aplican junto con el desarrollo estatal y reglamentario dentro de sus respectivos ámbitos. La solución de cada supuesto depende de identificar el instrumento, órgano, momento temporal o clase de personal que la norma regula. Las cifras y plazos no pueden trasladarse sin más entre normas diferentes. Cuando las bases particulares de una convocatoria precisan una regla, hay que distinguir esa previsión de la redacción literal del reglamento.
+
+## Efectos de cada hito
+
+Una resolución de admitidos no acredita definitivamente que todos los aspirantes reúnan las condiciones de la convocatoria. El control posterior de los requisitos y documentos explica que una persona pueda superar las pruebas y, sin embargo, no ser nombrada. La fuerza mayor constituye una excepción a determinadas consecuencias reglamentarias, pero no una dispensa general de las condiciones de ingreso. La relación complementaria exige comprobar la propuesta inicial y el momento de la renuncia. Es diferente de una relación de candidatos a nombramientos interinos: ambas sirven a finalidades distintas y no deben confundirse en las preguntas sobre nombramiento de carrera.
