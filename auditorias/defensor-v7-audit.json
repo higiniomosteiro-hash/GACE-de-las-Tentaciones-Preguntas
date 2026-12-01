@@ -2441,13 +2441,13 @@
   },
   {
     "id": 900123,
-    "question": "Una unidad anticipa jubilaciones y nuevos perfiles tecnológicos. ¿Qué debe analizar?",
-    "answer": "disponibilidades, necesidades y perfiles profesionales",
+    "question": "Según el artículo 69.2 del TREBEP, ¿qué análisis puede incluir un plan de ordenación de recursos humanos antes de decidir las medidas de incorporación de personal?",
+    "answer": "Disponibilidades y necesidades de personal, tanto en número de efectivos como en perfiles profesionales.",
     "options": [
-      "disponibilidades, necesidades y perfiles profesionales",
-      "solo las jubilaciones previstas",
-      "solo los puestos de libre designación",
-      "solo las vacantes presupuestadas"
+      "Disponibilidades y necesidades de personal, tanto en número de efectivos como en perfiles profesionales.",
+      "Únicamente las vacantes presupuestadas y los puestos de libre designación.",
+      "Las necesidades cuantitativas, sin considerar los perfiles profesionales hasta la convocatoria.",
+      "Exclusivamente los efectivos que vayan a jubilarse durante el ejercicio."
     ],
     "reference": "TREBEP 69.2.a",
     "category": "RRHH",
@@ -2456,7 +2456,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 69.2.a",
-    "explanation": "El análisis de efectivos en un plan comprende disponibilidades, necesidades y perfiles profesionales (TREBEP 69.2.a).",
+    "explanation": "Disponibilidades y necesidades de personal, tanto en número de efectivos como en perfiles profesionales. Base normativa: TREBEP 69.2.a.",
     "inactive": false
   },
   {
@@ -2481,13 +2481,13 @@
   },
   {
     "id": 900125,
-    "question": "Se proyecta fusionar dos unidades y reorganizar puestos. ¿Qué medida de planificación encaja?",
-    "answer": "sistemas de organización del trabajo y estructuras de puestos",
+    "question": "¿Cuál de las siguientes medidas está expresamente prevista en el artículo 69.2.b) del TREBEP?",
+    "answer": "Previsiones sobre los sistemas de organización del trabajo y modificaciones de estructuras de puestos.",
     "options": [
-      "el nombramiento directo de aspirantes",
-      "las bases de todos los procesos de ingreso necesariamente",
-      "el régimen disciplinario de cada funcionario",
-      "sistemas de organización del trabajo y estructuras de puestos"
+      "Determinación del sistema selectivo aplicable a cada convocatoria.",
+      "Fijación de las retribuciones básicas de los funcionarios.",
+      "Aprobación de las relaciones de aspirantes que superen los procesos selectivos.",
+      "Previsiones sobre los sistemas de organización del trabajo y modificaciones de estructuras de puestos."
     ],
     "reference": "TREBEP 69.2.b",
     "category": "RRHH",
@@ -2496,7 +2496,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 69.2.b",
-    "explanation": "Los planes pueden prever sistemas de organización del trabajo y estructuras de puestos (TREBEP 69.2.b).",
+    "explanation": "Previsiones sobre los sistemas de organización del trabajo y modificaciones de estructuras de puestos. Base normativa: TREBEP 69.2.b.",
     "inactive": false
   },
   {
@@ -2521,13 +2521,13 @@
   },
   {
     "id": 900127,
-    "question": "Hay exceso de personal en una unidad y déficit en otra. ¿Qué clase de medida permite redistribuirlo?",
-    "answer": "medidas de movilidad",
+    "question": "Un organismo necesita redistribuir efectivos entre unidades sin incorporar personal de nuevo ingreso. ¿Qué medida del artículo 69.2.c) del TREBEP resulta directamente aplicable?",
+    "answer": "Medidas de movilidad del personal.",
     "options": [
-      "oferta de nuevo ingreso",
-      "curso selectivo",
-      "selección de interinos necesariamente",
-      "medidas de movilidad"
+      "Previsión de incorporación de recursos humanos a través de la OEP.",
+      "Medidas de promoción interna exclusivamente.",
+      "Análisis de necesidades de personal, sin adoptar medidas de movilidad.",
+      "Medidas de movilidad del personal."
     ],
     "reference": "TREBEP 69.2.c",
     "category": "RRHH",
@@ -2536,7 +2536,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 69.2.c",
-    "explanation": "La redistribución de efectivos existentes se encuadra en medidas de movilidad (TREBEP 69.2.c).",
+    "explanation": "Medidas de movilidad del personal. Base normativa: TREBEP 69.2.c.",
     "inactive": false
   },
   {
@@ -2561,13 +2561,13 @@
   },
   {
     "id": 900129,
-    "question": "Pepe quiere adaptar perfiles y facilitar el desarrollo de los empleados existentes. ¿Qué medidas admite expresamente la norma?",
-    "answer": "promoción interna, formación y movilidad forzosa",
+    "question": "De acuerdo con el artículo 69.2.d) del TREBEP, señale el conjunto de medidas que puede incluir un plan de ordenación de recursos humanos.",
+    "answer": "Promoción interna, formación del personal y movilidad forzosa.",
     "options": [
-      "solo provisión por libre designación",
-      "promoción interna, formación y movilidad forzosa",
-      "solo promoción interna y movilidad voluntaria",
-      "solo formación y selección externa"
+      "Promoción interna, formación del personal y exclusivamente movilidad voluntaria.",
+      "Promoción interna, formación del personal y movilidad forzosa.",
+      "Promoción interna y formación, excluyendo las medidas de movilidad forzosa.",
+      "Formación del personal y selección externa, excluyendo la promoción interna."
     ],
     "reference": "TREBEP 69.2.d",
     "category": "RRHH",
@@ -2576,7 +2576,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 69.2.d",
-    "explanation": "Las medidas de desarrollo de los planes pueden incluir promoción interna, formación y movilidad forzosa (TREBEP 69.2.d).",
+    "explanation": "Promoción interna, formación del personal y movilidad forzosa. Base normativa: TREBEP 69.2.d.",
     "inactive": false
   },
   {
@@ -2601,13 +2601,13 @@
   },
   {
     "id": 900131,
-    "question": "Una vez analizados los efectivos se detecta la necesidad de incorporar nuevos empleados. ¿Qué instrumento de planificación corresponde?",
-    "answer": "la OEP",
+    "question": "¿Qué previsión de un plan de ordenación se vincula específicamente con la incorporación de recursos humanos de nuevo ingreso según el artículo 69.2.e) del TREBEP?",
+    "answer": "La incorporación a través de la oferta de empleo público.",
     "options": [
-      "la OEP",
-      "el Registro Central de Personal",
-      "la evaluación del desempeño",
-      "la RPT por sí sola"
+      "La incorporación a través de la oferta de empleo público.",
+      "La redistribución de efectivos existentes mediante movilidad.",
+      "La formación del personal que ya presta servicios.",
+      "La modificación de las estructuras de puestos por sí sola."
     ],
     "reference": "TREBEP 69.2.e",
     "category": "RRHH",
@@ -2616,7 +2616,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 69.2.e",
-    "explanation": "La incorporación de personal de nuevo ingreso puede preverse mediante la OEP (TREBEP 69.2.e).",
+    "explanation": "La incorporación a través de la oferta de empleo público. Base normativa: TREBEP 69.2.e.",
     "inactive": false
   },
   {
@@ -2681,13 +2681,13 @@
   },
   {
     "id": 900135,
-    "question": "Pepe calcula necesidades para varios ejercicios y prevé revisarlas regularmente. ¿Qué carácter tiene el instrumento?",
-    "answer": "plurianual y de revisión periódica",
+    "question": "Conforme al artículo 107.1 del Real Decreto-ley 6/2023, ¿cuál es el carácter de la planificación estratégica de recursos humanos del Estado?",
+    "answer": "Plurianual, con revisión periódica.",
     "options": [
-      "bienal sin revisión",
-      "anual e inalterable",
-      "plurianual y de revisión periódica",
-      "indefinido y no revisable"
+      "Anual, coincidente necesariamente con la vigencia de cada oferta.",
+      "Plurianual, revisable únicamente al finalizar el plan.",
+      "Plurianual, con revisión periódica.",
+      "Indefinido, con revisión exclusivamente cuando se modifica la RPT."
     ],
     "reference": "RDL 6/2023 107.1",
     "category": "RRHH",
@@ -2696,7 +2696,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 107.1",
-    "explanation": "La planificación estratégica estatal tiene carácter plurianual y de revisión periódica (RDL 6/2023 107.1).",
+    "explanation": "Plurianual, con revisión periódica. Base normativa: RDL 6/2023 107.1.",
     "inactive": false
   },
   {
@@ -2721,13 +2721,13 @@
   },
   {
     "id": 900137,
-    "question": "Una entidad quiere reducir la pérdida de especialistas mediante formación y carrera. ¿Qué objetivo encaja?",
-    "answer": "retención del talento y mejora del servicio",
+    "question": "¿Cuál de las siguientes actuaciones se ajusta al objetivo de la planificación estratégica del Estado previsto en el artículo 107.2 del Real Decreto-ley 6/2023?",
+    "answer": "Adecuar los perfiles a los puestos e impulsar la formación, la carrera y la motivación para retener el talento.",
     "options": [
-      "sustitución general del personal fijo",
-      "retención del talento y mejora del servicio",
-      "selección externa sin formación",
-      "retención de puestos con independencia de necesidades"
+      "Limitar la planificación a la determinación de plazas de nuevo ingreso.",
+      "Adecuar los perfiles a los puestos e impulsar la formación, la carrera y la motivación para retener el talento.",
+      "Separar la formación y la carrera de la planificación de personal.",
+      "Identificar perfiles exclusivamente por el número de efectivos presupuestados."
     ],
     "reference": "RDL 6/2023 107.2",
     "category": "RRHH",
@@ -2736,7 +2736,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 107.2",
-    "explanation": "La planificación estratégica favorece retención del talento y mejora del servicio (RDL 6/2023 107.2).",
+    "explanation": "Adecuar los perfiles a los puestos e impulsar la formación, la carrera y la motivación para retener el talento. Base normativa: RDL 6/2023 107.2.",
     "inactive": false
   },
   {
@@ -2761,13 +2761,13 @@
   },
   {
     "id": 900139,
-    "question": "El departamento coordina movilidad, oferta y carrera en una misma política. ¿Qué actuaciones puede ordenar el plan?",
-    "answer": "OEP, movilidad, provisión y promoción interna",
+    "question": "¿Qué conjunto de actuaciones puede ordenar la planificación estratégica de recursos humanos del Estado conforme al artículo 107.3 del Real Decreto-ley 6/2023?",
+    "answer": "Oferta de empleo, movilidad, provisión y promoción interna.",
     "options": [
-      "solo OEP y selección externa",
-      "solo sanciones y jubilación",
-      "OEP, movilidad, provisión y promoción interna",
-      "solo movilidad y retribuciones básicas"
+      "Oferta de empleo y selección, pero no provisión de puestos.",
+      "Movilidad y provisión, excluyendo la promoción interna y la oferta.",
+      "Oferta de empleo, movilidad, provisión y promoción interna.",
+      "Oferta de empleo y promoción interna, excluyendo la movilidad."
     ],
     "reference": "RDL 6/2023 107.3",
     "category": "RRHH",
@@ -2776,7 +2776,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 107.3",
-    "explanation": "El plan estratégico puede establecer criterios para OEP, movilidad, provisión y promoción interna (RDL 6/2023 107.3).",
+    "explanation": "Oferta de empleo, movilidad, provisión y promoción interna. Base normativa: RDL 6/2023 107.3.",
     "inactive": false
   },
   {
@@ -2801,13 +2801,13 @@
   },
   {
     "id": 900141,
-    "question": "Un organismo precisa una planificación adaptada a sus necesidades propias. ¿Qué tipos de instrumentos contempla la ley?",
-    "answer": "planes generales, específicos y sectoriales de reestructuración",
+    "question": "¿Cuál de las siguientes afirmaciones sobre los instrumentos de planificación estratégica del Estado es correcta?",
+    "answer": "Pueden existir planes generales, específicos de departamentos u organismos y de reestructuración de sectores.",
     "options": [
-      "planes generales, específicos y sectoriales de reestructuración",
-      "solo un plan general único",
-      "solo planes operativos del reglamento de ingreso",
-      "exclusivamente planes individuales"
+      "Pueden existir planes generales, específicos de departamentos u organismos y de reestructuración de sectores.",
+      "Solo cabe un plan general para toda la Administración del Estado.",
+      "Los planes específicos únicamente pueden elaborarse para organismos, no para ministerios.",
+      "Los planes de reestructuración sectorial sustituyen necesariamente a los generales."
     ],
     "reference": "RDL 6/2023 107.4",
     "category": "RRHH",
@@ -2816,7 +2816,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 107.4",
-    "explanation": "La planificación estratégica estatal admite planes generales, específicos y sectoriales de reestructuración (RDL 6/2023 107.4).",
+    "explanation": "Pueden existir planes generales, específicos de departamentos u organismos y de reestructuración de sectores. Base normativa: RDL 6/2023 107.4.",
     "inactive": false
   },
   {
@@ -2841,13 +2841,13 @@
   },
   {
     "id": 900143,
-    "question": "Se elabora un plan estatal de personal. ¿Qué intervención colectiva debe preceder a su adopción?",
-    "answer": "negociación colectiva en el ámbito correspondiente",
+    "question": "En la elaboración de instrumentos de planificación estratégica del Estado, ¿cuándo debe producirse la negociación colectiva prevista en el artículo 107.5 del Real Decreto-ley 6/2023?",
+    "answer": "Antes de su adopción, en el ámbito correspondiente.",
     "options": [
-      "negociación colectiva en el ámbito correspondiente",
-      "dictamen del Consejo de Estado en todo caso",
-      "aprobación por las Cortes Generales",
-      "consulta al órgano de selección"
+      "Antes de su adopción, en el ámbito correspondiente.",
+      "Después de su aprobación y antes de su evaluación.",
+      "Solo al concluir la evaluación de resultados.",
+      "Únicamente al convocar las plazas de la oferta de empleo."
     ],
     "reference": "RDL 6/2023 107.5",
     "category": "RRHH",
@@ -2856,7 +2856,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 107.5",
-    "explanation": "Antes de adoptar la planificación estratégica procede negociación colectiva en el ámbito correspondiente (RDL 6/2023 107.5).",
+    "explanation": "Antes de su adopción, en el ámbito correspondiente. Base normativa: RDL 6/2023 107.5.",
     "inactive": false
   },
   {
@@ -2921,13 +2921,13 @@
   },
   {
     "id": 900147,
-    "question": "Un departamento necesita un instrumento concreto de movilidad que puede existir independientemente del plan integral. ¿Cuál?",
-    "answer": "el plan operativo de empleo",
+    "question": "Según el artículo 2 del RD 364/1995, ¿qué afirmación diferencia correctamente los planes operativos de empleo de los integrales?",
+    "answer": "Los operativos pueden desarrollarse dentro de los integrales o con independencia de ellos.",
     "options": [
-      "el plan integral exclusivamente",
-      "la RPT como oferta de ingreso",
-      "la OEP ordinaria",
-      "el plan operativo de empleo"
+      "Los operativos solo pueden aprobarse como parte de un plan integral vigente.",
+      "Los integrales son instrumentos exclusivamente de asignación de puestos individuales.",
+      "Los operativos tienen por objeto exclusivo la incorporación de personal externo.",
+      "Los operativos pueden desarrollarse dentro de los integrales o con independencia de ellos."
     ],
     "reference": "RD 364/1995 2",
     "category": "RRHH",
@@ -2936,7 +2936,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 2",
-    "explanation": "El plan centrado en redistribución y asignación de puestos es el plan operativo de empleo (RD 364/1995 2).",
+    "explanation": "Los operativos pueden desarrollarse dentro de los integrales o con independencia de ellos. Base normativa: RD 364/1995 2.",
     "inactive": false
   },
   {
@@ -2961,13 +2961,13 @@
   },
   {
     "id": 900149,
-    "question": "Existe informe favorable de Hacienda y negociación previa. ¿Quién aprueba el plan de empleo según el RD 364/1995?",
-    "answer": "la Secretaría de Estado competente en función pública",
+    "question": "¿Qué órgano aprueba los planes de empleo regulados por el artículo 2.3 del RD 364/1995, previo informe favorable de Hacienda y negociación sindical?",
+    "answer": "La Secretaría de Estado competente en función pública.",
     "options": [
-      "la Subsecretaría del departamento en todo caso",
-      "el Consejo de Ministros",
-      "la Dirección General de la Función Pública",
-      "la Secretaría de Estado competente en función pública"
+      "La Dirección General de la Función Pública.",
+      "El Consejo de Ministros.",
+      "La Subsecretaría del ministerio afectado.",
+      "La Secretaría de Estado competente en función pública."
     ],
     "reference": "RD 364/1995 2.3",
     "category": "RRHH",
@@ -2976,7 +2976,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 2.3",
-    "explanation": "La aprobación reglamentaria de los planes de empleo corresponde a la Secretaría de Estado competente en función pública (RD 364/1995 2.3).",
+    "explanation": "La Secretaría de Estado competente en función pública. Base normativa: RD 364/1995 2.3.",
     "inactive": false
   },
   {
@@ -3001,13 +3001,13 @@
   },
   {
     "id": 900151,
-    "question": "Pepe busca la relación de puestos y sus características, no las plazas ofertadas. ¿Qué instrumento consulta?",
-    "answer": "RPT u otros instrumentos organizativos similares",
+    "question": "¿Cuál es el instrumento de ordenación de la estructura de puestos previsto en el artículo 74 del TREBEP, distinto de la oferta de empleo público?",
+    "answer": "La relación de puestos de trabajo u otro instrumento organizativo similar.",
     "options": [
-      "OEP exclusivamente",
-      "registro de personal exclusivamente",
-      "RPT u otros instrumentos organizativos similares",
-      "plantilla de aprobados"
+      "El registro de personal, con carácter exclusivo.",
+      "El plan de empleo operativo, necesariamente.",
+      "La relación de puestos de trabajo u otro instrumento organizativo similar.",
+      "La plantilla de plazas de nuevo ingreso de la oferta."
     ],
     "reference": "TREBEP 74",
     "category": "RRHH",
@@ -3016,7 +3016,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 74",
-    "explanation": "La estructura organizativa de puestos se instrumenta mediante RPT u otros instrumentos organizativos similares (TREBEP 74).",
+    "explanation": "La relación de puestos de trabajo u otro instrumento organizativo similar. Base normativa: TREBEP 74.",
     "inactive": false
   },
   {
@@ -3081,13 +3081,13 @@
   },
   {
     "id": 900155,
-    "question": "Un departamento propone no dar publicidad a su RPT. ¿Qué carácter impone la norma básica?",
-    "answer": "público",
+    "question": "Respecto de las relaciones de puestos de trabajo, ¿qué exige el artículo 74 del TREBEP?",
+    "answer": "Que las relaciones de puestos de trabajo o instrumentos similares sean públicos.",
     "options": [
-      "público",
-      "confidencial para personal no funcionario",
-      "accesible solo a representantes sindicales",
-      "reservado hasta que se aprueba la OEP"
+      "Que las relaciones de puestos de trabajo o instrumentos similares sean públicos.",
+      "Que solo sean públicas las relativas a puestos funcionariales.",
+      "Que su publicidad se limite a los procedimientos de provisión.",
+      "Que se publiquen únicamente las características de los puestos vacantes."
     ],
     "reference": "TREBEP 74",
     "category": "RRHH",
@@ -3096,7 +3096,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 74",
-    "explanation": "Las RPT tienen carácter público (TREBEP 74).",
+    "explanation": "Que las relaciones de puestos de trabajo o instrumentos similares sean públicos. Base normativa: TREBEP 74.",
     "inactive": false
   },
   {
@@ -3121,13 +3121,13 @@
   },
   {
     "id": 900157,
-    "question": "Un organismo ordena los puestos mediante una relación que describe sus características. ¿Qué naturaleza tiene?",
-    "answer": "un instrumento técnico de planificación",
+    "question": "Según el artículo 109.1 del Real Decreto-ley 6/2023, ¿qué naturaleza tienen las relaciones de puestos de trabajo del Estado?",
+    "answer": "Instrumentos técnicos de planificación para la organización y ordenación del personal.",
     "options": [
-      "un instrumento técnico de planificación",
-      "un programa de selección",
-      "un registro de nombramientos",
-      "una oferta de nuevo ingreso"
+      "Instrumentos técnicos de planificación para la organización y ordenación del personal.",
+      "Instrumentos de selección de personal de nuevo ingreso.",
+      "Registros de nombramientos y contratos ya formalizados.",
+      "Instrumentos exclusivamente presupuestarios de dotación de vacantes."
     ],
     "reference": "RDL 6/2023 109.1",
     "category": "RRHH",
@@ -3136,7 +3136,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 109.1",
-    "explanation": "La RPT estatal es un instrumento técnico de planificación (RDL 6/2023 109.1).",
+    "explanation": "Instrumentos técnicos de planificación para la organización y ordenación del personal. Base normativa: RDL 6/2023 109.1.",
     "inactive": false
   },
   {
@@ -3161,13 +3161,13 @@
   },
   {
     "id": 900159,
-    "question": "Un ministerio excluye por principio todos los puestos eventuales y laborales de sus instrumentos. ¿Qué personal comprende la regulación estatal?",
-    "answer": "funcionario, laboral y eventual, conjunta o separadamente",
+    "question": "¿Qué puestos deben incluirse en las relaciones de puestos de trabajo de la Administración del Estado, según el artículo 109.1 del Real Decreto-ley 6/2023?",
+    "answer": "Los de personal funcionario, laboral y eventual, conjunta o separadamente.",
     "options": [
-      "funcionario de carrera exclusivamente",
-      "laboral y eventual exclusivamente",
-      "funcionario, laboral y eventual, conjunta o separadamente",
-      "funcionario y laboral fijo exclusivamente"
+      "Los de personal funcionario y laboral, excluyendo al eventual.",
+      "Los de personal funcionario y eventual, excluyendo al laboral.",
+      "Los de personal funcionario, laboral y eventual, conjunta o separadamente.",
+      "Únicamente los puestos desempeñados por funcionarios de carrera."
     ],
     "reference": "RDL 6/2023 109.1",
     "category": "RRHH",
@@ -3176,7 +3176,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 109.1",
-    "explanation": "Las RPT estatales incluyen puestos de personal funcionario, laboral y eventual, conjunta o separadamente (RDL 6/2023 109.1).",
+    "explanation": "Los de personal funcionario, laboral y eventual, conjunta o separadamente. Base normativa: RDL 6/2023 109.1.",
     "inactive": false
   },
   {
@@ -3241,13 +3241,13 @@
   },
   {
     "id": 900163,
-    "question": "Una unidad debe decidir el tipo de vínculo de un puesto ordinario. ¿Cuál es la regla legal, sin perjuicio de excepciones?",
-    "answer": "funcionarios públicos",
+    "question": "Conforme al artículo 15.1.c) de la Ley 30/1984, ¿cuál es la regla general de desempeño de puestos de trabajo del Estado, sin perjuicio de sus excepciones?",
+    "answer": "Corresponde a funcionarios públicos.",
     "options": [
-      "personal eventual",
-      "personal laboral temporal",
-      "funcionarios públicos",
-      "personal laboral fijo"
+      "Corresponde indistintamente a funcionarios y laborales sin limitación.",
+      "Corresponde al personal laboral salvo reserva expresa de cada convocatoria.",
+      "Corresponde a funcionarios públicos.",
+      "Corresponde al personal funcionario únicamente en puestos de libre designación."
     ],
     "reference": "Ley 30/1984 15.1.c",
     "category": "RRHH",
@@ -3256,7 +3256,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "Ley 30/1984 15.1.c",
-    "explanation": "La regla general estatal es que los puestos sean desempeñados por funcionarios públicos (Ley 30/1984 15.1.c).",
+    "explanation": "Corresponde a funcionarios públicos. Base normativa: Ley 30/1984 15.1.c.",
     "inactive": false
   },
   {
@@ -3281,13 +3281,13 @@
   },
   {
     "id": 900165,
-    "question": "Se precisa un puesto de oficio instrumental. ¿Qué tipo de excepción puede justificar su desempeño laboral?",
-    "answer": "puestos de oficios y tareas instrumentales",
+    "question": "¿Cuál de los siguientes tipos de puestos está comprendido entre las excepciones previstas en el artículo 15.1.c) de la Ley 30/1984 al desempeño por funcionarios?",
+    "answer": "Puestos propios de oficios y actividades instrumentales.",
     "options": [
-      "puestos reservados al ejercicio de potestades públicas",
-      "puestos de oficios y tareas instrumentales",
-      "cualquier puesto por decisión del superior",
-      "todo puesto de jefatura"
+      "Cualquier puesto por el mero hecho de proveerse mediante concurso.",
+      "Puestos propios de oficios y actividades instrumentales.",
+      "Todos los puestos reservados a cuerpos generales.",
+      "Cualquier puesto permanente por el mero hecho de estar vacante."
     ],
     "reference": "Ley 30/1984 15.1.c",
     "category": "RRHH",
@@ -3296,7 +3296,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "Ley 30/1984 15.1.c",
-    "explanation": "Una excepción legal al desempeño funcionarial puede referirse a puestos de oficios y tareas instrumentales (Ley 30/1984 15.1.c).",
+    "explanation": "Puestos propios de oficios y actividades instrumentales. Base normativa: Ley 30/1984 15.1.c.",
     "inactive": false
   },
   {
@@ -3321,13 +3321,13 @@
   },
   {
     "id": 900167,
-    "question": "Las funciones de un puesto no justifican reservarlo a un único cuerpo. ¿Qué regla de adscripción se aplica?",
-    "answer": "indistinta, salvo reserva justificada por las funciones",
+    "question": "Según el artículo 15 de la Ley 30/1984, ¿cuándo cabe reservar un puesto a determinados cuerpos o escalas frente a la regla de adscripción indistinta?",
+    "answer": "Cuando lo justifique la naturaleza de las funciones a desempeñar.",
     "options": [
-      "exclusiva al cuerpo del titular anterior",
-      "exclusiva a un solo cuerpo en todo caso",
-      "indistinta sin admitir excepciones",
-      "indistinta, salvo reserva justificada por las funciones"
+      "Siempre que se trate de un puesto de nivel superior, con independencia de sus funciones.",
+      "Cuando se haya ocupado anteriormente por un miembro de un cuerpo concreto.",
+      "Cada vez que se convoque el puesto mediante libre designación.",
+      "Cuando lo justifique la naturaleza de las funciones a desempeñar."
     ],
     "reference": "Ley 30/1984 15",
     "category": "RRHH",
@@ -3336,7 +3336,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "Ley 30/1984 15",
-    "explanation": "La adscripción de puestos a cuerpos o escalas es, como regla general, indistinta, salvo reserva justificada por las funciones (Ley 30/1984 15).",
+    "explanation": "Cuando lo justifique la naturaleza de las funciones a desempeñar. Base normativa: Ley 30/1984 15.",
     "inactive": false
   },
   {
@@ -3361,7 +3361,7 @@
   },
   {
     "id": 900169,
-    "question": "Pepe tramita la cobertura de un puesto fijo que no figura en la RPT. ¿Qué regla general debe tener en cuenta?",
+    "question": "Un responsable de personal tramita la cobertura de un puesto fijo que no figura en la RPT. ¿Qué regla general debe tener en cuenta?",
     "answer": "La provisión y la formalización de nuevos contratos fijos requieren que el puesto figure en la RPT, salvo excepción legal.",
     "options": [
       "La provisión y la formalización de nuevos contratos fijos requieren que el puesto figure en la RPT, salvo excepción legal.",
@@ -3441,13 +3441,13 @@
   },
   {
     "id": 900173,
-    "question": "Una Administración considera que ofertar plazas no la obliga a iniciar su selección. ¿Qué efecto establece el Estatuto?",
-    "answer": "convocar los procesos selectivos correspondientes",
+    "question": "Una Administración publica una OEP con plazas comprometidas. ¿Qué obligación deriva de ella según el artículo 70.1 del TREBEP?",
+    "answer": "Convocar los correspondientes procesos selectivos, incluyendo en su caso hasta un diez por ciento adicional.",
     "options": [
-      "convocar los procesos selectivos correspondientes",
-      "aprobar una nueva RPT en todo caso",
-      "cubrir las plazas por concurso de provisión",
-      "nombrar directamente a los interinos"
+      "Convocar los correspondientes procesos selectivos, incluyendo en su caso hasta un diez por ciento adicional.",
+      "Convocar únicamente las plazas que permanezcan vacantes al terminar el plazo de ejecución.",
+      "Aprobar previamente una segunda OEP con las mismas plazas.",
+      "Convocar solo el diez por ciento adicional y dejar las plazas comprometidas para la siguiente oferta."
     ],
     "reference": "TREBEP 70.1",
     "category": "RRHH",
@@ -3456,7 +3456,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 70.1",
-    "explanation": "La OEP comporta la obligación de convocar los procesos selectivos correspondientes (TREBEP 70.1).",
+    "explanation": "Convocar los correspondientes procesos selectivos, incluyendo en su caso hasta un diez por ciento adicional. Base normativa: TREBEP 70.1.",
     "inactive": false
   },
   {
@@ -3481,13 +3481,13 @@
   },
   {
     "id": 900175,
-    "question": "Una oferta contiene 300 plazas comprometidas. ¿Qué porcentaje adicional máximo puede convocarse al amparo del artículo 70?",
-    "answer": "10 %",
+    "question": "Una OEP contiene 240 plazas comprometidas. Aplicando el máximo adicional del artículo 70.1 del TREBEP, ¿cuántas plazas pueden convocarse en total?",
+    "answer": "264 plazas.",
     "options": [
-      "7 %",
-      "15 %",
-      "10 %",
-      "30 %"
+      "250 plazas.",
+      "240 plazas.",
+      "264 plazas.",
+      "276 plazas."
     ],
     "reference": "TREBEP 70.1",
     "category": "RRHH",
@@ -3496,7 +3496,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 70.1",
-    "explanation": "El margen adicional de plazas a convocar es de hasta 10 % (TREBEP 70.1).",
+    "explanation": "264 plazas. Base normativa: TREBEP 70.1.",
     "inactive": false
   },
   {
@@ -3521,13 +3521,13 @@
   },
   {
     "id": 900177,
-    "question": "Pepe incorpora el máximo de plazas adicionales a una oferta de 150. ¿Cuál es el total?",
-    "answer": "165 plazas",
+    "question": "Una Administración ha convocado 150 plazas comprometidas en su OEP y desea agotar después el margen adicional del artículo 70.1 del TREBEP. ¿Cuántas plazas adicionales puede convocar como máximo?",
+    "answer": "15 plazas.",
     "options": [
-      "150 plazas",
-      "160 plazas",
-      "165 plazas",
-      "195 plazas"
+      "10 plazas.",
+      "30 plazas.",
+      "15 plazas.",
+      "45 plazas."
     ],
     "reference": "TREBEP 70.1",
     "category": "RRHH",
@@ -3536,7 +3536,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 70.1",
-    "explanation": "Con 150 plazas comprometidas, agotado el margen adicional del 10 %, el total es 165 plazas (TREBEP 70.1).",
+    "explanation": "15 plazas. Base normativa: TREBEP 70.1.",
     "inactive": false
   },
   {
@@ -3561,13 +3561,13 @@
   },
   {
     "id": 900179,
-    "question": "Una Administración propone ejecutar ordinariamente la oferta en cuatro años. ¿Qué máximo fija la norma básica?",
-    "answer": "3 años",
+    "question": "¿Cuál es la regla del artículo 70.1 del TREBEP sobre la ejecución de la oferta de empleo público?",
+    "answer": "Debe desarrollarse dentro del plazo improrrogable de tres años.",
     "options": [
-      "3 años",
-      "2 años",
-      "1 año",
-      "4 años"
+      "Debe desarrollarse dentro del plazo improrrogable de tres años.",
+      "Debe desarrollarse en tres años, prorrogables por un año mediante resolución motivada.",
+      "Debe desarrollarse en dos años improrrogables en todas las Administraciones.",
+      "Basta iniciar la convocatoria dentro del plazo de tres años, sin límite de ejecución."
     ],
     "reference": "TREBEP 70.1",
     "category": "RRHH",
@@ -3576,7 +3576,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 70.1",
-    "explanation": "El plazo máximo improrrogable de ejecución de la OEP es de 3 años (TREBEP 70.1).",
+    "explanation": "Debe desarrollarse dentro del plazo improrrogable de tres años. Base normativa: TREBEP 70.1.",
     "inactive": false
   },
   {
@@ -3601,13 +3601,13 @@
   },
   {
     "id": 900181,
-    "question": "La oferta se publica en febrero y la convocatoria en octubre. ¿Qué hito inicia el plazo básico de tres años?",
-    "answer": "la publicación de la OEP",
+    "question": "Una OEP se publica en febrero de 2026 y su convocatoria en octubre de ese año. ¿Desde qué publicación se computa el plazo básico de ejecución de la oferta?",
+    "answer": "Desde la publicación de la OEP en febrero.",
     "options": [
-      "la lista definitiva de admitidos",
-      "la publicación de la convocatoria",
-      "el primer ejercicio",
-      "la publicación de la OEP"
+      "Desde la publicación de la convocatoria en octubre.",
+      "Desde la publicación de la lista definitiva de admitidos.",
+      "Desde la publicación del nombramiento.",
+      "Desde la publicación de la OEP en febrero."
     ],
     "reference": "TREBEP 70.1",
     "category": "RRHH",
@@ -3616,7 +3616,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 70.1",
-    "explanation": "El plazo básico de ejecución de la OEP se cuenta desde la publicación de la OEP (TREBEP 70.1).",
+    "explanation": "Desde la publicación de la OEP en febrero. Base normativa: TREBEP 70.1.",
     "inactive": false
   },
   {
@@ -3641,13 +3641,13 @@
   },
   {
     "id": 900183,
-    "question": "Una Administración quiere aprobar ofertas ordinarias cada dos años. ¿Qué periodicidad exige el Estatuto?",
-    "answer": "anual",
+    "question": "Según el artículo 70.2 del TREBEP, ¿qué periodicidad y publicidad tiene la oferta de empleo público?",
+    "answer": "Aprobación anual y publicación en el diario oficial correspondiente.",
     "options": [
-      "bienal",
-      "trienal",
-      "semestral",
-      "anual"
+      "Aprobación bienal y publicación en el diario oficial correspondiente.",
+      "Aprobación anual y publicidad exclusivamente en la sede electrónica.",
+      "Aprobación trienal y publicación siempre en el BOE.",
+      "Aprobación anual y publicación en el diario oficial correspondiente."
     ],
     "reference": "TREBEP 70.2",
     "category": "RRHH",
@@ -3656,7 +3656,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 70.2",
-    "explanation": "La OEP se aprueba con periodicidad anual (TREBEP 70.2).",
+    "explanation": "Aprobación anual y publicación en el diario oficial correspondiente. Base normativa: TREBEP 70.2.",
     "inactive": false
   },
   {
@@ -3682,10 +3682,10 @@
   {
     "id": 900185,
     "question": "Una OEP estatal se publica el 20 de octubre. ¿Qué regla de convocatoria y ejecución es aplicable?",
-    "answer": "Convocatoria en ese año natural y ejecución máxima de dos años desde su publicación.",
+    "answer": "Convocatoria en ese mismo año natural y ejecución máxima de dos años desde la publicación de la convocatoria.",
     "options": [
       "Convocatoria en el siguiente año natural y oposición necesariamente en dos años.",
-      "Convocatoria en ese año natural y ejecución máxima de dos años desde su publicación.",
+      "Convocatoria en ese mismo año natural y ejecución máxima de dos años desde la publicación de la convocatoria.",
       "Convocatoria dentro de doce meses y ejecución máxima de dos años desde la OEP.",
       "Convocatoria dentro de tres años y ejecución en un año desde la OEP."
     ],
@@ -3696,7 +3696,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 108.2",
-    "explanation": "La norma estatal exige convocatoria en el mismo año natural, con el plazo de ejecución referido a la convocatoria.",
+    "explanation": "El artículo 108.2 del Real Decreto-ley 6/2023 distingue la publicación de la OEP de la de la convocatoria: esta última inicia el plazo de dos años del proceso selectivo.",
     "inactive": false
   },
   {
@@ -3721,13 +3721,13 @@
   },
   {
     "id": 900187,
-    "question": "¿Qué contenido adicional permite incorporar el artículo 70.3 a una oferta?",
-    "answer": "medidas derivadas de la planificación de recursos humanos",
+    "question": "Además de identificar las necesidades de nuevo ingreso, ¿qué contenido puede incorporar la oferta de empleo público según el artículo 70.3 del TREBEP?",
+    "answer": "Medidas derivadas de la planificación de recursos humanos.",
     "options": [
-      "únicamente nombramientos individuales",
-      "solo actos de adjudicación de destino",
-      "solo medidas disciplinarias",
-      "medidas derivadas de la planificación de recursos humanos"
+      "La relación definitiva de aspirantes aprobados.",
+      "La resolución de adjudicación de los primeros destinos.",
+      "Las calificaciones individuales de procesos selectivos anteriores.",
+      "Medidas derivadas de la planificación de recursos humanos."
     ],
     "reference": "TREBEP 70.3",
     "category": "RRHH",
@@ -3736,7 +3736,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 70.3",
-    "explanation": "Además de las plazas, la OEP puede contener medidas derivadas de la planificación de recursos humanos (TREBEP 70.3).",
+    "explanation": "Medidas derivadas de la planificación de recursos humanos. Base normativa: TREBEP 70.3.",
     "inactive": false
   },
   {
@@ -3761,13 +3761,13 @@
   },
   {
     "id": 900189,
-    "question": "Una oferta estatal se publica en marzo de 2026. ¿En qué periodo deben publicarse sus convocatorias según la regla específica?",
-    "answer": "en el mismo año natural de publicación de la oferta",
+    "question": "Una OEP estatal se publica el 15 de noviembre de 2026. Conforme al artículo 108.2 del Real Decreto-ley 6/2023, ¿cuándo deben publicarse sus convocatorias?",
+    "answer": "Dentro del año natural 2026.",
     "options": [
-      "en el mismo año natural de publicación de la oferta",
-      "dentro de tres años sin otra condición",
-      "en los doce meses siguientes en todo caso",
-      "en el año natural siguiente necesariamente"
+      "Dentro del año natural 2026.",
+      "Antes del 15 de noviembre de 2027.",
+      "En el primer trimestre de 2027.",
+      "En cualquier momento de los tres años siguientes."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -3776,7 +3776,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 108.2",
-    "explanation": "Las convocatorias de la OEP estatal se publican en el mismo año natural de publicación de la oferta (RDL 6/2023 108.2).",
+    "explanation": "Dentro del año natural 2026. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -3801,13 +3801,13 @@
   },
   {
     "id": 900191,
-    "question": "Publicada la convocatoria, ¿qué máximo específico tiene el proceso estatal para ejecutarse?",
-    "answer": "2 años",
+    "question": "¿Qué plazo máximo establece el artículo 108.2 del Real Decreto-ley 6/2023 para la ejecución de un proceso selectivo estatal, contado desde la publicación de su convocatoria?",
+    "answer": "Dos años.",
     "options": [
-      "1 año",
-      "2 años",
-      "3 años",
-      "18 meses"
+      "Un año, sin excepción.",
+      "Dos años.",
+      "Tres años.",
+      "Dieciocho meses."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -3816,7 +3816,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 108.2",
-    "explanation": "El plazo máximo de ejecución del proceso selectivo estatal es de 2 años (RDL 6/2023 108.2).",
+    "explanation": "Dos años. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -3841,13 +3841,13 @@
   },
   {
     "id": 900193,
-    "question": "La oferta precede en seis meses a la convocatoria. ¿Qué fecha inicia el plazo específico del proceso?",
-    "answer": "la publicación de la convocatoria",
+    "question": "¿Desde qué momento se computa el plazo de dos años de ejecución de los procesos selectivos de la Administración del Estado?",
+    "answer": "Desde la publicación de la convocatoria.",
     "options": [
-      "la fecha del primer ejercicio",
-      "la publicación de la OEP",
-      "la aprobación de la lista de aspirantes",
-      "la publicación de la convocatoria"
+      "Desde la publicación de la correspondiente oferta de empleo público.",
+      "Desde la finalización del plazo de solicitudes.",
+      "Desde la celebración del primer ejercicio.",
+      "Desde la publicación de la convocatoria."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -3856,7 +3856,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 108.2",
-    "explanation": "El plazo estatal de dos años se computa desde la publicación de la convocatoria (RDL 6/2023 108.2).",
+    "explanation": "Desde la publicación de la convocatoria. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -3881,13 +3881,13 @@
   },
   {
     "id": 900195,
-    "question": "Se programa una fase de oposición de catorce meses sin justificar excepción. ¿Cuál es su duración máxima ordinaria?",
-    "answer": "1 año",
+    "question": "Un proceso selectivo estatal prevé dos ejercicios y un curso selectivo. ¿Cuál es la regla específica sobre la duración de la fase de oposición?",
+    "answer": "Debe desarrollarse en un año, salvo causa justificada.",
     "options": [
-      "1 año",
-      "2 años",
-      "3 años",
-      "6 meses"
+      "Debe desarrollarse en un año, salvo causa justificada.",
+      "Debe desarrollarse siempre en dos años improrrogables.",
+      "Puede durar tres años si está prevista en la oferta de empleo.",
+      "Debe finalizar en seis meses, salvo causa justificada."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -3896,7 +3896,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 108.2",
-    "explanation": "La fase de oposición estatal se desarrolla, salvo causa justificada, en 1 año (RDL 6/2023 108.2).",
+    "explanation": "Debe desarrollarse en un año, salvo causa justificada. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -3921,13 +3921,13 @@
   },
   {
     "id": 900197,
-    "question": "La Administración estatal acredita un motivo que impide concluir la fase de oposición en un año. ¿Qué condición legal permite superar ese plazo?",
-    "answer": "causa justificada",
+    "question": "¿Qué afirmación distingue correctamente los plazos del artículo 108.2 del Real Decreto-ley 6/2023?",
+    "answer": "La fase de oposición se desarrolla en un año salvo causa justificada; el plazo máximo de ejecución del proceso es de dos años desde la convocatoria.",
     "options": [
-      "existencia de una oferta anterior",
-      "petición de cualquier aspirante",
-      "causa justificada",
-      "acuerdo no motivado del tribunal"
+      "El plazo de un año se refiere al proceso completo y el de dos años a la fase de oposición.",
+      "Ambos plazos son de dos años desde la publicación de la OEP.",
+      "La fase de oposición se desarrolla en un año salvo causa justificada; el plazo máximo de ejecución del proceso es de dos años desde la convocatoria.",
+      "El plazo de un año es improrrogable y el de dos años se cuenta desde el primer ejercicio."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -3936,7 +3936,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 108.2",
-    "explanation": "La excepción al plazo de un año de la fase de oposición exige causa justificada (RDL 6/2023 108.2).",
+    "explanation": "La fase de oposición se desarrolla en un año salvo causa justificada; el plazo máximo de ejecución del proceso es de dos años desde la convocatoria. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -4001,13 +4001,13 @@
   },
   {
     "id": 900201,
-    "question": "La oferta tiene dos años y quedaron plazas sin cubrir. ¿Qué intervención previa se requiere para convocarlas nuevamente?",
-    "answer": "Función Pública",
+    "question": "Dentro de los tres años desde la publicación de una OEP estatal quedaron plazas sin cubrir. ¿Qué trámite previo exige su nueva convocatoria sin aprobar una nueva oferta?",
+    "answer": "Informe previo del departamento competente en función pública.",
     "options": [
-      "Función Pública",
-      "el tribunal anterior",
-      "el Consejo de Estado",
-      "el Registro Central de Personal"
+      "Informe previo del departamento competente en función pública.",
+      "Autorización previa del órgano de selección de la primera convocatoria.",
+      "Informe previo de la Comisión Permanente de Selección.",
+      "Aprobación de una nueva relación de puestos por el tribunal."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -4016,7 +4016,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 108.2",
-    "explanation": "Volver a convocar plazas estatales no cubiertas sin nueva OEP requiere informe previo de Función Pública (RDL 6/2023 108.2).",
+    "explanation": "Informe previo del departamento competente en función pública. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -4041,13 +4041,13 @@
   },
   {
     "id": 900203,
-    "question": "La convocatoria mezcla plazas nuevas y plazas no cubiertas de otra OEP. ¿Qué debe distinguir expresamente?",
-    "answer": "las plazas no cubiertas y la oferta de origen",
+    "question": "Cuando se vuelven a convocar plazas estatales no cubiertas de una OEP anterior conforme al artículo 108.2 del Real Decreto-ley 6/2023, ¿qué debe constar en la convocatoria?",
+    "answer": "La identificación de las plazas no cubiertas y la oferta de origen.",
     "options": [
-      "las plazas no cubiertas y la oferta de origen",
-      "los aspirantes de la convocatoria anterior",
-      "solo la cifra global de plazas",
-      "solo la fecha de la última prueba"
+      "La identificación de las plazas no cubiertas y la oferta de origen.",
+      "Solo el total agregado de plazas, sin distinguir su procedencia.",
+      "Exclusivamente la fecha de la convocatoria anterior.",
+      "La identificación nominal de quienes no superaron las pruebas anteriores."
     ],
     "reference": "RDL 6/2023 108.2",
     "category": "RRHH",
@@ -4056,7 +4056,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 108.2",
-    "explanation": "En esa nueva convocatoria deben identificarse las plazas no cubiertas y la oferta de origen (RDL 6/2023 108.2).",
+    "explanation": "La identificación de las plazas no cubiertas y la oferta de origen. Base normativa: RDL 6/2023 108.2.",
     "inactive": false
   },
   {
@@ -4081,13 +4081,13 @@
   },
   {
     "id": 900205,
-    "question": "Para calcular la reserva de promoción interna sobre plazas de acceso libre, ¿qué mínimo aplica Pepe?",
-    "answer": "30 %",
+    "question": "Una OEP estatal prevé 600 plazas de acceso libre. ¿Cuál es el mínimo de plazas de promoción interna conforme al artículo 108.3 del Real Decreto-ley 6/2023?",
+    "answer": "180 plazas.",
     "options": [
-      "7 %",
-      "30 %",
-      "10 %",
-      "20 %"
+      "120 plazas.",
+      "180 plazas.",
+      "60 plazas.",
+      "200 plazas."
     ],
     "reference": "RDL 6/2023 108.3",
     "category": "RRHH",
@@ -4096,7 +4096,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 108.3",
-    "explanation": "La reserva estatal de promoción interna equivale como mínimo al 30 % de plazas de acceso libre (RDL 6/2023 108.3).",
+    "explanation": "180 plazas. Base normativa: RDL 6/2023 108.3.",
     "inactive": false
   },
   {
@@ -4161,13 +4161,13 @@
   },
   {
     "id": 900209,
-    "question": "Se aplica el régimen específico de la Administración del Estado, no solo el TREBEP. ¿Qué cupo mínimo de discapacidad se reserva?",
-    "answer": "10 %",
+    "question": "En una oferta de 800 plazas de la Administración del Estado, ¿cuál es la reserva mínima total para personas con discapacidad?",
+    "answer": "80 plazas.",
     "options": [
-      "30 %",
-      "10 %",
-      "7 %",
-      "2 %"
+      "56 plazas.",
+      "80 plazas.",
+      "16 plazas.",
+      "64 plazas."
     ],
     "reference": "RDL 6/2023 108.4",
     "category": "RRHH",
@@ -4176,7 +4176,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 108.4",
-    "explanation": "La reserva mínima estatal por discapacidad es del 10 % del total (RDL 6/2023 108.4).",
+    "explanation": "80 plazas. Base normativa: RDL 6/2023 108.4.",
     "inactive": false
   },
   {
@@ -4201,13 +4201,13 @@
   },
   {
     "id": 900211,
-    "question": "En una OEP estatal de 1.000 plazas, ¿qué porcentaje del total debe destinarse como mínimo a discapacidad intelectual?",
-    "answer": "2 %",
+    "question": "Si la OEP estatal contiene 800 plazas, ¿cuántas debe reservar como mínimo a personas con discapacidad intelectual?",
+    "answer": "16 plazas.",
     "options": [
-      "7 %",
-      "10 %",
-      "33 %",
-      "2 %"
+      "8 plazas.",
+      "56 plazas.",
+      "80 plazas.",
+      "16 plazas."
     ],
     "reference": "RDL 6/2023 108.4",
     "category": "RRHH",
@@ -4216,7 +4216,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 108.4",
-    "explanation": "La reserva mínima estatal para discapacidad intelectual es del 2 % de todas las plazas ofertadas (RDL 6/2023 108.4).",
+    "explanation": "16 plazas. Base normativa: RDL 6/2023 108.4.",
     "inactive": false
   },
   {
@@ -4281,13 +4281,13 @@
   },
   {
     "id": 900215,
-    "question": "El ministro competente en función pública eleva la propuesta de OEP. ¿Qué informe favorable previo prevé el reglamento?",
-    "answer": "Hacienda",
+    "question": "Conforme al artículo 8.1 del RD 364/1995, ¿qué informe favorable precede a la aprobación de la OEP por el Gobierno?",
+    "answer": "El de Hacienda.",
     "options": [
-      "Hacienda",
-      "el Tribunal de Cuentas",
-      "el Consejo de Estado",
-      "el INAP"
+      "El de Hacienda.",
+      "El de la Dirección General de la Función Pública, como trámite de la convocatoria.",
+      "El de la Comisión Permanente de Selección.",
+      "El de la Dirección del INAP."
     ],
     "reference": "RD 364/1995 art. 8.1",
     "category": "RRHH",
@@ -4296,7 +4296,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 art. 8.1",
-    "explanation": "La aprobación ordinaria de la OEP estatal según el reglamento requiere informe favorable de Hacienda (RD 364/1995 art. 8.1).",
+    "explanation": "El de Hacienda. Base normativa: RD 364/1995 art. 8.1.",
     "inactive": false
   },
   {
@@ -4361,13 +4361,13 @@
   },
   {
     "id": 900219,
-    "question": "Una vez aprobada la oferta, se preparan las pruebas de ingreso. ¿Qué informe previo exige el artículo 9?",
-    "answer": "la Dirección General de la Función Pública",
+    "question": "Aprobada la OEP estatal, ¿qué informe favorable debe obtenerse antes de convocar las pruebas selectivas de ingreso según el artículo 9 del RD 364/1995?",
+    "answer": "El de la Dirección General de la Función Pública.",
     "options": [
-      "la Comisión Permanente de Selección",
-      "la Dirección General de la Función Pública",
-      "la Subdirección de Presupuestos",
-      "la Dirección del INAP"
+      "El de Hacienda, previsto para aprobar la oferta.",
+      "El de la Dirección General de la Función Pública.",
+      "El del órgano de selección designado.",
+      "El de la Dirección del INAP."
     ],
     "reference": "RD 364/1995 9",
     "category": "RRHH",
@@ -4376,7 +4376,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 9",
-    "explanation": "Las convocatorias de ingreso tras la OEP requieren informe favorable de la Dirección General de la Función Pública (RD 364/1995 9).",
+    "explanation": "El de la Dirección General de la Función Pública. Base normativa: RD 364/1995 9.",
     "inactive": false
   },
   {
@@ -4441,13 +4441,13 @@
   },
   {
     "id": 900223,
-    "question": "Se difunde la existencia de plazas pero no las reglas de la convocatoria. ¿Qué exige la garantía de publicidad?",
-    "answer": "las convocatorias y sus bases",
+    "question": "Una convocatoria de acceso se anuncia públicamente sin publicar sus bases. ¿Qué garantía concreta del artículo 55.2.a) del TREBEP se incumple?",
+    "answer": "La publicidad de las convocatorias y de sus bases.",
     "options": [
-      "solo la convocatoria, no las bases",
-      "solo la lista definitiva de aprobados",
-      "solo las bases generales",
-      "las convocatorias y sus bases"
+      "La discrecionalidad técnica del órgano de selección.",
+      "La adecuación de las pruebas a las tareas.",
+      "La agilidad del proceso selectivo.",
+      "La publicidad de las convocatorias y de sus bases."
     ],
     "reference": "TREBEP 55.2.a",
     "category": "RRHH",
@@ -4456,7 +4456,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 55.2.a",
-    "explanation": "La publicidad se refiere a las convocatorias y sus bases (TREBEP 55.2.a).",
+    "explanation": "La publicidad de las convocatorias y de sus bases. Base normativa: TREBEP 55.2.a.",
     "inactive": false
   },
   {
@@ -4481,13 +4481,13 @@
   },
   {
     "id": 900225,
-    "question": "Un superior pretende imponer una nota al tribunal por razones ajenas a la prueba. ¿Qué garantías protegen su actuación?",
-    "answer": "independencia y discrecionalidad técnica",
+    "question": "Un órgano convocante pretende imponer al tribunal un criterio de calificación ajeno a las bases. ¿Qué principio del artículo 55.2.d) protege específicamente la actuación técnica del órgano de selección?",
+    "answer": "Independencia y discrecionalidad técnica.",
     "options": [
-      "representación obligatoria de los sindicatos",
-      "dependencia jerárquica en la calificación",
-      "independencia y discrecionalidad técnica",
-      "libertad de modificar las bases"
+      "Publicidad y transparencia.",
+      "Agilidad y eficiencia.",
+      "Independencia y discrecionalidad técnica.",
+      "Adecuación de las pruebas a las funciones."
     ],
     "reference": "TREBEP 55.2.d",
     "category": "RRHH",
@@ -4496,7 +4496,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 55.2.d",
-    "explanation": "Los órganos de selección actúan con independencia y discrecionalidad técnica (TREBEP 55.2.d).",
+    "explanation": "Independencia y discrecionalidad técnica. Base normativa: TREBEP 55.2.d.",
     "inactive": false
   },
   {
@@ -4521,13 +4521,13 @@
   },
   {
     "id": 900227,
-    "question": "Una prueba resulta ajena a las tareas del cuerpo convocado. ¿Qué garantía ha de revisarse?",
-    "answer": "las funciones o tareas a desarrollar",
+    "question": "¿Qué garantía del artículo 55.2.e) del TREBEP exige relacionar el contenido de las pruebas con los puestos objeto de selección?",
+    "answer": "La adecuación entre el contenido de los procesos selectivos y las funciones o tareas a desarrollar.",
     "options": [
-      "la antigüedad del aspirante",
-      "las funciones de cualquier otro cuerpo",
-      "las funciones o tareas a desarrollar",
-      "las preferencias personales del tribunal"
+      "La imparcialidad y profesionalidad de los miembros del órgano.",
+      "La publicidad de la convocatoria y de sus bases.",
+      "La adecuación entre el contenido de los procesos selectivos y las funciones o tareas a desarrollar.",
+      "La independencia y discrecionalidad técnica en la calificación."
     ],
     "reference": "TREBEP 55.2.e",
     "category": "RRHH",
@@ -4536,7 +4536,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 55.2.e",
-    "explanation": "Las pruebas deben guardar adecuación con las funciones o tareas a desarrollar (TREBEP 55.2.e).",
+    "explanation": "La adecuación entre el contenido de los procesos selectivos y las funciones o tareas a desarrollar. Base normativa: TREBEP 55.2.e.",
     "inactive": false
   },
   {
@@ -4561,13 +4561,13 @@
   },
   {
     "id": 900229,
-    "question": "Un aspirante encuentra barreras en el procedimiento electrónico estatal. ¿Qué garantía es directamente pertinente?",
-    "answer": "accesibilidad",
+    "question": "¿Qué garantía del artículo 112 del Real Decreto-ley 6/2023 se dirige específicamente a evitar barreras que impidan participar en igualdad de oportunidades?",
+    "answer": "Accesibilidad.",
     "options": [
-      "inamovilidad",
-      "especialidad presupuestaria",
-      "accesibilidad",
-      "desconcentración"
+      "Confidencialidad del órgano de selección.",
+      "Discrecionalidad técnica.",
+      "Accesibilidad.",
+      "Agilidad de la tramitación."
     ],
     "reference": "RDL 6/2023 112",
     "category": "RRHH",
@@ -4576,7 +4576,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 112",
-    "explanation": "La garantía que permite superar barreras de participación es accesibilidad (RDL 6/2023 112).",
+    "explanation": "Accesibilidad. Base normativa: RDL 6/2023 112.",
     "inactive": false
   },
   {
@@ -4601,13 +4601,13 @@
   },
   {
     "id": 900231,
-    "question": "Una persona de dieciséis años cumple los demás requisitos. ¿Qué edad mínima legal se aplica?",
-    "answer": "16 años cumplidos",
+    "question": "Respecto al requisito de edad del artículo 56.1.c) del TREBEP, ¿qué afirmación es correcta?",
+    "answer": "Se exige tener cumplidos dieciséis años y no exceder la edad máxima de jubilación forzosa, salvo la edad máxima distinta fijada por ley.",
     "options": [
-      "21 años cumplidos",
-      "14 años cumplidos",
-      "18 años cumplidos",
-      "16 años cumplidos"
+      "Se exige tener dieciocho años, pudiendo las bases reducir la edad a dieciséis.",
+      "Se exige tener dieciséis años y la convocatoria puede establecer libremente otra edad máxima.",
+      "Se exige haber cumplido dieciséis años antes de publicarse necesariamente la convocatoria.",
+      "Se exige tener cumplidos dieciséis años y no exceder la edad máxima de jubilación forzosa, salvo la edad máxima distinta fijada por ley."
     ],
     "reference": "TREBEP 56.1.c",
     "category": "RRHH",
@@ -4616,7 +4616,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 56.1.c",
-    "explanation": "La edad mínima general de acceso es de 16 años cumplidos (TREBEP 56.1.c).",
+    "explanation": "Se exige tener cumplidos dieciséis años y no exceder la edad máxima de jubilación forzosa, salvo la edad máxima distinta fijada por ley. Base normativa: TREBEP 56.1.c.",
     "inactive": false
   },
   {
@@ -4641,7 +4641,7 @@
   },
   {
     "id": 900233,
-    "question": "Pepe cumple 16 años durante el plazo de solicitudes y obtiene la titulación exigida después de que termine. ¿Qué requisito no cumple a la fecha reglamentaria?",
+    "question": "Un aspirante cumple 16 años durante el plazo de solicitudes y obtiene la titulación exigida después de que termine. ¿Qué requisito no cumple a la fecha reglamentaria?",
     "answer": "La titulación; la edad sí se cumple al cierre de solicitudes.",
     "options": [
       "La edad, pues debe tener 18 años aunque la convocatoria no exija otro requisito.",
@@ -4681,13 +4681,13 @@
   },
   {
     "id": 900235,
-    "question": "Pepe acredita edad y titulación, pero también debe ser apto para las tareas. ¿Qué requisito está acreditando?",
-    "answer": "capacidad funcional",
+    "question": "¿Cuál de los siguientes requisitos generales del artículo 56.1 del TREBEP se refiere a la aptitud para desarrollar las tareas propias del puesto?",
+    "answer": "Poseer la capacidad funcional para el desempeño de las tareas.",
     "options": [
-      "antigüedad funcional",
-      "capacidad funcional",
-      "capacidad técnica de contratación",
-      "capacidad económica"
+      "Poseer la titulación exigida.",
+      "Poseer la capacidad funcional para el desempeño de las tareas.",
+      "No exceder la edad de jubilación forzosa.",
+      "No haber sido separado del servicio mediante expediente disciplinario."
     ],
     "reference": "TREBEP 56.1.b",
     "category": "RRHH",
@@ -4696,7 +4696,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 56.1.b",
-    "explanation": "La aptitud para desempeñar las tareas se denomina capacidad funcional (TREBEP 56.1.b).",
+    "explanation": "Poseer la capacidad funcional para el desempeño de las tareas. Base normativa: TREBEP 56.1.b.",
     "inactive": false
   },
   {
@@ -4721,13 +4721,13 @@
   },
   {
     "id": 900237,
-    "question": "Un aspirante fue separado por expediente disciplinario de una Administración pública. ¿Qué circunstancia impide el acceso?",
-    "answer": "separación del servicio",
+    "question": "A efectos del requisito de acceso regulado por el artículo 56.1.d) del TREBEP, ¿qué sanción disciplinaria impide el ingreso?",
+    "answer": "La separación del servicio de cualquiera de las Administraciones Públicas u órganos constitucionales o estatutarios.",
     "options": [
-      "separación del servicio",
-      "suspensión provisional por sí sola",
-      "traslado forzoso",
-      "apercibimiento"
+      "La separación del servicio de cualquiera de las Administraciones Públicas u órganos constitucionales o estatutarios.",
+      "Cualquier apercibimiento disciplinario anterior.",
+      "Cualquier traslado forzoso impuesto en vía disciplinaria.",
+      "Toda sanción firme de suspensión, aunque se encuentre íntegramente cumplida y no exista inhabilitación."
     ],
     "reference": "TREBEP 56.1.d",
     "category": "RRHH",
@@ -4736,7 +4736,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 56.1.d",
-    "explanation": "La sanción disciplinaria impeditiva de acceso expresamente prevista es separación del servicio (TREBEP 56.1.d).",
+    "explanation": "La separación del servicio de cualquiera de las Administraciones Públicas u órganos constitucionales o estatutarios. Base normativa: TREBEP 56.1.d.",
     "inactive": false
   },
   {
@@ -4761,13 +4761,13 @@
   },
   {
     "id": 900239,
-    "question": "La convocatoria exige un título concreto. ¿Qué requisito general establece el Estatuto?",
-    "answer": "poseer la titulación exigida",
+    "question": "De acuerdo con el artículo 56.1.e) del TREBEP, ¿qué requisito general de acceso debe reunir un aspirante en materia académica?",
+    "answer": "Poseer la titulación exigida para el acceso.",
     "options": [
-      "haber comenzado los estudios",
-      "acreditar únicamente experiencia profesional",
-      "poseer siempre un título universitario",
-      "poseer la titulación exigida"
+      "Poseer necesariamente un título universitario de grado en cualquier proceso.",
+      "Poseer la titulación superior a la exigida para el puesto.",
+      "Acreditar únicamente experiencia profesional equivalente a la titulación en todos los casos.",
+      "Poseer la titulación exigida para el acceso."
     ],
     "reference": "TREBEP 56.1.e",
     "category": "RRHH",
@@ -4776,7 +4776,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 56.1.e",
-    "explanation": "En materia académica se exige poseer la titulación exigida (TREBEP 56.1.e).",
+    "explanation": "Poseer la titulación exigida para el acceso. Base normativa: TREBEP 56.1.e.",
     "inactive": false
   },
   {
@@ -4801,13 +4801,13 @@
   },
   {
     "id": 900241,
-    "question": "Una Administración selecciona personal para puestos en territorio con dos lenguas oficiales. ¿Qué previsión debe adoptar?",
-    "answer": "la selección de personal debidamente capacitado para esos puestos",
+    "question": "¿Qué previsión deben adoptar las Administraciones Públicas en el ámbito territorial de comunidades autónomas con dos lenguas oficiales, según el artículo 56.2 del TREBEP?",
+    "answer": "Prever la selección de empleados debidamente capacitados para cubrir los puestos.",
     "options": [
-      "la selección de personal debidamente capacitado para esos puestos",
-      "la exención de toda exigencia lingüística",
-      "la reserva de puestos a residentes",
-      "la selección exclusiva de nacionales españoles"
+      "Prever la selección de empleados debidamente capacitados para cubrir los puestos.",
+      "Exigir idéntico nivel de competencia lingüística en todos los puestos con independencia de sus funciones.",
+      "Reservar los procesos selectivos a quienes tengan la vecindad administrativa en la comunidad.",
+      "Excluir toda consideración de la capacitación lingüística en la selección."
     ],
     "reference": "TREBEP 56.2",
     "category": "RRHH",
@@ -4816,7 +4816,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 56.2",
-    "explanation": "En comunidades con dos lenguas oficiales debe preverse la selección de personal debidamente capacitado para esos puestos (TREBEP 56.2).",
+    "explanation": "Prever la selección de empleados debidamente capacitados para cubrir los puestos. Base normativa: TREBEP 56.2.",
     "inactive": false
   },
   {
@@ -4841,13 +4841,13 @@
   },
   {
     "id": 900243,
-    "question": "Se propone una condición hecha a medida de un candidato. ¿Qué regla deben respetar los requisitos específicos?",
-    "answer": "objetivos, proporcionados y formulados abstracta y generalmente",
+    "question": "Una convocatoria establece como requisito adicional una condición personal no relacionada con las funciones. ¿Qué exige el artículo 56.3 del TREBEP para los requisitos específicos?",
+    "answer": "Relación objetiva y proporcionada con las funciones y formulación abstracta y general.",
     "options": [
-      "proporcionados pero formulados para un candidato concreto",
-      "individualizados para cada candidato",
-      "libres de relación con las tareas",
-      "objetivos, proporcionados y formulados abstracta y generalmente"
+      "Formulación individualizada si el órgano convocante la considera conveniente.",
+      "Relación exclusiva con la disponibilidad presupuestaria de las plazas.",
+      "Formulación discrecional por el órgano de selección después de la convocatoria.",
+      "Relación objetiva y proporcionada con las funciones y formulación abstracta y general."
     ],
     "reference": "TREBEP 56.3",
     "category": "RRHH",
@@ -4856,7 +4856,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 56.3",
-    "explanation": "Los requisitos específicos deben ser objetivos, proporcionados y formulados abstracta y generalmente (TREBEP 56.3).",
+    "explanation": "Relación objetiva y proporcionada con las funciones y formulación abstracta y general. Base normativa: TREBEP 56.3.",
     "inactive": false
   },
   {
@@ -4881,13 +4881,13 @@
   },
   {
     "id": 900245,
-    "question": "Una ciudadana italiana desea acceder a un puesto no reservado por ejercicio del poder público. ¿Qué régimen de acceso se aplica?",
-    "answer": "en igualdad con españoles, salvo excepciones legales",
+    "question": "Una nacional de un Estado miembro de la Unión Europea solicita ingresar como funcionaria en un puesto que no está reservado por las funciones previstas en el artículo 57.1 del TREBEP. ¿Qué régimen se aplica?",
+    "answer": "Puede acceder en igualdad de condiciones que los españoles si cumple los demás requisitos.",
     "options": [
-      "en igualdad con españoles, salvo excepciones legales",
-      "solo mediante promoción interna",
-      "solo como laborales fijos",
-      "sin ninguna excepción por funciones"
+      "Puede acceder en igualdad de condiciones que los españoles si cumple los demás requisitos.",
+      "Solo puede acceder como personal laboral.",
+      "Necesita una dispensa de nacionalidad acordada por ley para ese puesto.",
+      "Solo puede acceder mediante promoción interna."
     ],
     "reference": "TREBEP 57.1",
     "category": "RRHH",
@@ -4896,7 +4896,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 57.1",
-    "explanation": "Los nacionales de la UE pueden acceder como funcionarios en igualdad con españoles, salvo excepciones legales (TREBEP 57.1).",
+    "explanation": "Puede acceder en igualdad de condiciones que los españoles si cumple los demás requisitos. Base normativa: TREBEP 57.1.",
     "inactive": false
   },
   {
@@ -4961,13 +4961,13 @@
   },
   {
     "id": 900249,
-    "question": "El cónyuge extracomunitario de una española quiere acogerse a la extensión del acceso. ¿Qué condición matrimonial exige el precepto?",
-    "answer": "no estar separado de derecho",
+    "question": "El cónyuge de una persona española, nacional de un tercer Estado, pretende acogerse al artículo 57.2 del TREBEP. ¿Qué circunstancia matrimonial excluye esa extensión?",
+    "answer": "Estar separado de derecho.",
     "options": [
-      "no estar separado de derecho",
-      "tener nacionalidad comunitaria",
-      "llevar al menos cinco años casado",
-      "no estar separado de hecho en ningún caso"
+      "Estar separado de derecho.",
+      "Tener una nacionalidad distinta de la de su cónyuge.",
+      "Haber contraído matrimonio después de obtener su nacionalidad.",
+      "No tener descendientes comunes."
     ],
     "reference": "TREBEP 57.2",
     "category": "RRHH",
@@ -4976,7 +4976,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 57.2",
-    "explanation": "El cónyuge amparado por el artículo 57.2 debe no estar separado de derecho (TREBEP 57.2).",
+    "explanation": "Estar separado de derecho. Base normativa: TREBEP 57.2.",
     "inactive": false
   },
   {
@@ -5001,13 +5001,13 @@
   },
   {
     "id": 900251,
-    "question": "Un descendiente de veinte años cumple las demás condiciones. ¿Cuál es el límite de edad sin dependencia?",
-    "answer": "menores de 21 años",
+    "question": "¿Qué regla establece el artículo 57.2 del TREBEP para los descendientes comprendidos en su ámbito de aplicación?",
+    "answer": "Pueden acogerse si son menores de veintiún años o si, siendo mayores de esa edad, son dependientes.",
     "options": [
-      "menores de 16 años",
-      "menores de 18 años",
-      "menores de 21 años",
-      "menores de 25 años"
+      "Solo pueden acogerse los menores de dieciocho años.",
+      "Pueden acogerse hasta los veinticinco años sin condición de dependencia.",
+      "Pueden acogerse si son menores de veintiún años o si, siendo mayores de esa edad, son dependientes.",
+      "Todos los mayores de veintiún años quedan excluidos aunque sean dependientes."
     ],
     "reference": "TREBEP 57.2",
     "category": "RRHH",
@@ -5016,7 +5016,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 57.2",
-    "explanation": "Los descendientes pueden acogerse al régimen sin exigencia de dependencia si son menores de 21 años (TREBEP 57.2).",
+    "explanation": "Pueden acogerse si son menores de veintiún años o si, siendo mayores de esa edad, son dependientes. Base normativa: TREBEP 57.2.",
     "inactive": false
   },
   {
@@ -5041,13 +5041,13 @@
   },
   {
     "id": 900253,
-    "question": "Una persona extracomunitaria reside legalmente en España. ¿A qué vínculo puede acceder por esa residencia?",
-    "answer": "personal laboral",
+    "question": "Una persona extranjera con residencia legal en España que no se encuentra comprendida en los apartados anteriores del artículo 57 del TREBEP pretende acceder al empleo público. ¿A qué clase de personal puede acceder por esa condición?",
+    "answer": "Personal laboral, en igualdad de condiciones que los españoles.",
     "options": [
-      "personal directivo exclusivamente",
-      "personal laboral",
-      "personal eventual exclusivamente",
-      "funcionario de carrera sin excepción"
+      "Funcionarios de carrera de cualquier cuerpo.",
+      "Personal laboral, en igualdad de condiciones que los españoles.",
+      "Funcionarios interinos en cualquier puesto reservado.",
+      "Personal funcionario, pero no laboral."
     ],
     "reference": "TREBEP 57.4",
     "category": "RRHH",
@@ -5056,7 +5056,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 57.4",
-    "explanation": "La residencia legal de extranjeros no amparados por los apartados anteriores permite acceder como personal laboral (TREBEP 57.4).",
+    "explanation": "Personal laboral, en igualdad de condiciones que los españoles. Base normativa: TREBEP 57.4.",
     "inactive": false
   },
   {
@@ -5121,13 +5121,13 @@
   },
   {
     "id": 900257,
-    "question": "Una Administración aplica exclusivamente la regla básica del artículo 59. ¿Cuál es el cupo mínimo?",
-    "answer": "7 %",
+    "question": "Una Administración sujeta a la regla básica del artículo 59.1 del TREBEP publica una oferta de 500 vacantes. ¿Cuál es el mínimo total de plazas reservadas por discapacidad?",
+    "answer": "35 plazas.",
     "options": [
-      "10 %",
-      "2 %",
-      "5 %",
-      "7 %"
+      "50 plazas.",
+      "10 plazas.",
+      "25 plazas.",
+      "35 plazas."
     ],
     "reference": "TREBEP 59.1",
     "category": "RRHH",
@@ -5136,7 +5136,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 59.1",
-    "explanation": "La reserva mínima básica de vacantes de OEP por discapacidad es del 7 % (TREBEP 59.1).",
+    "explanation": "35 plazas. Base normativa: TREBEP 59.1.",
     "inactive": false
   },
   {
@@ -5161,13 +5161,13 @@
   },
   {
     "id": 900259,
-    "question": "Se evalúa el objetivo de presencia en plantilla, no la reserva de plazas. ¿Qué porcentaje establece el Estatuto?",
-    "answer": "2 %",
+    "question": "El artículo 59.1 del TREBEP distingue el cupo de vacantes de un objetivo de presencia en plantilla. ¿Cuál es este último?",
+    "answer": "Alcanzar progresivamente el dos por ciento de los efectivos totales en cada Administración Pública.",
     "options": [
-      "10 %",
-      "7 %",
-      "2 %",
-      "33 %"
+      "Alcanzar el siete por ciento de los efectivos totales.",
+      "Alcanzar el diez por ciento de los efectivos totales.",
+      "Alcanzar progresivamente el dos por ciento de los efectivos totales en cada Administración Pública.",
+      "Alcanzar el dos por ciento de las plazas ofertadas de cada ejercicio como objetivo de plantilla."
     ],
     "reference": "TREBEP 59.1",
     "category": "RRHH",
@@ -5176,7 +5176,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 59.1",
-    "explanation": "El objetivo progresivo de personas con discapacidad sobre los efectivos totales es del 2 % (TREBEP 59.1).",
+    "explanation": "Alcanzar progresivamente el dos por ciento de los efectivos totales en cada Administración Pública. Base normativa: TREBEP 59.1.",
     "inactive": false
   },
   {
@@ -5201,13 +5201,13 @@
   },
   {
     "id": 900261,
-    "question": "Pepe confunde el grado de discapacidad con el cupo de la OEP. ¿Qué umbral corresponde al grado reconocido?",
-    "answer": "igual o superior al 33 %",
+    "question": "¿Qué grado de discapacidad reconocido constituye la referencia general para acceder por el cupo de discapacidad según la normativa estudiada?",
+    "answer": "Igual o superior al treinta y tres por ciento.",
     "options": [
-      "igual o superior al 10 %",
-      "igual o superior al 30 %",
-      "igual o superior al 7 %",
-      "igual o superior al 33 %"
+      "Superior al treinta y tres por ciento, sin incluir ese grado.",
+      "Igual o superior al diez por ciento.",
+      "Igual o superior al sesenta y cinco por ciento.",
+      "Igual o superior al treinta y tres por ciento."
     ],
     "reference": "RDL 1/2013 4.2",
     "category": "RRHH",
@@ -5216,7 +5216,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 1/2013 4.2",
-    "explanation": "El grado de discapacidad reconocido de referencia es igual o superior al 33 % (RDL 1/2013 4.2).",
+    "explanation": "Igual o superior al treinta y tres por ciento. Base normativa: RDL 1/2013 4.2.",
     "inactive": false
   },
   {
@@ -5241,13 +5241,13 @@
   },
   {
     "id": 900263,
-    "question": "Una aspirante necesita una adaptación del tiempo y medios del examen. ¿Qué medida prevé la norma básica?",
-    "answer": "ajustes razonables de tiempos y medios",
+    "question": "De acuerdo con el artículo 59.2 del TREBEP, ¿qué medidas deben adoptarse para facilitar la participación de personas con discapacidad?",
+    "answer": "Adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo y adaptaciones del puesto una vez superado.",
     "options": [
-      "exenciones generales de pruebas",
-      "reducciones automáticas de la nota mínima",
-      "nombramientos directos por discapacidad",
-      "ajustes razonables de tiempos y medios"
+      "Adaptaciones exclusivamente del tiempo, sin posibilidad de adaptar medios.",
+      "Adaptación del puesto, pero no del proceso de selección.",
+      "Reducción automática de la nota mínima en lugar de ajustes de tiempos y medios.",
+      "Adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo y adaptaciones del puesto una vez superado."
     ],
     "reference": "TREBEP 59.2",
     "category": "RRHH",
@@ -5256,7 +5256,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 59.2",
-    "explanation": "En la selección se establecen ajustes razonables de tiempos y medios (TREBEP 59.2).",
+    "explanation": "Adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo y adaptaciones del puesto una vez superado. Base normativa: TREBEP 59.2.",
     "inactive": false
   },
   {
@@ -5321,13 +5321,13 @@
   },
   {
     "id": 900267,
-    "question": "Quedan desiertas plazas de discapacidad en promoción interna. ¿A qué turno pasan conforme al reglamento?",
-    "answer": "el turno ordinario de promoción interna",
+    "question": "En un proceso de promoción interna de la AGE quedan desiertas tres plazas reservadas a personas con discapacidad. ¿Qué destino establece para ellas el artículo 5 del RD 2271/2004?",
+    "answer": "Se acumulan al turno ordinario de promoción interna.",
     "options": [
-      "el turno ordinario de promoción interna",
-      "el turno libre general necesariamente",
-      "la OEP del ejercicio siguiente necesariamente",
-      "el cupo de discapacidad intelectual"
+      "Se acumulan al turno ordinario de promoción interna.",
+      "Se acumulan al turno libre del mismo cuerpo.",
+      "Se reservan necesariamente para la siguiente oferta sin acumularlas.",
+      "Se declaran amortizadas sin posibilidad de acumulación."
     ],
     "reference": "RD 2271/2004 5",
     "category": "RRHH",
@@ -5336,7 +5336,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 2271/2004 5",
-    "explanation": "Las plazas reservadas desiertas de promoción interna se acumulan a el turno ordinario de promoción interna (RD 2271/2004 5).",
+    "explanation": "Se acumulan al turno ordinario de promoción interna. Base normativa: RD 2271/2004 5.",
     "inactive": false
   },
   {
@@ -5441,13 +5441,13 @@
   },
   {
     "id": 900273,
-    "question": "Al diseñar un tribunal, ¿qué objetivo de composición expresa el artículo 60.1?",
-    "answer": "la paridad entre mujeres y hombres",
+    "question": "¿Qué establece el artículo 60.1 del TREBEP respecto de la composición de los órganos de selección?",
+    "answer": "Debe ajustarse a imparcialidad y profesionalidad, tendiendo a la paridad entre mujeres y hombres.",
     "options": [
-      "la paridad entre mujeres y hombres",
-      "la igualdad de edad de los miembros",
-      "la mayoría del cuerpo convocado",
-      "la representación proporcional sindical"
+      "Debe ajustarse a imparcialidad y profesionalidad, tendiendo a la paridad entre mujeres y hombres.",
+      "Debe existir una distribución numérica exactamente igual en todos los órganos, con independencia del número de miembros.",
+      "La paridad solo se exige respecto a la presidencia y secretaría.",
+      "La composición puede prescindir de la profesionalidad si se cumple la paridad."
     ],
     "reference": "TREBEP 60.1",
     "category": "RRHH",
@@ -5456,7 +5456,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 60.1",
-    "explanation": "La composición de los órganos de selección tenderá a la paridad entre mujeres y hombres (TREBEP 60.1).",
+    "explanation": "Debe ajustarse a imparcialidad y profesionalidad, tendiendo a la paridad entre mujeres y hombres. Base normativa: TREBEP 60.1.",
     "inactive": false
   },
   {
@@ -5481,13 +5481,13 @@
   },
   {
     "id": 900275,
-    "question": "Se propone a un interino con mucha experiencia como vocal. ¿Qué dispone la norma básica?",
-    "answer": "exclusión expresa",
+    "question": "¿Cuál es la regla del artículo 60.2 del TREBEP respecto de los funcionarios interinos propuestos como integrantes de un órgano de selección?",
+    "answer": "No pueden formar parte del órgano de selección.",
     "options": [
-      "admisión con titulación superior",
-      "admisión por acuerdo unánime",
-      "exclusión expresa",
-      "admisión como suplentes"
+      "Pueden integrarlo como vocales, pero no como presidentes.",
+      "Pueden integrarlo si tienen la titulación exigida y la suficiente antigüedad.",
+      "No pueden formar parte del órgano de selección.",
+      "Pueden integrarlo cuando no pertenezcan al cuerpo convocado."
     ],
     "reference": "TREBEP 60.2",
     "category": "RRHH",
@@ -5496,7 +5496,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 60.2",
-    "explanation": "Respecto a la participación de funcionarios interinos en órganos de selección, la regla es exclusión expresa (TREBEP 60.2).",
+    "explanation": "No pueden formar parte del órgano de selección. Base normativa: TREBEP 60.2.",
     "inactive": false
   },
   {
@@ -5521,13 +5521,13 @@
   },
   {
     "id": 900277,
-    "question": "Una asesora eventual con titulación adecuada es propuesta como miembro. ¿Qué regla se aplica?",
-    "answer": "excluido",
+    "question": "Según el artículo 60.2 del TREBEP, ¿puede el personal eventual formar parte de un órgano de selección?",
+    "answer": "No, está expresamente excluido.",
     "options": [
-      "admitido si no preside",
-      "admitido con voz sin voto",
-      "admitido si lo autoriza un sindicato",
-      "excluido"
+      "Sí, como vocal, pero no como presidente.",
+      "Sí, si actúa a título individual.",
+      "Sí, cuando posee la titulación exigida.",
+      "No, está expresamente excluido."
     ],
     "reference": "TREBEP 60.2",
     "category": "RRHH",
@@ -5536,7 +5536,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 60.2",
-    "explanation": "El personal eventual está excluido de los órganos de selección (TREBEP 60.2).",
+    "explanation": "El artículo 60.2 excluye expresamente al personal eventual, junto al personal de elección o designación política y los funcionarios interinos.",
     "inactive": false
   },
   {
@@ -5561,13 +5561,13 @@
   },
   {
     "id": 900279,
-    "question": "Una vocal dice que debe seguir instrucciones de la organización que la propuso. ¿A qué título pertenece al órgano?",
-    "answer": "a título individual",
+    "question": "Un integrante del tribunal recibe instrucciones de la entidad que propuso su designación. ¿Qué regla establece el artículo 60.3 del TREBEP?",
+    "answer": "La pertenencia al órgano es siempre a título individual, sin representación ni cuenta de nadie.",
     "options": [
-      "a título individual",
-      "en representación sindical obligatoria",
-      "en representación del cuerpo de procedencia",
-      "en representación de quien nombra"
+      "La pertenencia al órgano es siempre a título individual, sin representación ni cuenta de nadie.",
+      "La pertenencia es representativa si la entidad realizó la propuesta.",
+      "La pertenencia es individual únicamente en el caso de la presidencia.",
+      "La pertenencia es representativa para los vocales y personal para los demás miembros."
     ],
     "reference": "TREBEP 60.3",
     "category": "RRHH",
@@ -5576,7 +5576,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 60.3",
-    "explanation": "La pertenencia al órgano de selección es a título individual (TREBEP 60.3).",
+    "explanation": "La pertenencia al órgano es siempre a título individual, sin representación ni cuenta de nadie. Base normativa: TREBEP 60.3.",
     "inactive": false
   },
   {
@@ -5601,13 +5601,13 @@
   },
   {
     "id": 900281,
-    "question": "Se propone un laboral no fijo para un órgano de selección estatal. ¿Qué colectivo excluye expresamente la regulación estatal?",
-    "answer": "el personal laboral no fijo",
+    "question": "¿Qué colectivo añade expresamente el artículo 115 del Real Decreto-ley 6/2023 a las exclusiones del artículo 60.2 del TREBEP en los órganos estatales de selección?",
+    "answer": "El personal laboral no fijo.",
     "options": [
-      "todo funcionario de otro cuerpo",
-      "todo personal laboral fijo necesariamente",
-      "el personal laboral no fijo",
-      "el personal con discapacidad"
+      "El personal laboral fijo.",
+      "Los funcionarios de carrera de otros cuerpos.",
+      "El personal laboral no fijo.",
+      "Los funcionarios de carrera que desempeñen puestos de libre designación."
     ],
     "reference": "RDL 6/2023 115",
     "category": "RRHH",
@@ -5616,7 +5616,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 115",
-    "explanation": "Entre las exclusiones expresas específicas estatales figura el personal laboral no fijo (RDL 6/2023 115).",
+    "explanation": "El personal laboral no fijo. Base normativa: RDL 6/2023 115.",
     "inactive": false
   },
   {
@@ -5641,13 +5641,13 @@
   },
   {
     "id": 900283,
-    "question": "Se revisa la composición de un órgano estatal para favorecer la inclusión. ¿Qué participación promueve la norma?",
-    "answer": "personas con discapacidad",
+    "question": "¿Cuál de las siguientes medidas está prevista en la regulación de los órganos de selección estatales del artículo 115 del Real Decreto-ley 6/2023?",
+    "answer": "Promover la participación de personas con discapacidad en dichos órganos.",
     "options": [
-      "personal de elección política",
-      "personal eventual",
-      "funcionarios interinos",
-      "personas con discapacidad"
+      "Reservar una de cada diez vocalías a personas con discapacidad en todo órgano.",
+      "Limitar la participación de personas con discapacidad a procesos del cupo reservado.",
+      "Excluir a quienes tengan discapacidad de la presidencia del órgano.",
+      "Promover la participación de personas con discapacidad en dichos órganos."
     ],
     "reference": "RDL 6/2023 115",
     "category": "RRHH",
@@ -5656,7 +5656,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 115",
-    "explanation": "En órganos de selección estatales se promueve la participación de personas con discapacidad (RDL 6/2023 115).",
+    "explanation": "Promover la participación de personas con discapacidad en dichos órganos. Base normativa: RDL 6/2023 115.",
     "inactive": false
   },
   {
@@ -5721,13 +5721,13 @@
   },
   {
     "id": 900287,
-    "question": "Se proyecta constituir un tribunal con tres funcionarios de carrera. ¿Cuál es el mínimo legal del reglamento?",
-    "answer": "5",
+    "question": "Conforme al artículo 11 del RD 364/1995, ¿cuál de estas composiciones numéricas de un tribunal es admisible?",
+    "answer": "Cinco funcionarios de carrera titulares y cinco suplentes.",
     "options": [
-      "4",
-      "7",
-      "5",
-      "3"
+      "Cuatro funcionarios de carrera titulares y cuatro suplentes.",
+      "Cinco funcionarios de carrera titulares y tres suplentes.",
+      "Cinco funcionarios de carrera titulares y cinco suplentes.",
+      "Seis funcionarios de carrera titulares y seis suplentes."
     ],
     "reference": "RD 364/1995 11",
     "category": "RRHH",
@@ -5736,7 +5736,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 11",
-    "explanation": "El mínimo de funcionarios de carrera en un tribunal reglamentario es 5 (RD 364/1995 11).",
+    "explanation": "Cinco funcionarios de carrera titulares y cinco suplentes. Base normativa: RD 364/1995 11.",
     "inactive": false
   },
   {
@@ -5761,13 +5761,13 @@
   },
   {
     "id": 900289,
-    "question": "Se propone un tribunal de seis titulares. ¿Qué regla de composición numérica debe respetarse?",
-    "answer": "impar",
+    "question": "¿Cuál es la combinación de requisitos numéricos de los tribunales regulados en el artículo 11 del RD 364/1995?",
+    "answer": "Número impar, al menos cinco titulares e igual número de suplentes.",
     "options": [
-      "impar",
-      "múltiplo de tres",
-      "par",
-      "igual al número de plazas"
+      "Número impar, al menos cinco titulares e igual número de suplentes.",
+      "Número par, al menos cuatro titulares e igual número de suplentes.",
+      "Número impar, al menos tres titulares y suplentes en número inferior.",
+      "Número indistintamente par o impar, al menos cinco titulares y un suplente."
     ],
     "reference": "RD 364/1995 11",
     "category": "RRHH",
@@ -5776,7 +5776,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 11",
-    "explanation": "El número de miembros del tribunal ha de ser impar (RD 364/1995 11).",
+    "explanation": "Número impar, al menos cinco titulares e igual número de suplentes. Base normativa: RD 364/1995 11.",
     "inactive": false
   },
   {
@@ -5801,13 +5801,13 @@
   },
   {
     "id": 900291,
-    "question": "Se designan siete titulares. ¿Qué relación numérica exige el reglamento respecto a los suplentes?",
-    "answer": "igual al de titulares",
+    "question": "Un tribunal de selección se constituye con siete titulares funcionarios de carrera. ¿Cuántos suplentes exige el artículo 11 del RD 364/1995?",
+    "answer": "Siete.",
     "options": [
-      "igual al de titulares",
-      "uno cualquiera que sea el número de titulares",
-      "inferior al de titulares",
-      "la mitad del de titulares"
+      "Siete.",
+      "Cinco.",
+      "Tres.",
+      "Catorce."
     ],
     "reference": "RD 364/1995 11",
     "category": "RRHH",
@@ -5816,7 +5816,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 11",
-    "explanation": "El número de suplentes del tribunal debe ser igual al de titulares (RD 364/1995 11).",
+    "explanation": "Siete. Base normativa: RD 364/1995 11.",
     "inactive": false
   },
   {
@@ -5841,13 +5841,13 @@
   },
   {
     "id": 900293,
-    "question": "Se propone un funcionario de carrera con titulación inferior a la de ingreso. ¿Qué requisito de titulación debe respetarse?",
-    "answer": "igual o superior",
+    "question": "¿Qué titulación se exige a los integrantes de un tribunal regulado en el artículo 11 del RD 364/1995?",
+    "answer": "Igual o superior a la exigida para el ingreso en el cuerpo o escala convocado.",
     "options": [
-      "igual o superior",
-      "inferior si existe antigüedad",
-      "necesariamente idéntica en especialidad",
-      "necesariamente superior"
+      "Igual o superior a la exigida para el ingreso en el cuerpo o escala convocado.",
+      "Necesariamente superior a la exigida para el ingreso.",
+      "Igual a la exigida para el ingreso, sin admitir una superior.",
+      "Cualquiera, siempre que se trate de funcionarios de carrera."
     ],
     "reference": "RD 364/1995 11",
     "category": "RRHH",
@@ -5856,7 +5856,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 11",
-    "explanation": "La titulación de los miembros del tribunal será igual o superior a la exigida para ingresar (RD 364/1995 11).",
+    "explanation": "Igual o superior a la exigida para el ingreso en el cuerpo o escala convocado. Base normativa: RD 364/1995 11.",
     "inactive": false
   },
   {
@@ -5881,13 +5881,13 @@
   },
   {
     "id": 900295,
-    "question": "El número elevado de aspirantes aconseja una comisión permanente. ¿Qué instrumento de creación prevé el reglamento?",
-    "answer": "orden ministerial del departamento competente en función pública",
+    "question": "Según el artículo 12 del RD 364/1995, ¿cómo se crean las comisiones permanentes de selección?",
+    "answer": "Por orden del departamento competente en función pública, previo acuerdo cuando proceda con el departamento de adscripción.",
     "options": [
-      "ley orgánica",
-      "orden ministerial del departamento competente en función pública",
-      "resolución del tribunal",
-      "real decreto necesariamente"
+      "Por real decreto del Consejo de Ministros en todos los casos.",
+      "Por orden del departamento competente en función pública, previo acuerdo cuando proceda con el departamento de adscripción.",
+      "Por resolución del tribunal inicialmente designado.",
+      "Por acuerdo de la Comisión Permanente de Selección con el órgano convocante."
     ],
     "reference": "RD 364/1995 12",
     "category": "RRHH",
@@ -5896,7 +5896,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 12",
-    "explanation": "Las comisiones permanentes de selección se crean mediante orden ministerial del departamento competente en función pública (RD 364/1995 12).",
+    "explanation": "Por orden del departamento competente en función pública, previo acuerdo cuando proceda con el departamento de adscripción. Base normativa: RD 364/1995 12.",
     "inactive": false
   },
   {
@@ -5921,13 +5921,13 @@
   },
   {
     "id": 900297,
-    "question": "Tres miembros de un tribunal de cinco pertenecen al cuerpo seleccionado. Sin peculiaridad aplicable, ¿qué límite existe?",
-    "answer": "no pueden constituir la mayoría",
+    "question": "En un tribunal de siete miembros, ¿cuál es el máximo de funcionarios del cuerpo objeto de selección que pueden integrarlo según la regla general del artículo 13.1 del RD 364/1995?",
+    "answer": "Tres.",
     "options": [
-      "no pueden constituir la mayoría",
-      "deben ser todos los miembros",
-      "no pueden participar en ningún caso",
-      "deben constituir la mayoría"
+      "Tres.",
+      "Cuatro.",
+      "Cinco.",
+      "Dos."
     ],
     "reference": "RD 364/1995 13.1",
     "category": "RRHH",
@@ -5936,7 +5936,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 13.1",
-    "explanation": "Como regla general los funcionarios del cuerpo convocado no pueden constituir la mayoría en el órgano de selección (RD 364/1995 13.1).",
+    "explanation": "Tres. Base normativa: RD 364/1995 13.1.",
     "inactive": false
   },
   {
@@ -5961,13 +5961,13 @@
   },
   {
     "id": 900299,
-    "question": "Pepe preparó opositores cuatro años antes de publicarse la convocatoria. ¿Qué periodo reglamentario de exclusión se aplica?",
-    "answer": "5 años",
+    "question": "Una persona preparó aspirantes a pruebas selectivas cuatro años antes de publicarse la convocatoria. ¿Puede integrar el órgano de selección según el artículo 13.2 del RD 364/1995?",
+    "answer": "No, porque la preparación tuvo lugar en los cinco años anteriores a la publicación.",
     "options": [
-      "10 años",
-      "3 años",
-      "2 años",
-      "5 años"
+      "Sí, porque han transcurrido más de tres años.",
+      "Sí, siempre que no haya preparado a quienes finalmente se inscriban.",
+      "Sí, si ocupa una vocalía y no la presidencia.",
+      "No, porque la preparación tuvo lugar en los cinco años anteriores a la publicación."
     ],
     "reference": "RD 364/1995 13.2",
     "category": "RRHH",
@@ -5976,7 +5976,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 13.2",
-    "explanation": "La preparación de aspirantes impide formar parte del órgano si se efectuó dentro de los 5 años anteriores a la publicación de la convocatoria (RD 364/1995 13.2).",
+    "explanation": "No, porque la preparación tuvo lugar en los cinco años anteriores a la publicación. Base normativa: RD 364/1995 13.2.",
     "inactive": false
   },
   {
@@ -6041,13 +6041,13 @@
   },
   {
     "id": 900303,
-    "question": "Un tribunal actúa con autonomía funcional y tiene órgano de adscripción. ¿Qué regla de competencia se aplica a la alzada?",
-    "answer": "el órgano de adscripción o, en su defecto, quien nombró a la presidencia",
+    "question": "Un tribunal goza de autonomía funcional y se encuentra adscrito a un órgano distinto de la autoridad que nombró a su presidente. A efectos de alzada, ¿cuál se considera su superior según el artículo 121.1 de la Ley 39/2015?",
+    "answer": "El órgano al que está adscrito.",
     "options": [
-      "siempre quien nombró a la presidencia aunque exista adscripción",
-      "el propio tribunal",
-      "siempre el Consejo de Ministros",
-      "el órgano de adscripción o, en su defecto, quien nombró a la presidencia"
+      "La autoridad que nombró al presidente en todo caso.",
+      "El propio presidente del tribunal.",
+      "La Dirección del INAP en todo caso.",
+      "El órgano al que está adscrito."
     ],
     "reference": "Ley 39/2015 121.1; RD 364/1995 14",
     "category": "RRHH",
@@ -6056,7 +6056,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "Ley 39/2015 121.1; RD 364/1995 14",
-    "explanation": "A efectos de alzada, el superior del órgano de selección es el órgano de adscripción o, en su defecto, quien nombró a la presidencia (Ley 39/2015 121.1; RD 364/1995 14).",
+    "explanation": "El órgano al que está adscrito. Base normativa: Ley 39/2015 121.1; RD 364/1995 14.",
     "inactive": false
   },
   {
@@ -6081,13 +6081,13 @@
   },
   {
     "id": 900305,
-    "question": "Pepe se presenta a Gestión Civil del Estado. ¿A qué organismo está adscrita la CPS?",
-    "answer": "INAP",
+    "question": "Según la Orden HFP/266/2023, ¿a qué organismo está adscrita la Comisión Permanente de Selección?",
+    "answer": "Al Instituto Nacional de Administración Pública.",
     "options": [
-      "INAP",
-      "Registro Central de Personal",
-      "Instituto de Estudios Fiscales",
-      "Consejo de Estado"
+      "Al Instituto Nacional de Administración Pública.",
+      "A la Dirección General de la Función Pública.",
+      "A la Secretaría General Técnica del ministerio competente.",
+      "A la Comisión Superior de Personal."
     ],
     "reference": "Orden HFP/266/2023",
     "category": "RRHH",
@@ -6096,7 +6096,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "Orden HFP/266/2023",
-    "explanation": "La Comisión Permanente de Selección está adscrita al INAP (Orden HFP/266/2023).",
+    "explanation": "Al Instituto Nacional de Administración Pública. Base normativa: Orden HFP/266/2023.",
     "inactive": false
   },
   {
@@ -6121,13 +6121,13 @@
   },
   {
     "id": 900307,
-    "question": "Al contar las vocalías de la Comisión Permanente, sin confundirlas con presidencia y secretaría, ¿qué cifra se aplica?",
-    "answer": "45",
+    "question": "Respecto de la composición de la Comisión Permanente de Selección regulada por la Orden HFP/266/2023, ¿cuántas vocalías contempla, además de la presidencia y secretaría?",
+    "answer": "Cuarenta y cinco.",
     "options": [
-      "25",
-      "45",
-      "50",
-      "30"
+      "Cuarenta y tres.",
+      "Cuarenta y cinco.",
+      "Cuarenta y siete.",
+      "Cincuenta."
     ],
     "reference": "Orden HFP/266/2023",
     "category": "RRHH",
@@ -6136,7 +6136,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "Orden HFP/266/2023",
-    "explanation": "La CPS cuenta con 45 vocalías (Orden HFP/266/2023).",
+    "explanation": "Cuarenta y cinco. Base normativa: Orden HFP/266/2023.",
     "inactive": false
   },
   {
@@ -6201,13 +6201,13 @@
   },
   {
     "id": 900311,
-    "question": "Sin ley que habilite un concurso excepcional, ¿qué sistemas de ingreso funcionarial admite el Estatuto?",
-    "answer": "oposición y concurso-oposición",
+    "question": "Una convocatoria pretende seleccionar funcionarios de carrera exclusivamente mediante valoración de méritos, sin habilitación legal excepcional. ¿Qué dispone el artículo 61.6 del TREBEP?",
+    "answer": "No procede: los sistemas ordinarios son oposición y concurso-oposición y el concurso requiere ley excepcional.",
     "options": [
-      "oposición y libre designación",
-      "concurso exclusivamente",
-      "concurso y libre designación",
-      "oposición y concurso-oposición"
+      "Procede si la autoridad convocante motiva la elección del sistema.",
+      "Procede siempre que la valoración de méritos se ajuste a las bases.",
+      "No procede porque la oposición es el único sistema permitido.",
+      "No procede: los sistemas ordinarios son oposición y concurso-oposición y el concurso requiere ley excepcional."
     ],
     "reference": "TREBEP 61.6",
     "category": "RRHH",
@@ -6216,7 +6216,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 61.6",
-    "explanation": "Los sistemas ordinarios previstos para funcionarios de carrera son oposición y concurso-oposición (TREBEP 61.6).",
+    "explanation": "No procede: los sistemas ordinarios son oposición y concurso-oposición y el concurso requiere ley excepcional. Base normativa: TREBEP 61.6.",
     "inactive": false
   },
   {
@@ -6281,13 +6281,13 @@
   },
   {
     "id": 900315,
-    "question": "Se convoca una plaza laboral fija y se considera la valoración exclusiva de méritos. ¿Qué catálogo de sistemas admite el Estatuto?",
-    "answer": "oposición, concurso-oposición o concurso",
+    "question": "¿Cuál de estas afirmaciones distingue correctamente los sistemas de selección del personal laboral fijo previstos en el artículo 61.7 del TREBEP?",
+    "answer": "Se admiten oposición, concurso-oposición y concurso de valoración de méritos.",
     "options": [
-      "oposición y libre designación",
-      "oposición, concurso-oposición o concurso",
-      "solo oposición",
-      "solo concurso-oposición"
+      "Se admite únicamente oposición o concurso-oposición, como regla sin excepciones.",
+      "Se admiten oposición, concurso-oposición y concurso de valoración de méritos.",
+      "Se admite concurso exclusivamente cuando una ley lo habilita excepcionalmente, igual que para funcionarios de carrera.",
+      "Se admite únicamente concurso de méritos y concurso-oposición."
     ],
     "reference": "TREBEP 61.7",
     "category": "RRHH",
@@ -6296,7 +6296,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 61.7",
-    "explanation": "Para el personal laboral fijo los sistemas son oposición, concurso-oposición o concurso (TREBEP 61.7).",
+    "explanation": "Se admiten oposición, concurso-oposición y concurso de valoración de méritos. Base normativa: TREBEP 61.7.",
     "inactive": false
   },
   {
@@ -6321,13 +6321,13 @@
   },
   {
     "id": 900317,
-    "question": "Se diseña un concurso-oposición en el que los méritos por sí solos deciden el resultado. ¿Qué regla ha de respetarse?",
-    "answer": "proporcionada y no determinante por sí sola",
+    "question": "En un proceso selectivo que incluye pruebas de capacidad y valoración de méritos, ¿qué límite establece el artículo 61.3 del TREBEP para estos últimos?",
+    "answer": "Su puntuación ha de ser proporcionada y no puede determinar por sí sola el resultado.",
     "options": [
-      "superior a la de las pruebas necesariamente",
-      "proporcionada y no determinante por sí sola",
-      "determinante por sí sola si se publica",
-      "idéntica a la de las pruebas necesariamente"
+      "Pueden determinar por sí solos el resultado si figuran en las bases.",
+      "Su puntuación ha de ser proporcionada y no puede determinar por sí sola el resultado.",
+      "Deben representar necesariamente la mitad de la puntuación total.",
+      "Deben valorarse exclusivamente antes de las pruebas de capacidad."
     ],
     "reference": "TREBEP 61.3",
     "category": "RRHH",
@@ -6336,7 +6336,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 61.3",
-    "explanation": "Si se añaden méritos a pruebas de capacidad, su puntuación ha de ser proporcionada y no determinante por sí sola (TREBEP 61.3).",
+    "explanation": "Su puntuación ha de ser proporcionada y no puede determinar por sí sola el resultado. Base normativa: TREBEP 61.3.",
     "inactive": false
   },
   {
@@ -6441,13 +6441,13 @@
   },
   {
     "id": 900323,
-    "question": "Se quieren aprobar bases comunes para sucesivas convocatorias. ¿Qué informe previo es necesario?",
-    "answer": "la Dirección General de la Función Pública",
+    "question": "Un departamento desea aprobar bases generales aplicables a sucesivas convocatorias. ¿Qué informe favorable requiere el artículo 15.3 del RD 364/1995?",
+    "answer": "El de la Dirección General de la Función Pública.",
     "options": [
-      "el Consejo de Estado",
-      "cada tribunal posterior",
-      "la Dirección General de la Función Pública",
-      "el Registro Central de Personal"
+      "El del Ministerio de Hacienda previsto para la aprobación de la OEP.",
+      "El de la Comisión Permanente de Selección.",
+      "El de la Dirección General de la Función Pública.",
+      "El del órgano de selección de cada futura convocatoria."
     ],
     "reference": "RD 364/1995 15.3",
     "category": "RRHH",
@@ -6456,7 +6456,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 15.3",
-    "explanation": "Aprobar bases generales por el departamento convocante exige informe favorable de la Dirección General de la Función Pública (RD 364/1995 15.3).",
+    "explanation": "El de la Dirección General de la Función Pública. Base normativa: RD 364/1995 15.3.",
     "inactive": false
   },
   {
@@ -6481,13 +6481,13 @@
   },
   {
     "id": 900325,
-    "question": "Pepe afirma que las bases solo obligan a los opositores. ¿Cuál es su alcance vinculante?",
-    "answer": "la Administración, el órgano de selección y los aspirantes",
+    "question": "Según el artículo 15.4 del RD 364/1995, ¿a quién vinculan las bases de una convocatoria una vez publicadas?",
+    "answer": "A la Administración, al órgano de selección y a quienes participen.",
     "options": [
-      "la Administración, el órgano de selección y los aspirantes",
-      "solo la Administración y el órgano de selección",
-      "solo los aspirantes",
-      "solo la Administración y los aspirantes"
+      "A la Administración, al órgano de selección y a quienes participen.",
+      "Solo al órgano de selección y a los aspirantes.",
+      "Solo a la Administración y al órgano de selección.",
+      "Solo a los aspirantes que hayan sido admitidos definitivamente."
     ],
     "reference": "RD 364/1995 15.4",
     "category": "RRHH",
@@ -6496,7 +6496,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 15.4",
-    "explanation": "Las bases vinculan a la Administración, el órgano de selección y los aspirantes (RD 364/1995 15.4).",
+    "explanation": "A la Administración, al órgano de selección y a quienes participen. Base normativa: RD 364/1995 15.4.",
     "inactive": false
   },
   {
@@ -6521,13 +6521,13 @@
   },
   {
     "id": 900327,
-    "question": "El tribunal pretende variar unilateralmente las bases publicadas. ¿Qué régimen debe observar?",
-    "answer": "las reglas del procedimiento administrativo común",
+    "question": "Una vez publicadas las bases de una convocatoria, se aprecia la necesidad de modificarlas. ¿Qué regla establece el artículo 15.5 del RD 364/1995?",
+    "answer": "Su modificación queda sujeta a las normas del procedimiento administrativo común.",
     "options": [
-      "un acuerdo informal del tribunal",
-      "una instrucción verbal del presidente",
-      "las reglas del procedimiento administrativo común",
-      "la autorización de la mayoría de aspirantes"
+      "El órgano de selección puede modificarlas por mayoría de sus miembros.",
+      "Pueden modificarse libremente hasta que finalice el plazo de solicitudes.",
+      "Su modificación queda sujeta a las normas del procedimiento administrativo común.",
+      "Solo pueden modificarse mediante una nueva oferta de empleo público."
     ],
     "reference": "RD 364/1995 15.5",
     "category": "RRHH",
@@ -6536,7 +6536,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 15.5",
-    "explanation": "Tras publicarse, las bases solo se modifican conforme a las reglas del procedimiento administrativo común (RD 364/1995 15.5).",
+    "explanation": "Su modificación queda sujeta a las normas del procedimiento administrativo común. Base normativa: RD 364/1995 15.5.",
     "inactive": false
   },
   {
@@ -6561,13 +6561,13 @@
   },
   {
     "id": 900329,
-    "question": "Una convocatoria estatal indica el número de plazas, pero omite la OEP de procedencia. ¿Qué identificación exige la ley?",
-    "answer": "las plazas y la oferta de origen",
+    "question": "¿Qué identificación exige el artículo 114.11 del Real Decreto-ley 6/2023 en las convocatorias de procesos selectivos estatales?",
+    "answer": "Las plazas que se convocan y la oferta de empleo público a la que corresponden.",
     "options": [
-      "el presupuesto de cada vocal",
-      "los funcionarios salientes nominalmente",
-      "las plazas y la oferta de origen",
-      "solo el número global de plazas"
+      "Únicamente el número total de plazas, sin identificar su oferta.",
+      "La relación nominal de los futuros adjudicatarios de cada plaza.",
+      "Las plazas que se convocan y la oferta de empleo público a la que corresponden.",
+      "Exclusivamente la fecha de aprobación de la relación de puestos."
     ],
     "reference": "RDL 6/2023 114.11",
     "category": "RRHH",
@@ -6576,7 +6576,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 114.11",
-    "explanation": "Las bases estatales identifican las plazas y la oferta de origen (RDL 6/2023 114.11).",
+    "explanation": "Las plazas que se convocan y la oferta de empleo público a la que corresponden. Base normativa: RDL 6/2023 114.11.",
     "inactive": false
   },
   {
@@ -6601,13 +6601,13 @@
   },
   {
     "id": 900331,
-    "question": "¿Qué órgano determina el orden de actuación mediante el sorteo público anual?",
-    "answer": "la Secretaría de Estado competente en función pública",
+    "question": "Según el artículo 17 del RD 364/1995, ¿qué órgano determina el orden de actuación de los aspirantes mediante sorteo público?",
+    "answer": "La Secretaría de Estado competente en función pública.",
     "options": [
-      "la Dirección del INAP",
-      "la Secretaría de Estado competente en función pública",
-      "cada tribunal separadamente",
-      "el Consejo de Ministros"
+      "Cada tribunal de selección por separado.",
+      "La Secretaría de Estado competente en función pública.",
+      "La Dirección General de la Función Pública.",
+      "La Dirección del INAP."
     ],
     "reference": "RD 364/1995 17",
     "category": "RRHH",
@@ -6616,7 +6616,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 17",
-    "explanation": "El sorteo del orden de actuación corresponde a la Secretaría de Estado competente en función pública (RD 364/1995 17).",
+    "explanation": "La Secretaría de Estado competente en función pública. Base normativa: RD 364/1995 17.",
     "inactive": false
   },
   {
@@ -6641,13 +6641,13 @@
   },
   {
     "id": 900333,
-    "question": "Dos convocatorias estatales celebran pruebas en el mismo año. ¿Qué regla de frecuencia tiene el sorteo?",
-    "answer": "un único sorteo público",
+    "question": "¿Qué periodicidad tiene el sorteo público del orden de actuación de aspirantes regulado por el artículo 17 del RD 364/1995?",
+    "answer": "Un único sorteo para todas las pruebas de ingreso que se celebren durante el año.",
     "options": [
-      "un sorteo por ejercicio",
-      "un sorteo por cada aspirante",
-      "un sorteo mensual",
-      "un único sorteo público"
+      "Un sorteo independiente para cada convocatoria.",
+      "Un sorteo por cada oferta de empleo público.",
+      "Un sorteo por cada cuerpo y escala con independencia de las convocatorias.",
+      "Un único sorteo para todas las pruebas de ingreso que se celebren durante el año."
     ],
     "reference": "RD 364/1995 17",
     "category": "RRHH",
@@ -6656,7 +6656,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 17",
-    "explanation": "Para las pruebas de ingreso del año se realiza un único sorteo público (RD 364/1995 17).",
+    "explanation": "Un único sorteo para todas las pruebas de ingreso que se celebren durante el año. Base normativa: RD 364/1995 17.",
     "inactive": false
   },
   {
@@ -6721,13 +6721,13 @@
   },
   {
     "id": 900337,
-    "question": "Se publica la convocatoria en el BOE. ¿Qué día comienza el cómputo según el reglamento?",
-    "answer": "el día siguiente a la publicación en el BOE",
+    "question": "Según el artículo 18.1 del RD 364/1995, ¿a partir de qué día se computa el plazo reglamentario para presentar solicitudes?",
+    "answer": "Desde el día siguiente a la publicación de la convocatoria en el BOE.",
     "options": [
-      "el día de aprobación de la OEP",
-      "el mismo día de publicación",
-      "el día siguiente a la publicación en el BOE",
-      "el día del primer ejercicio"
+      "Desde el mismo día de publicación de la convocatoria en el BOE.",
+      "Desde el día siguiente a la aprobación de la OEP.",
+      "Desde el día siguiente a la publicación de la convocatoria en el BOE.",
+      "Desde el día de publicación de la lista provisional de admitidos."
     ],
     "reference": "RD 364/1995 18.1",
     "category": "RRHH",
@@ -6736,7 +6736,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 18.1",
-    "explanation": "El plazo de solicitud reglamentario se inicia el día siguiente a la publicación en el BOE (RD 364/1995 18.1).",
+    "explanation": "Desde el día siguiente a la publicación de la convocatoria en el BOE. Base normativa: RD 364/1995 18.1.",
     "inactive": false
   },
   {
@@ -6761,13 +6761,13 @@
   },
   {
     "id": 900339,
-    "question": "Un aspirante obtiene el título después del cierre de solicitudes. ¿Qué fecha determina si reúne el requisito?",
-    "answer": "la fecha de expiración del plazo de solicitudes",
+    "question": "Una persona obtiene la titulación requerida después del último día de presentación de solicitudes y antes de la lista provisional de admitidos. Conforme al artículo 18.2 del RD 364/1995, ¿reúne el requisito en tiempo?",
+    "answer": "No, porque debía reunirlo en la fecha de expiración del plazo de solicitudes.",
     "options": [
-      "la fecha del primer ejercicio",
-      "la fecha de nombramiento",
-      "la fecha de expiración del plazo de solicitudes",
-      "la fecha de publicación de aprobados"
+      "Sí, porque lo reúne antes de la lista provisional.",
+      "Sí, porque lo reúne antes del primer ejercicio.",
+      "No, porque debía reunirlo en la fecha de expiración del plazo de solicitudes.",
+      "Sí, siempre que aporte el título durante la subsanación."
     ],
     "reference": "RD 364/1995 18.2",
     "category": "RRHH",
@@ -6776,7 +6776,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 18.2",
-    "explanation": "Los requisitos deben reunirse en la fecha de expiración del plazo de solicitudes (RD 364/1995 18.2).",
+    "explanation": "No, porque debía reunirlo en la fecha de expiración del plazo de solicitudes. Base normativa: RD 364/1995 18.2.",
     "inactive": false
   },
   {
@@ -6801,13 +6801,13 @@
   },
   {
     "id": 900341,
-    "question": "Pepe piensa que toda acreditación definitiva debe adjuntarse al inscribirse. ¿Qué basta conforme al artículo 18.2?",
-    "answer": "manifestar en la solicitud que se reúnen las condiciones exigidas",
+    "question": "Conforme al artículo 18.2 del RD 364/1995, ¿qué basta para ser admitido inicialmente a las pruebas selectivas, sin perjuicio de la acreditación posterior?",
+    "answer": "Manifestar en la solicitud que se reúnen todas las condiciones exigidas al expirar el plazo de presentación.",
     "options": [
-      "manifestar en la solicitud que se reúnen las condiciones exigidas",
-      "presentar el nombramiento",
-      "aportar siempre toda la documentación definitiva",
-      "acreditar haber superado el curso selectivo"
+      "Manifestar en la solicitud que se reúnen todas las condiciones exigidas al expirar el plazo de presentación.",
+      "Acreditar documentalmente todos los requisitos antes de solicitar la participación.",
+      "Manifestar que se reunirán los requisitos antes del primer ejercicio.",
+      "Acreditar la titulación, pudiendo adquirir los demás requisitos después del plazo."
     ],
     "reference": "RD 364/1995 18.2",
     "category": "RRHH",
@@ -6816,7 +6816,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 18.2",
-    "explanation": "Para la admisión inicial basta manifestar en la solicitud que se reúnen las condiciones exigidas (RD 364/1995 18.2).",
+    "explanation": "Manifestar en la solicitud que se reúnen todas las condiciones exigidas al expirar el plazo de presentación. Base normativa: RD 364/1995 18.2.",
     "inactive": false
   },
   {
@@ -6841,13 +6841,13 @@
   },
   {
     "id": 900343,
-    "question": "Una aspirante lleva una semana inscrita como demandante y cumple las otras condiciones. ¿Cuál es la antigüedad mínima exigida?",
-    "answer": "al menos un mes",
+    "question": "En la exención de la tasa por derechos de examen para demandantes de empleo, ¿qué antigüedad mínima de inscripción exige la Ley 66/1997, junto con los demás requisitos?",
+    "answer": "Al menos un mes antes de la fecha de la convocatoria.",
     "options": [
-      "al menos un año",
-      "al menos seis meses",
-      "al menos diez días",
-      "al menos un mes"
+      "Al menos un mes antes de finalizar las solicitudes.",
+      "Al menos tres meses antes del primer ejercicio.",
+      "Al menos quince días antes de la convocatoria.",
+      "Al menos un mes antes de la fecha de la convocatoria."
     ],
     "reference": "Ley 66/1997 18",
     "category": "RRHH",
@@ -6856,7 +6856,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "Ley 66/1997 18",
-    "explanation": "La exención de tasas por desempleo exige inscripción como demandante de empleo durante al menos un mes antes de la convocatoria, además de otros requisitos (Ley 66/1997 18).",
+    "explanation": "Al menos un mes antes de la fecha de la convocatoria. Base normativa: Ley 66/1997 18.",
     "inactive": false
   },
   {
@@ -6921,13 +6921,13 @@
   },
   {
     "id": 900347,
-    "question": "Pepe figura excluido por defecto subsanable. ¿Qué plazo reglamentario tiene para corregirlo?",
-    "answer": "10 días hábiles",
+    "question": "Una persona figura excluida provisionalmente por un defecto subsanable de su solicitud. ¿Qué plazo establece el artículo 20.1 del RD 364/1995 para subsanar?",
+    "answer": "Diez días hábiles.",
     "options": [
-      "10 días naturales",
-      "10 días hábiles",
-      "20 días hábiles",
-      "15 días naturales"
+      "Diez días naturales.",
+      "Diez días hábiles.",
+      "Veinte días hábiles.",
+      "Quince días hábiles."
     ],
     "reference": "RD 364/1995 20.1",
     "category": "RRHH",
@@ -6936,7 +6936,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 20.1",
-    "explanation": "El plazo de subsanación de las exclusiones es de 10 días hábiles (RD 364/1995 20.1).",
+    "explanation": "Diez días hábiles. Base normativa: RD 364/1995 20.1.",
     "inactive": false
   },
   {
@@ -6961,13 +6961,13 @@
   },
   {
     "id": 900349,
-    "question": "Se quiere omitir la lista de admitidos manteniendo la publicidad exigida de excluidos. ¿Qué condiciones deben concurrir?",
-    "answer": "el procedimiento lo permite y la convocatoria lo prevé",
+    "question": "¿En qué supuesto puede omitirse la exposición de la lista de admitidos conforme al artículo 20.2 del RD 364/1995?",
+    "answer": "Cuando el procedimiento lo permita y así se prevea en la convocatoria.",
     "options": [
-      "se omite también la relación de excluidos",
-      "el tribunal lo decide sin previsión en la convocatoria",
-      "hay menos de diez aspirantes",
-      "el procedimiento lo permite y la convocatoria lo prevé"
+      "Siempre que haya menos de cien aspirantes.",
+      "Cuando lo decida el tribunal aunque la convocatoria no lo prevea.",
+      "Cuando se omita también la relación de excluidos y sus causas.",
+      "Cuando el procedimiento lo permita y así se prevea en la convocatoria."
     ],
     "reference": "RD 364/1995 20.2",
     "category": "RRHH",
@@ -6976,7 +6976,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 20.2",
-    "explanation": "La exposición de admitidos puede omitirse si el procedimiento lo permite y la convocatoria lo prevé (RD 364/1995 20.2).",
+    "explanation": "Cuando el procedimiento lo permita y así se prevea en la convocatoria. Base normativa: RD 364/1995 20.2.",
     "inactive": false
   },
   {
@@ -7001,13 +7001,13 @@
   },
   {
     "id": 900351,
-    "question": "Iniciado el procedimiento, se anuncia otra sesión del mismo ejercicio. ¿Qué antelación mínima exige el reglamento?",
-    "answer": "12 horas",
+    "question": "Una vez iniciado el proceso selectivo, se anuncia una nueva sesión de un mismo ejercicio. ¿Qué antelación mínima exige el artículo 21 del RD 364/1995?",
+    "answer": "Doce horas.",
     "options": [
-      "12 horas",
-      "24 horas",
-      "48 horas",
-      "72 horas"
+      "Doce horas.",
+      "Veinticuatro horas.",
+      "Cuarenta y ocho horas.",
+      "Setenta y dos horas."
     ],
     "reference": "RD 364/1995 21",
     "category": "RRHH",
@@ -7016,7 +7016,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 21",
-    "explanation": "La antelación mínima del anuncio del mismo ejercicio es de 12 horas (RD 364/1995 21).",
+    "explanation": "Doce horas. Base normativa: RD 364/1995 21.",
     "inactive": false
   },
   {
@@ -7081,13 +7081,13 @@
   },
   {
     "id": 900355,
-    "question": "Termina por completo una prueba y se pretende comenzar la siguiente cuarenta y ocho horas después. ¿Qué mínimo fija el reglamento?",
-    "answer": "72 horas",
+    "question": "El último aspirante termina el primer ejercicio el lunes a las 10:00. Según el intervalo mínimo del artículo 16.j) del RD 364/1995, ¿cuándo puede comenzar el segundo ejercicio como pronto?",
+    "answer": "El jueves a las 10:00.",
     "options": [
-      "48 horas",
-      "12 horas",
-      "72 horas",
-      "24 horas"
+      "El miércoles a las 10:00.",
+      "El martes a las 10:00.",
+      "El jueves a las 10:00.",
+      "El jueves a las 08:00."
     ],
     "reference": "RD 364/1995 16.j",
     "category": "RRHH",
@@ -7096,7 +7096,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 16.j",
-    "explanation": "El intervalo mínimo entre la conclusión total de un ejercicio y el inicio del siguiente es de 72 horas (RD 364/1995 16.j).",
+    "explanation": "El jueves a las 10:00. Base normativa: RD 364/1995 16.j.",
     "inactive": false
   },
   {
@@ -7121,13 +7121,13 @@
   },
   {
     "id": 900357,
-    "question": "El examen pregunta por el máximo del artículo 16.j, no por unas bases particulares. ¿Cuál es?",
-    "answer": "45 días naturales",
+    "question": "De acuerdo con el tenor literal del artículo 16.j) del RD 364/1995, ¿cuál es el intervalo máximo entre la conclusión total de un ejercicio y el comienzo del siguiente?",
+    "answer": "Cuarenta y cinco días naturales.",
     "options": [
-      "30 días naturales",
-      "45 días hábiles",
-      "60 días hábiles",
-      "45 días naturales"
+      "Cuarenta y cinco días hábiles.",
+      "Treinta días naturales.",
+      "Sesenta días naturales.",
+      "Cuarenta y cinco días naturales."
     ],
     "reference": "RD 364/1995 16.j",
     "category": "RRHH",
@@ -7136,7 +7136,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 16.j",
-    "explanation": "El intervalo máximo literal reglamentario entre ejercicios es de 45 días naturales (RD 364/1995 16.j).",
+    "explanation": "Cuarenta y cinco días naturales. Base normativa: RD 364/1995 16.j.",
     "inactive": false
   },
   {
@@ -7161,13 +7161,13 @@
   },
   {
     "id": 900359,
-    "question": "Termina la calificación y se prepara la relación de aprobados. ¿Qué criterio de orden aplica el tribunal?",
-    "answer": "orden de puntuación",
+    "question": "Una vez finalizada la calificación de los aspirantes, ¿cómo debe ordenar el tribunal la relación de aprobados que publica según el artículo 22.1 del RD 364/1995?",
+    "answer": "Por orden de puntuación.",
     "options": [
-      "orden alfabético necesariamente",
-      "orden de puntuación",
-      "orden del sorteo anual",
-      "orden de inscripción"
+      "Por orden alfabético de apellidos.",
+      "Por orden de puntuación.",
+      "Por el orden del sorteo de actuación.",
+      "Por orden de presentación de solicitudes."
     ],
     "reference": "RD 364/1995 22.1",
     "category": "RRHH",
@@ -7176,7 +7176,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 22.1",
-    "explanation": "La relación de aprobados se publica por orden de puntuación (RD 364/1995 22.1).",
+    "explanation": "Por orden de puntuación. Base normativa: RD 364/1995 22.1.",
     "inactive": false
   },
   {
@@ -7241,13 +7241,13 @@
   },
   {
     "id": 900363,
-    "question": "Un aspirante no alcanzó la nota mínima pero se producen renuncias. ¿Qué requisito de puntuación exige la norma estatal?",
-    "answer": "haber alcanzado la puntuación mínima de la convocatoria",
+    "question": "En una convocatoria estatal se propusieron tantos aspirantes como plazas, pero uno renuncia antes de tomar posesión. ¿Qué requisito deben cumplir los aspirantes de la eventual relación complementaria?",
+    "answer": "Haber alcanzado la puntuación mínima fijada en la convocatoria.",
     "options": [
-      "haber solicitado antes que otros",
-      "tener más antigüedad que el renunciante",
-      "haber superado únicamente el primer ejercicio",
-      "haber alcanzado la puntuación mínima de la convocatoria"
+      "Haber participado en al menos el primer ejercicio, aunque no alcancen la puntuación mínima.",
+      "Figurar en la lista de admitidos con independencia de su calificación.",
+      "Haber obtenido necesariamente la misma nota que el último propuesto.",
+      "Haber alcanzado la puntuación mínima fijada en la convocatoria."
     ],
     "reference": "RDL 6/2023 114.10",
     "category": "RRHH",
@@ -7256,7 +7256,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 114.10",
-    "explanation": "Los aspirantes siguientes de la relación complementaria estatal han de haber alcanzado la puntuación mínima de la convocatoria (RDL 6/2023 114.10).",
+    "explanation": "Haber alcanzado la puntuación mínima fijada en la convocatoria. Base normativa: RDL 6/2023 114.10.",
     "inactive": false
   },
   {
@@ -7281,13 +7281,13 @@
   },
   {
     "id": 900365,
-    "question": "El test cita expresamente el artículo 23 del RD 364/1995. ¿Qué plazo se aplica para aportar documentos?",
-    "answer": "20 días naturales",
+    "question": "Según el tenor literal del artículo 23.1 del RD 364/1995, ¿qué plazo tienen los aspirantes propuestos para aportar los documentos acreditativos de los requisitos?",
+    "answer": "Veinte días naturales desde la publicación en el BOE de la relación definitiva.",
     "options": [
-      "20 días hábiles",
-      "20 días naturales",
-      "15 días naturales",
-      "10 días hábiles"
+      "Veinte días hábiles desde la publicación del nombramiento.",
+      "Veinte días naturales desde la publicación en el BOE de la relación definitiva.",
+      "Diez días hábiles desde la finalización del último ejercicio.",
+      "Quince días naturales desde la publicación de la lista provisional."
     ],
     "reference": "RD 364/1995 23.1",
     "category": "RRHH",
@@ -7296,7 +7296,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 23.1",
-    "explanation": "El plazo literal reglamentario de aportación documental es de 20 días naturales desde la publicación en el BOE de la relación definitiva (RD 364/1995 23.1).",
+    "explanation": "Veinte días naturales desde la publicación en el BOE de la relación definitiva. Base normativa: RD 364/1995 23.1.",
     "inactive": false
   },
   {
@@ -7321,13 +7321,13 @@
   },
   {
     "id": 900367,
-    "question": "Un aspirante propuesto omite acreditar los requisitos y no justifica fuerza mayor. ¿Qué consecuencia procede?",
-    "answer": "imposibilidad de nombramiento y anulación de actuaciones",
+    "question": "Un aspirante propuesto no presenta dentro de plazo los documentos exigidos, sin fuerza mayor. ¿Qué efecto establece el artículo 23.2 del RD 364/1995?",
+    "answer": "No puede ser nombrado y quedan anuladas sus actuaciones.",
     "options": [
-      "nombramiento provisional por un año",
-      "adjudicación de plaza interina",
-      "ampliación automática de un mes",
-      "imposibilidad de nombramiento y anulación de actuaciones"
+      "Adquiere automáticamente la condición de funcionario en prácticas.",
+      "Puede ser nombrado con carácter provisional hasta acreditar los requisitos.",
+      "Queda suspendido únicamente el acto de toma de posesión, manteniendo el derecho al nombramiento.",
+      "No puede ser nombrado y quedan anuladas sus actuaciones."
     ],
     "reference": "RD 364/1995 23.2",
     "category": "RRHH",
@@ -7336,7 +7336,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RD 364/1995 23.2",
-    "explanation": "No presentar la documentación en plazo sin fuerza mayor comporta imposibilidad de nombramiento y anulación de actuaciones (RD 364/1995 23.2).",
+    "explanation": "No puede ser nombrado y quedan anuladas sus actuaciones. Base normativa: RD 364/1995 23.2.",
     "inactive": false
   },
   {
@@ -7401,7 +7401,7 @@
   },
   {
     "id": 900371,
-    "question": "Pepe supera el curso, es nombrado y acata el ordenamiento, pero no toma posesión en plazo sin justificación. ¿Qué efecto produce?",
+    "question": "Un aspirante supera el curso, es nombrado y acata el ordenamiento, pero no toma posesión en plazo sin justificación. ¿Qué efecto produce?",
     "answer": "No adquiere la condición de funcionario de carrera, al faltar el último requisito legal.",
     "options": [
       "Adquiere la condición con el acatamiento y la toma de posesión solo afecta al salario.",
@@ -7441,13 +7441,13 @@
   },
   {
     "id": 900373,
-    "question": "Después del nombramiento se exige el acto de acatamiento. ¿Cuál es su alcance?",
-    "answer": "Constitución, estatuto de autonomía en su caso y resto del ordenamiento",
+    "question": "¿Qué debe comprender el acto de acatamiento exigido para adquirir la condición de funcionario de carrera por el artículo 62.1.c) del TREBEP?",
+    "answer": "La Constitución, el estatuto de autonomía correspondiente en su caso y el resto del ordenamiento jurídico.",
     "options": [
-      "Constitución, estatuto de autonomía en su caso y resto del ordenamiento",
-      "solo la Constitución",
-      "solo las órdenes del superior",
-      "solo el reglamento de ingreso"
+      "La Constitución, el estatuto de autonomía correspondiente en su caso y el resto del ordenamiento jurídico.",
+      "Únicamente la Constitución y el TREBEP.",
+      "La Constitución y exclusivamente las normas del cuerpo de ingreso.",
+      "El estatuto de autonomía en todos los casos, sin necesidad de acatar la Constitución."
     ],
     "reference": "TREBEP 62.1.c",
     "category": "RRHH",
@@ -7456,7 +7456,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 62.1.c",
-    "explanation": "El acatamiento comprende Constitución, estatuto de autonomía en su caso y resto del ordenamiento (TREBEP 62.1.c).",
+    "explanation": "La Constitución, el estatuto de autonomía correspondiente en su caso y el resto del ordenamiento jurídico. Base normativa: TREBEP 62.1.c.",
     "inactive": false
   },
   {
@@ -7481,13 +7481,13 @@
   },
   {
     "id": 900375,
-    "question": "Pepe supera las pruebas, pero no acredita el título requerido. ¿Qué efecto tiene sobre su nombramiento?",
-    "answer": "que no se adquiere la condición y quedan sin efecto las actuaciones de nombramiento",
+    "question": "Tras superar el proceso selectivo, se comprueba que un aspirante carece de un requisito exigido. ¿Qué dispone el artículo 62.2 del TREBEP?",
+    "answer": "No puede adquirir la condición de funcionario de carrera y quedan sin efecto las actuaciones relativas a su nombramiento.",
     "options": [
-      "que no se adquiere la condición y quedan sin efecto las actuaciones de nombramiento",
-      "toma de posesión anticipada",
-      "nombramiento condicionado indefinidamente",
-      "adquisición por acuerdo del tribunal"
+      "No puede adquirir la condición de funcionario de carrera y quedan sin efecto las actuaciones relativas a su nombramiento.",
+      "Puede adquirir la condición si acredita el requisito antes de finalizar el periodo de prueba.",
+      "Puede ser nombrado provisionalmente como funcionario de carrera.",
+      "Adquiere la condición con el nombramiento y queda sometido a evaluación posterior."
     ],
     "reference": "TREBEP 62.2",
     "category": "RRHH",
@@ -7496,7 +7496,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 62.2",
-    "explanation": "La falta de acreditación de requisitos tras aprobar supone que no se adquiere la condición y quedan sin efecto las actuaciones de nombramiento (TREBEP 62.2).",
+    "explanation": "No puede adquirir la condición de funcionario de carrera y quedan sin efecto las actuaciones relativas a su nombramiento. Base normativa: TREBEP 62.2.",
     "inactive": false
   },
   {
@@ -7521,13 +7521,13 @@
   },
   {
     "id": 900377,
-    "question": "Un funcionario de nuevo ingreso no cambia de localidad de residencia. ¿Qué plazo cuenta desde la publicación del nombramiento?",
-    "answer": "15 días naturales",
+    "question": "Conforme al artículo 114.12 del Real Decreto-ley 6/2023, ¿qué plazo tiene un funcionario de nuevo ingreso para tomar posesión cuando no hay cambio de localidad de residencia?",
+    "answer": "Quince días naturales desde la publicación del nombramiento.",
     "options": [
-      "un mes",
-      "20 días naturales",
-      "15 días naturales",
-      "15 días hábiles"
+      "Quince días hábiles desde la publicación del nombramiento.",
+      "Veinte días naturales desde la publicación del nombramiento.",
+      "Quince días naturales desde la publicación del nombramiento.",
+      "Un mes desde la publicación del nombramiento."
     ],
     "reference": "RDL 6/2023 114.12",
     "category": "RRHH",
@@ -7536,7 +7536,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "RDL 6/2023 114.12",
-    "explanation": "El plazo ordinario estatal de toma de posesión de carrera sin cambio de localidad es de 15 días naturales (RDL 6/2023 114.12).",
+    "explanation": "Quince días naturales desde la publicación del nombramiento. Base normativa: RDL 6/2023 114.12.",
     "inactive": false
   },
   {
@@ -7561,13 +7561,13 @@
   },
   {
     "id": 900379,
-    "question": "Una funcionaria de carrera de nuevo ingreso debe trasladar su residencia a otra localidad. ¿Qué plazo específico se aplica?",
-    "answer": "un mes",
+    "question": "¿Qué plazo específico de toma de posesión se aplica al funcionario de carrera estatal de nuevo ingreso si el nombramiento implica cambio de localidad de residencia?",
+    "answer": "Un mes.",
     "options": [
-      "20 días hábiles",
-      "un mes",
-      "dos meses",
-      "15 días naturales"
+      "Quince días naturales.",
+      "Un mes.",
+      "Veinte días hábiles.",
+      "Dos meses."
     ],
     "reference": "RDL 6/2023 114.12",
     "category": "RRHH",
@@ -7576,7 +7576,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RDL 6/2023 114.12",
-    "explanation": "Cuando el nombramiento supone cambio de localidad de residencia, el plazo de toma de posesión es de un mes (RDL 6/2023 114.12).",
+    "explanation": "Un mes. Base normativa: RDL 6/2023 114.12.",
     "inactive": false
   },
   {
@@ -7641,13 +7641,13 @@
   },
   {
     "id": 900383,
-    "question": "Pepe recibe destino según preferencias, puntuación y requisitos de RPT. ¿Qué carácter tiene la adjudicación?",
-    "answer": "definitivo, equivalente al obtenido por concurso",
+    "question": "¿Qué carácter tiene el destino adjudicado a un funcionario de nuevo ingreso conforme al artículo 26 del RD 364/1995?",
+    "answer": "Definitivo, equivalente a todos los efectos al obtenido por concurso.",
     "options": [
-      "eventual hasta nuevo concurso",
-      "definitivo, equivalente al obtenido por concurso",
-      "provisional durante dos años necesariamente",
-      "de comisión de servicios"
+      "Provisional hasta participar en el primer concurso.",
+      "Definitivo, equivalente a todos los efectos al obtenido por concurso.",
+      "Definitivo, equivalente al obtenido por libre designación.",
+      "Provisional durante los dos primeros años de servicio activo."
     ],
     "reference": "RD 364/1995 26",
     "category": "RRHH",
@@ -7656,7 +7656,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "RD 364/1995 26",
-    "explanation": "El primer destino adjudicado a un funcionario de nuevo ingreso tiene carácter definitivo, equivalente al obtenido por concurso (RD 364/1995 26).",
+    "explanation": "Definitivo, equivalente a todos los efectos al obtenido por concurso. Base normativa: RD 364/1995 26.",
     "inactive": false
   },
   {
@@ -7681,13 +7681,13 @@
   },
   {
     "id": 900385,
-    "question": "Se pide el número de causas enumeradas por el Estatuto, sin desdoblar sus modalidades internas. ¿Cuántas son?",
-    "answer": "5",
+    "question": "¿Cuál de los siguientes conjuntos recoge exclusivamente causas de pérdida de la condición de funcionario previstas en el artículo 63 del TREBEP?",
+    "answer": "Renuncia, pérdida de nacionalidad, jubilación total, separación del servicio firme e inhabilitación penal firme para cargo público.",
     "options": [
-      "4",
-      "7",
-      "5",
-      "6"
+      "Renuncia, jubilación parcial, suspensión firme, separación del servicio y pérdida de nacionalidad.",
+      "Renuncia, excedencia, jubilación total, suspensión de funciones e inhabilitación penal.",
+      "Renuncia, pérdida de nacionalidad, jubilación total, separación del servicio firme e inhabilitación penal firme para cargo público.",
+      "Renuncia, traslado forzoso, jubilación total, pérdida de nacionalidad y suspensión firme."
     ],
     "reference": "TREBEP 63",
     "category": "RRHH",
@@ -7696,7 +7696,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 63",
-    "explanation": "El artículo 63 enumera 5 causas de pérdida de la condición de funcionario (TREBEP 63).",
+    "explanation": "Renuncia, pérdida de nacionalidad, jubilación total, separación del servicio firme e inhabilitación penal firme para cargo público. Base normativa: TREBEP 63.",
     "inactive": false
   },
   {
@@ -7721,13 +7721,13 @@
   },
   {
     "id": 900387,
-    "question": "Pepe confunde una jubilación parcial con la pérdida de la condición. ¿Qué modalidad cita expresamente el artículo 63?",
-    "answer": "total",
+    "question": "¿Cuál de las siguientes modalidades de jubilación se identifica en el artículo 63 del TREBEP como causa de pérdida de la condición de funcionario de carrera?",
+    "answer": "La jubilación total.",
     "options": [
-      "total",
-      "prolongada",
-      "parcial",
-      "diferida"
+      "La jubilación total.",
+      "La jubilación parcial.",
+      "Cualquier reducción de jornada previa a la jubilación.",
+      "La solicitud de prolongación del servicio activo."
     ],
     "reference": "TREBEP 63",
     "category": "RRHH",
@@ -7736,7 +7736,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 63",
-    "explanation": "La jubilación que causa pérdida de la condición es total (TREBEP 63).",
+    "explanation": "La jubilación total. Base normativa: TREBEP 63.",
     "inactive": false
   },
   {
@@ -7761,13 +7761,13 @@
   },
   {
     "id": 900389,
-    "question": "Un funcionario recibe suspensión firme. ¿Qué sanción distinta sí provoca la pérdida de su condición según el artículo 63?",
-    "answer": "separación del servicio",
+    "question": "¿Qué sanción disciplinaria firme determina la pérdida de la condición de funcionario según el artículo 63 del TREBEP?",
+    "answer": "Separación del servicio.",
     "options": [
-      "demérito",
-      "separación del servicio",
-      "suspensión firme",
-      "traslado forzoso"
+      "Suspensión firme de funciones.",
+      "Separación del servicio.",
+      "Traslado forzoso con cambio de localidad.",
+      "Demérito."
     ],
     "reference": "TREBEP 63",
     "category": "RRHH",
@@ -7776,7 +7776,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 63",
-    "explanation": "La sanción disciplinaria firme que causa pérdida de la condición es separación del servicio (TREBEP 63).",
+    "explanation": "Separación del servicio. Base normativa: TREBEP 63.",
     "inactive": false
   },
   {
@@ -7801,13 +7801,13 @@
   },
   {
     "id": 900391,
-    "question": "Pepe comunica de palabra a su superior que renuncia. ¿Qué formalidades establece el Estatuto?",
-    "answer": "por escrito y requiere aceptación expresa",
+    "question": "Un funcionario manifiesta verbalmente a su superior su voluntad de renunciar. Según el artículo 64.1 del TREBEP, ¿qué se exige para que la renuncia produzca efecto?",
+    "answer": "Manifestación por escrito y aceptación expresa por la Administración.",
     "options": [
-      "por escrito sin necesidad de aceptación",
-      "por escrito y requiere aceptación expresa",
-      "verbalmente y se acepta tácitamente de inmediato",
-      "mediante acuerdo del tribunal"
+      "Manifestación verbal y constancia en el expediente personal.",
+      "Manifestación por escrito y aceptación expresa por la Administración.",
+      "Manifestación por escrito, sin necesidad de aceptación.",
+      "Aceptación por el superior inmediato, sin necesidad de declaración escrita."
     ],
     "reference": "TREBEP 64.1",
     "category": "RRHH",
@@ -7816,7 +7816,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 64.1",
-    "explanation": "La renuncia se manifiesta por escrito y requiere aceptación expresa (TREBEP 64.1).",
+    "explanation": "Manifestación por escrito y aceptación expresa por la Administración. Base normativa: TREBEP 64.1.",
     "inactive": false
   },
   {
@@ -7841,7 +7841,7 @@
   },
   {
     "id": 900393,
-    "question": "Pepe es objeto de un expediente disciplinario y solicita renunciar por escrito. ¿Qué respuesta es correcta?",
+    "question": "Un funcionario es objeto de un expediente disciplinario y solicita renunciar por escrito. ¿Qué respuesta es correcta?",
     "answer": "La renuncia no puede aceptarse mientras esté sujeto a ese expediente.",
     "options": [
       "La renuncia escrita produce pérdida inmediata sin aceptación.",
@@ -7881,13 +7881,13 @@
   },
   {
     "id": 900395,
-    "question": "Se ha dictado auto de apertura de juicio oral y el funcionario quiere renunciar. ¿Qué actuaciones impiden la aceptación?",
-    "answer": "auto de procesamiento o de apertura de juicio oral",
+    "question": "Según el artículo 64.2 del TREBEP, ¿cuál de las siguientes actuaciones penales impide aceptar la renuncia de un funcionario?",
+    "answer": "Que se haya dictado auto de procesamiento o de apertura de juicio oral.",
     "options": [
-      "solo sentencia de inhabilitación absoluta",
-      "cualquier denuncia sin otra actuación",
-      "auto de procesamiento o de apertura de juicio oral",
-      "solo sentencia firme condenatoria"
+      "La mera presentación de una denuncia, sin que concurra otro impedimento.",
+      "Cualquier investigación preliminar, aunque no exista auto de procesamiento ni de apertura de juicio oral.",
+      "Que se haya dictado auto de procesamiento o de apertura de juicio oral.",
+      "La interposición de un recurso contencioso-administrativo contra un acto del funcionario."
     ],
     "reference": "TREBEP 64.2",
     "category": "RRHH",
@@ -7896,7 +7896,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 64.2",
-    "explanation": "En materia penal, la renuncia no se acepta si existe auto de procesamiento o de apertura de juicio oral (TREBEP 64.2).",
+    "explanation": "Que se haya dictado auto de procesamiento o de apertura de juicio oral. Base normativa: TREBEP 64.2.",
     "inactive": false
   },
   {
@@ -7921,13 +7921,13 @@
   },
   {
     "id": 900397,
-    "question": "Pepe renunció hace años y quiere volver a opositar. ¿Qué efecto tiene su anterior renuncia?",
-    "answer": "no inhabilita",
+    "question": "Un funcionario de carrera renunció voluntariamente a su condición y desea volver a ingresar en la Administración. ¿Qué establece el artículo 64.3 del TREBEP?",
+    "answer": "La renuncia no lo inhabilita para ingresar de nuevo mediante el procedimiento de selección establecido.",
     "options": [
-      "no inhabilita",
-      "inhabilita permanentemente",
-      "exige rehabilitación penal previa",
-      "inhabilita durante cinco años"
+      "La renuncia no lo inhabilita para ingresar de nuevo mediante el procedimiento de selección establecido.",
+      "Debe solicitar necesariamente la rehabilitación de la condición anterior.",
+      "La renuncia impide definitivamente el ingreso en el mismo cuerpo.",
+      "Puede recuperar la condición por simple solicitud sin superar un procedimiento de selección."
     ],
     "reference": "TREBEP 64.3",
     "category": "RRHH",
@@ -7936,7 +7936,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 64.3",
-    "explanation": "La renuncia voluntaria no inhabilita para volver a ingresar por selección (TREBEP 64.3).",
+    "explanation": "La renuncia no lo inhabilita para ingresar de nuevo mediante el procedimiento de selección establecido. Base normativa: TREBEP 64.3.",
     "inactive": false
   },
   {
@@ -8001,13 +8001,13 @@
   },
   {
     "id": 900401,
-    "question": "Una funcionaria pierde su nacionalidad anterior y adquiere otra habilitante simultáneamente. ¿Qué excepción legal concurre?",
-    "answer": "adquisición simultánea de otra nacionalidad habilitante",
+    "question": "En el momento de perder la nacionalidad que permitió su nombramiento, una funcionaria adquiere simultáneamente otra que también la habilita para el acceso. ¿Qué efecto produce según el artículo 65 del TREBEP?",
+    "answer": "No pierde la condición de funcionaria por esa causa.",
     "options": [
-      "adquisición de cualquier residencia legal",
-      "acreditación de diez años de servicios",
-      "solicitud futura de otra nacionalidad",
-      "adquisición simultánea de otra nacionalidad habilitante"
+      "Pierde la condición y debe solicitar rehabilitación en todo caso.",
+      "Pasa automáticamente a prestar servicios como personal laboral.",
+      "Pierde la condición salvo que el órgano de selección inicial autorice su continuidad.",
+      "No pierde la condición de funcionaria por esa causa."
     ],
     "reference": "TREBEP 65",
     "category": "RRHH",
@@ -8016,7 +8016,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 65",
-    "explanation": "La pérdida de nacionalidad habilitante no causa pérdida de condición si se produce adquisición simultánea de otra nacionalidad habilitante (TREBEP 65).",
+    "explanation": "No pierde la condición de funcionaria por esa causa. Base normativa: TREBEP 65.",
     "inactive": false
   },
   {
@@ -8041,13 +8041,13 @@
   },
   {
     "id": 900403,
-    "question": "Se tramita la jubilación de un funcionario por incapacidad permanente. ¿Qué catálogo de modalidades recoge el Estatuto?",
-    "answer": "voluntaria, forzosa y por incapacidad permanente",
+    "question": "¿Cuáles son las modalidades de jubilación enumeradas en el artículo 67.1 del TREBEP?",
+    "answer": "Voluntaria, forzosa y por declaración de incapacidad permanente en los términos del precepto.",
     "options": [
-      "voluntaria, forzosa y por incapacidad permanente",
-      "voluntaria, disciplinaria y por renuncia",
-      "forzosa, parcial y por separación",
-      "ordinaria, interina y eventual"
+      "Voluntaria, forzosa y por declaración de incapacidad permanente en los términos del precepto.",
+      "Voluntaria, forzosa y parcial.",
+      "Forzosa, parcial y anticipada.",
+      "Voluntaria, parcial y por incapacidad temporal."
     ],
     "reference": "TREBEP 67.1",
     "category": "RRHH",
@@ -8056,7 +8056,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 67.1",
-    "explanation": "Las modalidades de jubilación que enumera el apartado 1 son voluntaria, forzosa y por incapacidad permanente (TREBEP 67.1).",
+    "explanation": "Voluntaria, forzosa y por declaración de incapacidad permanente en los términos del precepto. Base normativa: TREBEP 67.1.",
     "inactive": false
   },
   {
@@ -8081,13 +8081,13 @@
   },
   {
     "id": 900405,
-    "question": "La pregunta pide la edad literal del apartado 3, no la regla especial del Régimen General. ¿Cuál es?",
-    "answer": "65 años",
+    "question": "De acuerdo con la regla general del artículo 67.3 del TREBEP, sin perjuicio de sus excepciones y del régimen especial del apartado 4, ¿a qué edad se declara de oficio la jubilación forzosa?",
+    "answer": "Sesenta y cinco años.",
     "options": [
-      "60 años",
-      "65 años",
-      "70 años",
-      "67 años"
+      "Sesenta años.",
+      "Sesenta y cinco años.",
+      "Sesenta y siete años.",
+      "Setenta años."
     ],
     "reference": "TREBEP 67.3",
     "category": "RRHH",
@@ -8096,7 +8096,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 67.3",
-    "explanation": "La edad general de jubilación forzosa del apartado 3, sin perjuicio de excepciones, es de 65 años (TREBEP 67.3).",
+    "explanation": "Sesenta y cinco años. Base normativa: TREBEP 67.3.",
     "inactive": false
   },
   {
@@ -8161,13 +8161,13 @@
   },
   {
     "id": 900409,
-    "question": "Pepe está incluido en el Régimen General. ¿Qué referencia específica establece el TREBEP para su jubilación forzosa?",
-    "answer": "la edad ordinaria de acceso a la pensión sin coeficiente reductor",
+    "question": "Para funcionarios incluidos en el Régimen General de la Seguridad Social, ¿qué edad de jubilación forzosa establece el artículo 67.4 del TREBEP?",
+    "answer": "La edad prevista para acceder a la pensión contributiva sin coeficiente reductor por edad.",
     "options": [
-      "65 años en todo caso",
-      "60 años y treinta de servicios en todo caso",
-      "70 años automáticamente",
-      "la edad ordinaria de acceso a la pensión sin coeficiente reductor"
+      "En todo caso, sesenta y cinco años, cualquiera que sea su cotización.",
+      "La edad de jubilación anticipada voluntaria.",
+      "En todo caso, setenta años.",
+      "La edad prevista para acceder a la pensión contributiva sin coeficiente reductor por edad."
     ],
     "reference": "TREBEP 67.4",
     "category": "RRHH",
@@ -8176,7 +8176,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 67.4",
-    "explanation": "Para funcionarios del Régimen General se atiende a la edad ordinaria de acceso a la pensión sin coeficiente reductor (TREBEP 67.4).",
+    "explanation": "La edad prevista para acceder a la pensión contributiva sin coeficiente reductor por edad. Base normativa: TREBEP 67.4.",
     "inactive": false
   },
   {
@@ -8201,13 +8201,13 @@
   },
   {
     "id": 900411,
-    "question": "Un funcionario tiene varios cargos y recibe pena firme de inhabilitación absoluta. ¿Cuál es el alcance?",
-    "answer": "todos los empleos o cargos públicos que se tengan",
+    "question": "Un funcionario ocupa varios empleos públicos y es condenado por sentencia firme a inhabilitación absoluta. ¿Cuál es el alcance de la pérdida de la condición según el artículo 66 del TREBEP?",
+    "answer": "Todos los empleos o cargos públicos que tenga.",
     "options": [
-      "solo los puestos de libre designación",
-      "solo los especificados individualmente en la sentencia",
-      "solo el último destino",
-      "todos los empleos o cargos públicos que se tengan"
+      "Únicamente el empleo relacionado con los hechos condenados.",
+      "Solo los cargos expresamente enumerados en la sentencia.",
+      "Exclusivamente el puesto que desempeñaba en el momento de dictarse sentencia.",
+      "Todos los empleos o cargos públicos que tenga."
     ],
     "reference": "TREBEP 66",
     "category": "RRHH",
@@ -8216,7 +8216,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 66",
-    "explanation": "La inhabilitación absoluta firme afecta a todos los empleos o cargos públicos que se tengan (TREBEP 66).",
+    "explanation": "Todos los empleos o cargos públicos que tenga. Base normativa: TREBEP 66.",
     "inactive": false
   },
   {
@@ -8241,13 +8241,13 @@
   },
   {
     "id": 900413,
-    "question": "La sentencia impone inhabilitación especial para un empleo concreto. ¿A qué empleos alcanza la pérdida?",
-    "answer": "los empleos o cargos especificados en la sentencia",
+    "question": "Un funcionario recibe una pena firme de inhabilitación especial para un cargo público concreto. ¿Qué alcance tiene la pérdida de condición conforme al artículo 66 del TREBEP?",
+    "answer": "Los empleos o cargos especificados en la sentencia.",
     "options": [
-      "los puestos que decida su superior",
-      "todos los empleos públicos en todo caso",
-      "solo empleos laborales",
-      "los empleos o cargos especificados en la sentencia"
+      "Todos los empleos y cargos públicos que tenga, sin distinción.",
+      "Todos los puestos del departamento donde prestaba servicio.",
+      "Ninguno hasta que se dicte además una sanción de separación del servicio.",
+      "Los empleos o cargos especificados en la sentencia."
     ],
     "reference": "TREBEP 66",
     "category": "RRHH",
@@ -8256,7 +8256,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 66",
-    "explanation": "La inhabilitación especial firme afecta a los empleos o cargos especificados en la sentencia (TREBEP 66).",
+    "explanation": "Los empleos o cargos especificados en la sentencia. Base normativa: TREBEP 66.",
     "inactive": false
   },
   {
@@ -8281,13 +8281,13 @@
   },
   {
     "id": 900415,
-    "question": "Una funcionaria recupera la nacionalidad habilitante que motivó su pérdida de condición. ¿Qué supuestos permiten rehabilitación reglada?",
-    "answer": "pérdida de nacionalidad o jubilación por incapacidad permanente",
+    "question": "¿En cuáles de los siguientes supuestos procede la rehabilitación reglada, previa solicitud, cuando desaparece la causa objetiva de pérdida de la condición?",
+    "answer": "Pérdida de nacionalidad o jubilación por incapacidad permanente.",
     "options": [
-      "cualquier condena penal",
-      "pérdida de nacionalidad o jubilación por incapacidad permanente",
-      "renuncia o jubilación voluntaria",
-      "separación del servicio o renuncia"
+      "Renuncia voluntaria o separación del servicio firme.",
+      "Pérdida de nacionalidad o jubilación por incapacidad permanente.",
+      "Inhabilitación penal firme o renuncia voluntaria.",
+      "Jubilación total por edad o separación del servicio."
     ],
     "reference": "TREBEP 68.1",
     "category": "RRHH",
@@ -8296,7 +8296,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "TREBEP 68.1",
-    "explanation": "La rehabilitación reglada procede al desaparecer la causa de pérdida de nacionalidad o jubilación por incapacidad permanente (TREBEP 68.1).",
+    "explanation": "Pérdida de nacionalidad o jubilación por incapacidad permanente. Base normativa: TREBEP 68.1.",
     "inactive": false
   },
   {
@@ -8321,13 +8321,13 @@
   },
   {
     "id": 900417,
-    "question": "Pepe solicita rehabilitación excepcional tras condena y no recibe resolución en plazo. ¿Qué sentido tiene el silencio?",
-    "answer": "desestimatorio",
+    "question": "En una solicitud de rehabilitación excepcional tras inhabilitación penal no se dicta resolución expresa dentro de plazo. ¿Qué efecto atribuye el artículo 68.2 del TREBEP al silencio?",
+    "answer": "Desestimación de la solicitud.",
     "options": [
-      "de rehabilitación provisional",
-      "de caducidad de la condena",
-      "desestimatorio",
-      "estimatorio"
+      "Estimación de la solicitud.",
+      "Caducidad del procedimiento con rehabilitación automática.",
+      "Desestimación de la solicitud.",
+      "Suspensión de la pena de inhabilitación."
     ],
     "reference": "TREBEP 68.2",
     "category": "RRHH",
@@ -8336,7 +8336,7 @@
     "format": "inap",
     "difficulty": 2,
     "source": "TREBEP 68.2",
-    "explanation": "El silencio en la rehabilitación excepcional por inhabilitación penal es desestimatorio (TREBEP 68.2).",
+    "explanation": "Desestimación de la solicitud. Base normativa: TREBEP 68.2.",
     "inactive": false
   },
   {
