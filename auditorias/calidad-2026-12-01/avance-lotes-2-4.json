@@ -1,0 +1,68 @@
+{
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "cribado estructural completo de los lotes 2–4 y revisión jurídica parcial",
+  "scopes": [
+    "Contratos restantes: Tema 2 y régimen jurídico",
+    "Organización: Constitución y derechos/Defensor del Pueblo",
+    "Organización: Tribunal Constitucional y Corona"
+  ],
+  "checks": [
+    {
+      "batch": 2,
+      "total": 424,
+      "structural_issues": [],
+      "exact_duplicate_groups": [],
+      "already_patched": 8,
+      "new_edits": 113,
+      "unreviewed_individually": 311
+    },
+    {
+      "batch": 3,
+      "total": 534,
+      "structural_issues": [],
+      "exact_duplicate_groups": [],
+      "already_patched": 0,
+      "new_edits": 31,
+      "unreviewed_individually": 503
+    },
+    {
+      "batch": 4,
+      "total": 533,
+      "structural_issues": [],
+      "exact_duplicate_groups": [],
+      "already_patched": 3,
+      "new_edits": 46,
+      "unreviewed_individually": 487
+    }
+  ],
+  "commits": [
+    {
+      "name": "lote-006.json",
+      "sha": "5e489acdec4c1879b79edd8136e319c75ddc66af"
+    },
+    {
+      "name": "lote-007.json",
+      "sha": "7d67208fce3c45943012dbde3a931a785b469bc9"
+    },
+    {
+      "name": "lote-008.json",
+      "sha": "3734271be317ea55b32b63d21ee453b6e1f477c1"
+    }
+  ],
+  "validation": {
+    "new_edits": 190,
+    "no_overlap_previous_patches": true,
+    "correct_option_position_preserved": true,
+    "protected_fields_unchanged": true,
+    "bank_unchanged": true,
+    "production_changed": false
+  },
+  "sources": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325"
+  ],
+  "limits": "No se declara cerrada la lectura jurídica de las 1491 preguntas. Los IDs no modificados mantienen su revisión individual pendiente. Las correcciones son candidatas y requieren validación integral antes de publicar. La LCSP online muestra una actualización posterior al PDF aportado; comprobar el alcance de las reformas antes del cierre."
+}
