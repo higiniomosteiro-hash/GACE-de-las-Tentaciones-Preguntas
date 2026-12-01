@@ -1,0 +1,3060 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción; revisión parcial",
+  "review_batch": 2,
+  "edits": [
+    {
+      "id": 1127,
+      "before": {
+        "question": "¿Qué artículo regula el órgano de contratación?",
+        "answer": "Artículo 61",
+        "options": [
+          "Artículo 62",
+          "Artículo 63",
+          "Artículo 60",
+          "Artículo 61"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "La respuesta prevista es «Artículo 61». Fundamento: LCSP 61. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué artículo regula el órgano de contratación?",
+        "answer": "Artículo 61",
+        "options": [
+          "Artículo 62",
+          "Artículo 63",
+          "Artículo 60",
+          "Artículo 61"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "El art. 61 identifica los órganos que tienen atribuida la facultad de contratar en nombre de las entidades del sector público. El art. 62 regula al responsable del contrato."
+      }
+    },
+    {
+      "id": 1128,
+      "before": {
+        "question": "El órgano con facultades legalmente atribuidas para celebrar contratos en nombre de una entidad se regula en el:",
+        "answer": "Artículo 61",
+        "options": [
+          "Artículo 60",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 63"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "La respuesta prevista es «Artículo 61». Fundamento: LCSP 61. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "El órgano con facultades legalmente atribuidas para celebrar contratos en nombre de una entidad se regula en el:",
+        "answer": "Artículo 61",
+        "options": [
+          "Artículo 60",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 63"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "El art. 61 identifica los órganos que tienen atribuida la facultad de contratar en nombre de las entidades del sector público. El art. 62 regula al responsable del contrato."
+      }
+    },
+    {
+      "id": 1129,
+      "before": {
+        "question": "¿Qué se conserva en una delegación de competencia?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "La titularidad de la competencia",
+          "El ejercicio de la competencia delegada",
+          "La obligación de firmar personalmente todos los actos delegados",
+          "La competencia del órgano delegado sobre sus propias funciones"
+        ],
+        "reference": "LCSP 61 y régimen de delegación",
+        "explanation": "La delegación afecta al ejercicio, no a la titularidad (art. 9 Ley 40/2015 y art. 61 LCSP)."
+      },
+      "after": {
+        "question": "¿Qué se conserva en una delegación de competencia?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "La titularidad de la competencia",
+          "El ejercicio de la competencia delegada",
+          "La obligación de firmar personalmente todos los actos delegados",
+          "La competencia del órgano delegado sobre sus propias funciones"
+        ],
+        "reference": "LCSP 61 y régimen de delegación",
+        "explanation": "La delegación transfiere el ejercicio, no la titularidad; la desconcentración puede redistribuir la titularidad. Véanse arts. 61.2 LCSP y 8–9 de la Ley 40/2015."
+      }
+    },
+    {
+      "id": 1130,
+      "before": {
+        "question": "Un órgano delega la facultad de contratar. ¿Qué conserva el órgano delegante?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "El ejercicio de la competencia delegada",
+          "La titularidad de la competencia",
+          "La obligación de firmar personalmente todos los actos delegados",
+          "La competencia del órgano delegado sobre sus propias funciones"
+        ],
+        "reference": "LCSP 61 y régimen de delegación",
+        "explanation": "La delegación afecta al ejercicio, no a la titularidad (art. 9 Ley 40/2015 y art. 61 LCSP)."
+      },
+      "after": {
+        "question": "Un órgano delega la facultad de contratar. ¿Qué conserva el órgano delegante?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "El ejercicio de la competencia delegada",
+          "La titularidad de la competencia",
+          "La obligación de firmar personalmente todos los actos delegados",
+          "La competencia del órgano delegado sobre sus propias funciones"
+        ],
+        "reference": "LCSP 61 y régimen de delegación",
+        "explanation": "La delegación transfiere el ejercicio, no la titularidad; la desconcentración puede redistribuir la titularidad. Véanse arts. 61.2 LCSP y 8–9 de la Ley 40/2015."
+      }
+    },
+    {
+      "id": 3351,
+      "before": {
+        "question": "¿La delegación transmite titularidad de la competencia?",
+        "answer": "No, solo afecta al ejercicio",
+        "options": [
+          "Sí, cambia siempre titularidad",
+          "Desaparece la competencia",
+          "Solo pasa a un juez",
+          "No, solo afecta al ejercicio"
+        ],
+        "reference": "LCSP art. 61",
+        "explanation": "Base normativa: LCSP art. 61."
+      },
+      "after": {
+        "question": "¿La delegación transmite titularidad de la competencia?",
+        "answer": "No, solo afecta al ejercicio",
+        "options": [
+          "Sí, cambia siempre titularidad",
+          "Desaparece la competencia",
+          "Solo pasa a un juez",
+          "No, solo afecta al ejercicio"
+        ],
+        "reference": "LCSP art. 61",
+        "explanation": "La delegación transfiere el ejercicio, no la titularidad; la desconcentración puede redistribuir la titularidad. Véanse arts. 61.2 LCSP y 8–9 de la Ley 40/2015."
+      }
+    },
+    {
+      "id": 1131,
+      "before": {
+        "question": "¿Qué elemento de la competencia se traslada mediante desconcentración?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "La titularidad de la competencia",
+          "Únicamente la firma de resoluciones",
+          "Solo la realización material de actuaciones",
+          "Únicamente el ejercicio temporal de la competencia"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "La desconcentración afecta a titularidad y ejercicio conforme al art. 8.2 Ley 40/2015; para contratación estatal, véase art. 325 LCSP."
+      },
+      "after": {
+        "question": "¿Qué elemento de la competencia se traslada mediante desconcentración?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "La titularidad de la competencia",
+          "Únicamente la firma de resoluciones",
+          "Solo la realización material de actuaciones",
+          "Únicamente el ejercicio temporal de la competencia"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "La desconcentración redistribuye la titularidad y el ejercicio en los términos de las normas atributivas; no equivale a delegar el ejercicio."
+      }
+    },
+    {
+      "id": 1132,
+      "before": {
+        "question": "Un órgano recibe por desconcentración competencias que antes correspondían a otro. ¿Qué elemento se traslada?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "Únicamente la firma de resoluciones",
+          "Solo la realización material de actuaciones",
+          "Únicamente el ejercicio temporal de la competencia",
+          "La titularidad de la competencia"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "La desconcentración afecta a titularidad y ejercicio conforme al art. 8.2 Ley 40/2015; para contratación estatal, véase art. 325 LCSP."
+      },
+      "after": {
+        "question": "Un órgano recibe por desconcentración competencias que antes correspondían a otro. ¿Qué elemento se traslada?",
+        "answer": "La titularidad de la competencia",
+        "options": [
+          "Únicamente la firma de resoluciones",
+          "Solo la realización material de actuaciones",
+          "Únicamente el ejercicio temporal de la competencia",
+          "La titularidad de la competencia"
+        ],
+        "reference": "LCSP 61",
+        "explanation": "La desconcentración redistribuye la titularidad y el ejercicio en los términos de las normas atributivas; no equivale a delegar el ejercicio."
+      }
+    },
+    {
+      "id": 3353,
+      "before": {
+        "question": "¿Qué diferencia la desconcentración de la delegación?",
+        "answer": "Redistribución de titularidad",
+        "options": [
+          "Simple firma por suplencia",
+          "Redistribución de titularidad",
+          "Cambio de contratista",
+          "Ampliación automática de objeto"
+        ],
+        "reference": "LCSP art. 61.2",
+        "explanation": "Base normativa: LCSP art. 61.2."
+      },
+      "after": {
+        "question": "¿Qué diferencia la desconcentración de la delegación?",
+        "answer": "Redistribución de titularidad",
+        "options": [
+          "Simple firma por suplencia",
+          "Redistribución de titularidad",
+          "Cambio de contratista",
+          "Ampliación automática de objeto"
+        ],
+        "reference": "LCSP art. 61.2",
+        "explanation": "La desconcentración redistribuye la titularidad y el ejercicio en los términos de las normas atributivas; no equivale a delegar el ejercicio."
+      }
+    },
+    {
+      "id": 3352,
+      "before": {
+        "question": "Un ministro delega el ejercicio de contratar: ¿qué sucede con la titularidad?",
+        "answer": "No, solo afecta al ejercicio",
+        "options": [
+          "Sí, cambia siempre titularidad",
+          "Desaparece la competencia",
+          "No, solo afecta al ejercicio",
+          "Solo pasa a un juez"
+        ],
+        "reference": "LCSP art. 61",
+        "explanation": "Base normativa: LCSP art. 61."
+      },
+      "after": {
+        "question": "Un ministro delega el ejercicio de su competencia de contratación. ¿Quién conserva la titularidad?",
+        "answer": "El ministro delegante",
+        "options": [
+          "El órgano delegado",
+          "La Junta de Contratación",
+          "El ministro delegante",
+          "El órgano superior común de ambos"
+        ],
+        "reference": "LCSP art. 61.2; Ley 40/2015 arts. 8 y 9",
+        "explanation": "La delegación afecta al ejercicio de la competencia y no modifica su titularidad."
+      }
+    },
+    {
+      "id": 3354,
+      "before": {
+        "question": "Una disposición redistribuye una competencia entre órganos dependientes: ¿qué fenómeno es?",
+        "answer": "Redistribución de titularidad",
+        "options": [
+          "Redistribución de titularidad",
+          "Simple firma por suplencia",
+          "Cambio de contratista",
+          "Ampliación automática de objeto"
+        ],
+        "reference": "LCSP art. 61.2",
+        "explanation": "Base normativa: LCSP art. 61.2."
+      },
+      "after": {
+        "question": "¿Qué fenómeno jurídico se produce cuando una norma redistribuye la titularidad y el ejercicio de una competencia?",
+        "answer": "Desconcentración",
+        "options": [
+          "Desconcentración",
+          "Delegación de competencias",
+          "Encomienda de gestión",
+          "Delegación de firma"
+        ],
+        "reference": "LCSP arts. 61.2 y 325; Ley 40/2015 art. 8.2",
+        "explanation": "La desconcentración redistribuye la competencia; la delegación, la encomienda y la delegación de firma no transmiten su titularidad."
+      }
+    },
+    {
+      "id": 2670,
+      "before": {
+        "question": "Un órgano de contratación pretende desconcentrar competencias en su ámbito estatal. ¿Qué instrumento exige en principio el artículo 61.2 LCSP?",
+        "answer": "Un real decreto aprobado en Consejo de Ministros.",
+        "options": [
+          "Un real decreto aprobado en Consejo de Ministros.",
+          "Una orden ministerial de desconcentración, sin necesidad de real decreto.",
+          "Un acuerdo del órgano superior de contratación publicado en el perfil del contratante.",
+          "Una resolución del ministerio competente, ratificada por la Junta Consultiva."
+        ],
+        "reference": "LCSP arts. 61, 74, 99, 100-102; resumen LCSP temas 1 y 2",
+        "explanation": "La desconcentración de competencias de contratación del artículo 61.2 se dispone por real decreto acordado en Consejo de Ministros."
+      },
+      "after": {
+        "question": "Como regla general del artículo 325.1 LCSP, ¿mediante qué instrumento pueden desconcentrarse las competencias de contratación estatales?",
+        "answer": "Un real decreto aprobado en Consejo de Ministros.",
+        "options": [
+          "Un real decreto aprobado en Consejo de Ministros.",
+          "Una orden ministerial de desconcentración, sin necesidad de real decreto.",
+          "Un acuerdo del órgano superior de contratación publicado en el perfil del contratante.",
+          "Una resolución del ministerio competente, ratificada por la Junta Consultiva."
+        ],
+        "reference": "LCSP arts. 61.2 y 325",
+        "explanation": "El art. 325.1 prevé real decreto acordado en Consejo de Ministros. El apartado 2 recoge la regla específica de la Seguridad Social; el art. 61.2 remite a las normas aplicables."
+      }
+    },
+    {
+      "id": 1133,
+      "before": {
+        "question": "¿Qué artículo regula al responsable del contrato?",
+        "answer": "Artículo 62",
+        "options": [
+          "Artículo 63",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 64"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "La respuesta prevista es «Artículo 62». Fundamento: LCSP 62. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué artículo regula al responsable del contrato?",
+        "answer": "Artículo 62",
+        "options": [
+          "Artículo 63",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 64"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "El art. 62 regula al responsable del contrato, encargado de supervisar la ejecución y adoptar decisiones e instrucciones dentro de las facultades atribuidas."
+      }
+    },
+    {
+      "id": 1134,
+      "before": {
+        "question": "La supervisión de la ejecución contractual y las instrucciones al contratista se contemplan específicamente en el:",
+        "answer": "Artículo 62",
+        "options": [
+          "Artículo 63",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 64"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "La respuesta prevista es «Artículo 62». Fundamento: LCSP 62. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "La supervisión de la ejecución contractual y las instrucciones al contratista se contemplan específicamente en el:",
+        "answer": "Artículo 62",
+        "options": [
+          "Artículo 63",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 64"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "El art. 62 regula al responsable del contrato, encargado de supervisar la ejecución y adoptar decisiones e instrucciones dentro de las facultades atribuidas."
+      }
+    },
+    {
+      "id": 1135,
+      "before": {
+        "question": "¿Quién ejerce las funciones del responsable del contrato de obras?",
+        "answer": "Director facultativo",
+        "options": [
+          "Director facultativo",
+          "Coordinador de seguridad y salud",
+          "Presidente del órgano de contratación",
+          "Técnico autor del proyecto por el mero hecho de redactarlo"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "Art. 62.2 LCSP: en obras, las facultades del responsable del contrato corresponden al director facultativo."
+      },
+      "after": {
+        "question": "¿Quién ejerce las funciones del responsable del contrato de obras?",
+        "answer": "Director facultativo",
+        "options": [
+          "Director facultativo",
+          "Coordinador de seguridad y salud",
+          "Presidente del órgano de contratación",
+          "Técnico autor del proyecto por el mero hecho de redactarlo"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "En los contratos de obras, las facultades del responsable las ejerce el director facultativo conforme al art. 62.2."
+      }
+    },
+    {
+      "id": 1136,
+      "before": {
+        "question": "En contratos de obras, las atribuciones del responsable del artículo 62 corresponden al:",
+        "answer": "Director facultativo",
+        "options": [
+          "Coordinador de seguridad y salud",
+          "Presidente del órgano de contratación",
+          "Director facultativo",
+          "Técnico autor del proyecto por el mero hecho de redactarlo"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "Art. 62.2 LCSP: en obras, las facultades del responsable del contrato corresponden al director facultativo."
+      },
+      "after": {
+        "question": "En contratos de obras, las atribuciones del responsable del artículo 62 corresponden al:",
+        "answer": "Director facultativo",
+        "options": [
+          "Coordinador de seguridad y salud",
+          "Presidente del órgano de contratación",
+          "Director facultativo",
+          "Técnico autor del proyecto por el mero hecho de redactarlo"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "En los contratos de obras, las facultades del responsable las ejerce el director facultativo conforme al art. 62.2."
+      }
+    },
+    {
+      "id": 3357,
+      "before": {
+        "question": "¿Quién asume las facultades propias del responsable en obras?",
+        "answer": "Director facultativo",
+        "options": [
+          "Secretario del Consejo de Ministros",
+          "Registro de Contratos",
+          "Subcontratista designado por la empresa",
+          "Director facultativo"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "Base normativa: LCSP art. 62."
+      },
+      "after": {
+        "question": "¿Quién asume las facultades propias del responsable en obras?",
+        "answer": "Director facultativo",
+        "options": [
+          "Secretario del Consejo de Ministros",
+          "Registro de Contratos",
+          "Subcontratista designado por la empresa",
+          "Director facultativo"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "En los contratos de obras, las facultades del responsable las ejerce el director facultativo conforme al art. 62.2."
+      }
+    },
+    {
+      "id": 3358,
+      "before": {
+        "question": "Se ejecuta una obra pública y hay director facultativo: ¿quién desempeña las facultades del art. 62?",
+        "answer": "Director facultativo",
+        "options": [
+          "Secretario del Consejo de Ministros",
+          "Registro de Contratos",
+          "Director facultativo",
+          "Subcontratista designado por la empresa"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "Base normativa: LCSP art. 62."
+      },
+      "after": {
+        "question": "Se ejecuta una obra pública y hay director facultativo: ¿quién desempeña las facultades del art. 62?",
+        "answer": "Director facultativo",
+        "options": [
+          "Secretario del Consejo de Ministros",
+          "Registro de Contratos",
+          "Director facultativo",
+          "Subcontratista designado por la empresa"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "En los contratos de obras, las facultades del responsable las ejerce el director facultativo conforme al art. 62.2."
+      }
+    },
+    {
+      "id": 1137,
+      "before": {
+        "question": "¿Puede ser externo a la Administración el responsable del contrato?",
+        "answer": "Sí, puede ser persona física o jurídica, interna o externa",
+        "options": [
+          "Sí, puede ser persona física o jurídica, interna o externa",
+          "Solo puede ser persona física perteneciente a la entidad",
+          "Puede ser externo únicamente si es persona física",
+          "Puede ser persona jurídica únicamente si está integrada en la entidad"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "Art. 62.1 LCSP: el responsable puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella."
+      },
+      "after": {
+        "question": "¿Puede ser externo a la Administración el responsable del contrato?",
+        "answer": "Sí, puede ser persona física o jurídica, interna o externa",
+        "options": [
+          "Sí, puede ser persona física o jurídica, interna o externa",
+          "Solo puede ser persona física perteneciente a la entidad",
+          "Puede ser externo únicamente si es persona física",
+          "Puede ser persona jurídica únicamente si está integrada en la entidad"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "El responsable del contrato puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella, conforme al art. 62.1."
+      }
+    },
+    {
+      "id": 1138,
+      "before": {
+        "question": "Una Administración designa a una persona jurídica externa para supervisar un servicio. ¿Qué permite el artículo 62?",
+        "answer": "Sí, puede ser persona física o jurídica, interna o externa",
+        "options": [
+          "Solo puede ser persona física perteneciente a la entidad",
+          "Puede ser externo únicamente si es persona física",
+          "Puede ser persona jurídica únicamente si está integrada en la entidad",
+          "Sí, puede ser persona física o jurídica, interna o externa"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "Art. 62.1 LCSP: el responsable puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella."
+      },
+      "after": {
+        "question": "Una Administración designa a una persona jurídica externa para supervisar un servicio. ¿Qué permite el artículo 62?",
+        "answer": "Sí, puede ser persona física o jurídica, interna o externa",
+        "options": [
+          "Solo puede ser persona física perteneciente a la entidad",
+          "Puede ser externo únicamente si es persona física",
+          "Puede ser persona jurídica únicamente si está integrada en la entidad",
+          "Sí, puede ser persona física o jurídica, interna o externa"
+        ],
+        "reference": "LCSP 62",
+        "explanation": "El responsable del contrato puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella, conforme al art. 62.1."
+      }
+    },
+    {
+      "id": 3355,
+      "before": {
+        "question": "¿Puede ser externo el responsable del contrato?",
+        "answer": "Sí, puede ser persona física o jurídica externa",
+        "options": [
+          "No, siempre funcionario A1",
+          "Sí, puede ser persona física o jurídica externa",
+          "Solo puede ser concejal",
+          "Solo se admite como vocal de mesa"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "Base normativa: LCSP art. 62."
+      },
+      "after": {
+        "question": "¿Puede ser externo el responsable del contrato?",
+        "answer": "Sí, puede ser persona física o jurídica externa",
+        "options": [
+          "No, siempre funcionario A1",
+          "Sí, puede ser persona física o jurídica externa",
+          "Solo puede ser concejal",
+          "Solo se admite como vocal de mesa"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "El responsable del contrato puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella, conforme al art. 62.1."
+      }
+    },
+    {
+      "id": 3356,
+      "before": {
+        "question": "Un poder adjudicador designa a una empresa especializada para supervisar la ejecución: ¿está permitido en los términos legales?",
+        "answer": "Sí, puede ser persona física o jurídica externa",
+        "options": [
+          "Sí, puede ser persona física o jurídica externa",
+          "No, siempre funcionario A1",
+          "Solo puede ser concejal",
+          "Solo se admite como vocal de mesa"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "Base normativa: LCSP art. 62."
+      },
+      "after": {
+        "question": "Un poder adjudicador designa a una empresa especializada para supervisar la ejecución: ¿está permitido en los términos legales?",
+        "answer": "Sí, puede ser persona física o jurídica externa",
+        "options": [
+          "Sí, puede ser persona física o jurídica externa",
+          "No, siempre funcionario A1",
+          "Solo puede ser concejal",
+          "Solo se admite como vocal de mesa"
+        ],
+        "reference": "LCSP art. 62",
+        "explanation": "El responsable del contrato puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella, conforme al art. 62.1."
+      }
+    },
+    {
+      "id": 3362,
+      "before": {
+        "question": "Un órgano estatal pretende prescindir de la Plataforma estatal para alojar su perfil: ¿qué regla rige?",
+        "answer": "En la Plataforma de Contratación del Sector Público",
+        "options": [
+          "En la Plataforma de Contratación del Sector Público",
+          "Siempre en un blog particular",
+          "Solo en el DOUE",
+          "Únicamente en la sede del contratista"
+        ],
+        "reference": "LCSP art. 347",
+        "explanation": "Base normativa: LCSP art. 347."
+      },
+      "after": {
+        "question": "¿Dónde debe alojar su perfil de contratante un órgano de contratación del sector público estatal?",
+        "answer": "En la Plataforma de Contratación del Sector Público",
+        "options": [
+          "En la Plataforma de Contratación del Sector Público",
+          "En cualquier plataforma autonómica a su elección",
+          "Exclusivamente en su sede electrónica propia",
+          "Exclusivamente en el Diario Oficial de la Unión Europea"
+        ],
+        "reference": "LCSP art. 347.2",
+        "explanation": "El alojamiento estatal en la PLACSP es obligatorio; las comunidades autónomas disponen de las opciones propias del art. 347.3."
+      }
+    },
+    {
+      "id": 1143,
+      "before": {
+        "question": "¿Dónde deben alojarse obligatoriamente los perfiles de contratante de las entidades del sector público estatal?",
+        "answer": "En la Plataforma de Contratación del Sector Público estatal",
+        "options": [
+          "En la Plataforma de Contratación del Sector Público estatal",
+          "En la sede electrónica propia, sin alojamiento en la plataforma estatal",
+          "En el servicio autonómico de contratación del territorio donde radique la entidad",
+          "En el Registro de Contratos del Sector Público"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "Art. 347.2 LCSP: alojamiento y difusión exclusivos en la plataforma estatal, con enlace desde las webs institucionales."
+      },
+      "after": {
+        "question": "¿Dónde deben alojarse obligatoriamente los perfiles de contratante de las entidades del sector público estatal?",
+        "answer": "En la Plataforma de Contratación del Sector Público estatal",
+        "options": [
+          "En la Plataforma de Contratación del Sector Público estatal",
+          "En la sede electrónica propia, sin alojamiento en la plataforma estatal",
+          "En el servicio autonómico de contratación del territorio donde radique la entidad",
+          "En el Registro de Contratos del Sector Público"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "El art. 347.2 obliga a alojar los perfiles de las entidades del sector público estatal en la Plataforma de Contratación del Sector Público."
+      }
+    },
+    {
+      "id": 1144,
+      "before": {
+        "question": "Un organismo estatal pretende alojar su perfil exclusivamente en su propia sede electrónica. ¿Dónde debe alojarlo conforme a la LCSP?",
+        "answer": "En la Plataforma de Contratación del Sector Público estatal",
+        "options": [
+          "En la sede electrónica propia, sin alojamiento en la plataforma estatal",
+          "En la Plataforma de Contratación del Sector Público estatal",
+          "En el servicio autonómico de contratación del territorio donde radique la entidad",
+          "En el Registro de Contratos del Sector Público"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "Art. 347.2 LCSP: alojamiento y difusión exclusivos en la plataforma estatal, con enlace desde las webs institucionales."
+      },
+      "after": {
+        "question": "Un organismo estatal pretende alojar su perfil exclusivamente en su propia sede electrónica. ¿Dónde debe alojarlo conforme a la LCSP?",
+        "answer": "En la Plataforma de Contratación del Sector Público estatal",
+        "options": [
+          "En la sede electrónica propia, sin alojamiento en la plataforma estatal",
+          "En la Plataforma de Contratación del Sector Público estatal",
+          "En el servicio autonómico de contratación del territorio donde radique la entidad",
+          "En el Registro de Contratos del Sector Público"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "El art. 347.2 obliga a alojar los perfiles de las entidades del sector público estatal en la Plataforma de Contratación del Sector Público."
+      }
+    },
+    {
+      "id": 3361,
+      "before": {
+        "question": "¿Dónde se alojan los perfiles del sector público estatal?",
+        "answer": "En la Plataforma de Contratación del Sector Público",
+        "options": [
+          "Siempre en un blog particular",
+          "En la Plataforma de Contratación del Sector Público",
+          "Solo en el DOUE",
+          "Únicamente en la sede del contratista"
+        ],
+        "reference": "LCSP art. 347",
+        "explanation": "Base normativa: LCSP art. 347."
+      },
+      "after": {
+        "question": "¿Dónde se alojan los perfiles del sector público estatal?",
+        "answer": "En la Plataforma de Contratación del Sector Público",
+        "options": [
+          "Siempre en un blog particular",
+          "En la Plataforma de Contratación del Sector Público",
+          "Solo en el DOUE",
+          "Únicamente en la sede del contratista"
+        ],
+        "reference": "LCSP art. 347",
+        "explanation": "El art. 347.2 obliga a alojar los perfiles de las entidades del sector público estatal en la Plataforma de Contratación del Sector Público."
+      }
+    },
+    {
+      "id": 1145,
+      "before": {
+        "question": "¿Pueden las CCAA utilizar su plataforma propia de contratación?",
+        "answer": "Sí, con las obligaciones de comunicación previstas",
+        "options": [
+          "Sí, sin publicar los resultados en la plataforma estatal",
+          "No, salvo autorización individual del Consejo de Ministros",
+          "Sí, pero solo para contratos no sujetos a regulación armonizada",
+          "Sí, con las obligaciones de comunicación previstas"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "Art. 347.3 LCSP: las CCAA pueden tener plataforma propia, pero deben publicar convocatorias y resultados en la estatal directamente o por interconexión."
+      },
+      "after": {
+        "question": "¿Pueden las CCAA utilizar su plataforma propia de contratación?",
+        "answer": "Sí, con las obligaciones de comunicación previstas",
+        "options": [
+          "Sí, sin publicar los resultados en la plataforma estatal",
+          "No, salvo autorización individual del Consejo de Ministros",
+          "Sí, pero solo para contratos no sujetos a regulación armonizada",
+          "Sí, con las obligaciones de comunicación previstas"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "Las comunidades autónomas pueden establecer sus propios servicios de información, pero deben publicar también convocatorias y resultados en la plataforma estatal, directamente o por interconexión."
+      }
+    },
+    {
+      "id": 1146,
+      "before": {
+        "question": "Una comunidad autónoma usa su plataforma y comunica a la estatal los datos legalmente exigidos. ¿Es compatible con la LCSP?",
+        "answer": "Sí, con las obligaciones de comunicación previstas",
+        "options": [
+          "Sí, con las obligaciones de comunicación previstas",
+          "Sí, sin publicar los resultados en la plataforma estatal",
+          "No, salvo autorización individual del Consejo de Ministros",
+          "Sí, pero solo para contratos no sujetos a regulación armonizada"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "Art. 347.3 LCSP: las CCAA pueden tener plataforma propia, pero deben publicar convocatorias y resultados en la estatal directamente o por interconexión."
+      },
+      "after": {
+        "question": "Una comunidad autónoma usa su plataforma y comunica a la estatal los datos legalmente exigidos. ¿Es compatible con la LCSP?",
+        "answer": "Sí, con las obligaciones de comunicación previstas",
+        "options": [
+          "Sí, con las obligaciones de comunicación previstas",
+          "Sí, sin publicar los resultados en la plataforma estatal",
+          "No, salvo autorización individual del Consejo de Ministros",
+          "Sí, pero solo para contratos no sujetos a regulación armonizada"
+        ],
+        "reference": "LCSP 347",
+        "explanation": "Las comunidades autónomas pueden establecer sus propios servicios de información, pero deben publicar también convocatorias y resultados en la plataforma estatal, directamente o por interconexión."
+      }
+    },
+    {
+      "id": 1155,
+      "before": {
+        "question": "¿Desde qué VE se requiere ordinariamente autorización del Consejo de Ministros para contratos estatales?",
+        "answer": "12.000.000 € o más",
+        "options": [
+          "12.100.000 € o más",
+          "12.000.000 € o más",
+          "11.950.000 € o más",
+          "12.050.000 € o más"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La respuesta prevista es «12.000.000 € o más». Fundamento: LCSP 324. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Desde qué VE se requiere ordinariamente autorización del Consejo de Ministros para contratos estatales?",
+        "answer": "12.000.000 € o más",
+        "options": [
+          "12.100.000 € o más",
+          "12.000.000 € o más",
+          "11.950.000 € o más",
+          "12.050.000 € o más"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "El Consejo de Ministros autoriza los contratos de poderes adjudicadores estatales cuyo valor estimado sea igual o superior a 12 millones de euros; no se compara el PBL."
+      }
+    },
+    {
+      "id": 1156,
+      "before": {
+        "question": "¿Qué umbral de valor estimado activa la autorización del Consejo de Ministros para los contratos de poderes adjudicadores estatales?",
+        "answer": "12.000.000 € o más",
+        "options": [
+          "11.950.000 € o más",
+          "12.050.000 € o más",
+          "12.100.000 € o más",
+          "12.000.000 € o más"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Art. 324.1.a LCSP: umbral inclusivo de 12 millones de euros."
+      },
+      "after": {
+        "question": "¿Qué umbral de valor estimado activa la autorización del Consejo de Ministros para los contratos de poderes adjudicadores estatales?",
+        "answer": "12.000.000 € o más",
+        "options": [
+          "11.950.000 € o más",
+          "12.050.000 € o más",
+          "12.100.000 € o más",
+          "12.000.000 € o más"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "El Consejo de Ministros autoriza los contratos de poderes adjudicadores estatales cuyo valor estimado sea igual o superior a 12 millones de euros; no se compara el PBL."
+      }
+    },
+    {
+      "id": 3367,
+      "before": {
+        "question": "¿Qué base económica se usa para autorización de contratos estatales de 12 millones?",
+        "answer": "Valor estimado",
+        "options": [
+          "Precio con IVA de la oferta ganadora",
+          "Garantía definitiva",
+          "Importe de una penalidad",
+          "Valor estimado"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "Base normativa: LCSP art. 324.1."
+      },
+      "after": {
+        "question": "¿Qué base económica se usa para autorización de contratos estatales de 12 millones?",
+        "answer": "Valor estimado",
+        "options": [
+          "Precio con IVA de la oferta ganadora",
+          "Garantía definitiva",
+          "Importe de una penalidad",
+          "Valor estimado"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "El Consejo de Ministros autoriza los contratos de poderes adjudicadores estatales cuyo valor estimado sea igual o superior a 12 millones de euros; no se compara el PBL."
+      }
+    },
+    {
+      "id": 3368,
+      "before": {
+        "question": "Un contrato tiene PBL y VE distintos: ¿cuál se compara con el umbral del Consejo de Ministros?",
+        "answer": "Valor estimado",
+        "options": [
+          "Precio con IVA de la oferta ganadora",
+          "Garantía definitiva",
+          "Valor estimado",
+          "Importe de una penalidad"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "Base normativa: LCSP art. 324.1."
+      },
+      "after": {
+        "question": "Un contrato tiene PBL y VE distintos: ¿cuál se compara con el umbral del Consejo de Ministros?",
+        "answer": "Valor estimado",
+        "options": [
+          "Precio con IVA de la oferta ganadora",
+          "Garantía definitiva",
+          "Valor estimado",
+          "Importe de una penalidad"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "El Consejo de Ministros autoriza los contratos de poderes adjudicadores estatales cuyo valor estimado sea igual o superior a 12 millones de euros; no se compara el PBL."
+      }
+    },
+    {
+      "id": 1157,
+      "before": {
+        "question": "¿Cuántas anualidades debe superar un leasing estatal para exigir autorización del Consejo de Ministros por este motivo?",
+        "answer": "Más de 4 anualidades",
+        "options": [
+          "Más de 6 anualidades",
+          "Más de 4 anualidades",
+          "Más de 2 anualidades",
+          "Al menos 10 anualidades"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La respuesta prevista es «Más de 4 anualidades». Fundamento: LCSP 324. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Cuántas anualidades debe superar un leasing estatal para exigir autorización del Consejo de Ministros por este motivo?",
+        "answer": "Más de 4 anualidades",
+        "options": [
+          "Más de 6 anualidades",
+          "Más de 4 anualidades",
+          "Más de 2 anualidades",
+          "Al menos 10 anualidades"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La autorización también procede en arrendamiento financiero o arrendamiento con opción de compra cuando el número de anualidades supere cuatro."
+      }
+    },
+    {
+      "id": 1158,
+      "before": {
+        "question": "Un arrendamiento financiero de VE inferior a 12 millones se celebra en cinco anualidades. ¿Qué dato activa autorización del Consejo de Ministros?",
+        "answer": "Más de 4 anualidades",
+        "options": [
+          "Al menos 10 anualidades",
+          "Más de 4 anualidades",
+          "Más de 6 anualidades",
+          "Más de 2 anualidades"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La respuesta prevista es «Más de 4 anualidades». Fundamento: LCSP 324. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Un arrendamiento financiero de VE inferior a 12 millones se celebra en cinco anualidades. ¿Qué dato activa autorización del Consejo de Ministros?",
+        "answer": "Más de 4 anualidades",
+        "options": [
+          "Al menos 10 anualidades",
+          "Más de 4 anualidades",
+          "Más de 6 anualidades",
+          "Más de 2 anualidades"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La autorización también procede en arrendamiento financiero o arrendamiento con opción de compra cuando el número de anualidades supere cuatro."
+      }
+    },
+    {
+      "id": 3369,
+      "before": {
+        "question": "¿Cuándo necesita autorización del Consejo de Ministros un leasing por anualidades?",
+        "answer": "Más de cuatro anualidades",
+        "options": [
+          "Más de dos mensualidades",
+          "Más de cuatro anualidades",
+          "Exactamente dos anualidades",
+          "Solo cuando supera cuarenta años"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "Base normativa: LCSP art. 324.1."
+      },
+      "after": {
+        "question": "¿Cuándo necesita autorización del Consejo de Ministros un leasing por anualidades?",
+        "answer": "Más de cuatro anualidades",
+        "options": [
+          "Más de dos mensualidades",
+          "Más de cuatro anualidades",
+          "Exactamente dos anualidades",
+          "Solo cuando supera cuarenta años"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "La autorización también procede en arrendamiento financiero o arrendamiento con opción de compra cuando el número de anualidades supere cuatro."
+      }
+    },
+    {
+      "id": 3370,
+      "before": {
+        "question": "Se pacta leasing estatal pagadero en cinco anualidades: ¿qué criterio activa autorización aunque VE sea inferior a 12 millones?",
+        "answer": "Más de cuatro anualidades",
+        "options": [
+          "Más de cuatro anualidades",
+          "Más de dos mensualidades",
+          "Exactamente dos anualidades",
+          "Solo cuando supera cuarenta años"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "Base normativa: LCSP art. 324.1."
+      },
+      "after": {
+        "question": "Se pacta leasing estatal pagadero en cinco anualidades: ¿qué criterio activa autorización aunque VE sea inferior a 12 millones?",
+        "answer": "Más de cuatro anualidades",
+        "options": [
+          "Más de cuatro anualidades",
+          "Más de dos mensualidades",
+          "Exactamente dos anualidades",
+          "Solo cuando supera cuarenta años"
+        ],
+        "reference": "LCSP art. 324.1",
+        "explanation": "La autorización también procede en arrendamiento financiero o arrendamiento con opción de compra cuando el número de anualidades supere cuatro."
+      }
+    },
+    {
+      "id": 1161,
+      "before": {
+        "question": "¿Qué umbral deben superar las modificaciones no previstas, aislada o conjuntamente, de un contrato autorizado por el Consejo de Ministros para requerir nueva autorización?",
+        "answer": "Más del 10 % del precio inicial sin IVA",
+        "options": [
+          "Al menos el 10 % del precio inicial sin IVA",
+          "Más del 20 % del precio inicial sin IVA",
+          "Más del 10 % del valor estimado",
+          "Más del 10 % del precio inicial sin IVA"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Art. 324.4 LCSP: modificaciones no previstas que, aislada o conjuntamente, superen el 10 % del precio inicial sin IVA."
+      },
+      "after": {
+        "question": "¿Qué umbral deben superar las modificaciones no previstas, aislada o conjuntamente, de un contrato autorizado por el Consejo de Ministros para requerir nueva autorización?",
+        "answer": "Más del 10 % del precio inicial sin IVA",
+        "options": [
+          "Al menos el 10 % del precio inicial sin IVA",
+          "Más del 20 % del precio inicial sin IVA",
+          "Más del 10 % del valor estimado",
+          "Más del 10 % del precio inicial sin IVA"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
+      }
+    },
+    {
+      "id": 1162,
+      "before": {
+        "question": "Un contrato autorizado por el Consejo de Ministros se modifica sin previsión por el 11 % de su precio inicial sin IVA. ¿Qué umbral legal determina la nueva autorización?",
+        "answer": "Más del 10 % del precio inicial sin IVA",
+        "options": [
+          "Al menos el 10 % del precio inicial sin IVA",
+          "Más del 20 % del precio inicial sin IVA",
+          "Más del 10 % del precio inicial sin IVA",
+          "Más del 10 % del valor estimado"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Art. 324.4 LCSP: modificaciones no previstas que, aislada o conjuntamente, superen el 10 % del precio inicial sin IVA."
+      },
+      "after": {
+        "question": "Un contrato autorizado por el Consejo de Ministros se modifica sin previsión por el 11 % de su precio inicial sin IVA. ¿Qué umbral legal determina la nueva autorización?",
+        "answer": "Más del 10 % del precio inicial sin IVA",
+        "options": [
+          "Al menos el 10 % del precio inicial sin IVA",
+          "Más del 20 % del precio inicial sin IVA",
+          "Más del 10 % del precio inicial sin IVA",
+          "Más del 10 % del valor estimado"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
+      }
+    },
+    {
+      "id": 3373,
+      "before": {
+        "question": "¿Qué órgano autoriza una modificación no prevista que supera 10 % si autorizó el contrato inicial?",
+        "answer": "Consejo de Ministros",
+        "options": [
+          "Mesa de contratación",
+          "Registro de Contratos",
+          "Solo adjudicatario",
+          "Consejo de Ministros"
+        ],
+        "reference": "LCSP art. 324.2",
+        "explanation": "Base normativa: LCSP art. 324.2."
+      },
+      "after": {
+        "question": "¿Qué órgano autoriza una modificación no prevista que supera 10 % si autorizó el contrato inicial?",
+        "answer": "Consejo de Ministros",
+        "options": [
+          "Mesa de contratación",
+          "Registro de Contratos",
+          "Solo adjudicatario",
+          "Consejo de Ministros"
+        ],
+        "reference": "LCSP art. 324.2",
+        "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
+      }
+    },
+    {
+      "id": 3374,
+      "before": {
+        "question": "El Consejo de Ministros autorizó un contrato; ahora se plantea modificación no prevista mayor del 10 %: ¿quién debe autorizarla?",
+        "answer": "Consejo de Ministros",
+        "options": [
+          "Mesa de contratación",
+          "Registro de Contratos",
+          "Consejo de Ministros",
+          "Solo adjudicatario"
+        ],
+        "reference": "LCSP art. 324.2",
+        "explanation": "Base normativa: LCSP art. 324.2."
+      },
+      "after": {
+        "question": "El Consejo de Ministros autorizó un contrato; ahora se plantea modificación no prevista mayor del 10 %: ¿quién debe autorizarla?",
+        "answer": "Consejo de Ministros",
+        "options": [
+          "Mesa de contratación",
+          "Registro de Contratos",
+          "Consejo de Ministros",
+          "Solo adjudicatario"
+        ],
+        "reference": "LCSP art. 324.2",
+        "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
+      }
+    },
+    {
+      "id": 1163,
+      "before": {
+        "question": "¿Desde qué VE se exige informe vinculante de Hacienda para determinadas concesiones estatales?",
+        "answer": "12.000.000 €",
+        "options": [
+          "600.000 €",
+          "12.000.000 €",
+          "216.000 €",
+          "900.000 €"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La respuesta prevista es «12.000.000 €». Fundamento: LCSP 324. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Desde qué VE se exige informe vinculante de Hacienda para determinadas concesiones estatales?",
+        "answer": "12.000.000 €",
+        "options": [
+          "600.000 €",
+          "12.000.000 €",
+          "216.000 €",
+          "900.000 €"
+        ],
+        "reference": "LCSP art. 324.6",
+        "explanation": "En concesiones estatales el informe de Hacienda es preceptivo y vinculante si el VE alcanza 12 millones de euros; también, con independencia del VE, cuando se prevén ayudas o aportaciones estatales, préstamos o anticipos."
+      }
+    },
+    {
+      "id": 1164,
+      "before": {
+        "question": "Para una concesión estatal sin otras ayudas o aportaciones, ¿a partir de qué valor estimado procede el informe de Hacienda del art. 324?",
+        "answer": "12.000.000 €",
+        "options": [
+          "600.000 €",
+          "216.000 €",
+          "900.000 €",
+          "12.000.000 €"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "La respuesta prevista es «12.000.000 €». Fundamento: LCSP 324. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Para una concesión estatal sin otras ayudas o aportaciones, ¿a partir de qué valor estimado procede el informe de Hacienda del art. 324?",
+        "answer": "12.000.000 €",
+        "options": [
+          "600.000 €",
+          "216.000 €",
+          "900.000 €",
+          "12.000.000 €"
+        ],
+        "reference": "LCSP art. 324.6",
+        "explanation": "En concesiones estatales el informe de Hacienda es preceptivo y vinculante si el VE alcanza 12 millones de euros; también, con independencia del VE, cuando se prevén ayudas o aportaciones estatales, préstamos o anticipos."
+      }
+    },
+    {
+      "id": 1165,
+      "before": {
+        "question": "Si la financiación de una concesión estatal prevé ayuda o aportación estatal, préstamo o anticipo, ¿qué carácter tiene el informe de Hacienda?",
+        "answer": "Es preceptivo y vinculante con independencia del VE",
+        "options": [
+          "Solo es obligatorio si el VE alcanza 12 millones",
+          "Es preceptivo pero no vinculante por debajo de 12 millones",
+          "Solo es obligatorio si existe una subvención, no un préstamo estatal",
+          "Es preceptivo y vinculante con independencia del VE"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Art. 324.6 LCSP: las ayudas o aportaciones estatales, préstamos o anticipos previstos en la financiación de concesiones determinan informe obligatorio y vinculante con independencia de la cuantía."
+      },
+      "after": {
+        "question": "Si la financiación de una concesión estatal prevé ayuda o aportación estatal, préstamo o anticipo, ¿qué carácter tiene el informe de Hacienda?",
+        "answer": "Es preceptivo y vinculante con independencia del VE",
+        "options": [
+          "Solo es obligatorio si el VE alcanza 12 millones",
+          "Es preceptivo pero no vinculante por debajo de 12 millones",
+          "Solo es obligatorio si existe una subvención, no un préstamo estatal",
+          "Es preceptivo y vinculante con independencia del VE"
+        ],
+        "reference": "LCSP art. 324.6",
+        "explanation": "En concesiones estatales el informe de Hacienda es preceptivo y vinculante si el VE alcanza 12 millones de euros; también, con independencia del VE, cuando se prevén ayudas o aportaciones estatales, préstamos o anticipos."
+      }
+    },
+    {
+      "id": 1166,
+      "before": {
+        "question": "Una concesión estatal con VE de 8 millones recibe un préstamo estatal. ¿Qué regla especial se aplica?",
+        "answer": "Es preceptivo y vinculante con independencia del VE",
+        "options": [
+          "Solo es obligatorio si el VE alcanza 12 millones",
+          "Es preceptivo pero no vinculante por debajo de 12 millones",
+          "Es preceptivo y vinculante con independencia del VE",
+          "Solo es obligatorio si existe una subvención, no un préstamo estatal"
+        ],
+        "reference": "LCSP 324",
+        "explanation": "Art. 324.6 LCSP: las ayudas o aportaciones estatales, préstamos o anticipos previstos en la financiación de concesiones determinan informe obligatorio y vinculante con independencia de la cuantía."
+      },
+      "after": {
+        "question": "Una concesión estatal con VE de 8 millones recibe un préstamo estatal. ¿Qué regla especial se aplica?",
+        "answer": "Es preceptivo y vinculante con independencia del VE",
+        "options": [
+          "Solo es obligatorio si el VE alcanza 12 millones",
+          "Es preceptivo pero no vinculante por debajo de 12 millones",
+          "Es preceptivo y vinculante con independencia del VE",
+          "Solo es obligatorio si existe una subvención, no un préstamo estatal"
+        ],
+        "reference": "LCSP art. 324.6",
+        "explanation": "En concesiones estatales el informe de Hacienda es preceptivo y vinculante si el VE alcanza 12 millones de euros; también, con independencia del VE, cuando se prevén ayudas o aportaciones estatales, préstamos o anticipos."
+      }
+    },
+    {
+      "id": 3375,
+      "before": {
+        "question": "¿Cuándo requiere informe vinculante de Hacienda una concesión estatal?",
+        "answer": "Informe de Hacienda por aportación estatal",
+        "options": [
+          "Informe del Tribunal Constitucional",
+          "Ninguno por ser inferior a 12 millones",
+          "Informe exclusivo de empresa concesionaria",
+          "Informe de Hacienda por aportación estatal"
+        ],
+        "reference": "LCSP art. 324",
+        "explanation": "Base normativa: LCSP art. 324."
+      },
+      "after": {
+        "question": "¿En qué supuestos exige el artículo 324.6 LCSP informe preceptivo y vinculante de Hacienda antes de celebrar una concesión estatal?",
+        "answer": "VE igual o superior a 12 millones de euros, o financiación con ayuda, aportación estatal, préstamo o anticipo",
+        "options": [
+          "Solo si concurren conjuntamente VE superior a 12 millones y subvención estatal",
+          "Siempre que el PBL supere 600.000 euros",
+          "Únicamente si el contrato no está sujeto a regulación armonizada",
+          "VE igual o superior a 12 millones de euros, o financiación con ayuda, aportación estatal, préstamo o anticipo"
+        ],
+        "reference": "LCSP art. 324.6",
+        "explanation": "Son dos supuestos alternativos: alcanzar el umbral de VE o prever la financiación estatal indicada, con independencia del VE en el segundo caso."
+      }
+    },
+    {
+      "id": 3376,
+      "before": {
+        "question": "Una concesión estatal de VE ocho millones incluye aportación estatal: ¿qué informe puede ser preceptivo?",
+        "answer": "Informe de Hacienda por aportación estatal",
+        "options": [
+          "Informe del Tribunal Constitucional",
+          "Ninguno por ser inferior a 12 millones",
+          "Informe de Hacienda por aportación estatal",
+          "Informe exclusivo de empresa concesionaria"
+        ],
+        "reference": "LCSP art. 324",
+        "explanation": "Base normativa: LCSP art. 324."
+      },
+      "after": {
+        "question": "Una concesión estatal de VE de ocho millones prevé una aportación estatal. ¿Qué carácter tiene el informe de Hacienda del artículo 324.6?",
+        "answer": "Preceptivo y vinculante",
+        "options": [
+          "Preceptivo pero no vinculante",
+          "Facultativo y vinculante",
+          "Preceptivo y vinculante",
+          "Facultativo y no vinculante"
+        ],
+        "reference": "LCSP art. 324.6",
+        "explanation": "La aportación estatal activa el informe incluso por debajo del umbral de 12 millones."
+      }
+    },
+    {
+      "id": 1169,
+      "before": {
+        "question": "¿Es obligatoria la mesa de contratación en el simplificado abreviado 159.6?",
+        "answer": "Su constitución es potestativa",
+        "options": [
+          "Su constitución es preceptiva como en el abierto ordinario",
+          "Solo puede constituirse si el contrato es SARA",
+          "Está prohibida su constitución en este procedimiento",
+          "Su constitución es potestativa"
+        ],
+        "reference": "LCSP 159.6 y 326",
+        "explanation": "Art. 326.1 LCSP: en el procedimiento del art. 159.6 la mesa es potestativa."
+      },
+      "after": {
+        "question": "¿Es obligatoria la mesa de contratación en el simplificado abreviado 159.6?",
+        "answer": "Su constitución es potestativa",
+        "options": [
+          "Su constitución es preceptiva como en el abierto ordinario",
+          "Solo puede constituirse si el contrato es SARA",
+          "Está prohibida su constitución en este procedimiento",
+          "Su constitución es potestativa"
+        ],
+        "reference": "LCSP 159.6 y 326",
+        "explanation": "En el abierto simplificado abreviado del art. 159.6, la constitución de mesa es potestativa conforme al art. 326.1."
+      }
+    },
+    {
+      "id": 1170,
+      "before": {
+        "question": "Un órgano tramita el procedimiento 159.6 y prescinde de mesa. ¿Qué dice la LCSP?",
+        "answer": "Su constitución es potestativa",
+        "options": [
+          "Su constitución es preceptiva como en el abierto ordinario",
+          "Su constitución es potestativa",
+          "Solo puede constituirse si el contrato es SARA",
+          "Está prohibida su constitución en este procedimiento"
+        ],
+        "reference": "LCSP 159.6 y 326",
+        "explanation": "Art. 326.1 LCSP: en el procedimiento del art. 159.6 la mesa es potestativa."
+      },
+      "after": {
+        "question": "Un órgano tramita el procedimiento 159.6 y prescinde de mesa. ¿Qué dice la LCSP?",
+        "answer": "Su constitución es potestativa",
+        "options": [
+          "Su constitución es preceptiva como en el abierto ordinario",
+          "Su constitución es potestativa",
+          "Solo puede constituirse si el contrato es SARA",
+          "Está prohibida su constitución en este procedimiento"
+        ],
+        "reference": "LCSP 159.6 y 326",
+        "explanation": "En el abierto simplificado abreviado del art. 159.6, la constitución de mesa es potestativa conforme al art. 326.1."
+      }
+    },
+    {
+      "id": 1171,
+      "before": {
+        "question": "En un negociado sin publicidad fundado en la imperiosa urgencia del artículo 168.b.1.º, ¿cómo es la constitución de la mesa?",
+        "answer": "Obligatoria",
+        "options": [
+          "Potestativa",
+          "Obligatoria",
+          "Obligatoria solo si es SARA",
+          "Prohibida"
+        ],
+        "reference": "LCSP 326",
+        "explanation": "Art. 326.1 LCSP: excepción a la regla potestativa del negociado sin publicidad por imperiosa urgencia."
+      },
+      "after": {
+        "question": "En un negociado sin publicidad fundado en la imperiosa urgencia del artículo 168.b.1.º, ¿cómo es la constitución de la mesa?",
+        "answer": "Obligatoria",
+        "options": [
+          "Potestativa",
+          "Obligatoria",
+          "Obligatoria solo si es SARA",
+          "Prohibida"
+        ],
+        "reference": "LCSP 326",
+        "explanation": "En el negociado sin publicidad la mesa es generalmente potestativa, pero resulta obligatoria cuando se funda en la imperiosa urgencia del art. 168.b.1.º."
+      }
+    },
+    {
+      "id": 1172,
+      "before": {
+        "question": "Por la imperiosa urgencia del artículo 168.b.1, la constitución de mesa pasa a ser:",
+        "answer": "Obligatoria",
+        "options": [
+          "Potestativa",
+          "Obligatoria solo si es SARA",
+          "Prohibida",
+          "Obligatoria"
+        ],
+        "reference": "LCSP 326",
+        "explanation": "Art. 326.1 LCSP: la imperiosa urgencia del art. 168.b.1.º exige mesa."
+      },
+      "after": {
+        "question": "Por la imperiosa urgencia del artículo 168.b.1, la constitución de mesa pasa a ser:",
+        "answer": "Obligatoria",
+        "options": [
+          "Potestativa",
+          "Obligatoria solo si es SARA",
+          "Prohibida",
+          "Obligatoria"
+        ],
+        "reference": "LCSP 326",
+        "explanation": "En el negociado sin publicidad la mesa es generalmente potestativa, pero resulta obligatoria cuando se funda en la imperiosa urgencia del art. 168.b.1.º."
+      }
+    },
+    {
+      "id": 3381,
+      "before": {
+        "question": "¿Cómo es la mesa en negociado sin publicidad por imperiosa urgencia art. 168.b.1.º?",
+        "answer": "Obligatoria",
+        "options": [
+          "Siempre prohibida",
+          "Potestativa sin excepción",
+          "Solo tras formalización",
+          "Obligatoria"
+        ],
+        "reference": "LCSP art. 326",
+        "explanation": "Base normativa: LCSP art. 326."
+      },
+      "after": {
+        "question": "¿Cómo es la mesa en negociado sin publicidad por imperiosa urgencia art. 168.b.1.º?",
+        "answer": "Obligatoria",
+        "options": [
+          "Siempre prohibida",
+          "Potestativa sin excepción",
+          "Solo tras formalización",
+          "Obligatoria"
+        ],
+        "reference": "LCSP art. 326",
+        "explanation": "En el negociado sin publicidad la mesa es generalmente potestativa, pero resulta obligatoria cuando se funda en la imperiosa urgencia del art. 168.b.1.º."
+      }
+    },
+    {
+      "id": 3392,
+      "before": {
+        "question": "Se detectan irregularidades sistémicas de licitación: ¿qué organismo las supervisa sin actuar como tribunal anulador?",
+        "answer": "Supervisión de aplicación de la contratación",
+        "options": [
+          "Revisión judicial de sentencias penales",
+          "Expedición de DNI",
+          "Supervisión de aplicación de la contratación",
+          "Adjudicación obligatoria de todos los contratos"
+        ],
+        "reference": "LCSP art. 332",
+        "explanation": "Base normativa: LCSP art. 332."
+      },
+      "after": {
+        "question": "¿Qué órgano supervisa de forma independiente la aplicación de la legislación de contratación pública?",
+        "answer": "OIReScon",
+        "options": [
+          "Junta Consultiva de Contratación Pública del Estado",
+          "Tribunal Administrativo Central de Recursos Contractuales",
+          "OIReScon",
+          "Comité de Cooperación en materia de contratación pública"
+        ],
+        "reference": "LCSP art. 332",
+        "explanation": "La Oficina Independiente de Regulación y Supervisión de la Contratación ejerce funciones de supervisión; no se confunde con los órganos consultivos o de recurso."
+      }
+    },
+    {
+      "id": 3394,
+      "before": {
+        "question": "Se requiere análisis de sostenibilidad financiera de una concesión: ¿qué unidad especializada interviene?",
+        "answer": "Evaluación financiera de concesiones",
+        "options": [
+          "Evaluación financiera de concesiones",
+          "Registro de personas físicas",
+          "Control judicial de recursos de amparo",
+          "Selección de funcionarios"
+        ],
+        "reference": "LCSP art. 333",
+        "explanation": "Base normativa: LCSP art. 333."
+      },
+      "after": {
+        "question": "¿Qué órgano especializado analiza la sostenibilidad financiera de los contratos de concesión de obras y de servicios en los casos legalmente previstos?",
+        "answer": "Oficina Nacional de Evaluación",
+        "options": [
+          "Oficina Nacional de Evaluación",
+          "Comité de Cooperación en materia de contratación pública",
+          "Junta Consultiva de Contratación Pública del Estado",
+          "Tribunal Administrativo Central de Recursos Contractuales"
+        ],
+        "reference": "LCSP art. 333",
+        "explanation": "La ONE está integrada en la OIReScon y tiene las funciones de evaluación previstas en el art. 333."
+      }
+    },
+    {
+      "id": 3396,
+      "before": {
+        "question": "El Estado quiere disponer de datos básicos de contratos adjudicados: ¿qué registro sirve a este fin?",
+        "answer": "Datos de contratos del sector público",
+        "options": [
+          "Datos de contratos del sector público",
+          "Solo personal y titulaciones",
+          "Clasificación personal del contratista",
+          "Inscripciones de propiedades inmuebles"
+        ],
+        "reference": "LCSP art. 346",
+        "explanation": "Base normativa: LCSP art. 346."
+      },
+      "after": {
+        "question": "¿Qué registro recibe los datos básicos de los contratos adjudicados por el sector público?",
+        "answer": "Registro de Contratos del Sector Público",
+        "options": [
+          "Registro de Contratos del Sector Público",
+          "Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público",
+          "Registro Electrónico de Apoderamientos",
+          "Registro de Entidades del Sector Público"
+        ],
+        "reference": "LCSP art. 346",
+        "explanation": "El art. 346 regula el registro de contratos; el ROLECSP acredita datos de empresas y su aptitud."
+      }
+    },
+    {
+      "id": 1195,
+      "before": {
+        "question": "¿Qué importe permite la excepción de comunicación al Registro de Contratos si se paga por caja fija?",
+        "answer": "5.000 €",
+        "options": [
+          "15.000 €",
+          "35.000 €",
+          "5.000 €",
+          "40.000 €"
+        ],
+        "reference": "LCSP 346",
+        "explanation": "La respuesta prevista es «5.000 €». Fundamento: LCSP 346. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Por debajo de qué importe, IVA incluido, quedan exceptuados de comunicación al Registro de Contratos los contratos pagados mediante anticipo de caja fija o sistema similar?",
+        "answer": "5.000 €",
+        "options": [
+          "15.000 €",
+          "35.000 €",
+          "5.000 €",
+          "40.000 €"
+        ],
+        "reference": "LCSP art. 346.3",
+        "explanation": "La excepción exige simultáneamente importe inferior a 5.000 euros, IVA incluido, y pago mediante caja fija o sistema similar de pagos menores."
+      }
+    },
+    {
+      "id": 1196,
+      "before": {
+        "question": "Una adquisición se paga por anticipo de caja fija. ¿Qué cuantía debe no alcanzar, IVA incluido, para aplicar la excepción?",
+        "answer": "5.000 €",
+        "options": [
+          "35.000 €",
+          "5.000 €",
+          "40.000 €",
+          "15.000 €"
+        ],
+        "reference": "LCSP 346",
+        "explanation": "La respuesta prevista es «5.000 €». Fundamento: LCSP 346. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Una adquisición se paga por anticipo de caja fija. ¿Qué cuantía debe no alcanzar, IVA incluido, para aplicar la excepción?",
+        "answer": "5.000 €",
+        "options": [
+          "35.000 €",
+          "5.000 €",
+          "40.000 €",
+          "15.000 €"
+        ],
+        "reference": "LCSP art. 346.3",
+        "explanation": "El límite es estricto: menos de 5.000 euros IVA incluido, y pago mediante anticipo de caja fija u otro sistema similar de pagos menores."
+      }
+    },
+    {
+      "id": 3397,
+      "before": {
+        "question": "¿Cuándo se exceptúa comunicar al Registro un contrato inferior a 5.000 euros?",
+        "answer": "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+        "options": [
+          "Cualquier contrato inferior a 15.000",
+          "Todos los contratos de servicios",
+          "Solo los contratos SARA",
+          "Menos de 5.000 euros IVA incluido y caja fija o equivalente"
+        ],
+        "reference": "LCSP art. 346",
+        "explanation": "Base normativa: LCSP art. 346."
+      },
+      "after": {
+        "question": "¿Cuándo se exceptúa comunicar al Registro un contrato inferior a 5.000 euros?",
+        "answer": "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+        "options": [
+          "Cualquier contrato inferior a 15.000",
+          "Todos los contratos de servicios",
+          "Solo los contratos SARA",
+          "Menos de 5.000 euros IVA incluido y caja fija o equivalente"
+        ],
+        "reference": "LCSP art. 346.3",
+        "explanation": "El límite es estricto: menos de 5.000 euros IVA incluido, y pago mediante anticipo de caja fija u otro sistema similar de pagos menores."
+      }
+    },
+    {
+      "id": 3398,
+      "before": {
+        "question": "Se paga una compra de 3.500 euros mediante anticipo de caja fija: ¿qué excepción puede operar?",
+        "answer": "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+        "options": [
+          "Cualquier contrato inferior a 15.000",
+          "Todos los contratos de servicios",
+          "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+          "Solo los contratos SARA"
+        ],
+        "reference": "LCSP art. 346",
+        "explanation": "Base normativa: LCSP art. 346."
+      },
+      "after": {
+        "question": "Se paga una compra de 3.500 euros mediante anticipo de caja fija: ¿qué excepción puede operar?",
+        "answer": "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+        "options": [
+          "Cualquier contrato inferior a 15.000",
+          "Todos los contratos de servicios",
+          "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+          "Solo los contratos SARA"
+        ],
+        "reference": "LCSP art. 346.3",
+        "explanation": "El límite es estricto: menos de 5.000 euros IVA incluido, y pago mediante anticipo de caja fija u otro sistema similar de pagos menores."
+      }
+    },
+    {
+      "id": 1197,
+      "before": {
+        "question": "¿Cuál es el plazo de remisión de copias de determinados contratos al Tribunal de Cuentas?",
+        "answer": "3 meses",
+        "options": [
+          "2 meses",
+          "5 meses",
+          "3 meses",
+          "4 meses"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «3 meses». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Cuál es el plazo de remisión de copias de determinados contratos al Tribunal de Cuentas?",
+        "answer": "3 meses",
+        "options": [
+          "2 meses",
+          "5 meses",
+          "3 meses",
+          "4 meses"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La copia certificada de la formalización y el extracto del expediente de los contratos que superen los umbrales se remiten dentro de los tres meses siguientes a la formalización."
+      }
+    },
+    {
+      "id": 1198,
+      "before": {
+        "question": "Una contratación supera los límites del art. 335. ¿Cuándo se remiten copia y extracto respecto de la formalización?",
+        "answer": "3 meses",
+        "options": [
+          "5 meses",
+          "4 meses",
+          "2 meses",
+          "3 meses"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «3 meses». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Una contratación supera los límites del art. 335. ¿Cuándo se remiten copia y extracto respecto de la formalización?",
+        "answer": "3 meses",
+        "options": [
+          "5 meses",
+          "4 meses",
+          "2 meses",
+          "3 meses"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La copia certificada de la formalización y el extracto del expediente de los contratos que superen los umbrales se remiten dentro de los tres meses siguientes a la formalización."
+      }
+    },
+    {
+      "id": 1200,
+      "before": {
+        "question": "Se adjudica una obra por 600.000 € exactos. ¿Qué umbral utiliza la norma para exigir copia por cuantía?",
+        "answer": "Más de 600.000 €",
+        "options": [
+          "Más de 150.000 €",
+          "Más de 600.000 €",
+          "600.000 € o más",
+          "Más de 450.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «Más de 600.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Un contrato de obras se adjudica por 600.000 € exactos. ¿Exige ese importe por sí solo la remisión de copia certificada y extracto al Tribunal de Cuentas?",
+        "answer": "No, porque no excede de 600.000 €",
+        "options": [
+          "Sí, porque alcanza 600.000 €",
+          "No, porque no excede de 600.000 €",
+          "Sí, porque todos los contratos se remiten individualmente",
+          "No, porque se utiliza exclusivamente el valor estimado"
+        ],
+        "reference": "LCSP art. 335.1",
+        "explanation": "El art. 335.1 exige superar estrictamente el umbral del precio de adjudicación. Es independiente de la obligación de remitir la relación de contratos que proceda."
+      }
+    },
+    {
+      "id": 1204,
+      "before": {
+        "question": "Se adjudica un servicio por 150.000 € exactos. ¿Cuál es el umbral estricto aplicable al envío de copia?",
+        "answer": "Más de 150.000 €",
+        "options": [
+          "150.000 € o más",
+          "Más de 100.000 €",
+          "Más de 450.000 €",
+          "Más de 150.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «Más de 150.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Un contrato de servicios se adjudica por 150.000 € exactos. ¿Exige ese importe por sí solo la remisión de copia certificada y extracto al Tribunal de Cuentas?",
+        "answer": "No, porque no excede de 150.000 €",
+        "options": [
+          "Sí, porque alcanza 150.000 €",
+          "Sí, porque todos los contratos se remiten individualmente",
+          "No, porque se utiliza exclusivamente el valor estimado",
+          "No, porque no excede de 150.000 €"
+        ],
+        "reference": "LCSP art. 335.1",
+        "explanation": "El art. 335.1 exige superar estrictamente el umbral del precio de adjudicación. Es independiente de la obligación de remitir la relación de contratos que proceda."
+      }
+    },
+    {
+      "id": 1206,
+      "before": {
+        "question": "En un acuerdo marco cuyo VE es de exactamente 600.000 €, ¿qué umbral exige el art. 335 para la remisión específica?",
+        "answer": "VE superior a 600.000 €",
+        "options": [
+          "VE igual o superior a 600.000 €",
+          "PBL superior a 216.000 €",
+          "Precio superior a 150.000 €",
+          "VE superior a 600.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «VE superior a 600.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Un acuerdo marco tiene VE de 600.000 euros exactos. ¿Activa por cuantía la remisión específica prevista en el art. 335.1?",
+        "answer": "No; el VE debe ser superior a 600.000 euros",
+        "options": [
+          "Sí; el umbral es inclusivo",
+          "Sí; se aplica el límite de 150.000 euros",
+          "No; el umbral se calcula sobre el PBL con IVA",
+          "No; el VE debe ser superior a 600.000 euros"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "Para acuerdos marco la magnitud es el VE y debe superar estrictamente 600.000 euros; no se confunde con el precio de adjudicación de los contratos."
+      }
+    },
+    {
+      "id": 1199,
+      "before": {
+        "question": "¿Qué precio deben superar obras y concesiones para remitir copia al Tribunal de Cuentas?",
+        "answer": "Más de 600.000 €",
+        "options": [
+          "600.000 € o más",
+          "Más de 450.000 €",
+          "Más de 600.000 €",
+          "Más de 150.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «Más de 600.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué precio deben superar obras y concesiones para remitir copia al Tribunal de Cuentas?",
+        "answer": "Más de 600.000 €",
+        "options": [
+          "600.000 € o más",
+          "Más de 450.000 €",
+          "Más de 600.000 €",
+          "Más de 150.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 1201,
+      "before": {
+        "question": "¿Qué precio deben superar los suministros para remitir copia al Tribunal de Cuentas?",
+        "answer": "Más de 450.000 €",
+        "options": [
+          "450.000 € o más",
+          "Más de 150.000 €",
+          "Más de 450.000 €",
+          "Más de 600.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «Más de 450.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué precio deben superar los suministros para remitir copia al Tribunal de Cuentas?",
+        "answer": "Más de 450.000 €",
+        "options": [
+          "450.000 € o más",
+          "Más de 150.000 €",
+          "Más de 450.000 €",
+          "Más de 600.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 1203,
+      "before": {
+        "question": "¿Qué precio deben superar los servicios para remitir copia al Tribunal de Cuentas?",
+        "answer": "Más de 150.000 €",
+        "options": [
+          "Más de 100.000 €",
+          "150.000 € o más",
+          "Más de 450.000 €",
+          "Más de 150.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «Más de 150.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué precio deben superar los servicios para remitir copia al Tribunal de Cuentas?",
+        "answer": "Más de 150.000 €",
+        "options": [
+          "Más de 100.000 €",
+          "150.000 € o más",
+          "Más de 450.000 €",
+          "Más de 150.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 1205,
+      "before": {
+        "question": "¿Qué magnitud y umbral se usa para remitir acuerdos marco al Tribunal de Cuentas?",
+        "answer": "VE superior a 600.000 €",
+        "options": [
+          "PBL superior a 216.000 €",
+          "VE igual o superior a 600.000 €",
+          "Precio superior a 150.000 €",
+          "VE superior a 600.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «VE superior a 600.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué magnitud y umbral se usa para remitir acuerdos marco al Tribunal de Cuentas?",
+        "answer": "VE superior a 600.000 €",
+        "options": [
+          "PBL superior a 216.000 €",
+          "VE igual o superior a 600.000 €",
+          "Precio superior a 150.000 €",
+          "VE superior a 600.000 €"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 3399,
+      "before": {
+        "question": "¿Qué precio exige copia y extracto al Tribunal de Cuentas en obras y concesiones?",
+        "answer": "Precio de adjudicación superior a 600.000 euros",
+        "options": [
+          "VE superior a 140.000 euros",
+          "PBL superior a 216.000 euros",
+          "Garantía superior a 600.000 euros",
+          "Precio de adjudicación superior a 600.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Base normativa: LCSP art. 335."
+      },
+      "after": {
+        "question": "¿Qué precio exige copia y extracto al Tribunal de Cuentas en obras y concesiones?",
+        "answer": "Precio de adjudicación superior a 600.000 euros",
+        "options": [
+          "VE superior a 140.000 euros",
+          "PBL superior a 216.000 euros",
+          "Garantía superior a 600.000 euros",
+          "Precio de adjudicación superior a 600.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 3400,
+      "before": {
+        "question": "Una obra se adjudica por 600.001 euros: ¿qué límite de remisión rebasa?",
+        "answer": "Precio de adjudicación superior a 600.000 euros",
+        "options": [
+          "VE superior a 140.000 euros",
+          "PBL superior a 216.000 euros",
+          "Precio de adjudicación superior a 600.000 euros",
+          "Garantía superior a 600.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Base normativa: LCSP art. 335."
+      },
+      "after": {
+        "question": "Una obra se adjudica por 600.001 euros: ¿qué límite de remisión rebasa?",
+        "answer": "Precio de adjudicación superior a 600.000 euros",
+        "options": [
+          "VE superior a 140.000 euros",
+          "PBL superior a 216.000 euros",
+          "Precio de adjudicación superior a 600.000 euros",
+          "Garantía superior a 600.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 3401,
+      "before": {
+        "question": "¿Cuál es el umbral de remisión de suministros al Tribunal de Cuentas?",
+        "answer": "Precio de adjudicación superior a 450.000 euros",
+        "options": [
+          "VE superior a 140.000 euros",
+          "Precio de adjudicación superior a 450.000 euros",
+          "PBL igual a 80.000 euros",
+          "Precio igual a 150.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Base normativa: LCSP art. 335."
+      },
+      "after": {
+        "question": "¿Cuál es el umbral de remisión de suministros al Tribunal de Cuentas?",
+        "answer": "Precio de adjudicación superior a 450.000 euros",
+        "options": [
+          "VE superior a 140.000 euros",
+          "Precio de adjudicación superior a 450.000 euros",
+          "PBL igual a 80.000 euros",
+          "Precio igual a 150.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 3402,
+      "before": {
+        "question": "Un suministro adjudicado por 450.001 euros debe remitirse: ¿qué límite supera?",
+        "answer": "Precio de adjudicación superior a 450.000 euros",
+        "options": [
+          "Precio de adjudicación superior a 450.000 euros",
+          "VE superior a 140.000 euros",
+          "PBL igual a 80.000 euros",
+          "Precio igual a 150.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Base normativa: LCSP art. 335."
+      },
+      "after": {
+        "question": "Un suministro adjudicado por 450.001 euros debe remitirse: ¿qué límite supera?",
+        "answer": "Precio de adjudicación superior a 450.000 euros",
+        "options": [
+          "Precio de adjudicación superior a 450.000 euros",
+          "VE superior a 140.000 euros",
+          "PBL igual a 80.000 euros",
+          "Precio igual a 150.000 euros"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 3403,
+      "before": {
+        "question": "¿Qué magnitud rige el umbral de remisión de acuerdos marco al Tribunal de Cuentas?",
+        "answer": "Valor estimado superior a 600.000 euros",
+        "options": [
+          "Precio de adjudicación superior a 150.000 euros",
+          "Valor estimado superior a 600.000 euros",
+          "Presupuesto con IVA superior a 450.000 euros",
+          "Ninguna magnitud monetaria"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Base normativa: LCSP art. 335."
+      },
+      "after": {
+        "question": "¿Qué magnitud rige el umbral de remisión de acuerdos marco al Tribunal de Cuentas?",
+        "answer": "Valor estimado superior a 600.000 euros",
+        "options": [
+          "Precio de adjudicación superior a 150.000 euros",
+          "Valor estimado superior a 600.000 euros",
+          "Presupuesto con IVA superior a 450.000 euros",
+          "Ninguna magnitud monetaria"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 3404,
+      "before": {
+        "question": "Un acuerdo marco tiene VE 600.001 euros: ¿qué magnitud se emplea para la remisión?",
+        "answer": "Valor estimado superior a 600.000 euros",
+        "options": [
+          "Valor estimado superior a 600.000 euros",
+          "Precio de adjudicación superior a 150.000 euros",
+          "Presupuesto con IVA superior a 450.000 euros",
+          "Ninguna magnitud monetaria"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Base normativa: LCSP art. 335."
+      },
+      "after": {
+        "question": "Un acuerdo marco tiene VE 600.001 euros: ¿qué magnitud se emplea para la remisión?",
+        "answer": "Valor estimado superior a 600.000 euros",
+        "options": [
+          "Valor estimado superior a 600.000 euros",
+          "Precio de adjudicación superior a 150.000 euros",
+          "Presupuesto con IVA superior a 450.000 euros",
+          "Ninguna magnitud monetaria"
+        ],
+        "reference": "LCSP art. 335",
+        "explanation": "Art. 335.1: precio de adjudicación superior a 600.000 euros en obras y concesiones, a 450.000 en suministros y a 150.000 en servicios y contratos administrativos especiales; para acuerdos marco se usa VE superior a 600.000 euros."
+      }
+    },
+    {
+      "id": 1243,
+      "before": {
+        "question": "¿Cuál es el mínimo de ejecución ordinario para cambiar composición de UTE tras formalización?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Al menos 20 %",
+          "Al menos 5 %",
+          "Más del 50 %",
+          "Al menos 10 %"
+        ],
+        "reference": "LCSP 69",
+        "explanation": "La respuesta prevista es «Al menos 20 %». Fundamento: LCSP 69. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Cuál es el mínimo de ejecución ordinario para cambiar composición de UTE en un contrato que no sea de concesión tras formalización?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Al menos 20 %",
+          "Al menos 5 %",
+          "Más del 50 %",
+          "Al menos 10 %"
+        ],
+        "reference": "LCSP art. 69.9.a",
+        "explanation": "El art. 69.9.a exige autorización previa, al menos 20 % del importe ejecutado y los requisitos de solvencia o clasificación y capacidad. En concesiones se exige haber explotado al menos una quinta parte del plazo."
+      }
+    },
+    {
+      "id": 1244,
+      "before": {
+        "question": "Se pretende modificar una UTE adjudicataria una vez formalizado el contrato. ¿Qué porcentaje general de ejecución es exigible?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Más del 50 %",
+          "Al menos 10 %",
+          "Al menos 5 %",
+          "Al menos 20 %"
+        ],
+        "reference": "LCSP 69",
+        "explanation": "La respuesta prevista es «Al menos 20 %». Fundamento: LCSP 69. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Se pretende modificar una UTE en un contrato que no sea de concesión adjudicataria una vez formalizado el contrato. ¿Qué porcentaje general de ejecución es exigible?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Más del 50 %",
+          "Al menos 10 %",
+          "Al menos 5 %",
+          "Al menos 20 %"
+        ],
+        "reference": "LCSP art. 69.9.a",
+        "explanation": "El art. 69.9.a exige autorización previa, al menos 20 % del importe ejecutado y los requisitos de solvencia o clasificación y capacidad. En concesiones se exige haber explotado al menos una quinta parte del plazo."
+      }
+    },
+    {
+      "id": 3433,
+      "before": {
+        "question": "¿Qué ejecución mínima general se contempla para cambios autorizados de composición UTE tras formalización?",
+        "answer": "Al menos 20 por ciento del importe",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Ninguna ejecución",
+          "Al menos 20 por ciento del importe"
+        ],
+        "reference": "LCSP art. 69",
+        "explanation": "Base normativa: LCSP art. 69."
+      },
+      "after": {
+        "question": "¿Qué ejecución mínima general se contempla para cambios autorizados de composición UTE en un contrato que no sea de concesión tras formalización?",
+        "answer": "Al menos 20 por ciento del importe",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Ninguna ejecución",
+          "Al menos 20 por ciento del importe"
+        ],
+        "reference": "LCSP art. 69.9.a",
+        "explanation": "El art. 69.9.a exige autorización previa, al menos 20 % del importe ejecutado y los requisitos de solvencia o clasificación y capacidad. En concesiones se exige haber explotado al menos una quinta parte del plazo."
+      }
+    },
+    {
+      "id": 3434,
+      "before": {
+        "question": "Una UTE ya formalizada propone alterar integrantes: ¿qué ejecución mínima del contrato se exige como regla?",
+        "answer": "Al menos 20 por ciento del importe",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Al menos 20 por ciento del importe",
+          "Ninguna ejecución"
+        ],
+        "reference": "LCSP art. 69",
+        "explanation": "Base normativa: LCSP art. 69."
+      },
+      "after": {
+        "question": "Una UTE en un contrato que no sea de concesión ya formalizada propone alterar integrantes: ¿qué ejecución mínima del contrato se exige como regla?",
+        "answer": "Al menos 20 por ciento del importe",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Al menos 20 por ciento del importe",
+          "Ninguna ejecución"
+        ],
+        "reference": "LCSP art. 69.9.a",
+        "explanation": "El art. 69.9.a exige autorización previa, al menos 20 % del importe ejecutado y los requisitos de solvencia o clasificación y capacidad. En concesiones se exige haber explotado al menos una quinta parte del plazo."
+      }
+    },
+    {
+      "id": 3435,
+      "before": {
+        "question": "¿En concesiones, a qué corresponde el quinto exigido para cambio de miembros de UTE?",
+        "answer": "Un quinto del plazo de duración",
+        "options": [
+          "Un quinto del IVA",
+          "Un quinto del plazo de duración",
+          "Un quinto de la garantía provisional",
+          "Un quinto del número de licitadores"
+        ],
+        "reference": "LCSP art. 69",
+        "explanation": "Base normativa: LCSP art. 69."
+      },
+      "after": {
+        "question": "¿En concesiones, a qué corresponde el quinto exigido para cambio de miembros de UTE?",
+        "answer": "Un quinto del plazo de duración",
+        "options": [
+          "Un quinto del IVA",
+          "Un quinto del plazo de duración",
+          "Un quinto de la garantía provisional",
+          "Un quinto del número de licitadores"
+        ],
+        "reference": "LCSP art. 69.9.a",
+        "explanation": "En concesiones se exige la explotación de al menos una quinta parte del plazo de duración, además de autorización y demás requisitos legales."
+      }
+    },
+    {
+      "id": 3436,
+      "before": {
+        "question": "Una UTE concesionaria pide cambiar miembros tras formalización: ¿qué parámetro del quinto importa?",
+        "answer": "Un quinto del plazo de duración",
+        "options": [
+          "Un quinto del plazo de duración",
+          "Un quinto del IVA",
+          "Un quinto de la garantía provisional",
+          "Un quinto del número de licitadores"
+        ],
+        "reference": "LCSP art. 69",
+        "explanation": "Base normativa: LCSP art. 69."
+      },
+      "after": {
+        "question": "Una UTE concesionaria pide cambiar miembros tras formalización: ¿qué parámetro del quinto importa?",
+        "answer": "Un quinto del plazo de duración",
+        "options": [
+          "Un quinto del plazo de duración",
+          "Un quinto del IVA",
+          "Un quinto de la garantía provisional",
+          "Un quinto del número de licitadores"
+        ],
+        "reference": "LCSP art. 69.9.a",
+        "explanation": "En concesiones se exige la explotación de al menos una quinta parte del plazo de duración, además de autorización y demás requisitos legales."
+      }
+    },
+    {
+      "id": 1251,
+      "before": {
+        "question": "Para calcular el valor estimado de un contrato, ¿cómo se consideran las prórrogas previstas?",
+        "answer": "Toda la duración potencial, incluidas prórrogas previstas",
+        "options": [
+          "Se computa solo el plazo inicial, aunque existan prórrogas previstas",
+          "Se computan únicamente las prórrogas que ya estén acordadas antes de adjudicar",
+          "Se computa solo la primera prórroga aunque se hayan previsto varias",
+          "Toda la duración potencial, incluidas prórrogas previstas"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El artículo 101.2.a) LCSP exige computar cualquier opción eventual y las prórrogas previstas al determinar el valor estimado."
+      },
+      "after": {
+        "question": "Para calcular el valor estimado de un contrato, ¿cómo se consideran las prórrogas previstas?",
+        "answer": "Toda la duración potencial, incluidas prórrogas previstas",
+        "options": [
+          "Se computa solo el plazo inicial, aunque existan prórrogas previstas",
+          "Se computan únicamente las prórrogas que ya estén acordadas antes de adjudicar",
+          "Se computa solo la primera prórroga aunque se hayan previsto varias",
+          "Toda la duración potencial, incluidas prórrogas previstas"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1252,
+      "before": {
+        "question": "Un contrato tiene tres años iniciales y una prórroga prevista de dos. ¿Qué período contempla el VE en general?",
+        "answer": "5 años",
+        "options": [
+          "3 años",
+          "2 años",
+          "5 años",
+          "4 años"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "Tres años de duración inicial más dos de prórroga prevista: el período potencial computable a efectos del valor estimado es de cinco años (art. 101.2.a LCSP)."
+      },
+      "after": {
+        "question": "Un contrato tiene tres años iniciales y una prórroga prevista de dos. ¿Qué período contempla el VE en general?",
+        "answer": "5 años",
+        "options": [
+          "3 años",
+          "2 años",
+          "5 años",
+          "4 años"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1291,
+      "before": {
+        "question": "Un servicio de 100.000 € anuales sin IVA se contrata 3 años iniciales, con 1 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "400.000 €",
+        "options": [
+          "300.000 €",
+          "400.000 €",
+          "363.000 €",
+          "484.000 €"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El valor estimado incluye 4 anualidades sin IVA: 100.000 € × 4 = 400.000 €."
+      },
+      "after": {
+        "question": "Un servicio de 100.000 € anuales sin IVA se contrata 3 años iniciales, con 1 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "400.000 €",
+        "options": [
+          "300.000 €",
+          "400.000 €",
+          "363.000 €",
+          "484.000 €"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1292,
+      "before": {
+        "question": "Un servicio de 80.000 € anuales sin IVA se contrata 2 años iniciales, con 2 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "320.000 €",
+        "options": [
+          "193.600 €",
+          "320.000 €",
+          "387.200 €",
+          "160.000 €"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El valor estimado incluye 4 anualidades sin IVA: 80.000 € × 4 = 320.000 €."
+      },
+      "after": {
+        "question": "Un servicio de 80.000 € anuales sin IVA se contrata 2 años iniciales, con 2 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "320.000 €",
+        "options": [
+          "193.600 €",
+          "320.000 €",
+          "387.200 €",
+          "160.000 €"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1293,
+      "before": {
+        "question": "Un servicio de 125.000 € anuales sin IVA se contrata 2 años iniciales, con 1 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "375.000 €",
+        "options": [
+          "250.000 €",
+          "375.000 €",
+          "453.750 €",
+          "302.500 €"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El valor estimado incluye 3 anualidades sin IVA: 125.000 € × 3 = 375.000 €."
+      },
+      "after": {
+        "question": "Un servicio de 125.000 € anuales sin IVA se contrata 2 años iniciales, con 1 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "375.000 €",
+        "options": [
+          "250.000 €",
+          "375.000 €",
+          "453.750 €",
+          "302.500 €"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1294,
+      "before": {
+        "question": "Un servicio de 60.000 € anuales sin IVA se contrata 4 años iniciales, con 1 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "300.000 €",
+        "options": [
+          "300.000 €",
+          "240.000 €",
+          "363.000 €",
+          "290.400 €"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El valor estimado incluye 5 anualidades sin IVA: 60.000 € × 5 = 300.000 €."
+      },
+      "after": {
+        "question": "Un servicio de 60.000 € anuales sin IVA se contrata 4 años iniciales, con 1 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "300.000 €",
+        "options": [
+          "300.000 €",
+          "240.000 €",
+          "363.000 €",
+          "290.400 €"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1295,
+      "before": {
+        "question": "Un servicio de 130.000 € anuales sin IVA se contrata por 1 año inicial, con 3 años de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "520.000 €",
+        "options": [
+          "629.200 €",
+          "130.000 €",
+          "520.000 €",
+          "157.300 €"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El valor estimado incluye 4 anualidades sin IVA: 130.000 € × 4 = 520.000 €."
+      },
+      "after": {
+        "question": "Un servicio de 130.000 € anuales sin IVA se contrata por 1 año inicial, con 3 años de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "520.000 €",
+        "options": [
+          "629.200 €",
+          "130.000 €",
+          "520.000 €",
+          "157.300 €"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1296,
+      "before": {
+        "question": "Un servicio de 75.000 € anuales sin IVA se contrata 3 años iniciales, con 2 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "375.000 €",
+        "options": [
+          "272.250 €",
+          "225.000 €",
+          "453.750 €",
+          "375.000 €"
+        ],
+        "reference": "LCSP 101",
+        "explanation": "El valor estimado incluye 5 anualidades sin IVA: 75.000 € × 5 = 375.000 €."
+      },
+      "after": {
+        "question": "Un servicio de 75.000 € anuales sin IVA se contrata 3 años iniciales, con 2 de prórroga prevista. Sin otras opciones, ¿cuál es el VE?",
+        "answer": "375.000 €",
+        "options": [
+          "272.250 €",
+          "225.000 €",
+          "453.750 €",
+          "375.000 €"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+      }
+    },
+    {
+      "id": 1297,
+      "before": {
+        "question": "Se licita un suministro de 3 años iniciales por 100.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "363.000 €",
+        "options": [
+          "309.000 €",
+          "363.000 €",
+          "330.000 €",
+          "300.000 €"
+        ],
+        "reference": "LCSP 100",
+        "explanation": "El PBL inicial incluye el IVA: 300.000 € × 1,21 = 363.000 €."
+      },
+      "after": {
+        "question": "Se licita un suministro de 3 años iniciales por 100.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "363.000 €",
+        "options": [
+          "309.000 €",
+          "363.000 €",
+          "330.000 €",
+          "300.000 €"
+        ],
+        "reference": "LCSP arts. 100 y 101",
+        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+      }
+    },
+    {
+      "id": 1298,
+      "before": {
+        "question": "Se licita un suministro de 2 años iniciales por 50.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "121.000 €",
+        "options": [
+          "110.000 €",
+          "103.000 €",
+          "121.000 €",
+          "100.000 €"
+        ],
+        "reference": "LCSP 100",
+        "explanation": "El PBL inicial incluye el IVA: 100.000 € × 1,21 = 121.000 €."
+      },
+      "after": {
+        "question": "Se licita un suministro de 2 años iniciales por 50.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "121.000 €",
+        "options": [
+          "110.000 €",
+          "103.000 €",
+          "121.000 €",
+          "100.000 €"
+        ],
+        "reference": "LCSP arts. 100 y 101",
+        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+      }
+    },
+    {
+      "id": 1299,
+      "before": {
+        "question": "Se licita un suministro de 2 años iniciales por 90.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "217.800 €",
+        "options": [
+          "198.000 €",
+          "217.800 €",
+          "185.400 €",
+          "180.000 €"
+        ],
+        "reference": "LCSP 100",
+        "explanation": "El PBL inicial incluye el IVA: 180.000 € × 1,21 = 217.800 €."
+      },
+      "after": {
+        "question": "Se licita un suministro de 2 años iniciales por 90.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "217.800 €",
+        "options": [
+          "198.000 €",
+          "217.800 €",
+          "185.400 €",
+          "180.000 €"
+        ],
+        "reference": "LCSP arts. 100 y 101",
+        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+      }
+    },
+    {
+      "id": 1300,
+      "before": {
+        "question": "Se licita un suministro de 3 años iniciales por 80.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "290.400 €",
+        "options": [
+          "247.200 €",
+          "264.000 €",
+          "290.400 €",
+          "240.000 €"
+        ],
+        "reference": "LCSP 100",
+        "explanation": "El PBL inicial incluye el IVA: 240.000 € × 1,21 = 290.400 €."
+      },
+      "after": {
+        "question": "Se licita un suministro de 3 años iniciales por 80.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "290.400 €",
+        "options": [
+          "247.200 €",
+          "264.000 €",
+          "290.400 €",
+          "240.000 €"
+        ],
+        "reference": "LCSP arts. 100 y 101",
+        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+      }
+    },
+    {
+      "id": 1301,
+      "before": {
+        "question": "Se licita un suministro por 1 año inicial a razón de 60.000 € anuales sin IVA (tipo de IVA del 21 %), sin prórrogas incluidas en el presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "72.600 €",
+        "options": [
+          "72.600 €",
+          "66.000 €",
+          "61.800 €",
+          "60.000 €"
+        ],
+        "reference": "LCSP 100",
+        "explanation": "El PBL inicial incluye el IVA: 60.000 € × 1,21 = 72.600 €."
+      },
+      "after": {
+        "question": "Se licita un suministro por 1 año inicial a razón de 60.000 € anuales sin IVA (tipo de IVA del 21 %), sin prórrogas incluidas en el presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "72.600 €",
+        "options": [
+          "72.600 €",
+          "66.000 €",
+          "61.800 €",
+          "60.000 €"
+        ],
+        "reference": "LCSP arts. 100 y 101",
+        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+      }
+    },
+    {
+      "id": 1302,
+      "before": {
+        "question": "Se licita un suministro de 2 años iniciales por 110.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "266.200 €",
+        "options": [
+          "226.600 €",
+          "242.000 €",
+          "220.000 €",
+          "266.200 €"
+        ],
+        "reference": "LCSP 100",
+        "explanation": "El PBL inicial incluye el IVA: 220.000 € × 1,21 = 266.200 €."
+      },
+      "after": {
+        "question": "Se licita un suministro de 2 años iniciales por 110.000 € anuales sin IVA (tipo de IVA 21 %), sin prórrogas dentro del presupuesto inicial. ¿Cuál es el PBL inicial?",
+        "answer": "266.200 €",
+        "options": [
+          "226.600 €",
+          "242.000 €",
+          "220.000 €",
+          "266.200 €"
+        ],
+        "reference": "LCSP arts. 100 y 101",
+        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+      }
+    },
+    {
+      "id": 1257,
+      "before": {
+        "question": "¿Cuánto debe haberse ejecutado normalmente para revisar precios?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Al menos 10 %",
+          "Al menos 20 %",
+          "Al menos 5 %",
+          "Más del 50 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "La respuesta prevista es «Al menos 20 %». Fundamento: LCSP 103. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Cuánto debe haberse ejecutado normalmente para revisar precios?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Al menos 10 %",
+          "Al menos 20 %",
+          "Al menos 5 %",
+          "Más del 50 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 1258,
+      "before": {
+        "question": "La revisión ordinaria de precios de obras exige, sin excepciones especiales, ¿qué avance mínimo?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Al menos 20 %",
+          "Al menos 5 %",
+          "Más del 50 %",
+          "Al menos 10 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "La respuesta prevista es «Al menos 20 %». Fundamento: LCSP 103. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "La revisión ordinaria de precios de obras exige, sin excepciones especiales, ¿qué avance mínimo?",
+        "answer": "Al menos 20 %",
+        "options": [
+          "Al menos 20 %",
+          "Al menos 5 %",
+          "Más del 50 %",
+          "Al menos 10 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 1259,
+      "before": {
+        "question": "Conforme al artículo 103.5 LCSP, ¿qué plazo debe haber transcurrido normalmente desde la formalización para proceder a la revisión periódica y predeterminada de precios?",
+        "answer": "1 año desde formalización",
+        "options": [
+          "2 años desde la formalización",
+          "1 año desde formalización",
+          "1 año desde la adjudicación",
+          "6 meses desde la formalización"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Como regla general, debe transcurrir un año desde la formalización y haberse ejecutado al menos el 20 % del importe; el artículo 103.5 prevé excepciones para suministros de energía y para el requisito porcentual en concesiones de servicios."
+      },
+      "after": {
+        "question": "Conforme al artículo 103.5 LCSP, ¿qué plazo debe haber transcurrido normalmente desde la formalización para proceder a la revisión periódica y predeterminada de precios?",
+        "answer": "1 año desde formalización",
+        "options": [
+          "2 años desde la formalización",
+          "1 año desde formalización",
+          "1 año desde la adjudicación",
+          "6 meses desde la formalización"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 1260,
+      "before": {
+        "question": "En un contrato de obras susceptible de revisión periódica y predeterminada de precios, se ha ejecutado el 30 % y han transcurrido diez meses desde su formalización. ¿Cuántos meses faltan para cumplir el requisito temporal general del artículo 103 de la LCSP?",
+        "answer": "2 meses",
+        "options": [
+          "1 mes",
+          "3 meses",
+          "2 meses",
+          "6 meses"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "El artículo 103.5 de la LCSP exige, como regla general y cuando proceda la revisión, al menos el 20 % ejecutado y que haya transcurrido un año desde la formalización (con las excepciones legales). Ya han pasado diez meses: faltan dos meses para alcanzar el requisito temporal. Cumplirlo no garantiza por sí solo que proceda revisar precios."
+      },
+      "after": {
+        "question": "En un contrato de obras susceptible de revisión periódica y predeterminada de precios, se ha ejecutado el 30 % y han transcurrido diez meses desde su formalización. ¿Cuántos meses faltan para cumplir el requisito temporal general del artículo 103 de la LCSP?",
+        "answer": "2 meses",
+        "options": [
+          "1 mes",
+          "3 meses",
+          "2 meses",
+          "6 meses"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 3455,
+      "before": {
+        "question": "¿Qué plazo mínimo temporal general rige para revisar precios?",
+        "answer": "Un año desde formalización",
+        "options": [
+          "Cinco años desde adjudicación",
+          "Un año desde formalización",
+          "Tres meses de publicidad",
+          "Diez años de explotación"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Base normativa: LCSP art. 103.5."
+      },
+      "after": {
+        "question": "¿Qué plazo mínimo temporal general rige para revisar precios?",
+        "answer": "Un año desde formalización",
+        "options": [
+          "Cinco años desde adjudicación",
+          "Un año desde formalización",
+          "Tres meses de publicidad",
+          "Diez años de explotación"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 3456,
+      "before": {
+        "question": "Una obra lleva ocho meses desde formalización y tiene 25 % ejecutado: ¿qué requisito ordinario falta?",
+        "answer": "Un año desde formalización",
+        "options": [
+          "Un año desde formalización",
+          "Cinco años desde adjudicación",
+          "Tres meses de publicidad",
+          "Diez años de explotación"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Base normativa: LCSP art. 103.5."
+      },
+      "after": {
+        "question": "Una obra lleva ocho meses desde formalización y tiene 25 % ejecutado: ¿qué requisito ordinario falta?",
+        "answer": "Un año desde formalización",
+        "options": [
+          "Un año desde formalización",
+          "Cinco años desde adjudicación",
+          "Tres meses de publicidad",
+          "Diez años de explotación"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 3457,
+      "before": {
+        "question": "¿Qué ejecución mínima general se exige para revisar precios?",
+        "answer": "Al menos 20 por ciento ejecutado",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Ejecución íntegra",
+          "Al menos 20 por ciento ejecutado"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Base normativa: LCSP art. 103.5."
+      },
+      "after": {
+        "question": "¿Qué ejecución mínima general se exige para revisar precios?",
+        "answer": "Al menos 20 por ciento ejecutado",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Ejecución íntegra",
+          "Al menos 20 por ciento ejecutado"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 3458,
+      "before": {
+        "question": "Un contrato de obras solo tiene 15 % ejecutado después de dos años: ¿qué porcentaje ordinario falta?",
+        "answer": "Al menos 20 por ciento ejecutado",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Al menos 20 por ciento ejecutado",
+          "Ejecución íntegra"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Base normativa: LCSP art. 103.5."
+      },
+      "after": {
+        "question": "Un contrato de obras solo tiene 15 % ejecutado después de dos años: ¿qué porcentaje ordinario falta?",
+        "answer": "Al menos 20 por ciento ejecutado",
+        "options": [
+          "Al menos 5 por ciento",
+          "Al menos 50 por ciento",
+          "Al menos 20 por ciento ejecutado",
+          "Ejecución íntegra"
+        ],
+        "reference": "LCSP art. 103.5",
+        "explanation": "Art. 103.5: cuando procede revisión periódica y predeterminada, regla general de al menos 20 % ejecutado y un año desde formalización; el suministro de energía está exceptuado y en concesiones de servicios no se exige el 20 %."
+      }
+    },
+    {
+      "id": 1261,
+      "before": {
+        "question": "¿Qué proporción del PBL deben superar conjuntamente materias primas, bienes intermedios y energía para ciertos supuestos de revisión?",
+        "answer": "Más del 20 %",
+        "options": [
+          "Más del 50 %",
+          "Más del 20 %",
+          "Exactamente el 10 %",
+          "Más del 5 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "La respuesta prevista es «Más del 20 %». Fundamento: LCSP 103. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "¿Qué proporción del PBL deben superar conjuntamente materias primas, bienes intermedios y energía para ciertos supuestos de revisión?",
+        "answer": "Más del 20 %",
+        "options": [
+          "Más del 50 %",
+          "Más del 20 %",
+          "Exactamente el 10 %",
+          "Más del 5 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Art. 103.2: previa justificación, en los contratos distintos de las categorías expresamente previstas puede admitirse revisión aun con recuperación inferior a cinco años si materias primas, bienes intermedios y energía superan conjuntamente el 20 % del PBL. Solo afecta a esa fracción."
+      }
+    },
+    {
+      "id": 1262,
+      "before": {
+        "question": "Los materiales y la energía superan una proporción del PBL y pueden activar revisión excepcional justificada de esa parte. ¿Cuál?",
+        "answer": "Más del 20 %",
+        "options": [
+          "Más del 20 %",
+          "Exactamente el 10 %",
+          "Más del 5 %",
+          "Más del 50 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "La respuesta prevista es «Más del 20 %». Fundamento: LCSP 103. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Los materiales y la energía superan una proporción del PBL y pueden activar revisión excepcional justificada de esa parte. ¿Cuál?",
+        "answer": "Más del 20 %",
+        "options": [
+          "Más del 20 %",
+          "Exactamente el 10 %",
+          "Más del 5 %",
+          "Más del 50 %"
+        ],
+        "reference": "LCSP 103",
+        "explanation": "Art. 103.2: previa justificación, en los contratos distintos de las categorías expresamente previstas puede admitirse revisión aun con recuperación inferior a cinco años si materias primas, bienes intermedios y energía superan conjuntamente el 20 % del PBL. Solo afecta a esa fracción."
+      }
+    },
+    {
+      "id": 3445,
+      "before": {
+        "question": "¿Qué es el precio del contrato?",
+        "answer": "Precio cierto del contrato",
+        "options": [
+          "Valor estimado en abstracto",
+          "Solo presupuesto de todas las prórrogas",
+          "Garantía complementaria",
+          "Precio cierto del contrato"
+        ],
+        "reference": "LCSP art. 102",
+        "explanation": "Base normativa: LCSP art. 102."
+      },
+      "after": {
+        "question": "¿Cómo debe establecerse el precio de los contratos del sector público conforme al artículo 102.1?",
+        "answer": "Como precio cierto, abonado en función de la prestación realmente ejecutada y de lo pactado",
+        "options": [
+          "Como el valor estimado íntegro, aunque no se ejecute la prestación",
+          "Como el límite máximo de gasto del PBL con independencia de la oferta",
+          "Como el coste definitivo determinado unilateralmente por el contratista",
+          "Como precio cierto, abonado en función de la prestación realmente ejecutada y de lo pactado"
+        ],
+        "reference": "LCSP art. 102.1",
+        "explanation": "El precio cierto es la contraprestación contractual; se diferencia de las magnitudes de planificación PBL y VE."
+      }
+    },
+    {
+      "id": 3447,
+      "before": {
+        "question": "¿Cuándo pueden establecerse precios unitarios?",
+        "answer": "Precio unitario",
+        "options": [
+          "Precio a tanto alzado",
+          "Precio unitario",
+          "Precio provisional sin máximo",
+          "Concesión de tarifas"
+        ],
+        "reference": "LCSP art. 102",
+        "explanation": "Base normativa: LCSP art. 102."
+      },
+      "after": {
+        "question": "¿A qué pueden referirse los precios unitarios de un contrato, conforme al artículo 102.4?",
+        "answer": "A los componentes de la prestación o a las unidades entregadas o ejecutadas",
+        "options": [
+          "Exclusivamente a la totalidad de la prestación",
+          "A los componentes de la prestación o a las unidades entregadas o ejecutadas",
+          "Exclusivamente a la parte no ejecutada del contrato",
+          "Al porcentaje de garantía definitiva"
+        ],
+        "reference": "LCSP art. 102.4",
+        "explanation": "El precio unitario retribuye componentes o unidades; el tanto alzado se aplica a la totalidad o a parte de las prestaciones."
+      }
+    },
+    {
+      "id": 3462,
+      "before": {
+        "question": "El órgano quiere exigir provisional de modo automático sin motivar interés público: ¿es conforme a ley?",
+        "answer": "Es excepcional y requiere justificación",
+        "options": [
+          "Siempre obligatoria",
+          "Obligatoria para contratos SARA",
+          "Siempre igual a cinco por ciento",
+          "Es excepcional y requiere justificación"
+        ],
+        "reference": "LCSP art. 106",
+        "explanation": "Base normativa: LCSP art. 106."
+      },
+      "after": {
+        "question": "¿Puede exigirse con carácter general garantía provisional automática, sin motivación en el expediente?",
+        "answer": "No; solo excepcionalmente, por interés público y con justificación motivada",
+        "options": [
+          "Sí, si el contrato es SARA",
+          "Sí, si el importe es inferior al umbral de contrato menor",
+          "Sí, si no se ha previsto garantía complementaria",
+          "No; solo excepcionalmente, por interés público y con justificación motivada"
+        ],
+        "reference": "LCSP art. 106",
+        "explanation": "El art. 106.1 impone la excepcionalidad y la justificación por interés público."
+      }
+    },
+    {
+      "id": 3465,
+      "before": {
+        "question": "¿Qué garantía se exige en el abierto simplificado?",
+        "answer": "No procede la garantía provisional",
+        "options": [
+          "Se exige siempre tres por ciento",
+          "Se exige siempre cinco por ciento",
+          "No procede la garantía provisional",
+          "La exige el Tribunal de Cuentas"
+        ],
+        "reference": "LCSP art. 106",
+        "explanation": "Base normativa: LCSP art. 106."
+      },
+      "after": {
+        "question": "En el procedimiento abierto simplificado ordinario, ¿qué regla rige respecto de la garantía provisional?",
+        "answer": "No procede la garantía provisional",
+        "options": [
+          "Se exige siempre tres por ciento",
+          "Se exige siempre cinco por ciento",
+          "No procede la garantía provisional",
+          "La exige el Tribunal de Cuentas"
+        ],
+        "reference": "LCSP art. 159.4.b",
+        "explanation": "El art. 159.4.b excluye la garantía provisional; el simplificado abreviado del art. 159.6 también excluye la definitiva."
+      }
+    },
+    {
+      "id": 3473,
+      "before": {
+        "question": "¿Las concesiones siguen siempre el porcentaje general del cinco por ciento?",
+        "answer": "Cuantía del PCAP según naturaleza, importancia y duración",
+        "options": [
+          "Siempre cinco por ciento sin matices",
+          "Siempre tres por ciento de PBL",
+          "Cuantía del PCAP según naturaleza, importancia y duración",
+          "Importe libre fijado por licitador"
+        ],
+        "reference": "LCSP art. 107.4",
+        "explanation": "Base normativa: LCSP art. 107.4."
+      },
+      "after": {
+        "question": "¿Cómo se fija la garantía definitiva en las concesiones de obras y de servicios?",
+        "answer": "En el PCAP, atendiendo a su naturaleza, importancia y duración",
+        "options": [
+          "Siempre el 5 % del precio final ofertado sin excepción",
+          "Siempre el 3 % del PBL sin IVA",
+          "En el PCAP, atendiendo a su naturaleza, importancia y duración",
+          "Siempre el 5 % del valor estimado de la concesión"
+        ],
+        "reference": "LCSP art. 107.4",
+        "explanation": "El art. 107.4 contiene una regla específica para concesiones, no la fórmula ordinaria del 5 %."
+      }
+    },
+    {
+      "id": 3475,
+      "before": {
+        "question": "¿En qué procedimiento no se exige garantía definitiva por regla especial?",
+        "answer": "No se requiere",
+        "options": [
+          "No se requiere",
+          "Se exige obligatoriamente cinco por ciento",
+          "Se exige diez por ciento",
+          "La aporta cada licitador al presentar oferta"
+        ],
+        "reference": "LCSP art. 159.6",
+        "explanation": "Base normativa: LCSP art. 159.6."
+      },
+      "after": {
+        "question": "¿En qué procedimiento se excluye expresamente la exigencia de garantía definitiva por el artículo 159.6?",
+        "answer": "Abierto simplificado abreviado",
+        "options": [
+          "Abierto simplificado abreviado",
+          "Abierto ordinario",
+          "Restringido",
+          "Abierto simplificado ordinario del art. 159.4"
+        ],
+        "reference": "LCSP art. 159.6",
+        "explanation": "La exención específica pertenece al procedimiento del art. 159.6; no se extiende automáticamente al simplificado ordinario."
+      }
+    },
+    {
+      "id": 3476,
+      "before": {
+        "question": "Se tramita abierto simplificado abreviado del 159.6: ¿qué ocurre con la definitiva?",
+        "answer": "No se requiere",
+        "options": [
+          "Se exige obligatoriamente cinco por ciento",
+          "No se requiere",
+          "Se exige diez por ciento",
+          "La aporta cada licitador al presentar oferta"
+        ],
+        "reference": "LCSP art. 159.6",
+        "explanation": "Base normativa: LCSP art. 159.6."
+      },
+      "after": {
+        "question": "Se tramita abierto simplificado abreviado del 159.6: ¿qué ocurre con la definitiva?",
+        "answer": "No se requiere",
+        "options": [
+          "Se exige obligatoriamente cinco por ciento",
+          "No se requiere",
+          "Se exige diez por ciento",
+          "La aporta cada licitador al presentar oferta"
+        ],
+        "reference": "LCSP art. 159.6",
+        "explanation": "El art. 159.6 establece expresamente que no se requiere la constitución de garantía definitiva."
+      }
+    },
+    {
+      "id": 3477,
+      "before": {
+        "question": "¿Cuánto puede alcanzar la garantía complementaria especial?",
+        "answer": "Cinco por ciento del precio ofertado",
+        "options": [
+          "Quince por ciento adicional",
+          "Veinte por ciento adicional",
+          "Cinco por ciento del precio ofertado",
+          "Tres por ciento del VE"
+        ],
+        "reference": "LCSP art. 107.2",
+        "explanation": "Base normativa: LCSP art. 107.2."
+      },
+      "after": {
+        "question": "¿Cuánto puede alcanzar la garantía complementaria especial?",
+        "answer": "Hasta otro 5 % del precio final ofertado, sin IVA",
+        "options": [
+          "Quince por ciento adicional",
+          "Veinte por ciento adicional",
+          "Hasta otro 5 % del precio final ofertado, sin IVA",
+          "Tres por ciento del VE"
+        ],
+        "reference": "LCSP art. 107.2",
+        "explanation": "En casos especiales, el PCAP puede establecer una garantía complementaria de hasta otro 5 % del precio final ofertado, IVA excluido; la garantía total puede alcanzar el 10 %."
+      }
+    },
+    {
+      "id": 3478,
+      "before": {
+        "question": "Un contrato requiere garantía complementaria motivada: ¿qué tope adicional se permite?",
+        "answer": "Cinco por ciento del precio ofertado",
+        "options": [
+          "Quince por ciento adicional",
+          "Veinte por ciento adicional",
+          "Tres por ciento del VE",
+          "Cinco por ciento del precio ofertado"
+        ],
+        "reference": "LCSP art. 107.2",
+        "explanation": "Base normativa: LCSP art. 107.2."
+      },
+      "after": {
+        "question": "Un contrato requiere garantía complementaria motivada: ¿qué tope adicional se permite?",
+        "answer": "Hasta otro 5 % del precio final ofertado, sin IVA",
+        "options": [
+          "Quince por ciento adicional",
+          "Veinte por ciento adicional",
+          "Tres por ciento del VE",
+          "Hasta otro 5 % del precio final ofertado, sin IVA"
+        ],
+        "reference": "LCSP art. 107.2",
+        "explanation": "En casos especiales, el PCAP puede establecer una garantía complementaria de hasta otro 5 % del precio final ofertado, IVA excluido; la garantía total puede alcanzar el 10 %."
+      }
+    },
+    {
+      "id": 3491,
+      "before": {
+        "question": "¿Qué plazo reducido existe para ciertas PYMES y contratos en devolución excepcional?",
+        "answer": "Seis meses",
+        "options": [
+          "Seis meses",
+          "Un año",
+          "Dos años",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 111.5",
+        "explanation": "Base normativa: LCSP art. 111.5."
+      },
+      "after": {
+        "question": "¿Qué plazo reducido existe para ciertas PYMES y contratos en devolución excepcional?",
+        "answer": "Seis meses",
+        "options": [
+          "Seis meses",
+          "Un año",
+          "Dos años",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 111.5",
+        "explanation": "El plazo se reduce de un año a seis meses si el VE es inferior a un millón en obras o a 100.000 euros en otros contratos, o si la empresa es una PYME no controlada por otra que no cumpla esos requisitos; además deben concurrir las circunstancias del art. 111.5."
+      }
+    },
+    {
+      "id": 3492,
+      "before": {
+        "question": "Sin recepción o liquidación por causa ajena al contratista, una pyme elegible puede obtener reducción de plazo: ¿a cuánto?",
+        "answer": "Seis meses",
+        "options": [
+          "Un año",
+          "Seis meses",
+          "Dos años",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 111.5",
+        "explanation": "Base normativa: LCSP art. 111.5."
+      },
+      "after": {
+        "question": "Sin recepción o liquidación por causa ajena al contratista, una pyme elegible puede obtener reducción de plazo: ¿a cuánto?",
+        "answer": "Seis meses",
+        "options": [
+          "Un año",
+          "Seis meses",
+          "Dos años",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 111.5",
+        "explanation": "El plazo se reduce de un año a seis meses si el VE es inferior a un millón en obras o a 100.000 euros en otros contratos, o si la empresa es una PYME no controlada por otra que no cumpla esos requisitos; además deben concurrir las circunstancias del art. 111.5."
+      }
+    }
+  ]
+}
