@@ -973,7 +973,7 @@
           "Más del 10 % del valor estimado",
           "Más del 10 % del precio inicial sin IVA"
         ],
-        "reference": "LCSP 324",
+        "reference": "LCSP art. 324.4",
         "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
       }
     },
@@ -1000,7 +1000,7 @@
           "Más del 10 % del precio inicial sin IVA",
           "Más del 10 % del valor estimado"
         ],
-        "reference": "LCSP 324",
+        "reference": "LCSP art. 324.4",
         "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
       }
     },
@@ -1027,7 +1027,7 @@
           "Solo adjudicatario",
           "Consejo de Ministros"
         ],
-        "reference": "LCSP art. 324.2",
+        "reference": "LCSP art. 324.4",
         "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
       }
     },
@@ -1054,7 +1054,7 @@
           "Consejo de Ministros",
           "Solo adjudicatario"
         ],
-        "reference": "LCSP art. 324.2",
+        "reference": "LCSP art. 324.4",
         "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
       }
     },
@@ -1991,7 +1991,7 @@
         "explanation": "La respuesta prevista es «Al menos 20 %». Fundamento: LCSP 69. Revisa el supuesto, la base de cálculo y las excepciones."
       },
       "after": {
-        "question": "Se pretende modificar una UTE en un contrato que no sea de concesión adjudicataria una vez formalizado el contrato. ¿Qué porcentaje general de ejecución es exigible?",
+        "question": "Una UTE adjudicataria de un contrato distinto de concesión pretende cambiar sus integrantes tras la formalización. ¿Qué porcentaje mínimo de ejecución se exige?",
         "answer": "Al menos 20 %",
         "options": [
           "Más del 50 %",
@@ -2045,7 +2045,7 @@
         "explanation": "Base normativa: LCSP art. 69."
       },
       "after": {
-        "question": "Una UTE en un contrato que no sea de concesión ya formalizada propone alterar integrantes: ¿qué ejecución mínima del contrato se exige como regla?",
+        "question": "Una UTE adjudicataria de un contrato que no es de concesión propone sustituir a uno de sus integrantes tras la formalización. ¿Qué porcentaje mínimo de ejecución exige la regla general?",
         "answer": "Al menos 20 por ciento del importe",
         "options": [
           "Al menos 5 por ciento",
