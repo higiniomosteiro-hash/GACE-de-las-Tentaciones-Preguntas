@@ -401,13 +401,13 @@
   },
   {
     "id": 900021,
-    "question": "¿Qué regla rige la gratuidad y la asistencia jurídica en las actuaciones del Defensor del Pueblo?",
-    "answer": "Es gratuito y no exige letrado ni procurador",
+    "question": "Según el artículo 15.2 LO 3/1981, ¿qué régimen económico y de asistencia jurídica tienen las actuaciones del Defensor del Pueblo?",
+    "answer": "Son gratuitas para el interesado y no exigen letrado ni procurador",
     "options": [
-      "Es gratuito y no exige letrado ni procurador",
-      "Se cobra una tasa estatal",
-      "Es obligatorio designar procurador",
-      "Se exige un depósito de 100 euros"
+      "Son gratuitas para el interesado y no exigen letrado ni procurador",
+      "Son gratuitas, pero requieren letrado en toda actuación escrita",
+      "Son gratuitas, pero requieren procurador al admitirse la queja",
+      "Exigen letrado y procurador si el interesado no tiene nacionalidad española"
     ],
     "reference": "LO 3/1981 art. 15.2",
     "category": "Organización del Estado",
@@ -416,7 +416,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Conforme al art. 15.2, las actuaciones son gratuitas para el interesado y no resulta obligatoria la asistencia de letrado ni de procurador.",
+    "explanation": "La ley garantiza gratuidad y no exige intervención de letrado ni procurador.",
     "inactive": false
   },
   {
@@ -1141,7 +1141,7 @@
   },
   {
     "id": 900058,
-    "question": "A falta de tutor testamentario, ¿mientras qué condición puede ejercer la tutela el padre o la madre?",
+    "question": "A falta de tutor testamentario, ¿qué condición debe mantener el padre o la madre del Rey menor para ejercer la tutela?",
     "answer": "Permanezca viudo",
     "options": [
       "No tenga otros hijos",
@@ -1156,7 +1156,7 @@
     "format": "memoria",
     "difficulty": 1,
     "source": "BOE-A-1978-31229; CEF Tema 4, noviembre 2026",
-    "explanation": "La viudedad es una condición específica de la tutela legítima, no de la Regencia.",
+    "explanation": "La viudedad es requisito de la tutela legítima; el art. 59.1 no establece ese requisito para la Regencia.",
     "inactive": false
   },
   {
@@ -6701,13 +6701,13 @@
   },
   {
     "id": 900336,
-    "question": "¿Desde qué día se computa el plazo reglamentario de presentación de solicitudes de ingreso en la AGE?",
-    "answer": "el día siguiente a la publicación en el BOE",
+    "question": "Según el artículo 18.1 del RD 364/1995, ¿desde qué día comienza el plazo de presentación de solicitudes de ingreso en la AGE?",
+    "answer": "El día siguiente a la publicación de la convocatoria en el BOE",
     "options": [
-      "el día de aprobación de la OEP",
-      "el mismo día de publicación",
-      "el día del primer ejercicio",
-      "el día siguiente a la publicación en el BOE"
+      "El mismo día de publicación de la convocatoria en el BOE",
+      "El día siguiente a la aprobación de la convocatoria",
+      "El día siguiente a la publicación de la oferta de empleo público en el BOE",
+      "El día siguiente a la publicación de la convocatoria en el BOE"
     ],
     "reference": "RD 364/1995 18.1",
     "category": "RRHH",
@@ -6716,7 +6716,7 @@
     "format": "memoria",
     "difficulty": 1,
     "source": "RD 364/1995 18.1",
-    "explanation": "El plazo de solicitud reglamentario se inicia el día siguiente a la publicación en el BOE (RD 364/1995 18.1).",
+    "explanation": "El inicio se vincula a la publicación de la convocatoria, no a la aprobación de esta ni a la publicación de la OEP. El precepto reglamentario prevé veinte días naturales, sin confundirlo con las reglas específicas aplicables a una convocatoria concreta.",
     "inactive": false
   },
   {
