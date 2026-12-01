@@ -56,7 +56,13 @@
     "correct_option_position_preserved": true,
     "protected_fields_unchanged": true,
     "bank_unchanged": true,
-    "production_changed": false
+    "production_changed": false,
+    "applied_all_401_in_memory": true,
+    "records_before": 5124,
+    "records_after": 5124,
+    "active_before": 4104,
+    "active_after": 4104,
+    "before_matches_base": true
   },
   "sources": [
     "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
@@ -64,5 +70,20 @@
     "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709",
     "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325"
   ],
-  "limits": "No se declara cerrada la lectura jurídica de las 1491 preguntas. Los IDs no modificados mantienen su revisión individual pendiente. Las correcciones son candidatas y requieren validación integral antes de publicar. La LCSP online muestra una actualización posterior al PDF aportado; comprobar el alcance de las reformas antes del cierre."
+  "limits": "No se declara cerrada la lectura jurídica de las 1491 preguntas. Los IDs no modificados mantienen su revisión individual pendiente. Las correcciones son candidatas y requieren validación integral antes de publicar. La LCSP online muestra una actualización posterior al PDF aportado; comprobar el alcance de las reformas antes del cierre.",
+  "final_patch_revisions": [
+    {
+      "name": "lote-006.json",
+      "sha": "cfc240924d2bc2645e7eafffb34a76be56161613"
+    },
+    {
+      "name": "lote-007.json",
+      "sha": "bb6399ef25ce2c97d71015a411ad057368c5bf1b"
+    },
+    {
+      "name": "lote-008.json",
+      "sha": "6845203e63d5c4c83f3963944fae805ceb3d16b6"
+    }
+  ],
+  "inventory_commit": "782aa8cf024b3c0889e2175d124869c9b392f17b"
 }
