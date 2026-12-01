@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción",
+  "edits": [
+    {
+      "id": 1202,
+      "before": {
+        "question": "Se adjudica un suministro por 450.000 € exactos. ¿Qué límite rige para la remisión específica por cuantía?",
+        "answer": "Más de 450.000 €",
+        "options": [
+          "Más de 450.000 €",
+          "Más de 150.000 €",
+          "Más de 600.000 €",
+          "450.000 € o más"
+        ],
+        "reference": "LCSP 335",
+        "explanation": "La respuesta prevista es «Más de 450.000 €». Fundamento: LCSP 335. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Un contrato de suministro se adjudica por un precio de 450.000 € exactos. ¿Debe remitirse copia certificada de la formalización y extracto del expediente al Tribunal de Cuentas por razón de ese importe, según el art. 335.1 LCSP?",
+        "answer": "No, porque el precio de adjudicación debe exceder de 450.000 €",
+        "options": [
+          "No, porque el precio de adjudicación debe exceder de 450.000 €",
+          "Sí, porque el umbral de 450.000 € es inclusivo",
+          "No, porque los suministros tienen el mismo umbral de 600.000 € que las obras",
+          "Sí, porque a los suministros se aplica el límite de 150.000 €"
+        ],
+        "explanation": "El umbral específico de suministros es estrictamente superior a 450.000 €. Esta respuesta no excluye la obligación de remitir la relación de contratos que corresponda.",
+        "reference": "LCSP 335"
+      }
+    },
+    {
+      "id": 3115,
+      "before": {
+        "question": "¿Quiénes pueden protagonizar un conflicto constitucional de atribuciones entre órganos del Estado según la LOTC?",
+        "answer": "Gobierno, Congreso, Senado y Consejo General del Poder Judicial",
+        "options": [
+          "Exclusivamente el Gobierno y las diputaciones provinciales",
+          "Cualquier ayuntamiento y una sociedad privada",
+          "Cualquier juzgado y el Defensor del Pueblo",
+          "Gobierno, Congreso, Senado y Consejo General del Poder Judicial"
+        ],
+        "reference": "LOTC 73",
+        "explanation": "Los cuatro órganos legitimados son los enumerados en el art. 59.1.c, al que remite el procedimiento del art. 73."
+      },
+      "after": {
+        "question": "¿Qué conjunto de órganos recoge el artículo 59.1.c) de la LOTC a efectos de los conflictos entre órganos constitucionales del Estado?",
+        "answer": "Gobierno, Congreso, Senado y Consejo General del Poder Judicial",
+        "options": [
+          "Gobierno, Congreso, Senado y Tribunal Supremo",
+          "Gobierno, Congreso, Senado y Defensor del Pueblo",
+          "Gobierno, Congreso, Consejo de Estado y Consejo General del Poder Judicial",
+          "Gobierno, Congreso, Senado y Consejo General del Poder Judicial"
+        ],
+        "explanation": "El elenco legal está compuesto por el Gobierno, las dos Cámaras y el CGPJ; no incluye al Tribunal Supremo, Consejo de Estado o Defensor del Pueblo.",
+        "reference": "LOTC 73"
+      }
+    },
+    {
+      "id": 3265,
+      "before": {
+        "question": "¿Qué requisito general rige el objeto del contrato de obras?",
+        "answer": "Obra completa",
+        "options": [
+          "Cualquier fragmento siempre",
+          "Solo contratación verbal",
+          "Obra completa",
+          "Solo compra de materiales"
+        ],
+        "reference": "LCSP art. 13.3",
+        "explanation": "Base normativa: LCSP art. 13.3."
+      },
+      "after": {
+        "question": "¿Qué debe comprender, como regla general, un contrato de obras según el artículo 13.3 LCSP?",
+        "answer": "Una obra completa susceptible de ser entregada al uso general o al servicio correspondiente",
+        "options": [
+          "Una obra completa únicamente cuando sea objeto de regulación armonizada",
+          "Una fase de obra aunque no pueda definirse de forma sustancial, sin necesidad de autorización",
+          "Una obra completa susceptible de ser entregada al uso general o al servicio correspondiente",
+          "Solo los elementos principales, aunque falten otros imprescindibles para su utilización"
+        ],
+        "explanation": "La regla general exige todos los elementos precisos para utilizar la obra, sin perjuicio de ampliaciones y las excepciones legales.",
+        "reference": "LCSP art. 13.3"
+      }
+    },
+    {
+      "id": 3266,
+      "before": {
+        "question": "Se pretende licitar solo un fragmento sin utilidad independiente: ¿cuál es la regla ordinaria?",
+        "answer": "Obra completa",
+        "options": [
+          "Cualquier fragmento siempre",
+          "Obra completa",
+          "Solo contratación verbal",
+          "Solo compra de materiales"
+        ],
+        "reference": "LCSP art. 13.3",
+        "explanation": "Base normativa: LCSP art. 13.3."
+      },
+      "after": {
+        "question": "Se pretende contratar separadamente una parte de una obra completa que no es susceptible de utilización independiente. ¿En qué condiciones admite esta posibilidad el artículo 13.3 LCSP, fuera del supuesto de ejecución por la propia Administración?",
+        "answer": "Cuando la parte pueda definirse sustancialmente en un proyecto independiente y preceda autorización motivada del órgano de contratación",
+        "options": [
+          "Cuando el importe de la parte sea inferior al umbral de los contratos menores, sin otros requisitos",
+          "Cuando la parte pueda definirse sustancialmente en un proyecto independiente y preceda autorización motivada del órgano de contratación",
+          "Cuando la mesa de contratación autorice la división, sin necesidad de proyecto independiente",
+          "Cuando la parte represente menos del 20 % del presupuesto, sin autorización previa"
+        ],
+        "explanation": "El artículo 13.3 permite contratar proyectos independientes si las partes pueden utilizarse independientemente o si pueden definirse sustancialmente y precede autorización del órgano de contratación que funde la conveniencia.",
+        "reference": "LCSP art. 13.3"
+      }
+    },
+    {
+      "id": 3310,
+      "before": {
+        "question": "Una obra de poder adjudicador tiene VE exactamente 5.404.000 euros: ¿qué umbral alcanza?",
+        "answer": "5.404.000 euros",
+        "options": [
+          "5.538.000 euros",
+          "5.404.000 euros",
+          "221.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 20; HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 20; HAC/1517/2025."
+      },
+      "after": {
+        "question": "Un poder adjudicador licita un contrato ordinario de obras con valor estimado de 5.404.000 €. Sin concurrir excepciones legales, ¿está sujeto a regulación armonizada en 2026?",
+        "answer": "Sí, porque el umbral de obras incluye 5.404.000 €",
+        "options": [
+          "No, porque el valor estimado debe superar estrictamente los 5.404.000 €",
+          "Sí, porque el umbral de obras incluye 5.404.000 €",
+          "No, porque sigue vigente el umbral de 5.538.000 €",
+          "Sí, porque el umbral de obras es 216.000 €"
+        ],
+        "explanation": "Desde el 1 de enero de 2026 el umbral de obras es 5.404.000 €, incluido ese importe, según art. 20 y Orden HAC/1517/2025.",
+        "reference": "LCSP art. 20; HAC/1517/2025"
+      }
+    },
+    {
+      "id": 3318,
+      "before": {
+        "question": "Se licita en seis lotes una prestación: ¿qué regla se aplica para el umbral general?",
+        "answer": "Sumar VE de todos los lotes",
+        "options": [
+          "Mirar solo el lote más barato",
+          "Sumar VE de todos los lotes",
+          "Contar solo IVA",
+          "Excluir lotes pequeños siempre"
+        ],
+        "reference": "LCSP arts. 20-22",
+        "explanation": "Base normativa: LCSP arts. 20-22."
+      },
+      "after": {
+        "question": "Un poder adjudicador divide un contrato de suministros en seis lotes que se adjudicarán separadamente. ¿Qué valor debe considerar para determinar si se alcanza el umbral de regulación armonizada?",
+        "answer": "Sumar VE de todos los lotes",
+        "options": [
+          "El valor estimado del lote de mayor importe",
+          "Sumar VE de todos los lotes",
+          "La media aritmética de los valores estimados de los seis lotes",
+          "La suma de los valores de los lotes que individualmente alcancen el umbral SARA"
+        ],
+        "explanation": "El umbral se comprueba sobre el valor estimado acumulado de todos los lotes. La posible excepción para determinados lotes es una cuestión posterior.",
+        "reference": "LCSP arts. 21.2 y 101.12"
+      }
+    },
+    {
+      "id": 3449,
+      "before": {
+        "question": "¿Cuándo se usa precio a tanto alzado?",
+        "answer": "Precio a tanto alzado",
+        "options": [
+          "Precio unitario por hora",
+          "Solo revisión extraordinaria",
+          "Garantía definitiva",
+          "Precio a tanto alzado"
+        ],
+        "reference": "LCSP art. 102",
+        "explanation": "Base normativa: LCSP art. 102."
+      },
+      "after": {
+        "question": "Según el artículo 102.4 LCSP, ¿cómo se formula un precio a tanto alzado?",
+        "answer": "Mediante un importe aplicable a la totalidad o a parte de las prestaciones",
+        "options": [
+          "Mediante precios unitarios por cada unidad entregada o ejecutada",
+          "Mediante una revisión automática de precios en función del IPC",
+          "Mediante un porcentaje obligatorio del valor estimado destinado a garantía",
+          "Mediante un importe aplicable a la totalidad o a parte de las prestaciones"
+        ],
+        "explanation": "El precio puede expresarse en términos unitarios o a tanto alzado, referido este último a toda la prestación o a parte de ella.",
+        "reference": "LCSP art. 102"
+      }
+    },
+    {
+      "id": 3461,
+      "before": {
+        "question": "¿Qué regla general rige para exigir garantía provisional?",
+        "answer": "Es excepcional y requiere justificación",
+        "options": [
+          "Siempre obligatoria",
+          "Obligatoria para contratos SARA",
+          "Es excepcional y requiere justificación",
+          "Siempre igual a cinco por ciento"
+        ],
+        "reference": "LCSP art. 106",
+        "explanation": "Base normativa: LCSP art. 106."
+      },
+      "after": {
+        "question": "Según el artículo 106.1 LCSP, ¿cuándo puede el órgano de contratación exigir garantía provisional?",
+        "answer": "Es excepcional y requiere justificación",
+        "options": [
+          "Siempre que el contrato esté sujeto a regulación armonizada, sin motivación adicional",
+          "Cuando el presupuesto base de licitación supere 500.000 €, por ministerio de la ley",
+          "Es excepcional y requiere justificación",
+          "Cuando lo solicite la mesa de contratación, sin que deban motivarse razones de interés público"
+        ],
+        "explanation": "La regla general es no exigirla; excepcionalmente puede exigirse por interés público con motivación en el expediente.",
+        "reference": "LCSP art. 106"
+      }
+    },
+    {
+      "id": 3466,
+      "before": {
+        "question": "Una licitación por abierto simplificado quiere exigir garantía provisional: ¿qué regla rige?",
+        "answer": "No procede la garantía provisional",
+        "options": [
+          "Se exige siempre tres por ciento",
+          "Se exige siempre cinco por ciento",
+          "La exige el Tribunal de Cuentas",
+          "No procede la garantía provisional"
+        ],
+        "reference": "LCSP art. 106",
+        "explanation": "Base normativa: LCSP art. 106."
+      },
+      "after": {
+        "question": "En un procedimiento abierto simplificado del artículo 159 LCSP, ¿procede exigir garantía provisional a los licitadores?",
+        "answer": "No procede la garantía provisional",
+        "options": [
+          "Procede si el órgano de contratación motiva su necesidad por interés público",
+          "Procede obligatoriamente cuando el contrato es de obras",
+          "Procede si el pliego la fija hasta el 3 % del presupuesto base de licitación sin IVA",
+          "No procede la garantía provisional"
+        ],
+        "explanation": "El artículo 159.4.b establece que no procede constituir garantía provisional en este procedimiento; no se aplica la excepción general del art. 106.",
+        "reference": "LCSP art. 159.4.b"
+      }
+    },
+    {
+      "id": 4245,
+      "before": {
+        "question": "En TREBEP, ¿qué artículo regula la reserva a funcionarios del ejercicio de potestades públicas?",
+        "answer": "Artículo 9.2",
+        "options": [
+          "Artículo 10",
+          "Artículo 9.2",
+          "Artículo 8",
+          "Artículo 11"
+        ],
+        "reference": "TREBEP · art. 9.2",
+        "explanation": "El artículo 9.2 de Real Decreto Legislativo 5/2015 regula la reserva a funcionarios del ejercicio de potestades públicas."
+      },
+      "after": {
+        "question": "¿En qué apartado del TREBEP se reserva a los funcionarios públicos el ejercicio de funciones que implican participación directa o indirecta en potestades públicas o salvaguardia de intereses generales?",
+        "answer": "Artículo 9.2",
+        "options": [
+          "Artículo 9.1",
+          "Artículo 9.2",
+          "Artículo 10.1",
+          "Artículo 11.2"
+        ],
+        "explanation": "El artículo 9.2 establece esa reserva; el 9.1 define al funcionario de carrera.",
+        "reference": "TREBEP · art. 9.2"
+      }
+    },
+    {
+      "id": 4468,
+      "before": {
+        "question": "Localiza en CE el precepto dedicado a «la delegación de las Cámaras en las comisiones legislativas permanentes». ¿Qué artículo es?",
+        "answer": "Artículo 75.2",
+        "options": [
+          "Artículo 72",
+          "Artículo 74",
+          "Artículo 75.2",
+          "Artículo 76"
+        ],
+        "reference": "CE · art. 75.2",
+        "explanation": "El artículo 75.2 de la Constitución Española permite a las Cámaras delegar en las comisiones legislativas permanentes la aprobación de proyectos o proposiciones de ley, con los límites constitucionales."
+      },
+      "after": {
+        "question": "¿En qué apartado de la Constitución se permite a las Cámaras delegar en las comisiones legislativas permanentes la aprobación de proyectos o proposiciones de ley?",
+        "answer": "Artículo 75.2",
+        "options": [
+          "Artículo 75.1",
+          "Artículo 75.3",
+          "Artículo 75.2",
+          "Artículo 76.1"
+        ],
+        "explanation": "El 75.2 prevé la delegación y la posibilidad de que el Pleno recabe el debate y votación; el 75.3 recoge las materias excluidas.",
+        "reference": "CE · art. 75.2"
+      }
+    },
+    {
+      "id": 4484,
+      "before": {
+        "question": "Localiza en CE el precepto dedicado a «las bases del régimen estatutario de los funcionarios públicos». ¿Qué artículo es?",
+        "answer": "Artículo 149.1.18.ª",
+        "options": [
+          "Artículo 149.1.18.ª",
+          "Artículo 150.1",
+          "Artículo 150.3",
+          "Artículo 159"
+        ],
+        "reference": "CE · art. 149.1.18.ª",
+        "explanation": "El artículo 149.1.18.ª de Constitución Española regula las bases del régimen estatutario de los funcionarios públicos."
+      },
+      "after": {
+        "question": "¿Qué precepto constitucional atribuye al Estado la competencia sobre las bases del régimen estatutario de los funcionarios públicos?",
+        "answer": "Artículo 149.1.18.ª",
+        "options": [
+          "Artículo 149.1.18.ª",
+          "Artículo 149.1.17.ª",
+          "Artículo 149.1.6.ª",
+          "Artículo 149.1.1.ª"
+        ],
+        "explanation": "El 149.1.18.ª incluye las bases del régimen jurídico de las Administraciones públicas y del régimen estatutario de sus funcionarios.",
+        "reference": "CE · art. 149.1.18.ª"
+      }
+    },
+    {
+      "id": 4503,
+      "before": {
+        "question": "Localiza en LPACAP el precepto dedicado a «la nulidad de disposiciones administrativas contrarias a normas superiores». ¿Qué artículo es?",
+        "answer": "Artículo 47.2",
+        "options": [
+          "Artículo 45",
+          "Artículo 46",
+          "Artículo 48",
+          "Artículo 47.2"
+        ],
+        "reference": "LPACAP · art. 47.2",
+        "explanation": "El artículo 47.2 de Ley 39/2015 regula la nulidad de disposiciones administrativas contrarias a normas superiores."
+      },
+      "after": {
+        "question": "¿En qué apartado de la Ley 39/2015 se establece la nulidad de las disposiciones administrativas que vulneren la Constitución, las leyes u otras disposiciones de rango superior?",
+        "answer": "Artículo 47.2",
+        "options": [
+          "Artículo 47.1",
+          "Artículo 48.1",
+          "Artículo 48.2",
+          "Artículo 47.2"
+        ],
+        "explanation": "El artículo 47.2 se refiere a disposiciones administrativas; el 47.1 enumera supuestos de nulidad de actos administrativos y el 48 regula la anulabilidad.",
+        "reference": "LPACAP · art. 47.2"
+      }
+    }
+  ]
+}
