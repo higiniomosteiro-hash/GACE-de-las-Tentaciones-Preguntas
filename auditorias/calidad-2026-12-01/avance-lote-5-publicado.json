@@ -1,0 +1,1844 @@
+{
+  "date": "2026-12-01",
+  "batch": 5,
+  "base": "bd3b3a570d3f90f8db69ba6448705d01e6b02e52",
+  "status": "publicadas mejoras; revisión editorial avanzada, contraste jurídico individual no completo",
+  "scope": {
+    "tema1": 344,
+    "tema2": 300,
+    "total": 644
+  },
+  "checked_question_and_options": 644,
+  "corrected": 267,
+  "unchanged": 377,
+  "counts": {
+    "Tema 1 · Normativa y personal al servicio de las AAPP": 241,
+    "Tema 2 · Planificación, selección y condición funcionarial": 26
+  },
+  "method": "Lectura de enunciados, claves y distractores. Mejora de explicaciones antiguas, alternativas heterogéneas o equivalentes, referencias y distinción entre reglas básicas y estatales. Revisión selectiva de explicaciones del Tema 2, que ya había sido revisado antes. Contraste con BOE y apuntes de profesor en materias indicadas.",
+  "limits": "No se declara cierre jurídico individual de las 644 explicaciones preexistentes ni se han verificado exhaustivamente todos los reglamentos secundarios o cambios jurisprudenciales. No se ha probado la app. Las preguntas similares intencionales se conservan.",
+  "sources": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2002-11709",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161",
+    "https://www.boe.es/eli/es/o/2023/03/12/hfp266/con",
+    "Tema 1 apuntes profesor.pdf"
+  ],
+  "validation": {
+    "total": 5124,
+    "active": 4104,
+    "unique_ids": 5124,
+    "ids_order_and_correct_option_position_preserved": true,
+    "all_batch_questions_four_distinct_options": true,
+    "all_batch_questions_have_explanation_and_reference": true,
+    "protected_fields_unchanged": true,
+    "changes_outside_batch": 0,
+    "client_test": false
+  },
+  "decisions": [
+    {
+      "id": 1375,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1376,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1377,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1378,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1379,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1381,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1383,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1384,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1385,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1386,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1387,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1388,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1389,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1390,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1391,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1392,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1393,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1394,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1395,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1396,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1397,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1398,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1399,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1400,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1401,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1402,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1403,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1404,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1405,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1406,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1407,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1408,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1409,
+      "fields": [
+        "question",
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1410,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1411,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1412,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1413,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1414,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1415,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1416,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1417,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1418,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1419,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1420,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1421,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1422,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1423,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1424,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1425,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1426,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1427,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1428,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1429,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1430,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1431,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1432,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1433,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1434,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1435,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1436,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1437,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1438,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1439,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1440,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1441,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1442,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1443,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1444,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1445,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1446,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1447,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1448,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1449,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1450,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1451,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1452,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1453,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1454,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1455,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1456,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1457,
+      "fields": [
+        "question",
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1458,
+      "fields": [
+        "question",
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1459,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1460,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1461,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1462,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1463,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1464,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1465,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1466,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1467,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1468,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1469,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1470,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1471,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1472,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1481,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1482,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1483,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1484,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1485,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1486,
+      "fields": [
+        "question",
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1487,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1488,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1489,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1490,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1492,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1493,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1494,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1495,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1496,
+      "fields": [
+        "question",
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1497,
+      "fields": [
+        "question",
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1498,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1499,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1500,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1501,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1502,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1503,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1504,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1505,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1506,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1507,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1508,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1509,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1510,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1511,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1512,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1513,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1514,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1515,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1516,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1517,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1518,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1519,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1520,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1521,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1522,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1523,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1524,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1525,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1526,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1527,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1528,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1529,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1530,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1531,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1532,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1533,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1534,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1535,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1536,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1537,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1538,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1539,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1540,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1541,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1542,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1543,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1544,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1547,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1548,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1549,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1550,
+      "fields": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1551,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1552,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1553,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1554,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1555,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1556,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1557,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1558,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1559,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1560,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1561,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1562,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1563,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1564,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1565,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1566,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1567,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1568,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1569,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1570,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1571,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1572,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1573,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1574,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1575,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1577,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1578,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1579,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1580,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1581,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1582,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1583,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1584,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1585,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1586,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1587,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1588,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1589,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1590,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1591,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1592,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1593,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1594,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1595,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1596,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1597,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1598,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1599,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1600,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1601,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1602,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1603,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1604,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1605,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1606,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1608,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1609,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1610,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1611,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1612,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1613,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1614,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1615,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1616,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1617,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1618,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1619,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1620,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1621,
+      "fields": [
+        "question",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1622,
+      "fields": [
+        "options",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1623,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1624,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1625,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1626,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2675,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2778,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 2780,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 2810,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 900120,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900138,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 900171,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900175,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900176,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900177,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900204,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900205,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900206,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900207,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900210,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900221,
+      "fields": [
+        "question",
+        "answer",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900233,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900250,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900255,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900256,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900264,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 900272,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 900285,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 900298,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 900334,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900356,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900361,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900377,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900399,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900407,
+      "fields": [
+        "reference"
+      ]
+    }
+  ],
+  "next": "Completar comprobación de explicaciones restantes y normas secundarias antes de cerrar lote 5."
+}
