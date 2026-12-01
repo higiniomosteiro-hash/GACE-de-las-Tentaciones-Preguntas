@@ -1,0 +1,1493 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción",
+  "edits": [
+    {
+      "id": 1001,
+      "before": {
+        "question": "¿En qué fecha se aprobó la Ley de Contratos del Sector Público?",
+        "answer": "8 de noviembre de 2017",
+        "options": [
+          "7 de noviembre de 2017",
+          "9 de noviembre de 2017",
+          "8 de noviembre de 2017",
+          "8 de noviembre de 2018"
+        ],
+        "reference": "LCSP, encabezamiento",
+        "explanation": "No hay que confundir la fecha de aprobación con la de publicación en BOE (9 de noviembre)."
+      },
+      "after": {
+        "question": "¿Cuál es la fecha de la Ley 9/2017, de Contratos del Sector Público?",
+        "answer": "8 de noviembre de 2017",
+        "options": [
+          "9 de noviembre de 2017",
+          "8 de noviembre de 2018",
+          "8 de noviembre de 2017",
+          "14 de noviembre de 2011"
+        ],
+        "explanation": "La Ley 9/2017 es de 8 de noviembre de 2017 y se publicó el 9 de noviembre; el texto refundido anterior fue aprobado por RDL 3/2011 de 14 de noviembre.",
+        "reference": "LCSP, encabezamiento"
+      }
+    },
+    {
+      "id": 1002,
+      "before": {
+        "question": "La norma general de contratación pública vigente que estudia el tema es la Ley 9/2017. ¿De qué fecha es?",
+        "answer": "8 de noviembre de 2017",
+        "options": [
+          "7 de noviembre de 2017",
+          "8 de noviembre de 2017",
+          "9 de noviembre de 2017",
+          "8 de noviembre de 2018"
+        ],
+        "reference": "LCSP, encabezamiento",
+        "explanation": "No hay que confundir la fecha de aprobación con la de publicación en BOE (9 de noviembre)."
+      },
+      "after": {
+        "question": "¿En qué fecha se publicó en el BOE la Ley 9/2017, de Contratos del Sector Público?",
+        "answer": "9 de noviembre de 2017",
+        "options": [
+          "8 de noviembre de 2017",
+          "9 de noviembre de 2017",
+          "9 de marzo de 2018",
+          "8 de noviembre de 2018"
+        ],
+        "explanation": "La ley es de 8 de noviembre y se publicó el día 9. Su entrada en vigor general se produjo cuatro meses después.",
+        "reference": "LCSP, encabezamiento"
+      }
+    },
+    {
+      "id": 1003,
+      "before": {
+        "question": "¿Qué dos Directivas transpone directamente la LCSP 9/2017?",
+        "answer": "2014/23/UE y 2014/24/UE",
+        "options": [
+          "2004/18/CE y 2014/25/UE",
+          "2014/18/UE y 2014/23/UE",
+          "2014/24/UE y 2014/25/UE",
+          "2014/23/UE y 2014/24/UE"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "La 2014/25/UE pertenece al paquete, pero no es una de las dos directamente transpuestas por la LCSP."
+      },
+      "after": {
+        "question": "¿Qué Directivas transpone al ordenamiento español la Ley 9/2017, según su título?",
+        "answer": "2014/23/UE y 2014/24/UE",
+        "options": [
+          "2014/24/UE y 2014/25/UE",
+          "2014/23/UE y 2014/25/UE",
+          "2004/17/CE y 2004/18/CE",
+          "2014/23/UE y 2014/24/UE"
+        ],
+        "explanation": "La LCSP transpone las Directivas 2014/23/UE (concesiones) y 2014/24/UE (contratación pública); la 2014/25/UE se refiere a sectores especiales.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 1004,
+      "before": {
+        "question": "La LCSP declara en su preámbulo que incorpora al Derecho español dos Directivas de 2014. ¿Cuáles?",
+        "answer": "2014/23/UE y 2014/24/UE",
+        "options": [
+          "2014/24/UE y 2014/25/UE",
+          "2014/18/UE y 2014/23/UE",
+          "2004/18/CE y 2014/25/UE",
+          "2014/23/UE y 2014/24/UE"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "La 2014/25/UE pertenece al paquete, pero no es una de las dos directamente transpuestas por la LCSP."
+      },
+      "after": {
+        "question": "El paquete europeo de contratación de 2014 incluye tres Directivas. ¿Cuáles identifica expresamente la Ley 9/2017 como objeto de transposición?",
+        "answer": "2014/23/UE y 2014/24/UE",
+        "options": [
+          "2014/24/UE y 2014/25/UE",
+          "2014/23/UE y 2014/25/UE",
+          "2004/17/CE y 2004/18/CE",
+          "2014/23/UE y 2014/24/UE"
+        ],
+        "explanation": "La LCSP transpone las Directivas 2014/23/UE (concesiones) y 2014/24/UE (contratación pública); la 2014/25/UE se refiere a sectores especiales.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 1006,
+      "before": {
+        "question": "Al describir la estructura de la Ley 9/2017, ¿cuántos libros siguen al título preliminar?",
+        "answer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "Los cuatro libros abarcan estructura, contratación de AAPP, otros entes y organización administrativa."
+      },
+      "after": {
+        "question": "¿Qué libro de la LCSP regula los contratos de las Administraciones Públicas?",
+        "answer": "Libro II",
+        "options": [
+          "Libro I",
+          "Libro II",
+          "Libro III",
+          "Libro IV"
+        ],
+        "explanation": "Libro I: configuración y elementos; II: contratos de las AAPP; III: contratos de otros entes; IV: organización administrativa.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 1007,
+      "before": {
+        "question": "¿Qué estrategia de la UE impulsó los objetivos de contratación de la LCSP?",
+        "answer": "Europa 2020",
+        "options": [
+          "Europa 2020",
+          "Agenda de Lisboa 1986",
+          "Europa 2030",
+          "Horizonte Europa 2040"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "La LCSP se enmarca en la estrategia Europa 2020."
+      },
+      "after": {
+        "question": "¿Con qué estrategia europea relaciona el preámbulo de la LCSP la contratación pública?",
+        "answer": "Europa 2020",
+        "options": [
+          "Europa 2020",
+          "Estrategia de Lisboa",
+          "Agenda 2030",
+          "Horizonte 2020"
+        ],
+        "explanation": "El preámbulo identifica la Estrategia Europa 2020 como el marco en el que la contratación pública es un instrumento del mercado interior.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 1008,
+      "before": {
+        "question": "La modernización europea de la contratación pública se vinculó con una estrategia de crecimiento inteligente, sostenible e integrador. Identifíquela.",
+        "answer": "Europa 2020",
+        "options": [
+          "Horizonte Europa 2040",
+          "Europa 2020",
+          "Agenda de Lisboa 1986",
+          "Europa 2030"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "La LCSP se enmarca en la estrategia Europa 2020."
+      },
+      "after": {
+        "question": "Según el preámbulo de la LCSP, ¿en qué estrategia se enmarca el objetivo de crecimiento inteligente, sostenible e integrador?",
+        "answer": "Europa 2020",
+        "options": [
+          "Estrategia de Lisboa",
+          "Europa 2020",
+          "Agenda 2030",
+          "Horizonte 2020"
+        ],
+        "explanation": "El preámbulo identifica la Estrategia Europa 2020 como el marco en el que la contratación pública es un instrumento del mercado interior.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 1011,
+      "before": {
+        "question": "¿Qué valor prima en la selección de la oferta según el artículo 1 LCSP?",
+        "answer": "La oferta económicamente más ventajosa",
+        "options": [
+          "La oferta de menor precio en todo caso",
+          "La oferta económicamente más ventajosa",
+          "La oferta de la empresa con más trabajadores",
+          "La oferta presentada antes"
+        ],
+        "reference": "LCSP art. 1.1",
+        "explanation": "El precio más bajo no constituye por sí solo la regla general."
+      },
+      "after": {
+        "question": "Según el artículo 1.1 LCSP, ¿qué oferta persigue seleccionar la contratación pública?",
+        "answer": "La oferta económicamente más ventajosa",
+        "options": [
+          "La oferta de menor precio con carácter obligatorio",
+          "La oferta económicamente más ventajosa",
+          "La oferta que presente mayor solvencia económica, con independencia de sus criterios de adjudicación",
+          "La oferta de mayor calidad técnica, con independencia de su valoración económica"
+        ],
+        "explanation": "La finalidad legal es la selección de la oferta económicamente más ventajosa, sin identificarla de forma automática con el menor precio ni con la solvencia.",
+        "reference": "LCSP art. 1.1"
+      }
+    },
+    {
+      "id": 1012,
+      "before": {
+        "question": "Señale el criterio de selección que expresa la LCSP en su artículo 1, sin identificarlo necesariamente con la menor oferta económica.",
+        "answer": "La oferta económicamente más ventajosa",
+        "options": [
+          "La oferta de la empresa con más trabajadores",
+          "La oferta económicamente más ventajosa",
+          "La oferta de menor precio en todo caso",
+          "La oferta presentada antes"
+        ],
+        "reference": "LCSP art. 1.1",
+        "explanation": "El precio más bajo no constituye por sí solo la regla general."
+      },
+      "after": {
+        "question": "Un órgano prepara la licitación valorando precio y calidad de la prestación. ¿Qué finalidad expresa el artículo 1.1 LCSP?",
+        "answer": "La oferta económicamente más ventajosa",
+        "options": [
+          "La oferta de menor precio con carácter obligatorio",
+          "La oferta económicamente más ventajosa",
+          "La oferta que presente mayor solvencia económica, con independencia de sus criterios de adjudicación",
+          "La oferta de mayor calidad técnica, con independencia de su valoración económica"
+        ],
+        "explanation": "La finalidad legal es la selección de la oferta económicamente más ventajosa, sin identificarla de forma automática con el menor precio ni con la solvencia.",
+        "reference": "LCSP art. 1.1"
+      }
+    },
+    {
+      "id": 1013,
+      "before": {
+        "question": "¿Cuándo es oneroso un contrato según el artículo 2 LCSP?",
+        "answer": "Es oneroso aunque el beneficio sea indirecto",
+        "options": [
+          "No es oneroso si no existe beneficio inmediato",
+          "Es necesariamente una subvención y no contrato",
+          "Solo es oneroso si hay pago directo",
+          "Es oneroso aunque el beneficio sea indirecto"
+        ],
+        "reference": "LCSP art. 2.1",
+        "explanation": "Basta un beneficio económico directo o indirecto del contratista."
+      },
+      "after": {
+        "question": "¿Qué requisito permite considerar oneroso un contrato del sector público según el artículo 2.1 LCSP?",
+        "answer": "El beneficio económico del contratista puede ser directo o indirecto",
+        "options": [
+          "El beneficio debe proceder necesariamente de un pago directo del órgano contratante",
+          "El beneficio indirecto solo cuenta si el contrato está sujeto a regulación armonizada",
+          "El beneficio indirecto solo cuenta en los contratos de concesión",
+          "El beneficio económico del contratista puede ser directo o indirecto"
+        ],
+        "explanation": "El artículo 2.1 considera oneroso el contrato cuando el contratista obtiene beneficio económico directo o indirecto.",
+        "reference": "LCSP art. 2.1"
+      }
+    },
+    {
+      "id": 1014,
+      "before": {
+        "question": "Una entidad pública contrata un servicio que reporta al empresario un beneficio indirecto. ¿Qué calificación corresponde por ese motivo?",
+        "answer": "Es oneroso aunque el beneficio sea indirecto",
+        "options": [
+          "Es oneroso aunque el beneficio sea indirecto",
+          "Es necesariamente una subvención y no contrato",
+          "Solo es oneroso si hay pago directo",
+          "No es oneroso si no existe beneficio inmediato"
+        ],
+        "reference": "LCSP art. 2.1",
+        "explanation": "Basta un beneficio económico directo o indirecto del contratista."
+      },
+      "after": {
+        "question": "Un empresario obtiene un beneficio económico indirecto de un contrato celebrado por una entidad del artículo 3. ¿Impide ese carácter indirecto que sea oneroso?",
+        "answer": "El beneficio económico del contratista puede ser directo o indirecto",
+        "options": [
+          "El beneficio económico del contratista puede ser directo o indirecto",
+          "El beneficio debe proceder necesariamente de un pago directo del órgano contratante",
+          "El beneficio indirecto solo cuenta si el contrato está sujeto a regulación armonizada",
+          "El beneficio indirecto solo cuenta en los contratos de concesión"
+        ],
+        "explanation": "El artículo 2.1 considera oneroso el contrato cuando el contratista obtiene beneficio económico directo o indirecto.",
+        "reference": "LCSP art. 2.1"
+      }
+    },
+    {
+      "id": 1015,
+      "before": {
+        "question": "¿Qué sistema se utiliza para identificar las prestaciones contractuales?",
+        "answer": "CPV",
+        "options": [
+          "CPV",
+          "DIR3 exclusivamente",
+          "NIF",
+          "CNAE exclusivamente"
+        ],
+        "reference": "LCSP art. 2.4",
+        "explanation": "El Vocabulario Común de Contratos Públicos se abrevia CPV."
+      },
+      "after": {
+        "question": "¿Qué nomenclatura se utiliza para identificar las prestaciones objeto de los contratos de la LCSP?",
+        "answer": "CPV",
+        "options": [
+          "CPV",
+          "CPA",
+          "CNAE",
+          "NACE"
+        ],
+        "explanation": "El CPV es el Vocabulario común de contratos públicos, aprobado por Reglamento (CE) 2195/2002.",
+        "reference": "LCSP art. 2.4"
+      }
+    },
+    {
+      "id": 1016,
+      "before": {
+        "question": "La LCSP exige identificar las prestaciones objeto del contrato mediante una nomenclatura común. ¿Cuál?",
+        "answer": "CPV",
+        "options": [
+          "CPV",
+          "DIR3 exclusivamente",
+          "NIF",
+          "CNAE exclusivamente"
+        ],
+        "reference": "LCSP art. 2.4",
+        "explanation": "El Vocabulario Común de Contratos Públicos se abrevia CPV."
+      },
+      "after": {
+        "question": "¿Qué código debe utilizarse para identificar las prestaciones contractuales conforme al artículo 2.4 LCSP?",
+        "answer": "CPV",
+        "options": [
+          "CPV",
+          "CPA",
+          "CNAE",
+          "NACE"
+        ],
+        "explanation": "El CPV es el Vocabulario común de contratos públicos, aprobado por Reglamento (CE) 2195/2002.",
+        "reference": "LCSP art. 2.4"
+      }
+    },
+    {
+      "id": 1021,
+      "before": {
+        "question": "¿Son las fundaciones públicas poderes adjudicadores a efectos de la LCSP?",
+        "answer": "Poderes adjudicadores",
+        "options": [
+          "Poderes adjudicadores",
+          "Entidades privadas ajenas al sector público",
+          "Administraciones públicas en todo caso",
+          "Órganos de contratación del Estado"
+        ],
+        "reference": "LCSP art. 3.3.b",
+        "explanation": "Una fundación pública es poder adjudicador sin ser necesariamente Administración pública."
+      },
+      "after": {
+        "question": "¿En cuál de las categorías del artículo 3 LCSP se encuadra una fundación pública?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública y poder adjudicador",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "Las fundaciones públicas son poderes adjudicadores por el art. 3.3.b, sin figurar entre las Administraciones Públicas del art. 3.2.",
+        "reference": "LCSP art. 3.3.b"
+      }
+    },
+    {
+      "id": 1022,
+      "before": {
+        "question": "En la clasificación subjetiva legal, las fundaciones públicas tienen, con carácter general, la consideración de:",
+        "answer": "Poderes adjudicadores",
+        "options": [
+          "Órganos de contratación del Estado",
+          "Administraciones públicas en todo caso",
+          "Entidades privadas ajenas al sector público",
+          "Poderes adjudicadores"
+        ],
+        "reference": "LCSP art. 3.3.b",
+        "explanation": "Una fundación pública es poder adjudicador sin ser necesariamente Administración pública."
+      },
+      "after": {
+        "question": "Una fundación pública adjudica un contrato ordinario. ¿Cuál es su clasificación subjetiva a efectos de la LCSP?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Administración pública y poder adjudicador",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público",
+          "Poder adjudicador que no es Administración pública"
+        ],
+        "explanation": "Las fundaciones públicas son poderes adjudicadores por el art. 3.3.b, sin figurar entre las Administraciones Públicas del art. 3.2.",
+        "reference": "LCSP art. 3.3.b"
+      }
+    },
+    {
+      "id": 1025,
+      "before": {
+        "question": "¿La compraventa de un inmueble por un ayuntamiento es, en principio, contrato de suministro LCSP?",
+        "answer": "Negocio patrimonial excluido de la LCSP",
+        "options": [
+          "Contrato de servicios SARA",
+          "Suministro administrativo típico",
+          "Concesión de obras",
+          "Negocio patrimonial excluido de la LCSP"
+        ],
+        "reference": "LCSP art. 9.2",
+        "explanation": "La compraventa de inmuebles está excluida y se rige por legislación patrimonial."
+      },
+      "after": {
+        "question": "¿Cómo se califica la compraventa ordinaria de un inmueble por una Administración a efectos de la LCSP?",
+        "answer": "Negocio patrimonial excluido de la LCSP",
+        "options": [
+          "Contrato privado sujeto a la LCSP",
+          "Contrato administrativo de suministro",
+          "Contrato administrativo especial",
+          "Negocio patrimonial excluido de la LCSP"
+        ],
+        "explanation": "El art. 9.2 excluye las compraventas de bienes inmuebles y remite a la legislación patrimonial.",
+        "reference": "LCSP art. 9.2"
+      }
+    },
+    {
+      "id": 1026,
+      "before": {
+        "question": "Un ayuntamiento adquiere un local mediante compraventa. ¿Qué régimen de partida corresponde?",
+        "answer": "Negocio patrimonial excluido de la LCSP",
+        "options": [
+          "Contrato de servicios SARA",
+          "Suministro administrativo típico",
+          "Concesión de obras",
+          "Negocio patrimonial excluido de la LCSP"
+        ],
+        "reference": "LCSP art. 9.2",
+        "explanation": "La compraventa de inmuebles está excluida y se rige por legislación patrimonial."
+      },
+      "after": {
+        "question": "Un ayuntamiento compra un local ya construido mediante compraventa patrimonial. ¿Qué régimen corresponde a la adquisición?",
+        "answer": "Negocio patrimonial excluido de la LCSP",
+        "options": [
+          "Contrato privado sujeto a la LCSP",
+          "Contrato administrativo de suministro",
+          "Contrato administrativo especial",
+          "Negocio patrimonial excluido de la LCSP"
+        ],
+        "explanation": "El art. 9.2 excluye las compraventas de bienes inmuebles y remite a la legislación patrimonial.",
+        "reference": "LCSP art. 9.2"
+      }
+    },
+    {
+      "id": 1039,
+      "before": {
+        "question": "¿Qué requisito diferencia las concesiones de los contratos de servicios sin riesgo transferido?",
+        "answer": "Transferencia efectiva del riesgo operacional",
+        "options": [
+          "Transferencia efectiva del riesgo operacional",
+          "Gestión realizada por empresa privada",
+          "Existencia de usuarios de la piscina",
+          "Que el servicio sea de interés municipal"
+        ],
+        "reference": "LCSP arts. 14.4 y 15",
+        "explanation": "Cobrar a usuarios no basta: debe existir exposición real a riesgos de demanda o suministro."
+      },
+      "after": {
+        "question": "¿Qué elemento diferencia una concesión de servicios de un contrato ordinario de servicios?",
+        "answer": "Transferencia efectiva del riesgo operacional",
+        "options": [
+          "Transferencia efectiva del riesgo operacional",
+          "Retribución obligatoriamente mediante tarifas pagadas por usuarios",
+          "Asunción exclusiva del riesgo derivado de incumplir el contrato",
+          "Duración necesariamente superior a cinco años"
+        ],
+        "explanation": "El riesgo operacional de demanda, suministro o ambos debe transferirse de manera real; las tarifas o la duración no bastan.",
+        "reference": "LCSP arts. 14.4 y 15"
+      }
+    },
+    {
+      "id": 1040,
+      "before": {
+        "question": "Una empresa cobra tarifas por gestionar una piscina, pero el ayuntamiento le garantiza cubrir todos los costes. ¿Qué dato falta para hablar de concesión?",
+        "answer": "Transferencia efectiva del riesgo operacional",
+        "options": [
+          "Existencia de usuarios de la piscina",
+          "Que el servicio sea de interés municipal",
+          "Transferencia efectiva del riesgo operacional",
+          "Gestión realizada por empresa privada"
+        ],
+        "reference": "LCSP arts. 14.4 y 15",
+        "explanation": "Cobrar a usuarios no basta: debe existir exposición real a riesgos de demanda o suministro."
+      },
+      "after": {
+        "question": "Una empresa gestiona una piscina por un precio que garantiza recuperar inversiones y costes en condiciones normales. ¿Qué elemento falta para que exista concesión?",
+        "answer": "Transferencia efectiva del riesgo operacional",
+        "options": [
+          "Retribución obligatoriamente mediante tarifas pagadas por usuarios",
+          "Asunción exclusiva del riesgo derivado de incumplir el contrato",
+          "Transferencia efectiva del riesgo operacional",
+          "Duración necesariamente superior a cinco años"
+        ],
+        "explanation": "El riesgo operacional de demanda, suministro o ambos debe transferirse de manera real; las tarifas o la duración no bastan.",
+        "reference": "LCSP arts. 14.4 y 15"
+      }
+    },
+    {
+      "id": 1051,
+      "before": {
+        "question": "¿Qué exige el artículo 34.2 para fusionar prestaciones distintas?",
+        "answer": "Vinculación y complementariedad como unidad funcional",
+        "options": [
+          "Que los dos contratistas sean el mismo",
+          "Que cada prestación tenga distinta empresa",
+          "Vinculación y complementariedad como unidad funcional",
+          "Que todos los componentes sean contratos SARA"
+        ],
+        "reference": "LCSP art. 34.2",
+        "explanation": "Las prestaciones han de estar directamente vinculadas y formar una unidad funcional."
+      },
+      "after": {
+        "question": "¿En qué condiciones permite la LCSP fusionar prestaciones de diferente tipo en un contrato mixto?",
+        "answer": "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+        "options": [
+          "Coincidencia de los plazos de ejecución, aunque satisfagan necesidades independientes",
+          "Identidad del órgano de contratación, aunque no guarden relación funcional",
+          "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+          "Que ambas prestaciones alcancen individualmente los umbrales SARA"
+        ],
+        "explanation": "El art. 34.2 exige vinculación directa, complementariedad y tratamiento unitario para satisfacer una necesidad o fin institucional.",
+        "reference": "LCSP art. 34.2"
+      }
+    },
+    {
+      "id": 1052,
+      "before": {
+        "question": "Para un contrato mixto, la mera comodidad administrativa no basta. ¿Qué requisito material exige la LCSP?",
+        "answer": "Vinculación y complementariedad como unidad funcional",
+        "options": [
+          "Que cada prestación tenga distinta empresa",
+          "Vinculación y complementariedad como unidad funcional",
+          "Que los dos contratistas sean el mismo",
+          "Que todos los componentes sean contratos SARA"
+        ],
+        "reference": "LCSP art. 34.2",
+        "explanation": "Las prestaciones han de estar directamente vinculadas y formar una unidad funcional."
+      },
+      "after": {
+        "question": "Un órgano pretende reunir en un contrato suministro de equipos y servicios de mantenimiento. ¿Qué condición material exige el artículo 34.2?",
+        "answer": "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+        "options": [
+          "Coincidencia de los plazos de ejecución, aunque satisfagan necesidades independientes",
+          "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+          "Identidad del órgano de contratación, aunque no guarden relación funcional",
+          "Que ambas prestaciones alcancen individualmente los umbrales SARA"
+        ],
+        "explanation": "El art. 34.2 exige vinculación directa, complementariedad y tratamiento unitario para satisfacer una necesidad o fin institucional.",
+        "reference": "LCSP art. 34.2"
+      }
+    },
+    {
+      "id": 1067,
+      "before": {
+        "question": "¿Cuál es la duración máxima de un contrato menor?",
+        "answer": "1 año, sin prórroga",
+        "options": [
+          "2 años, prorrogables",
+          "1 año, sin prórroga",
+          "5 años incluyendo prórrogas",
+          "6 meses obligatoriamente"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "El contrato menor no puede durar más de un año ni prorrogarse."
+      },
+      "after": {
+        "question": "Como regla general del artículo 29.8 LCSP, ¿cuál es la duración máxima de los contratos menores y qué sucede con su prórroga?",
+        "answer": "Un año como máximo y sin posibilidad de prórroga",
+        "options": [
+          "Un año, admitiéndose prórrogas hasta completar ese límite",
+          "Un año como máximo y sin posibilidad de prórroga",
+          "Dos años, incluidas las prórrogas",
+          "Cinco años, incluidas las prórrogas"
+        ],
+        "explanation": "El art. 29.8 fija la regla de un año y ausencia de prórroga. El art. 29.7 contempla una excepción de duración para determinados servicios complementarios de contratos menores de obras.",
+        "reference": "LCSP art. 29.8"
+      }
+    },
+    {
+      "id": 1068,
+      "before": {
+        "question": "Una administración propone prorrogar un contrato menor un segundo año. ¿Qué regla legal lo impide?",
+        "answer": "1 año, sin prórroga",
+        "options": [
+          "1 año, sin prórroga",
+          "6 meses obligatoriamente",
+          "2 años, prorrogables",
+          "5 años incluyendo prórrogas"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "El contrato menor no puede durar más de un año ni prorrogarse."
+      },
+      "after": {
+        "question": "Un ayuntamiento quiere ampliar mediante prórroga un contrato menor ordinario de suministro de seis meses. ¿Qué regla establece el artículo 29.8?",
+        "answer": "Un año como máximo y sin posibilidad de prórroga",
+        "options": [
+          "Un año como máximo y sin posibilidad de prórroga",
+          "Un año, admitiéndose prórrogas hasta completar ese límite",
+          "Dos años, incluidas las prórrogas",
+          "Cinco años, incluidas las prórrogas"
+        ],
+        "explanation": "El art. 29.8 fija la regla de un año y ausencia de prórroga. El art. 29.7 contempla una excepción de duración para determinados servicios complementarios de contratos menores de obras.",
+        "reference": "LCSP art. 29.8"
+      }
+    },
+    {
+      "id": 1079,
+      "before": {
+        "question": "¿Cuál es el umbral SARA de obras y ambas concesiones en 2026?",
+        "answer": "5.404.000 €",
+        "options": [
+          "6.000.000 €",
+          "4.000.000 €",
+          "5.404.000 €",
+          "5.000.000 €"
+        ],
+        "reference": "LCSP art. 20",
+        "explanation": "En las cuantías del BOE aportado el umbral es igual o superior a 5.404.000 €."
+      },
+      "after": {
+        "question": "¿Cuál es el umbral general de regulación armonizada para obras y concesiones de obras y servicios en 2026?",
+        "answer": "5.404.000 €",
+        "options": [
+          "5.538.000 €",
+          "5.350.000 €",
+          "5.404.000 €",
+          "5.382.000 €"
+        ],
+        "explanation": "El art. 20.1 fija 5.404.000 € desde 2026, incluido ese importe. Las demás cifras corresponden a umbrales de periodos anteriores.",
+        "reference": "LCSP art. 20"
+      }
+    },
+    {
+      "id": 1080,
+      "before": {
+        "question": "Un poder adjudicador prepara una concesión de obras. ¿Desde qué VE, incluido el límite, se activa por cuantía el régimen SARA ordinario?",
+        "answer": "5.404.000 €",
+        "options": [
+          "6.000.000 €",
+          "5.000.000 €",
+          "5.404.000 €",
+          "4.000.000 €"
+        ],
+        "reference": "LCSP art. 20",
+        "explanation": "En las cuantías del BOE aportado el umbral es igual o superior a 5.404.000 €."
+      },
+      "after": {
+        "question": "Un poder adjudicador adjudica una concesión ordinaria de obras con valor estimado de 5.404.000 €. Sin exclusiones del artículo 19.2, ¿está sujeta a regulación armonizada?",
+        "answer": "Sí, porque alcanza exactamente el umbral",
+        "options": [
+          "No, porque debe superar estrictamente el umbral de 5.404.000 €",
+          "No, porque el umbral vigente es 5.538.000 €",
+          "Sí, porque alcanza exactamente el umbral",
+          "Sí, pero solo si el concesionario es una entidad pública"
+        ],
+        "explanation": "El art. 20.1 establece un umbral igual o superior a 5.404.000 €.",
+        "reference": "LCSP art. 20"
+      }
+    },
+    {
+      "id": 1088,
+      "before": {
+        "question": "Un promotor particular ejecuta ciertas obras financiadas por un poder adjudicador. ¿Qué porcentaje de subvención directa debe superar, además del objeto y VE exigidos?",
+        "answer": "Más del 50 %",
+        "options": [
+          "Más del 50 %",
+          "Exactamente el 50 %",
+          "Al menos el 75 %",
+          "Al menos el 25 %"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "La subvención directa ha de ser superior al 50 %, no igual."
+      },
+      "after": {
+        "question": "Además del valor estimado y el objeto de la obra, ¿qué requisito de financiación exige el artículo 23.1 para un contrato subvencionado sujeto a regulación armonizada?",
+        "answer": "Subvención directa de poderes adjudicadores por más del 50 % de su importe",
+        "options": [
+          "Subvención directa de poderes adjudicadores por más del 50 % de su importe",
+          "Subvención directa de poderes adjudicadores por al menos el 50 % de su importe",
+          "Subvención directa o indirecta por más del 50 % de su importe",
+          "Subvención directa por más del 50 % de su importe por cualquier entidad del sector público, sea o no poder adjudicador"
+        ],
+        "explanation": "La ayuda debe ser directa, superior al 50 % y proceder de poderes adjudicadores.",
+        "reference": "LCSP art. 23"
+      }
+    },
+    {
+      "id": 1110,
+      "before": {
+        "question": "Un ayuntamiento contrata un servicio social del anexo IV por VE de 749.999 € sin IVA. ¿Es SARA?",
+        "answer": "No, no alcanza el umbral especial",
+        "options": [
+          "Sí, porque todos los servicios públicos son SARA",
+          "Sí, supera el umbral general local",
+          "No, no alcanza el umbral especial",
+          "Sí, por ser servicio social"
+        ],
+        "reference": "LCSP art. 22.1.c",
+        "explanation": "Para anexo IV el umbral especial es 750.000 €."
+      },
+      "after": {
+        "question": "Un ayuntamiento contrata un servicio social del anexo IV con valor estimado de 749.999 €. Sin otras circunstancias, ¿está sujeto a regulación armonizada?",
+        "answer": "No, no alcanza el umbral especial",
+        "options": [
+          "Sí, porque se aplica el umbral general local de 216.000 €",
+          "Sí, porque el umbral especial es 750.000 € incluyendo el IVA",
+          "No, no alcanza el umbral especial",
+          "No, porque los servicios del anexo IV están excluidos de regulación armonizada cualquiera que sea su valor"
+        ],
+        "explanation": "El umbral especial del anexo IV es 750.000 € de valor estimado; no se aplica el umbral general local.",
+        "reference": "LCSP art. 22.1.c"
+      }
+    },
+    {
+      "id": 1121,
+      "before": {
+        "question": "Un poder adjudicador subvenciona directamente el 60 % del importe de un contrato de construcción de un hospital adjudicado por un particular, con VE de 5.500.000 €. ¿Cabe la calificación del artículo 23.1.a?",
+        "answer": "Sí, contrato subvencionado SARA",
+        "options": [
+          "No, porque lo adjudica un particular",
+          "No, porque la subvención debe alcanzar el 75 %",
+          "No, porque el VE debe alcanzar 6.000.000 €",
+          "Sí, contrato subvencionado SARA"
+        ],
+        "reference": "LCSP art. 23.1.a",
+        "explanation": "Objeto, VE y ayuda directa reúnen las condiciones del art. 23."
+      },
+      "after": {
+        "question": "Un poder adjudicador subvenciona directamente el 60 % del importe de la construcción de un hospital adjudicada por un particular, con valor estimado de 5.500.000 €. ¿Se cumplen los requisitos del artículo 23.1.a?",
+        "answer": "Sí, contrato subvencionado SARA",
+        "options": [
+          "No, porque únicamente pueden adjudicarlos entidades del sector público",
+          "No, porque la subvención directa debe alcanzar al menos el 75 %",
+          "No, porque el umbral de obras subvencionadas es 5.538.000 €",
+          "Sí, contrato subvencionado SARA"
+        ],
+        "explanation": "La construcción de hospitales figura expresamente en el art. 23.1.a; se exige subvención directa superior al 50 % y VE igual o superior a 5.404.000 €.",
+        "reference": "LCSP art. 23.1.a"
+      }
+    },
+    {
+      "id": 1123,
+      "before": {
+        "question": "Un hospital público contrata una concesión de servicios sanitarios, sin ejecución de obras, por 15 años. ¿Es conforme al límite ordinario?",
+        "answer": "No, supera el máximo ordinario de 10 años",
+        "options": [
+          "Sí, por quedar por debajo de 25 años",
+          "Sí, todas las concesiones tienen 40 años",
+          "No, supera el máximo ordinario de 10 años",
+          "Sí, si el empresario se compromete a prorrogar"
+        ],
+        "reference": "LCSP art. 29.6.c",
+        "explanation": "La regla específica sanitaria sin obras tiene tope de diez años."
+      },
+      "after": {
+        "question": "Un hospital público proyecta una concesión de servicios sanitarios sin ejecución de obras de 15 años de duración inicial. ¿Respeta el límite ordinario del artículo 29.6?",
+        "answer": "No, supera el máximo ordinario de 10 años",
+        "options": [
+          "Sí, porque se aplica el máximo de 25 años a todas las concesiones de servicios sin obras",
+          "Sí, porque el máximo es 40 años si contrata una Administración Pública",
+          "No, supera el máximo ordinario de 10 años",
+          "No, porque las concesiones sanitarias no pueden durar más de cinco años en ningún caso"
+        ],
+        "explanation": "El art. 29.6.c fija un máximo ordinario de 10 años para la explotación de servicios sanitarios no comprendida en la letra a).",
+        "reference": "LCSP art. 29.6.c"
+      }
+    },
+    {
+      "id": 1124,
+      "before": {
+        "question": "Un servicio de limpieza lleva 4 años de duración inicial y se pretende prorrogar ordinariamente 2 años, sin excepción de inversiones. ¿Procede?",
+        "answer": "No, la suma supera 5 años",
+        "options": [
+          "Sí, el límite es de 10 años",
+          "No, la suma supera 5 años",
+          "Sí, siempre que haya consentimiento tácito",
+          "Sí, porque cada prórroga dura menos de 3 años"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "4+2 son 6 años y exceden el máximo ordinario de servicios sucesivos."
+      },
+      "after": {
+        "question": "Un servicio de limpieza de cuatro años se pretende prorrogar ordinariamente dos años. No concurren excepciones legales. ¿Es posible?",
+        "answer": "No, la suma supera 5 años",
+        "options": [
+          "Sí, porque el máximo de cinco años se refiere únicamente al plazo inicial",
+          "No, la suma supera 5 años",
+          "Sí, porque el máximo es seis años incluidas las prórrogas",
+          "No, porque los contratos de servicios sucesivos no admiten prórroga"
+        ],
+        "explanation": "El art. 29.4 fija cinco años, incluyendo las posibles prórrogas.",
+        "reference": "LCSP art. 29.4"
+      }
+    },
+    {
+      "id": 3202,
+      "before": {
+        "question": "Una licitación limita artificialmente la concurrencia: ¿qué materia regula el art. 1?",
+        "answer": "Principios y objeto de la contratación",
+        "options": [
+          "Clasificación de empresas",
+          "Principios y objeto de la contratación",
+          "Revisión de precios",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP art. 1",
+        "explanation": "Base normativa: LCSP art. 1."
+      },
+      "after": {
+        "question": "Un órgano configura una licitación para favorecer injustificadamente a un operador. ¿Qué objetivo del artículo 1.1 LCSP resulta directamente comprometido?",
+        "answer": "La salvaguarda de la libre competencia y la igualdad de trato",
+        "options": [
+          "La exigencia de clasificación empresarial en determinados contratos",
+          "La salvaguarda de la libre competencia y la igualdad de trato",
+          "La revisión de precios conforme a fórmulas predeterminadas",
+          "La constitución de garantía definitiva por el adjudicatario"
+        ],
+        "explanation": "El artículo 1.1 exige libre competencia, no discriminación e igualdad de trato.",
+        "reference": "LCSP art. 1"
+      }
+    },
+    {
+      "id": 3204,
+      "before": {
+        "question": "Una pregunta menciona 2014/25/UE entre las transpuestas directamente: ¿qué pareja es correcta?",
+        "answer": "Directivas 2014/23 y 2014/24",
+        "options": [
+          "Directivas 2014/24 y 2014/25",
+          "Directivas 2004/17 y 2004/18",
+          "Directivas 2014/23 y 2014/25",
+          "Directivas 2014/23 y 2014/24"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "Base normativa: Preámbulo LCSP."
+      },
+      "after": {
+        "question": "¿Qué Directiva del paquete de 2014 no figura en el título de la Ley 9/2017 entre las dos que esta transpone?",
+        "answer": "2014/25/UE",
+        "options": [
+          "2014/23/UE",
+          "2014/24/UE",
+          "Tanto 2014/23/UE como 2014/24/UE",
+          "2014/25/UE"
+        ],
+        "explanation": "La LCSP identifica como objeto de transposición 2014/23 y 2014/24; 2014/25 regula los sectores especiales.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 3207,
+      "before": {
+        "question": "¿Qué finalidad de adjudicación destaca el preámbulo de la LCSP?",
+        "answer": "Mejor relación calidad-precio",
+        "options": [
+          "Mejor relación calidad-precio",
+          "Solo menor precio",
+          "Máxima duración del contrato",
+          "Arraigo territorial"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "Base normativa: Preámbulo LCSP."
+      },
+      "after": {
+        "question": "¿Qué finalidad de la adjudicación destaca el preámbulo de la LCSP?",
+        "answer": "Mejor relación calidad-precio",
+        "options": [
+          "Mejor relación calidad-precio",
+          "Menor precio como criterio exclusivo y obligatorio",
+          "Mayor calidad técnica con independencia del coste",
+          "Mayor solvencia empresarial como criterio único de adjudicación"
+        ],
+        "explanation": "La ley persigue obtener una mejor relación calidad-precio, utilizando criterios vinculados al objeto.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 3208,
+      "before": {
+        "question": "Un órgano afirma que siempre debe adjudicar la opción más barata: ¿qué finalidad legal debe considerar?",
+        "answer": "Mejor relación calidad-precio",
+        "options": [
+          "Solo menor precio",
+          "Máxima duración del contrato",
+          "Arraigo territorial",
+          "Mejor relación calidad-precio"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "Base normativa: Preámbulo LCSP."
+      },
+      "after": {
+        "question": "Un órgano sostiene que la única finalidad legal es conseguir el precio más bajo. ¿Qué finalidad destaca en realidad el preámbulo?",
+        "answer": "Mejor relación calidad-precio",
+        "options": [
+          "Menor precio como criterio exclusivo y obligatorio",
+          "Mayor calidad técnica con independencia del coste",
+          "Mayor solvencia empresarial como criterio único de adjudicación",
+          "Mejor relación calidad-precio"
+        ],
+        "explanation": "La ley persigue obtener una mejor relación calidad-precio, utilizando criterios vinculados al objeto.",
+        "reference": "Preámbulo LCSP"
+      }
+    },
+    {
+      "id": 3209,
+      "before": {
+        "question": "¿En qué condición se admiten criterios ambientales y sociales?",
+        "answer": "Vinculación al objeto del contrato",
+        "options": [
+          "Domicilio local",
+          "Exclusividad de pymes",
+          "Vinculación al objeto del contrato",
+          "Valor estimado inferior a 15.000 euros"
+        ],
+        "reference": "LCSP art. 1.3",
+        "explanation": "Base normativa: LCSP art. 1.3."
+      },
+      "after": {
+        "question": "¿Qué condición exige el artículo 1.3 LCSP a los criterios sociales y medioambientales?",
+        "answer": "Vinculación al objeto del contrato",
+        "options": [
+          "Que se refieran a la política general de la empresa, aunque no afecte a la prestación",
+          "Que estén relacionados exclusivamente con la solvencia financiera del licitador",
+          "Vinculación al objeto del contrato",
+          "Que el contrato esté sujeto a regulación armonizada"
+        ],
+        "explanation": "Los criterios sociales y medioambientales han de guardar relación con el objeto del contrato.",
+        "reference": "LCSP art. 1.3"
+      }
+    },
+    {
+      "id": 3210,
+      "before": {
+        "question": "Se puntúa la maquinaria menos contaminante para prestar el servicio: ¿qué condición ha de concurrir?",
+        "answer": "Vinculación al objeto del contrato",
+        "options": [
+          "Domicilio local",
+          "Vinculación al objeto del contrato",
+          "Exclusividad de pymes",
+          "Valor estimado inferior a 15.000 euros"
+        ],
+        "reference": "LCSP art. 1.3",
+        "explanation": "Base normativa: LCSP art. 1.3."
+      },
+      "after": {
+        "question": "Un órgano pretende valorar las emisiones de la maquinaria utilizada durante la ejecución de un servicio. ¿Qué condición exige el artículo 1.3?",
+        "answer": "Vinculación al objeto del contrato",
+        "options": [
+          "Que se refieran a la política general de la empresa, aunque no afecte a la prestación",
+          "Vinculación al objeto del contrato",
+          "Que estén relacionados exclusivamente con la solvencia financiera del licitador",
+          "Que el contrato esté sujeto a regulación armonizada"
+        ],
+        "explanation": "Los criterios sociales y medioambientales han de guardar relación con el objeto del contrato.",
+        "reference": "LCSP art. 1.3"
+      }
+    },
+    {
+      "id": 3211,
+      "before": {
+        "question": "¿Cuándo hay onerosidad según el art. 2?",
+        "answer": "Beneficio económico directo o indirecto",
+        "options": [
+          "Beneficio económico directo o indirecto",
+          "Solo pagos en efectivo",
+          "Solo beneficio del poder adjudicador",
+          "Siempre exige contrato SARA"
+        ],
+        "reference": "LCSP art. 2",
+        "explanation": "Base normativa: LCSP art. 2."
+      },
+      "after": {
+        "question": "¿Qué beneficio determina la onerosidad del contrato según el artículo 2.1 LCSP?",
+        "answer": "Beneficio económico directo o indirecto del contratista",
+        "options": [
+          "Beneficio económico directo o indirecto del contratista",
+          "Beneficio exclusivamente directo del contratista",
+          "Beneficio indirecto únicamente en las concesiones",
+          "Beneficio económico exclusivamente para la entidad contratante"
+        ],
+        "explanation": "La onerosidad se aprecia por el beneficio económico del contratista, directo o indirecto.",
+        "reference": "LCSP art. 2"
+      }
+    },
+    {
+      "id": 3212,
+      "before": {
+        "question": "Una empresa obtiene utilidad económica indirecta por una contratación: ¿qué criterio de onerosidad aplica?",
+        "answer": "Beneficio económico directo o indirecto",
+        "options": [
+          "Solo pagos en efectivo",
+          "Solo beneficio del poder adjudicador",
+          "Siempre exige contrato SARA",
+          "Beneficio económico directo o indirecto"
+        ],
+        "reference": "LCSP art. 2",
+        "explanation": "Base normativa: LCSP art. 2."
+      },
+      "after": {
+        "question": "Un operador obtiene una ventaja económica sin recibir un pago directo del órgano de contratación. ¿Qué criterio permite apreciar la onerosidad?",
+        "answer": "Beneficio económico directo o indirecto del contratista",
+        "options": [
+          "Beneficio exclusivamente directo del contratista",
+          "Beneficio indirecto únicamente en las concesiones",
+          "Beneficio económico exclusivamente para la entidad contratante",
+          "Beneficio económico directo o indirecto del contratista"
+        ],
+        "explanation": "La onerosidad se aprecia por el beneficio económico del contratista, directo o indirecto.",
+        "reference": "LCSP art. 2"
+      }
+    },
+    {
+      "id": 3213,
+      "before": {
+        "question": "¿Qué significa CPV?",
+        "answer": "Vocabulario común de contratos públicos",
+        "options": [
+          "Código provincial de ventas",
+          "Catálogo de precios vigilados",
+          "Vocabulario común de contratos públicos",
+          "Contrato público variable"
+        ],
+        "reference": "LCSP art. 2.4",
+        "explanation": "Base normativa: LCSP art. 2.4."
+      },
+      "after": {
+        "question": "¿Qué significa la sigla CPV en el artículo 2.4 LCSP?",
+        "answer": "Vocabulario común de contratos públicos",
+        "options": [
+          "Clasificación estadística de productos por actividades",
+          "Clasificación nacional de actividades económicas",
+          "Vocabulario común de contratos públicos",
+          "Nomenclatura general de actividades económicas de las Comunidades Europeas"
+        ],
+        "explanation": "El CPV permite identificar las prestaciones objeto de los contratos públicos.",
+        "reference": "LCSP art. 2.4"
+      }
+    },
+    {
+      "id": 3214,
+      "before": {
+        "question": "Se identifica el objeto en un anuncio mediante CPV: ¿qué es?",
+        "answer": "Vocabulario común de contratos públicos",
+        "options": [
+          "Código provincial de ventas",
+          "Vocabulario común de contratos públicos",
+          "Catálogo de precios vigilados",
+          "Contrato público variable"
+        ],
+        "reference": "LCSP art. 2.4",
+        "explanation": "Base normativa: LCSP art. 2.4."
+      },
+      "after": {
+        "question": "¿Qué instrumento europeo aprueba el CPV que la LCSP utiliza para identificar las prestaciones contractuales?",
+        "answer": "Reglamento (CE) 2195/2002",
+        "options": [
+          "Directiva 2014/24/UE",
+          "Reglamento (CE) 2195/2002",
+          "Directiva 2014/23/UE",
+          "Reglamento (UE) 1370/2007"
+        ],
+        "explanation": "El artículo 2.4 remite al Reglamento (CE) 2195/2002 o a la normativa comunitaria que lo sustituya.",
+        "reference": "LCSP art. 2.4"
+      }
+    },
+    {
+      "id": 3215,
+      "before": {
+        "question": "¿Qué relación existe entre AAPP, PA y sector público?",
+        "answer": "AAPP, poder adjudicador y sector público",
+        "options": [
+          "AAPP, poder adjudicador y sector público",
+          "Solo sector público",
+          "Solo poder adjudicador",
+          "Ninguna de las anteriores"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Base normativa: LCSP art. 3."
+      },
+      "after": {
+        "question": "¿Qué relación de inclusión establece el artículo 3 LCSP entre las Administraciones Públicas, los poderes adjudicadores y el sector público?",
+        "answer": "Las Administraciones Públicas son poderes adjudicadores y forman parte del sector público",
+        "options": [
+          "Las Administraciones Públicas son poderes adjudicadores y forman parte del sector público",
+          "Todos los poderes adjudicadores son Administraciones Públicas",
+          "Todas las entidades del sector público son poderes adjudicadores",
+          "Las Administraciones Públicas y los poderes adjudicadores son categorías excluyentes"
+        ],
+        "explanation": "Las Administraciones Públicas integran el conjunto de poderes adjudicadores y este queda dentro del ámbito del sector público.",
+        "reference": "LCSP art. 3"
+      }
+    },
+    {
+      "id": 3217,
+      "before": {
+        "question": "¿Cómo califica la LCSP a un organismo autónomo?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador no AAPP",
+          "Sociedad mercantil",
+          "Administración pública",
+          "Empresa privada"
+        ],
+        "reference": "LCSP art. 3.2",
+        "explanation": "Base normativa: LCSP art. 3.2."
+      },
+      "after": {
+        "question": "¿Cómo califica la LCSP a un organismo autónomo?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Administración pública",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "La entidad está expresamente incluida entre las Administraciones Públicas del artículo 3.2.a; también es poder adjudicador y pertenece al sector público.",
+        "reference": "LCSP art. 3.2"
+      }
+    },
+    {
+      "id": 3218,
+      "before": {
+        "question": "Un organismo autónomo celebra una licitación: ¿qué naturaleza subjetiva tiene?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador no AAPP",
+          "Administración pública",
+          "Sociedad mercantil",
+          "Empresa privada"
+        ],
+        "reference": "LCSP art. 3.2",
+        "explanation": "Base normativa: LCSP art. 3.2."
+      },
+      "after": {
+        "question": "Un organismo autónomo celebra una licitación: ¿qué naturaleza subjetiva tiene?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "La entidad está expresamente incluida entre las Administraciones Públicas del artículo 3.2.a; también es poder adjudicador y pertenece al sector público.",
+        "reference": "LCSP art. 3.2"
+      }
+    },
+    {
+      "id": 3219,
+      "before": {
+        "question": "¿Cómo clasifica la LCSP a las entidades gestoras de la Seguridad Social?",
+        "answer": "Administración pública",
+        "options": [
+          "Administración pública",
+          "Mutua privada",
+          "Sociedad mercantil no PA",
+          "Órgano consultivo"
+        ],
+        "reference": "LCSP art. 3.2",
+        "explanation": "Base normativa: LCSP art. 3.2."
+      },
+      "after": {
+        "question": "¿Cómo clasifica la LCSP a las entidades gestoras de la Seguridad Social?",
+        "answer": "Administración pública",
+        "options": [
+          "Administración pública",
+          "Poder adjudicador que no es Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "La entidad está expresamente incluida entre las Administraciones Públicas del artículo 3.2.a; también es poder adjudicador y pertenece al sector público.",
+        "reference": "LCSP art. 3.2"
+      }
+    },
+    {
+      "id": 3220,
+      "before": {
+        "question": "Una entidad gestora de la Seguridad Social adjudica un servicio: ¿qué condición tiene?",
+        "answer": "Administración pública",
+        "options": [
+          "Mutua privada",
+          "Sociedad mercantil no PA",
+          "Órgano consultivo",
+          "Administración pública"
+        ],
+        "reference": "LCSP art. 3.2",
+        "explanation": "Base normativa: LCSP art. 3.2."
+      },
+      "after": {
+        "question": "Una entidad gestora de la Seguridad Social adjudica un servicio: ¿qué condición tiene?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público",
+          "Administración pública"
+        ],
+        "explanation": "La entidad está expresamente incluida entre las Administraciones Públicas del artículo 3.2.a; también es poder adjudicador y pertenece al sector público.",
+        "reference": "LCSP art. 3.2"
+      }
+    },
+    {
+      "id": 3229,
+      "before": {
+        "question": "¿Qué consideración tienen las universidades públicas?",
+        "answer": "Administración pública",
+        "options": [
+          "Sociedad mercantil",
+          "Mutua colaboradora",
+          "Administración pública",
+          "No poder adjudicador siempre"
+        ],
+        "reference": "LCSP art. 3.2",
+        "explanation": "Base normativa: LCSP art. 3.2."
+      },
+      "after": {
+        "question": "¿Qué consideración tienen las universidades públicas?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Administración pública",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "La entidad está expresamente incluida entre las Administraciones Públicas del artículo 3.2.a; también es poder adjudicador y pertenece al sector público.",
+        "reference": "LCSP art. 3.2"
+      }
+    },
+    {
+      "id": 3230,
+      "before": {
+        "question": "Una universidad pública compra material: ¿cómo la clasifica el art. 3.2?",
+        "answer": "Administración pública",
+        "options": [
+          "Sociedad mercantil",
+          "Administración pública",
+          "Mutua colaboradora",
+          "No poder adjudicador siempre"
+        ],
+        "reference": "LCSP art. 3.2",
+        "explanation": "Base normativa: LCSP art. 3.2."
+      },
+      "after": {
+        "question": "Una universidad pública compra material: ¿cómo la clasifica el art. 3.2?",
+        "answer": "Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "La entidad está expresamente incluida entre las Administraciones Públicas del artículo 3.2.a; también es poder adjudicador y pertenece al sector público.",
+        "reference": "LCSP art. 3.2"
+      }
+    },
+    {
+      "id": 3221,
+      "before": {
+        "question": "¿Qué consideración tienen las mutuas colaboradoras con la Seguridad Social?",
+        "answer": "Poder adjudicador",
+        "options": [
+          "Administración pública territorial",
+          "Tribunal administrativo",
+          "Poder adjudicador",
+          "Empresa siempre no PA"
+        ],
+        "reference": "LCSP art. 3.3",
+        "explanation": "Base normativa: LCSP art. 3.3."
+      },
+      "after": {
+        "question": "¿Qué consideración tienen las mutuas colaboradoras con la Seguridad Social?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Administración pública y poder adjudicador",
+          "Entidad del sector público que no es poder adjudicador",
+          "Poder adjudicador que no es Administración pública",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "Las mutuas colaboradoras y las fundaciones públicas son poderes adjudicadores expresamente enumerados en el artículo 3.3, pero no Administraciones Públicas.",
+        "reference": "LCSP art. 3.3"
+      }
+    },
+    {
+      "id": 3222,
+      "before": {
+        "question": "Una mutua colaboradora adjudica un servicio: ¿cómo se clasifica subjetivamente?",
+        "answer": "Poder adjudicador",
+        "options": [
+          "Administración pública territorial",
+          "Poder adjudicador",
+          "Tribunal administrativo",
+          "Empresa siempre no PA"
+        ],
+        "reference": "LCSP art. 3.3",
+        "explanation": "Base normativa: LCSP art. 3.3."
+      },
+      "after": {
+        "question": "Una mutua colaboradora adjudica un servicio: ¿cómo se clasifica subjetivamente?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Administración pública y poder adjudicador",
+          "Poder adjudicador que no es Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "Las mutuas colaboradoras y las fundaciones públicas son poderes adjudicadores expresamente enumerados en el artículo 3.3, pero no Administraciones Públicas.",
+        "reference": "LCSP art. 3.3"
+      }
+    },
+    {
+      "id": 3223,
+      "before": {
+        "question": "¿Qué condición tienen las fundaciones públicas en la LCSP?",
+        "answer": "Poder adjudicador",
+        "options": [
+          "Poder adjudicador",
+          "Administración territorial",
+          "Órgano judicial",
+          "Persona física contratista"
+        ],
+        "reference": "LCSP art. 3.3",
+        "explanation": "Base normativa: LCSP art. 3.3."
+      },
+      "after": {
+        "question": "¿Qué condición tienen las fundaciones públicas en la LCSP?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública y poder adjudicador",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "Las mutuas colaboradoras y las fundaciones públicas son poderes adjudicadores expresamente enumerados en el artículo 3.3, pero no Administraciones Públicas.",
+        "reference": "LCSP art. 3.3"
+      }
+    },
+    {
+      "id": 3224,
+      "before": {
+        "question": "Una fundación pública no es AAPP: ¿qué carácter tiene conforme al art. 3.3?",
+        "answer": "Poder adjudicador",
+        "options": [
+          "Administración territorial",
+          "Órgano judicial",
+          "Persona física contratista",
+          "Poder adjudicador"
+        ],
+        "reference": "LCSP art. 3.3",
+        "explanation": "Base normativa: LCSP art. 3.3."
+      },
+      "after": {
+        "question": "Una fundación pública no es AAPP: ¿qué carácter tiene conforme al art. 3.3?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Administración pública y poder adjudicador",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público",
+          "Poder adjudicador que no es Administración pública"
+        ],
+        "explanation": "Las mutuas colaboradoras y las fundaciones públicas son poderes adjudicadores expresamente enumerados en el artículo 3.3, pero no Administraciones Públicas.",
+        "reference": "LCSP art. 3.3"
+      }
+    },
+    {
+      "id": 3225,
+      "before": {
+        "question": "¿Toda sociedad mercantil pública es AAPP?",
+        "answer": "No",
+        "options": [
+          "Sí, en todo caso",
+          "Sí, cuando es SARA",
+          "No",
+          "Sí, si hay subvención"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Base normativa: LCSP art. 3."
+      },
+      "after": {
+        "question": "Una sociedad mercantil con capital público mayoritario ejerce una actividad industrial de mercado y no reúne los requisitos del artículo 3.3.d. ¿Qué condición tiene a efectos de la LCSP?",
+        "answer": "Entidad del sector público que no es poder adjudicador",
+        "options": [
+          "Administración pública",
+          "Poder adjudicador no Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "El capital público superior al 50 % puede integrar a la sociedad en el sector público por el art. 3.1.h, sin convertirla por sí solo en PA o AAPP.",
+        "reference": "LCSP art. 3"
+      }
+    },
+    {
+      "id": 3226,
+      "before": {
+        "question": "Una empresa tiene capital público mayoritario: ¿basta para considerarla Administración pública?",
+        "answer": "No",
+        "options": [
+          "Sí, en todo caso",
+          "No",
+          "Sí, cuando es SARA",
+          "Sí, si hay subvención"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Base normativa: LCSP art. 3."
+      },
+      "after": {
+        "question": "Una sociedad mercantil con el 60 % de capital municipal se crea para satisfacer necesidades generales no mercantiles y está controlada por el ayuntamiento. ¿Qué categoría le corresponde?",
+        "answer": "Poder adjudicador no Administración pública",
+        "options": [
+          "Administración pública",
+          "Poder adjudicador no Administración pública",
+          "Entidad del sector público que no es poder adjudicador",
+          "Entidad ajena al sector público"
+        ],
+        "explanation": "Concurre el supuesto del art. 3.3.d y el capital mayoritariamente público del art. 3.1.h; una sociedad mercantil no es AAPP.",
+        "reference": "LCSP art. 3"
+      }
+    },
+    {
+      "id": 3227,
+      "before": {
+        "question": "¿Todo ente del sector público es poder adjudicador?",
+        "answer": "No, no todos son PA",
+        "options": [
+          "No, no todos son PA",
+          "Sí, todos son PA",
+          "Solo existen AAPP",
+          "Solo existen fundaciones"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Base normativa: LCSP art. 3."
+      },
+      "after": {
+        "question": "¿Cuál de las siguientes afirmaciones distingue correctamente sector público y poder adjudicador en la LCSP?",
+        "answer": "Una entidad puede integrar el sector público sin ser poder adjudicador",
+        "options": [
+          "Una entidad puede integrar el sector público sin ser poder adjudicador",
+          "Todas las entidades del sector público son necesariamente poderes adjudicadores",
+          "Solo las Administraciones Públicas pueden ser poderes adjudicadores",
+          "Las fundaciones públicas quedan fuera del sector público si no son Administraciones Públicas"
+        ],
+        "explanation": "El art. 3 distingue tres ámbitos; los poderes adjudicadores son un subconjunto del sector público.",
+        "reference": "LCSP art. 3"
+      }
+    },
+    {
+      "id": 3228,
+      "before": {
+        "question": "Una sociedad pública no reúne requisitos de PA: ¿sigue pudiendo integrar sector público?",
+        "answer": "No, no todos son PA",
+        "options": [
+          "Sí, todos son PA",
+          "Solo existen AAPP",
+          "Solo existen fundaciones",
+          "No, no todos son PA"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Base normativa: LCSP art. 3."
+      },
+      "after": {
+        "question": "Una sociedad mercantil tiene el 75 % del capital de la AGE y realiza exclusivamente actividad mercantil sin reunir el art. 3.3.d. ¿Forma parte del sector público?",
+        "answer": "Sí, aunque no tenga la consideración de poder adjudicador",
+        "options": [
+          "No, porque no es poder adjudicador",
+          "Sí, y es necesariamente Administración Pública",
+          "Sí, y es necesariamente poder adjudicador",
+          "Sí, aunque no tenga la consideración de poder adjudicador"
+        ],
+        "explanation": "El art. 3.1.h determina la inclusión por la participación pública; la condición de poder adjudicador tiene requisitos propios.",
+        "reference": "LCSP art. 3"
+      }
+    }
+  ]
+}
