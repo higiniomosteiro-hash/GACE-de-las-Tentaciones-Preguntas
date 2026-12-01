@@ -1,0 +1,1601 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción",
+  "edits": [
+    {
+      "id": 3233,
+      "before": {
+        "question": "¿Qué regla rige los negocios excluidos de la LCSP?",
+        "answer": "Su normativa especial",
+        "options": [
+          "Siempre a todo el articulado LCSP",
+          "A ninguna norma",
+          "Su normativa especial",
+          "Solo a normas de concesión"
+        ],
+        "reference": "LCSP art. 4",
+        "explanation": "Base normativa: LCSP art. 4."
+      },
+      "after": {
+        "question": "¿Qué régimen establece el artículo 4 LCSP para los negocios jurídicos excluidos?",
+        "answer": "Su normativa especial, aplicando los principios de la LCSP para resolver dudas y lagunas",
+        "options": [
+          "La LCSP íntegramente como norma principal, y su normativa especial con carácter supletorio",
+          "Su normativa especial, sin que puedan aplicarse los principios de la LCSP",
+          "Su normativa especial, aplicando los principios de la LCSP para resolver dudas y lagunas",
+          "El régimen de los contratos administrativos especiales del artículo 25.1.b"
+        ],
+        "explanation": "El artículo 4 remite a la normativa especial de los negocios excluidos y aplica los principios de la LCSP para resolver dudas y lagunas.",
+        "reference": "LCSP art. 4"
+      }
+    },
+    {
+      "id": 3234,
+      "before": {
+        "question": "Un convenio cumple las condiciones para quedar excluido: ¿a qué legislación se somete principalmente?",
+        "answer": "Su normativa especial",
+        "options": [
+          "Siempre a todo el articulado LCSP",
+          "Su normativa especial",
+          "A ninguna norma",
+          "Solo a normas de concesión"
+        ],
+        "reference": "LCSP art. 4",
+        "explanation": "Base normativa: LCSP art. 4."
+      },
+      "after": {
+        "question": "Un convenio reúne las condiciones legales de exclusión de la LCSP. ¿Qué régimen se aplica a sus dudas y lagunas?",
+        "answer": "Su normativa especial, aplicando los principios de la LCSP para resolver dudas y lagunas",
+        "options": [
+          "La LCSP íntegramente como norma principal, y su normativa especial con carácter supletorio",
+          "Su normativa especial, aplicando los principios de la LCSP para resolver dudas y lagunas",
+          "Su normativa especial, sin que puedan aplicarse los principios de la LCSP",
+          "El régimen de los contratos administrativos especiales del artículo 25.1.b"
+        ],
+        "explanation": "El artículo 4 remite a la normativa especial de los negocios excluidos y aplica los principios de la LCSP para resolver dudas y lagunas.",
+        "reference": "LCSP art. 4"
+      }
+    },
+    {
+      "id": 3231,
+      "before": {
+        "question": "¿Qué artículo excluye negocios inmobiliarios patrimoniales?",
+        "answer": "Artículo 9",
+        "options": [
+          "Artículo 9",
+          "Artículo 11",
+          "Artículo 16",
+          "Artículo 27"
+        ],
+        "reference": "LCSP art. 9",
+        "explanation": "Base normativa: LCSP art. 9."
+      },
+      "after": {
+        "question": "¿En qué artículo se regula la exclusión de los negocios patrimoniales relativos a bienes inmuebles?",
+        "answer": "Artículo 9",
+        "options": [
+          "Artículo 9",
+          "Artículo 6",
+          "Artículo 10",
+          "Artículo 11"
+        ],
+        "explanation": "El artículo 9 regula las relaciones jurídicas, negocios y contratos excluidos en el ámbito del dominio público y patrimonial.",
+        "reference": "LCSP art. 9"
+      }
+    },
+    {
+      "id": 3232,
+      "before": {
+        "question": "Un ayuntamiento adquiere un edificio ya construido: ¿qué artículo regula la exclusión patrimonial?",
+        "answer": "Artículo 9",
+        "options": [
+          "Artículo 11",
+          "Artículo 16",
+          "Artículo 27",
+          "Artículo 9"
+        ],
+        "reference": "LCSP art. 9",
+        "explanation": "Base normativa: LCSP art. 9."
+      },
+      "after": {
+        "question": "Un ayuntamiento compra un inmueble ya construido mediante compraventa patrimonial. ¿Qué artículo de la LCSP regula su exclusión?",
+        "answer": "Artículo 9",
+        "options": [
+          "Artículo 6",
+          "Artículo 10",
+          "Artículo 11",
+          "Artículo 9"
+        ],
+        "explanation": "El artículo 9 regula las relaciones jurídicas, negocios y contratos excluidos en el ámbito del dominio público y patrimonial.",
+        "reference": "LCSP art. 9"
+      }
+    },
+    {
+      "id": 3235,
+      "before": {
+        "question": "¿Qué artículo excluye relaciones laborales y funcionariales?",
+        "answer": "Artículo 11",
+        "options": [
+          "Artículo 11",
+          "Artículo 2",
+          "Artículo 18",
+          "Artículo 23"
+        ],
+        "reference": "LCSP art. 11",
+        "explanation": "Base normativa: LCSP art. 11."
+      },
+      "after": {
+        "question": "¿En qué artículo de la LCSP se excluyen la relación de servicio de los funcionarios públicos y los contratos laborales?",
+        "answer": "Artículo 11",
+        "options": [
+          "Artículo 11",
+          "Artículo 6",
+          "Artículo 9",
+          "Artículo 10"
+        ],
+        "explanation": "El artículo 11.1 excluye la relación de servicio de los funcionarios y los contratos regulados en la legislación laboral.",
+        "reference": "LCSP art. 11"
+      }
+    },
+    {
+      "id": 3236,
+      "before": {
+        "question": "La relación de servicio de un funcionario no es contrato LCSP: ¿qué artículo lo regula?",
+        "answer": "Artículo 11",
+        "options": [
+          "Artículo 2",
+          "Artículo 18",
+          "Artículo 23",
+          "Artículo 11"
+        ],
+        "reference": "LCSP art. 11",
+        "explanation": "Base normativa: LCSP art. 11."
+      },
+      "after": {
+        "question": "Un organismo formaliza un contrato de trabajo con un empleado. ¿Qué artículo de la LCSP recoge la exclusión de esta relación?",
+        "answer": "Artículo 11",
+        "options": [
+          "Artículo 6",
+          "Artículo 9",
+          "Artículo 10",
+          "Artículo 11"
+        ],
+        "explanation": "El artículo 11.1 excluye la relación de servicio de los funcionarios y los contratos regulados en la legislación laboral.",
+        "reference": "LCSP art. 11"
+      }
+    },
+    {
+      "id": 3245,
+      "before": {
+        "question": "¿Qué elemento caracteriza la concesión de obras?",
+        "answer": "Explotación y riesgo operacional",
+        "options": [
+          "Pago único sin explotación",
+          "Solo entrega de bienes muebles",
+          "Explotación y riesgo operacional",
+          "Únicamente limpieza"
+        ],
+        "reference": "LCSP art. 14",
+        "explanation": "Base normativa: LCSP art. 14."
+      },
+      "after": {
+        "question": "¿Qué debe comprender el derecho de explotación de una concesión de obras según el artículo 14 LCSP?",
+        "answer": "Transferencia al concesionario de un riesgo operacional real",
+        "options": [
+          "Retribución del contratista exclusivamente mediante tarifas de los usuarios, aun con ingresos garantizados",
+          "Asunción por el contratista de un riesgo limitado al incumplimiento de sus obligaciones de construcción",
+          "Transferencia al concesionario de un riesgo operacional real",
+          "Derecho de explotación acompañado necesariamente de garantía pública de recuperación de inversiones y costes"
+        ],
+        "explanation": "El derecho de explotación implica transferir riesgo operacional real de demanda o de suministro o ambos.",
+        "reference": "LCSP art. 14"
+      }
+    },
+    {
+      "id": 3246,
+      "before": {
+        "question": "Una empresa construye y explota un aparcamiento a riesgo de la demanda: ¿qué diferencia a esta figura?",
+        "answer": "Explotación y riesgo operacional",
+        "options": [
+          "Pago único sin explotación",
+          "Explotación y riesgo operacional",
+          "Solo entrega de bienes muebles",
+          "Únicamente limpieza"
+        ],
+        "reference": "LCSP art. 14",
+        "explanation": "Base normativa: LCSP art. 14."
+      },
+      "after": {
+        "question": "Una empresa construye y explota un aparcamiento. ¿Qué requisito distingue la concesión de obras de un contrato ordinario de obras?",
+        "answer": "Transferencia al concesionario de un riesgo operacional real",
+        "options": [
+          "Retribución del contratista exclusivamente mediante tarifas de los usuarios, aun con ingresos garantizados",
+          "Transferencia al concesionario de un riesgo operacional real",
+          "Asunción por el contratista de un riesgo limitado al incumplimiento de sus obligaciones de construcción",
+          "Derecho de explotación acompañado necesariamente de garantía pública de recuperación de inversiones y costes"
+        ],
+        "explanation": "El derecho de explotación implica transferir riesgo operacional real de demanda o de suministro o ambos.",
+        "reference": "LCSP art. 14"
+      }
+    },
+    {
+      "id": 3247,
+      "before": {
+        "question": "¿Qué distingue la concesión de servicios?",
+        "answer": "Explotación y riesgo operacional",
+        "options": [
+          "Explotación y riesgo operacional",
+          "Entrega de bienes muebles",
+          "Construcción obligatoria de inmueble",
+          "Precio fijo garantizado sin riesgo"
+        ],
+        "reference": "LCSP art. 15",
+        "explanation": "Base normativa: LCSP art. 15."
+      },
+      "after": {
+        "question": "¿Qué elemento caracteriza el derecho de explotación en una concesión de servicios?",
+        "answer": "Transferencia real del riesgo operacional al concesionario",
+        "options": [
+          "Transferencia real del riesgo operacional al concesionario",
+          "Retribución exclusivamente mediante tarifas de los usuarios, con independencia del riesgo",
+          "Garantía de recuperación de costes e inversiones por la Administración",
+          "Necesidad de construir previamente una obra como parte del contrato"
+        ],
+        "explanation": "El art. 15 exige que el derecho de explotación implique la transferencia de riesgo operacional en los términos del art. 14.4.",
+        "reference": "LCSP art. 15"
+      }
+    },
+    {
+      "id": 3248,
+      "before": {
+        "question": "Una empresa explota una piscina y asume la variación de usuarios: ¿qué rasgo exige esta figura?",
+        "answer": "Explotación y riesgo operacional",
+        "options": [
+          "Entrega de bienes muebles",
+          "Construcción obligatoria de inmueble",
+          "Precio fijo garantizado sin riesgo",
+          "Explotación y riesgo operacional"
+        ],
+        "reference": "LCSP art. 15",
+        "explanation": "Base normativa: LCSP art. 15."
+      },
+      "after": {
+        "question": "Una empresa explota una piscina pública y sus ingresos dependen del número de usuarios. ¿Qué elemento es necesario para calificar el contrato como concesión de servicios?",
+        "answer": "Transferencia real del riesgo operacional al concesionario",
+        "options": [
+          "Retribución exclusivamente mediante tarifas de los usuarios, con independencia del riesgo",
+          "Garantía de recuperación de costes e inversiones por la Administración",
+          "Necesidad de construir previamente una obra como parte del contrato",
+          "Transferencia real del riesgo operacional al concesionario"
+        ],
+        "explanation": "El art. 15 exige que el derecho de explotación implique la transferencia de riesgo operacional en los términos del art. 14.4.",
+        "reference": "LCSP art. 15"
+      }
+    },
+    {
+      "id": 3249,
+      "before": {
+        "question": "¿Cuándo se transfiere riesgo operacional real?",
+        "answer": "Riesgo operacional en condiciones normales",
+        "options": [
+          "Beneficio garantizado",
+          "Solo riesgo de impago de IVA",
+          "Riesgo operacional en condiciones normales",
+          "Ausencia de contrato"
+        ],
+        "reference": "LCSP art. 14.4",
+        "explanation": "Base normativa: LCSP art. 14.4."
+      },
+      "after": {
+        "question": "¿Cuándo considera el artículo 14.4 LCSP que se ha asumido riesgo operacional?",
+        "answer": "No está garantizada la recuperación de las inversiones ni la cobertura de los costes de explotación",
+        "options": [
+          "Está garantizada la recuperación íntegra de inversiones y costes, aunque fluctúe la demanda",
+          "El concesionario asume únicamente las penalidades por incumplir sus obligaciones",
+          "No está garantizada la recuperación de las inversiones ni la cobertura de los costes de explotación",
+          "La posible pérdida queda reducida a un riesgo meramente nominal o desdeñable"
+        ],
+        "explanation": "La exposición real a las incertidumbres del mercado no puede reducir la pérdida potencial a algo nominal o desdeñable.",
+        "reference": "LCSP art. 14.4"
+      }
+    },
+    {
+      "id": 3250,
+      "before": {
+        "question": "No se asegura a un concesionario la recuperación de inversiones y costes: ¿qué circunstancia concurre?",
+        "answer": "Riesgo operacional en condiciones normales",
+        "options": [
+          "Beneficio garantizado",
+          "Riesgo operacional en condiciones normales",
+          "Solo riesgo de impago de IVA",
+          "Ausencia de contrato"
+        ],
+        "reference": "LCSP art. 14.4",
+        "explanation": "Base normativa: LCSP art. 14.4."
+      },
+      "after": {
+        "question": "El órgano de contratación pretende transferir riesgo operacional en una concesión. ¿Qué condición debe concurrir en condiciones normales de funcionamiento?",
+        "answer": "No está garantizada la recuperación de las inversiones ni la cobertura de los costes de explotación",
+        "options": [
+          "Está garantizada la recuperación íntegra de inversiones y costes, aunque fluctúe la demanda",
+          "No está garantizada la recuperación de las inversiones ni la cobertura de los costes de explotación",
+          "El concesionario asume únicamente las penalidades por incumplir sus obligaciones",
+          "La posible pérdida queda reducida a un riesgo meramente nominal o desdeñable"
+        ],
+        "explanation": "La exposición real a las incertidumbres del mercado no puede reducir la pérdida potencial a algo nominal o desdeñable.",
+        "reference": "LCSP art. 14.4"
+      }
+    },
+    {
+      "id": 3251,
+      "before": {
+        "question": "¿Qué modalidades de riesgo operacional reconoce la ley?",
+        "answer": "Demanda o suministro o ambos",
+        "options": [
+          "Demanda o suministro o ambos",
+          "Solo penal",
+          "Solo político",
+          "Solo laboral interno"
+        ],
+        "reference": "LCSP art. 14.4",
+        "explanation": "Base normativa: LCSP art. 14.4."
+      },
+      "after": {
+        "question": "¿Qué modalidades de riesgo operacional recoge el artículo 14.4 LCSP?",
+        "answer": "Riesgo de demanda, de suministro o ambos",
+        "options": [
+          "Riesgo de demanda, de suministro o ambos",
+          "Riesgo de demanda y riesgo de construcción necesariamente acumulados",
+          "Riesgo de construcción y de financiación, excluido el de demanda",
+          "Riesgo de demanda exclusivamente, sin admitir el de suministro"
+        ],
+        "explanation": "La demanda se refiere a la demanda real de obras o servicios; el suministro, a la prestación y, en particular, a que no se ajuste a la demanda.",
+        "reference": "LCSP art. 14.4"
+      }
+    },
+    {
+      "id": 3252,
+      "before": {
+        "question": "La explotación depende de usuarios y de disponibilidad de la oferta: ¿qué riesgos pueden existir?",
+        "answer": "Demanda o suministro o ambos",
+        "options": [
+          "Solo penal",
+          "Solo político",
+          "Solo laboral interno",
+          "Demanda o suministro o ambos"
+        ],
+        "reference": "LCSP art. 14.4",
+        "explanation": "Base normativa: LCSP art. 14.4."
+      },
+      "after": {
+        "question": "Un concesionario está expuesto tanto a la utilización efectiva del servicio como a que su prestación se ajuste a la demanda. ¿Qué modalidades reconoce la ley?",
+        "answer": "Riesgo de demanda, de suministro o ambos",
+        "options": [
+          "Riesgo de demanda y riesgo de construcción necesariamente acumulados",
+          "Riesgo de construcción y de financiación, excluido el de demanda",
+          "Riesgo de demanda exclusivamente, sin admitir el de suministro",
+          "Riesgo de demanda, de suministro o ambos"
+        ],
+        "explanation": "La demanda se refiere a la demanda real de obras o servicios; el suministro, a la prestación y, en particular, a que no se ajuste a la demanda.",
+        "reference": "LCSP art. 14.4"
+      }
+    },
+    {
+      "id": 3253,
+      "before": {
+        "question": "¿Cobrar tarifas basta para ser concesionario?",
+        "answer": "No, requiere riesgo operacional",
+        "options": [
+          "Sí, siempre",
+          "Sí, si lo autoriza el alcalde",
+          "No, requiere riesgo operacional",
+          "Solo con duración de 40 años"
+        ],
+        "reference": "LCSP arts. 14-15",
+        "explanation": "Base normativa: LCSP arts. 14-15."
+      },
+      "after": {
+        "question": "¿Es suficiente que el contratista cobre tarifas a los usuarios para que exista una concesión de servicios?",
+        "answer": "No, debe existir una transferencia real del riesgo operacional",
+        "options": [
+          "Sí, porque las tarifas de usuarios bastan para calificar cualquier contrato como concesión",
+          "Sí, si el plazo de explotación es superior a cinco años",
+          "No, debe existir una transferencia real del riesgo operacional",
+          "No, porque en una concesión la retribución debe proceder íntegramente de la Administración"
+        ],
+        "explanation": "Lo decisivo es el riesgo operacional real, no el origen exclusivo de la retribución ni una duración concreta.",
+        "reference": "LCSP arts. 14-15"
+      }
+    },
+    {
+      "id": 3254,
+      "before": {
+        "question": "Una empresa cobra entradas pero se le garantiza recuperar todos los costes: ¿basta para acreditar concesión?",
+        "answer": "No, requiere riesgo operacional",
+        "options": [
+          "Sí, siempre",
+          "No, requiere riesgo operacional",
+          "Sí, si lo autoriza el alcalde",
+          "Solo con duración de 40 años"
+        ],
+        "reference": "LCSP arts. 14-15",
+        "explanation": "Base normativa: LCSP arts. 14-15."
+      },
+      "after": {
+        "question": "Una empresa cobra entradas de una instalación municipal y el contrato le garantiza recuperar inversiones y costes en condiciones normales. ¿Basta el cobro de tarifas para calificarla como concesión?",
+        "answer": "No, debe existir una transferencia real del riesgo operacional",
+        "options": [
+          "Sí, porque las tarifas de usuarios bastan para calificar cualquier contrato como concesión",
+          "No, debe existir una transferencia real del riesgo operacional",
+          "Sí, si el plazo de explotación es superior a cinco años",
+          "No, porque en una concesión la retribución debe proceder íntegramente de la Administración"
+        ],
+        "explanation": "Lo decisivo es el riesgo operacional real, no el origen exclusivo de la retribución ni una duración concreta.",
+        "reference": "LCSP arts. 14-15"
+      }
+    },
+    {
+      "id": 3261,
+      "before": {
+        "question": "¿Qué obras remedian el desgaste normal?",
+        "answer": "Conservación y mantenimiento",
+        "options": [
+          "Gran reparación por accidente",
+          "Primer establecimiento",
+          "Conservación y mantenimiento",
+          "Demolición"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "¿Cómo se clasifican las obras destinadas a reparar el menoscabo producido por el uso natural de un inmueble a lo largo del tiempo?",
+        "answer": "Obras de conservación y mantenimiento",
+        "options": [
+          "Obras de reparación simple",
+          "Obras de gran reparación",
+          "Obras de conservación y mantenimiento",
+          "Obras de reforma"
+        ],
+        "explanation": "Art. 232.5: las obras necesarias para enmendar el desgaste por uso natural son de conservación; las de mantenimiento tienen el mismo carácter.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3267,
+      "before": {
+        "question": "¿Qué artículo define el contrato mixto?",
+        "answer": "Artículo 18",
+        "options": [
+          "Artículo 18",
+          "Artículo 15",
+          "Artículo 25",
+          "Artículo 107"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "¿Qué artículo define el contrato mixto en la LCSP?",
+        "answer": "Artículo 18",
+        "options": [
+          "Artículo 18",
+          "Artículo 16",
+          "Artículo 17",
+          "Artículo 19"
+        ],
+        "explanation": "El art. 18 define el contrato mixto y regula la preparación y adjudicación, con remisión al art. 34.2 para sus requisitos.",
+        "reference": "LCSP art. 18"
+      }
+    },
+    {
+      "id": 3268,
+      "before": {
+        "question": "Una licitación reúne suministro y servicios vinculados: ¿qué precepto regula la calificación mixta?",
+        "answer": "Artículo 18",
+        "options": [
+          "Artículo 15",
+          "Artículo 25",
+          "Artículo 107",
+          "Artículo 18"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "Una licitación reúne prestaciones de suministro y servicios vinculadas. ¿Qué artículo define el contrato mixto y establece las reglas para su adjudicación?",
+        "answer": "Artículo 18",
+        "options": [
+          "Artículo 16",
+          "Artículo 17",
+          "Artículo 19",
+          "Artículo 18"
+        ],
+        "explanation": "El art. 18 define el contrato mixto y regula la preparación y adjudicación, con remisión al art. 34.2 para sus requisitos.",
+        "reference": "LCSP art. 18"
+      }
+    },
+    {
+      "id": 3269,
+      "before": {
+        "question": "¿Qué condición permite un contrato mixto?",
+        "answer": "Vinculación directa y unidad funcional",
+        "options": [
+          "Ausencia de relación funcional",
+          "Igual importe de IVA",
+          "Vinculación directa y unidad funcional",
+          "Diferentes adjudicadores"
+        ],
+        "reference": "LCSP art. 34.2",
+        "explanation": "Base normativa: LCSP art. 34.2."
+      },
+      "after": {
+        "question": "¿En qué condiciones admite el artículo 34.2 fusionar prestaciones de clases diferentes?",
+        "answer": "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+        "options": [
+          "Coincidencia de los plazos, aunque las prestaciones satisfagan necesidades independientes",
+          "Identidad del adjudicatario previsto, aunque las prestaciones no estén vinculadas",
+          "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+          "Identidad del CPV principal, con independencia de la complementariedad funcional"
+        ],
+        "explanation": "El art. 34.2 requiere vinculación directa y relaciones de complementariedad que exijan tratamiento unitario.",
+        "reference": "LCSP art. 34.2"
+      }
+    },
+    {
+      "id": 3270,
+      "before": {
+        "question": "Se agrupan prestaciones de clases distintas: ¿qué relación se les exige?",
+        "answer": "Vinculación directa y unidad funcional",
+        "options": [
+          "Ausencia de relación funcional",
+          "Vinculación directa y unidad funcional",
+          "Igual importe de IVA",
+          "Diferentes adjudicadores"
+        ],
+        "reference": "LCSP art. 34.2",
+        "explanation": "Base normativa: LCSP art. 34.2."
+      },
+      "after": {
+        "question": "Se pretende agrupar prestaciones propias de diferentes tipos contractuales en un contrato único. ¿Qué relación deben guardar?",
+        "answer": "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+        "options": [
+          "Coincidencia de los plazos, aunque las prestaciones satisfagan necesidades independientes",
+          "Vinculación directa y complementariedad que exijan tratarlas como una unidad funcional",
+          "Identidad del adjudicatario previsto, aunque las prestaciones no estén vinculadas",
+          "Identidad del CPV principal, con independencia de la complementariedad funcional"
+        ],
+        "explanation": "El art. 34.2 requiere vinculación directa y relaciones de complementariedad que exijan tratamiento unitario.",
+        "reference": "LCSP art. 34.2"
+      }
+    },
+    {
+      "id": 3271,
+      "before": {
+        "question": "¿Cómo se decide entre servicios y suministros en un mixto?",
+        "answer": "Mayor valor estimado",
+        "options": [
+          "Mayor valor estimado",
+          "Menor valor estimado",
+          "IVA mayor",
+          "Servicios siempre"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "¿Cómo determina el artículo 18.1.a LCSP el objeto principal de un contrato mixto compuesto por servicios y suministros?",
+        "answer": "Por el mayor valor estimado de los respectivos servicios o suministros",
+        "options": [
+          "Por el mayor valor estimado de los respectivos servicios o suministros",
+          "Por el presupuesto base de licitación con IVA de cada prestación",
+          "Por el carácter de servicio, cualquiera que sea su valor estimado",
+          "Por el menor valor estimado de las prestaciones"
+        ],
+        "explanation": "Para el mixto de servicios y suministros se aplica el mayor de sus respectivos valores estimados.",
+        "reference": "LCSP art. 18"
+      }
+    },
+    {
+      "id": 3272,
+      "before": {
+        "question": "Un contrato integra suministro por 90.000 euros y servicios por 40.000: ¿qué criterio manda?",
+        "answer": "Mayor valor estimado",
+        "options": [
+          "Menor valor estimado",
+          "IVA mayor",
+          "Servicios siempre",
+          "Mayor valor estimado"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "Un contrato mixto contiene suministros con valor estimado de 90.000 € y servicios con valor estimado de 40.000 €. ¿Qué determina las normas de adjudicación?",
+        "answer": "Las del suministro, por tener el mayor valor estimado",
+        "options": [
+          "Las de servicios, por ser una prestación de hacer",
+          "Las de servicios, si el precio de adjudicación de estos acaba siendo superior",
+          "Las de contratos de obras, por superar el valor conjunto de 100.000 €",
+          "Las del suministro, por tener el mayor valor estimado"
+        ],
+        "explanation": "El mayor valor estimado corresponde al suministro, por lo que determina el objeto principal conforme al art. 18.1.a.",
+        "reference": "LCSP art. 18"
+      }
+    },
+    {
+      "id": 3273,
+      "before": {
+        "question": "¿Qué regla general rige un mixto de obras y servicios sin concesión?",
+        "answer": "Prestación principal",
+        "options": [
+          "Prestación más barata",
+          "Servicios en todo caso",
+          "Prestación principal",
+          "Fecha del pliego"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "¿Qué regla general establece el artículo 18.1.a para la adjudicación de un contrato mixto que contiene obras y servicios?",
+        "answer": "Al carácter de la prestación principal",
+        "options": [
+          "Al mayor valor estimado en todos los contratos mixtos sin excepción",
+          "A la prestación de servicios en todos los casos",
+          "Al carácter de la prestación principal",
+          "A las reglas de concesión de obras si existe alguna prestación de obras"
+        ],
+        "explanation": "La regla general es el carácter de la prestación principal; el criterio del mayor VE se formula específicamente para servicios especiales combinados con otros servicios y para servicios con suministros.",
+        "reference": "LCSP art. 18"
+      }
+    },
+    {
+      "id": 3274,
+      "before": {
+        "question": "Una obra y servicios conexos forman contrato mixto: ¿qué criterio aplica ordinariamente el art. 18?",
+        "answer": "Prestación principal",
+        "options": [
+          "Prestación más barata",
+          "Prestación principal",
+          "Servicios en todo caso",
+          "Fecha del pliego"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "Una obra y unos servicios conexos se fusionan válidamente en un contrato mixto. ¿A qué carácter se atiende para establecer las reglas de adjudicación?",
+        "answer": "Al carácter de la prestación principal",
+        "options": [
+          "Al mayor valor estimado en todos los contratos mixtos sin excepción",
+          "Al carácter de la prestación principal",
+          "A la prestación de servicios en todos los casos",
+          "A las reglas de concesión de obras si existe alguna prestación de obras"
+        ],
+        "explanation": "La regla general es el carácter de la prestación principal; el criterio del mayor VE se formula específicamente para servicios especiales combinados con otros servicios y para servicios con suministros.",
+        "reference": "LCSP art. 18"
+      }
+    },
+    {
+      "id": 3275,
+      "before": {
+        "question": "¿Dónde se concreta el régimen de efectos de un contrato mixto?",
+        "answer": "PCAP",
+        "options": [
+          "PCAP",
+          "DNI del adjudicatario",
+          "Anuncio de redes sociales",
+          "Acta de la mesa únicamente"
+        ],
+        "reference": "LCSP art. 122.2",
+        "explanation": "Base normativa: LCSP art. 122.2."
+      },
+      "after": {
+        "question": "¿En qué documento debe detallarse el régimen jurídico de los efectos, cumplimiento y extinción de un contrato mixto?",
+        "answer": "Pliego de cláusulas administrativas particulares",
+        "options": [
+          "Pliego de cláusulas administrativas particulares",
+          "Pliego de prescripciones técnicas particulares",
+          "Anuncio de licitación",
+          "Informe justificativo de la necesidad del contrato"
+        ],
+        "explanation": "El art. 122.2 exige incluir ese régimen en el PCAP atendiendo a las normas de las diferentes prestaciones fusionadas.",
+        "reference": "LCSP art. 122.2"
+      }
+    },
+    {
+      "id": 3276,
+      "before": {
+        "question": "La Administración define la ejecución y extinción de un mixto: ¿en qué documento se precisa?",
+        "answer": "PCAP",
+        "options": [
+          "DNI del adjudicatario",
+          "Anuncio de redes sociales",
+          "Acta de la mesa únicamente",
+          "PCAP"
+        ],
+        "reference": "LCSP art. 122.2",
+        "explanation": "Base normativa: LCSP art. 122.2."
+      },
+      "after": {
+        "question": "En un contrato mixto, ¿en qué documento exige el artículo 122.2 concretar el régimen aplicable a sus distintas prestaciones durante la ejecución y extinción?",
+        "answer": "Pliego de cláusulas administrativas particulares",
+        "options": [
+          "Pliego de prescripciones técnicas particulares",
+          "Anuncio de licitación",
+          "Informe justificativo de la necesidad del contrato",
+          "Pliego de cláusulas administrativas particulares"
+        ],
+        "explanation": "El art. 122.2 exige incluir ese régimen en el PCAP atendiendo a las normas de las diferentes prestaciones fusionadas.",
+        "reference": "LCSP art. 122.2"
+      }
+    },
+    {
+      "id": 3277,
+      "before": {
+        "question": "¿Cuánto dura como máximo un contrato menor?",
+        "answer": "Un año",
+        "options": [
+          "Dos años",
+          "Cinco años",
+          "Un año",
+          "Nueve meses"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "Base normativa: LCSP art. 29.8."
+      },
+      "after": {
+        "question": "Según la regla general del artículo 29.8 LCSP, ¿cuál es la duración máxima de un contrato menor?",
+        "answer": "Un año",
+        "options": [
+          "Nueve meses",
+          "Dos años",
+          "Un año",
+          "Treinta meses"
+        ],
+        "explanation": "El máximo general es un año; el art. 29.7 permite hasta 30 meses en determinados servicios complementarios de contratos menores de obras.",
+        "reference": "LCSP art. 29.8"
+      }
+    },
+    {
+      "id": 3278,
+      "before": {
+        "question": "Se propone un contrato menor por 24 meses: ¿cuál es el techo?",
+        "answer": "Un año",
+        "options": [
+          "Dos años",
+          "Un año",
+          "Cinco años",
+          "Nueve meses"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "Base normativa: LCSP art. 29.8."
+      },
+      "after": {
+        "question": "Un servicio complementario de un contrato menor de obras cumple los requisitos del artículo 29.7 LCSP. ¿Cuál es la duración máxima excepcional que permite ese apartado?",
+        "answer": "Treinta meses",
+        "options": [
+          "Doce meses",
+          "Treinta meses",
+          "Veinticuatro meses",
+          "Treinta y seis meses"
+        ],
+        "explanation": "La excepción exige cumplir el art. 118 y justificar el exceso sobre un año exclusivamente por la duración de la garantía del contrato principal y los trabajos relacionados con su liquidación.",
+        "reference": "LCSP art. 29.7"
+      }
+    },
+    {
+      "id": 3279,
+      "before": {
+        "question": "¿Puede prorrogarse un contrato menor?",
+        "answer": "No",
+        "options": [
+          "No",
+          "Sí, un año",
+          "Sí, hasta cinco años",
+          "Solo suministros"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "Base normativa: LCSP art. 29.8."
+      },
+      "after": {
+        "question": "¿Puede ser objeto de prórroga un contrato menor ordinario conforme al artículo 29.8 LCSP?",
+        "answer": "No, el artículo 29.8 prohíbe la prórroga",
+        "options": [
+          "No, el artículo 29.8 prohíbe la prórroga",
+          "Sí, siempre que la duración acumulada no supere un año",
+          "Sí, si se previó expresamente la prórroga en el expediente",
+          "Sí, si se mantiene inalterado el valor estimado inicial y la prestación"
+        ],
+        "explanation": "La prohibición de prórroga es independiente de que la duración inicial sea inferior a un año.",
+        "reference": "LCSP art. 29.8"
+      }
+    },
+    {
+      "id": 3280,
+      "before": {
+        "question": "Se pretende prorrogar un contrato menor vencido: ¿qué establece la LCSP?",
+        "answer": "No",
+        "options": [
+          "Sí, un año",
+          "Sí, hasta cinco años",
+          "Solo suministros",
+          "No"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "Base normativa: LCSP art. 29.8."
+      },
+      "after": {
+        "question": "Un suministro menor se pacta inicialmente por seis meses. ¿Puede el órgano de contratación prorrogarlo otros seis meses?",
+        "answer": "No, el artículo 29.8 prohíbe la prórroga",
+        "options": [
+          "Sí, siempre que la duración acumulada no supere un año",
+          "Sí, si se previó expresamente la prórroga en el expediente",
+          "Sí, si se mantiene inalterado el valor estimado inicial y la prestación",
+          "No, el artículo 29.8 prohíbe la prórroga"
+        ],
+        "explanation": "La prohibición de prórroga es independiente de que la duración inicial sea inferior a un año.",
+        "reference": "LCSP art. 29.8"
+      }
+    },
+    {
+      "id": 3282,
+      "before": {
+        "question": "Se pacta limpieza tres años más dos prórrogas anuales: ¿qué máximo ordinario se respeta?",
+        "answer": "Cinco años",
+        "options": [
+          "Diez años",
+          "Cinco años",
+          "Veinticinco años",
+          "Un año"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "Un servicio de limpieza dura inicialmente tres años y prevé dos prórrogas de un año. Sin excepciones legales, ¿respeta el máximo ordinario del artículo 29.4?",
+        "answer": "Sí, los cinco años incluyen el plazo inicial y las prórrogas",
+        "options": [
+          "No, porque la duración máxima ordinaria de servicios es cuatro años",
+          "Sí, los cinco años incluyen el plazo inicial y las prórrogas",
+          "Sí, porque el máximo de cinco años se aplica únicamente al plazo inicial",
+          "No, porque solo se admite una prórroga en los servicios sucesivos"
+        ],
+        "explanation": "El art. 29.4 fija cinco años de duración total, incluyendo las posibles prórrogas.",
+        "reference": "LCSP art. 29.4"
+      }
+    },
+    {
+      "id": 3284,
+      "before": {
+        "question": "Una concesión de obras durará 35 años más cinco de prórroga: ¿qué techo alcanza?",
+        "answer": "Cuarenta años",
+        "options": [
+          "Diez años",
+          "Veinticinco años",
+          "Sesenta años",
+          "Cuarenta años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "Una concesión de obras justificada por el período de recuperación de la inversión prevé 35 años iniciales y cinco de prórroga. ¿Respeta el límite general del artículo 29.6.a?",
+        "answer": "Sí, no supera los 40 años incluidas las prórrogas",
+        "options": [
+          "No, porque las concesiones de obras tienen un límite general de 25 años",
+          "Sí, porque las prórrogas no cuentan a efectos de los 40 años",
+          "No, porque las concesiones de obras solo pueden prorrogarse un año",
+          "Sí, no supera los 40 años incluidas las prórrogas"
+        ],
+        "explanation": "El límite de 40 años comprende la duración inicial y las prórrogas; además debe justificarse la duración según recuperación de inversiones.",
+        "reference": "LCSP art. 29.6"
+      }
+    },
+    {
+      "id": 3289,
+      "before": {
+        "question": "¿Qué duración máxima puede alcanzar una concesión de servicios con obras?",
+        "answer": "Cuarenta años",
+        "options": [
+          "Veinticinco años",
+          "Diez años",
+          "Cuarenta años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "¿Cuál es el límite general del artículo 29.6.a para una concesión de servicios que comprende ejecución de obras y explotación del servicio?",
+        "answer": "Cuarenta años, incluidas las prórrogas",
+        "options": [
+          "Veinticinco años, incluidas las prórrogas",
+          "Diez años, incluidas las prórrogas",
+          "Cuarenta años, incluidas las prórrogas",
+          "Cuarenta años, excluidas las prórrogas"
+        ],
+        "explanation": "La letra a) incluye conjuntamente ejecución de obras y explotación del servicio; el límite de 40 años incluye prórrogas.",
+        "reference": "LCSP art. 29.6"
+      }
+    },
+    {
+      "id": 3290,
+      "before": {
+        "question": "Una concesión de servicios incluye obras y explotación: ¿qué duración máxima contempla la LCSP?",
+        "answer": "Cuarenta años",
+        "options": [
+          "Veinticinco años",
+          "Cuarenta años",
+          "Diez años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "Una concesión de servicios incluye ejecutar obras y explotar el servicio. ¿Qué regla sobre duración superior a cinco años debe respetarse además del límite de cuarenta años?",
+        "answer": "No superar el tiempo razonable para recuperar las inversiones junto con un rendimiento del capital invertido",
+        "options": [
+          "No superar únicamente el tiempo necesario para recuperar la inversión inicial, sin rendimiento del capital",
+          "No superar el tiempo razonable para recuperar las inversiones junto con un rendimiento del capital invertido",
+          "Fijar siempre cuarenta años, aunque el período razonable de recuperación sea menor",
+          "Determinar la duración exclusivamente por el plazo de ejecución material de las obras"
+        ],
+        "explanation": "Art. 29.6: se consideran inversiones iniciales y durante la vida de la concesión, con un rendimiento sobre el capital invertido.",
+        "reference": "LCSP art. 29.6"
+      }
+    },
+    {
+      "id": 3291,
+      "before": {
+        "question": "¿Existe un máximo general de cinco años para las obras?",
+        "answer": "No, la duración se justifica según la obra",
+        "options": [
+          "No, la duración se justifica según la obra",
+          "Sí, siempre máximo cinco años",
+          "Solo un año",
+          "Siempre cuarenta años"
+        ],
+        "reference": "LCSP art. 29",
+        "explanation": "Base normativa: LCSP art. 29."
+      },
+      "after": {
+        "question": "¿Está sujeto todo contrato ordinario de obras al máximo de cinco años del artículo 29.4?",
+        "answer": "No, el límite de cinco años se refiere a suministros y servicios de prestación sucesiva",
+        "options": [
+          "No, el límite de cinco años se refiere a suministros y servicios de prestación sucesiva",
+          "Sí, se aplica a todos los contratos administrativos típicos",
+          "Sí, salvo que se trate de una obra sujeta a regulación armonizada",
+          "Sí, salvo que el contrato tenga carácter privado"
+        ],
+        "explanation": "La duración de las obras se determina conforme al art. 29.1 y sus reglas especiales; el art. 29.4 no fija un techo general para obras.",
+        "reference": "LCSP art. 29"
+      }
+    },
+    {
+      "id": 3292,
+      "before": {
+        "question": "Un contrato de obras prevé seis años justificados: ¿qué regla de plazo se aplica?",
+        "answer": "No, la duración se justifica según la obra",
+        "options": [
+          "Sí, siempre máximo cinco años",
+          "Solo un año",
+          "Siempre cuarenta años",
+          "No, la duración se justifica según la obra"
+        ],
+        "reference": "LCSP art. 29",
+        "explanation": "Base normativa: LCSP art. 29."
+      },
+      "after": {
+        "question": "Un contrato ordinario de obras prevé una ejecución de seis años justificada por sus características. ¿Impide esa duración el artículo 29.4?",
+        "answer": "No, el límite de cinco años se refiere a suministros y servicios de prestación sucesiva",
+        "options": [
+          "Sí, se aplica a todos los contratos administrativos típicos",
+          "Sí, salvo que se trate de una obra sujeta a regulación armonizada",
+          "Sí, salvo que el contrato tenga carácter privado",
+          "No, el límite de cinco años se refiere a suministros y servicios de prestación sucesiva"
+        ],
+        "explanation": "La duración de las obras se determina conforme al art. 29.1 y sus reglas especiales; el art. 29.4 no fija un techo general para obras.",
+        "reference": "LCSP art. 29"
+      }
+    },
+    {
+      "id": 3293,
+      "before": {
+        "question": "¿Cómo se acuerda una prórroga contractual ordinaria?",
+        "answer": "Acuerdo expreso, nunca tácito",
+        "options": [
+          "Silencio automáticamente válido",
+          "Acuerdo verbal suficiente",
+          "Acuerdo expreso, nunca tácito",
+          "Resolución judicial siempre"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "Base normativa: LCSP art. 29.2."
+      },
+      "after": {
+        "question": "¿Quién acuerda la prórroga ordinaria del contrato y qué forma de consentimiento no es admisible según el artículo 29.2?",
+        "answer": "El órgano de contratación; nunca por consentimiento tácito",
+        "options": [
+          "La mesa de contratación; cabe consentimiento tácito si lo prevé el pliego",
+          "El órgano de contratación; cabe consentimiento tácito si no cambian las condiciones",
+          "El órgano de contratación; nunca por consentimiento tácito",
+          "El contratista; la Administración puede aceptarla por silencio"
+        ],
+        "explanation": "El órgano de contratación acuerda la prórroga y la ley prohíbe en todo caso el consentimiento tácito.",
+        "reference": "LCSP art. 29.2"
+      }
+    },
+    {
+      "id": 3294,
+      "before": {
+        "question": "Nadie manifiesta nada al vencer un servicio: ¿cabe considerar prórroga tácita?",
+        "answer": "Acuerdo expreso, nunca tácito",
+        "options": [
+          "Silencio automáticamente válido",
+          "Acuerdo expreso, nunca tácito",
+          "Acuerdo verbal suficiente",
+          "Resolución judicial siempre"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "Base normativa: LCSP art. 29.2."
+      },
+      "after": {
+        "question": "Al vencer un contrato de servicios, ambas partes continúan ejecutándolo sin que se haya acordado la prórroga prevista. ¿Puede considerarse prorrogado por consentimiento tácito?",
+        "answer": "No, el artículo 29.2 lo prohíbe",
+        "options": [
+          "Sí, si las partes mantienen las condiciones contractuales",
+          "No, el artículo 29.2 lo prohíbe",
+          "Sí, si el pliego preveía la posibilidad de prorrogar",
+          "Sí, si la duración total no supera cinco años"
+        ],
+        "explanation": "La prórroga requiere acuerdo del órgano de contratación; no se produce por consentimiento tácito.",
+        "reference": "LCSP art. 29.2"
+      }
+    },
+    {
+      "id": 3298,
+      "before": {
+        "question": "Una Administración lleva más de seis meses sin pagar: ¿qué circunstancia puede oponerse a la prórroga?",
+        "answer": "Demora superior a seis meses",
+        "options": [
+          "Retraso de una semana",
+          "Demora superior a seis meses",
+          "Retraso de quince días",
+          "Retraso de un mes"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "Base normativa: LCSP art. 29.2."
+      },
+      "after": {
+        "question": "Una Administración incurre en demora en el abono del precio superior a seis meses. ¿Qué efecto establece el artículo 29.2 sobre la prórroga ordinaria?",
+        "answer": "La prórroga no resulta obligatoria para el contratista si concurre la causa de resolución del art. 198.6",
+        "options": [
+          "La prórroga sigue siendo obligatoria siempre que se preavise dos meses antes",
+          "La prórroga no resulta obligatoria para el contratista si concurre la causa de resolución del art. 198.6",
+          "La prórroga deja de ser obligatoria únicamente al superar doce meses de demora",
+          "La prórroga se produce automáticamente por el período de retraso en el pago"
+        ],
+        "explanation": "El artículo 29.2 remite a la causa de resolución del art. 198.6 por demora superior a seis meses.",
+        "reference": "LCSP art. 29.2"
+      }
+    },
+    {
+      "id": 3300,
+      "before": {
+        "question": "Una incidencia imprevisible retrasa la nueva licitación: ¿qué máximo de prórroga excepcional procede?",
+        "answer": "Nueve meses",
+        "options": [
+          "Doce meses",
+          "Dos años",
+          "Quince meses",
+          "Nueve meses"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "Al vencimiento de un contrato de servicios no se ha formalizado el nuevo contrato por acontecimientos imprevisibles en la adjudicación. Si se cumplen los demás requisitos del artículo 29.4, ¿cuál es el máximo de continuidad excepcional?",
+        "answer": "Nueve meses",
+        "options": [
+          "Seis meses",
+          "Doce meses",
+          "Quince meses",
+          "Nueve meses"
+        ],
+        "explanation": "Se admite hasta el comienzo de la ejecución del nuevo contrato, como máximo nueve meses, sin modificar las restantes condiciones.",
+        "reference": "LCSP art. 29.4"
+      }
+    },
+    {
+      "id": 3302,
+      "before": {
+        "question": "Para prorrogar excepcionalmente un servicio sucesivo se ha publicado nueva licitación: ¿qué antelación general es precisa?",
+        "answer": "Tres meses",
+        "options": [
+          "Quince días",
+          "Tres meses",
+          "Un año",
+          "Ninguna"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "Para la continuidad excepcional del artículo 29.4, ¿con qué antelación mínima debe haberse publicado el anuncio de la nueva licitación respecto del fin del contrato originario, cuando no se trata de acuerdo marco o sistema dinámico?",
+        "answer": "Tres meses",
+        "options": [
+          "Dos meses",
+          "Tres meses",
+          "Un mes",
+          "Quince días"
+        ],
+        "explanation": "La regla del anuncio es tres meses; el plazo de quince días corresponde al envío de invitaciones de contratos basados o específicos.",
+        "reference": "LCSP art. 29.4"
+      }
+    },
+    {
+      "id": 3308,
+      "before": {
+        "question": "Un servicio tiene tres años iniciales más dos prórrogas anuales previstas: ¿qué debe incluirse en su VE?",
+        "answer": "Sí, todas las prórrogas previstas",
+        "options": [
+          "No, ninguna",
+          "Solo la primera",
+          "Solo las ya ejecutadas",
+          "Sí, todas las prórrogas previstas"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "Base normativa: LCSP art. 101."
+      },
+      "after": {
+        "question": "Un servicio tiene tres años iniciales más dos prórrogas anuales previstas. Su importe estimado anual es de 60.000 € sin IVA y no hay otros conceptos computables. ¿Qué valor estimado debe utilizarse?",
+        "answer": "300.000 €",
+        "options": [
+          "180.000 €",
+          "240.000 €",
+          "363.000 €",
+          "300.000 €"
+        ],
+        "explanation": "El valor estimado incluye todas las prórrogas previstas, sin IVA: 60.000 × 5 = 300.000 €.",
+        "reference": "LCSP art. 101"
+      }
+    },
+    {
+      "id": 3312,
+      "before": {
+        "question": "Un ministerio licita suministros por VE de 140.000 euros: ¿qué umbral general alcanza?",
+        "answer": "140.000 euros",
+        "options": [
+          "216.000 euros",
+          "143.000 euros",
+          "750.000 euros",
+          "140.000 euros"
+        ],
+        "reference": "LCSP art. 21; HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 21; HAC/1517/2025."
+      },
+      "after": {
+        "question": "Un ministerio civil licita suministros ordinarios con valor estimado de 140.000 €. Sin exclusiones legales, ¿está sujeto a regulación armonizada en 2026?",
+        "answer": "Sí, porque alcanza exactamente el umbral aplicable",
+        "options": [
+          "No, porque debe superar estrictamente los 140.000 €",
+          "No, porque el umbral aplicable a todos los poderes adjudicadores es 216.000 €",
+          "No, porque el umbral estatal de 143.000 € sigue vigente",
+          "Sí, porque alcanza exactamente el umbral aplicable"
+        ],
+        "explanation": "El art. 21.1.a fija desde 2026 un umbral igual o superior a 140.000 € para AGE y demás sujetos enumerados.",
+        "reference": "LCSP art. 21; HAC/1517/2025"
+      }
+    },
+    {
+      "id": 3314,
+      "before": {
+        "question": "Un ayuntamiento licita un servicio por 216.000 euros de VE: ¿qué umbral general aplica?",
+        "answer": "216.000 euros",
+        "options": [
+          "140.000 euros",
+          "216.000 euros",
+          "750.000 euros",
+          "5.404.000 euros"
+        ],
+        "reference": "LCSP art. 22; HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 22; HAC/1517/2025."
+      },
+      "after": {
+        "question": "Un ayuntamiento licita un servicio ordinario de limpieza, no incluido en el anexo IV, por valor estimado de 216.000 €. ¿Está sujeto a regulación armonizada en 2026?",
+        "answer": "Sí, porque alcanza el umbral general aplicable a la entidad local",
+        "options": [
+          "No, porque el valor estimado debe superar estrictamente los 216.000 €",
+          "Sí, porque alcanza el umbral general aplicable a la entidad local",
+          "No, porque el umbral sigue siendo 221.000 €",
+          "No, porque todos los servicios municipales tienen el umbral de 750.000 €"
+        ],
+        "explanation": "El art. 22.1.b aplica 216.000 € desde 2026, incluido el límite.",
+        "reference": "LCSP art. 22; HAC/1517/2025"
+      }
+    },
+    {
+      "id": 3317,
+      "before": {
+        "question": "¿Cómo se comprueba SARA en contratos por lotes?",
+        "answer": "Sumar VE de todos los lotes",
+        "options": [
+          "Mirar solo el lote más barato",
+          "Contar solo IVA",
+          "Sumar VE de todos los lotes",
+          "Excluir lotes pequeños siempre"
+        ],
+        "reference": "LCSP arts. 20-22",
+        "explanation": "Base normativa: LCSP arts. 20-22."
+      },
+      "after": {
+        "question": "Para comprobar el umbral SARA de un suministro que se adjudicará por lotes separados, ¿qué valor debe utilizarse según el artículo 21.2 LCSP?",
+        "answer": "Valor estimado acumulado de todos los lotes",
+        "options": [
+          "Valor estimado del lote de mayor importe",
+          "Valor estimado medio de los lotes",
+          "Valor estimado acumulado de todos los lotes",
+          "Valor estimado de los lotes no exceptuables, deducidos previamente los pequeños lotes"
+        ],
+        "explanation": "Primero se suma el VE de todos los lotes; la excepción de lotes pequeños opera después, con límites propios.",
+        "reference": "LCSP arts. 20-22"
+      }
+    },
+    {
+      "id": 3320,
+      "before": {
+        "question": "Un lote de obras vale un millón exacto: ¿cumple el requisito individual para exceptuar SARA?",
+        "answer": "Inferior a un millón de euros",
+        "options": [
+          "Igual o inferior a un millón",
+          "Hasta 5.404.000 euros",
+          "Superior a un millón",
+          "Inferior a un millón de euros"
+        ],
+        "reference": "LCSP art. 20.2",
+        "explanation": "Base normativa: LCSP art. 20.2."
+      },
+      "after": {
+        "question": "Un lote de un contrato de obras sujeto a regulación armonizada tiene un valor estimado de un millón de euros exacto. ¿Puede beneficiarse de la excepción del artículo 20.2 por su importe individual?",
+        "answer": "No, su valor estimado debe ser inferior a un millón de euros",
+        "options": [
+          "Sí, porque el límite de un millón de euros es inclusivo",
+          "Sí, si el importe acumulado de lotes exceptuados no supera el 20 %, cualquiera que sea el importe individual",
+          "No, porque el límite individual aplicable a las obras es de 80.000 €",
+          "No, su valor estimado debe ser inferior a un millón de euros"
+        ],
+        "explanation": "El límite individual de obras es estrictamente inferior a un millón de euros; además rige el máximo acumulado del 20 %.",
+        "reference": "LCSP art. 20.2"
+      }
+    },
+    {
+      "id": 3326,
+      "before": {
+        "question": "La subvención directa de un PA cubre exactamente el 50 % de una obra: ¿qué porcentaje exige el art. 23?",
+        "answer": "Más del 50 por ciento",
+        "options": [
+          "Al menos el 40 por ciento",
+          "Más del 50 por ciento",
+          "Al menos el 50 por ciento",
+          "Cualquier porcentaje"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Base normativa: LCSP art. 23."
+      },
+      "after": {
+        "question": "Una obra de las categorías del artículo 23 LCSP alcanza el valor estimado exigido y recibe una subvención directa de un poder adjudicador de exactamente el 50 % de su importe. ¿Cumple el requisito de financiación?",
+        "answer": "No, la subvención directa debe superar el 50 %",
+        "options": [
+          "Sí, porque el porcentaje del 50 % es inclusivo",
+          "No, la subvención directa debe superar el 50 %",
+          "Sí, porque alcanza el umbral de valor estimado, independientemente del porcentaje de subvención",
+          "No, porque se exige una subvención directa de al menos el 75 %"
+        ],
+        "explanation": "El artículo 23.1 exige más de un 50 % de su importe, no al menos el 50 %.",
+        "reference": "LCSP art. 23"
+      }
+    },
+    {
+      "id": 3329,
+      "before": {
+        "question": "¿Puede ser SARA un contrato privado de un PA?",
+        "answer": "Sí, si reúne requisitos de sujeto, objeto y VE",
+        "options": [
+          "No, solo administrativos",
+          "No, los PA no AAPP nunca son SARA",
+          "Sí, si reúne requisitos de sujeto, objeto y VE",
+          "Solo concesiones sanitarias"
+        ],
+        "reference": "LCSP arts. 19-26",
+        "explanation": "Base normativa: LCSP arts. 19-26."
+      },
+      "after": {
+        "question": "¿Puede estar sujeto a regulación armonizada un contrato privado celebrado por un poder adjudicador que no es Administración Pública?",
+        "answer": "Puede ser un contrato privado sujeto a regulación armonizada",
+        "options": [
+          "Todo contrato sujeto a regulación armonizada tiene naturaleza administrativa",
+          "Los contratos privados solo pueden ser SARA si los celebra una Administración Pública",
+          "Puede ser un contrato privado sujeto a regulación armonizada",
+          "Los poderes adjudicadores que no son Administraciones Públicas no celebran contratos SARA"
+        ],
+        "explanation": "Los artículos 19 y 26 distinguen sujeción a regulación armonizada y naturaleza pública o privada del contrato.",
+        "reference": "LCSP arts. 19-26"
+      }
+    },
+    {
+      "id": 3330,
+      "before": {
+        "question": "Una fundación pública no AAPP licita por encima de umbral: ¿puede contratar privadamente y ser SARA?",
+        "answer": "Sí, si reúne requisitos de sujeto, objeto y VE",
+        "options": [
+          "No, solo administrativos",
+          "Sí, si reúne requisitos de sujeto, objeto y VE",
+          "No, los PA no AAPP nunca son SARA",
+          "Solo concesiones sanitarias"
+        ],
+        "reference": "LCSP arts. 19-26",
+        "explanation": "Base normativa: LCSP arts. 19-26."
+      },
+      "after": {
+        "question": "Una fundación pública, poder adjudicador no Administración Pública, licita un suministro ordinario que alcanza el umbral legal. ¿Qué afirmación es correcta?",
+        "answer": "Puede ser un contrato privado sujeto a regulación armonizada",
+        "options": [
+          "Todo contrato sujeto a regulación armonizada tiene naturaleza administrativa",
+          "Puede ser un contrato privado sujeto a regulación armonizada",
+          "Los contratos privados solo pueden ser SARA si los celebra una Administración Pública",
+          "Los poderes adjudicadores que no son Administraciones Públicas no celebran contratos SARA"
+        ],
+        "explanation": "Los artículos 19 y 26 distinguen sujeción a regulación armonizada y naturaleza pública o privada del contrato.",
+        "reference": "LCSP arts. 19-26"
+      }
+    },
+    {
+      "id": 3335,
+      "before": {
+        "question": "¿Qué naturaleza tiene el contrato de una entidad del sector público que no es AAPP?",
+        "answer": "Privada",
+        "options": [
+          "Privada",
+          "Administrativa siempre",
+          "Laboral necesariamente",
+          "Concesional necesariamente"
+        ],
+        "reference": "LCSP art. 26",
+        "explanation": "Base normativa: LCSP art. 26."
+      },
+      "after": {
+        "question": "¿Qué naturaleza tienen los contratos sujetos a la LCSP de entidades del sector público que no son Administraciones Públicas?",
+        "answer": "Privada",
+        "options": [
+          "Privada",
+          "Administrativa típica cuando el contrato es de obras o suministros",
+          "Administrativa especial cuando el contratante es poder adjudicador",
+          "Administrativa si está sujeto a regulación armonizada"
+        ],
+        "explanation": "Art. 26.1.b y c: los contratos de las entidades del sector público no AAPP tienen carácter privado.",
+        "reference": "LCSP art. 26"
+      }
+    },
+    {
+      "id": 3336,
+      "before": {
+        "question": "Una fundación pública no AAPP firma contrato: ¿qué naturaleza le reconoce el art. 26?",
+        "answer": "Privada",
+        "options": [
+          "Administrativa siempre",
+          "Laboral necesariamente",
+          "Concesional necesariamente",
+          "Privada"
+        ],
+        "reference": "LCSP art. 26",
+        "explanation": "Base normativa: LCSP art. 26."
+      },
+      "after": {
+        "question": "Una fundación pública celebra un contrato ordinario de obras sujeto a la LCSP. ¿Qué naturaleza tiene?",
+        "answer": "Privada",
+        "options": [
+          "Administrativa típica cuando el contrato es de obras o suministros",
+          "Administrativa especial cuando el contratante es poder adjudicador",
+          "Administrativa si está sujeto a regulación armonizada",
+          "Privada"
+        ],
+        "explanation": "Art. 26.1.b y c: los contratos de las entidades del sector público no AAPP tienen carácter privado.",
+        "reference": "LCSP art. 26"
+      }
+    },
+    {
+      "id": 3338,
+      "before": {
+        "question": "Se impugna adjudicación privada de un ministerio: ¿qué orden judicial conoce en general?",
+        "answer": "Contencioso-administrativo",
+        "options": [
+          "Civil",
+          "Contencioso-administrativo",
+          "Social",
+          "Militar"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "Base normativa: LCSP art. 27."
+      },
+      "after": {
+        "question": "Un licitador impugna la adjudicación de un contrato privado de servicios financieros celebrado por un ministerio. ¿Qué orden jurisdiccional conoce de la impugnación?",
+        "answer": "Contencioso-administrativo",
+        "options": [
+          "Civil por la naturaleza privada del contrato",
+          "Contencioso-administrativo",
+          "Civil si el valor estimado no alcanza el umbral SARA",
+          "Social si el contrato tiene por objeto una prestación de servicios"
+        ],
+        "explanation": "El art. 27.1.b atribuye al contencioso-administrativo la preparación y adjudicación de contratos privados de AAPP.",
+        "reference": "LCSP art. 27"
+      }
+    },
+    {
+      "id": 3339,
+      "before": {
+        "question": "¿Qué jurisdicción conoce normalmente de efectos de contratos privados?",
+        "answer": "Civil con excepciones legales",
+        "options": [
+          "Civil con excepciones legales",
+          "Social siempre",
+          "Penal siempre",
+          "Contencioso siempre"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "Base normativa: LCSP art. 27."
+      },
+      "after": {
+        "question": "¿Qué orden jurisdiccional conoce como regla general de las controversias entre las partes sobre efectos y extinción de los contratos privados de poderes adjudicadores?",
+        "answer": "Civil",
+        "options": [
+          "Civil",
+          "Contencioso-administrativo por la condición de poder adjudicador",
+          "Contencioso-administrativo si el contrato está sujeto a regulación armonizada",
+          "Social si el contrato consiste en una prestación de servicios"
+        ],
+        "explanation": "El artículo 27.2.a atribuye estas controversias al orden civil, exceptuando las modificaciones a que se refieren las letras b) y c) del apartado 1.",
+        "reference": "LCSP art. 27"
+      }
+    },
+    {
+      "id": 3340,
+      "before": {
+        "question": "Surge discusión por pago durante ejecución de contrato privado: ¿qué orden conoce como regla?",
+        "answer": "Civil con excepciones legales",
+        "options": [
+          "Social siempre",
+          "Penal siempre",
+          "Contencioso siempre",
+          "Civil con excepciones legales"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "Base normativa: LCSP art. 27."
+      },
+      "after": {
+        "question": "Una fundación pública y su contratista discrepan sobre el pago de una prestación ejecutada, sin impugnar modificaciones que debieron licitarse. ¿Qué orden conoce de la controversia?",
+        "answer": "Civil",
+        "options": [
+          "Contencioso-administrativo por la condición de poder adjudicador",
+          "Contencioso-administrativo si el contrato está sujeto a regulación armonizada",
+          "Social si el contrato consiste en una prestación de servicios",
+          "Civil"
+        ],
+        "explanation": "El artículo 27.2.a atribuye estas controversias al orden civil, exceptuando las modificaciones a que se refieren las letras b) y c) del apartado 1.",
+        "reference": "LCSP art. 27"
+      }
+    },
+    {
+      "id": 3346,
+      "before": {
+        "question": "Un poder adjudicador estatal licita suministro por 139.999 euros de VE en 2026. Salvo excepción específica, ¿alcanza el umbral SARA general?",
+        "answer": "No, está por debajo del umbral",
+        "options": [
+          "Sí, porque supera 80.000 euros",
+          "No, está por debajo del umbral",
+          "Sí, desde 100.000 euros",
+          "Sí, todos los suministros estatales son SARA"
+        ],
+        "reference": "LCSP art. 21; Orden HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 21; Orden HAC/1517/2025."
+      },
+      "after": {
+        "question": "Un organismo autónomo estatal no perteneciente al sector de la defensa licita un suministro ordinario de valor estimado 139.999 € en 2026. ¿Alcanza el umbral SARA?",
+        "answer": "No, el umbral aplicable es 140.000 €",
+        "options": [
+          "Sí, porque el umbral aplicable es 139.000 €",
+          "No, el umbral aplicable es 140.000 €",
+          "No, porque se mantiene el umbral anterior de 143.000 €",
+          "Sí, porque el umbral aplicable al suministro es 80.000 €"
+        ],
+        "explanation": "El umbral estatal ordinario de suministros es 140.000 € desde 2026; 80.000 € es un límite individual de pequeños lotes, no ese umbral.",
+        "reference": "LCSP art. 21; Orden HAC/1517/2025"
+      }
+    },
+    {
+      "id": 3347,
+      "before": {
+        "question": "¿Una concesión de una red fija de suministro de agua potable puede estar excluida del régimen armonizado pese a su valor?",
+        "answer": "Sí, por la exclusión legal específica",
+        "options": [
+          "Sí, por la exclusión legal específica",
+          "No, las concesiones de agua siempre son SARA",
+          "Solo si existe contrato menor",
+          "No, todas las concesiones son SARA"
+        ],
+        "reference": "LCSP art. 19.2.h",
+        "explanation": "Base normativa: LCSP art. 19.2.h."
+      },
+      "after": {
+        "question": "Un poder adjudicador adjudica una concesión para explotar una red fija de distribución de agua potable al público por un valor estimado superior al umbral general. ¿Está sujeta a regulación armonizada?",
+        "answer": "No, el artículo 19.2.h excluye esa concesión del régimen armonizado cualquiera que sea su valor estimado",
+        "options": [
+          "No, el artículo 19.2.h excluye esa concesión del régimen armonizado cualquiera que sea su valor estimado",
+          "Sí, porque las concesiones de servicios que alcanzan el artículo 20 son siempre SARA",
+          "Sí, porque la excepción del agua se aplica solo al contrato de suministro de agua embotellada",
+          "No, porque la explotación de redes fijas de agua es un negocio patrimonial excluido por el artículo 9"
+        ],
+        "explanation": "El art. 19.2.h excluye de regulación armonizada las concesiones de redes fijas para producción, transporte o distribución de agua potable y su suministro a esas redes.",
+        "reference": "LCSP art. 19.2.h"
+      }
+    },
+    {
+      "id": 3349,
+      "before": {
+        "question": "Un contrato de espectáculo artístico celebrado por una AAPP en el supuesto del art. 25.1.a tiene ¿qué naturaleza?",
+        "answer": "Privada",
+        "options": [
+          "Administrativa típica necesariamente",
+          "Laboral",
+          "Privada",
+          "Concesión de obras"
+        ],
+        "reference": "LCSP art. 25.1.a",
+        "explanation": "Base normativa: LCSP art. 25.1.a."
+      },
+      "after": {
+        "question": "Una Administración Pública celebra un contrato de servicios cuyo objeto es un espectáculo incluido en los códigos CPV exceptuados por el artículo 25.1.a.1.º. ¿Cuál es su naturaleza jurídica?",
+        "answer": "Contrato privado sujeto a la LCSP",
+        "options": [
+          "Contrato administrativo típico de servicios",
+          "Contrato administrativo especial",
+          "Contrato privado sujeto a la LCSP",
+          "Negocio excluido del ámbito de aplicación de la LCSP"
+        ],
+        "explanation": "La excepción legal convierte esos contratos de servicios en privados, sin excluirlos por ello de la LCSP.",
+        "reference": "LCSP art. 25.1.a"
+      }
+    },
+    {
+      "id": 3350,
+      "before": {
+        "question": "Una entidad privada recibe un 55 % de financiación directa de PA para una obra de las previstas en art. 23, con VE de 5.500.000 euros. ¿Qué posibilidad existe?",
+        "answer": "Puede quedar sujeta a SARA como contrato subvencionado",
+        "options": [
+          "Nunca puede ser SARA por ser privada",
+          "Puede quedar sujeta a SARA como contrato subvencionado",
+          "Solo será SARA desde diez millones",
+          "Es siempre contrato menor"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Base normativa: LCSP art. 23."
+      },
+      "after": {
+        "question": "Un particular adjudica la construcción de un centro deportivo de valor estimado 5.500.000 € y recibe subvención directa de un poder adjudicador por el 55 % de su importe. ¿Cómo opera el artículo 23?",
+        "answer": "El contrato puede quedar sujeto a regulación armonizada como subvencionado",
+        "options": [
+          "No se aplica porque el adjudicador no es un poder adjudicador",
+          "El contrato puede quedar sujeto a regulación armonizada como subvencionado",
+          "No se aplica porque la financiación directa debería alcanzar el 75 %",
+          "No se aplica porque el umbral de obras subvencionadas es 5.538.000 €"
+        ],
+        "explanation": "El centro deportivo está entre las categorías del art. 23.1.a, supera el umbral de 5.404.000 € y la subvención directa supera el 50 %.",
+        "reference": "LCSP art. 23"
+      }
+    }
+  ]
+}
