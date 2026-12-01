@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción",
+  "edits": [
+    {
+      "id": 4485,
+      "before": {
+        "question": "Localiza en CE el precepto dedicado a «las leyes marco». ¿Qué artículo es?",
+        "answer": "Artículo 150.1",
+        "options": [
+          "Artículo 149.1.18.ª",
+          "Artículo 150.1",
+          "Artículo 159",
+          "Artículo 161"
+        ],
+        "reference": "CE · art. 150.1",
+        "explanation": "El artículo 150.1 de Constitución Española regula las leyes marco."
+      },
+      "after": {
+        "question": "¿En qué apartado de la Constitución se regulan las leyes marco?",
+        "answer": "Artículo 150.1",
+        "options": [
+          "Artículo 150.2",
+          "Artículo 150.1",
+          "Artículo 150.3",
+          "Artículo 149.1"
+        ],
+        "explanation": "El 150.1 regula las leyes marco; el 150.2, la transferencia o delegación mediante ley orgánica; el 150.3, las leyes de armonización.",
+        "reference": "CE · art. 150.1"
+      }
+    },
+    {
+      "id": 4486,
+      "before": {
+        "question": "Localiza en CE el precepto dedicado a «las leyes de armonización». ¿Qué artículo es?",
+        "answer": "Artículo 150.3",
+        "options": [
+          "Artículo 149.1.18.ª",
+          "Artículo 159",
+          "Artículo 150.3",
+          "Artículo 161"
+        ],
+        "reference": "CE · art. 150.3",
+        "explanation": "El artículo 150.3 de Constitución Española regula las leyes de armonización."
+      },
+      "after": {
+        "question": "¿En qué apartado de la Constitución se regulan las leyes de armonización?",
+        "answer": "Artículo 150.3",
+        "options": [
+          "Artículo 150.1",
+          "Artículo 150.2",
+          "Artículo 150.3",
+          "Artículo 149.3"
+        ],
+        "explanation": "El 150.3 regula la armonización de disposiciones autonómicas cuando lo exige el interés general; el 150.1 regula las leyes marco y el 150.2 las leyes orgánicas de transferencia o delegación.",
+        "reference": "CE · art. 150.3"
+      }
+    },
+    {
+      "id": 3127,
+      "before": {
+        "question": "¿Quién puede instar también un conflicto negativo de competencia, además de los sujetos públicos legitimados?",
+        "answer": "Una persona física o jurídica interesada",
+        "options": [
+          "Una persona física o jurídica interesada",
+          "Únicamente el Senado",
+          "Cualquier diputación provincial sin relación con el caso",
+          "Solo el Presidente del Tribunal Supremo"
+        ],
+        "reference": "LOTC 68",
+        "explanation": "El particular interesado puede promover el conflicto tras las declinatorias o el silencio previstos legalmente."
+      },
+      "after": {
+        "question": "¿Quién puede promover un conflicto negativo de competencia tras cumplir los trámites del artículo 68 de la LOTC?",
+        "answer": "Una persona física o jurídica interesada",
+        "options": [
+          "Una persona física o jurídica interesada",
+          "Únicamente una persona física interesada",
+          "Únicamente una persona jurídica interesada",
+          "Cualquier persona, aunque no haya formulado una pretensión ante las Administraciones implicadas"
+        ],
+        "explanation": "La legitimación comprende a personas físicas y jurídicas interesadas, previa tramitación de las declinatorias o falta de decisión afirmativa en los términos del art. 68.",
+        "reference": "LOTC 68"
+      }
+    },
+    {
+      "id": 3199,
+      "before": {
+        "question": "¿Qué órgano conoce de los recursos de inconstitucionalidad en el Tribunal Constitucional como regla de competencia interna?",
+        "answer": "El Pleno",
+        "options": [
+          "La Junta Electoral Central",
+          "Un juzgado de primera instancia",
+          "El Ministerio Fiscal",
+          "El Pleno"
+        ],
+        "reference": "LOTC 10.1.b",
+        "explanation": "La competencia general es del Pleno, sin perjuicio de la atribución a las Salas de recursos de mera aplicación de doctrina conforme al art. 10.1.b."
+      },
+      "after": {
+        "question": "¿A qué órgano corresponde conocer de los recursos de inconstitucionalidad, sin perjuicio de los de mera aplicación de doctrina que puedan atribuirse a una Sala?",
+        "answer": "El Pleno",
+        "options": [
+          "La Sala Primera por razón de la materia",
+          "Las Salas mediante turno objetivo como regla general",
+          "Las Secciones que hayan decidido su admisión",
+          "El Pleno"
+        ],
+        "explanation": "El Pleno conoce de los recursos de inconstitucionalidad; puede atribuir a las Salas, durante la admisión, los de mera aplicación de doctrina, señalando la doctrina aplicable.",
+        "reference": "LOTC 10.1.b"
+      }
+    },
+    {
+      "id": 1223,
+      "before": {
+        "question": "¿Qué VE de obras permite la exención reglamentaria de acreditar solvencia, salvo pliego?",
+        "answer": "Hasta 80.000 €",
+        "options": [
+          "Hasta 80.000 €",
+          "Menos de 35.000 €",
+          "Solo hasta 40.000 €",
+          "Hasta 500.000 €"
+        ],
+        "reference": "RD 1098/2001 11.5; resumen Tema 2",
+        "explanation": "La respuesta prevista es «Hasta 80.000 €». Fundamento: RD 1098/2001 11.5; resumen Tema 2. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Salvo exigencia expresa de los pliegos, ¿hasta qué valor estimado están exentos los licitadores de acreditar la solvencia en contratos de obras?",
+        "answer": "Hasta 80.000 €",
+        "options": [
+          "Hasta 80.000 €",
+          "Menos de 80.000 €",
+          "Hasta 35.000 €",
+          "Hasta 40.000 €"
+        ],
+        "explanation": "El art. 11.5 exime de acreditar solvencia en obras de VE no superior a 80.000 euros y otros contratos de VE no superior a 35.000 euros, salvo exigencia expresa del pliego.",
+        "reference": "RD 1098/2001 11.5; resumen Tema 2"
+      }
+    },
+    {
+      "id": 1224,
+      "before": {
+        "question": "Una obra tiene VE de 80.000 € y el pliego no exige solvencia. ¿Qué límite inclusivo recoge la regla reglamentaria?",
+        "answer": "Hasta 80.000 €",
+        "options": [
+          "Hasta 500.000 €",
+          "Menos de 35.000 €",
+          "Solo hasta 40.000 €",
+          "Hasta 80.000 €"
+        ],
+        "reference": "RD 1098/2001 11.5; resumen Tema 2",
+        "explanation": "La respuesta prevista es «Hasta 80.000 €». Fundamento: RD 1098/2001 11.5; resumen Tema 2. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Una obra tiene un valor estimado de 80.000 € y los pliegos no exigen expresamente acreditar solvencia. ¿Qué consecuencia tiene el art. 11.5 del Reglamento?",
+        "answer": "El licitador está exento de acreditar ambas clases de solvencia",
+        "options": [
+          "Debe acreditarlas porque el límite de exención es estrictamente inferior a 80.000 €",
+          "Está exento solo de acreditar la solvencia económica y financiera",
+          "Está exento solo de acreditar la solvencia técnica y profesional",
+          "El licitador está exento de acreditar ambas clases de solvencia"
+        ],
+        "explanation": "El límite incluye 80.000 euros en obras y alcanza a las dos clases de acreditación, salvo exigencia expresa del pliego.",
+        "reference": "RD 1098/2001 11.5; resumen Tema 2"
+      }
+    },
+    {
+      "id": 1225,
+      "before": {
+        "question": "¿Qué VE de contratos distintos de obras permite la exención reglamentaria de acreditar solvencia, salvo pliego?",
+        "answer": "Hasta 35.000 €",
+        "options": [
+          "Hasta 60.000 €",
+          "Hasta 35.000 €",
+          "Hasta 80.000 €",
+          "Hasta 140.000 €"
+        ],
+        "reference": "RD 1098/2001 11.5; resumen Tema 2",
+        "explanation": "La respuesta prevista es «Hasta 35.000 €». Fundamento: RD 1098/2001 11.5; resumen Tema 2. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Salvo exigencia expresa en los pliegos, ¿hasta qué valor estimado se aplica la exención de acreditar solvencia en contratos distintos de obras?",
+        "answer": "Hasta 35.000 €",
+        "options": [
+          "Menos de 35.000 €",
+          "Hasta 35.000 €",
+          "Hasta 80.000 €",
+          "Hasta 60.000 €"
+        ],
+        "explanation": "El art. 11.5 fija un límite inclusivo de 35.000 euros para contratos distintos de obras; el de obras es 80.000 euros.",
+        "reference": "RD 1098/2001 11.5; resumen Tema 2"
+      }
+    },
+    {
+      "id": 1226,
+      "before": {
+        "question": "Un servicio tiene VE de 35.000 € y no hay exigencia especial en pliegos. ¿Qué tope inclusivo fija la regla?",
+        "answer": "Hasta 35.000 €",
+        "options": [
+          "Hasta 60.000 €",
+          "Hasta 35.000 €",
+          "Hasta 80.000 €",
+          "Hasta 140.000 €"
+        ],
+        "reference": "RD 1098/2001 11.5; resumen Tema 2",
+        "explanation": "La respuesta prevista es «Hasta 35.000 €». Fundamento: RD 1098/2001 11.5; resumen Tema 2. Revisa el supuesto, la base de cálculo y las excepciones."
+      },
+      "after": {
+        "question": "Un contrato de servicios tiene un valor estimado de 35.000 €. Los pliegos no exigen expresamente acreditar solvencia. ¿Qué exige el artículo 11.5 del Reglamento al licitador?",
+        "answer": "Está exento de acreditar la solvencia económica y financiera y la técnica y profesional",
+        "options": [
+          "Debe acreditar ambas porque el límite es inferior a 35.000 €",
+          "Está exento de acreditar la solvencia económica y financiera y la técnica y profesional",
+          "Debe acreditar únicamente la solvencia económica y financiera",
+          "Debe acreditar únicamente la solvencia técnica y profesional"
+        ],
+        "explanation": "La exención alcanza ambas acreditaciones y el valor estimado de 35.000 euros está incluido. No equivale a dispensar de los demás requisitos de aptitud.",
+        "reference": "RD 1098/2001 11.5; resumen Tema 2"
+      }
+    },
+    {
+      "id": 1491,
+      "before": {
+        "question": "¿Qué figura denomina la norma al titular de una subdirección general adjunta?",
+        "answer": "Personal predirectivo",
+        "options": [
+          "Eficiencia",
+          "Artículo 13 TREBEP",
+          "Personal predirectivo",
+          "Mérito, capacidad e idoneidad"
+        ],
+        "reference": "TREBEP 13; RDL 6/2023 arts. 123-127",
+        "explanation": "Fundamento: TREBEP 13; RDL 6/2023 arts. 123-127. Respuesta: Personal predirectivo"
+      },
+      "after": {
+        "question": "Según el artículo 123 del RDL 6/2023, ¿qué consideración tienen los puestos correspondientes a subdirecciones generales adjuntas de la Administración del Estado?",
+        "answer": "Puestos predirectivos",
+        "options": [
+          "Puestos de personal directivo público profesional por su sola denominación",
+          "Órganos superiores",
+          "Puestos predirectivos",
+          "Puestos de personal eventual por razón de confianza"
+        ],
+        "explanation": "El art. 123.5 califica estos puestos como predirectivos y les aplica los principios del art. 124.2; el art. 123.3 distingue a los titulares de subdirecciones generales.",
+        "reference": "RDL 6/2023 art. 123.3 y 123.5"
+      }
+    },
+    {
+      "id": 1576,
+      "before": {
+        "question": "Pepe es funcionario de justicia con legislación propia: ¿cuándo le resulta aplicable directamente el TREBEP?",
+        "answer": "Cuando así lo prevea su legislación específica",
+        "options": [
+          "Cuando así lo prevea su legislación específica",
+          "Cuando lo autorice un ayuntamiento",
+          "Siempre sin excepciones",
+          "Nunca aunque remita la ley"
+        ],
+        "reference": "TREBEP 4",
+        "explanation": "Fundamento: TREBEP 4. Cuando así lo prevea su legislación específica."
+      },
+      "after": {
+        "question": "Según el artículo 4 del TREBEP, ¿cuándo se aplican directamente sus disposiciones al personal funcionario al servicio de la Administración de Justicia?",
+        "answer": "Cuando así lo prevea su legislación específica",
+        "options": [
+          "Cuando así lo prevea su legislación específica",
+          "En todo caso, salvo en materia retributiva",
+          "En todo caso, salvo en materia disciplinaria",
+          "Cuando lo acuerde el órgano de gobierno del Poder Judicial, aunque no lo prevea su legislación específica"
+        ],
+        "explanation": "El art. 4 condiciona la aplicación directa al personal enumerado en ese precepto a lo que establezca su legislación específica.",
+        "reference": "TREBEP 4"
+      }
+    },
+    {
+      "id": 3255,
+      "before": {
+        "question": "¿Qué es obra de primer establecimiento?",
+        "answer": "Creación de un inmueble inexistente",
+        "options": [
+          "Creación de un inmueble inexistente",
+          "Mantenimiento por uso",
+          "Derribo de un edificio",
+          "Reparación fortuita"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "¿Qué caracteriza a una obra de primer establecimiento según el artículo 232 de la LCSP?",
+        "answer": "Creación de un inmueble inexistente",
+        "options": [
+          "Creación de un inmueble inexistente",
+          "Ampliación de un inmueble ya existente",
+          "Recuperación de un inmueble conservando su funcionalidad histórica",
+          "Reparación de daños accidentales en un inmueble"
+        ],
+        "explanation": "La creación de un bien inmueble es primer establecimiento; la ampliación es reforma y los daños accidentales dan lugar a reparación.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3256,
+      "before": {
+        "question": "Un solar se transforma en un nuevo edificio público: ¿qué clase de obra se realiza?",
+        "answer": "Creación de un inmueble inexistente",
+        "options": [
+          "Mantenimiento por uso",
+          "Derribo de un edificio",
+          "Reparación fortuita",
+          "Creación de un inmueble inexistente"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "Se construye un edificio público en un solar en el que no existía ningún inmueble edificado. ¿Cómo se califica la obra a efectos del artículo 232 LCSP?",
+        "answer": "Obra de primer establecimiento",
+        "options": [
+          "Obra de reforma",
+          "Obra de rehabilitación",
+          "Obra de gran reparación",
+          "Obra de primer establecimiento"
+        ],
+        "explanation": "La obra crea un nuevo inmueble; no reforma ni repara una construcción existente.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3257,
+      "before": {
+        "question": "¿Qué es obra de reforma?",
+        "answer": "Ampliación o modernización de inmueble",
+        "options": [
+          "Derribo del inmueble",
+          "Solo mantenimiento normal",
+          "Ampliación o modernización de inmueble",
+          "Primera construcción desde cero"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "¿Qué intervención se encuadra en el concepto general de reforma del artículo 232 LCSP?",
+        "answer": "Ampliación o modernización de inmueble",
+        "options": [
+          "Creación de un inmueble nuevo",
+          "Reparación de un menoscabo accidental",
+          "Ampliación o modernización de inmueble",
+          "Reparación del desgaste debido al uso normal"
+        ],
+        "explanation": "La reforma comprende, entre otras actuaciones, ampliar y modernizar un bien inmueble existente.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3258,
+      "before": {
+        "question": "Se amplía y moderniza un inmueble existente: ¿qué categoría de obras corresponde?",
+        "answer": "Ampliación o modernización de inmueble",
+        "options": [
+          "Derribo del inmueble",
+          "Ampliación o modernización de inmueble",
+          "Solo mantenimiento normal",
+          "Primera construcción desde cero"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "Se amplía un edificio administrativo existente para aumentar su superficie útil. ¿Qué clase de obra es según el artículo 232 LCSP?",
+        "answer": "Obra de reforma",
+        "options": [
+          "Obra de primer establecimiento",
+          "Obra de reforma",
+          "Obra de conservación",
+          "Obra de reparación simple"
+        ],
+        "explanation": "La ampliación de un inmueble existente se encuadra en el concepto general de reforma.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3259,
+      "before": {
+        "question": "¿Cuándo una reparación es gran reparación?",
+        "answer": "Afecta fundamentalmente a estructura resistente",
+        "options": [
+          "Afecta fundamentalmente a estructura resistente",
+          "Siempre es obra nueva",
+          "Se limita a limpieza habitual",
+          "Implica demolición total"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "¿Qué distingue la gran reparación de la reparación simple en el artículo 232.4 LCSP?",
+        "answer": "Afecta fundamentalmente a estructura resistente",
+        "options": [
+          "Afecta fundamentalmente a estructura resistente",
+          "Supera el umbral de clasificación empresarial en obras",
+          "Modifica necesariamente la funcionalidad original del inmueble",
+          "Se debe exclusivamente al desgaste por uso habitual"
+        ],
+        "explanation": "Las reparaciones atienden daños fortuitos o accidentales. Son grandes si afectan fundamentalmente a la estructura resistente y simples en caso contrario.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3260,
+      "before": {
+        "question": "Tras un accidente se repara fundamentalmente la estructura resistente: ¿qué clase de obra es?",
+        "answer": "Afecta fundamentalmente a estructura resistente",
+        "options": [
+          "Siempre es obra nueva",
+          "Se limita a limpieza habitual",
+          "Implica demolición total",
+          "Afecta fundamentalmente a estructura resistente"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "Tras un accidente, se repara fundamentalmente la estructura resistente de un edificio. ¿Cómo se clasifica la obra según la LCSP?",
+        "answer": "Obra de gran reparación",
+        "options": [
+          "Obra de reparación simple",
+          "Obra de conservación",
+          "Obra de primer establecimiento",
+          "Obra de gran reparación"
+        ],
+        "explanation": "El daño accidental y la afectación fundamental de la estructura resistente determinan la gran reparación (art. 232.4).",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3262,
+      "before": {
+        "question": "Un colegio requiere arreglos por el uso cotidiano: ¿qué obras son?",
+        "answer": "Conservación y mantenimiento",
+        "options": [
+          "Gran reparación por accidente",
+          "Conservación y mantenimiento",
+          "Primer establecimiento",
+          "Demolición"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "Un colegio necesita reparar desperfectos derivados únicamente de su uso ordinario a lo largo del tiempo. ¿Cómo se califican las obras?",
+        "answer": "Obras de conservación",
+        "options": [
+          "Obras de reparación simple",
+          "Obras de conservación",
+          "Obras de gran reparación",
+          "Obras de reforma"
+        ],
+        "explanation": "El desgaste natural por el uso se remedia mediante obras de conservación; las de mantenimiento tienen el mismo carácter.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3263,
+      "before": {
+        "question": "¿Qué diferencia hay entre restauración y rehabilitación?",
+        "answer": "La rehabilitación admite nueva funcionalidad compatible",
+        "options": [
+          "La rehabilitación admite nueva funcionalidad compatible",
+          "La restauración exige derribo",
+          "La rehabilitación destruye valores históricos",
+          "Ambas siempre son obra nueva"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "Según el artículo 232 LCSP, ¿qué distingue la rehabilitación de la restauración de un inmueble histórico?",
+        "answer": "La rehabilitación admite nueva funcionalidad compatible",
+        "options": [
+          "La rehabilitación admite nueva funcionalidad compatible",
+          "La restauración dota al inmueble de una nueva funcionalidad y la rehabilitación mantiene la anterior",
+          "La rehabilitación se limita a reparar daños fortuitos en la estructura",
+          "La restauración se define por la corrección del desgaste causado por el uso ordinario"
+        ],
+        "explanation": "Ambas preservan estética y valor histórico; la restauración mantiene la funcionalidad y la rehabilitación aporta una nueva compatible.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3264,
+      "before": {
+        "question": "Un inmueble histórico adopta nueva funcionalidad respetando sus valores: ¿qué intervención encaja?",
+        "answer": "La rehabilitación admite nueva funcionalidad compatible",
+        "options": [
+          "La restauración exige derribo",
+          "La rehabilitación destruye valores históricos",
+          "Ambas siempre son obra nueva",
+          "La rehabilitación admite nueva funcionalidad compatible"
+        ],
+        "reference": "LCSP art. 232",
+        "explanation": "Base normativa: LCSP art. 232."
+      },
+      "after": {
+        "question": "Un edificio histórico se repara conservando su estética y valor histórico, pero se le da un nuevo uso compatible con los valores originales. ¿Qué intervención define específicamente el artículo 232 LCSP?",
+        "answer": "Obra de rehabilitación",
+        "options": [
+          "Obra de restauración",
+          "Obra de conservación",
+          "Obra de primer establecimiento",
+          "Obra de rehabilitación"
+        ],
+        "explanation": "La nueva funcionalidad compatible diferencia la rehabilitación de la restauración.",
+        "reference": "LCSP art. 232"
+      }
+    },
+    {
+      "id": 3322,
+      "before": {
+        "question": "Un lote de servicios vale exactamente 80.000 euros: ¿cumple el requisito individual para exceptuar SARA?",
+        "answer": "Inferior a 80.000 euros",
+        "options": [
+          "Igual o inferior a 80.000 euros",
+          "Inferior a 80.000 euros",
+          "Inferior a 216.000 euros",
+          "Igual o inferior a 140.000 euros"
+        ],
+        "reference": "LCSP arts. 21.2-22.2",
+        "explanation": "Base normativa: LCSP arts. 21.2-22.2."
+      },
+      "after": {
+        "question": "Un lote de un contrato de servicios sujeto a regulación armonizada tiene un valor estimado exactamente igual a 80.000 €. ¿Cumple el límite individual para la excepción del artículo 22.2 LCSP?",
+        "answer": "No, porque su valor estimado debe ser inferior a 80.000 €",
+        "options": [
+          "Sí, porque el límite de 80.000 € es inclusivo",
+          "No, porque su valor estimado debe ser inferior a 80.000 €",
+          "Sí, siempre que los lotes exceptuados no excedan del 20 % del valor total",
+          "No, porque el límite individual es inferior a 60.000 €"
+        ],
+        "explanation": "El límite individual es estricto; el límite acumulado del 20 % es una condición adicional, no sustituye al primero.",
+        "reference": "LCSP arts. 21.2-22.2"
+      }
+    },
+    {
+      "id": 3331,
+      "before": {
+        "question": "¿No SARA equivale siempre a exclusión total de la LCSP?",
+        "answer": "No, solo puede excluir régimen armonizado",
+        "options": [
+          "No, solo puede excluir régimen armonizado",
+          "Sí, toda LCSP queda inaplicable",
+          "Se convierte en contrato laboral",
+          "Pasa a concesión de obras"
+        ],
+        "reference": "LCSP art. 19.2",
+        "explanation": "Base normativa: LCSP art. 19.2."
+      },
+      "after": {
+        "question": "¿Qué efecto tiene que un contrato no esté sujeto a regulación armonizada?",
+        "answer": "No queda sometido al régimen armonizado, pero puede seguir sujeto a la LCSP",
+        "options": [
+          "No queda sometido al régimen armonizado, pero puede seguir sujeto a la LCSP",
+          "Queda automáticamente fuera del ámbito de aplicación de la LCSP",
+          "Se convierte necesariamente en contrato privado",
+          "Solo queda sujeto a la LCSP si su objeto es una obra"
+        ],
+        "explanation": "No estar sujeto a regulación armonizada no implica exclusión del ámbito de la LCSP.",
+        "reference": "LCSP art. 19.2"
+      }
+    },
+    {
+      "id": 3332,
+      "before": {
+        "question": "Un servicio jurídico entra en una excepción art. 19.2: ¿cuál es el efecto jurídico?",
+        "answer": "No, solo puede excluir régimen armonizado",
+        "options": [
+          "Sí, toda LCSP queda inaplicable",
+          "Se convierte en contrato laboral",
+          "Pasa a concesión de obras",
+          "No, solo puede excluir régimen armonizado"
+        ],
+        "reference": "LCSP art. 19.2",
+        "explanation": "Base normativa: LCSP art. 19.2."
+      },
+      "after": {
+        "question": "Un servicio jurídico está comprendido en una excepción del artículo 19.2 LCSP. ¿Cuál es la consecuencia de esa excepción?",
+        "answer": "No está sujeto a regulación armonizada por esa excepción, sin quedar por ello excluido de toda la LCSP",
+        "options": [
+          "Queda necesariamente excluido de toda la LCSP",
+          "Se convierte en contrato administrativo especial por esa sola circunstancia",
+          "La excepción solo se aplica si el valor estimado es inferior al umbral SARA",
+          "No está sujeto a regulación armonizada por esa excepción, sin quedar por ello excluido de toda la LCSP"
+        ],
+        "explanation": "El art. 19.2 enumera contratos no sujetos a regulación armonizada con independencia de su valor estimado; no es una lista de negocios excluidos de toda la LCSP.",
+        "reference": "LCSP art. 19.2"
+      }
+    },
+    {
+      "id": 3333,
+      "before": {
+        "question": "¿Puede una AAPP celebrar contratos privados?",
+        "answer": "Sí, en supuestos legales",
+        "options": [
+          "No, nunca",
+          "Solo contratos laborales",
+          "Sí, en supuestos legales",
+          "Solo si es sociedad mercantil"
+        ],
+        "reference": "LCSP arts. 25-26",
+        "explanation": "Base normativa: LCSP arts. 25-26."
+      },
+      "after": {
+        "question": "¿En cuál de los siguientes supuestos un contrato de servicios celebrado por una Administración Pública tiene carácter privado por razón de su objeto, según el artículo 25.1.a) LCSP?",
+        "answer": "Suscripción a revistas y publicaciones periódicas",
+        "options": [
+          "Servicio ordinario de limpieza de edificios",
+          "Servicio ordinario de mantenimiento de instalaciones",
+          "Suscripción a revistas y publicaciones periódicas",
+          "Servicio ordinario de vigilancia de edificios"
+        ],
+        "explanation": "La suscripción a revistas, publicaciones periódicas y bases de datos constituye una excepción expresa a la naturaleza administrativa de los contratos de servicios.",
+        "reference": "LCSP arts. 25-26"
+      }
+    },
+    {
+      "id": 3334,
+      "before": {
+        "question": "Un ministerio contrata actuación artística de los supuestos exceptuados: ¿qué regla sobre naturaleza se aplica?",
+        "answer": "Sí, en supuestos legales",
+        "options": [
+          "No, nunca",
+          "Sí, en supuestos legales",
+          "Solo contratos laborales",
+          "Solo si es sociedad mercantil"
+        ],
+        "reference": "LCSP arts. 25-26",
+        "explanation": "Base normativa: LCSP arts. 25-26."
+      },
+      "after": {
+        "question": "Un ministerio contrata un espectáculo comprendido en los códigos CPV exceptuados por el artículo 25.1.a).1.º LCSP. ¿Qué naturaleza tiene el contrato?",
+        "answer": "Contrato privado de servicios sujeto a la LCSP",
+        "options": [
+          "Contrato administrativo típico de servicios",
+          "Contrato privado de servicios sujeto a la LCSP",
+          "Contrato administrativo especial",
+          "Negocio excluido de la LCSP por su carácter artístico"
+        ],
+        "explanation": "El artículo 25.1.a).1.º atribuye carácter privado a determinados servicios artísticos y espectáculos; eso no implica que estén excluidos de la LCSP.",
+        "reference": "LCSP arts. 25-26"
+      }
+    },
+    {
+      "id": 900336,
+      "before": {
+        "question": "¿Desde qué día se computa el plazo reglamentario de presentación de solicitudes de ingreso en la AGE?",
+        "answer": "el día siguiente a la publicación en el BOE",
+        "options": [
+          "el día de aprobación de la OEP",
+          "el mismo día de publicación",
+          "el día del primer ejercicio",
+          "el día siguiente a la publicación en el BOE"
+        ],
+        "reference": "RD 364/1995 18.1",
+        "explanation": "El plazo de solicitud reglamentario se inicia el día siguiente a la publicación en el BOE (RD 364/1995 18.1)."
+      },
+      "after": {
+        "question": "Según el artículo 18.1 del RD 364/1995, ¿desde qué día comienza el plazo de presentación de solicitudes de ingreso en la AGE?",
+        "answer": "El día siguiente a la publicación de la convocatoria en el BOE",
+        "options": [
+          "El mismo día de publicación de la convocatoria en el BOE",
+          "El día siguiente a la aprobación de la convocatoria",
+          "El día siguiente a la publicación de la oferta de empleo público en el BOE",
+          "El día siguiente a la publicación de la convocatoria en el BOE"
+        ],
+        "explanation": "El inicio se vincula a la publicación de la convocatoria, no a la aprobación de esta ni a la publicación de la OEP. El precepto reglamentario prevé veinte días naturales, sin confundirlo con las reglas específicas aplicables a una convocatoria concreta.",
+        "reference": "RD 364/1995 18.1"
+      }
+    }
+  ]
+}
