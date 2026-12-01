@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción; revisión parcial",
+  "review_batch": 3,
+  "edits": [
+    {
+      "id": 2198,
+      "before": {
+        "question": "¿Cuántas reformas ha experimentado la Constitución española de 1978 hasta noviembre de 2026?",
+        "answer": "4",
+        "options": [
+          "5",
+          "3",
+          "4",
+          "2"
+        ],
+        "reference": "Constitución española; reformas de 1992, 2011, 2024 y 2026"
+      },
+      "after": {
+        "question": "¿Cuántas reformas ha experimentado la Constitución española de 1978 hasta noviembre de 2026?",
+        "answer": "4",
+        "options": [
+          "5",
+          "3",
+          "4",
+          "2"
+        ],
+        "reference": "Constitución española; reformas de 1992, 2011, 2024 y 2026",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2199,
+      "before": {
+        "question": "¿Qué artículo se reformó en 1992?",
+        "answer": "Artículo 13.2",
+        "options": [
+          "Artículo 13.1",
+          "Artículo 23.2",
+          "Artículo 69.3",
+          "Artículo 13.2"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Qué artículo se reformó en 1992?",
+        "answer": "Artículo 13.2",
+        "options": [
+          "Artículo 13.1",
+          "Artículo 23.2",
+          "Artículo 69.3",
+          "Artículo 13.2"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2200,
+      "before": {
+        "question": "¿Qué artículo se reformó en 2011?",
+        "answer": "Artículo 135",
+        "options": [
+          "Artículo 135",
+          "Artículo 136",
+          "Artículo 133",
+          "Artículo 134"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Qué artículo se reformó en 2011?",
+        "answer": "Artículo 135",
+        "options": [
+          "Artículo 135",
+          "Artículo 136",
+          "Artículo 133",
+          "Artículo 134"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2201,
+      "before": {
+        "question": "¿Qué artículo se reformó en febrero de 2024?",
+        "answer": "Artículo 49",
+        "options": [
+          "Artículo 51",
+          "Artículo 49",
+          "Artículo 48",
+          "Artículo 50"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Qué artículo se reformó en febrero de 2024?",
+        "answer": "Artículo 49",
+        "options": [
+          "Artículo 51",
+          "Artículo 49",
+          "Artículo 48",
+          "Artículo 50"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2202,
+      "before": {
+        "question": "¿Qué artículo se reformó en mayo de 2026?",
+        "answer": "Artículo 69.3",
+        "options": [
+          "Artículo 69.3",
+          "Artículo 68.3",
+          "Artículo 69.2",
+          "Artículo 69.4"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Qué artículo se reformó en mayo de 2026?",
+        "answer": "Artículo 69.3",
+        "options": [
+          "Artículo 69.3",
+          "Artículo 68.3",
+          "Artículo 69.2",
+          "Artículo 69.4"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2204,
+      "before": {
+        "question": "¿Cuándo fue sancionada la reforma del artículo 69.3 de la CE?",
+        "answer": "19 de mayo de 2026",
+        "options": [
+          "19 de mayo de 2026",
+          "26 de marzo de 2026",
+          "22 de abril de 2026",
+          "20 de mayo de 2026"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Cuándo fue sancionada la reforma del artículo 69.3 de la CE?",
+        "answer": "19 de mayo de 2026",
+        "options": [
+          "19 de mayo de 2026",
+          "26 de marzo de 2026",
+          "22 de abril de 2026",
+          "20 de mayo de 2026"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2205,
+      "before": {
+        "question": "¿Cuándo entró en vigor la reforma constitucional de 2026?",
+        "answer": "20 de mayo de 2026",
+        "options": [
+          "19 de mayo de 2026",
+          "22 de abril de 2026",
+          "20 de mayo de 2026",
+          "21 de mayo de 2026"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Cuándo entró en vigor la reforma constitucional de 2026?",
+        "answer": "20 de mayo de 2026",
+        "options": [
+          "19 de mayo de 2026",
+          "22 de abril de 2026",
+          "20 de mayo de 2026",
+          "21 de mayo de 2026"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2206,
+      "before": {
+        "question": "¿Cuándo se sancionó la reforma del artículo 49 de la CE?",
+        "answer": "15 de febrero de 2024",
+        "options": [
+          "18 de enero de 2024",
+          "17 de febrero de 2024",
+          "15 de febrero de 2024",
+          "25 de enero de 2024"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Cuándo se sancionó la reforma del artículo 49 de la CE?",
+        "answer": "15 de febrero de 2024",
+        "options": [
+          "18 de enero de 2024",
+          "17 de febrero de 2024",
+          "15 de febrero de 2024",
+          "25 de enero de 2024"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2207,
+      "before": {
+        "question": "¿Cuándo se sancionó la reforma constitucional del artículo 135?",
+        "answer": "27 de septiembre de 2011",
+        "options": [
+          "26 de agosto de 2011",
+          "7 de septiembre de 2011",
+          "2 de septiembre de 2011",
+          "27 de septiembre de 2011"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Cuándo se sancionó la reforma constitucional del artículo 135?",
+        "answer": "27 de septiembre de 2011",
+        "options": [
+          "26 de agosto de 2011",
+          "7 de septiembre de 2011",
+          "2 de septiembre de 2011",
+          "27 de septiembre de 2011"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2208,
+      "before": {
+        "question": "¿Cuándo se sancionó la primera reforma constitucional de 1978?",
+        "answer": "27 de agosto de 1992",
+        "options": [
+          "27 de agosto de 1992",
+          "22 de julio de 1992",
+          "30 de julio de 1992",
+          "28 de agosto de 1992"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Cuándo se sancionó la primera reforma constitucional de 1978?",
+        "answer": "27 de agosto de 1992",
+        "options": [
+          "27 de agosto de 1992",
+          "22 de julio de 1992",
+          "30 de julio de 1992",
+          "28 de agosto de 1992"
+        ],
+        "reference": "Tema 1 §1.2",
+        "explanation": "Las reformas de la CE afectan al art. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026). La última se sancionó el 19 de mayo y se publicó y entró en vigor el 20 de mayo de 2026; la eficacia de las nuevas circunscripciones se difiere a la primera convocatoria electoral al Senado posterior a la reforma."
+      }
+    },
+    {
+      "id": 2203,
+      "before": {
+        "question": "¿Qué isla obtuvo un senador propio por la reforma constitucional de 2026?",
+        "answer": "Formentera",
+        "options": [
+          "Ibiza",
+          "Menorca",
+          "Lanzarote",
+          "Formentera"
+        ],
+        "reference": "Tema 1 §1.2"
+      },
+      "after": {
+        "question": "¿Qué isla pasó a tener prevista una circunscripción propia con un senador por la reforma del artículo 69.3 de mayo de 2026?",
+        "answer": "Formentera",
+        "options": [
+          "Ibiza",
+          "Menorca",
+          "Lanzarote",
+          "Formentera"
+        ],
+        "reference": "CE art. 69.3; reforma de 19 de mayo de 2026, disposición transitoria única",
+        "explanation": "La reforma separa Ibiza y Formentera; la eficacia de las nuevas circunscripciones queda pospuesta a la primera convocatoria de elecciones al Senado posterior a su entrada en vigor."
+      }
+    },
+    {
+      "id": 2209,
+      "before": {
+        "question": "¿Qué mayoría exige por regla general el artículo 167 para aprobar una reforma?",
+        "answer": "Tres quintos de cada Cámara",
+        "options": [
+          "Tres quintos del Congreso y mayoría absoluta del Senado",
+          "Tres quintos de cada Cámara",
+          "Dos tercios de cada Cámara",
+          "Mayoría absoluta de ambas Cámaras"
+        ],
+        "reference": "CE 167.1"
+      },
+      "after": {
+        "question": "¿Qué mayoría exige por regla general el artículo 167 para aprobar una reforma?",
+        "answer": "Tres quintos de cada Cámara",
+        "options": [
+          "Tres quintos del Congreso y mayoría absoluta del Senado",
+          "Tres quintos de cada Cámara",
+          "Dos tercios de cada Cámara",
+          "Mayoría absoluta de ambas Cámaras"
+        ],
+        "reference": "CE 167.1",
+        "explanation": "El procedimiento ordinario exige tres quintos de cada Cámara. Si no hay acuerdo se intenta mediante una comisión paritaria; la vía subsidiaria del art. 167.2 exige mayoría absoluta del Senado y dos tercios del Congreso."
+      }
+    },
+    {
+      "id": 2213,
+      "before": {
+        "question": "¿Qué fracción de una Cámara puede pedir referéndum en una reforma ordinaria?",
+        "answer": "Una décima parte",
+        "options": [
+          "Una quinta parte",
+          "Un tercio",
+          "Una décima parte",
+          "Una cuarta parte"
+        ],
+        "reference": "CE 167.3"
+      },
+      "after": {
+        "question": "¿Qué fracción de una Cámara puede pedir referéndum en una reforma ordinaria?",
+        "answer": "Una décima parte",
+        "options": [
+          "Una quinta parte",
+          "Un tercio",
+          "Una décima parte",
+          "Una cuarta parte"
+        ],
+        "reference": "CE 167.3",
+        "explanation": "La reforma ordinaria se somete a referéndum si lo solicita una décima parte de los miembros de cualquiera de las Cámaras dentro de los quince días siguientes a su aprobación."
+      }
+    },
+    {
+      "id": 2214,
+      "before": {
+        "question": "¿En qué plazo puede solicitarse referéndum para ratificar una reforma del artículo 167?",
+        "answer": "15 días",
+        "options": [
+          "30 días",
+          "20 días",
+          "15 días",
+          "60 días"
+        ],
+        "reference": "CE 167.3"
+      },
+      "after": {
+        "question": "¿En qué plazo puede solicitarse referéndum para ratificar una reforma del artículo 167?",
+        "answer": "15 días",
+        "options": [
+          "30 días",
+          "20 días",
+          "15 días",
+          "60 días"
+        ],
+        "reference": "CE 167.3",
+        "explanation": "La reforma ordinaria se somete a referéndum si lo solicita una décima parte de los miembros de cualquiera de las Cámaras dentro de los quince días siguientes a su aprobación."
+      }
+    },
+    {
+      "id": 2216,
+      "before": {
+        "question": "¿Qué ocurre tras aprobar el principio de reforma constitucional agravada?",
+        "answer": "Disolución inmediata de las Cortes",
+        "options": [
+          "Disolución inmediata de las Cortes",
+          "Entrada en vigor del nuevo texto",
+          "Veto definitivo del Senado",
+          "Referéndum sin nuevas elecciones"
+        ],
+        "reference": "CE 168.1"
+      },
+      "after": {
+        "question": "¿Qué ocurre tras aprobar el principio de reforma constitucional agravada?",
+        "answer": "Disolución inmediata de las Cortes",
+        "options": [
+          "Disolución inmediata de las Cortes",
+          "Entrada en vigor del nuevo texto",
+          "Veto definitivo del Senado",
+          "Referéndum sin nuevas elecciones"
+        ],
+        "reference": "CE 168.1",
+        "explanation": "El art. 168 se aplica a revisión total o parcial que afecte al Título Preliminar, sección 1.ª del capítulo II del Título I o Título II. Exige dos tercios de ambas Cámaras, disolución inmediata, ratificación y nuevo texto por dos tercios, y referéndum obligatorio."
+      }
+    },
+    {
+      "id": 2217,
+      "before": {
+        "question": "¿Qué procedimiento de reforma constitucional exige siempre referéndum?",
+        "answer": "El del artículo 168",
+        "options": [
+          "Todos sin excepción",
+          "El del artículo 168",
+          "El del artículo 167",
+          "El del artículo 166"
+        ],
+        "reference": "CE 168.3"
+      },
+      "after": {
+        "question": "¿Qué procedimiento de reforma constitucional exige siempre referéndum?",
+        "answer": "El del artículo 168",
+        "options": [
+          "Todos sin excepción",
+          "El del artículo 168",
+          "El del artículo 167",
+          "El del artículo 166"
+        ],
+        "reference": "CE 168.3",
+        "explanation": "El art. 168 se aplica a revisión total o parcial que afecte al Título Preliminar, sección 1.ª del capítulo II del Título I o Título II. Exige dos tercios de ambas Cámaras, disolución inmediata, ratificación y nuevo texto por dos tercios, y referéndum obligatorio."
+      }
+    },
+    {
+      "id": 2218,
+      "before": {
+        "question": "¿Qué título completo, si se reforma, obliga a seguir el procedimiento agravado?",
+        "answer": "Título II",
+        "options": [
+          "Título II",
+          "Título III",
+          "Título VIII",
+          "Título IX"
+        ],
+        "reference": "CE 168.1"
+      },
+      "after": {
+        "question": "¿Qué título completo, si se reforma, obliga a seguir el procedimiento agravado?",
+        "answer": "Título II",
+        "options": [
+          "Título II",
+          "Título III",
+          "Título VIII",
+          "Título IX"
+        ],
+        "reference": "CE 168.1",
+        "explanation": "El art. 168 se aplica a revisión total o parcial que afecte al Título Preliminar, sección 1.ª del capítulo II del Título I o Título II. Exige dos tercios de ambas Cámaras, disolución inmediata, ratificación y nuevo texto por dos tercios, y referéndum obligatorio."
+      }
+    },
+    {
+      "id": 2219,
+      "before": {
+        "question": "¿Qué parte del título I requiere el procedimiento agravado si se reforma?",
+        "answer": "Sección 1.ª del capítulo II",
+        "options": [
+          "Sección 2.ª del capítulo II",
+          "Capítulo IV",
+          "Capítulo III",
+          "Sección 1.ª del capítulo II"
+        ],
+        "reference": "CE 168.1"
+      },
+      "after": {
+        "question": "¿Qué parte del título I requiere el procedimiento agravado si se reforma?",
+        "answer": "Sección 1.ª del capítulo II",
+        "options": [
+          "Sección 2.ª del capítulo II",
+          "Capítulo IV",
+          "Capítulo III",
+          "Sección 1.ª del capítulo II"
+        ],
+        "reference": "CE 168.1",
+        "explanation": "El art. 168 se aplica a revisión total o parcial que afecte al Título Preliminar, sección 1.ª del capítulo II del Título I o Título II. Exige dos tercios de ambas Cámaras, disolución inmediata, ratificación y nuevo texto por dos tercios, y referéndum obligatorio."
+      }
+    },
+    {
+      "id": 2220,
+      "before": {
+        "question": "¿Qué situación impide iniciar la reforma constitucional conforme al artículo 169?",
+        "answer": "Vigencia del estado de alarma",
+        "options": [
+          "Vigencia del estado de alarma",
+          "Gobierno en funciones",
+          "Prórroga de los PGE",
+          "Elecciones locales"
+        ],
+        "reference": "CE 169"
+      },
+      "after": {
+        "question": "¿En cuál de estas situaciones prohíbe expresamente el artículo 169 CE iniciar una reforma constitucional?",
+        "answer": "Durante la vigencia del estado de alarma",
+        "options": [
+          "Durante la vigencia del estado de alarma",
+          "Durante la prórroga de los Presupuestos Generales del Estado",
+          "Durante un período ordinario de sesiones de las Cortes",
+          "Durante el trámite de una cuestión de confianza"
+        ],
+        "reference": "CE 169",
+        "explanation": "El art. 169 impide iniciar la reforma en tiempo de guerra o durante cualquiera de los estados del art. 116: alarma, excepción o sitio."
+      }
+    },
+    {
+      "id": 2490,
+      "before": {
+        "question": "¿Qué mayoría exige el Reglamento del Senado a las nuevas Cámaras para ratificar el principio de reforma agravada?",
+        "answer": "Mayoría absoluta",
+        "options": [
+          "Mayoría absoluta",
+          "Tres quintos",
+          "Dos tercios",
+          "Mayoría simple"
+        ],
+        "reference": "Tema 1 §3.3"
+      },
+      "after": {
+        "question": "Según el Reglamento del Senado, ¿qué mayoría necesita el nuevo Senado para ratificar la decisión de reforma constitucional agravada?",
+        "answer": "Mayoría absoluta",
+        "options": [
+          "Mayoría absoluta",
+          "Tres quintos",
+          "Dos tercios",
+          "Mayoría simple"
+        ],
+        "reference": "Reglamento del Senado art. 159; CE art. 168.2",
+        "explanation": "La ratificación inicial en el Senado requiere mayoría absoluta según su Reglamento; la aprobación del nuevo texto requiere dos tercios de ambas Cámaras según el art. 168.2 CE."
+      }
+    },
+    {
+      "id": 2920,
+      "before": {
+        "question": "¿Cuál de estas cuatro reformas constitucionales se vinculó al proceso de integración europea?",
+        "answer": "La reforma de 1992 del artículo 13.2",
+        "options": [
+          "La reforma de 2026 del artículo 69.3",
+          "La reforma de 2024 del artículo 49",
+          "La reforma de 1992 del artículo 13.2",
+          "La reforma de 2011 del artículo 135 exclusivamente"
+        ],
+        "reference": "Tema 1 §1.2.1",
+        "explanation": "El Tratado de Maastricht motivó la ampliación del sufragio municipal de extranjeros al derecho de ser elegidos, mediante la reforma de 1992."
+      },
+      "after": {
+        "question": "¿Qué reforma constitucional se realizó para adaptar el sufragio municipal de ciudadanos comunitarios a las previsiones del Tratado de Maastricht?",
+        "answer": "La reforma de 1992 del artículo 13.2",
+        "options": [
+          "La reforma de 2026 del artículo 69.3",
+          "La reforma de 2024 del artículo 49",
+          "La reforma de 1992 del artículo 13.2",
+          "La reforma de 2011 del artículo 135 exclusivamente"
+        ],
+        "reference": "CE art. 13.2; reforma de 27 de agosto de 1992",
+        "explanation": "La de 1992 añadió el sufragio pasivo a la excepción del art. 13.2. La reforma de 2011 también tiene una dimensión europea, por lo que la pregunta original era demasiado amplia."
+      }
+    },
+    {
+      "id": 2925,
+      "before": {
+        "question": "¿Qué resultado produce la mayoría exigida en un referéndum constitucional de reforma cuando el texto es rechazado?",
+        "answer": "La reforma no resulta ratificada",
+        "options": [
+          "El Gobierno puede sustituir el referéndum por un real decreto",
+          "La aprobación de las Cortes prevalece sin necesidad de ratificación",
+          "La reforma no resulta ratificada",
+          "La reforma entra en vigor por la sanción regia automática"
+        ],
+        "reference": "CE 167.3 y 168.3",
+        "explanation": "El referéndum de reforma cumple una función de ratificación: si el electorado rechaza el texto, no se cumple esa condición."
+      },
+      "after": {
+        "question": "¿Qué consecuencia tiene que el electorado rechace el texto sometido a referéndum de ratificación de una reforma constitucional?",
+        "answer": "La reforma no resulta ratificada",
+        "options": [
+          "El Gobierno puede sustituir el referéndum por un real decreto",
+          "La aprobación de las Cortes prevalece sin necesidad de ratificación",
+          "La reforma no resulta ratificada",
+          "La reforma entra en vigor por la sanción regia automática"
+        ],
+        "reference": "CE 167.3 y 168.3",
+        "explanation": "El referéndum de los arts. 167.3 y 168.3 es de ratificación; si el texto es rechazado no se satisface esa condición."
+      }
+    },
+    {
+      "id": 49,
+      "before": {
+        "question": "¿Cuánto dura el mandato del Defensor del Pueblo?",
+        "answer": "5 años",
+        "options": [
+          "4 años",
+          "5 años",
+          "6 años",
+          "7 años"
+        ],
+        "reference": "LO 3/1981 art. 2.1"
+      },
+      "after": {
+        "question": "¿Cuánto dura el mandato del Defensor del Pueblo?",
+        "answer": "5 años",
+        "options": [
+          "4 años",
+          "5 años",
+          "6 años",
+          "7 años"
+        ],
+        "reference": "LO 3/1981 art. 2.1",
+        "explanation": "El Defensor del Pueblo es elegido por las Cortes Generales para un período de cinco años; no coincide necesariamente con la legislatura."
+      }
+    },
+    {
+      "id": 51,
+      "before": {
+        "question": "En la primera propuesta de candidato a Defensor del Pueblo, ¿qué mayoría de los miembros del Congreso exige la ley para su elección?",
+        "answer": "3/5",
+        "options": [
+          "2/3",
+          "mayoría simple",
+          "3/5",
+          "mayoría absoluta"
+        ],
+        "reference": "LO 3/1981 art. 2.4",
+        "explanation": "La elección inicial exige tres quintos de los miembros del Congreso y posterior ratificación del Senado por la misma mayoría en veinte días como máximo."
+      },
+      "after": {
+        "question": "En la primera propuesta de candidato a Defensor del Pueblo, ¿qué mayoría de los miembros del Congreso exige la ley para su elección?",
+        "answer": "3/5",
+        "options": [
+          "2/3",
+          "mayoría simple",
+          "3/5",
+          "mayoría absoluta"
+        ],
+        "reference": "LO 3/1981 art. 2.4 y 2.5",
+        "explanation": "En la primera propuesta se exigen tres quintos del Congreso y ratificación por tres quintos del Senado. Si no se alcanzan, las sucesivas propuestas requieren tres quintos del Congreso y mayoría absoluta del Senado."
+      }
+    },
+    {
+      "id": 57,
+      "before": {
+        "question": "Si fracasan las mayorías de la primera propuesta, ¿qué mayoría del Senado basta para la designación tras obtener los tres quintos del Congreso?",
+        "answer": "mayoría absoluta",
+        "options": [
+          "mayoría absoluta",
+          "mayoría simple",
+          "3/5",
+          "2/3"
+        ],
+        "reference": "LO 3/1981 art. 2.5",
+        "explanation": "En propuestas sucesivas se mantiene la mayoría de tres quintos del Congreso y basta la mayoría absoluta del Senado."
+      },
+      "after": {
+        "question": "Si fracasan las mayorías de la primera propuesta, ¿qué mayoría del Senado basta para la designación tras obtener los tres quintos del Congreso?",
+        "answer": "mayoría absoluta",
+        "options": [
+          "mayoría absoluta",
+          "mayoría simple",
+          "3/5",
+          "2/3"
+        ],
+        "reference": "LO 3/1981 art. 2.4 y 2.5",
+        "explanation": "En la primera propuesta se exigen tres quintos del Congreso y ratificación por tres quintos del Senado. Si no se alcanzan, las sucesivas propuestas requieren tres quintos del Congreso y mayoría absoluta del Senado."
+      }
+    },
+    {
+      "id": 59,
+      "before": {
+        "question": "¿Cuántos adjuntos asisten al Defensor del Pueblo?",
+        "answer": "2",
+        "options": [
+          "3",
+          "1",
+          "4",
+          "2"
+        ],
+        "reference": "LO 3/1981 art. 8.1"
+      },
+      "after": {
+        "question": "¿Cuántos adjuntos asisten al Defensor del Pueblo?",
+        "answer": "2",
+        "options": [
+          "3",
+          "1",
+          "4",
+          "2"
+        ],
+        "reference": "LO 3/1981 art. 8.1",
+        "explanation": "Le auxilian un Adjunto Primero y un Adjunto Segundo; lo sustituyen por su orden en los supuestos previstos legalmente."
+      }
+    },
+    {
+      "id": 61,
+      "before": {
+        "question": "¿Qué condición de edad exige la Ley para poder ser Defensor del Pueblo?",
+        "answer": "mayor de edad",
+        "options": [
+          "25 años",
+          "mayor de edad",
+          "30 años",
+          "35 años"
+        ],
+        "reference": "LO 3/1981 art. 3"
+      },
+      "after": {
+        "question": "¿Qué condición de edad exige la Ley para poder ser Defensor del Pueblo?",
+        "answer": "mayor de edad",
+        "options": [
+          "25 años",
+          "mayor de edad",
+          "30 años",
+          "35 años"
+        ],
+        "reference": "LO 3/1981 art. 3",
+        "explanation": "Puede ser elegido cualquier español mayor de edad que se encuentre en pleno disfrute de sus derechos civiles y políticos."
+      }
+    },
+    {
+      "id": 63,
+      "before": {
+        "question": "¿Cuál es el plazo máximo para presentar una queja al Defensor del Pueblo desde que el interesado conoce los hechos?",
+        "answer": "1 año",
+        "options": [
+          "2 años",
+          "1 año",
+          "3 años",
+          "4 años"
+        ],
+        "reference": "LO 3/1981 art. 15.1",
+        "explanation": "El plazo máximo se cuenta desde el conocimiento de los hechos objeto de la queja."
+      },
+      "after": {
+        "question": "¿Cuál es el plazo máximo para presentar una queja al Defensor del Pueblo desde que el interesado conoce los hechos?",
+        "answer": "1 año",
+        "options": [
+          "2 años",
+          "1 año",
+          "3 años",
+          "4 años"
+        ],
+        "reference": "LO 3/1981 art. 15.1",
+        "explanation": "La queja debe presentarse dentro del año siguiente al momento en que el interesado tuvo conocimiento de los hechos, por escrito y con los requisitos legales."
+      }
+    },
+    {
+      "id": 65,
+      "before": {
+        "question": "¿Cuál es el plazo máximo inicial para que el jefe del organismo requerido remita el informe escrito tras admitirse una queja?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "20 días",
+          "15 días",
+          "30 días"
+        ],
+        "reference": "LO 3/1981 art. 18.1",
+        "explanation": "El plazo inicial máximo es de quince días y puede ampliarse si las circunstancias lo aconsejan a juicio del Defensor."
+      },
+      "after": {
+        "question": "¿Cuál es el plazo máximo inicial para que el jefe del organismo requerido remita el informe escrito tras admitirse una queja?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "20 días",
+          "15 días",
+          "30 días"
+        ],
+        "reference": "LO 3/1981 art. 18.1",
+        "explanation": "Admitida la queja, el organismo requerido debe remitir informe en el plazo máximo inicial de 15 días, ampliable si las circunstancias lo aconsejan a juicio del Defensor."
+      }
+    },
+    {
+      "id": 3058,
+      "before": {
+        "question": "¿Qué regla se aplica a la pertenencia a partidos durante el mandato del Defensor del Pueblo?",
+        "answer": "Resulta incompatible con la afiliación a un partido político",
+        "options": [
+          "La afiliación a partidos es obligatoria durante el mandato",
+          "Debe presidir una formación política para mantener su cargo",
+          "Resulta incompatible con la afiliación a un partido político",
+          "Se exige pertenecer a un partido con representación nacional"
+        ],
+        "reference": "LO 3/1981 art. 7",
+        "explanation": "El art. 7 de la LO 3/1981 incluye la afiliación a partidos entre las incompatibilidades del Defensor, con el fin de proteger su independencia."
+      },
+      "after": {
+        "question": "¿Cuál de las siguientes afirmaciones sobre la afiliación política del Defensor del Pueblo es correcta?",
+        "answer": "Es incompatible con la afiliación a un partido político",
+        "options": [
+          "Puede mantener la afiliación si no ejerce un cargo directivo",
+          "Puede mantener la afiliación con autorización de la Comisión Mixta",
+          "Es incompatible con la afiliación a un partido político",
+          "La incompatibilidad solo afecta a los partidos con representación parlamentaria"
+        ],
+        "reference": "LO 3/1981 art. 7",
+        "explanation": "La incompatibilidad del art. 7.1 afecta a la afiliación a cualquier partido político, no solo al desempeño de un cargo."
+      }
+    },
+    {
+      "id": 900021,
+      "before": {
+        "question": "¿Qué regla rige la gratuidad y la asistencia jurídica en las actuaciones del Defensor del Pueblo?",
+        "answer": "Es gratuito y no exige letrado ni procurador",
+        "options": [
+          "Es gratuito y no exige letrado ni procurador",
+          "Se cobra una tasa estatal",
+          "Es obligatorio designar procurador",
+          "Se exige un depósito de 100 euros"
+        ],
+        "reference": "LO 3/1981 art. 15.2",
+        "explanation": "Conforme al art. 15.2, las actuaciones son gratuitas para el interesado y no resulta obligatoria la asistencia de letrado ni de procurador."
+      },
+      "after": {
+        "question": "Según el artículo 15.2 LO 3/1981, ¿qué régimen económico y de asistencia jurídica tienen las actuaciones del Defensor del Pueblo?",
+        "answer": "Son gratuitas para el interesado y no exigen letrado ni procurador",
+        "options": [
+          "Son gratuitas para el interesado y no exigen letrado ni procurador",
+          "Son gratuitas, pero requieren letrado en toda actuación escrita",
+          "Son gratuitas, pero requieren procurador al admitirse la queja",
+          "Exigen letrado y procurador si el interesado no tiene nacionalidad española"
+        ],
+        "reference": "LO 3/1981 art. 15.2",
+        "explanation": "La ley garantiza gratuidad y no exige intervención de letrado ni procurador."
+      }
+    }
+  ]
+}
