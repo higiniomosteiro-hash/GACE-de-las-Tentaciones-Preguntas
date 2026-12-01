@@ -1,0 +1,5288 @@
+{
+  "batch": 3,
+  "date": "2026-12-01",
+  "base": "957ecfbac210cab20655e24941ed073aabdeee61",
+  "scope": "Tema 1 Constitución (240); Tema 2 derechos fundamentales, garantías y Defensor del Pueblo (294)",
+  "reviewed": 534,
+  "corrected_this_pass": 218,
+  "unchanged_this_pass": 316,
+  "counts": {
+    "Tema 1 · Constitución: estructura, contenido y reforma": 54,
+    "Tema 2 · Derechos fundamentales, garantías y Defensor del Pueblo": 164
+  },
+  "fields_changed": {
+    "explanation": 209,
+    "reference": 11,
+    "question": 15,
+    "answer": 6,
+    "options": 9
+  },
+  "ids": [
+    49,
+    51,
+    57,
+    59,
+    61,
+    63,
+    65,
+    2187,
+    2188,
+    2189,
+    2190,
+    2191,
+    2192,
+    2193,
+    2194,
+    2195,
+    2196,
+    2198,
+    2199,
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212,
+    2213,
+    2214,
+    2216,
+    2217,
+    2218,
+    2219,
+    2220,
+    2221,
+    2224,
+    2277,
+    2278,
+    2279,
+    2280,
+    2281,
+    2283,
+    2284,
+    2285,
+    2286,
+    2287,
+    2288,
+    2289,
+    2290,
+    2291,
+    2292,
+    2294,
+    2295,
+    2296,
+    2297,
+    2298,
+    2300,
+    2301,
+    2302,
+    2303,
+    2304,
+    2306,
+    2307,
+    2308,
+    2309,
+    2310,
+    2311,
+    2313,
+    2314,
+    2316,
+    2317,
+    2318,
+    2319,
+    2320,
+    2321,
+    2322,
+    2323,
+    2324,
+    2325,
+    2326,
+    2327,
+    2328,
+    2330,
+    2334,
+    2335,
+    2336,
+    2337,
+    2338,
+    2339,
+    2459,
+    2460,
+    2461,
+    2462,
+    2463,
+    2464,
+    2465,
+    2466,
+    2467,
+    2468,
+    2470,
+    2471,
+    2472,
+    2473,
+    2474,
+    2475,
+    2476,
+    2477,
+    2478,
+    2479,
+    2480,
+    2481,
+    2485,
+    2486,
+    2487,
+    2488,
+    2489,
+    2490,
+    2491,
+    2492,
+    2493,
+    2494,
+    2495,
+    2496,
+    2497,
+    2498,
+    2499,
+    2500,
+    2501,
+    2502,
+    2503,
+    2506,
+    2507,
+    2508,
+    2509,
+    2510,
+    2511,
+    2512,
+    2513,
+    2514,
+    2515,
+    2516,
+    2517,
+    2518,
+    2519,
+    2520,
+    2521,
+    2522,
+    2523,
+    2524,
+    2525,
+    2526,
+    2527,
+    2528,
+    2529,
+    2530,
+    2531,
+    2532,
+    2533,
+    2534,
+    2535,
+    2536,
+    2537,
+    2538,
+    2539,
+    2540,
+    2541,
+    2542,
+    2543,
+    2544,
+    2545,
+    2546,
+    2547,
+    2548,
+    2549,
+    2550,
+    2551,
+    2552,
+    2553,
+    2554,
+    2555,
+    2556,
+    2557,
+    2558,
+    2559,
+    2560,
+    2561,
+    2562,
+    2563,
+    2564,
+    2565,
+    2566,
+    2567,
+    2568,
+    2569,
+    2570,
+    2571,
+    2572,
+    2573,
+    2574,
+    2575,
+    2576,
+    2577,
+    2578,
+    2579,
+    2580,
+    2582,
+    2583,
+    2584,
+    2634,
+    2635,
+    2636,
+    2637,
+    2638,
+    2639,
+    2820,
+    2821,
+    2822,
+    2823,
+    2824,
+    2825,
+    2826,
+    2827,
+    2828,
+    2829,
+    2830,
+    2831,
+    2832,
+    2833,
+    2834,
+    2835,
+    2836,
+    2837,
+    2838,
+    2839,
+    2840,
+    2841,
+    2842,
+    2843,
+    2844,
+    2845,
+    2846,
+    2847,
+    2848,
+    2849,
+    2850,
+    2851,
+    2852,
+    2853,
+    2854,
+    2855,
+    2856,
+    2857,
+    2858,
+    2859,
+    2860,
+    2861,
+    2862,
+    2863,
+    2864,
+    2865,
+    2866,
+    2867,
+    2868,
+    2869,
+    2870,
+    2871,
+    2872,
+    2873,
+    2874,
+    2875,
+    2876,
+    2877,
+    2878,
+    2879,
+    2880,
+    2881,
+    2882,
+    2883,
+    2884,
+    2885,
+    2886,
+    2887,
+    2888,
+    2889,
+    2890,
+    2891,
+    2892,
+    2893,
+    2894,
+    2895,
+    2896,
+    2897,
+    2898,
+    2899,
+    2900,
+    2901,
+    2902,
+    2903,
+    2904,
+    2905,
+    2906,
+    2907,
+    2908,
+    2909,
+    2910,
+    2911,
+    2912,
+    2913,
+    2914,
+    2915,
+    2916,
+    2917,
+    2918,
+    2919,
+    2920,
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2929,
+    2930,
+    2931,
+    2932,
+    2933,
+    2934,
+    2935,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2944,
+    2945,
+    2946,
+    2947,
+    2948,
+    2949,
+    2950,
+    2951,
+    2952,
+    2953,
+    2954,
+    2955,
+    2956,
+    2957,
+    2958,
+    2959,
+    2960,
+    2961,
+    2962,
+    2963,
+    2964,
+    2965,
+    2966,
+    2967,
+    2968,
+    2969,
+    2970,
+    2971,
+    2972,
+    2973,
+    2974,
+    2975,
+    2976,
+    2977,
+    2978,
+    2979,
+    2980,
+    2981,
+    2982,
+    2983,
+    2984,
+    2985,
+    2986,
+    2987,
+    2988,
+    2989,
+    2990,
+    2991,
+    2992,
+    2993,
+    2994,
+    2995,
+    2996,
+    2997,
+    2998,
+    2999,
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    3023,
+    3024,
+    3025,
+    3026,
+    3027,
+    3028,
+    3029,
+    3030,
+    3031,
+    3032,
+    3033,
+    3034,
+    3035,
+    3036,
+    3037,
+    3038,
+    3039,
+    3040,
+    3041,
+    3042,
+    3043,
+    3044,
+    3045,
+    3046,
+    3047,
+    3048,
+    3049,
+    3050,
+    3051,
+    3052,
+    3053,
+    3054,
+    3055,
+    3056,
+    3057,
+    3058,
+    3059,
+    3060,
+    3061,
+    3062,
+    3063,
+    3064,
+    3065,
+    3066,
+    3067,
+    3068,
+    3069,
+    3070,
+    3071,
+    3072,
+    3073,
+    3074,
+    3075,
+    3076,
+    3077,
+    3078,
+    3079,
+    3080,
+    3081,
+    3082,
+    3083,
+    3084,
+    3085,
+    3086,
+    3087,
+    3088,
+    3089,
+    3090,
+    3091,
+    3092,
+    3093,
+    3094,
+    3095,
+    3096,
+    3097,
+    3098,
+    3099,
+    3100,
+    3101,
+    900001,
+    900002,
+    900003,
+    900004,
+    900005,
+    900006,
+    900007,
+    900008,
+    900009,
+    900010,
+    900011,
+    900012,
+    900013,
+    900014,
+    900015,
+    900016,
+    900017,
+    900018,
+    900019,
+    900020,
+    900021,
+    900022,
+    900023,
+    900024,
+    900025,
+    900026,
+    900027,
+    900028,
+    900029,
+    900030,
+    900031,
+    900032,
+    900033
+  ],
+  "decisions": [
+    {
+      "id": 49,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 51,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 57,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 59,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 61,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 63,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 65,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2187,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2188,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2189,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2190,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2191,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2192,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2193,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2194,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2195,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2196,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2198,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2199,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2200,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2201,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2202,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2203,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2204,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2205,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2206,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2207,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2208,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2209,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2210,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2211,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2212,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2213,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2214,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2216,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2217,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2218,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2219,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2220,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2221,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2224,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2277,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2278,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2279,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2280,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2281,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2283,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2284,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2285,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2286,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2287,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2288,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2289,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2290,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2291,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2292,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2294,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2295,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2296,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2297,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2298,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2300,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2301,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2302,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2303,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2304,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2306,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2307,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2308,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2309,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2310,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2311,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2313,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2314,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2316,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2317,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2318,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2319,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2320,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2321,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2322,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2323,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2324,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2325,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2326,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2327,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2328,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2330,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2334,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2335,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2336,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2337,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2338,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2339,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2459,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2460,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2461,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2462,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2463,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2464,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2465,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2466,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2467,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2468,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2470,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2471,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2472,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2473,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2474,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2475,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2476,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2477,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2478,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2479,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2480,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2481,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2485,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2486,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2487,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2488,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2489,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2490,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2491,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2492,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2493,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2494,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2495,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2496,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2497,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2498,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2499,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2500,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2501,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2502,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2503,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2506,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2507,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2508,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2509,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2510,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2511,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2512,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2513,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2514,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2515,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2516,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2517,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2518,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2519,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2520,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2521,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2522,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2523,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2524,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2525,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2526,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2527,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2528,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2529,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2530,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2531,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2532,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2533,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2534,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2535,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2536,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2537,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2538,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2539,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2540,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2541,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2542,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2543,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2544,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2545,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2546,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2547,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2548,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2549,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2550,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2551,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2552,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2553,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2554,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2555,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2556,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2557,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2558,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2559,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2560,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2561,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2562,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2563,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2564,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2565,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2566,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2567,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2568,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2569,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2570,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2571,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2572,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2573,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2574,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2575,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2576,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2577,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2578,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2579,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2580,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2582,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2583,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2584,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2634,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2635,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2636,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2637,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2638,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2639,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2820,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2821,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2822,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2823,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2824,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2825,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2826,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2827,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2828,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2829,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2830,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2831,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2832,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2833,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2834,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2835,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2836,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2837,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2838,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2839,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2840,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2841,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2842,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2843,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2844,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2845,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2846,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2847,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2848,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2849,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2850,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2851,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2852,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2853,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2854,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2855,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2856,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2857,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2858,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2859,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2860,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2861,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2862,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2863,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2864,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2865,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2866,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2867,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2868,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2869,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2870,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2871,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2872,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2873,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2874,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2875,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2876,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2877,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2878,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2879,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2880,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2881,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2882,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2883,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2884,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2885,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2886,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2887,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2888,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2889,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2890,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2891,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2892,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2893,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2894,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2895,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2896,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2897,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2898,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2899,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2900,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2901,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2902,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2903,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2904,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2905,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2906,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2907,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2908,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2909,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2910,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2911,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2912,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2913,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2914,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2915,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2916,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2917,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2918,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2919,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2920,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2921,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2922,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2923,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2924,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2925,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2926,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2927,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2928,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2929,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2930,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2931,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2932,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2933,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2934,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2935,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2936,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2937,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2938,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2939,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2940,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2941,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2942,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2943,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2944,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2945,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2946,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2947,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2948,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2949,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2950,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2951,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2952,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2953,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2954,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2955,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2956,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2957,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2958,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2959,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2960,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2961,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2962,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2963,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2964,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2965,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2966,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2967,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2968,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2969,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2970,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2971,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2972,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2973,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2974,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2975,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2976,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2977,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2978,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2979,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2980,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2981,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2982,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2983,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 2984,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2985,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2986,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2987,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2988,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2989,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2990,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2991,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2992,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2993,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2994,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2995,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2996,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2997,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2998,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 2999,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3000,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3001,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3002,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3003,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3004,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3005,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3006,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 3007,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3008,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3009,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 3010,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3011,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3012,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3013,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3014,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 3015,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3016,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3017,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3018,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3019,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3020,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3021,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3022,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3023,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3024,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3025,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3026,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3027,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 3028,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3029,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3030,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3031,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3032,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3033,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3034,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3035,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3036,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 3037,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3038,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3039,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3040,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3041,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3042,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3043,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3044,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3045,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3046,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3047,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3048,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3049,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3050,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3051,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3052,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3053,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3054,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3055,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3056,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3057,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3058,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3059,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 3060,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3061,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3062,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3063,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3064,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3065,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3066,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3067,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3068,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3069,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3070,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3071,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3072,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3073,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3074,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3075,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3076,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3077,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3078,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3079,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3080,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3081,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3082,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3083,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3084,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3085,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3086,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3087,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3088,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3089,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3090,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3091,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3092,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3093,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3094,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3095,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3096,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3097,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3098,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3099,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3100,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 3101,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 900001,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 900002,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900003,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900004,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900005,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900006,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900007,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900008,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 900009,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 900010,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900011,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900012,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900013,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900014,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 900015,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900016,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900017,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900018,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900019,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900020,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900021,
+      "decision": "conservada_en_esta_revision"
+    },
+    {
+      "id": 900022,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900023,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900024,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900025,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900026,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900027,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900028,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900029,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900030,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900031,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900032,
+      "decision": "corregida_en_esta_revision"
+    },
+    {
+      "id": 900033,
+      "decision": "corregida_en_esta_revision"
+    }
+  ],
+  "edits": [
+    {
+      "id": 2187,
+      "before": {},
+      "after": {
+        "explanation": "Las Cortes aprobaron el texto el 31 de octubre; el referéndum fue el 6 de diciembre, la sanción el 27 y la publicación el 29."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2188,
+      "before": {},
+      "after": {
+        "explanation": "El referéndum ratificó el texto previamente aprobado por las Cortes el 31 de octubre de 1978."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2189,
+      "before": {},
+      "after": {
+        "explanation": "La sanción regia tuvo lugar el 27 de diciembre; la publicación y entrada en vigor fueron dos días después."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2190,
+      "before": {},
+      "after": {
+        "explanation": "La disposición final de la Constitución fijó su vigencia el mismo día de su publicación en el BOE."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2191,
+      "before": {},
+      "after": {
+        "explanation": "Las elecciones del 15 de junio de 1977 formaron las Cortes que elaboraron la Constitución; la Ley para la Reforma Política era de enero de ese año."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2192,
+      "before": {},
+      "after": {
+        "explanation": "La Comisión de Asuntos Constitucionales y Libertades Públicas tenía 36 diputados; de ella surgió la Ponencia de siete integrantes."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2193,
+      "before": {},
+      "after": {
+        "explanation": "La Ponencia constitucional se componía de siete miembros; no debe confundirse con la Comisión de 36 diputados."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2194,
+      "before": {},
+      "after": {
+        "explanation": "UCD aportó a Herrero y Rodríguez de Miñón, Pérez-Llorca y Cisneros; los otros cuatro ponentes representaban al PSOE, AP, PCE y la minoría vasco-catalana."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2195,
+      "before": {},
+      "after": {
+        "explanation": "La Comisión de Asuntos Constitucionales y Libertades Públicas designó la Ponencia de siete miembros que redactó el anteproyecto."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2196,
+      "before": {},
+      "after": {
+        "explanation": "Son 169 artículos numerados, distribuidos en un título preliminar y diez títulos; las disposiciones de cierre son independientes."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2210,
+      "before": {},
+      "after": {
+        "explanation": "El art. 167.1 prevé una comisión con igual representación de diputados y senadores, cuyo texto se somete a votación de ambas Cámaras."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2211,
+      "before": {},
+      "after": {
+        "explanation": "Si fracasa la conciliación y el Senado ha aprobado el texto por mayoría absoluta, el Congreso puede aprobarlo por dos tercios."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2212,
+      "before": {},
+      "after": {
+        "explanation": "La vía subsidiaria del art. 167.2 combina mayoría absoluta del Senado y dos tercios del Congreso."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2221,
+      "before": {},
+      "after": {
+        "explanation": "El título X comprende los arts. 166 a 169: iniciativa, procedimiento ordinario, agravado y límites temporales."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2224,
+      "before": {},
+      "after": {
+        "explanation": "El art. 1.2 atribuye la soberanía nacional al pueblo español; de él emanan los poderes del Estado."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2277,
+      "before": {},
+      "after": {
+        "explanation": "El título I empieza en el art. 10 (dignidad) y termina en el 55 (suspensión de derechos)."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2278,
+      "before": {},
+      "after": {
+        "explanation": "La sección primera comprende los arts. 15 a 29. El art. 14 precede a ambas secciones, aunque tiene tutela reforzada."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2279,
+      "before": {},
+      "after": {
+        "explanation": "La sección segunda, derechos y deberes de los ciudadanos, comprende los arts. 30 a 38."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2280,
+      "before": {},
+      "after": {
+        "explanation": "El capítulo III comprende los arts. 39 a 52; sus garantías específicas se recogen en el art. 53.3."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2281,
+      "before": {},
+      "after": {
+        "explanation": "El art. 53 distingue los derechos del capítulo II, la tutela reforzada y los principios rectores; el 54 regula el Defensor."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2283,
+      "before": {},
+      "after": {
+        "explanation": "El art. 55 distingue suspensión general en excepción o sitio y suspensión individual en los supuestos tasados."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2284,
+      "before": {},
+      "after": {
+        "explanation": "El art. 12 fija la mayoría de edad de los españoles en 18 años."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2285,
+      "before": {},
+      "after": {
+        "explanation": "El art. 14 consagra la igualdad ante la ley; el art. 9.2 añade un mandato de igualdad real y efectiva."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2286,
+      "before": {},
+      "after": {
+        "explanation": "El art. 15 protege vida e integridad física y moral y prohíbe tortura y penas o tratos inhumanos o degradantes."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2287,
+      "before": {},
+      "after": {
+        "explanation": "El art. 16 protege las libertades ideológica, religiosa y de culto y establece la aconfesionalidad estatal."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2288,
+      "before": {},
+      "after": {
+        "explanation": "El art. 17 regula libertad y seguridad, detención preventiva, derechos del detenido y habeas corpus."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2289,
+      "before": {},
+      "after": {
+        "explanation": "El art. 18.1 protege honor, intimidad personal y familiar y propia imagen; los apartados siguientes protegen domicilio, comunicaciones y derechos ante el uso de informática."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2290,
+      "before": {},
+      "after": {
+        "explanation": "El art. 19 reconoce a los españoles libertad de residencia y circulación, además de entrada y salida de España en los términos legales."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2291,
+      "before": {},
+      "after": {
+        "explanation": "El art. 20 distingue, entre otras libertades, expresión de ideas y comunicación o recepción de información veraz."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2292,
+      "before": {},
+      "after": {
+        "explanation": "El art. 21 reconoce reunión pacífica y sin armas, sin autorización previa; las reuniones en lugares de tránsito público y manifestaciones requieren comunicación previa."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2294,
+      "before": {},
+      "after": {
+        "explanation": "El art. 23.1 protege la participación directa o representativa; el 23.2, el acceso en igualdad a funciones y cargos públicos."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2295,
+      "before": {},
+      "after": {
+        "explanation": "El art. 24.1 garantiza la tutela judicial efectiva sin indefensión; el apartado 2 recoge garantías procesales."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2296,
+      "before": {},
+      "after": {
+        "explanation": "El art. 25.1 prohíbe condenar o sancionar conductas que no constituyeran infracción según la legislación vigente al realizarse."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2297,
+      "before": {},
+      "after": {
+        "explanation": "El art. 26 prohíbe los tribunales de honor en la Administración civil y las organizaciones profesionales."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2298,
+      "before": {},
+      "after": {
+        "explanation": "El art. 27 reconoce educación y libertad de enseñanza; la enseñanza básica es obligatoria y gratuita."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2300,
+      "before": {},
+      "after": {
+        "explanation": "El art. 29 reconoce petición individual y colectiva por escrito; para determinados cuerpos sometidos a disciplina militar solo cabe petición individual."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2301,
+      "before": {},
+      "after": {
+        "explanation": "El art. 30.1 recoge derecho y deber de defensa; el 30.2 regula la objeción de conciencia, incluida expresamente en el amparo del art. 53.2."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2302,
+      "before": {},
+      "after": {
+        "explanation": "El art. 31.1 vincula la contribución a la capacidad económica y a un sistema tributario justo, igualitario y progresivo, sin alcance confiscatorio."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2303,
+      "before": {},
+      "after": {
+        "explanation": "El art. 32 reconoce el matrimonio con plena igualdad jurídica y remite a la ley su regulación."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2304,
+      "before": {},
+      "after": {
+        "explanation": "El art. 33 reconoce propiedad y herencia, delimitadas por su función social; la expropiación exige causa justificada e indemnización."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2306,
+      "before": {},
+      "after": {
+        "explanation": "El art. 35 reconoce el deber de trabajar y el derecho al trabajo, libre elección de profesión y remuneración suficiente."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2307,
+      "before": {},
+      "after": {
+        "explanation": "El art. 36 remite a la ley las peculiaridades de los colegios profesionales y exige democracia interna y de funcionamiento."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2308,
+      "before": {},
+      "after": {
+        "explanation": "El art. 37.1 garantiza negociación colectiva y fuerza vinculante de los convenios; el 37.2 regula medidas de conflicto colectivo."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2309,
+      "before": {},
+      "after": {
+        "explanation": "El art. 38 reconoce la libertad de empresa en el marco de la economía de mercado."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2310,
+      "before": {},
+      "after": {
+        "explanation": "El art. 39 encomienda a los poderes públicos la protección de la familia, los hijos y las madres."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2311,
+      "before": {},
+      "after": {
+        "explanation": "El art. 40.1 orienta la política al pleno empleo, progreso social y económico y distribución de renta más equitativa."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2313,
+      "before": {},
+      "after": {
+        "explanation": "El art. 42 ordena al Estado proteger los derechos económicos y sociales de los trabajadores españoles en el extranjero y orientar su política al retorno."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2314,
+      "before": {},
+      "after": {
+        "explanation": "El art. 43 reconoce la protección de la salud y encomienda a los poderes públicos organizar y tutelar la salud pública."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2316,
+      "before": {},
+      "after": {
+        "explanation": "El art. 45 combina derecho a disfrutar de un medio ambiente adecuado y deber de conservarlo."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2317,
+      "before": {},
+      "after": {
+        "explanation": "El art. 46 encomienda conservar y promover el enriquecimiento del patrimonio histórico, cultural y artístico."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2318,
+      "before": {},
+      "after": {
+        "explanation": "El art. 47 reconoce vivienda digna y adecuada y ordena regular el suelo conforme al interés general."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2319,
+      "before": {},
+      "after": {
+        "explanation": "El art. 48 ordena promover condiciones para la participación libre y eficaz de la juventud en los ámbitos político, social, económico y cultural."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2320,
+      "before": {},
+      "after": {
+        "explanation": "El art. 49, reformado en 2024, protege el ejercicio efectivo de derechos, autonomía e inclusión de las personas con discapacidad."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2321,
+      "before": {},
+      "after": {
+        "explanation": "El art. 50 exige pensiones adecuadas y periódicamente actualizadas y promoción del bienestar de la tercera edad mediante servicios sociales."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2322,
+      "before": {},
+      "after": {
+        "explanation": "El art. 51 exige proteger seguridad, salud y legítimos intereses económicos de consumidores y usuarios."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2323,
+      "before": {},
+      "after": {
+        "explanation": "El art. 52 remite a la ley las organizaciones profesionales y exige estructura y funcionamiento democráticos."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2324,
+      "before": {},
+      "after": {
+        "explanation": "El art. 53.2 prevé tutela preferente y sumaria para el art. 14 y los arts. 15 a 29; el amparo se extiende también a la objeción de conciencia del art. 30."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2325,
+      "before": {},
+      "after": {
+        "explanation": "El amparo protege el art. 14, los arts. 15 a 29 y la objeción de conciencia del art. 30.2; no todo el título I."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2326,
+      "before": {},
+      "after": {
+        "explanation": "El estado de alarma permite medidas limitativas en los términos legales, pero no la suspensión general del art. 55.1."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2327,
+      "before": {},
+      "after": {
+        "explanation": "El art. 55.1 permite suspender determinados derechos en excepción o sitio. Las garantías del art. 17.3 solo son suspendibles en sitio."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2328,
+      "before": {},
+      "after": {
+        "explanation": "El art. 54 CE se desarrolla por LO 3/1981, de 6 de abril; la LO 2/1979 regula el TC y la LO 4/1981 los estados excepcionales."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2330,
+      "before": {
+        "reference": "Tema 2 §3.1"
+      },
+      "after": {
+        "explanation": "El art. 2.3 LO 3/1981 fija mayoría simple para los acuerdos de la Comisión Mixta; las mayorías de elección del titular son distintas.",
+        "reference": "LO 3/1981 art. 2.3"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2334,
+      "before": {},
+      "after": {
+        "explanation": "El art. 54 CE configura al Defensor como alto comisionado designado por las Cortes para defender todo el título I y supervisar la Administración."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2335,
+      "before": {},
+      "after": {
+        "explanation": "El art. 10.1 incluye dignidad, derechos inviolables, libre desarrollo y respeto a la ley y a los derechos ajenos como fundamentos del orden político y la paz social."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2336,
+      "before": {},
+      "after": {
+        "explanation": "El art. 11 remite a la ley la adquisición, conservación y pérdida de la nacionalidad; ningún español de origen puede ser privado de ella."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2337,
+      "before": {},
+      "after": {
+        "explanation": "El art. 13 regula libertades de extranjeros, sufragio municipal en ciertos supuestos, extradición y asilo."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2338,
+      "before": {},
+      "after": {
+        "explanation": "La detención debe durar solo lo imprescindible para averiguar los hechos; en todo caso, antes de superar 72 horas debe haber libertad o puesta a disposición judicial."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2339,
+      "before": {},
+      "after": {
+        "explanation": "El art. 53.1 establece reserva de ley y respeto del contenido esencial para todos los derechos del capítulo II, incluidos los de su segunda sección."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2459,
+      "before": {},
+      "after": {
+        "explanation": "La muerte de Franco el 20 de noviembre de 1975 precedió a la proclamación de Juan Carlos I y al proceso de transición."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2460,
+      "before": {},
+      "after": {
+        "explanation": "Adolfo Suárez fue nombrado presidente en julio de 1976; la Ley para la Reforma Política es de enero de 1977."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2461,
+      "before": {},
+      "after": {
+        "explanation": "La Ley 1/1977, de 4 de enero, para la Reforma Política precedió a las elecciones constituyentes de junio de 1977."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2462,
+      "before": {},
+      "after": {
+        "explanation": "UCD fue la fuerza más votada en las elecciones constituyentes del 15 de junio de 1977."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2463,
+      "before": {},
+      "after": {
+        "explanation": "La Comisión de Asuntos Constitucionales y Libertades Públicas designó una Ponencia de siete miembros para redactar el anteproyecto."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2464,
+      "before": {},
+      "after": {
+        "explanation": "El representante socialista en la Ponencia fue Gregorio Peces-Barba; UCD aportó tres ponentes."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2465,
+      "before": {},
+      "after": {
+        "explanation": "Fraga representó a AP; Peces-Barba al PSOE, Solé Tura al PCE y Cisneros a UCD."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2466,
+      "before": {},
+      "after": {
+        "explanation": "Jordi Solé Tura representó al PCE en la Ponencia; Miguel Roca a la minoría vasco-catalana."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2467,
+      "before": {},
+      "after": {
+        "explanation": "Miguel Roca Junyent fue el ponente de la minoría vasco-catalana; los otros seis procedían de UCD, PSOE, AP y PCE."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2468,
+      "before": {},
+      "after": {
+        "explanation": "El temario cifra el apoyo al texto en casi el 88 % de los votos emitidos en el referéndum del 6 de diciembre de 1978."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2470,
+      "before": {},
+      "after": {
+        "explanation": "La Constitución de 1978 reúne sus normas fundamentales en un texto sistemático, frente a modelos dispersos o predominantemente consuetudinarios."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2471,
+      "before": {},
+      "after": {
+        "explanation": "La distinción doctrinal atribuida a Bryce atiende al procedimiento de modificación: ordinario en las flexibles, especial en las rígidas."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2472,
+      "before": {},
+      "after": {
+        "explanation": "Una constitución flexible admite modificación mediante los procedimientos legislativos ordinarios; la española exige los especiales del título X."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2473,
+      "before": {},
+      "after": {
+        "explanation": "La Constitución de Cádiz de 1812 era más extensa en número de artículos que la de 1978, que tiene 169."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2474,
+      "before": {},
+      "after": {
+        "explanation": "El texto de 1978 se caracteriza por el acuerdo entre fuerzas políticas diversas en el proceso constituyente."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2475,
+      "before": {},
+      "after": {
+        "explanation": "En la clasificación del CEF, la parte dogmática recoge principios, valores y derechos, principalmente en los títulos Preliminar e I."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2476,
+      "before": {},
+      "after": {
+        "explanation": "La parte orgánica regula instituciones y poderes del Estado, sus relaciones y organización territorial."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2477,
+      "before": {},
+      "after": {
+        "explanation": "La estructura del texto constitucional contiene cuatro disposiciones adicionales, diferenciadas de las nueve transitorias."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2478,
+      "before": {
+        "question": "¿Cuántas disposiciones transitorias contiene la Constitución de 1978?"
+      },
+      "after": {
+        "explanation": "La Constitución de 1978 contiene nueve disposiciones transitorias numeradas. No se cuenta como décima la transitoria de la reforma de 2026, que pertenece a la ley de reforma.",
+        "question": "¿Cuántas disposiciones transitorias numeradas contiene el propio texto de la Constitución de 1978, sin contar las de las reformas constitucionales?"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2479,
+      "before": {},
+      "after": {
+        "explanation": "La Constitución contiene una disposición derogatoria con varios apartados; no deben contarse estos como disposiciones distintas."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2480,
+      "before": {},
+      "after": {
+        "explanation": "Hay diez títulos numerados (I a X) más el Título Preliminar."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2481,
+      "before": {},
+      "after": {
+        "explanation": "El capítulo II del título I se divide en dos secciones; el art. 14 precede a ambas."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2485,
+      "before": {},
+      "after": {
+        "explanation": "La disposición derogatoria dejó sin efecto las Leyes Fundamentales que enumera y las disposiciones incompatibles con la Constitución."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2486,
+      "before": {},
+      "after": {
+        "explanation": "El art. 166 remite a los apartados 1 y 2 del art. 87, no al apartado 3 sobre iniciativa popular."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2487,
+      "before": {
+        "reference": "Tema 1 §3.1"
+      },
+      "after": {
+        "explanation": "El art. 146.1 del Reglamento del Congreso permite la suscripción por una quinta parte de sus miembros o por dos grupos parlamentarios.",
+        "reference": "Reglamento del Congreso art. 146.1"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2488,
+      "before": {
+        "question": "¿Cuántos grupos parlamentarios del Congreso pueden suscribir conjuntamente una proposición de reforma constitucional?",
+        "reference": "Tema 1 §3.1"
+      },
+      "after": {
+        "explanation": "El art. 146.1 del Reglamento del Congreso exige dos grupos parlamentarios o una quinta parte de los diputados.",
+        "question": "¿Cuál es el número mínimo de grupos parlamentarios que pueden suscribir una proposición de reforma constitucional en el Congreso?",
+        "reference": "Reglamento del Congreso art. 146.1"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2489,
+      "before": {},
+      "after": {
+        "explanation": "El art. 152 del Reglamento del Senado exige 50 senadores que no pertenezcan a un mismo grupo parlamentario."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2491,
+      "before": {},
+      "after": {
+        "explanation": "Es facultativo en cuanto a su solicitud, pero debe celebrarse si una décima parte de cualquiera de las Cámaras lo solicita en 15 días; su finalidad es ratificar la reforma."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2492,
+      "before": {},
+      "after": {
+        "explanation": "El art. 168.3 exige referéndum de ratificación en todo caso una vez aprobada la reforma por las nuevas Cortes."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2493,
+      "before": {},
+      "after": {
+        "explanation": "La iniciativa del Parlamento balear dio lugar a la reforma del art. 69.3 para separar las circunscripciones de Ibiza y Formentera."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2494,
+      "before": {},
+      "after": {
+        "explanation": "Según el temario, el Congreso aprobó el texto el 26 de marzo de 2026; el Senado lo aprobó el 22 de abril."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2495,
+      "before": {},
+      "after": {
+        "explanation": "Según el temario, el Senado aprobó el texto el 22 de abril de 2026, después de la aprobación del Congreso el 26 de marzo."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2496,
+      "before": {},
+      "after": {
+        "explanation": "La reforma del art. 49 se sancionó el 15 de febrero de 2024 y se publicó y entró en vigor el día 17."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2497,
+      "before": {
+        "reference": "Tema 2 §2.1"
+      },
+      "after": {
+        "explanation": "El art. 115.1 LJCA fija diez días de interposición. En ciertos supuestos (inactividad, recurso potestativo o vía de hecho sin requerimiento), el cómputo empieza transcurridos veinte días.",
+        "reference": "Ley 29/1998 art. 115.1"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2498,
+      "before": {
+        "reference": "Tema 2 §2.1"
+      },
+      "after": {
+        "explanation": "El art. 116.1 LJCA fija cinco días como máximo desde la recepción del requerimiento para remitir el expediente electrónico.",
+        "reference": "Ley 29/1998 art. 116.1"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2499,
+      "before": {
+        "reference": "Tema 2 §2.1"
+      },
+      "after": {
+        "explanation": "El art. 118 LJCA concede al recurrente ocho días improrrogables para formalizar demanda y acompañar documentos.",
+        "reference": "Ley 29/1998 art. 118"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2500,
+      "before": {
+        "reference": "Tema 2 §2.1"
+      },
+      "after": {
+        "explanation": "El art. 120 LJCA establece un máximo de veinte días comunes para proposición y práctica de prueba.",
+        "reference": "Ley 29/1998 art. 120"
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2501,
+      "before": {
+        "reference": "Tema 2 §2.1"
+      },
+      "after": {
+        "explanation": "La Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social, contempla la tutela de derechos fundamentales en sus arts. 177 y siguientes.",
+        "reference": "Ley 36/2011 arts. 177 y ss."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2502,
+      "before": {
+        "reference": "Tema 2 §2.1"
+      },
+      "after": {
+        "explanation": "La Ley 29/1998 regula el procedimiento especial de protección de derechos fundamentales en sus arts. 114 y siguientes.",
+        "reference": "Ley 29/1998 arts. 114 y ss."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2503,
+      "before": {},
+      "after": {
+        "explanation": "El art. 55.1 CE permite suspensión general en excepción y sitio, con la salvedad de las garantías del detenido del art. 17.3 durante excepción."
+      },
+      "added_fields": [
+        "explanation"
+      ],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2506,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 7.3."
+      },
+      "after": {
+        "explanation": "El art. 7.3 considera producida la renuncia en la misma fecha en que sobreviene la incompatibilidad, no cuando se declara después."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2507,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 10.3."
+      },
+      "after": {
+        "explanation": "El art. 10.3 impide a una autoridad administrativa presentar quejas sobre asuntos de su propia competencia."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2508,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 11.1."
+      },
+      "after": {
+        "explanation": "El art. 11.1 mantiene la actividad cuando las Cortes no están reunidas, están disueltas o expira su mandato."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2509,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 11.2."
+      },
+      "after": {
+        "explanation": "En los supuestos del art. 11.1, el Defensor se dirige a las Diputaciones Permanentes, según el art. 11.2."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2510,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 11.3."
+      },
+      "after": {
+        "explanation": "El art. 11.3 mantiene la actividad y el acceso ciudadano durante excepción o sitio, sin perjuicio del art. 55 CE."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2511,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 12.1."
+      },
+      "after": {
+        "explanation": "El art. 12.1 permite supervisar la actividad autonómica de oficio o a petición de parte, dentro de su ámbito competencial."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2512,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 12.2."
+      },
+      "after": {
+        "explanation": "El art. 12.2 prevé coordinación y cooperación con instituciones autonómicas análogas, no subordinación jerárquica."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2513,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 13."
+      },
+      "after": {
+        "explanation": "El art. 13 distingue la remisión al Ministerio Fiscal para investigar y al CGPJ según el tipo de queja; el Defensor no sustituye a los jueces."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2514,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 14."
+      },
+      "after": {
+        "explanation": "El art. 14 extiende su vigilancia de los derechos del título I a la Administración militar, sin interferir en el mando de la Defensa Nacional."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2515,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 15.2."
+      },
+      "after": {
+        "explanation": "El art. 15.2 declara innecesaria la asistencia de abogado y procurador; las actuaciones son gratuitas."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2516,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 15.2."
+      },
+      "after": {
+        "explanation": "El art. 15.2 garantiza gratuidad para el interesado, sin exigir abogado ni procurador."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2517,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 16.1."
+      },
+      "after": {
+        "explanation": "El art. 16.1 prohíbe toda censura de la correspondencia remitida al Defensor desde centros de detención, internamiento o custodia."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2518,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 16.2."
+      },
+      "after": {
+        "explanation": "El art. 16.2 impide escuchar o interferir las conversaciones entre el Defensor o sus delegados y las personas internadas."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2519,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.1."
+      },
+      "after": {
+        "explanation": "El art. 17.1 exige motivación escrita del rechazo; puede orientarse al interesado sobre otras vías de acción."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2520,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.3."
+      },
+      "after": {
+        "explanation": "El rechazo de quejas anónimas es obligatorio; el de otras quejas sin fundamento o de mala fe es facultativo (art. 17.3)."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2521,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.3."
+      },
+      "after": {
+        "explanation": "El art. 17.3 establece que las decisiones del Defensor no son susceptibles de recurso; ello no impide recurrir el acto administrativo por sus propias vías."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2522,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.2."
+      },
+      "after": {
+        "explanation": "El art. 17.2 impide examinar individualmente asuntos pendientes de resolución judicial, pero permite investigar problemas generales."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2523,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.2."
+      },
+      "after": {
+        "explanation": "El art. 17.2 ordena suspender el examen individual si después se interpone demanda o recurso ante tribunales ordinarios o el TC."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2524,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.3."
+      },
+      "after": {
+        "explanation": "El art. 17.3 permite rechazar quejas cuya tramitación perjudique legítimos derechos de terceros; no es un rechazo automático obligatorio."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2525,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 18.1."
+      },
+      "after": {
+        "explanation": "El art. 18.1 establece quince días como máximo inicial, ampliables si el Defensor aprecia circunstancias que lo aconsejan."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2526,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 19.1."
+      },
+      "after": {
+        "explanation": "El art. 19.1 exige auxilio preferente y urgente de todos los poderes públicos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2527,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 19.2."
+      },
+      "after": {
+        "explanation": "El art. 19.2 permite visitas e inspecciones del Defensor, sus adjuntos o delegados para estudiar expedientes y obtener información."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2528,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 20.1."
+      },
+      "after": {
+        "explanation": "El art. 20.1 prevé informar de la queja al afectado y a su superior inmediato u organismo del que dependa."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2529,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 20.2."
+      },
+      "after": {
+        "explanation": "El art. 20.2 establece diez días como mínimo del plazo fijado al funcionario; no es un máximo."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2531,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 20.4."
+      },
+      "after": {
+        "explanation": "El art. 20.4 protege la reserva del testimonio personal, sin perjuicio de las obligaciones de denuncia de hechos delictivos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2532,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 21."
+      },
+      "after": {
+        "explanation": "El art. 21 exige escrito motivado dirigido al funcionario y al Defensor; las actuaciones posteriores se dirigen al superior."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2533,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 22.1."
+      },
+      "after": {
+        "explanation": "El art. 22.1 permite solicitar incluso documentos secretos; su no remisión requiere acuerdo del Consejo de Ministros certificado."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2534,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 22.1."
+      },
+      "after": {
+        "explanation": "Solo el Consejo de Ministros puede acordar la no remisión de documentos secretos solicitados; debe acreditarse el acuerdo."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2535,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 22.1."
+      },
+      "after": {
+        "explanation": "La negativa debe ir acompañada de certificación del acuerdo denegatorio del Consejo de Ministros, según el art. 22.1."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2536,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 22.3."
+      },
+      "after": {
+        "explanation": "El art. 22.3 exige informar a la Comisión Mixta cuando el documento secreto no entregado pueda afectar decisivamente a la investigación."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2537,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 22.2."
+      },
+      "after": {
+        "explanation": "El art. 22.2 impone reserva absoluta de las investigaciones y trámites, sin perjuicio de lo que se incluya en los informes a las Cortes."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2539,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 24.1."
+      },
+      "after": {
+        "explanation": "El art. 24.1 permite elaborar un informe especial sobre la obstrucción persistente, además de destacarla en el informe anual."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2540,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 24.2 (derogado)."
+      },
+      "after": {
+        "explanation": "El apartado 2 del art. 24 fue derogado por la LO 10/1995, Código Penal; el apartado 1 sigue vigente."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2541,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 25.1."
+      },
+      "after": {
+        "explanation": "El art. 25.1 exige poner inmediatamente en conocimiento del Fiscal General del Estado hechos presumiblemente delictivos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2542,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 25.2."
+      },
+      "after": {
+        "explanation": "El art. 25.2 prevé que el Fiscal General del Estado informe periódicamente o cuando lo solicite el Defensor."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2543,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 26."
+      },
+      "after": {
+        "explanation": "El art. 26 permite ejercitar de oficio la acción de responsabilidad frente a autoridades, funcionarios y agentes civiles, incluso locales, sin reclamación previa escrita."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2544,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 27."
+      },
+      "after": {
+        "explanation": "El art. 27 prevé compensar, con cargo al presupuesto del Defensor y previa justificación, los gastos o perjuicios materiales de terceros llamados a informar."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2545,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 28.1."
+      },
+      "after": {
+        "explanation": "El art. 28.1 impide al Defensor modificar o anular actos administrativos, aunque puede sugerir modificar los criterios utilizados."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2546,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 28.1."
+      },
+      "after": {
+        "explanation": "El art. 28.1 permite sugerir la modificación de criterios administrativos, pero no sustituir directamente el acto o resolución."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2548,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 28.3."
+      },
+      "after": {
+        "explanation": "El art. 28.3 permite instar a la autoridad competente a ejercer inspección y sanción sobre servicios privados prestados mediante habilitación administrativa."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2549,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 29; CE, art. 162."
+      },
+      "after": {
+        "explanation": "El art. 29 y el art. 162 CE legitiman al Defensor para interponer inconstitucionalidad y amparo."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2550,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 29; CE, art. 162.1.a."
+      },
+      "after": {
+        "explanation": "El Defensor está legitimado por el art. 162.1.a CE y el art. 29 de su LO para recurrir leyes o normas con fuerza de ley en los términos de la LOTC."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2551,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 29; CE, art. 162.1.b."
+      },
+      "after": {
+        "explanation": "El art. 162.1.b CE y el art. 29 LO 3/1981 le legitiman para interponer amparo, sin exigir autorización de las Cámaras."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2552,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 30.1."
+      },
+      "after": {
+        "explanation": "El art. 30.1 exige respuesta escrita en un máximo de un mes a advertencias, recomendaciones, recordatorios y sugerencias."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2553,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 30.1."
+      },
+      "after": {
+        "explanation": "El art. 30.1 enumera advertencias, recomendaciones, recordatorios de deberes legales y sugerencias de nuevas medidas; no son sentencias ni normas."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2556,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 31.1."
+      },
+      "after": {
+        "explanation": "El art. 31.1 exige informar al interesado de resultados y respuesta administrativa, salvo información reservada o secreta."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2557,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 31.2."
+      },
+      "after": {
+        "explanation": "El art. 31.2 obliga a informar razonadamente de la decisión de no intervenir al parlamentario o comisión solicitante."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2558,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 32.1."
+      },
+      "after": {
+        "explanation": "El art. 32.1 prevé informe anual de la gestión a las Cortes; el apartado 2 permite informe extraordinario por gravedad o urgencia."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2559,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 32.2."
+      },
+      "after": {
+        "explanation": "El art. 32.2 permite dirigir el informe extraordinario a las Diputaciones Permanentes cuando las Cámaras no se encuentran reunidas."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2560,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 32.3."
+      },
+      "after": {
+        "explanation": "El art. 32.3 ordena publicar los informes anuales y, cuando se emitan, los extraordinarios."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2562,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 33.3."
+      },
+      "after": {
+        "explanation": "El art. 33.3 exige un anexo destinado a las Cortes con la liquidación presupuestaria del período correspondiente."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2563,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 33.4."
+      },
+      "after": {
+        "explanation": "El art. 33.4 atribuye al Defensor la exposición oral ante ambos Plenos; los grupos pueden intervenir para fijar su posición."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2564,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 34."
+      },
+      "after": {
+        "explanation": "El art. 34 permite al Defensor designar libremente asesores conforme al Reglamento y dentro del presupuesto."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2565,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 35.1."
+      },
+      "after": {
+        "explanation": "El art. 35.1 considera al personal al servicio de las Cortes mientras permanezca en la institución."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2566,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 35.2."
+      },
+      "after": {
+        "explanation": "El art. 35.2 reserva plaza y destino anteriores y computa a todos los efectos el tiempo de adscripción."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2567,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 36."
+      },
+      "after": {
+        "explanation": "El art. 36 vincula el cese automático de adjuntos y asesores a la toma de posesión del nuevo titular, no a la disolución de las Cortes."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2568,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 37."
+      },
+      "after": {
+        "explanation": "El art. 37 integra la dotación económica como partida de los Presupuestos de las Cortes Generales."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2569,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, disposición final única.1."
+      },
+      "after": {
+        "explanation": "La disposición final única, incorporada por LO 1/2009, atribuye al Defensor las funciones del Mecanismo Nacional de Prevención de la Tortura."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2570,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, disposición final única.2."
+      },
+      "after": {
+        "explanation": "La disposición final única.2 establece un Consejo Asesor presidido por el adjunto en quien se deleguen las funciones del mecanismo."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2572,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, arts. 2.6 y 8.2."
+      },
+      "after": {
+        "explanation": "El art. 2.6 atribuye la conformidad previa al nombramiento de los adjuntos propuestos a la Comisión Mixta; el art. 8.2 regula nombramiento y separación por el Defensor."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2573,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 8.3."
+      },
+      "after": {
+        "explanation": "El art. 8.3 exige publicación del nombramiento de los adjuntos en el BOE."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2574,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 10.2."
+      },
+      "after": {
+        "explanation": "El art. 10.2 permite a diputados y senadores individualmente y a determinadas comisiones pedir mediante escrito motivado la intervención del Defensor."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2575,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 10.1."
+      },
+      "after": {
+        "explanation": "El art. 10.1 permite dirigirse al Defensor con interés legítimo; la minoría de edad no es impedimento."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2576,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 6.1."
+      },
+      "after": {
+        "explanation": "El art. 6.1 garantiza autonomía y ausencia de mandato imperativo o instrucciones de cualquier autoridad."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2577,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 6.3."
+      },
+      "after": {
+        "explanation": "El art. 6.3 atribuye exclusivamente a la Sala Penal del Supremo las decisiones sobre inculpación, prisión, procesamiento y juicio en los supuestos no cubiertos por inviolabilidad."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2579,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 6.2."
+      },
+      "after": {
+        "explanation": "El art. 6.2 protege opiniones y actos realizados en ejercicio de las competencias propias del cargo."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2580,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 10.1."
+      },
+      "after": {
+        "explanation": "El art. 10.1 permite dirigirse al Defensor a cualquier persona física o jurídica que invoque interés legítimo."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2582,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.1."
+      },
+      "after": {
+        "explanation": "El art. 17.1 exige registrar y acusar recibo; después cabe tramitación o rechazo mediante escrito motivado."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2583,
+      "before": {
+        "explanation": "Base jurídica: LO 3/1981, art. 17.2."
+      },
+      "after": {
+        "explanation": "El art. 17.2 obliga al Defensor a velar por que la Administración resuelva expresamente, en tiempo y forma, peticiones y recursos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2635,
+      "before": {
+        "explanation": "El artículo 53.2 CE establece estas garantías para los derechos indicados y la objeción de conciencia del artículo 30.2."
+      },
+      "after": {
+        "explanation": "El art. 53.2 CE prevé tutela ordinaria preferente y sumaria y, en su caso, amparo para el art. 14 y los arts. 15 a 29. Solo este último recurso se extiende expresamente a la objeción de conciencia del art. 30.2."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 2882,
+      "before": {
+        "question": "¿Qué relación institucional es característica del sistema parlamentario?",
+        "answer": "El Gobierno responde políticamente ante el Parlamento",
+        "options": [
+          "El Poder Judicial nombra al Gobierno",
+          "El Gobierno responde políticamente ante el Parlamento",
+          "El Gobierno carece de cualquier relación de responsabilidad con las Cortes",
+          "El Rey dirige y controla políticamente al Parlamento"
+        ],
+        "reference": "Tema 1 §2"
+      },
+      "after": {
+        "question": "¿Ante qué órgano responde solidariamente el Gobierno de su gestión política según el artículo 108 CE?",
+        "answer": "Ante el Congreso de los Diputados",
+        "options": [
+          "Ante el Senado",
+          "Ante el Congreso de los Diputados",
+          "Ante las Cortes Generales reunidas conjuntamente",
+          "Ante el Tribunal Constitucional"
+        ],
+        "reference": "CE art. 108"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2883,
+      "before": {
+        "question": "¿Qué instrumento parlamentario puede poner fin a la responsabilidad política del Gobierno mediante un voto?",
+        "reference": "Tema 1 §2"
+      },
+      "after": {
+        "question": "¿Mediante qué instrumento puede el Congreso exigir la responsabilidad política del Gobierno por mayoría absoluta, con un candidato alternativo?",
+        "reference": "CE arts. 113 y 114"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2942,
+      "before": {
+        "answer": "El Rey no dirige la política, y el Gobierno responde políticamente ante el Parlamento",
+        "options": [
+          "La Jefatura del Estado es elegida por sufragio universal",
+          "El Rey dispone de un veto político general sobre las Cortes",
+          "El Rey no dirige la política, y el Gobierno responde políticamente ante el Parlamento",
+          "El Senado asume en exclusiva las funciones de Gobierno"
+        ]
+      },
+      "after": {
+        "answer": "El Rey no dirige la política, y el Gobierno responde políticamente ante el Congreso",
+        "options": [
+          "La Jefatura del Estado es elegida por sufragio universal",
+          "El Rey dispone de un veto político general sobre las Cortes",
+          "El Rey no dirige la política, y el Gobierno responde políticamente ante el Congreso",
+          "El Senado asume en exclusiva las funciones de Gobierno"
+        ]
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2965,
+      "before": {
+        "options": [
+          "La soberanía se divide entre las comunidades por sus Estatutos",
+          "Que el reparto competencial respete la existencia de un único orden económico nacional",
+          "La soberanía pertenece a cada comunidad autónoma dentro de sus competencias",
+          "La autonomía territorial equivale a soberanía limitada"
+        ]
+      },
+      "after": {
+        "options": [
+          "Que todas las comunidades autónomas tengan necesariamente las mismas competencias económicas",
+          "Que el reparto competencial respete la existencia de un único orden económico nacional",
+          "Que todas las comunidades apliquen idénticos tipos impositivos",
+          "Que toda competencia económica corresponda exclusivamente al Estado"
+        ]
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2978,
+      "before": {
+        "question": "¿Qué rasgo del Título Preliminar explica la especial rigidez de su reforma?",
+        "answer": "Sus principios afectan a la configuración política básica del Estado",
+        "options": [
+          "Naturaleza jurídica equivalente a los tratados ratificados",
+          "Sus principios afectan a la configuración política básica del Estado",
+          "Eficacia normativa directa sobre los derechos fundamentales",
+          "Fuerza derogatoria frente a normas constitucionales posteriores"
+        ],
+        "explanation": "El título preliminar está expresamente protegido por el art. 168.1 y contiene las bases políticas y jurídicas del Estado."
+      },
+      "after": {
+        "question": "¿Por qué toda reforma parcial que afecte al Título Preliminar debe seguir el artículo 168 CE?",
+        "answer": "Porque el artículo 168.1 lo incluye expresamente entre los ámbitos especialmente protegidos",
+        "options": [
+          "Porque el Título Preliminar tiene rango superior a los demás títulos constitucionales",
+          "Porque el artículo 168.1 lo incluye expresamente entre los ámbitos especialmente protegidos",
+          "Porque toda reforma parcial de la Constitución exige el procedimiento agravado",
+          "Porque el artículo 167 excluye cualquier reforma que afecte a un derecho individual"
+        ],
+        "explanation": "La protección deriva directamente de la enumeración del art. 168.1; no de una jerarquía interna entre títulos constitucionales."
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 2983,
+      "before": {
+        "options": [
+          "La promoción de una igualdad solo formal a través de sentencias",
+          "La intervención administrativa reservada a las materias no constitucionales",
+          "La unidad es fundamento constitucional y la autonomía se reconoce y garantiza",
+          "La igualdad de trato, con exclusión de cualquier acción de promoción social"
+        ]
+      },
+      "after": {
+        "options": [
+          "La unidad y la autonomía son dos formas equivalentes de soberanía territorial",
+          "La unidad territorial es un objetivo cuya garantía corresponde exclusivamente a los Estatutos",
+          "La unidad es fundamento constitucional y la autonomía se reconoce y garantiza",
+          "La autonomía se configura como fundamento constitucional y la unidad como un derecho de las regiones"
+        ]
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 3006,
+      "before": {
+        "answer": "La general se vincula a estados de excepción o sitio; la individual a determinadas investigaciones de terrorismo",
+        "options": [
+          "La general solo afecta a una persona y la individual a todo el territorio",
+          "Ambas pueden acordarse libremente durante estado de alarma",
+          "Ninguna exige respaldo constitucional o legal",
+          "La general se vincula a estados de excepción o sitio; la individual a determinadas investigaciones de terrorismo"
+        ],
+        "explanation": "La suspensión general exige excepción o sitio; la individual requiere ley orgánica, intervención judicial y control parlamentario, y se limita a los derechos de los arts. 17.2 y 18.2 y 18.3."
+      },
+      "after": {
+        "answer": "La general se vincula a los estados de excepción o sitio; la individual, a investigaciones sobre bandas armadas o elementos terroristas",
+        "options": [
+          "La general solo afecta a una persona y la individual a todo el territorio",
+          "Ambas pueden acordarse libremente durante estado de alarma",
+          "Ninguna exige respaldo constitucional o legal",
+          "La general se vincula a los estados de excepción o sitio; la individual, a investigaciones sobre bandas armadas o elementos terroristas"
+        ],
+        "explanation": "El art. 55.2 exige ley orgánica, intervención judicial y control parlamentario y limita la suspensión individual a los arts. 17.2 y 18.2 y 18.3."
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 3009,
+      "before": {
+        "question": "¿De qué deben participar las comunidades conforme al artículo 47 CE?",
+        "answer": "De las plusvalías que genere la acción urbanística de los entes públicos",
+        "options": [
+          "De las rentas privadas no relacionadas con el urbanismo",
+          "De las plusvalías que genere la acción urbanística de los entes públicos",
+          "De todas las plusvalías bursátiles privadas",
+          "De la totalidad de beneficios de cualquier empresa"
+        ]
+      },
+      "after": {
+        "question": "¿En qué plusvalías establece el artículo 47 CE que participará la comunidad?",
+        "answer": "En las que genere la acción urbanística de los entes públicos",
+        "options": [
+          "En las rentas privadas no relacionadas con el urbanismo",
+          "En las que genere la acción urbanística de los entes públicos",
+          "En todas las plusvalías bursátiles privadas",
+          "En la totalidad de beneficios de cualquier empresa"
+        ]
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 3014,
+      "before": {
+        "question": "¿Qué deben intervenir en el control y gestión de los centros sostenidos con fondos públicos según la CE?"
+      },
+      "after": {
+        "question": "¿Quiénes deben intervenir en el control y gestión de los centros docentes sostenidos por la Administración con fondos públicos según el art. 27.7 CE?"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 3027,
+      "before": {
+        "question": "¿Cuál de las siguientes facultades del artículo 17 puede suspenderse durante el estado de sitio, pero no durante el de excepción?",
+        "options": [
+          "El derecho a la educación del artículo 27",
+          "Las garantías del detenido del artículo 17.3",
+          "El derecho a la intimidad personal del artículo 18.1",
+          "La libertad ideológica del artículo 16"
+        ]
+      },
+      "after": {
+        "question": "¿Qué garantías del artículo 17 CE pueden suspenderse durante el estado de sitio, pero están exceptuadas expresamente de suspensión durante el de excepción?",
+        "options": [
+          "Las del apartado 1, libertad y seguridad",
+          "Las garantías del detenido del artículo 17.3",
+          "Las del apartado 2, duración máxima de detención preventiva",
+          "Todas las del artículo 17 sin distinción"
+        ]
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 3036,
+      "before": {
+        "question": "¿Con qué mayoría o condición puede acordarse el secuestro de publicaciones según la CE?",
+        "explanation": "El art. 20.5 reserva a una resolución judicial el secuestro de publicaciones, grabaciones y otros medios de información."
+      },
+      "after": {
+        "question": "Como regla general del artículo 20.5 CE, ¿mediante qué clase de resolución puede acordarse el secuestro de publicaciones?",
+        "explanation": "El art. 20.5 exige resolución judicial. Esta garantía puede suspenderse en excepción o sitio conforme al art. 55.1."
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 3059,
+      "before": {
+        "question": "¿Cómo debe realizarse una asignación equitativa de los recursos públicos?",
+        "answer": "Mediante el gasto público que realiza una asignación equitativa y se programa y ejecuta conforme a criterios de eficiencia y economía",
+        "options": [
+          "Mediante el gasto público que realiza una asignación equitativa y se programa y ejecuta conforme a criterios de eficiencia y economía",
+          "Mediante la distribución de recursos en cuantías idénticas entre todos los territorios",
+          "Mediante el gasto público, cuya programación se rige exclusivamente por el criterio de economía",
+          "Mediante el gasto público, cuya ejecución puede prescindir de los criterios de eficiencia"
+        ]
+      },
+      "after": {
+        "question": "¿Qué dos exigencias distingue el artículo 31.2 CE respecto del gasto público?",
+        "answer": "Asignación equitativa de recursos y programación y ejecución conforme a eficiencia y economía",
+        "options": [
+          "Asignación equitativa de recursos y programación y ejecución conforme a eficiencia y economía",
+          "Asignación idéntica por territorios y ejecución conforme a eficacia y jerarquía",
+          "Asignación proporcional a ingresos tributarios y programación conforme a eficiencia exclusivamente",
+          "Asignación progresiva de recursos y ejecución conforme a economía exclusivamente"
+        ]
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 900002,
+      "before": {
+        "explanation": "Consulta el artículo 2.4 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "Tras obtener tres quintos del Congreso, la elección inicial debe ser ratificada por tres quintos del Senado en un máximo de veinte días (art. 2.4)."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900003,
+      "before": {
+        "explanation": "Consulta el artículo 2.5 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "Si no se alcanzan las mayorías iniciales, la Comisión Mixta formula nuevas propuestas en un máximo de un mes; para la designación posterior basta mayoría absoluta del Senado tras los tres quintos del Congreso."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900004,
+      "before": {
+        "explanation": "Consulta el artículo 2.6 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+        "question": "¿Quién presta conformidad previa al nombramiento de los adjuntos propuestos por el Defensor del Pueblo?"
+      },
+      "after": {
+        "explanation": "La Comisión Mixta otorga conformidad previa a los adjuntos propuestos después de la designación del titular (art. 2.6); los nombra el Defensor.",
+        "question": "Designado el Defensor del Pueblo, ¿qué órgano se reúne nuevamente para otorgar conformidad previa a los adjuntos que proponga?"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 900005,
+      "before": {
+        "explanation": "Consulta el artículo 4.2 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 4.2 exige toma de posesión ante las Mesas de las dos Cámaras reunidas conjuntamente, con juramento o promesa."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900006,
+      "before": {
+        "explanation": "Consulta el artículo 4.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "Los presidentes de Congreso y Senado acreditan conjuntamente con sus firmas el nombramiento; se publica en el BOE (art. 4.1)."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900007,
+      "before": {
+        "explanation": "Consulta el artículo 5.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "La condena firme por delito doloso es causa de cese del art. 5.1; el art. 5.2 exige tres quintos de cada Cámara y audiencia en este supuesto."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900010,
+      "before": {
+        "explanation": "Consulta el artículo 5.4 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 5.4 establece sustitución interina por los adjuntos en su orden en casos de muerte, cese o incapacidad temporal o definitiva."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900011,
+      "before": {
+        "explanation": "Consulta el artículo 6.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 6.1 garantiza autonomía funcional, sin instrucciones de autoridad alguna, aunque el Defensor dé cuenta de su actividad a las Cortes."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900012,
+      "before": {
+        "explanation": "Consulta el artículo 6.3 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "Fuera de la inviolabilidad del art. 6.2, solo cabe detención o retención durante el ejercicio del cargo por flagrante delito (art. 6.3)."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900013,
+      "before": {
+        "explanation": "Consulta el artículo 6.3 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "La Sala de lo Penal del Tribunal Supremo tiene competencia exclusiva sobre inculpación, prisión, procesamiento y juicio en los supuestos del art. 6.3."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900015,
+      "before": {
+        "explanation": "Consulta el artículo 10.3 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 10.3 excluye las quejas de autoridades administrativas en materias de su propia competencia."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900016,
+      "before": {
+        "explanation": "Consulta el artículo 10.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 10.1 admite personas naturales y jurídicas que invoquen interés legítimo; no exige nacionalidad ni mayoría de edad."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900017,
+      "before": {
+        "explanation": "Consulta el artículo 11.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+        "question": "Disueltas las Cortes Generales, ¿se interrumpe la actividad del Defensor del Pueblo?"
+      },
+      "after": {
+        "explanation": "El art. 11.1 mantiene la actividad incluso con Cortes disueltas, no reunidas o con mandato expirado; se dirige entonces a las Diputaciones Permanentes.",
+        "question": "Ha expirado el mandato de las Cortes Generales. ¿Se interrumpe por ese motivo la actividad del Defensor del Pueblo?"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 900018,
+      "before": {
+        "explanation": "Consulta el artículo 12.2 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "La coordinación y cooperación previstas en el art. 12.2 no convierten los órganos autonómicos en órganos subordinados al Defensor estatal."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900019,
+      "before": {
+        "explanation": "Consulta el artículo 13 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 13 remite las quejas sobre la Justicia al Ministerio Fiscal o al CGPJ según su naturaleza; no permite revisar sentencias."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900020,
+      "before": {
+        "explanation": "Consulta el artículo 14 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 14 permite vigilar derechos del título I en la Administración militar sin interferir en el mando de la Defensa Nacional."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900022,
+      "before": {
+        "explanation": "Consulta el artículo 16.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 16.1 prohíbe censurar correspondencia dirigida al Defensor desde centros de detención, internamiento o custodia."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900023,
+      "before": {
+        "explanation": "Consulta el artículo 17.3 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 17.3 exige rechazar quejas anónimas; distingue ese rechazo obligatorio de otros motivos facultativos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900024,
+      "before": {
+        "explanation": "Consulta el artículo 17.2 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 17.2 impide el examen individual de asuntos pendientes de resolución judicial, sin impedir la investigación de problemas generales."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900025,
+      "before": {
+        "explanation": "Consulta el artículo 19.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 19.1 impone auxilio preferente y urgente a todos los poderes públicos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900026,
+      "before": {
+        "explanation": "Consulta el artículo 20.2 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+        "question": "Si se pide respuesta escrita a un funcionario investigado, ¿qué plazo mínimo debe concedérsele?"
+      },
+      "after": {
+        "explanation": "El art. 20.2 fija un plazo mínimo de diez días para la respuesta escrita del funcionario; puede prorrogarse a instancia de parte por la mitad del concedido.",
+        "question": "En una investigación, el Defensor concede al funcionario afectado siete días para responder por escrito. ¿Cuál es el plazo mínimo legal que debería respetar?"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 900027,
+      "before": {
+        "explanation": "Consulta el artículo 22.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 22.1 reserva al Consejo de Ministros la denegación del envío de documentos secretos; debe acompañarse certificación."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900028,
+      "before": {
+        "explanation": "Consulta el artículo 28.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 28.1 no permite modificar ni anular actos administrativos; sí sugerir el cambio de los criterios empleados para dictarlos."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900029,
+      "before": {
+        "explanation": "Consulta el artículo 30.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+        "question": "¿En qué plazo máximo deben responder las autoridades por escrito a recomendaciones del Defensor del Pueblo?"
+      },
+      "after": {
+        "explanation": "El art. 30.1 obliga a responder por escrito en un máximo de un mes; es distinto de los quince días del informe inicial del art. 18.1.",
+        "question": "Una autoridad recibe un recordatorio de deberes legales del Defensor del Pueblo. ¿En qué plazo máximo debe responder por escrito?"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    },
+    {
+      "id": 900030,
+      "before": {
+        "explanation": "Consulta el artículo 32.1 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 32.1 exige rendir cuenta anual de la gestión; también caben informes extraordinarios por gravedad o urgencia."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900031,
+      "before": {
+        "explanation": "Consulta el artículo 32.2 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 32.2 prevé los informes extraordinarios a las Diputaciones Permanentes si las Cámaras no están reunidas."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900032,
+      "before": {
+        "explanation": "Consulta el artículo 37 de la Ley Orgánica 3/1981 y su contexto en el BOE."
+      },
+      "after": {
+        "explanation": "El art. 37 incorpora una partida para la institución en los Presupuestos de las Cortes Generales."
+      },
+      "added_fields": [],
+      "reason": "explicación sustantiva"
+    },
+    {
+      "id": 900033,
+      "before": {
+        "explanation": "Consulta el artículo disposición final única de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+        "question": "¿Qué función adicional atribuye al Defensor del Pueblo la disposición final única de su ley orgánica?"
+      },
+      "after": {
+        "explanation": "La disposición final única atribuye al Defensor las funciones del Mecanismo Nacional de Prevención de la Tortura, no competencias de enjuiciamiento penal.",
+        "question": "¿Qué función atribuida por la LO 1/2009 ejerce el Defensor de conformidad con el Protocolo facultativo de la Convención contra la Tortura?"
+      },
+      "added_fields": [],
+      "reason": "precisión jurídica/editorial y claridad"
+    }
+  ],
+  "validation": {
+    "records_before": 5124,
+    "records_after": 5124,
+    "active_before": 4104,
+    "active_after": 4104,
+    "unchanged_ids_and_order": true,
+    "correct_option_position_preserved": true,
+    "protected_fields_unchanged": true,
+    "missing_or_generic_explanations_remaining": 0,
+    "exact_duplicate_groups": []
+  },
+  "sources": [
+    "CEF Organización del Estado temas 1–3, archivo del proyecto, noviembre 2026/abril 2026",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774"
+  ],
+  "method": "Lectura de los 534 enunciados, cuatro opciones, clave, referencia y explicación en seis tramos; contraste temático con CEF y normativa BOE; explicaciones específicas y correcciones selectivas; conserva repeticiones temáticas deliberadas, no certificación jurídica independiente.",
+  "next": "Lote 4 Tribunal Constitucional y Corona; 533 preguntas.",
+  "corrected_total": 249,
+  "corrected_previous": 31,
+  "unchanged_total": 285,
+  "global_progress": {
+    "reviewed": 1382,
+    "total_active": 4104,
+    "pending": 2722,
+    "percent": 33.7
+  },
+  "previous_publication": "957ecfbac210cab20655e24941ed073aabdeee61"
+}

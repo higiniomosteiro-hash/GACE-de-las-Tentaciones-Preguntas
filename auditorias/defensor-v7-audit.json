@@ -36,7 +36,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 2.4 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "Tras obtener tres quintos del Congreso, la elección inicial debe ser ratificada por tres quintos del Senado en un máximo de veinte días (art. 2.4).",
     "inactive": false
   },
   {
@@ -56,12 +56,12 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 2.5 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "Si no se alcanzan las mayorías iniciales, la Comisión Mixta formula nuevas propuestas en un máximo de un mes; para la designación posterior basta mayoría absoluta del Senado tras los tres quintos del Congreso.",
     "inactive": false
   },
   {
     "id": 900004,
-    "question": "¿Quién presta conformidad previa al nombramiento de los adjuntos propuestos por el Defensor del Pueblo?",
+    "question": "Designado el Defensor del Pueblo, ¿qué órgano se reúne nuevamente para otorgar conformidad previa a los adjuntos que proponga?",
     "answer": "La Comisión Mixta Congreso-Senado",
     "options": [
       "La Comisión Mixta Congreso-Senado",
@@ -76,7 +76,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 2.6 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "La Comisión Mixta otorga conformidad previa a los adjuntos propuestos después de la designación del titular (art. 2.6); los nombra el Defensor.",
     "inactive": false
   },
   {
@@ -96,7 +96,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 4.2 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 4.2 exige toma de posesión ante las Mesas de las dos Cámaras reunidas conjuntamente, con juramento o promesa.",
     "inactive": false
   },
   {
@@ -116,7 +116,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 4.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "Los presidentes de Congreso y Senado acreditan conjuntamente con sus firmas el nombramiento; se publica en el BOE (art. 4.1).",
     "inactive": false
   },
   {
@@ -136,7 +136,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 5.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "La condena firme por delito doloso es causa de cese del art. 5.1; el art. 5.2 exige tres quintos de cada Cámara y audiencia en este supuesto.",
     "inactive": false
   },
   {
@@ -196,7 +196,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 5.4 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 5.4 establece sustitución interina por los adjuntos en su orden en casos de muerte, cese o incapacidad temporal o definitiva.",
     "inactive": false
   },
   {
@@ -216,7 +216,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 6.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 6.1 garantiza autonomía funcional, sin instrucciones de autoridad alguna, aunque el Defensor dé cuenta de su actividad a las Cortes.",
     "inactive": false
   },
   {
@@ -236,7 +236,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 6.3 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "Fuera de la inviolabilidad del art. 6.2, solo cabe detención o retención durante el ejercicio del cargo por flagrante delito (art. 6.3).",
     "inactive": false
   },
   {
@@ -256,7 +256,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 6.3 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "La Sala de lo Penal del Tribunal Supremo tiene competencia exclusiva sobre inculpación, prisión, procesamiento y juicio en los supuestos del art. 6.3.",
     "inactive": false
   },
   {
@@ -296,7 +296,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 10.3 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 10.3 excluye las quejas de autoridades administrativas en materias de su propia competencia.",
     "inactive": false
   },
   {
@@ -316,12 +316,12 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 10.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 10.1 admite personas naturales y jurídicas que invoquen interés legítimo; no exige nacionalidad ni mayoría de edad.",
     "inactive": false
   },
   {
     "id": 900017,
-    "question": "Disueltas las Cortes Generales, ¿se interrumpe la actividad del Defensor del Pueblo?",
+    "question": "Ha expirado el mandato de las Cortes Generales. ¿Se interrumpe por ese motivo la actividad del Defensor del Pueblo?",
     "answer": "No",
     "options": [
       "No",
@@ -336,7 +336,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 11.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 11.1 mantiene la actividad incluso con Cortes disueltas, no reunidas o con mandato expirado; se dirige entonces a las Diputaciones Permanentes.",
     "inactive": false
   },
   {
@@ -356,7 +356,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 12.2 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "La coordinación y cooperación previstas en el art. 12.2 no convierten los órganos autonómicos en órganos subordinados al Defensor estatal.",
     "inactive": false
   },
   {
@@ -376,7 +376,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 13 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 13 remite las quejas sobre la Justicia al Ministerio Fiscal o al CGPJ según su naturaleza; no permite revisar sentencias.",
     "inactive": false
   },
   {
@@ -396,7 +396,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 14 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 14 permite vigilar derechos del título I en la Administración militar sin interferir en el mando de la Defensa Nacional.",
     "inactive": false
   },
   {
@@ -436,7 +436,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 16.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 16.1 prohíbe censurar correspondencia dirigida al Defensor desde centros de detención, internamiento o custodia.",
     "inactive": false
   },
   {
@@ -456,7 +456,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 17.3 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 17.3 exige rechazar quejas anónimas; distingue ese rechazo obligatorio de otros motivos facultativos.",
     "inactive": false
   },
   {
@@ -476,7 +476,7 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 17.2 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 17.2 impide el examen individual de asuntos pendientes de resolución judicial, sin impedir la investigación de problemas generales.",
     "inactive": false
   },
   {
@@ -496,12 +496,12 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 19.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 19.1 impone auxilio preferente y urgente a todos los poderes públicos.",
     "inactive": false
   },
   {
     "id": 900026,
-    "question": "Si se pide respuesta escrita a un funcionario investigado, ¿qué plazo mínimo debe concedérsele?",
+    "question": "En una investigación, el Defensor concede al funcionario afectado siete días para responder por escrito. ¿Cuál es el plazo mínimo legal que debería respetar?",
     "answer": "10 días",
     "options": [
       "10 días",
@@ -516,7 +516,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 20.2 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 20.2 fija un plazo mínimo de diez días para la respuesta escrita del funcionario; puede prorrogarse a instancia de parte por la mitad del concedido.",
     "inactive": false
   },
   {
@@ -536,7 +536,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 22.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 22.1 reserva al Consejo de Ministros la denegación del envío de documentos secretos; debe acompañarse certificación.",
     "inactive": false
   },
   {
@@ -556,12 +556,12 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 28.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 28.1 no permite modificar ni anular actos administrativos; sí sugerir el cambio de los criterios empleados para dictarlos.",
     "inactive": false
   },
   {
     "id": 900029,
-    "question": "¿En qué plazo máximo deben responder las autoridades por escrito a recomendaciones del Defensor del Pueblo?",
+    "question": "Una autoridad recibe un recordatorio de deberes legales del Defensor del Pueblo. ¿En qué plazo máximo debe responder por escrito?",
     "answer": "1 mes",
     "options": [
       "1 mes",
@@ -576,7 +576,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 30.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 30.1 obliga a responder por escrito en un máximo de un mes; es distinto de los quince días del informe inicial del art. 18.1.",
     "inactive": false
   },
   {
@@ -596,7 +596,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 32.1 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 32.1 exige rendir cuenta anual de la gestión; también caben informes extraordinarios por gravedad o urgencia.",
     "inactive": false
   },
   {
@@ -616,7 +616,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 32.2 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 32.2 prevé los informes extraordinarios a las Diputaciones Permanentes si las Cámaras no están reunidas.",
     "inactive": false
   },
   {
@@ -636,12 +636,12 @@
     "format": "inap",
     "difficulty": 3,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo 37 de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "El art. 37 incorpora una partida para la institución en los Presupuestos de las Cortes Generales.",
     "inactive": false
   },
   {
     "id": 900033,
-    "question": "¿Qué función adicional atribuye al Defensor del Pueblo la disposición final única de su ley orgánica?",
+    "question": "¿Qué función atribuida por la LO 1/2009 ejerce el Defensor de conformidad con el Protocolo facultativo de la Convención contra la Tortura?",
     "answer": "Mecanismo Nacional de Prevención de la Tortura",
     "options": [
       "Mecanismo Nacional de Prevención de la Tortura",
@@ -656,7 +656,7 @@
     "format": "memoria",
     "difficulty": 2,
     "source": "BOE-A-1981-10325, texto consolidado",
-    "explanation": "Consulta el artículo disposición final única de la Ley Orgánica 3/1981 y su contexto en el BOE.",
+    "explanation": "La disposición final única atribuye al Defensor las funciones del Mecanismo Nacional de Prevención de la Tortura, no competencias de enjuiciamiento penal.",
     "inactive": false
   },
   {
