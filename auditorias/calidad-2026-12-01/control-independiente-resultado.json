@@ -1,0 +1,256 @@
+{
+  "status": "CONTROL HEURÍSTICO PARCIAL; NO CERTIFICA LA CALIDAD SEMÁNTICA GLOBAL",
+  "date": "2026-12-01",
+  "checks": [
+    {
+      "path": "auditorias/questions-v7-candidate.json",
+      "sha": "88cb375c8e946b546317748ba76318cdd3a5eff6",
+      "original_sha": "e8d6e7af85c1c40d51958b228ba59ac60535b4c8",
+      "records": 4705,
+      "invariants": true
+    },
+    {
+      "path": "auditorias/defensor-v7-audit.json",
+      "sha": "0180ce0f218638554dbae8cca128534c7bb0f0ae",
+      "original_sha": "36e79064f3d227463702406cee7aa96bb8249277",
+      "records": 419,
+      "invariants": true
+    }
+  ],
+  "total": 5124,
+  "active": 4104,
+  "changed": [
+    234,
+    899,
+    1118,
+    1447,
+    1572,
+    1935,
+    2009,
+    2325,
+    2525,
+    2528,
+    2584,
+    2858,
+    2948,
+    2985,
+    3014,
+    3042,
+    3069,
+    3085,
+    3089,
+    3198,
+    3237,
+    3417,
+    3418,
+    3442,
+    3451,
+    3452,
+    3768,
+    900254,
+    900288,
+    900372,
+    900374
+  ],
+  "duplicates": 0,
+  "structuralErrors": [],
+  "warnings": [
+    {
+      "id": 1118,
+      "reason": [
+        "palabra de respuesta en enunciado"
+      ]
+    },
+    {
+      "id": 1119,
+      "reason": [
+        "palabra de respuesta en enunciado"
+      ]
+    },
+    {
+      "id": 2156,
+      "reason": [
+        "palabra de respuesta en enunciado"
+      ]
+    },
+    {
+      "id": 2157,
+      "reason": [
+        "palabra de respuesta en enunciado"
+      ]
+    },
+    {
+      "id": 2158,
+      "reason": [
+        "palabra de respuesta en enunciado"
+      ]
+    },
+    {
+      "id": 3348,
+      "reason": [
+        "palabra de respuesta en enunciado"
+      ]
+    },
+    {
+      "id": 3650,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3651,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3652,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3653,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3654,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3655,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3656,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3657,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3658,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3659,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3660,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3661,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3662,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3663,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3664,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3665,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3666,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3667,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3668,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3669,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3670,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3671,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3672,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3673,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3674,
+      "reason": [
+        "longitud extrema"
+      ]
+    },
+    {
+      "id": 3675,
+      "reason": [
+        "longitud extrema"
+      ]
+    }
+  ],
+  "notes": [
+    "Los avisos son candidatos, no errores confirmados. El nombre jurisdicción contencioso-administrativa es intrínsecamente más largo.",
+    "La auditoría anterior no puede darse por cerrada. Se requiere revisión semántica independiente de cada pregunta, evidencia por ID y verificación de banco servido y app.",
+    "No se han modificado código, APK, almacenamiento ni reglas de puntuación."
+  ]
+}
