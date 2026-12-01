@@ -1,0 +1,995 @@
+{
+  "date": "2026-12-01",
+  "batch": 4,
+  "base": "12b07a1fd05e55d3a3df7c1407cf7fb2af256d75",
+  "status": "publicación parcial de mejoras; no cierre jurídico individual completo",
+  "scope": {
+    "TC": 447,
+    "Corona": 86,
+    "total": 533
+  },
+  "checks": {
+    "questions_and_keys_read": 533,
+    "structural_check": 533,
+    "all_explanations_present": true,
+    "records": 5124,
+    "active": 4104,
+    "ids_order_and_correct_option_preserved": true
+  },
+  "changes": [
+    {
+      "id": 1,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 3,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 4,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 5,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 6,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 7,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 8,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 9,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 10,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 11,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 12,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 14,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 15,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 16,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 17,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 18,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 19,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 20,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 21,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 22,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 24,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 25,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 26,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 27,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 28,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 30,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 32,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 34,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 36,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 39,
+      "fields": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 41,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 42,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 44,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 45,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 47,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 835,
+      "fields": [
+        "reference",
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 874,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 875,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 876,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 877,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 878,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 879,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 880,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 881,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 882,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 883,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 884,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 885,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 886,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 887,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 888,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 889,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 890,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 891,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 892,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 893,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 894,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 895,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 896,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 897,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 898,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 899,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 901,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 902,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 904,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 905,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 908,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 909,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 910,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 911,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 912,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 913,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 914,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 915,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 916,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 917,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 918,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 919,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 920,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 921,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 922,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 923,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 924,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 925,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 926,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 927,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 928,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 929,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 930,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 933,
+      "fields": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 934,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 938,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 939,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 940,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 941,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 942,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 943,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 945,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 946,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 947,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 948,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 949,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 951,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 952,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 953,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 954,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 955,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 956,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 957,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 958,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 959,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 960,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 961,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 962,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 963,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 964,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 965,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 966,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 967,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 968,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 969,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 970,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 971,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 972,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 973,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 974,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 975,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 976,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 977,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 978,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 979,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 980,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 981,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 982,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 983,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 984,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 985,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 986,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 987,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 988,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 989,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 990,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 991,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 995,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 996,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 997,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1000,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2440,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2448,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2456,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 3115,
+      "fields": [
+        "reference"
+      ]
+    },
+    {
+      "id": 3735,
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 3750,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 3754,
+      "fields": [
+        "question",
+        "reference",
+        "explanation"
+      ]
+    },
+    {
+      "id": 3755,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 3756,
+      "fields": [
+        "question"
+      ]
+    },
+    {
+      "id": 3948,
+      "fields": [
+        "reference",
+        "explanation"
+      ]
+    }
+  ],
+  "limits": "Se contrastaron enunciados y claves y se añadieron explicaciones faltantes y precisiones seleccionadas. No se declara revisada individualmente cada alternativa ni toda explicación previa. No se ejecutó prueba en cliente.",
+  "sources": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  ],
+  "next": "Completar revisión individual de distractores y explicaciones preexistentes antes del cierre del lote 4."
+}
