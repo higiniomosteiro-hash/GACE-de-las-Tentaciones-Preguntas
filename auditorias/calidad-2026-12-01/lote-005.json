@@ -1,0 +1,1601 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción",
+  "edits": [
+    {
+      "id": 3201,
+      "before": {
+        "question": "¿Qué regula el art. 1 LCSP?",
+        "answer": "Principios y objeto de la contratación",
+        "options": [
+          "Clasificación de empresas",
+          "Revisión de precios",
+          "Principios y objeto de la contratación",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP art. 1",
+        "explanation": "Base normativa: LCSP art. 1."
+      },
+      "after": {
+        "question": "¿Qué regula el art. 1 LCSP?",
+        "answer": "Principios y objeto de la contratación",
+        "options": [
+          "Clasificación de empresas",
+          "Revisión de precios",
+          "Principios y objeto de la contratación",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP art. 1",
+        "explanation": "El artículo 1 regula objeto, principios y finalidad: libre acceso, publicidad, transparencia, igualdad, integridad y uso eficiente de fondos públicos."
+      }
+    },
+    {
+      "id": 3203,
+      "before": {
+        "question": "¿Qué normas de 2014 transpone directamente la LCSP?",
+        "answer": "Directivas 2014/23 y 2014/24",
+        "options": [
+          "Directivas 2014/23 y 2014/24",
+          "Directivas 2014/24 y 2014/25",
+          "Directivas 2004/17 y 2004/18",
+          "Directivas 2014/23 y 2014/25"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "Base normativa: Preámbulo LCSP."
+      },
+      "after": {
+        "question": "¿Qué normas de 2014 transpone directamente la LCSP?",
+        "answer": "Directivas 2014/23 y 2014/24",
+        "options": [
+          "Directivas 2014/23 y 2014/24",
+          "Directivas 2014/24 y 2014/25",
+          "Directivas 2004/17 y 2004/18",
+          "Directivas 2014/23 y 2014/25"
+        ],
+        "reference": "Preámbulo LCSP",
+        "explanation": "La ley transpone las Directivas 2014/23/UE (concesiones) y 2014/24/UE (contratación pública), no la 2014/25/UE de sectores especiales."
+      }
+    },
+    {
+      "id": 3205,
+      "before": {
+        "question": "¿Qué libro de la LCSP trata la organización administrativa?",
+        "answer": "Libro IV",
+        "options": [
+          "Libro I",
+          "Libro II",
+          "Libro IV",
+          "Libro III"
+        ],
+        "reference": "Estructura LCSP",
+        "explanation": "Base normativa: Estructura LCSP."
+      },
+      "after": {
+        "question": "¿Qué libro de la LCSP trata la organización administrativa?",
+        "answer": "Libro IV",
+        "options": [
+          "Libro I",
+          "Libro II",
+          "Libro IV",
+          "Libro III"
+        ],
+        "reference": "Estructura LCSP",
+        "explanation": "El Libro IV regula la organización administrativa para la gestión de la contratación, incluidos órganos de contratación, asistencia, consulta y registros."
+      }
+    },
+    {
+      "id": 3206,
+      "before": {
+        "question": "¿Dónde se estudian las juntas, órganos consultivos y registros de contratación?",
+        "answer": "Libro IV",
+        "options": [
+          "Libro I",
+          "Libro IV",
+          "Libro II",
+          "Libro III"
+        ],
+        "reference": "Estructura LCSP",
+        "explanation": "Base normativa: Estructura LCSP."
+      },
+      "after": {
+        "question": "¿Dónde se estudian las juntas, órganos consultivos y registros de contratación?",
+        "answer": "Libro IV",
+        "options": [
+          "Libro I",
+          "Libro IV",
+          "Libro II",
+          "Libro III"
+        ],
+        "reference": "Estructura LCSP",
+        "explanation": "El Libro IV regula la organización administrativa para la gestión de la contratación, incluidos órganos de contratación, asistencia, consulta y registros."
+      }
+    },
+    {
+      "id": 3216,
+      "before": {
+        "question": "Un organismo autónomo es AAPP: ¿a qué categorías pertenece también necesariamente?",
+        "answer": "AAPP, poder adjudicador y sector público",
+        "options": [
+          "Solo sector público",
+          "Solo poder adjudicador",
+          "Ninguna de las anteriores",
+          "AAPP, poder adjudicador y sector público"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Base normativa: LCSP art. 3."
+      },
+      "after": {
+        "question": "Un organismo autónomo tiene la consideración de Administración Pública a efectos de la LCSP. ¿En qué otros ámbitos subjetivos queda incluido?",
+        "answer": "En el de los poderes adjudicadores y en el del sector público",
+        "options": [
+          "Solo en el de los poderes adjudicadores, no en el sector público",
+          "Solo en el del sector público, no en el de los poderes adjudicadores",
+          "En ninguno, porque Administración Pública es una categoría excluyente",
+          "En el de los poderes adjudicadores y en el del sector público"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "El art. 3.2.a incluye a los organismos autónomos entre las AAPP, que son poderes adjudicadores por el art. 3.3.a y forman parte del sector público por el art. 3.1.c."
+      }
+    },
+    {
+      "id": 3237,
+      "before": {
+        "question": "¿Qué clase contractual corresponde al suministro de electricidad?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios",
+          "Obras",
+          "Suministro",
+          "Concesión de obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "Base normativa: LCSP art. 16."
+      },
+      "after": {
+        "question": "¿Qué clase contractual corresponde al suministro de electricidad?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios",
+          "Obras",
+          "Suministro",
+          "Concesión de obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "La adquisición de energía primaria o transformada está expresamente incluida en el contrato de suministro por el artículo 16.3.d."
+      }
+    },
+    {
+      "id": 3238,
+      "before": {
+        "question": "Un hospital público adquiere electricidad: ¿cómo se califica su contratación?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios",
+          "Suministro",
+          "Obras",
+          "Concesión de obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "Base normativa: LCSP art. 16."
+      },
+      "after": {
+        "question": "Un hospital público adquiere electricidad: ¿cómo se califica su contratación?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios",
+          "Suministro",
+          "Obras",
+          "Concesión de obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "La adquisición de energía primaria o transformada está expresamente incluida en el contrato de suministro por el artículo 16.3.d."
+      }
+    },
+    {
+      "id": 3239,
+      "before": {
+        "question": "¿Qué contrato es el desarrollo de software a medida?",
+        "answer": "Servicios",
+        "options": [
+          "Servicios",
+          "Suministro",
+          "Obras",
+          "Concesión de servicios"
+        ],
+        "reference": "LCSP art. 16.3",
+        "explanation": "Base normativa: LCSP art. 16.3."
+      },
+      "after": {
+        "question": "¿Qué contrato es el desarrollo de software a medida?",
+        "answer": "Servicios",
+        "options": [
+          "Servicios",
+          "Suministro",
+          "Obras",
+          "Concesión de servicios"
+        ],
+        "reference": "LCSP art. 16.3",
+        "explanation": "El art. 16.3.b exceptúa los programas de ordenador desarrollados a medida, que son contratos de servicios."
+      }
+    },
+    {
+      "id": 3240,
+      "before": {
+        "question": "La AGE encarga programar una aplicación exclusiva: ¿qué contrato corresponde?",
+        "answer": "Servicios",
+        "options": [
+          "Suministro",
+          "Obras",
+          "Concesión de servicios",
+          "Servicios"
+        ],
+        "reference": "LCSP art. 16.3",
+        "explanation": "Base normativa: LCSP art. 16.3."
+      },
+      "after": {
+        "question": "La AGE encarga programar una aplicación exclusiva: ¿qué contrato corresponde?",
+        "answer": "Servicios",
+        "options": [
+          "Suministro",
+          "Obras",
+          "Concesión de servicios",
+          "Servicios"
+        ],
+        "reference": "LCSP art. 16.3",
+        "explanation": "El art. 16.3.b exceptúa los programas de ordenador desarrollados a medida, que son contratos de servicios."
+      }
+    },
+    {
+      "id": 3241,
+      "before": {
+        "question": "¿Qué tipo corresponde al software estándar de catálogo?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios a medida",
+          "Concesión de obras",
+          "Suministro",
+          "Obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "Base normativa: LCSP art. 16."
+      },
+      "after": {
+        "question": "¿Qué tipo corresponde al software estándar de catálogo?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios a medida",
+          "Concesión de obras",
+          "Suministro",
+          "Obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "La adquisición o cesión de uso de programas estándar, frente al desarrollo a medida, se encuadra en el art. 16.3.b como suministro."
+      }
+    },
+    {
+      "id": 3242,
+      "before": {
+        "question": "Un órgano adquiere licencias de un programa estándar: ¿qué modalidad es?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios a medida",
+          "Suministro",
+          "Concesión de obras",
+          "Obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "Base normativa: LCSP art. 16."
+      },
+      "after": {
+        "question": "Un órgano adquiere licencias de un programa estándar: ¿qué modalidad es?",
+        "answer": "Suministro",
+        "options": [
+          "Servicios a medida",
+          "Suministro",
+          "Concesión de obras",
+          "Obras"
+        ],
+        "reference": "LCSP art. 16",
+        "explanation": "La adquisición o cesión de uso de programas estándar, frente al desarrollo a medida, se encuadra en el art. 16.3.b como suministro."
+      }
+    },
+    {
+      "id": 3243,
+      "before": {
+        "question": "Un órgano público encarga ampliar un edificio ya existente. ¿Qué artículo de la LCSP define la categoría contractual de obras?",
+        "answer": "Artículo 13",
+        "options": [
+          "Artículo 13",
+          "Artículo 14",
+          "Artículo 15",
+          "Artículo 17"
+        ],
+        "reference": "LCSP art. 13",
+        "explanation": "Base normativa: LCSP art. 13."
+      },
+      "after": {
+        "question": "Un órgano público encarga ampliar un edificio ya existente. ¿Qué artículo de la LCSP define la categoría contractual de obras?",
+        "answer": "Artículo 13",
+        "options": [
+          "Artículo 13",
+          "Artículo 14",
+          "Artículo 15",
+          "Artículo 17"
+        ],
+        "reference": "LCSP art. 13",
+        "explanation": "El art. 13 define los contratos de obras; el 14 regula la concesión de obras, el 15 la concesión de servicios y el 17 los servicios."
+      }
+    },
+    {
+      "id": 3244,
+      "before": {
+        "question": "Un expediente de construcción busca la definición del tipo contractual: ¿qué precepto corresponde?",
+        "answer": "Artículo 13",
+        "options": [
+          "Artículo 14",
+          "Artículo 15",
+          "Artículo 17",
+          "Artículo 13"
+        ],
+        "reference": "LCSP art. 13",
+        "explanation": "Base normativa: LCSP art. 13."
+      },
+      "after": {
+        "question": "Un expediente de construcción busca la definición del tipo contractual: ¿qué precepto corresponde?",
+        "answer": "Artículo 13",
+        "options": [
+          "Artículo 14",
+          "Artículo 15",
+          "Artículo 17",
+          "Artículo 13"
+        ],
+        "reference": "LCSP art. 13",
+        "explanation": "El art. 13 define los contratos de obras; el 14 regula la concesión de obras, el 15 la concesión de servicios y el 17 los servicios."
+      }
+    },
+    {
+      "id": 3281,
+      "before": {
+        "question": "¿Qué duración ordinaria máxima tienen los servicios sucesivos?",
+        "answer": "Cinco años",
+        "options": [
+          "Diez años",
+          "Veinticinco años",
+          "Cinco años",
+          "Un año"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "¿Qué duración ordinaria máxima tienen los servicios sucesivos?",
+        "answer": "Cinco años",
+        "options": [
+          "Diez años",
+          "Veinticinco años",
+          "Cinco años",
+          "Un año"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "El plazo máximo ordinario de suministros y servicios de prestación sucesiva es cinco años, incluidas las prórrogas. El artículo 29.4 contempla excepciones justificadas."
+      }
+    },
+    {
+      "id": 3283,
+      "before": {
+        "question": "¿Cuánto dura como máximo una concesión de obras?",
+        "answer": "Cuarenta años",
+        "options": [
+          "Cuarenta años",
+          "Diez años",
+          "Veinticinco años",
+          "Sesenta años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "¿Cuánto dura como máximo una concesión de obras?",
+        "answer": "Cuarenta años",
+        "options": [
+          "Cuarenta años",
+          "Diez años",
+          "Veinticinco años",
+          "Sesenta años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "El límite general del artículo 29.6.a es 40 años, incluidas las prórrogas, sin que ello dispense de justificar la duración según recuperación de inversiones."
+      }
+    },
+    {
+      "id": 3285,
+      "before": {
+        "question": "¿Cuánto dura como máximo una concesión de servicios sin obras ordinaria?",
+        "answer": "Veinticinco años",
+        "options": [
+          "Cuarenta años",
+          "Diez años",
+          "Veinticinco años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "¿Cuánto dura como máximo una concesión de servicios sin obras ordinaria?",
+        "answer": "Veinticinco años",
+        "options": [
+          "Cuarenta años",
+          "Diez años",
+          "Veinticinco años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Para concesiones de servicios no sanitarios que no comprendan conjuntamente ejecución de obras y explotación, el límite general es 25 años incluidas prórrogas."
+      }
+    },
+    {
+      "id": 3286,
+      "before": {
+        "question": "Se licita explotación de servicio sin obras ni especialidad sanitaria: ¿cuál es el límite máximo?",
+        "answer": "Veinticinco años",
+        "options": [
+          "Cuarenta años",
+          "Veinticinco años",
+          "Diez años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "Se licita explotación de servicio sin obras ni especialidad sanitaria: ¿cuál es el límite máximo?",
+        "answer": "Veinticinco años",
+        "options": [
+          "Cuarenta años",
+          "Veinticinco años",
+          "Diez años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Para concesiones de servicios no sanitarios que no comprendan conjuntamente ejecución de obras y explotación, el límite general es 25 años incluidas prórrogas."
+      }
+    },
+    {
+      "id": 3287,
+      "before": {
+        "question": "¿Cuánto dura como máximo una concesión de servicios sanitarios sin obras?",
+        "answer": "Diez años",
+        "options": [
+          "Diez años",
+          "Veinticinco años",
+          "Cuarenta años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "¿Cuánto dura como máximo una concesión de servicios sanitarios sin obras?",
+        "answer": "Diez años",
+        "options": [
+          "Diez años",
+          "Veinticinco años",
+          "Cuarenta años",
+          "Cinco años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "La letra c) del artículo 29.6 establece 10 años para servicios sanitarios no comprendidos en la letra a), incluidas las prórrogas."
+      }
+    },
+    {
+      "id": 3288,
+      "before": {
+        "question": "La concesión es de servicios sanitarios sin obras: ¿qué techo establece el art. 29?",
+        "answer": "Diez años",
+        "options": [
+          "Veinticinco años",
+          "Cuarenta años",
+          "Cinco años",
+          "Diez años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "Base normativa: LCSP art. 29.6."
+      },
+      "after": {
+        "question": "La concesión es de servicios sanitarios sin obras: ¿qué techo establece el art. 29?",
+        "answer": "Diez años",
+        "options": [
+          "Veinticinco años",
+          "Cuarenta años",
+          "Cinco años",
+          "Diez años"
+        ],
+        "reference": "LCSP art. 29.6",
+        "explanation": "La letra c) del artículo 29.6 establece 10 años para servicios sanitarios no comprendidos en la letra a), incluidas las prórrogas."
+      }
+    },
+    {
+      "id": 3295,
+      "before": {
+        "question": "¿Cuál es el preaviso general para una prórroga?",
+        "answer": "Dos meses",
+        "options": [
+          "Dos meses",
+          "Quince días",
+          "Una semana",
+          "Seis meses"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "Base normativa: LCSP art. 29.2."
+      },
+      "after": {
+        "question": "¿Cuál es el preaviso general para una prórroga?",
+        "answer": "Dos meses",
+        "options": [
+          "Dos meses",
+          "Quince días",
+          "Una semana",
+          "Seis meses"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "El preaviso mínimo ordinario es dos meses, salvo plazo mayor en el pliego. No se exige preaviso si la duración del contrato es inferior a dos meses."
+      }
+    },
+    {
+      "id": 3296,
+      "before": {
+        "question": "En un servicio anual se prevé una prórroga ordinaria obligatoria: ¿qué preaviso mínimo aplica salvo excepciones?",
+        "answer": "Dos meses",
+        "options": [
+          "Quince días",
+          "Una semana",
+          "Seis meses",
+          "Dos meses"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "Base normativa: LCSP art. 29.2."
+      },
+      "after": {
+        "question": "En un servicio anual se prevé una prórroga ordinaria obligatoria: ¿qué preaviso mínimo aplica salvo excepciones?",
+        "answer": "Dos meses",
+        "options": [
+          "Quince días",
+          "Una semana",
+          "Seis meses",
+          "Dos meses"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "El preaviso mínimo ordinario es dos meses, salvo plazo mayor en el pliego. No se exige preaviso si la duración del contrato es inferior a dos meses."
+      }
+    },
+    {
+      "id": 3297,
+      "before": {
+        "question": "¿Qué demora de pago puede excepcionar obligatoriedad de una prórroga?",
+        "answer": "Demora superior a seis meses",
+        "options": [
+          "Retraso de una semana",
+          "Retraso de quince días",
+          "Demora superior a seis meses",
+          "Retraso de un mes"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "Base normativa: LCSP art. 29.2."
+      },
+      "after": {
+        "question": "¿Qué demora de pago puede excepcionar obligatoriedad de una prórroga?",
+        "answer": "Demora superior a seis meses",
+        "options": [
+          "Retraso de una semana",
+          "Retraso de quince días",
+          "Demora superior a seis meses",
+          "Retraso de un mes"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "La prórroga ordinaria no es obligatoria para el contratista si concurre la causa de resolución del art. 198.6 por retraso de pago de más de seis meses."
+      }
+    },
+    {
+      "id": 3299,
+      "before": {
+        "question": "¿Cuánto puede durar una continuidad excepcional del art. 29.4?",
+        "answer": "Nueve meses",
+        "options": [
+          "Nueve meses",
+          "Doce meses",
+          "Dos años",
+          "Quince meses"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "¿Cuánto puede durar una continuidad excepcional del art. 29.4?",
+        "answer": "Nueve meses",
+        "options": [
+          "Nueve meses",
+          "Doce meses",
+          "Dos años",
+          "Quince meses"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "La prórroga excepcional puede durar hasta que empiece el nuevo contrato, con máximo de nueve meses y sin alterar las demás condiciones, cuando concurren los requisitos del art. 29.4."
+      }
+    },
+    {
+      "id": 3301,
+      "before": {
+        "question": "¿Qué antelación general de anuncio requiere la continuidad excepcional?",
+        "answer": "Tres meses",
+        "options": [
+          "Quince días",
+          "Un año",
+          "Tres meses",
+          "Ninguna"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "¿Qué antelación mínima debe tener la publicación del anuncio de la nueva licitación respecto del fin del contrato originario para la prórroga excepcional del artículo 29.4, salvo contratos basados o específicos?",
+        "answer": "Tres meses",
+        "options": [
+          "Dos meses",
+          "Un mes",
+          "Tres meses",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "La regla general exige tres meses; los quince días se aplican al envío de invitaciones para contratos basados en acuerdos marco o específicos de sistemas dinámicos."
+      }
+    },
+    {
+      "id": 3303,
+      "before": {
+        "question": "¿Qué plazo especial rige para invitaciones en acuerdos marco o SDA?",
+        "answer": "Quince días",
+        "options": [
+          "Quince días",
+          "Tres meses",
+          "Seis meses",
+          "Dos meses"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "En un contrato basado en un acuerdo marco o específico de un sistema dinámico de adquisición, ¿con qué antelación mínima al fin del contrato original deben enviarse las invitaciones para la nueva contratación a efectos del artículo 29.4?",
+        "answer": "Quince días",
+        "options": [
+          "Quince días",
+          "Tres meses",
+          "Seis meses",
+          "Dos meses"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "En esos dos supuestos se exige enviar las invitaciones al menos quince días antes de finalizar el contrato original; en la regla general de anuncios son tres meses."
+      }
+    },
+    {
+      "id": 3304,
+      "before": {
+        "question": "La nueva adjudicación se tramita por invitación en AM o SDA: ¿cuál es su plazo especial para continuidad excepcional?",
+        "answer": "Quince días",
+        "options": [
+          "Tres meses",
+          "Seis meses",
+          "Dos meses",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "Base normativa: LCSP art. 29.4."
+      },
+      "after": {
+        "question": "Se pretende aplicar la continuidad excepcional del artículo 29.4 a un contrato específico de un sistema dinámico de adquisición. ¿Con qué antelación mínima al fin del contrato originario deben enviarse las invitaciones del nuevo contrato?",
+        "answer": "Quince días",
+        "options": [
+          "Tres meses",
+          "Seis meses",
+          "Dos meses",
+          "Quince días"
+        ],
+        "reference": "LCSP art. 29.4",
+        "explanation": "En esos dos supuestos se exige enviar las invitaciones al menos quince días antes de finalizar el contrato original; en la regla general de anuncios son tres meses."
+      }
+    },
+    {
+      "id": 3305,
+      "before": {
+        "question": "¿Qué importe se compara con umbrales SARA?",
+        "answer": "Valor estimado sin IVA",
+        "options": [
+          "PBL con IVA",
+          "Precio final con IVA",
+          "Valor estimado sin IVA",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP arts. 19 y 101",
+        "explanation": "Base normativa: LCSP arts. 19 y 101."
+      },
+      "after": {
+        "question": "¿Qué importe se compara con umbrales SARA?",
+        "answer": "Valor estimado sin IVA",
+        "options": [
+          "PBL con IVA",
+          "Precio final con IVA",
+          "Valor estimado sin IVA",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP arts. 19 y 101",
+        "explanation": "Los umbrales SARA se comparan con el valor estimado calculado sin IVA conforme al artículo 101; no con el presupuesto base, el precio de adjudicación o las garantías."
+      }
+    },
+    {
+      "id": 3306,
+      "before": {
+        "question": "El PBL lleva IVA y el VE no: ¿qué cuantía debe compararse con el umbral SARA?",
+        "answer": "Valor estimado sin IVA",
+        "options": [
+          "PBL con IVA",
+          "Valor estimado sin IVA",
+          "Precio final con IVA",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP arts. 19 y 101",
+        "explanation": "Base normativa: LCSP arts. 19 y 101."
+      },
+      "after": {
+        "question": "El PBL lleva IVA y el VE no: ¿qué cuantía debe compararse con el umbral SARA?",
+        "answer": "Valor estimado sin IVA",
+        "options": [
+          "PBL con IVA",
+          "Valor estimado sin IVA",
+          "Precio final con IVA",
+          "Garantía definitiva"
+        ],
+        "reference": "LCSP arts. 19 y 101",
+        "explanation": "Los umbrales SARA se comparan con el valor estimado calculado sin IVA conforme al artículo 101; no con el presupuesto base, el precio de adjudicación o las garantías."
+      }
+    },
+    {
+      "id": 3307,
+      "before": {
+        "question": "¿Las prórrogas previstas computan en el valor estimado?",
+        "answer": "Sí, todas las prórrogas previstas",
+        "options": [
+          "Sí, todas las prórrogas previstas",
+          "No, ninguna",
+          "Solo la primera",
+          "Solo las ya ejecutadas"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "Base normativa: LCSP art. 101."
+      },
+      "after": {
+        "question": "¿Las prórrogas previstas computan en el valor estimado?",
+        "answer": "Sí, todas las prórrogas previstas",
+        "options": [
+          "Sí, todas las prórrogas previstas",
+          "No, ninguna",
+          "Solo la primera",
+          "Solo las ya ejecutadas"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "El art. 101.2 incluye cualquier forma de opción eventual y las eventuales prórrogas del contrato al calcular su valor estimado."
+      }
+    },
+    {
+      "id": 3309,
+      "before": {
+        "question": "¿Cuál es el umbral SARA de obras en 2026-2027?",
+        "answer": "5.404.000 euros",
+        "options": [
+          "5.538.000 euros",
+          "221.000 euros",
+          "5.404.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 20; HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 20; HAC/1517/2025."
+      },
+      "after": {
+        "question": "¿Cuál es el umbral SARA de obras en 2026-2027?",
+        "answer": "5.404.000 euros",
+        "options": [
+          "5.538.000 euros",
+          "221.000 euros",
+          "5.404.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 20; HAC/1517/2025",
+        "explanation": "El umbral de obras, concesión de obras y concesión de servicios desde el 1 de enero de 2026 es igual o superior a 5.404.000 €."
+      }
+    },
+    {
+      "id": 3311,
+      "before": {
+        "question": "¿Cuál es el umbral de suministros AGE en 2026-2027?",
+        "answer": "140.000 euros",
+        "options": [
+          "140.000 euros",
+          "216.000 euros",
+          "143.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 21; HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 21; HAC/1517/2025."
+      },
+      "after": {
+        "question": "¿Cuál es el umbral de suministros AGE en 2026-2027?",
+        "answer": "140.000 euros",
+        "options": [
+          "140.000 euros",
+          "216.000 euros",
+          "143.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 21; HAC/1517/2025",
+        "explanation": "El artículo 21.1.a fija 140.000 € para AGE, sus organismos autónomos y entidades gestoras y servicios comunes de la Seguridad Social. En defensa hay una excepción relativa a los productos del anexo II."
+      }
+    },
+    {
+      "id": 3313,
+      "before": {
+        "question": "¿Cuál es el umbral SARA de servicios municipales ordinarios en 2026-2027?",
+        "answer": "216.000 euros",
+        "options": [
+          "140.000 euros",
+          "750.000 euros",
+          "216.000 euros",
+          "5.404.000 euros"
+        ],
+        "reference": "LCSP art. 22; HAC/1517/2025",
+        "explanation": "Base normativa: LCSP art. 22; HAC/1517/2025."
+      },
+      "after": {
+        "question": "¿Cuál es el umbral SARA de servicios municipales ordinarios en 2026-2027?",
+        "answer": "216.000 euros",
+        "options": [
+          "140.000 euros",
+          "750.000 euros",
+          "216.000 euros",
+          "5.404.000 euros"
+        ],
+        "reference": "LCSP art. 22; HAC/1517/2025",
+        "explanation": "El artículo 22.1.b fija el umbral ordinario de 216.000 € para otros poderes adjudicadores, como los ayuntamientos. Los servicios del anexo IV tienen un umbral especial."
+      }
+    },
+    {
+      "id": 3315,
+      "before": {
+        "question": "¿Qué umbral SARA corresponde a servicios sociales del anexo IV?",
+        "answer": "750.000 euros",
+        "options": [
+          "750.000 euros",
+          "216.000 euros",
+          "140.000 euros",
+          "5.404.000 euros"
+        ],
+        "reference": "LCSP art. 22",
+        "explanation": "Base normativa: LCSP art. 22."
+      },
+      "after": {
+        "question": "¿Qué umbral SARA corresponde a servicios sociales del anexo IV?",
+        "answer": "750.000 euros",
+        "options": [
+          "750.000 euros",
+          "216.000 euros",
+          "140.000 euros",
+          "5.404.000 euros"
+        ],
+        "reference": "LCSP art. 22",
+        "explanation": "Los servicios sociales y otros servicios específicos enumerados en el anexo IV están sujetos a regulación armonizada a partir de 750.000 € de valor estimado."
+      }
+    },
+    {
+      "id": 3316,
+      "before": {
+        "question": "Se licita un servicio social del anexo IV: ¿qué umbral específico se establece?",
+        "answer": "750.000 euros",
+        "options": [
+          "216.000 euros",
+          "140.000 euros",
+          "5.404.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 22",
+        "explanation": "Base normativa: LCSP art. 22."
+      },
+      "after": {
+        "question": "Se licita un servicio social del anexo IV: ¿qué umbral específico se establece?",
+        "answer": "750.000 euros",
+        "options": [
+          "216.000 euros",
+          "140.000 euros",
+          "5.404.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 22",
+        "explanation": "Los servicios sociales y otros servicios específicos enumerados en el anexo IV están sujetos a regulación armonizada a partir de 750.000 € de valor estimado."
+      }
+    },
+    {
+      "id": 3319,
+      "before": {
+        "question": "¿Qué importe individual permite exceptuar determinados lotes de obras?",
+        "answer": "Inferior a un millón de euros",
+        "options": [
+          "Inferior a un millón de euros",
+          "Igual o inferior a un millón",
+          "Hasta 5.404.000 euros",
+          "Superior a un millón"
+        ],
+        "reference": "LCSP art. 20.2",
+        "explanation": "Base normativa: LCSP art. 20.2."
+      },
+      "after": {
+        "question": "¿Qué importe individual permite exceptuar determinados lotes de obras?",
+        "answer": "Inferior a un millón de euros",
+        "options": [
+          "Inferior a un millón de euros",
+          "Igual o inferior a un millón",
+          "Hasta 5.404.000 euros",
+          "Superior a un millón"
+        ],
+        "reference": "LCSP art. 20.2",
+        "explanation": "Un lote de obras puede exceptuarse si su VE es estrictamente inferior a un millón de euros y el importe acumulado exceptuado no supera el 20 % del conjunto."
+      }
+    },
+    {
+      "id": 3321,
+      "before": {
+        "question": "¿Qué importe individual permite exceptuar lotes de suministros y servicios?",
+        "answer": "Inferior a 80.000 euros",
+        "options": [
+          "Igual o inferior a 80.000 euros",
+          "Inferior a 216.000 euros",
+          "Inferior a 80.000 euros",
+          "Igual o inferior a 140.000 euros"
+        ],
+        "reference": "LCSP arts. 21.2-22.2",
+        "explanation": "Base normativa: LCSP arts. 21.2-22.2."
+      },
+      "after": {
+        "question": "¿Qué importe individual permite exceptuar lotes de suministros y servicios?",
+        "answer": "Inferior a 80.000 euros",
+        "options": [
+          "Igual o inferior a 80.000 euros",
+          "Inferior a 216.000 euros",
+          "Inferior a 80.000 euros",
+          "Igual o inferior a 140.000 euros"
+        ],
+        "reference": "LCSP arts. 21.2-22.2",
+        "explanation": "Cada lote de suministro o servicios debe ser estrictamente inferior a 80.000 €, y el conjunto de lotes exceptuados no puede superar el 20 % del valor total."
+      }
+    },
+    {
+      "id": 3323,
+      "before": {
+        "question": "¿Qué límite conjunto tienen los lotes exceptuados de SARA?",
+        "answer": "20 por ciento",
+        "options": [
+          "20 por ciento",
+          "10 por ciento",
+          "30 por ciento",
+          "50 por ciento"
+        ],
+        "reference": "LCSP arts. 20-22",
+        "explanation": "Base normativa: LCSP arts. 20-22."
+      },
+      "after": {
+        "question": "¿Qué límite conjunto tienen los lotes exceptuados de SARA?",
+        "answer": "20 por ciento",
+        "options": [
+          "20 por ciento",
+          "10 por ciento",
+          "30 por ciento",
+          "50 por ciento"
+        ],
+        "reference": "LCSP arts. 20-22",
+        "explanation": "El importe acumulado de los lotes exceptuados no puede sobrepasar el 20 % del valor acumulado de todos los lotes; cada lote debe cumplir además el límite individual."
+      }
+    },
+    {
+      "id": 3324,
+      "before": {
+        "question": "Varios lotes pequeños se quieren exceptuar: ¿qué máximo pueden representar sobre el VE agregado?",
+        "answer": "20 por ciento",
+        "options": [
+          "10 por ciento",
+          "30 por ciento",
+          "50 por ciento",
+          "20 por ciento"
+        ],
+        "reference": "LCSP arts. 20-22",
+        "explanation": "Base normativa: LCSP arts. 20-22."
+      },
+      "after": {
+        "question": "Varios lotes pequeños se quieren exceptuar: ¿qué máximo pueden representar sobre el VE agregado?",
+        "answer": "20 por ciento",
+        "options": [
+          "10 por ciento",
+          "30 por ciento",
+          "50 por ciento",
+          "20 por ciento"
+        ],
+        "reference": "LCSP arts. 20-22",
+        "explanation": "El importe acumulado de los lotes exceptuados no puede sobrepasar el 20 % del valor acumulado de todos los lotes; cada lote debe cumplir además el límite individual."
+      }
+    },
+    {
+      "id": 3325,
+      "before": {
+        "question": "¿Qué ayuda directa requiere contrato subvencionado SARA?",
+        "answer": "Más del 50 por ciento",
+        "options": [
+          "Al menos el 40 por ciento",
+          "Al menos el 50 por ciento",
+          "Más del 50 por ciento",
+          "Cualquier porcentaje"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Base normativa: LCSP art. 23."
+      },
+      "after": {
+        "question": "¿Qué ayuda directa requiere contrato subvencionado SARA?",
+        "answer": "Más del 50 por ciento",
+        "options": [
+          "Al menos el 40 por ciento",
+          "Al menos el 50 por ciento",
+          "Más del 50 por ciento",
+          "Cualquier porcentaje"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "El art. 23 exige subvención directa superior al 50 % del importe por poderes adjudicadores, junto con el objeto y valor estimado previstos."
+      }
+    },
+    {
+      "id": 3327,
+      "before": {
+        "question": "¿Qué umbral del art. 23 se aplica a servicios ligados a ciertas obras subvencionadas?",
+        "answer": "216.000 euros",
+        "options": [
+          "216.000 euros",
+          "140.000 euros",
+          "80.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Base normativa: LCSP art. 23."
+      },
+      "after": {
+        "question": "¿Qué umbral del art. 23 se aplica a servicios ligados a ciertas obras subvencionadas?",
+        "answer": "216.000 euros",
+        "options": [
+          "216.000 euros",
+          "140.000 euros",
+          "80.000 euros",
+          "750.000 euros"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Los servicios vinculados a las obras especificadas en el art. 23.1.a se sujetan a la regla de subvencionados si alcanzan 216.000 € de VE y la financiación directa de poderes adjudicadores supera el 50 %."
+      }
+    },
+    {
+      "id": 3328,
+      "before": {
+        "question": "Una obra subvencionada del art. 23 requiere servicios vinculados: ¿qué umbral de servicios aplica?",
+        "answer": "216.000 euros",
+        "options": [
+          "140.000 euros",
+          "80.000 euros",
+          "750.000 euros",
+          "216.000 euros"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Base normativa: LCSP art. 23."
+      },
+      "after": {
+        "question": "Una obra subvencionada del art. 23 requiere servicios vinculados: ¿qué umbral de servicios aplica?",
+        "answer": "216.000 euros",
+        "options": [
+          "140.000 euros",
+          "80.000 euros",
+          "750.000 euros",
+          "216.000 euros"
+        ],
+        "reference": "LCSP art. 23",
+        "explanation": "Los servicios vinculados a las obras especificadas en el art. 23.1.a se sujetan a la regla de subvencionados si alcanzan 216.000 € de VE y la financiación directa de poderes adjudicadores supera el 50 %."
+      }
+    },
+    {
+      "id": 3341,
+      "before": {
+        "question": "¿Qué jurisdicción conoce de efectos y extinción de contratos administrativos?",
+        "answer": "Contencioso-administrativo",
+        "options": [
+          "Civil",
+          "Social",
+          "Contencioso-administrativo",
+          "Mercantil"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "Base normativa: LCSP art. 27."
+      },
+      "after": {
+        "question": "¿Qué jurisdicción conoce de efectos y extinción de contratos administrativos?",
+        "answer": "Contencioso-administrativo",
+        "options": [
+          "Civil",
+          "Social",
+          "Contencioso-administrativo",
+          "Mercantil"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "El orden contencioso-administrativo conoce de preparación, adjudicación, efectos, modificación y extinción de contratos administrativos (art. 27.1.a)."
+      }
+    },
+    {
+      "id": 3342,
+      "before": {
+        "question": "Se impugna resolución de contrato administrativo de obras: ¿qué orden conoce?",
+        "answer": "Contencioso-administrativo",
+        "options": [
+          "Civil",
+          "Contencioso-administrativo",
+          "Social",
+          "Mercantil"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "Base normativa: LCSP art. 27."
+      },
+      "after": {
+        "question": "Se impugna resolución de contrato administrativo de obras: ¿qué orden conoce?",
+        "answer": "Contencioso-administrativo",
+        "options": [
+          "Civil",
+          "Contencioso-administrativo",
+          "Social",
+          "Mercantil"
+        ],
+        "reference": "LCSP art. 27",
+        "explanation": "El orden contencioso-administrativo conoce de preparación, adjudicación, efectos, modificación y extinción de contratos administrativos (art. 27.1.a)."
+      }
+    },
+    {
+      "id": 3344,
+      "before": {
+        "question": "Un organismo autónomo licita obras típicas: ¿qué artículo permite calificar la naturaleza?",
+        "answer": "Artículo 25",
+        "options": [
+          "Artículo 16",
+          "Artículo 19",
+          "Artículo 63",
+          "Artículo 25"
+        ],
+        "reference": "LCSP art. 25",
+        "explanation": "Base normativa: LCSP art. 25."
+      },
+      "after": {
+        "question": "Un organismo autónomo licita obras típicas: ¿qué artículo permite calificar la naturaleza?",
+        "answer": "Artículo 25",
+        "options": [
+          "Artículo 24",
+          "Artículo 26",
+          "Artículo 27",
+          "Artículo 25"
+        ],
+        "reference": "LCSP art. 25",
+        "explanation": "El artículo 25 regula los contratos administrativos; el 24 distingue los regímenes, el 26 regula los privados y el 27 la jurisdicción."
+      }
+    },
+    {
+      "id": 3345,
+      "before": {
+        "question": "Un servicio de 60.000 euros anuales durante tres años más dos prórrogas anuales previstas tiene, sin ajustes, ¿qué valor estimado?",
+        "answer": "300.000 euros",
+        "options": [
+          "180.000 euros",
+          "60.000 euros",
+          "300.000 euros",
+          "363.000 euros"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "Base normativa: LCSP art. 101."
+      },
+      "after": {
+        "question": "Un contrato de servicios tiene un importe estimado anual de 60.000 € sin IVA durante tres años, con dos prórrogas anuales previstas y sin otros conceptos computables. ¿Cuál es su valor estimado?",
+        "answer": "300.000 euros",
+        "options": [
+          "180.000 euros",
+          "60.000 euros",
+          "300.000 euros",
+          "363.000 euros"
+        ],
+        "reference": "LCSP art. 101",
+        "explanation": "Se suman las cinco anualidades previstas, sin IVA, según el artículo 101: 60.000 × 5 = 300.000 €."
+      }
+    },
+    {
+      "id": 3348,
+      "before": {
+        "question": "En un mixto de suministros por 25.000 euros y servicios por 70.000 euros, ¿qué componente prevalece para la regla de calificación?",
+        "answer": "Servicios",
+        "options": [
+          "Suministros",
+          "Concesión de obras",
+          "Obras",
+          "Servicios"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "Base normativa: LCSP art. 18."
+      },
+      "after": {
+        "question": "En un mixto de suministros por 25.000 euros y servicios por 70.000 euros, ¿qué componente prevalece para la regla de calificación?",
+        "answer": "Servicios",
+        "options": [
+          "Suministros",
+          "Concesión de obras",
+          "Obras",
+          "Servicios"
+        ],
+        "reference": "LCSP art. 18",
+        "explanation": "En un mixto de suministro y servicios el objeto principal se determina por el mayor VE de las prestaciones: 70.000 € de servicios frente a 25.000 € de suministros."
+      }
+    },
+    {
+      "id": 1019,
+      "before": {
+        "question": "¿Qué condición ostenta necesariamente un ayuntamiento según la LCSP?",
+        "answer": "Es AAPP, poder adjudicador y sector público",
+        "options": [
+          "Es poder adjudicador, pero nunca AAPP",
+          "Es AAPP, poder adjudicador y sector público",
+          "Está fuera del ámbito subjetivo de la LCSP",
+          "Es solo sector público, pero no poder adjudicador"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Las entidades locales están incluidas entre las Administraciones públicas."
+      },
+      "after": {
+        "question": "¿Qué condición ostenta necesariamente un ayuntamiento según la LCSP?",
+        "answer": "Es AAPP, poder adjudicador y sector público",
+        "options": [
+          "Poder adjudicador no Administración Pública",
+          "Es AAPP, poder adjudicador y sector público",
+          "Sector público no poder adjudicador",
+          "Entidad fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Las entidades locales figuran en el art. 3.1.a y son Administraciones Públicas según 3.2.a, por lo que son también poderes adjudicadores."
+      }
+    },
+    {
+      "id": 1020,
+      "before": {
+        "question": "Un municipio celebra un contrato. ¿Qué afirmación describe correctamente su posición en el artículo 3?",
+        "answer": "Es AAPP, poder adjudicador y sector público",
+        "options": [
+          "Es poder adjudicador, pero nunca AAPP",
+          "Es AAPP, poder adjudicador y sector público",
+          "Es solo sector público, pero no poder adjudicador",
+          "Está fuera del ámbito subjetivo de la LCSP"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Las entidades locales están incluidas entre las Administraciones públicas."
+      },
+      "after": {
+        "question": "Un municipio celebra un contrato. ¿Qué afirmación describe correctamente su posición en el artículo 3?",
+        "answer": "Es AAPP, poder adjudicador y sector público",
+        "options": [
+          "Poder adjudicador no Administración Pública",
+          "Es AAPP, poder adjudicador y sector público",
+          "Sector público no poder adjudicador",
+          "Entidad fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP art. 3",
+        "explanation": "Las entidades locales figuran en el art. 3.1.a y son Administraciones Públicas según 3.2.a, por lo que son también poderes adjudicadores."
+      }
+    },
+    {
+      "id": 1069,
+      "before": {
+        "question": "¿Con cuánto preaviso se acuerda ordinariamente la prórroga obligatoria para el contratista?",
+        "answer": "2 meses",
+        "options": [
+          "2 meses",
+          "4 meses",
+          "1 mes",
+          "3 meses"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "El preaviso ordinario es de dos meses; no se exige para contratos de duración inferior a dos meses."
+      },
+      "after": {
+        "question": "¿Con qué antelación mínima debe comunicarse al contratista la prórroga ordinaria para que sea obligatoria, salvo plazo mayor del pliego y excepciones legales?",
+        "answer": "2 meses",
+        "options": [
+          "2 meses",
+          "4 meses",
+          "1 mes",
+          "3 meses"
+        ],
+        "reference": "LCSP art. 29.2",
+        "explanation": "El preaviso se produce al menos dos meses antes de finalizar el contrato; no se exige para contratos de duración inferior a dos meses."
+      }
+    },
+    {
+      "id": 1109,
+      "before": {
+        "question": "Una universidad pública construirá un aulario por VE de 5.404.000 € sin IVA. ¿Qué contrato tiene?",
+        "answer": "Obras administrativas SARA",
+        "options": [
+          "Servicios administrativos SARA",
+          "Obras administrativas SARA",
+          "Concesión de obras no SARA",
+          "Obras privadas SARA"
+        ],
+        "reference": "LCSP arts. 13, 20 y 25",
+        "explanation": "Una universidad pública es AAPP para LCSP y alcanza el umbral SARA de obras."
+      },
+      "after": {
+        "question": "Una universidad pública construirá un aulario por VE de 5.404.000 € sin IVA. ¿Qué contrato tiene?",
+        "answer": "Obras administrativas SARA",
+        "options": [
+          "Obras administrativas no SARA",
+          "Obras administrativas SARA",
+          "Obras privadas SARA",
+          "Obras privadas no SARA"
+        ],
+        "reference": "LCSP arts. 13, 20 y 25",
+        "explanation": "La universidad pública es Administración Pública según art. 3.2.a y la obra alcanza el umbral del art. 20.1."
+      }
+    },
+    {
+      "id": 1118,
+      "before": {
+        "question": "Una Administración realiza un contrato mixto para comprar equipos (90.000 € VE) y prestar servicios (30.000 € VE) vinculados. ¿Qué prestación principal tiene?",
+        "answer": "Suministro",
+        "options": [
+          "Suministro",
+          "Concesión de servicios",
+          "Servicios por figurar en el mismo contrato",
+          "Obras"
+        ],
+        "reference": "LCSP art. 18.1.a",
+        "explanation": "En suministros + servicios se compara el mayor VE: 90.000 €."
+      },
+      "after": {
+        "question": "Se fusionan válidamente en un contrato mixto suministros de equipos por VE de 90.000 € y servicios por VE de 30.000 €. ¿Qué prestación determina las normas de adjudicación?",
+        "answer": "Suministro",
+        "options": [
+          "Suministro",
+          "Servicios, por su carácter de prestación de hacer",
+          "Servicios, si son necesarios para utilizar el suministro",
+          "Suministros y servicios por separado, aunque se adjudique un contrato mixto único"
+        ],
+        "reference": "LCSP art. 18.1.a",
+        "explanation": "En el mixto de suministros y servicios, determina el objeto principal el mayor valor estimado (art. 18.1.a)."
+      }
+    },
+    {
+      "id": 1125,
+      "before": {
+        "question": "Un contrato menor se pacta por ocho meses y el órgano desea prorrogarlo otros cuatro. ¿Qué permite la LCSP?",
+        "answer": "No admite prórroga, aunque no se alcance un año",
+        "options": [
+          "No admite prórroga, aunque no se alcance un año",
+          "La prórroga se produce automáticamente",
+          "Permite una prórroga hasta doce meses",
+          "Permite hasta cinco años en total"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "La prohibición de prórroga es independiente de no alcanzar un año de duración."
+      },
+      "after": {
+        "question": "Un contrato menor se pacta por ocho meses y el órgano desea prorrogarlo otros cuatro. ¿Qué permite la LCSP?",
+        "answer": "No admite prórroga, aunque no se alcance un año",
+        "options": [
+          "No admite prórroga, aunque no se alcance un año",
+          "Puede prorrogarse hasta completar doce meses",
+          "Puede prorrogarse si se previó expresamente al adjudicarlo",
+          "Puede prorrogarse si no cambia el valor estimado ni la prestación"
+        ],
+        "reference": "LCSP art. 29.8",
+        "explanation": "El artículo 29.8 impide prorrogar el contrato menor aunque la duración inicial y la prórroga juntas no superen un año."
+      }
+    },
+    {
+      "id": 2665,
+      "before": {
+        "question": "Una entidad pública compra un solar para construir un polideportivo. ¿Qué régimen se aplica inicialmente a la adquisición del solar?",
+        "answer": "El régimen patrimonial correspondiente, en principio excluido del contrato de obras.",
+        "options": [
+          "El régimen patrimonial correspondiente, en principio excluido del contrato de obras.",
+          "Contrato de obras por estar destinado el inmueble a una construcción futura.",
+          "Contrato de suministro por tratarse de la adquisición de un bien.",
+          "Contrato administrativo especial por el destino público del solar."
+        ],
+        "reference": "LCSP arts. 2, 3, 13-18; resumen LCSP temas 1 y 2",
+        "explanation": "La compraventa de inmuebles se encuadra en negocios patrimoniales excluidos en principio de la LCSP."
+      },
+      "after": {
+        "question": "Una entidad pública compra un solar mediante una compraventa patrimonial ordinaria para construir más adelante un polideportivo. ¿Qué régimen se aplica a la adquisición del solar?",
+        "answer": "La legislación patrimonial, por tratarse de un negocio excluido de la LCSP",
+        "options": [
+          "La legislación patrimonial, por tratarse de un negocio excluido de la LCSP",
+          "El de los contratos administrativos de obras, por el destino futuro del solar",
+          "El de los contratos privados sujetos a la LCSP, por el objeto inmobiliario",
+          "El de los contratos administrativos especiales, por la finalidad pública"
+        ],
+        "reference": "LCSP art. 9.2",
+        "explanation": "El artículo 9.2 excluye la compraventa de inmuebles y remite a la legislación patrimonial; la posterior construcción puede ser objeto de otro contrato de obras."
+      }
+    },
+    {
+      "id": 3556,
+      "before": {
+        "question": "Para decidir qué régimen de contratación corresponde, clasifica esta entidad: Una entidad con personalidad jurídica distinta de AAPP, creada para interés general no mercantil y financiada mayoritariamente por una Administración.",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública (también poder adjudicador)",
+          "Sector público que no es poder adjudicador",
+          "Fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP Art. 3.3.d",
+        "explanation": "Reúne interés general no mercantil y dependencia financiera de PA."
+      },
+      "after": {
+        "question": "Según el artículo 3 LCSP, ¿cómo se clasifica una entidad de derecho privado con personalidad propia, creada para satisfacer necesidades generales no mercantiles y cuya actividad financia mayoritariamente una Administración?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública (también poder adjudicador)",
+          "Sector público que no es poder adjudicador",
+          "Fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP Art. 3.3.d",
+        "explanation": "La financiación mayoritaria por un poder adjudicador y el objeto de interés general no mercantil determinan el art. 3.3.d. Por su naturaleza de derecho privado no se integra en las Administraciones Públicas del art. 3.2."
+      }
+    },
+    {
+      "id": 3560,
+      "before": {
+        "question": "A los efectos de la LCSP, identifica la categoría de: Una entidad de personalidad jurídica propia creada para necesidades generales no mercantiles cuya actividad financia mayoritariamente una fundación pública.",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública (también poder adjudicador)",
+          "Sector público que no es poder adjudicador",
+          "Fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP Art. 3.3.d",
+        "explanation": "La fundación pública es PA y su financiación mayoritaria puede determinar PA de la entidad."
+      },
+      "after": {
+        "question": "¿Cómo se clasifica una entidad de derecho privado con personalidad propia, creada para necesidades generales no mercantiles cuya actividad financia mayoritariamente una fundación pública?",
+        "answer": "Poder adjudicador que no es Administración pública",
+        "options": [
+          "Poder adjudicador que no es Administración pública",
+          "Administración pública (también poder adjudicador)",
+          "Sector público que no es poder adjudicador",
+          "Fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP Art. 3.3.d",
+        "explanation": "La fundación pública es poder adjudicador (art. 3.3.b); la entidad dependiente cumple el art. 3.3.d por finalidad y financiación y no es una Administración Pública."
+      }
+    },
+    {
+      "id": 3574,
+      "before": {
+        "question": "Para decidir qué régimen de contratación corresponde, clasifica esta entidad: Una sociedad con capital mayoritario de una mutua colaboradora de la Seguridad Social no se incluye automáticamente en SP por la letra h; pero aquí consta que está controlada y participada mayoritariamente también por una AAPP y opera comercialmente.",
+        "answer": "Sector público que no es poder adjudicador",
+        "options": [
+          "Administración pública (también poder adjudicador)",
+          "Poder adjudicador que no es Administración pública",
+          "Sector público que no es poder adjudicador",
+          "Fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP Arts. 3.1.h y 3.3.d",
+        "explanation": "La participación pública de la AAPP asegura SP y el objeto mercantil excluye PA."
+      },
+      "after": {
+        "question": "Una sociedad mercantil tiene el 55 % de su capital aportado por un ayuntamiento, el 30 % por una mutua colaboradora con la Seguridad Social y el 15 % por particulares. Opera en el mercado con fines mercantiles y no cumple el art. 3.3.d. ¿Cómo se clasifica?",
+        "answer": "Sector público que no es poder adjudicador",
+        "options": [
+          "Administración pública (también poder adjudicador)",
+          "Poder adjudicador que no es Administración pública",
+          "Sector público que no es poder adjudicador",
+          "Fuera del sector público del artículo 3.1"
+        ],
+        "reference": "LCSP Arts. 3.1.h y 3.3.d",
+        "explanation": "La participación municipal superior al 50 % integra la sociedad en el sector público por el art. 3.1.h. La letra h) no enumera a las mutuas de la letra f), y no se cumplen los requisitos de poder adjudicador."
+      }
+    },
+    {
+      "id": 3624,
+      "before": {
+        "question": "Clasifica jurídicamente esta operación: Una AAPP celebra un contrato de objeto distinto a las modalidades típicas, expresamente calificado como administrativo especial por una ley.",
+        "answer": "Administrativo especial",
+        "options": [
+          "Administrativo especial",
+          "Privado (contrato sujeto a la LCSP, con el alcance legal correspondiente)",
+          "Negocio o relación excluidos de la LCSP",
+          "Administrativo típico"
+        ],
+        "reference": "LCSP Art. 25.1.b",
+        "explanation": "La calificación legal expresa determina el contrato administrativo especial."
+      },
+      "after": {
+        "question": "Una Administración Pública celebra un contrato no incluido entre los tipos del artículo 25.1.a y una ley lo declara expresamente administrativo de carácter especial. ¿Cuál es su naturaleza?",
+        "answer": "Administrativo especial",
+        "options": [
+          "Administrativo especial",
+          "Privado (contrato sujeto a la LCSP, con el alcance legal correspondiente)",
+          "Negocio o relación excluidos de la LCSP",
+          "Administrativo típico"
+        ],
+        "reference": "LCSP Art. 25.1.b",
+        "explanation": "El art. 25.1.b incluye contratos declarados administrativos por ley y otros de naturaleza administrativa especial; sus normas específicas se aplican en primer término."
+      }
+    },
+    {
+      "id": 3625,
+      "before": {
+        "question": "Una cuestión de oposición plantea lo siguiente. ¿Qué naturaleza tiene?: Una AAPP celebra un contrato de objeto no tipificado en art. 25.1.a, vinculado al giro o tráfico específico de su actividad y calificado por ello administrativo especial.",
+        "answer": "Administrativo especial",
+        "options": [
+          "Administrativo típico",
+          "Privado (contrato sujeto a la LCSP, con el alcance legal correspondiente)",
+          "Negocio o relación excluidos de la LCSP",
+          "Administrativo especial"
+        ],
+        "reference": "LCSP Art. 25.1.b",
+        "explanation": "El giro o tráfico específico permite la categoría administrativa especial."
+      },
+      "after": {
+        "question": "Una Administración Pública celebra un contrato de objeto distinto de los tipos del artículo 25.1.a, vinculado al giro o tráfico específico de su actividad y no incluido en las exclusiones legales. ¿Qué naturaleza tiene?",
+        "answer": "Administrativo especial",
+        "options": [
+          "Administrativo típico",
+          "Privado (contrato sujeto a la LCSP, con el alcance legal correspondiente)",
+          "Negocio o relación excluidos de la LCSP",
+          "Administrativo especial"
+        ],
+        "reference": "LCSP Art. 25.1.b",
+        "explanation": "Es administrativo especial por su vinculación con el giro o tráfico específico de la Administración (art. 25.1.b)."
+      }
+    },
+    {
+      "id": 3626,
+      "before": {
+        "question": "Clasifica jurídicamente esta operación: Una AAPP contrata prestación de objeto distinto de obras, suministro, servicio o concesión, que satisface directa e inmediatamente una finalidad pública de su específica competencia conforme al art. 25.1.b.",
+        "answer": "Administrativo especial",
+        "options": [
+          "Negocio o relación excluidos de la LCSP",
+          "Administrativo típico",
+          "Administrativo especial",
+          "Privado (contrato sujeto a la LCSP, con el alcance legal correspondiente)"
+        ],
+        "reference": "LCSP Art. 25.1.b",
+        "explanation": "Este es uno de los criterios legales para naturaleza administrativa especial."
+      },
+      "after": {
+        "question": "Una Administración Pública celebra un contrato de objeto distinto de los tipos del artículo 25.1.a, no excluido de la LCSP, que satisface directa e inmediatamente una finalidad pública de su específica competencia. ¿Qué naturaleza tiene?",
+        "answer": "Administrativo especial",
+        "options": [
+          "Negocio o relación excluidos de la LCSP",
+          "Administrativo típico",
+          "Administrativo especial",
+          "Privado (contrato sujeto a la LCSP, con el alcance legal correspondiente)"
+        ],
+        "reference": "LCSP Art. 25.1.b",
+        "explanation": "Conforme al art. 25.1.b, esa finalidad pública determina su carácter administrativo especial."
+      }
+    }
+  ]
+}
