@@ -1,0 +1,1231 @@
+{
+  "version": 1,
+  "base": "a7dfd34784e990701f3dc6db933033d351190f0b",
+  "date": "2026-12-01",
+  "status": "candidata; no producción; revisión parcial",
+  "review_batch": 4,
+  "edits": [
+    {
+      "id": 33,
+      "before": {
+        "question": "¿Qué plazo hay para presentar amparo frente a disposiciones, actos o vías de hecho del Ejecutivo tras agotar la vía judicial?",
+        "answer": "20 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "30 días",
+          "20 días"
+        ],
+        "reference": "LOTC 43.2"
+      },
+      "after": {
+        "question": "¿Qué plazo hay para presentar amparo por disposiciones, actos, omisiones o vías de hecho del Ejecutivo o de sus autoridades y agentes, una vez agotada la vía judicial procedente?",
+        "answer": "20 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "30 días",
+          "20 días"
+        ],
+        "reference": "LOTC art. 43.1 y 43.2",
+        "explanation": "El plazo es de veinte días desde la notificación de la resolución recaída en el proceso judicial previo; no debe confundirse con treinta días del amparo de origen judicial."
+      }
+    },
+    {
+      "id": 999,
+      "before": {
+        "question": "¿Qué actos ejecutivos o administrativos pueden ser objeto de amparo según el artículo 43 LOTC?",
+        "answer": "Disposiciones, actos, omisiones y vías de hecho",
+        "options": [
+          "Disposiciones y omisiones, pero no actuaciones materiales constitutivas de vía de hecho",
+          "Disposiciones, actos, omisiones y vías de hecho",
+          "Únicamente resoluciones administrativas definitivas, no disposiciones ni inactividad",
+          "Solo disposiciones y actos expresos, sin incluir omisiones ni vías de hecho"
+        ],
+        "reference": "LOTC 43.1"
+      },
+      "after": {
+        "question": "¿Qué actos ejecutivos o administrativos pueden ser objeto de amparo según el artículo 43 LOTC?",
+        "answer": "Disposiciones, actos, omisiones y vías de hecho",
+        "options": [
+          "Disposiciones y omisiones, pero no actuaciones materiales constitutivas de vía de hecho",
+          "Disposiciones, actos, omisiones y vías de hecho",
+          "Únicamente resoluciones administrativas definitivas, no disposiciones ni inactividad",
+          "Solo disposiciones y actos expresos, sin incluir omisiones ni vías de hecho"
+        ],
+        "reference": "LOTC 43.1",
+        "explanation": "El art. 43.1 comprende disposiciones, actos jurídicos, omisiones y simples vías de hecho; exige agotar la vía judicial procedente."
+      }
+    },
+    {
+      "id": 29,
+      "before": {
+        "question": "¿Cuál es el plazo general para interponer un recurso de inconstitucionalidad?",
+        "answer": "3 meses",
+        "options": [
+          "3 meses",
+          "4 meses",
+          "2 meses",
+          "5 meses"
+        ],
+        "reference": "LOTC 33.1"
+      },
+      "after": {
+        "question": "¿Cuál es el plazo general para interponer un recurso de inconstitucionalidad?",
+        "answer": "3 meses",
+        "options": [
+          "3 meses",
+          "4 meses",
+          "2 meses",
+          "5 meses"
+        ],
+        "reference": "LOTC 33.1",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 31,
+      "before": {
+        "question": "¿Qué plazo especial puede aplicarse al recurso de inconstitucionalidad con el procedimiento del art. 33.2 LOTC?",
+        "answer": "9 meses",
+        "options": [
+          "9 meses",
+          "6 meses",
+          "12 meses",
+          "18 meses"
+        ],
+        "reference": "LOTC 33.2"
+      },
+      "after": {
+        "question": "¿Qué plazo especial puede aplicarse al recurso de inconstitucionalidad con el procedimiento del art. 33.2 LOTC?",
+        "answer": "9 meses",
+        "options": [
+          "9 meses",
+          "6 meses",
+          "12 meses",
+          "18 meses"
+        ],
+        "reference": "LOTC 33.2",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 931,
+      "before": {
+        "question": "¿A quién se extiende exclusivamente el plazo especial de nueve meses del recurso de inconstitucionalidad?",
+        "answer": "Presidente del Gobierno y ejecutivos autonómicos",
+        "options": [
+          "Presidente del Gobierno y ejecutivos autonómicos",
+          "Todos los legitimados",
+          "Defensor del Pueblo y 50 diputados",
+          "Solo al Ministerio Fiscal"
+        ],
+        "reference": "LOTC 33.2"
+      },
+      "after": {
+        "question": "¿A quién se extiende exclusivamente el plazo especial de nueve meses del recurso de inconstitucionalidad?",
+        "answer": "Presidente del Gobierno y ejecutivos autonómicos",
+        "options": [
+          "Presidente del Gobierno y ejecutivos autonómicos",
+          "Todos los legitimados",
+          "Defensor del Pueblo y 50 diputados",
+          "Solo al Ministerio Fiscal"
+        ],
+        "reference": "LOTC 33.2",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 932,
+      "before": {
+        "question": "¿Qué comisión debe reunirse para activar el plazo especial de nueve meses del recurso de inconstitucionalidad?",
+        "answer": "Comisión Bilateral de Cooperación",
+        "options": [
+          "Comisión Bilateral de Cooperación",
+          "Conferencia de Presidentes",
+          "Comisión Constitucional del Congreso",
+          "Comisión de Asuntos Autonómicos del Senado"
+        ],
+        "reference": "LOTC 33.2.a"
+      },
+      "after": {
+        "question": "¿Qué comisión debe reunirse para activar el plazo especial de nueve meses del recurso de inconstitucionalidad?",
+        "answer": "Comisión Bilateral de Cooperación",
+        "options": [
+          "Comisión Bilateral de Cooperación",
+          "Conferencia de Presidentes",
+          "Comisión Constitucional del Congreso",
+          "Comisión de Asuntos Autonómicos del Senado"
+        ],
+        "reference": "LOTC 33.2.a",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 933,
+      "before": {
+        "question": "¿De qué plazo se dispone para comunicar al TC el acuerdo bilateral que permite usar el plazo especial de recurso?",
+        "answer": "3 meses",
+        "options": [
+          "4 meses",
+          "2 meses",
+          "5 meses",
+          "3 meses"
+        ],
+        "reference": "LOTC 33.2.c"
+      },
+      "after": {
+        "question": "¿De qué plazo se dispone para comunicar al TC el acuerdo bilateral que permite usar el plazo especial de recurso?",
+        "answer": "3 meses",
+        "options": [
+          "4 meses",
+          "2 meses",
+          "5 meses",
+          "3 meses"
+        ],
+        "reference": "LOTC 33.2.c",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 3952,
+      "before": {
+        "question": "¿Qué plazo general rige para el recurso de inconstitucionalidad?",
+        "answer": "3 meses",
+        "options": [
+          "3 meses",
+          "6 meses",
+          "4 meses",
+          "2 meses"
+        ],
+        "reference": "LOTC art. 33.1",
+        "explanation": "Pregunta existente del Tema 3, duplicada en el especial para repaso intensivo."
+      },
+      "after": {
+        "question": "¿Qué plazo general rige para el recurso de inconstitucionalidad?",
+        "answer": "3 meses",
+        "options": [
+          "3 meses",
+          "6 meses",
+          "4 meses",
+          "2 meses"
+        ],
+        "reference": "LOTC art. 33.1",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 3953,
+      "before": {
+        "question": "¿Qué plazo especial admite el artículo 33.2 LOTC bajo sus requisitos?",
+        "answer": "9 meses",
+        "options": [
+          "9 meses",
+          "6 meses",
+          "3 meses",
+          "12 meses"
+        ],
+        "reference": "LOTC art. 33.2",
+        "explanation": "Pregunta existente del Tema 3, duplicada en el especial para repaso intensivo."
+      },
+      "after": {
+        "question": "¿Qué plazo especial admite el artículo 33.2 LOTC bajo sus requisitos?",
+        "answer": "9 meses",
+        "options": [
+          "9 meses",
+          "6 meses",
+          "3 meses",
+          "12 meses"
+        ],
+        "reference": "LOTC art. 33.2",
+        "explanation": "La regla del recurso de inconstitucionalidad es tres meses desde publicación. El plazo excepcional de nueve meses solo corresponde al Presidente del Gobierno y ejecutivos autonómicos, si concurren los requisitos de negociación bilateral, comunicación y publicación del acuerdo del art. 33.2."
+      }
+    },
+    {
+      "id": 35,
+      "before": {
+        "question": "¿Cuántos días hay para interponer amparo frente a resoluciones judiciales?",
+        "answer": "30 días",
+        "options": [
+          "15 días",
+          "20 días",
+          "45 días",
+          "30 días"
+        ],
+        "reference": "LOTC 44.2"
+      },
+      "after": {
+        "question": "¿Cuántos días hay para interponer amparo frente a resoluciones judiciales?",
+        "answer": "30 días",
+        "options": [
+          "15 días",
+          "20 días",
+          "45 días",
+          "30 días"
+        ],
+        "reference": "LOTC art. 44",
+        "explanation": "El amparo por lesión directamente imputable al órgano judicial se interpone en treinta días desde notificación de la resolución recaída en el proceso judicial, agotados los medios de impugnación procedentes."
+      }
+    },
+    {
+      "id": 3955,
+      "before": {
+        "question": "¿Qué plazo rige el amparo contra resoluciones judiciales?",
+        "answer": "30 días",
+        "options": [
+          "3 meses",
+          "30 días",
+          "20 días",
+          "15 días"
+        ],
+        "reference": "LOTC art. 44.2",
+        "explanation": "Pregunta existente del Tema 3, duplicada en el especial para repaso intensivo."
+      },
+      "after": {
+        "question": "¿Qué plazo rige el amparo contra resoluciones judiciales?",
+        "answer": "30 días",
+        "options": [
+          "3 meses",
+          "30 días",
+          "20 días",
+          "15 días"
+        ],
+        "reference": "LOTC art. 44",
+        "explanation": "El amparo por lesión directamente imputable al órgano judicial se interpone en treinta días desde notificación de la resolución recaída en el proceso judicial, agotados los medios de impugnación procedentes."
+      }
+    },
+    {
+      "id": 37,
+      "before": {
+        "question": "¿Cuál es el plazo para recurrir en amparo actos parlamentarios sin valor de ley?",
+        "answer": "3 meses",
+        "options": [
+          "3 meses",
+          "2 meses",
+          "5 meses",
+          "4 meses"
+        ],
+        "reference": "LOTC 42"
+      },
+      "after": {
+        "question": "¿Cuál es el plazo para recurrir en amparo actos parlamentarios sin valor de ley?",
+        "answer": "3 meses",
+        "options": [
+          "3 meses",
+          "2 meses",
+          "5 meses",
+          "4 meses"
+        ],
+        "reference": "LOTC art. 42",
+        "explanation": "El amparo frente a decisiones o actos parlamentarios sin valor de ley se interpone en tres meses desde su firmeza conforme a las normas internas de las Cámaras."
+      }
+    },
+    {
+      "id": 3956,
+      "before": {
+        "question": "¿Qué plazo rige el amparo contra actos parlamentarios sin valor de ley?",
+        "answer": "3 meses",
+        "options": [
+          "30 días",
+          "6 meses",
+          "3 meses",
+          "20 días"
+        ],
+        "reference": "LOTC art. 42",
+        "explanation": "Pregunta existente del Tema 3, duplicada en el especial para repaso intensivo."
+      },
+      "after": {
+        "question": "¿Qué plazo rige el amparo contra actos parlamentarios sin valor de ley?",
+        "answer": "3 meses",
+        "options": [
+          "30 días",
+          "6 meses",
+          "3 meses",
+          "20 días"
+        ],
+        "reference": "LOTC art. 42",
+        "explanation": "El amparo frente a decisiones o actos parlamentarios sin valor de ley se interpone en tres meses desde su firmeza conforme a las normas internas de las Cámaras."
+      }
+    },
+    {
+      "id": 3954,
+      "before": {
+        "question": "¿Qué plazo rige el amparo contra actos ejecutivos tras agotar la vía judicial?",
+        "answer": "20 días",
+        "options": [
+          "20 días",
+          "30 días",
+          "15 días",
+          "3 meses"
+        ],
+        "reference": "LOTC art. 43.2",
+        "explanation": "Pregunta existente del Tema 3, duplicada en el especial para repaso intensivo."
+      },
+      "after": {
+        "question": "¿Qué plazo rige el amparo contra actos ejecutivos tras agotar la vía judicial?",
+        "answer": "20 días",
+        "options": [
+          "20 días",
+          "30 días",
+          "15 días",
+          "3 meses"
+        ],
+        "reference": "LOTC art. 43.2",
+        "explanation": "El amparo de origen ejecutivo se interpone en veinte días desde notificación de la resolución judicial recaída en la vía previa; el amparo de origen judicial tiene treinta días."
+      }
+    },
+    {
+      "id": 38,
+      "before": {
+        "question": "¿Con qué mayoría acuerda el Pleno suspender cautelarmente a un magistrado del TC?",
+        "answer": "Tres cuartas partes",
+        "options": [
+          "Mayoría simple",
+          "Tres quintos",
+          "Tres cuartas partes",
+          "Mayoría absoluta"
+        ],
+        "reference": "LOTC 24"
+      },
+      "after": {
+        "question": "¿Con qué mayoría acuerda el Pleno suspender cautelarmente a un magistrado del TC?",
+        "answer": "Tres cuartas partes",
+        "options": [
+          "Mayoría simple",
+          "Tres quintos",
+          "Tres cuartas partes",
+          "Mayoría absoluta"
+        ],
+        "reference": "LOTC 24",
+        "explanation": "El Pleno acuerda la suspensión cautelar de magistrados en los supuestos del art. 24 por tres cuartas partes de sus miembros; con doce miembros son nueve votos."
+      }
+    },
+    {
+      "id": 3747,
+      "before": {
+        "question": "En un Pleno de doce magistrados, ¿cuántos votos favorables requiere la suspensión cautelar de otro magistrado?",
+        "answer": "9 votos",
+        "options": [
+          "6 votos",
+          "9 votos",
+          "7 votos",
+          "8 votos"
+        ],
+        "reference": "LOTC 24",
+        "explanation": "La suspensión previa exige el voto favorable de tres cuartas partes de los miembros."
+      },
+      "after": {
+        "question": "En un Pleno de doce magistrados, ¿cuántos votos favorables requiere la suspensión cautelar de otro magistrado?",
+        "answer": "9 votos",
+        "options": [
+          "6 votos",
+          "9 votos",
+          "7 votos",
+          "8 votos"
+        ],
+        "reference": "LOTC 24",
+        "explanation": "El Pleno acuerda la suspensión cautelar de magistrados en los supuestos del art. 24 por tres cuartas partes de sus miembros; con doce miembros son nueve votos."
+      }
+    },
+    {
+      "id": 40,
+      "before": {
+        "question": "¿Con qué mayoría decide el Pleno el cese de un magistrado por responsabilidad civil dolosa?",
+        "answer": "Tres cuartas partes",
+        "options": [
+          "Mayoría simple",
+          "Tres quintos",
+          "Dos tercios",
+          "Tres cuartas partes"
+        ],
+        "reference": "LOTC 23.2; INAP GACE-L OEP 2022-2024, pregunta 4"
+      },
+      "after": {
+        "question": "¿Con qué mayoría decide el Pleno el cese de un magistrado por responsabilidad civil dolosa?",
+        "answer": "Tres cuartas partes",
+        "options": [
+          "Mayoría simple",
+          "Tres quintos",
+          "Dos tercios",
+          "Tres cuartas partes"
+        ],
+        "reference": "LOTC art. 23.2",
+        "explanation": "La mayoría de tres cuartas partes del Pleno se exige para las causas 6.ª, 7.ª y 8.ª del art. 23.1. Las causas 4.ª y 5.ª exigen mayoría simple."
+      }
+    },
+    {
+      "id": 3745,
+      "before": {
+        "question": "¿Qué mayoría corresponde al Pleno para cesar a un magistrado por dejar de atender con diligencia los deberes del cargo?",
+        "answer": "Tres cuartas partes de sus miembros",
+        "options": [
+          "Mayoría absoluta de los presentes",
+          "Tres cuartas partes de sus miembros",
+          "Dos tercios de los presentes",
+          "Mayoría simple de sus miembros"
+        ],
+        "reference": "LOTC 23.2",
+        "explanation": "Los motivos quinto a séptimo del art. 23.1 requieren tres cuartas partes."
+      },
+      "after": {
+        "question": "¿Qué mayoría corresponde al Pleno para cesar a un magistrado por dejar de atender con diligencia los deberes del cargo?",
+        "answer": "Tres cuartas partes de sus miembros",
+        "options": [
+          "Mayoría absoluta de los presentes",
+          "Tres cuartas partes de sus miembros",
+          "Dos tercios de los presentes",
+          "Mayoría simple de sus miembros"
+        ],
+        "reference": "LOTC art. 23.2",
+        "explanation": "La mayoría de tres cuartas partes del Pleno se exige para las causas 6.ª, 7.ª y 8.ª del art. 23.1. Las causas 4.ª y 5.ª exigen mayoría simple."
+      }
+    },
+    {
+      "id": 906,
+      "before": {
+        "question": "¿Qué mayoría del Pleno se exige para acordar el cese por incompatibilidad sobrevenida?",
+        "answer": "Mayoría simple",
+        "options": [
+          "Tres cuartas partes",
+          "Dos tercios",
+          "Mayoría simple",
+          "Unanimidad"
+        ],
+        "reference": "LOTC 23.2"
+      },
+      "after": {
+        "question": "¿Qué mayoría del Pleno se exige para acordar el cese por incompatibilidad sobrevenida?",
+        "answer": "Mayoría simple",
+        "options": [
+          "Tres cuartas partes",
+          "Dos tercios",
+          "Mayoría simple",
+          "Unanimidad"
+        ],
+        "reference": "LOTC art. 23.2",
+        "explanation": "La incompatibilidad sobrevenida y la incapacidad legal sobrevenida corresponden a las causas 4.ª y 5.ª del art. 23.1; el Pleno decide por mayoría simple."
+      }
+    },
+    {
+      "id": 907,
+      "before": {
+        "question": "¿Qué mayoría del Pleno acuerda el cese por incapacidad legal sobrevenida?",
+        "answer": "Mayoría simple",
+        "options": [
+          "Mayoría simple",
+          "Mayoría absoluta",
+          "Tres cuartas partes",
+          "Dos tercios"
+        ],
+        "reference": "LOTC 23.2"
+      },
+      "after": {
+        "question": "¿Qué mayoría del Pleno acuerda el cese por incapacidad legal sobrevenida?",
+        "answer": "Mayoría simple",
+        "options": [
+          "Mayoría simple",
+          "Mayoría absoluta",
+          "Tres cuartas partes",
+          "Dos tercios"
+        ],
+        "reference": "LOTC art. 23.2",
+        "explanation": "La incompatibilidad sobrevenida y la incapacidad legal sobrevenida corresponden a las causas 4.ª y 5.ª del art. 23.1; el Pleno decide por mayoría simple."
+      }
+    },
+    {
+      "id": 3749,
+      "before": {
+        "question": "Para acordar el cese por incompatibilidad sobrevenida, ¿qué mayoría establece la LOTC?",
+        "answer": "Mayoría simple del Pleno",
+        "options": [
+          "Mayoría simple del Pleno",
+          "Tres cuartas partes del Pleno",
+          "Tres quintos del Congreso",
+          "Unanimidad de todas las Salas"
+        ],
+        "reference": "LOTC 23.2",
+        "explanation": "El motivo cuarto lleva mayoría simple, igual que la incapacidad."
+      },
+      "after": {
+        "question": "Para acordar el cese por incompatibilidad sobrevenida, ¿qué mayoría establece la LOTC?",
+        "answer": "Mayoría simple del Pleno",
+        "options": [
+          "Mayoría simple del Pleno",
+          "Tres cuartas partes del Pleno",
+          "Tres quintos del Congreso",
+          "Unanimidad de todas las Salas"
+        ],
+        "reference": "LOTC art. 23.2",
+        "explanation": "La incompatibilidad sobrevenida y la incapacidad legal sobrevenida corresponden a las causas 4.ª y 5.ª del art. 23.1; el Pleno decide por mayoría simple."
+      }
+    },
+    {
+      "id": 43,
+      "before": {
+        "question": "¿En qué plazo máximo debe el TC ratificar o levantar la suspensión del art. 161.2 CE?",
+        "answer": "5 meses",
+        "options": [
+          "7 meses",
+          "4 meses",
+          "6 meses",
+          "5 meses"
+        ],
+        "reference": "CE 161.2"
+      },
+      "after": {
+        "question": "¿En qué plazo máximo debe el TC ratificar o levantar la suspensión del art. 161.2 CE?",
+        "answer": "5 meses",
+        "options": [
+          "7 meses",
+          "4 meses",
+          "6 meses",
+          "5 meses"
+        ],
+        "reference": "CE 161.2",
+        "explanation": "La impugnación gubernamental en los términos del art. 161.2 CE suspende la disposición o resolución; el TC ratifica o levanta la suspensión en plazo no superior a cinco meses, salvo resolución previa del fondo."
+      }
+    },
+    {
+      "id": 3941,
+      "before": {
+        "question": "En las impugnaciones del artículo 161.2 CE, ¿en qué plazo máximo debe el TC ratificar o levantar la suspensión, salvo sentencia previa?",
+        "answer": "5 meses",
+        "options": [
+          "6 meses",
+          "5 meses",
+          "4 meses",
+          "3 meses"
+        ],
+        "reference": "Tema 3 §2.2.6",
+        "explanation": "Pregunta existente del Tema 3, duplicada en el especial para repaso intensivo."
+      },
+      "after": {
+        "question": "En las impugnaciones del artículo 161.2 CE, ¿en qué plazo máximo debe el TC ratificar o levantar la suspensión, salvo sentencia previa?",
+        "answer": "5 meses",
+        "options": [
+          "6 meses",
+          "5 meses",
+          "4 meses",
+          "3 meses"
+        ],
+        "reference": "Tema 3 §2.2.6",
+        "explanation": "La impugnación gubernamental en los términos del art. 161.2 CE suspende la disposición o resolución; el TC ratifica o levanta la suspensión en plazo no superior a cinco meses, salvo resolución previa del fondo."
+      }
+    },
+    {
+      "id": 935,
+      "before": {
+        "question": "¿Qué plazo tienen los órganos emplazados para personarse y alegar en un recurso de inconstitucionalidad admitido?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "20 días",
+          "30 días",
+          "15 días"
+        ],
+        "reference": "LOTC 34.2"
+      },
+      "after": {
+        "question": "¿Qué plazo tienen los órganos emplazados para personarse y alegar en un recurso de inconstitucionalidad admitido?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "20 días",
+          "30 días",
+          "15 días"
+        ],
+        "reference": "LOTC art. 34.2",
+        "explanation": "En el recurso de inconstitucionalidad admitido los órganos emplazados disponen de quince días para personarse y alegar. El TC dicta sentencia en diez días, ampliables mediante resolución motivada hasta un máximo de treinta."
+      }
+    },
+    {
+      "id": 936,
+      "before": {
+        "question": "¿En qué plazo ordinario dicta sentencia el TC tras las alegaciones en un recurso de inconstitucionalidad?",
+        "answer": "10 días",
+        "options": [
+          "10 días",
+          "5 días",
+          "15 días",
+          "20 días"
+        ],
+        "reference": "LOTC 34.2"
+      },
+      "after": {
+        "question": "¿En qué plazo ordinario dicta sentencia el TC tras las alegaciones en un recurso de inconstitucionalidad?",
+        "answer": "10 días",
+        "options": [
+          "10 días",
+          "5 días",
+          "15 días",
+          "20 días"
+        ],
+        "reference": "LOTC art. 34.2",
+        "explanation": "En el recurso de inconstitucionalidad admitido los órganos emplazados disponen de quince días para personarse y alegar. El TC dicta sentencia en diez días, ampliables mediante resolución motivada hasta un máximo de treinta."
+      }
+    },
+    {
+      "id": 937,
+      "before": {
+        "question": "¿Hasta qué plazo máximo puede extenderse motivadamente la sentencia en un recurso de inconstitucionalidad tras las alegaciones?",
+        "answer": "30 días",
+        "options": [
+          "15 días",
+          "20 días",
+          "45 días",
+          "30 días"
+        ],
+        "reference": "LOTC 34.2"
+      },
+      "after": {
+        "question": "¿Hasta qué plazo máximo puede extenderse motivadamente la sentencia en un recurso de inconstitucionalidad tras las alegaciones?",
+        "answer": "30 días",
+        "options": [
+          "15 días",
+          "20 días",
+          "45 días",
+          "30 días"
+        ],
+        "reference": "LOTC art. 34.2",
+        "explanation": "En el recurso de inconstitucionalidad admitido los órganos emplazados disponen de quince días para personarse y alegar. El TC dicta sentencia en diez días, ampliables mediante resolución motivada hasta un máximo de treinta."
+      }
+    },
+    {
+      "id": 3767,
+      "before": {
+        "question": "¿Cuál es el plazo ordinario de sentencia del recurso de inconstitucionalidad tras las alegaciones, y cuál el máximo ampliado motivadamente?",
+        "answer": "10 días / 30 días",
+        "options": [
+          "15 días / 30 días",
+          "15 días / 60 días",
+          "10 días / 30 días",
+          "10 días / 20 días"
+        ],
+        "reference": "LOTC 34.2",
+        "explanation": "Distinción importante con la cuestión de inconstitucionalidad: diez frente a quince días ordinarios."
+      },
+      "after": {
+        "question": "¿Cuál es el plazo ordinario de sentencia del recurso de inconstitucionalidad tras las alegaciones, y cuál el máximo ampliado motivadamente?",
+        "answer": "10 días / 30 días",
+        "options": [
+          "15 días / 30 días",
+          "15 días / 60 días",
+          "10 días / 30 días",
+          "10 días / 20 días"
+        ],
+        "reference": "LOTC art. 34.2",
+        "explanation": "En el recurso de inconstitucionalidad admitido los órganos emplazados disponen de quince días para personarse y alegar. El TC dicta sentencia en diez días, ampliables mediante resolución motivada hasta un máximo de treinta."
+      }
+    },
+    {
+      "id": 944,
+      "before": {
+        "question": "¿En qué plazo ordinario sentencia el TC una cuestión de inconstitucionalidad tras el trámite de alegaciones?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "20 días",
+          "30 días"
+        ],
+        "reference": "LOTC 37.3"
+      },
+      "after": {
+        "question": "¿En qué plazo ordinario sentencia el TC una cuestión de inconstitucionalidad tras el trámite de alegaciones?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "20 días",
+          "30 días"
+        ],
+        "reference": "LOTC art. 37.3",
+        "explanation": "En la cuestión de inconstitucionalidad los órganos emplazados tienen quince días comunes e improrrogables para alegaciones. La sentencia se dicta en quince días, ampliables motivadamente hasta treinta."
+      }
+    },
+    {
+      "id": 950,
+      "before": {
+        "question": "¿Cuál es el plazo común e improrrogable para alegaciones de los órganos emplazados en una cuestión de inconstitucionalidad?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "20 días",
+          "15 días",
+          "30 días"
+        ],
+        "reference": "LOTC 37.3"
+      },
+      "after": {
+        "question": "¿Cuál es el plazo común e improrrogable para alegaciones de los órganos emplazados en una cuestión de inconstitucionalidad?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "20 días",
+          "15 días",
+          "30 días"
+        ],
+        "reference": "LOTC art. 37.3",
+        "explanation": "En la cuestión de inconstitucionalidad los órganos emplazados tienen quince días comunes e improrrogables para alegaciones. La sentencia se dicta en quince días, ampliables motivadamente hasta treinta."
+      }
+    },
+    {
+      "id": 2504,
+      "before": {
+        "question": "Según el artículo 37.3 LOTC, cuando el Tribunal Constitucional amplía motivadamente el plazo para dictar sentencia en una cuestión de inconstitucionalidad, ¿cuál es el plazo máximo?",
+        "answer": "30 días",
+        "options": [
+          "20 días",
+          "30 días",
+          "45 días",
+          "60 días"
+        ],
+        "reference": "LOTC 37.3"
+      },
+      "after": {
+        "question": "Según el artículo 37.3 LOTC, cuando el Tribunal Constitucional amplía motivadamente el plazo para dictar sentencia en una cuestión de inconstitucionalidad, ¿cuál es el plazo máximo?",
+        "answer": "30 días",
+        "options": [
+          "20 días",
+          "30 días",
+          "45 días",
+          "60 días"
+        ],
+        "reference": "LOTC art. 37.3",
+        "explanation": "En la cuestión de inconstitucionalidad los órganos emplazados tienen quince días comunes e improrrogables para alegaciones. La sentencia se dicta en quince días, ampliables motivadamente hasta treinta."
+      }
+    },
+    {
+      "id": 3772,
+      "before": {
+        "question": "Concluido el plazo de alegaciones en la cuestión de inconstitucionalidad, ¿qué plazo ordinario y máximo ampliado rigen para sentencia?",
+        "answer": "15 días / 30 días",
+        "options": [
+          "10 días / 30 días",
+          "15 días / 30 días",
+          "30 días / 60 días",
+          "15 días / 20 días"
+        ],
+        "reference": "LOTC 37.3",
+        "explanation": "La cuestión tiene plazo ordinario de quince días, ampliable motivadamente a treinta."
+      },
+      "after": {
+        "question": "Concluido el plazo de alegaciones en la cuestión de inconstitucionalidad, ¿qué plazo ordinario y máximo ampliado rigen para sentencia?",
+        "answer": "15 días / 30 días",
+        "options": [
+          "10 días / 30 días",
+          "15 días / 30 días",
+          "30 días / 60 días",
+          "15 días / 20 días"
+        ],
+        "reference": "LOTC art. 37.3",
+        "explanation": "En la cuestión de inconstitucionalidad los órganos emplazados tienen quince días comunes e improrrogables para alegaciones. La sentencia se dicta en quince días, ampliables motivadamente hasta treinta."
+      }
+    },
+    {
+      "id": 839,
+      "before": {
+        "question": "Antes de plantear una cuestión de inconstitucionalidad, ¿qué plazo común e improrrogable de audiencia se concede a las partes y al Ministerio Fiscal?",
+        "answer": "Diez días.",
+        "options": [
+          "Diez días.",
+          "Quince días.",
+          "Tres días.",
+          "Treinta días."
+        ],
+        "reference": "LOTC art. 35.2",
+        "explanation": "El órgano judicial oye a partes y Ministerio Fiscal durante diez días comunes e improrrogables."
+      },
+      "after": {
+        "question": "Antes de plantear una cuestión de inconstitucionalidad, ¿qué plazo común e improrrogable de audiencia se concede a las partes y al Ministerio Fiscal?",
+        "answer": "Diez días.",
+        "options": [
+          "Diez días.",
+          "Quince días.",
+          "Tres días.",
+          "Treinta días."
+        ],
+        "reference": "LOTC art. 35.2",
+        "explanation": "Antes de plantear la cuestión, el juez oye a las partes y al Ministerio Fiscal durante diez días comunes e improrrogables y decide mediante auto en los tres días siguientes."
+      }
+    },
+    {
+      "id": 840,
+      "before": {
+        "question": "Después de la audiencia sobre una posible cuestión de inconstitucionalidad, ¿cuánto plazo tiene el juez para resolver?",
+        "answer": "Tres días.",
+        "options": [
+          "Quince días.",
+          "Diez días.",
+          "Veinte días.",
+          "Tres días."
+        ],
+        "reference": "LOTC art. 35.2",
+        "explanation": "El juez resuelve por auto en los tres días siguientes, sin más trámite."
+      },
+      "after": {
+        "question": "Después de la audiencia sobre una posible cuestión de inconstitucionalidad, ¿cuánto plazo tiene el juez para resolver?",
+        "answer": "Tres días.",
+        "options": [
+          "Quince días.",
+          "Diez días.",
+          "Veinte días.",
+          "Tres días."
+        ],
+        "reference": "LOTC art. 35.2",
+        "explanation": "Antes de plantear la cuestión, el juez oye a las partes y al Ministerio Fiscal durante diez días comunes e improrrogables y decide mediante auto en los tres días siguientes."
+      }
+    },
+    {
+      "id": 3769,
+      "before": {
+        "question": "Finalizada la audiencia de diez días sobre la cuestión, ¿qué plazo tiene el órgano judicial para decidir mediante auto?",
+        "answer": "3 días",
+        "options": [
+          "3 días",
+          "15 días",
+          "10 días",
+          "5 días"
+        ],
+        "reference": "LOTC 35.2",
+        "explanation": "Artículo 35.2 LOTC: resolución del juez en tres días."
+      },
+      "after": {
+        "question": "Finalizada la audiencia de diez días sobre la cuestión, ¿qué plazo tiene el órgano judicial para decidir mediante auto?",
+        "answer": "3 días",
+        "options": [
+          "3 días",
+          "15 días",
+          "10 días",
+          "5 días"
+        ],
+        "reference": "LOTC art. 35.2",
+        "explanation": "Antes de plantear la cuestión, el juez oye a las partes y al Ministerio Fiscal durante diez días comunes e improrrogables y decide mediante auto en los tres días siguientes."
+      }
+    },
+    {
+      "id": 847,
+      "before": {
+        "question": "¿Quién puede recurrir en súplica la providencia de inadmisión de amparo y en qué plazo?",
+        "answer": "El Ministerio Fiscal, en tres días.",
+        "options": [
+          "El recurrente, en treinta días.",
+          "El Abogado del Estado exclusivamente, en quince días.",
+          "El Ministerio Fiscal, en tres días.",
+          "El Defensor del Pueblo exclusivamente, en diez días."
+        ],
+        "reference": "LOTC art. 50.3",
+        "explanation": "La LOTC reserva al Ministerio Fiscal el recurso de súplica, dentro de tres días."
+      },
+      "after": {
+        "question": "¿Quién puede recurrir en súplica la providencia de inadmisión de amparo y en qué plazo?",
+        "answer": "El Ministerio Fiscal, en tres días.",
+        "options": [
+          "El recurrente, en treinta días.",
+          "El Abogado del Estado exclusivamente, en quince días.",
+          "El Ministerio Fiscal, en tres días.",
+          "El Defensor del Pueblo exclusivamente, en diez días."
+        ],
+        "reference": "LOTC art. 50.3",
+        "explanation": "La providencia de inadmisión de amparo puede recurrirse en súplica únicamente por el Ministerio Fiscal, dentro de tres días. El recurso se resuelve por auto."
+      }
+    },
+    {
+      "id": 3778,
+      "before": {
+        "question": "Aprobado parlamentariamente un proyecto de Estatuto de Autonomía, ¿cuántos días desde su publicación en el Boletín Oficial de las Cortes Generales hay para recurrirlo previamente?",
+        "answer": "3 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "3 días",
+          "3 meses"
+        ],
+        "reference": "LOTC 79.2",
+        "explanation": "El recurso previo del art. 79.2 LOTC tiene plazo de tres días."
+      },
+      "after": {
+        "question": "Aprobado parlamentariamente un proyecto de Estatuto de Autonomía, ¿cuántos días desde su publicación en el Boletín Oficial de las Cortes Generales hay para recurrirlo previamente?",
+        "answer": "3 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "3 días",
+          "3 meses"
+        ],
+        "reference": "LOTC art. 79.4",
+        "explanation": "El plazo de interposición del recurso previo estatutario es de tres días desde publicación del texto aprobado en el BOCG, no desde su publicación en el BOE."
+      }
+    },
+    {
+      "id": 3779,
+      "before": {
+        "question": "Interpuesto un recurso previo contra un Estatuto, ¿cuál es el plazo máximo del TC para pronunciarse?",
+        "answer": "6 meses",
+        "options": [
+          "6 meses",
+          "1 año",
+          "9 meses",
+          "3 meses"
+        ],
+        "reference": "LOTC 79.3",
+        "explanation": "El art. 79.3 LOTC fija seis meses."
+      },
+      "after": {
+        "question": "Interpuesto un recurso previo contra un Estatuto, ¿cuál es el plazo máximo del TC para pronunciarse?",
+        "answer": "6 meses",
+        "options": [
+          "6 meses",
+          "1 año",
+          "9 meses",
+          "3 meses"
+        ],
+        "reference": "LOTC art. 79.6",
+        "explanation": "El recurso previo estatutario se resuelve en un plazo improrrogable de seis meses desde su interposición."
+      }
+    },
+    {
+      "id": 3780,
+      "before": {
+        "question": "¿Qué pareja distingue plazo de interposición y plazo máximo de decisión del recurso previo estatutario?",
+        "answer": "3 días / 6 meses",
+        "options": [
+          "10 días / 3 meses",
+          "15 días / 9 meses",
+          "3 meses / 6 meses",
+          "3 días / 6 meses"
+        ],
+        "reference": "LOTC 79.2 y 79.3",
+        "explanation": "Recurso previo: tres días desde publicación y decisión en seis meses."
+      },
+      "after": {
+        "question": "¿Qué pareja distingue plazo de interposición y plazo máximo de decisión del recurso previo estatutario?",
+        "answer": "3 días / 6 meses",
+        "options": [
+          "10 días / 3 meses",
+          "15 días / 9 meses",
+          "3 meses / 6 meses",
+          "3 días / 6 meses"
+        ],
+        "reference": "LOTC arts. 79.4 y 79.6",
+        "explanation": "El art. 79.4 fija tres días desde publicación en el BOCG para interponer; el art. 79.6 fija seis meses improrrogables desde interposición para resolver."
+      }
+    },
+    {
+      "id": 3781,
+      "before": {
+        "question": "Si se interpone recurso previo estatutario dentro de los tres días legales, ¿qué trámites quedan paralizados mientras decide el TC?",
+        "answer": "Los ulteriores trámites de entrada en vigor, incluido eventual referéndum preceptivo",
+        "options": [
+          "Ningún trámite, por regla general",
+          "Solo el procedimiento de inscripción en el Registro Mercantil",
+          "Los ulteriores trámites de entrada en vigor, incluido eventual referéndum preceptivo",
+          "Solo la publicación en diarios oficiales municipales"
+        ],
+        "reference": "LOTC 79.2 y 79.3",
+        "explanation": "LOTC 79.3 dispone suspensión de trámites de entrada en vigor."
+      },
+      "after": {
+        "question": "Si se interpone recurso previo estatutario dentro de los tres días legales, ¿qué trámites quedan paralizados mientras decide el TC?",
+        "answer": "Los ulteriores trámites de entrada en vigor, incluido eventual referéndum preceptivo",
+        "options": [
+          "Ningún trámite, por regla general",
+          "Solo el procedimiento de inscripción en el Registro Mercantil",
+          "Los ulteriores trámites de entrada en vigor, incluido eventual referéndum preceptivo",
+          "Solo la publicación en diarios oficiales municipales"
+        ],
+        "reference": "LOTC art. 79.4 y 79.5",
+        "explanation": "La interposición suspende automáticamente los trámites subsiguientes, y el referéndum estatutario preceptivo no se convoca hasta que resuelva el TC, conforme al art. 79.4 y 79.5."
+      }
+    },
+    {
+      "id": 3792,
+      "before": {
+        "question": "En conflicto negativo instado por particular, dictado el auto de planteamiento, ¿qué plazo de alegaciones se concede a las Administraciones implicadas?",
+        "answer": "1 mes",
+        "options": [
+          "1 mes",
+          "10 días",
+          "15 días",
+          "2 meses"
+        ],
+        "reference": "LOTC 70.1",
+        "explanation": "El TC fija plazo común de un mes."
+      },
+      "after": {
+        "question": "En conflicto negativo instado por particular, dictado el auto de planteamiento, ¿qué plazo de alegaciones se concede a las Administraciones implicadas?",
+        "answer": "1 mes",
+        "options": [
+          "1 mes",
+          "10 días",
+          "15 días",
+          "2 meses"
+        ],
+        "reference": "LOTC art. 69.2",
+        "explanation": "Tras declarar planteado el conflicto negativo a instancia de particular, el TC traslada el auto y fija a los interesados y Administraciones el plazo común de un mes para alegar."
+      }
+    },
+    {
+      "id": 3793,
+      "before": {
+        "question": "Agotado el plazo de alegaciones de un conflicto negativo promovido por particular, ¿cuándo debe dictar sentencia el TC?",
+        "answer": "Dentro del mes siguiente",
+        "options": [
+          "En 10 días",
+          "En 3 meses",
+          "Dentro del mes siguiente",
+          "En 15 días"
+        ],
+        "reference": "LOTC 70.2",
+        "explanation": "LOTC 70.2: un mes."
+      },
+      "after": {
+        "question": "Agotado el plazo de alegaciones de un conflicto negativo promovido por particular, ¿cuándo debe dictar sentencia el TC?",
+        "answer": "Dentro del mes siguiente",
+        "options": [
+          "En 10 días",
+          "En 3 meses",
+          "Dentro del mes siguiente",
+          "En 15 días"
+        ],
+        "reference": "LOTC art. 70.1",
+        "explanation": "La sentencia se dicta dentro del mes siguiente a la conclusión del plazo de alegaciones o del plazo adicional de aclaraciones, y declara la Administración competente."
+      }
+    },
+    {
+      "id": 3795,
+      "before": {
+        "question": "Transcurrido el plazo fijado en el requerimiento gubernamental sin ejercicio de competencia, ¿dentro de qué plazo puede el Gobierno plantear conflicto negativo?",
+        "answer": "Dentro del mes siguiente",
+        "options": [
+          "Dentro de los 10 días siguientes",
+          "Dentro de los 5 meses siguientes",
+          "Dentro del mes siguiente",
+          "Dentro de los 3 meses siguientes"
+        ],
+        "reference": "LOTC 71",
+        "explanation": "Se dispone de un mes tras rechazo expreso o tácito."
+      },
+      "after": {
+        "question": "Transcurrido el plazo fijado en el requerimiento gubernamental sin ejercicio de competencia, ¿dentro de qué plazo puede el Gobierno plantear conflicto negativo?",
+        "answer": "Dentro del mes siguiente",
+        "options": [
+          "Dentro de los 10 días siguientes",
+          "Dentro de los 5 meses siguientes",
+          "Dentro del mes siguiente",
+          "Dentro de los 3 meses siguientes"
+        ],
+        "reference": "LOTC art. 72.1",
+        "explanation": "El Gobierno puede plantear el conflicto negativo dentro del mes siguiente al rechazo expreso o tácito del requerimiento previo."
+      }
+    },
+    {
+      "id": 3796,
+      "before": {
+        "question": "Planteado por el Gobierno el conflicto negativo, ¿qué plazo tiene la comunidad autónoma para alegar al recibir traslado del TC?",
+        "answer": "1 mes",
+        "options": [
+          "2 meses",
+          "1 mes",
+          "10 días",
+          "15 días"
+        ],
+        "reference": "LOTC 71",
+        "explanation": "El TC concede un mes al ejecutivo autonómico."
+      },
+      "after": {
+        "question": "Planteado por el Gobierno el conflicto negativo, ¿qué plazo tiene la comunidad autónoma para alegar al recibir traslado del TC?",
+        "answer": "1 mes",
+        "options": [
+          "2 meses",
+          "1 mes",
+          "10 días",
+          "15 días"
+        ],
+        "reference": "LOTC art. 72.2",
+        "explanation": "El TC da traslado al órgano ejecutivo superior autonómico y le concede un mes para alegaciones."
+      }
+    },
+    {
+      "id": 3804,
+      "before": {
+        "question": "Una vez terminadas alegaciones y aclaraciones en conflicto de autonomía local, ¿qué plazo se indica para resolver?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "1 mes",
+          "20 días"
+        ],
+        "reference": "LOTC 75 quinquies.3",
+        "explanation": "El art. 75 quinquies prevé quince días."
+      },
+      "after": {
+        "question": "Una vez terminadas alegaciones y aclaraciones en conflicto de autonomía local, ¿qué plazo se indica para resolver?",
+        "answer": "15 días",
+        "options": [
+          "10 días",
+          "15 días",
+          "1 mes",
+          "20 días"
+        ],
+        "reference": "LOTC art. 75 quinquies.4",
+        "explanation": "El TC resuelve dentro de los quince días siguientes al fin del plazo de alegaciones o de las aclaraciones complementarias que hubiera solicitado."
+      }
+    },
+    {
+      "id": 3805,
+      "before": {
+        "question": "¿Cuál es la secuencia de plazos para dictamen / interposición / traslado / alegaciones en defensa de autonomía local?",
+        "answer": "3 meses / 1 mes / 10 días / 20 días",
+        "options": [
+          "1 mes / 3 meses / 15 días / 20 días",
+          "3 meses / 1 mes / 10 días / 20 días",
+          "3 meses / 2 meses / 20 días / 10 días",
+          "2 meses / 1 mes / 10 días / 15 días"
+        ],
+        "reference": "LOTC 75 ter a quinquies",
+        "explanation": "Secuencia normativa completa; todos los plazos son distintos y referidos a actos específicos."
+      },
+      "after": {
+        "question": "En el conflicto en defensa de la autonomía local, ¿qué secuencia corresponde al plazo para solicitar el dictamen desde publicación de la ley / interponer tras recibir el dictamen / traslado tras admisión / personación y alegaciones?",
+        "answer": "3 meses / 1 mes / 10 días / 20 días",
+        "options": [
+          "1 mes / 3 meses / 15 días / 20 días",
+          "3 meses / 1 mes / 10 días / 20 días",
+          "3 meses / 2 meses / 20 días / 10 días",
+          "2 meses / 1 mes / 10 días / 15 días"
+        ],
+        "reference": "LOTC arts. 75 quater.1–2 y 75 quinquies.2",
+        "explanation": "Se solicita el dictamen en tres meses desde publicación de la ley, se interpone en un mes desde su recepción, se da traslado en diez días tras admisión y se conceden veinte días para personarse y alegar. El primer plazo no es para emitir el dictamen."
+      }
+    },
+    {
+      "id": 900058,
+      "before": {
+        "question": "A falta de tutor testamentario, ¿mientras qué condición puede ejercer la tutela el padre o la madre?",
+        "answer": "Permanezca viudo",
+        "options": [
+          "No tenga otros hijos",
+          "Sea regente necesariamente",
+          "Permanezca en España",
+          "Permanezca viudo"
+        ],
+        "reference": "CE 60.1",
+        "explanation": "La viudedad es una condición específica de la tutela legítima, no de la Regencia."
+      },
+      "after": {
+        "question": "A falta de tutor testamentario, ¿qué condición debe mantener el padre o la madre del Rey menor para ejercer la tutela?",
+        "answer": "Permanezca viudo",
+        "options": [
+          "No tenga otros hijos",
+          "Sea regente necesariamente",
+          "Permanezca en España",
+          "Permanezca viudo"
+        ],
+        "reference": "CE 60.1",
+        "explanation": "La viudedad es requisito de la tutela legítima; el art. 59.1 no establece ese requisito para la Regencia."
+      }
+    }
+  ]
+}
