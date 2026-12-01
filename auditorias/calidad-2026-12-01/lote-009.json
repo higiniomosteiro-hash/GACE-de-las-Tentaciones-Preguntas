@@ -1702,8 +1702,8 @@
           "3 %",
           "5 %"
         ],
-        "reference": "LCSP art. 106",
-        "explanation": "La garantía provisional solo se exige excepcionalmente por interés público motivado y no puede superar el 3 % del PBL sin IVA; en lotes se refiere a aquellos a los que se licite."
+        "reference": "LCSP art. 106.1 y 2",
+        "explanation": "En contratos ordinarios, el máximo de garantía provisional es el 3 % del PBL sin IVA. En acuerdos marco y sistemas dinámicos, se fija a tanto alzado con máximo del 3 % del valor estimado. Su exigencia es excepcional y motivada."
       }
     },
     {
@@ -1729,8 +1729,8 @@
           "5 %",
           "3 %"
         ],
-        "reference": "LCSP art. 106",
-        "explanation": "La garantía provisional solo se exige excepcionalmente por interés público motivado y no puede superar el 3 % del PBL sin IVA; en lotes se refiere a aquellos a los que se licite."
+        "reference": "LCSP art. 106.1 y 2",
+        "explanation": "En contratos ordinarios, el máximo de garantía provisional es el 3 % del PBL sin IVA. En acuerdos marco y sistemas dinámicos, se fija a tanto alzado con máximo del 3 % del valor estimado. Su exigencia es excepcional y motivada."
       }
     },
     {
@@ -1748,7 +1748,7 @@
         "explanation": "Base normativa: LCSP art. 106.2."
       },
       "after": {
-        "question": "¿Qué máximo general tiene la garantía provisional?",
+        "question": "Como regla general, fuera de acuerdos marco y sistemas dinámicos, ¿qué importe máximo puede alcanzar la garantía provisional?",
         "answer": "Tres por ciento de PBL sin IVA",
         "options": [
           "Tres por ciento de PBL sin IVA",
@@ -1756,8 +1756,8 @@
           "Diez por ciento de VE",
           "Veinte por ciento del PBL"
         ],
-        "reference": "LCSP art. 106",
-        "explanation": "La garantía provisional solo se exige excepcionalmente por interés público motivado y no puede superar el 3 % del PBL sin IVA; en lotes se refiere a aquellos a los que se licite."
+        "reference": "LCSP art. 106.1 y 2",
+        "explanation": "En contratos ordinarios, el máximo de garantía provisional es el 3 % del PBL sin IVA. En acuerdos marco y sistemas dinámicos, se fija a tanto alzado con máximo del 3 % del valor estimado. Su exigencia es excepcional y motivada."
       }
     },
     {
@@ -3557,12 +3557,12 @@
         "explanation": "Base normativa: LCSP art. 101."
       },
       "after": {
-        "question": "Un servicio tiene tres años más prórrogas y se calcula la sujeción SARA: ¿qué importe se utiliza?",
-        "answer": "Importe estimado total sin IVA y con opciones pertinentes",
+        "question": "En un contrato de servicios con plazo inicial de tres años y prórrogas previstas, ¿qué magnitud se calcula para comprobar si alcanza el umbral SARA?",
+        "answer": "Valor estimado del contrato, sin IVA, incluidas las prórrogas previstas",
         "options": [
           "Límite de gasto inicial con IVA",
           "Solo precio finalmente adjudicado",
-          "Importe estimado total sin IVA y con opciones pertinentes",
+          "Valor estimado del contrato, sin IVA, incluidas las prórrogas previstas",
           "Garantía definitiva"
         ],
         "reference": "LCSP art. 101",
@@ -3746,7 +3746,7 @@
         "explanation": "Base normativa: LCSP art. 103."
       },
       "after": {
-        "question": "Se incluye en pliego una fórmula prevista para revisión periódica: ¿qué modalidad es admisible?",
+        "question": "En un contrato en que procede revisión de precios conforme al art. 103 LCSP, se incluye en el PCAP una fórmula de revisión aplicable a lo largo de su vigencia. ¿Qué modalidad refleja?",
         "answer": "Periódica y predeterminada según requisitos",
         "options": [
           "Libre actualización mensual por adjudicatario",
@@ -4451,9 +4451,9 @@
         "question": "En contratos de PA no AAPP, ¿cuál de estas materias se mantiene regulada por reglas LCSP además del Derecho privado?",
         "answer": "Condiciones especiales de ejecución",
         "options": [
-          "La potestad general de interpretación unilateral del art. 190 propia de AAPP",
-          "La aprobación de pliegos administrativos generales por el Consejo de Ministros",
-          "El régimen íntegro de prerrogativas administrativas de las AAPP",
+          "El régimen de aprobación de pliegos administrativos generales del art. 121",
+          "La obligación de autorización por el Consejo de Ministros de todas las modificaciones",
+          "La potestad general de interpretación unilateral del art. 190",
           "Condiciones especiales de ejecución"
         ],
         "reference": "LCSP Arts. 26.3 y 319",
@@ -4479,9 +4479,9 @@
         "answer": "Cesión y subcontratación",
         "options": [
           "Cesión y subcontratación",
-          "Todas las prerrogativas del art. 190",
-          "La potestad general de interpretación administrativa unilateral",
-          "El régimen íntegro de efectos de contratos administrativos típicos"
+          "El procedimiento de aprobación de pliegos generales del art. 121",
+          "La potestad general de interpretación administrativa unilateral del art. 190",
+          "La resolución de recursos especiales por el propio contratista"
         ],
         "reference": "LCSP Arts. 26.3 y 319",
         "explanation": "La cesión y subcontratación se incluyen expresamente entre las materias del art. 319 aplicables además del Derecho privado."
