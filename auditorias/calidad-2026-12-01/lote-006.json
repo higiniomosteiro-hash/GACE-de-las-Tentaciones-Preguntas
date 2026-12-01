@@ -131,9 +131,9 @@
         "question": "¿La delegación transmite titularidad de la competencia?",
         "answer": "No, solo afecta al ejercicio",
         "options": [
-          "Sí, cambia siempre titularidad",
-          "Desaparece la competencia",
-          "Solo pasa a un juez",
+          "Sí, transmite también la titularidad al delegado",
+          "Sí, si se publica en el diario oficial",
+          "Solo si el órgano delegado depende jerárquicamente del delegante",
           "No, solo afecta al ejercicio"
         ],
         "reference": "LCSP art. 61",
@@ -212,10 +212,10 @@
         "question": "¿Qué diferencia la desconcentración de la delegación?",
         "answer": "Redistribución de titularidad",
         "options": [
-          "Simple firma por suplencia",
+          "Traslado exclusivo de la firma",
           "Redistribución de titularidad",
-          "Cambio de contratista",
-          "Ampliación automática de objeto"
+          "Traslado exclusivo de la actividad material o técnica",
+          "Traslado temporal del ejercicio sin cambiar titularidad"
         ],
         "reference": "LCSP art. 61.2",
         "explanation": "La desconcentración redistribuye la titularidad y el ejercicio en los términos de las normas atributivas; no equivale a delegar el ejercicio."
@@ -428,9 +428,9 @@
         "question": "¿Quién asume las facultades propias del responsable en obras?",
         "answer": "Director facultativo",
         "options": [
-          "Secretario del Consejo de Ministros",
-          "Registro de Contratos",
-          "Subcontratista designado por la empresa",
+          "Coordinador de seguridad y salud",
+          "Técnico redactor del proyecto por el mero hecho de redactarlo",
+          "Jefe de la unidad encargada del seguimiento por el mero hecho de serlo",
           "Director facultativo"
         ],
         "reference": "LCSP art. 62",
@@ -455,10 +455,10 @@
         "question": "Se ejecuta una obra pública y hay director facultativo: ¿quién desempeña las facultades del art. 62?",
         "answer": "Director facultativo",
         "options": [
-          "Secretario del Consejo de Ministros",
-          "Registro de Contratos",
+          "Coordinador de seguridad y salud",
+          "Técnico redactor del proyecto por el mero hecho de redactarlo",
           "Director facultativo",
-          "Subcontratista designado por la empresa"
+          "Jefe de la unidad encargada del seguimiento por el mero hecho de serlo"
         ],
         "reference": "LCSP art. 62",
         "explanation": "En los contratos de obras, las facultades del responsable las ejerce el director facultativo conforme al art. 62.2."
@@ -536,10 +536,10 @@
         "question": "¿Puede ser externo el responsable del contrato?",
         "answer": "Sí, puede ser persona física o jurídica externa",
         "options": [
-          "No, siempre funcionario A1",
+          "Solo puede ser personal funcionario de la entidad",
           "Sí, puede ser persona física o jurídica externa",
-          "Solo puede ser concejal",
-          "Solo se admite como vocal de mesa"
+          "Puede ser externa únicamente una persona física",
+          "Puede ser persona jurídica únicamente si pertenece a la entidad"
         ],
         "reference": "LCSP art. 62",
         "explanation": "El responsable del contrato puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella, conforme al art. 62.1."
@@ -564,9 +564,9 @@
         "answer": "Sí, puede ser persona física o jurídica externa",
         "options": [
           "Sí, puede ser persona física o jurídica externa",
-          "No, siempre funcionario A1",
-          "Solo puede ser concejal",
-          "Solo se admite como vocal de mesa"
+          "Solo puede ser personal funcionario de la entidad",
+          "Puede ser externa únicamente una persona física",
+          "Puede ser persona jurídica únicamente si pertenece a la entidad"
         ],
         "reference": "LCSP art. 62",
         "explanation": "El responsable del contrato puede ser persona física o jurídica, vinculada a la entidad contratante o ajena a ella, conforme al art. 62.1."
@@ -671,10 +671,10 @@
         "question": "¿Dónde se alojan los perfiles del sector público estatal?",
         "answer": "En la Plataforma de Contratación del Sector Público",
         "options": [
-          "Siempre en un blog particular",
+          "Exclusivamente en la sede electrónica del órgano",
           "En la Plataforma de Contratación del Sector Público",
-          "Solo en el DOUE",
-          "Únicamente en la sede del contratista"
+          "En la plataforma autonómica a su elección",
+          "En el Registro de Contratos del Sector Público"
         ],
         "reference": "LCSP art. 347",
         "explanation": "El art. 347.2 obliga a alojar los perfiles de las entidades del sector público estatal en la Plataforma de Contratación del Sector Público."
@@ -806,9 +806,9 @@
         "question": "¿Qué base económica se usa para autorización de contratos estatales de 12 millones?",
         "answer": "Valor estimado",
         "options": [
-          "Precio con IVA de la oferta ganadora",
-          "Garantía definitiva",
-          "Importe de una penalidad",
+          "Presupuesto base de licitación con IVA",
+          "Precio final ofertado sin IVA",
+          "Presupuesto inicial sin prórrogas",
           "Valor estimado"
         ],
         "reference": "LCSP art. 324.1",
@@ -833,10 +833,10 @@
         "question": "Un contrato tiene PBL y VE distintos: ¿cuál se compara con el umbral del Consejo de Ministros?",
         "answer": "Valor estimado",
         "options": [
-          "Precio con IVA de la oferta ganadora",
-          "Garantía definitiva",
+          "Presupuesto base de licitación con IVA",
+          "Precio final ofertado sin IVA",
           "Valor estimado",
-          "Importe de una penalidad"
+          "Presupuesto inicial sin prórrogas"
         ],
         "reference": "LCSP art. 324.1",
         "explanation": "El Consejo de Ministros autoriza los contratos de poderes adjudicadores estatales cuyo valor estimado sea igual o superior a 12 millones de euros; no se compara el PBL."
@@ -914,10 +914,10 @@
         "question": "¿Cuándo necesita autorización del Consejo de Ministros un leasing por anualidades?",
         "answer": "Más de cuatro anualidades",
         "options": [
-          "Más de dos mensualidades",
+          "Cuatro anualidades o más",
           "Más de cuatro anualidades",
-          "Exactamente dos anualidades",
-          "Solo cuando supera cuarenta años"
+          "Más de tres anualidades",
+          "Más de cinco anualidades"
         ],
         "reference": "LCSP art. 324.1",
         "explanation": "La autorización también procede en arrendamiento financiero o arrendamiento con opción de compra cuando el número de anualidades supere cuatro."
@@ -942,9 +942,9 @@
         "answer": "Más de cuatro anualidades",
         "options": [
           "Más de cuatro anualidades",
-          "Más de dos mensualidades",
-          "Exactamente dos anualidades",
-          "Solo cuando supera cuarenta años"
+          "Cuatro anualidades o más",
+          "Más de tres anualidades",
+          "Más de cinco anualidades"
         ],
         "reference": "LCSP art. 324.1",
         "explanation": "La autorización también procede en arrendamiento financiero o arrendamiento con opción de compra cuando el número de anualidades supere cuatro."
@@ -1022,9 +1022,9 @@
         "question": "¿Qué órgano autoriza una modificación no prevista que supera 10 % si autorizó el contrato inicial?",
         "answer": "Consejo de Ministros",
         "options": [
-          "Mesa de contratación",
-          "Registro de Contratos",
-          "Solo adjudicatario",
+          "El ministro o secretario de Estado de adscripción en sustitución del Consejo",
+          "La Junta de Contratación Centralizada",
+          "El órgano de contratación sin nueva autorización",
           "Consejo de Ministros"
         ],
         "reference": "LCSP art. 324.4",
@@ -1049,10 +1049,10 @@
         "question": "El Consejo de Ministros autorizó un contrato; ahora se plantea modificación no prevista mayor del 10 %: ¿quién debe autorizarla?",
         "answer": "Consejo de Ministros",
         "options": [
-          "Mesa de contratación",
-          "Registro de Contratos",
+          "El ministro o secretario de Estado de adscripción en sustitución del Consejo",
+          "La Junta de Contratación Centralizada",
           "Consejo de Ministros",
-          "Solo adjudicatario"
+          "El órgano de contratación sin nueva autorización"
         ],
         "reference": "LCSP art. 324.4",
         "explanation": "Para contratos autorizados por el Consejo de Ministros, la modificación no prevista que supere, aislada o conjuntamente, el 10 % del precio inicial sin IVA necesita nueva autorización; también la resolución cuando proceda según el art. 324."
@@ -1532,16 +1532,16 @@
         "explanation": "Base normativa: LCSP art. 346."
       },
       "after": {
-        "question": "Se paga una compra de 3.500 euros mediante anticipo de caja fija: ¿qué excepción puede operar?",
-        "answer": "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
+        "question": "Una Administración paga por anticipo de caja fija una compra cuyo precio es de 3.500 euros, IVA incluido. ¿Qué obligación de comunicación al Registro de Contratos establece el art. 346.3?",
+        "answer": "Está exceptuada de la comunicación al Registro",
         "options": [
-          "Cualquier contrato inferior a 15.000",
-          "Todos los contratos de servicios",
-          "Menos de 5.000 euros IVA incluido y caja fija o equivalente",
-          "Solo los contratos SARA"
+          "Debe comunicar todos los datos porque se trata de un contrato menor",
+          "Debe comunicar solo datos abreviados aun pagándose por caja fija",
+          "Está exceptuada de la comunicación al Registro",
+          "Solo se exceptúa si el precio es inferior a 3.000 euros"
         ],
         "reference": "LCSP art. 346.3",
-        "explanation": "El límite es estricto: menos de 5.000 euros IVA incluido, y pago mediante anticipo de caja fija u otro sistema similar de pagos menores."
+        "explanation": "La excepción exige precio inferior a 5.000 euros IVA incluido y pago por caja fija o sistema similar. Otros contratos inferiores a esa cifra tienen comunicación reducida."
       }
     },
     {
@@ -2021,9 +2021,9 @@
         "question": "¿Qué ejecución mínima general se contempla para cambios autorizados de composición UTE en un contrato que no sea de concesión tras formalización?",
         "answer": "Al menos 20 por ciento del importe",
         "options": [
-          "Al menos 5 por ciento",
-          "Al menos 50 por ciento",
-          "Ninguna ejecución",
+          "Más del 20 por ciento del importe",
+          "Al menos 10 por ciento del importe",
+          "Al menos 50 por ciento del importe",
           "Al menos 20 por ciento del importe"
         ],
         "reference": "LCSP art. 69.9.a",
@@ -2048,10 +2048,10 @@
         "question": "Una UTE adjudicataria de un contrato que no es de concesión propone sustituir a uno de sus integrantes tras la formalización. ¿Qué porcentaje mínimo de ejecución exige la regla general?",
         "answer": "Al menos 20 por ciento del importe",
         "options": [
-          "Al menos 5 por ciento",
-          "Al menos 50 por ciento",
+          "Más del 20 por ciento del importe",
+          "Al menos 10 por ciento del importe",
           "Al menos 20 por ciento del importe",
-          "Ninguna ejecución"
+          "Al menos 50 por ciento del importe"
         ],
         "reference": "LCSP art. 69.9.a",
         "explanation": "El art. 69.9.a exige autorización previa, al menos 20 % del importe ejecutado y los requisitos de solvencia o clasificación y capacidad. En concesiones se exige haber explotado al menos una quinta parte del plazo."
@@ -2075,10 +2075,10 @@
         "question": "¿En concesiones, a qué corresponde el quinto exigido para cambio de miembros de UTE?",
         "answer": "Un quinto del plazo de duración",
         "options": [
-          "Un quinto del IVA",
+          "Un quinto del valor estimado de la concesión",
           "Un quinto del plazo de duración",
-          "Un quinto de la garantía provisional",
-          "Un quinto del número de licitadores"
+          "Un quinto del precio final ofertado",
+          "Un quinto del PBL sin IVA"
         ],
         "reference": "LCSP art. 69.9.a",
         "explanation": "En concesiones se exige la explotación de al menos una quinta parte del plazo de duración, además de autorización y demás requisitos legales."
@@ -2103,9 +2103,9 @@
         "answer": "Un quinto del plazo de duración",
         "options": [
           "Un quinto del plazo de duración",
-          "Un quinto del IVA",
-          "Un quinto de la garantía provisional",
-          "Un quinto del número de licitadores"
+          "Un quinto del valor estimado de la concesión",
+          "Un quinto del precio final ofertado",
+          "Un quinto del PBL sin IVA"
         ],
         "reference": "LCSP art. 69.9.a",
         "explanation": "En concesiones se exige la explotación de al menos una quinta parte del plazo de duración, además de autorización y demás requisitos legales."
@@ -2189,7 +2189,7 @@
           "484.000 €"
         ],
         "reference": "LCSP art. 101",
-        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+        "explanation": "Se computan 3 años iniciales más 1 de prórroga: 100.000 € × 4 = 400.000 €, sin IVA. Art. 101 LCSP."
       }
     },
     {
@@ -2216,7 +2216,7 @@
           "160.000 €"
         ],
         "reference": "LCSP art. 101",
-        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+        "explanation": "Se computan 2 años iniciales más 2 de prórroga: 80.000 € × 4 = 320.000 €, sin IVA. Art. 101 LCSP."
       }
     },
     {
@@ -2243,7 +2243,7 @@
           "302.500 €"
         ],
         "reference": "LCSP art. 101",
-        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+        "explanation": "Se computan 2 años iniciales más 1 de prórroga: 125.000 € × 3 = 375.000 €, sin IVA. Art. 101 LCSP."
       }
     },
     {
@@ -2270,7 +2270,7 @@
           "290.400 €"
         ],
         "reference": "LCSP art. 101",
-        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+        "explanation": "Se computan 4 años iniciales más 1 de prórroga: 60.000 € × 5 = 300.000 €, sin IVA. Art. 101 LCSP."
       }
     },
     {
@@ -2324,7 +2324,7 @@
           "375.000 €"
         ],
         "reference": "LCSP art. 101",
-        "explanation": "El VE incorpora las prórrogas y opciones previstas sin IVA. En un ejercicio sin otros conceptos se multiplica el importe anual por el total de años previstos."
+        "explanation": "Se computan 3 años iniciales más 2 de prórroga: 75.000 € × 5 = 375.000 €, sin IVA. Art. 101 LCSP."
       }
     },
     {
@@ -2351,7 +2351,7 @@
           "300.000 €"
         ],
         "reference": "LCSP arts. 100 y 101",
-        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+        "explanation": "PBL = 3 × 100.000 € × 1,21 = 363.000 €. Incluye el IVA del período inicial; las prórrogas previstas se computan en el VE."
       }
     },
     {
@@ -2378,7 +2378,7 @@
           "100.000 €"
         ],
         "reference": "LCSP arts. 100 y 101",
-        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+        "explanation": "PBL = 2 × 50.000 € × 1,21 = 121.000 €. Incluye el IVA del período inicial; las prórrogas previstas se computan en el VE."
       }
     },
     {
@@ -2405,7 +2405,7 @@
           "180.000 €"
         ],
         "reference": "LCSP arts. 100 y 101",
-        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+        "explanation": "PBL = 2 × 90.000 € × 1,21 = 217.800 €. Incluye el IVA del período inicial; las prórrogas previstas se computan en el VE."
       }
     },
     {
@@ -2432,7 +2432,7 @@
           "240.000 €"
         ],
         "reference": "LCSP arts. 100 y 101",
-        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+        "explanation": "PBL = 3 × 80.000 € × 1,21 = 290.400 €. Incluye el IVA del período inicial; las prórrogas previstas se computan en el VE."
       }
     },
     {
@@ -2459,7 +2459,7 @@
           "60.000 €"
         ],
         "reference": "LCSP arts. 100 y 101",
-        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+        "explanation": "PBL = 1 × 60.000 € × 1,21 = 72.600 €. Incluye el IVA del período inicial; las prórrogas previstas se computan en el VE."
       }
     },
     {
@@ -2486,7 +2486,7 @@
           "266.200 €"
         ],
         "reference": "LCSP arts. 100 y 101",
-        "explanation": "El PBL inicial incluye IVA: se multiplica el importe anual por los años iniciales y por 1,21. Las prórrogas previstas se computan en el VE."
+        "explanation": "PBL = 2 × 110.000 € × 1,21 = 266.200 €. Incluye el IVA del período inicial; las prórrogas previstas se computan en el VE."
       }
     },
     {
@@ -2858,10 +2858,10 @@
         "question": "En el procedimiento abierto simplificado ordinario, ¿qué regla rige respecto de la garantía provisional?",
         "answer": "No procede la garantía provisional",
         "options": [
-          "Se exige siempre tres por ciento",
-          "Se exige siempre cinco por ciento",
+          "Procede si se justifica excepcionalmente por interés público",
+          "Se exige siempre el 3 % del PBL sin IVA",
           "No procede la garantía provisional",
-          "La exige el Tribunal de Cuentas"
+          "Puede exigirse hasta el 5 % del precio final ofertado"
         ],
         "reference": "LCSP art. 159.4.b",
         "explanation": "El art. 159.4.b excluye la garantía provisional; el simplificado abreviado del art. 159.6 también excluye la definitiva."
