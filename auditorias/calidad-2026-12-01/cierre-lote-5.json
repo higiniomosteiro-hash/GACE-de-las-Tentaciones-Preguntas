@@ -1,0 +1,4193 @@
+{
+  "lote": 5,
+  "tema": "Recursos Humanos",
+  "estado": "cerrado",
+  "fecha": "2026-12-01",
+  "base_inicial": "bd3b3a570d3f90f8db69ba6448705d01e6b02e52",
+  "base_segundo_pase": "37196fe0eae43256ee143f38040199e1fb28edfb",
+  "revisadas": 644,
+  "modificadas": 358,
+  "sin_cambios": 286,
+  "modificadas_segundo_pase": 95,
+  "por_tema": {
+    "Tema 1 · Normativa y personal al servicio de las AAPP": {
+      "revisadas": 344,
+      "modificadas": 241
+    },
+    "Tema 2 · Planificación, selección y condición funcionarial": {
+      "revisadas": 300,
+      "modificadas": 117
+    }
+  },
+  "control": {
+    "registros": 5124,
+    "activas": 4104,
+    "ids_orden_y_posicion_correcta_conservados": true,
+    "metadatos_conservados": true,
+    "fuera_lote_sin_cambios": true,
+    "cuatro_opciones_distintas": true,
+    "explicaciones_y_referencias_presentes": true
+  },
+  "fuentes": [
+    "TREBEP RDL 5/2015 (BOE consolidado)",
+    "RDL 6/2023 (BOE consolidado)",
+    "RD 364/1995",
+    "Ley 30/1984",
+    "RD 2271/2004",
+    "RD 349/2001",
+    "RD 2073/1999",
+    "Orden APU/1461/2002",
+    "Orden HFP/266/2023",
+    "Ley 66/1997 art. 18",
+    "RD 2669/1998",
+    "Resolución de 9 de mayo de 2022 sobre renuncia",
+    "Apuntes profesor Tema 1 y Tema 2 RRHH"
+  ],
+  "limites": "Revisión editorial y contraste jurídico asistido de enunciados, opciones, referencias y explicaciones; no dictamen jurídico externo ni revisión exhaustiva de jurisprudencia o prueba física de la aplicación. Las preguntas orientativas de apuntes se conservan identificadas como tales. Se mantienen los pares de memorización y aplicación.",
+  "decisiones": [
+    {
+      "id": 1327,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1328,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1329,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1330,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1331,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1332,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1333,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1334,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1335,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1336,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1337,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1338,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1339,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1340,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1341,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1342,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1343,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1344,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1345,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1346,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1347,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1348,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1349,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1350,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1351,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1352,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1353,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1354,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1355,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1356,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1357,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1358,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1359,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1360,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1361,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1362,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1363,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1364,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1365,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1366,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1367,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1368,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1369,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1370,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1371,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1372,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1373,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1374,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1375,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1376,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1377,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1378,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1379,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1381,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1383,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1384,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1385,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1386,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1387,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1388,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1389,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1390,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1391,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1392,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1393,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1394,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1395,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1396,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1397,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1398,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1399,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1400,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1401,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1402,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1403,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1404,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1405,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1406,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1407,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1408,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1409,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1410,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1411,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1412,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1413,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1414,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1415,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1416,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1417,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1418,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1419,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1420,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1421,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1422,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1423,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1424,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1425,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1426,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1427,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1428,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1429,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1430,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1431,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1432,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1433,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1434,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1435,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1436,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1437,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1438,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1439,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1440,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1441,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1442,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1443,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1444,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1445,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1446,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1447,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1448,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1449,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1450,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1451,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1452,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1453,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1454,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1455,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1456,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1457,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1458,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1459,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1460,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1461,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1462,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "answer",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1463,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1464,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1465,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1466,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1467,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1468,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1469,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1470,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1471,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1472,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "answer",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1473,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1474,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1475,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1476,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1477,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1478,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1479,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1480,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1481,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1482,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1483,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1484,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1485,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1486,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1487,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1488,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1489,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1490,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1491,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1492,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1493,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1494,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1495,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1496,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1497,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1498,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1499,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1500,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1501,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1502,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1503,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1504,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1505,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1506,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1507,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1508,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1509,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1510,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1511,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1512,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1513,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1514,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1515,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1516,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1517,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1518,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1519,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1520,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1521,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1522,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1523,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1524,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1525,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1526,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1527,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1528,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1529,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1530,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1531,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1532,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "answer",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1533,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1534,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1535,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1536,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1537,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1538,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1539,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1540,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1541,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1542,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1543,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1544,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1547,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1548,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1549,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1550,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1551,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1552,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1553,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1554,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1555,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1556,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1557,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1558,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1559,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1560,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1561,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1562,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1563,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1564,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1565,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1566,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1567,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1568,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1569,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1570,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1571,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1572,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1573,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1574,
+      "decision": "modificada",
+      "campos": [
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1575,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1576,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 1577,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1578,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1579,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1580,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1581,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1582,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1583,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1584,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1585,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1586,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1587,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1588,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1589,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1590,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1591,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1592,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1593,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1594,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1595,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1596,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1597,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1598,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1599,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1600,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1601,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1602,
+      "decision": "modificada",
+      "campos": [
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1603,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1604,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1605,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1606,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1608,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1609,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1610,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1611,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1612,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1613,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1614,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation"
+      ]
+    },
+    {
+      "id": 1615,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1616,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1617,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1618,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1619,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1620,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1621,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1622,
+      "decision": "modificada",
+      "campos": [
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 1623,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1624,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1625,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 1626,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2671,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2672,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2673,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2674,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2675,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 2676,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2677,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2778,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 2779,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2780,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 2781,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2782,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2783,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2784,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2785,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2786,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2787,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2788,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2789,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2790,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2791,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2792,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2793,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2794,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2795,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2796,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2797,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2798,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2799,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2800,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2801,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2802,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2803,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2804,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2805,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2806,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2807,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2808,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2809,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2810,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 2811,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2812,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2813,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2814,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2815,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2816,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2817,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2818,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 2819,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900120,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900121,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900122,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900123,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900124,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900125,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900126,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900127,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900128,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900129,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900130,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900131,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900132,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900133,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900134,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900135,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900136,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900137,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900138,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 900139,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900140,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900141,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900142,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900143,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900144,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900145,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900146,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900147,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900148,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900149,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900150,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900151,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900152,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900153,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900154,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900155,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900156,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900157,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900158,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900159,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900160,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900161,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900162,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900163,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900164,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900165,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900166,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900167,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900168,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900169,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900170,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900171,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900172,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900173,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900174,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900175,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900176,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900177,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900178,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900179,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900180,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900181,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900182,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900183,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900184,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900185,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900186,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900187,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900188,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900189,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900190,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900191,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900192,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900193,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900194,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900195,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900196,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900197,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900198,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900199,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900200,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900201,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900202,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900203,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900204,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900205,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900206,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900207,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900208,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900209,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900210,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900211,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900212,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900213,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900214,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900215,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900216,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900217,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900218,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900219,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900220,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900221,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "answer",
+        "options",
+        "explanation",
+        "reference"
+      ]
+    },
+    {
+      "id": 900222,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900223,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900224,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900225,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900226,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900227,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900228,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900229,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900230,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900231,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900232,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900233,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900234,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900235,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900236,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900237,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900238,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900239,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900240,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900241,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900242,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900243,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900244,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900245,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900246,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900247,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900248,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900249,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900250,
+      "decision": "modificada",
+      "campos": [
+        "question",
+        "explanation"
+      ]
+    },
+    {
+      "id": 900251,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900252,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900253,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900254,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900255,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900256,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900257,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900258,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900259,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900260,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900261,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900262,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900263,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900264,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 900265,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900266,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900267,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900268,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900269,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900270,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900271,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900272,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 900273,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900274,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900275,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900276,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900277,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900278,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900279,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900280,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900281,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900282,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900283,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900284,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900285,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 900286,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900287,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900288,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900289,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900290,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900291,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900292,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900293,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900294,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900295,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900296,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900297,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900298,
+      "decision": "modificada",
+      "campos": [
+        "question"
+      ]
+    },
+    {
+      "id": 900299,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900300,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900301,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900302,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900303,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900304,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900305,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900306,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900307,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900308,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900309,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900310,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900311,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900312,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900313,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900314,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900315,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900316,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900317,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900318,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900319,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900320,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900321,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900322,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900323,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900324,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900325,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900326,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900327,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900328,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900329,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900330,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900331,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900332,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900333,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900334,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900335,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900336,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900337,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900338,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900339,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900340,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900341,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900342,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900343,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900344,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900345,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900346,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900347,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900348,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900349,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900350,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900351,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900352,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900353,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900354,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900355,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900356,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900357,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900358,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900359,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900360,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900361,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900362,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900363,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900364,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900365,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900366,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900367,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900368,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900369,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900370,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900371,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900372,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900373,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900374,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900375,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900376,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900377,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900378,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900379,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900380,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900381,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900382,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900383,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900384,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900385,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900386,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900387,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900388,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900389,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900390,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900391,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900392,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900393,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900394,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900395,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900396,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900397,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900398,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900399,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900400,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900401,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900402,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900403,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900404,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900405,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900406,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900407,
+      "decision": "modificada",
+      "campos": [
+        "reference"
+      ]
+    },
+    {
+      "id": 900408,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900409,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900410,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900411,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900412,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900413,
+      "decision": "modificada",
+      "campos": [
+        "explanation"
+      ]
+    },
+    {
+      "id": 900414,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900415,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900416,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900417,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900418,
+      "decision": "conservada",
+      "campos": []
+    },
+    {
+      "id": 900419,
+      "decision": "conservada",
+      "campos": []
+    }
+  ]
+}
