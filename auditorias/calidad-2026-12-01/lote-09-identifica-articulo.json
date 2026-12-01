@@ -1,0 +1,1641 @@
+{
+  "base_blob": "b487c3deb89c31b3bbfc0a09b44db91d69d0a033",
+  "base_path": "auditorias/questions-v7-candidate.json",
+  "reviewed": 204,
+  "unchanged": [
+    4245,
+    4468,
+    4484,
+    4485,
+    4486
+  ],
+  "edits": [
+    {
+      "id": 4095,
+      "expectedAnswer": "Artículo 2",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 2: Delimita los contratos onerosos celebrados por entidades del artículo 3 y contempla determinados contratos subvencionados."
+      }
+    },
+    {
+      "id": 4096,
+      "expectedAnswer": "Artículo 3",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 3: Distingue sector público, Administraciones públicas y poderes adjudicadores."
+      }
+    },
+    {
+      "id": 4097,
+      "expectedAnswer": "Artículo 4",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 4: Los negocios excluidos se rigen por sus normas especiales; los principios de la LCSP sirven para resolver dudas y lagunas."
+      }
+    },
+    {
+      "id": 4100,
+      "expectedAnswer": "Artículo 12",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 12: Ordena las categorías contractuales típicas; los artículos 13 a 18 desarrollan sus definiciones."
+      }
+    },
+    {
+      "id": 4101,
+      "expectedAnswer": "Artículo 13",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 13: Comprende la ejecución de una obra o la realización de trabajos del anexo I."
+      }
+    },
+    {
+      "id": 4102,
+      "expectedAnswer": "Artículo 14",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 14: La contraprestación comprende el derecho de explotación de la obra y exige transferencia del riesgo operacional."
+      }
+    },
+    {
+      "id": 4103,
+      "expectedAnswer": "Artículo 15",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 15: La gestión de un servicio se encomienda a un concesionario que asume el riesgo operacional."
+      }
+    },
+    {
+      "id": 4104,
+      "expectedAnswer": "Artículo 16",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 16: Comprende, entre otros, adquisición y arrendamiento de bienes muebles."
+      }
+    },
+    {
+      "id": 4105,
+      "expectedAnswer": "Artículo 17",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 17: Prestaciones de hacer distintas de una obra o suministro; no confundir con concesión de servicios."
+      }
+    },
+    {
+      "id": 4107,
+      "expectedAnswer": "Artículo 19",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 19: Delimita los contratos SARA y las exclusiones antes de los umbrales específicos de los artículos 20 a 23."
+      }
+    },
+    {
+      "id": 4108,
+      "expectedAnswer": "Artículo 20",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 20: Agrupa obras y ambas clases de concesión; suministro y servicios tienen artículos separados."
+      }
+    },
+    {
+      "id": 4109,
+      "expectedAnswer": "Artículo 21",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 21: Distingue los umbrales de suministro según el poder adjudicador y, en defensa, los productos."
+      }
+    },
+    {
+      "id": 4110,
+      "expectedAnswer": "Artículo 22",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 22: Establece umbrales de servicios, incluido el específico para los servicios del anexo IV."
+      }
+    },
+    {
+      "id": 4111,
+      "expectedAnswer": "Artículo 23",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 23: Se refiere a ciertos contratos de obras y servicios subvencionados directamente en más del 50 % por poderes adjudicadores, si concurren los restantes requisitos."
+      }
+    },
+    {
+      "id": 4112,
+      "expectedAnswer": "Artículo 24",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 24: Distingue el régimen administrativo del privado, desarrollado en los artículos 25 y 26."
+      }
+    },
+    {
+      "id": 4113,
+      "expectedAnswer": "Artículo 25",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 25: Identifica los contratos administrativos y las normas aplicables a sus fases."
+      }
+    },
+    {
+      "id": 4114,
+      "expectedAnswer": "Artículo 26",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 26: Define los contratos privados y diferencia el régimen aplicable según el sujeto y las fases del contrato."
+      }
+    },
+    {
+      "id": 4115,
+      "expectedAnswer": "Artículo 27",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 27: Distribuye los litigios entre el orden contencioso-administrativo y el civil."
+      }
+    },
+    {
+      "id": 4116,
+      "expectedAnswer": "Artículo 29",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 29: Contiene reglas de duración, prórrogas y límites según el tipo de contrato."
+      }
+    },
+    {
+      "id": 4117,
+      "expectedAnswer": "Artículo 35",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 35: Enumera las menciones mínimas del documento contractual salvo que ya consten en los pliegos."
+      }
+    },
+    {
+      "id": 4118,
+      "expectedAnswer": "Artículo 37",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 37: Prohíbe la contratación verbal salvo la excepción legal de emergencia."
+      }
+    },
+    {
+      "id": 4119,
+      "expectedAnswer": "Artículo 39",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 39: Recoge las causas de nulidad administrativa, frente a la anulabilidad del artículo 40."
+      }
+    },
+    {
+      "id": 4120,
+      "expectedAnswer": "Artículo 44",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 44: Delimita contratos, actos y decisiones susceptibles del recurso especial en materia de contratación."
+      }
+    },
+    {
+      "id": 4121,
+      "expectedAnswer": "Artículo 61",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 61: Atribuye la representación contractual a los órganos de contratación; el apartado 2 permite delegar o desconcentrar.",
+        "question": "En la LCSP, ¿qué artículo, considerado en su conjunto, lleva por rúbrica «Competencia para contratar»?",
+        "options": [
+          "Artículo 64",
+          "Artículo 61",
+          "Artículo 62",
+          "Artículo 63"
+        ]
+      }
+    },
+    {
+      "id": 4122,
+      "expectedAnswer": "Artículo 61.2",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 61.2: El apartado segundo permite delegar o desconcentrar competencias contractuales con las formalidades aplicables.",
+        "question": "¿Qué apartado de la LCSP permite a los órganos de contratación delegar o desconcentrar sus competencias y facultades?"
+      }
+    },
+    {
+      "id": 4123,
+      "expectedAnswer": "Artículo 62",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 62: El responsable supervisa la ejecución contractual y dicta instrucciones dentro de sus facultades."
+      }
+    },
+    {
+      "id": 4125,
+      "expectedAnswer": "Artículo 64",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 64: Exige medidas contra fraude, favoritismo y corrupción y para prevenir y resolver conflictos de intereses."
+      }
+    },
+    {
+      "id": 4126,
+      "expectedAnswer": "Artículo 65",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 65: Reúne las exigencias de capacidad, ausencia de prohibiciones y solvencia o clasificación cuando proceda."
+      }
+    },
+    {
+      "id": 4127,
+      "expectedAnswer": "Artículo 66",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 66: Una persona jurídica solo puede ser adjudicataria de prestaciones comprendidas en sus fines, objeto o ámbito de actividad."
+      }
+    },
+    {
+      "id": 4128,
+      "expectedAnswer": "Artículo 69",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 69: Regula las uniones temporales de empresarios y sus condiciones de participación."
+      }
+    },
+    {
+      "id": 4129,
+      "expectedAnswer": "Artículo 71",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 71: Enumera circunstancias que impiden contratar; el artículo 72 regula su apreciación."
+      }
+    },
+    {
+      "id": 4130,
+      "expectedAnswer": "Artículo 72",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 72: Regula cómo se aprecian las prohibiciones, quién las declara y el procedimiento correspondiente."
+      }
+    },
+    {
+      "id": 4131,
+      "expectedAnswer": "Artículo 74",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 74: Exige solvencia mínima vinculada al objeto y proporcional; la clasificación puede sustituirla cuando proceda."
+      }
+    },
+    {
+      "id": 4132,
+      "expectedAnswer": "Artículo 77",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 77: Determina cuándo resulta exigible la clasificación empresarial y sus efectos acreditativos."
+      }
+    },
+    {
+      "id": 4133,
+      "expectedAnswer": "Artículo 79",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 79: Vincula la clasificación a la solvencia y a los grupos, subgrupos y categorías aplicables."
+      }
+    },
+    {
+      "id": 4134,
+      "expectedAnswer": "Artículo 80",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 80: Regula las decisiones de clasificación y sus efectos, no su vigencia, que corresponde al artículo 82."
+      }
+    },
+    {
+      "id": 4135,
+      "expectedAnswer": "Artículo 82",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 82: La clasificación tiene vigencia indefinida mientras se mantengan las condiciones exigidas, con las acreditaciones periódicas previstas."
+      }
+    },
+    {
+      "id": 4136,
+      "expectedAnswer": "Artículo 86",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 86: Establece reglas generales sobre los medios de prueba de solvencia; los artículos siguientes distinguen sus clases."
+      }
+    },
+    {
+      "id": 4137,
+      "expectedAnswer": "Artículo 87",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 87: Contempla medios de acreditar la capacidad económica y financiera, como el volumen de negocios."
+      }
+    },
+    {
+      "id": 4138,
+      "expectedAnswer": "Artículo 88",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 88: Regula los medios de acreditar experiencia y capacidad técnica en los contratos de obras."
+      }
+    },
+    {
+      "id": 4139,
+      "expectedAnswer": "Artículo 89",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 89: Regula medios de acreditación técnica en suministros, como las principales entregas realizadas."
+      }
+    },
+    {
+      "id": 4140,
+      "expectedAnswer": "Artículo 90",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 90: Regula medios de acreditación de la solvencia técnica o profesional en servicios."
+      }
+    },
+    {
+      "id": 4141,
+      "expectedAnswer": "Artículo 92",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 92: Exige concretar los requisitos mínimos de solvencia y los medios admitidos para acreditarla."
+      }
+    },
+    {
+      "id": 4142,
+      "expectedAnswer": "Artículo 93",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 93: Se refiere a certificados de garantía de calidad y pruebas equivalentes cuando proceda."
+      }
+    },
+    {
+      "id": 4143,
+      "expectedAnswer": "Artículo 94",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 94: Se refiere a certificados de gestión ambiental y otras pruebas equivalentes admisibles."
+      }
+    },
+    {
+      "id": 4144,
+      "expectedAnswer": "Artículo 99",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 99: El objeto ha de ser determinado; regula lotes y prohíbe fraccionar para eludir requisitos."
+      }
+    },
+    {
+      "id": 4145,
+      "expectedAnswer": "Artículo 100",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 100: El presupuesto base de licitación es el límite máximo de gasto que puede comprometer el órgano de contratación, IVA incluido salvo disposición en contrario."
+      }
+    },
+    {
+      "id": 4146,
+      "expectedAnswer": "Artículo 101",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 101: El valor estimado se calcula sin IVA y considera, entre otros factores, prórrogas, opciones y modificaciones previstas."
+      }
+    },
+    {
+      "id": 4147,
+      "expectedAnswer": "Artículo 102",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 102: El precio ha de ser cierto y se abona según la prestación realmente ejecutada; el IVA se indica como partida independiente."
+      }
+    },
+    {
+      "id": 4148,
+      "expectedAnswer": "Artículo 103",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 103: Delimita cuándo y con qué condiciones cabe revisión periódica y predeterminada de precios."
+      }
+    },
+    {
+      "id": 4149,
+      "expectedAnswer": "Artículo 106",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 106: La garantía provisional es excepcional y debe justificarse por razones de interés público."
+      }
+    },
+    {
+      "id": 4150,
+      "expectedAnswer": "Artículo 107",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 107: Regula la garantía definitiva, sus posibles exenciones y la garantía complementaria."
+      }
+    },
+    {
+      "id": 4151,
+      "expectedAnswer": "Artículo 108",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 108: Enumera formas de constituir la garantía definitiva, como efectivo, aval o seguro de caución."
+      }
+    },
+    {
+      "id": 4152,
+      "expectedAnswer": "Artículo 109",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 109: Regula la acreditación, reposición y reajuste de la garantía en los supuestos legalmente previstos."
+      }
+    },
+    {
+      "id": 4153,
+      "expectedAnswer": "Artículo 110",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 110: Enumera las responsabilidades a las que queda afecta la garantía definitiva."
+      }
+    },
+    {
+      "id": 4154,
+      "expectedAnswer": "Artículo 111",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 111: La devolución o cancelación procede en las condiciones legales tras el cumplimiento y liquidación o la resolución sin culpa del contratista."
+      }
+    },
+    {
+      "id": 4155,
+      "expectedAnswer": "Artículo 116",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 116: Regula el inicio, la justificación de la necesidad y la documentación del expediente."
+      }
+    },
+    {
+      "id": 4156,
+      "expectedAnswer": "Artículo 117",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 117: Una vez completo el expediente, su aprobación motivada abre el procedimiento de adjudicación."
+      }
+    },
+    {
+      "id": 4157,
+      "expectedAnswer": "Artículo 118",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 118: Regula los requisitos específicos del expediente de los contratos menores."
+      }
+    },
+    {
+      "id": 4158,
+      "expectedAnswer": "Artículo 119",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 119: La urgencia exige declaración motivada y tiene reglas especiales de preferencia y reducción de plazos."
+      }
+    },
+    {
+      "id": 4159,
+      "expectedAnswer": "Artículo 120",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 120: La emergencia permite actuar de inmediato en los supuestos excepcionales previstos por la ley."
+      }
+    },
+    {
+      "id": 4164,
+      "expectedAnswer": "Artículo 131",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 131: Establece los procedimientos de adjudicación y la regla ordinaria del abierto o restringido."
+      }
+    },
+    {
+      "id": 4165,
+      "expectedAnswer": "Artículo 145",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 145: Regula los criterios de adjudicación y la mejor relación calidad-precio."
+      }
+    },
+    {
+      "id": 4166,
+      "expectedAnswer": "Artículo 159",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 159: Contiene el abierto simplificado y, en su apartado 6, la modalidad abreviada."
+      }
+    },
+    {
+      "id": 4167,
+      "expectedAnswer": "Artículo 326",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 326: Regula las mesas como órganos de asistencia técnica especializada a los órganos de contratación."
+      }
+    },
+    {
+      "id": 4168,
+      "expectedAnswer": "Artículo 328",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 328: Regula el órgano consultivo estatal en materia de contratación pública."
+      }
+    },
+    {
+      "id": 4169,
+      "expectedAnswer": "Artículo 329",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LCSP, art. 329: Regula la cooperación entre Administraciones en contratación pública."
+      }
+    },
+    {
+      "id": 4170,
+      "expectedAnswer": "Artículo 332",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LCSP, art. 332: Regula la OIReScon, encargada de supervisar la aplicación de la legislación contractual."
+      }
+    },
+    {
+      "id": 4171,
+      "expectedAnswer": "Artículo 333",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LCSP, art. 333: Regula la Oficina Nacional de Evaluación, que analiza la sostenibilidad financiera de determinadas concesiones."
+      }
+    },
+    {
+      "id": 4172,
+      "expectedAnswer": "Artículo 346",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LCSP, art. 346: Regula el registro que centraliza información sobre los contratos del sector público."
+      }
+    },
+    {
+      "id": 4174,
+      "expectedAnswer": "Artículo 1",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 1: Fija los principios y el marco de garantías y procedimientos de estabilidad presupuestaria y sostenibilidad financiera."
+      }
+    },
+    {
+      "id": 4175,
+      "expectedAnswer": "Artículo 2",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 2: Delimita el sector público incluido en la ley."
+      }
+    },
+    {
+      "id": 4176,
+      "expectedAnswer": "Artículo 3",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 3: Define la estabilidad presupuestaria según el tipo de entidad; no es la sostenibilidad financiera del artículo 4."
+      }
+    },
+    {
+      "id": 4177,
+      "expectedAnswer": "Artículo 4",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 4: Se refiere a la capacidad de financiar compromisos presentes y futuros dentro de los límites legales."
+      }
+    },
+    {
+      "id": 4178,
+      "expectedAnswer": "Artículo 5",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 5: La elaboración presupuestaria se encuadra en un marco a medio plazo compatible con la anualidad."
+      }
+    },
+    {
+      "id": 4179,
+      "expectedAnswer": "Artículo 6",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 6: Exige información suficiente y adecuada para verificar la situación financiera y presupuestaria."
+      }
+    },
+    {
+      "id": 4180,
+      "expectedAnswer": "Artículo 7",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 7: Orienta las políticas de gasto a una asignación eficiente, economía, eficacia y calidad."
+      }
+    },
+    {
+      "id": 4181,
+      "expectedAnswer": "Artículo 8",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 8: Las Administraciones asumen las responsabilidades derivadas de incumplir sus obligaciones."
+      }
+    },
+    {
+      "id": 4182,
+      "expectedAnswer": "Artículo 9",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 9: Impone deberes de respeto competencial, cooperación e información entre Administraciones."
+      }
+    },
+    {
+      "id": 4183,
+      "expectedAnswer": "Artículo 11",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 11: Concreta las reglas sobre déficit estructural y sus excepciones, diferenciadas de la regla de gasto."
+      }
+    },
+    {
+      "id": 4184,
+      "expectedAnswer": "Artículo 12",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 12: Limita la variación del gasto computable conforme a la tasa de referencia aplicable."
+      }
+    },
+    {
+      "id": 4185,
+      "expectedAnswer": "Artículo 13",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 13: Instrumenta la sostenibilidad mediante los límites y reglas de endeudamiento público."
+      }
+    },
+    {
+      "id": 4186,
+      "expectedAnswer": "Artículo 14",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 14: El pago de intereses y capital de la deuda pública goza de prioridad absoluta."
+      }
+    },
+    {
+      "id": 4187,
+      "expectedAnswer": "Artículo 15",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 15: Regula la fijación de objetivos de estabilidad y deuda para el conjunto y los subsectores correspondientes."
+      }
+    },
+    {
+      "id": 4188,
+      "expectedAnswer": "Artículo 16",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 16: Regula los objetivos individualizados de las comunidades autónomas."
+      }
+    },
+    {
+      "id": 4189,
+      "expectedAnswer": "Artículo 17",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 17: Establece informes relativos al cumplimiento de objetivos y regla de gasto."
+      }
+    },
+    {
+      "id": 4190,
+      "expectedAnswer": "Artículo 18",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 18: Prevé mecanismos preventivos de seguimiento y ajuste ante riesgos presupuestarios."
+      }
+    },
+    {
+      "id": 4191,
+      "expectedAnswer": "Artículo 19",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 19: Regula la advertencia formal de riesgo de incumplimiento y la reacción de la Administración advertida."
+      }
+    },
+    {
+      "id": 4192,
+      "expectedAnswer": "Artículo 20",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 20: Prevé medidas correctoras automáticas, entre ellas determinadas restricciones de endeudamiento."
+      }
+    },
+    {
+      "id": 4193,
+      "expectedAnswer": "Artículo 21",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 21: El plan económico-financiero se exige ante incumplimiento en los supuestos previstos por la ley."
+      }
+    },
+    {
+      "id": 4194,
+      "expectedAnswer": "Artículo 22",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 22: El plan de reequilibrio responde a las circunstancias excepcionales legalmente contempladas."
+      }
+    },
+    {
+      "id": 4195,
+      "expectedAnswer": "Artículo 23",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 23: Fija presentación, aprobación y puesta en marcha de los planes; los informes periódicos están en el artículo 24.",
+        "question": "¿Qué artículo de la LO 2/2012 regula la presentación, aprobación y puesta en marcha de los planes económico-financieros y de reequilibrio?"
+      }
+    },
+    {
+      "id": 4196,
+      "expectedAnswer": "Artículo 24",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 24: Regula los informes trimestrales sobre la aplicación de los planes; la tramitación se recoge en el artículo 23.",
+        "question": "¿Qué artículo de la LO 2/2012 regula específicamente los informes trimestrales de seguimiento de los planes económico-financieros y de reequilibrio?"
+      }
+    },
+    {
+      "id": 4197,
+      "expectedAnswer": "Artículo 25",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 25: Regula medidas coercitivas, entre ellas acuerdos de no disponibilidad y depósitos en los supuestos legales."
+      }
+    },
+    {
+      "id": 4198,
+      "expectedAnswer": "Artículo 26",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LO 2/2012, art. 26: Prevé mecanismos de cumplimiento forzoso ante la falta de adopción de las medidas exigidas."
+      }
+    },
+    {
+      "id": 4199,
+      "expectedAnswer": "Artículo 30",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LO 2/2012, art. 30: Establece el límite máximo de gasto no financiero coherente con los objetivos y la regla de gasto."
+      }
+    },
+    {
+      "id": 4200,
+      "expectedAnswer": "Artículo 31",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LO 2/2012, art. 31: Prevé una dotación diferenciada para necesidades no discrecionales e imprevistas dentro de su ámbito."
+      }
+    },
+    {
+      "id": 4201,
+      "expectedAnswer": "Artículo 32",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LO 2/2012, art. 32: Regula el destino del superávit a la reducción del endeudamiento neto en los términos legales."
+      }
+    },
+    {
+      "id": 4202,
+      "expectedAnswer": "Artículo 1",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 1: Delimita la regulación presupuestaria, económico-financiera, contable y de control del sector público estatal."
+      }
+    },
+    {
+      "id": 4203,
+      "expectedAnswer": "Artículo 2",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 2: Enumera las entidades integrantes del sector público estatal."
+      }
+    },
+    {
+      "id": 4204,
+      "expectedAnswer": "Artículo 3",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 3: Distingue sector público administrativo, empresarial y fundacional."
+      }
+    },
+    {
+      "id": 4205,
+      "expectedAnswer": "Artículo 5",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 5: La Hacienda Pública estatal comprende derechos y obligaciones de contenido económico de los sujetos que señala la ley."
+      }
+    },
+    {
+      "id": 4206,
+      "expectedAnswer": "Artículo 26",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 26: Contiene los principios de programación presupuestaria, no los de gestión del artículo 27."
+      }
+    },
+    {
+      "id": 4207,
+      "expectedAnswer": "Artículo 27",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 27: Recoge reglas de gestión presupuestaria como especialidad y aplicación íntegra."
+      }
+    },
+    {
+      "id": 4208,
+      "expectedAnswer": "Artículo 28",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 28: Regula escenarios plurianuales de ingresos y gastos que enmarcan la elaboración presupuestaria."
+      }
+    },
+    {
+      "id": 4209,
+      "expectedAnswer": "Artículo 29",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 29: Regula los programas plurianuales de los departamentos ministeriales."
+      }
+    },
+    {
+      "id": 4210,
+      "expectedAnswer": "Artículo 30",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 30: Los programas de los centros gestores se integran en el programa plurianual del ministerio."
+      }
+    },
+    {
+      "id": 4211,
+      "expectedAnswer": "Artículo 31",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 31: Relaciona las asignaciones presupuestarias con los objetivos de los programas."
+      }
+    },
+    {
+      "id": 4212,
+      "expectedAnswer": "Artículo 32",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 32: Define los PGE como expresión cifrada, conjunta y sistemática de derechos y obligaciones a liquidar durante el ejercicio."
+      }
+    },
+    {
+      "id": 4213,
+      "expectedAnswer": "Artículo 33",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 33: Determina qué presupuestos integran los PGE y su contenido."
+      }
+    },
+    {
+      "id": 4214,
+      "expectedAnswer": "Artículo 34",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 34: Regula el ejercicio presupuestario y las reglas de imputación de derechos y obligaciones."
+      }
+    },
+    {
+      "id": 4215,
+      "expectedAnswer": "Artículo 35",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 35: Define los créditos como asignaciones individualizadas de gasto de los presupuestos limitativos."
+      }
+    },
+    {
+      "id": 4216,
+      "expectedAnswer": "Artículo 36",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 36: Regula el procedimiento de elaboración, desarrollado por orden ministerial."
+      }
+    },
+    {
+      "id": 4217,
+      "expectedAnswer": "Artículo 37",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 37: Regula la remisión del proyecto de ley de PGE a las Cortes Generales y la documentación que lo acompaña."
+      }
+    },
+    {
+      "id": 4218,
+      "expectedAnswer": "Artículo 38",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 38: Si no se aprueba a tiempo la ley de PGE, se prorrogan los presupuestos iniciales anteriores con las excepciones legales."
+      }
+    },
+    {
+      "id": 4219,
+      "expectedAnswer": "Artículo 39",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 39: Fija criterios generales de estructura presupuestaria; gastos e ingresos se desarrollan en los artículos 40 y 41."
+      }
+    },
+    {
+      "id": 4220,
+      "expectedAnswer": "Artículo 40",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 40: Distingue clasificaciones orgánica, por programas y económica de los estados de gastos."
+      }
+    },
+    {
+      "id": 4221,
+      "expectedAnswer": "Artículo 41",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 41: Regula clasificaciones orgánica y económica de los estados de ingresos."
+      }
+    },
+    {
+      "id": 4222,
+      "expectedAnswer": "Artículo 42",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 42: Los créditos se destinan exclusivamente a la finalidad para la que fueron autorizados."
+      }
+    },
+    {
+      "id": 4223,
+      "expectedAnswer": "Artículo 43",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 43: Establece niveles de especificación de los créditos del presupuesto del Estado y sus excepciones."
+      }
+    },
+    {
+      "id": 4224,
+      "expectedAnswer": "Artículo 44",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 44: Establece la especificación de créditos de organismos autónomos y demás sujetos comprendidos en este artículo."
+      }
+    },
+    {
+      "id": 4225,
+      "expectedAnswer": "Artículo 46",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 46: Prohíbe adquirir compromisos o reconocer obligaciones por cuantía superior al crédito autorizado."
+      }
+    },
+    {
+      "id": 4226,
+      "expectedAnswer": "Artículo 49",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 49: Regula la imputación de obligaciones al ejercicio y la anulación de créditos no utilizados, salvo excepciones."
+      }
+    },
+    {
+      "id": 4227,
+      "expectedAnswer": "Artículo 50",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 50: Regula el Fondo de Contingencia de ejecución presupuestaria de la LGP y su aplicación."
+      }
+    },
+    {
+      "id": 4228,
+      "expectedAnswer": "Artículo 73",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 73: Distingue aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material."
+      }
+    },
+    {
+      "id": 4229,
+      "expectedAnswer": "Artículo 74",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 74: Distribuye competencias en materia de gestión del gasto y reconocimiento de obligaciones."
+      }
+    },
+    {
+      "id": 4230,
+      "expectedAnswer": "Artículo 80",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 80: Diferencia el reconocimiento del derecho de su extinción en la gestión del presupuesto de ingresos."
+      }
+    },
+    {
+      "id": 4231,
+      "expectedAnswer": "Artículo 90",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 90: Define el Tesoro Público por sus recursos financieros en el ámbito subjetivo legal."
+      }
+    },
+    {
+      "id": 4232,
+      "expectedAnswer": "Artículo 92",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "LGP, art. 92: Define la deuda del Estado como capitales tomados a préstamo mediante las modalidades previstas."
+      }
+    },
+    {
+      "id": 4233,
+      "expectedAnswer": "Artículo 94",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "LGP, art. 94: La creación de deuda del Estado requiere autorización por ley."
+      }
+    },
+    {
+      "id": 4234,
+      "expectedAnswer": "Artículo 119",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "LGP, art. 119: Establece principios de contabilidad, imagen fiel y obligación de rendición de cuentas; el artículo 120 enumera sus fines específicos.",
+        "question": "¿Qué artículo de la LGP establece los principios generales de contabilidad del sector público estatal y la obligación de rendir cuentas?"
+      }
+    },
+    {
+      "id": 4235,
+      "expectedAnswer": "Artículo 140",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LGP, art. 140: Distingue control externo por el Tribunal de Cuentas e interno por la IGAE."
+      }
+    },
+    {
+      "id": 4236,
+      "expectedAnswer": "Artículo 1",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 1: Establece el objeto del Estatuto y sus fundamentos de actuación."
+      }
+    },
+    {
+      "id": 4237,
+      "expectedAnswer": "Artículo 2",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 2: Determina las Administraciones y personal comprendidos en el ámbito del Estatuto."
+      }
+    },
+    {
+      "id": 4238,
+      "expectedAnswer": "Artículo 3",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 3: Regula el marco aplicable al personal funcionario de las entidades locales."
+      }
+    },
+    {
+      "id": 4239,
+      "expectedAnswer": "Artículo 4",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 4: Enumera personal con legislación específica al que el Estatuto se aplica directamente solo cuando lo disponga aquella."
+      }
+    },
+    {
+      "id": 4240,
+      "expectedAnswer": "Artículo 5",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 5: Establece el régimen aplicable al personal funcionario y laboral de Correos y Telégrafos."
+      }
+    },
+    {
+      "id": 4241,
+      "expectedAnswer": "Artículo 6",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 6: Prevé leyes de función pública de las Cortes Generales y asambleas autonómicas dentro de sus competencias."
+      }
+    },
+    {
+      "id": 4242,
+      "expectedAnswer": "Artículo 7",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 7: Remite a la legislación laboral, normas convencionales y preceptos del Estatuto aplicables."
+      }
+    },
+    {
+      "id": 4243,
+      "expectedAnswer": "Artículo 8",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 8: Enumera cuatro clases: carrera, interinos, laborales y eventuales."
+      }
+    },
+    {
+      "id": 4244,
+      "expectedAnswer": "Artículo 9",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 9: El artículo 9 define al funcionario de carrera y recoge la reserva funcional del apartado 2.",
+        "question": "¿Qué artículo del TREBEP, considerado en su conjunto, se dedica a los funcionarios de carrera?",
+        "options": [
+          "Artículo 9",
+          "Artículo 12",
+          "Artículo 8",
+          "Artículo 10"
+        ]
+      }
+    },
+    {
+      "id": 4246,
+      "expectedAnswer": "Artículo 10",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 10: Regula el nombramiento temporal por necesidad y urgencia y sus causas y límites."
+      }
+    },
+    {
+      "id": 4247,
+      "expectedAnswer": "Artículo 11",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 11: Distingue personal laboral fijo, por tiempo indefinido y temporal en función de su contrato."
+      }
+    },
+    {
+      "id": 4248,
+      "expectedAnswer": "Artículo 12",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 12: Se refiere a funciones expresamente calificadas de confianza o asesoramiento especial, con nombramiento y cese libres."
+      }
+    },
+    {
+      "id": 4249,
+      "expectedAnswer": "Artículo 13",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 13: Regula el personal directivo profesional, su designación y evaluación."
+      }
+    },
+    {
+      "id": 4250,
+      "expectedAnswer": "Artículo 14",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 14: Enumera derechos individuales; los de ejercicio colectivo se regulan en el artículo 15."
+      }
+    },
+    {
+      "id": 4251,
+      "expectedAnswer": "Artículo 15",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 15: Incluye sindicación, negociación colectiva, huelga, conflictos colectivos y reunión."
+      }
+    },
+    {
+      "id": 4252,
+      "expectedAnswer": "Artículo 16",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 16: Distingue carrera horizontal, vertical y promoción interna horizontal y vertical."
+      }
+    },
+    {
+      "id": 4253,
+      "expectedAnswer": "Artículo 17",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 17: Permite progresar sin cambiar de puesto mediante el sistema de carrera horizontal."
+      }
+    },
+    {
+      "id": 4254,
+      "expectedAnswer": "Artículo 18",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 18: Regula el acceso mediante promoción interna y los requisitos y principios de selección."
+      }
+    },
+    {
+      "id": 4255,
+      "expectedAnswer": "Artículo 20",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 20: Define la evaluación de la conducta profesional y del rendimiento o logro de resultados."
+      }
+    },
+    {
+      "id": 4256,
+      "expectedAnswer": "Artículo 23",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 23: Las retribuciones básicas comprenden sueldo y trienios en los términos previstos por el Estatuto."
+      }
+    },
+    {
+      "id": 4257,
+      "expectedAnswer": "Artículo 24",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 24: Regula factores de las retribuciones complementarias, como carrera, puesto y desempeño."
+      }
+    },
+    {
+      "id": 4258,
+      "expectedAnswer": "Artículo 25",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 25: Establece las retribuciones que corresponden a los funcionarios interinos."
+      }
+    },
+    {
+      "id": 4259,
+      "expectedAnswer": "Artículo 55",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 55: Garantiza igualdad, mérito y capacidad junto con los demás principios rectores de selección."
+      }
+    },
+    {
+      "id": 4260,
+      "expectedAnswer": "Artículo 56",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 56: Enumera requisitos generales de participación como nacionalidad, capacidad funcional, edad y titulación."
+      }
+    },
+    {
+      "id": 4261,
+      "expectedAnswer": "Artículo 60",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 60: Regula composición, profesionalidad e imparcialidad de los órganos de selección."
+      }
+    },
+    {
+      "id": 4262,
+      "expectedAnswer": "Artículo 61",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 61: Distingue los sistemas selectivos del personal funcionario y laboral."
+      }
+    },
+    {
+      "id": 4263,
+      "expectedAnswer": "Artículo 70",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 70: Regula la OEP y su ejecución dentro del plazo improrrogable de tres años."
+      }
+    },
+    {
+      "id": 4264,
+      "expectedAnswer": "Artículo 71",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 71: Regula los registros de personal y el intercambio de información para la gestión integrada."
+      }
+    },
+    {
+      "id": 4265,
+      "expectedAnswer": "Artículo 75",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 75: Regula la agrupación de funcionarios en cuerpos, escalas y otras agrupaciones."
+      }
+    },
+    {
+      "id": 4266,
+      "expectedAnswer": "Artículo 76",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 76: Establece los grupos A, B y C y los subgrupos correspondientes según los requisitos de acceso."
+      }
+    },
+    {
+      "id": 4267,
+      "expectedAnswer": "Artículo 77",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 77: Remite la clasificación del personal laboral a la legislación laboral."
+      }
+    },
+    {
+      "id": 4268,
+      "expectedAnswer": "Artículo 78",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 78: Regula los principios de provisión de puestos y sus procedimientos, concurso y libre designación."
+      }
+    },
+    {
+      "id": 4269,
+      "expectedAnswer": "Artículo 79",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 79: Regula el concurso como procedimiento normal de provisión y la valoración de méritos."
+      }
+    },
+    {
+      "id": 4270,
+      "expectedAnswer": "Artículo 85",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TREBEP, art. 85: Enumera las situaciones administrativas de los funcionarios de carrera."
+      }
+    },
+    {
+      "id": 4271,
+      "expectedAnswer": "Artículo 89",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TREBEP, art. 89: Distingue las modalidades de excedencia y sus condiciones."
+      }
+    },
+    {
+      "id": 4272,
+      "expectedAnswer": "Artículo 93",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TREBEP, art. 93: Regula la responsabilidad disciplinaria de funcionarios y personal laboral."
+      }
+    },
+    {
+      "id": 4273,
+      "expectedAnswer": "Artículo 95",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TREBEP, art. 95: Clasifica las faltas disciplinarias en muy graves, graves y leves."
+      }
+    },
+    {
+      "id": 4274,
+      "expectedAnswer": "Artículo 13",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "Ley 30/1984, art. 13: El apartado 1 establece el Registro Central de Personal de la Administración del Estado; debe leerse junto al régimen aplicable del TREBEP.",
+        "question": "¿Qué artículo de la Ley 30/1984 contiene la regulación del Registro Central de Personal de la Administración del Estado?"
+      }
+    },
+    {
+      "id": 4457,
+      "expectedAnswer": "Artículo 9",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "CE, art. 9: El apartado 3 garantiza, entre otros, legalidad, jerarquía normativa y seguridad jurídica."
+      }
+    },
+    {
+      "id": 4458,
+      "expectedAnswer": "Artículo 14",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "CE, art. 14: Reconoce la igualdad ante la ley y prohíbe discriminaciones por las circunstancias previstas."
+      }
+    },
+    {
+      "id": 4460,
+      "expectedAnswer": "Artículo 16",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "CE, art. 16: Reconoce libertad ideológica, religiosa y de culto y establece garantías relacionadas con ella."
+      }
+    },
+    {
+      "id": 4461,
+      "expectedAnswer": "Artículo 17",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "CE, art. 17: Reconoce libertad y seguridad y regula garantías de la detención y habeas corpus."
+      }
+    },
+    {
+      "id": 4463,
+      "expectedAnswer": "Artículo 20",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 20: Reconoce, entre otros, expresión, creación y comunicación o recepción de información veraz."
+      }
+    },
+    {
+      "id": 4467,
+      "expectedAnswer": "Artículo 54",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 54: Configura al Defensor del Pueblo como alto comisionado de las Cortes Generales."
+      }
+    },
+    {
+      "id": 4469,
+      "expectedAnswer": "Artículo 81",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "CE, art. 81: Define materias reservadas a ley orgánica y exige mayoría absoluta del Congreso en la votación final sobre el conjunto."
+      }
+    },
+    {
+      "id": 4470,
+      "expectedAnswer": "Artículo 82",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "CE, art. 82: Regula la delegación legislativa mediante ley de bases o ley ordinaria de refundición."
+      }
+    },
+    {
+      "id": 4471,
+      "expectedAnswer": "Artículo 85",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 85: Denomina decretos legislativos a las disposiciones gubernamentales que contienen legislación delegada."
+      }
+    },
+    {
+      "id": 4472,
+      "expectedAnswer": "Artículo 86",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "CE, art. 86: Regula el decreto-ley en caso de extraordinaria y urgente necesidad y su control parlamentario."
+      }
+    },
+    {
+      "id": 4474,
+      "expectedAnswer": "Artículo 91",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "CE, art. 91: Establece que el Rey sanciona las leyes en quince días, las promulga y ordena su inmediata publicación."
+      }
+    },
+    {
+      "id": 4476,
+      "expectedAnswer": "Artículo 99",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "CE, art. 99: Regula propuesta de candidato, votaciones de investidura y el plazo para nuevas elecciones si procede."
+      }
+    },
+    {
+      "id": 4477,
+      "expectedAnswer": "Artículo 103",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "CE, art. 103: Recoge principios de actuación de la Administración, su organización y el estatuto funcionarial."
+      }
+    },
+    {
+      "id": 4478,
+      "expectedAnswer": "Artículo 106",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "CE, art. 106: Atribuye a los tribunales el control de la potestad reglamentaria y de la legalidad de la actuación administrativa."
+      }
+    },
+    {
+      "id": 4483,
+      "expectedAnswer": "Artículo 135",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 135: Establece estabilidad presupuestaria y reglas constitucionales sobre déficit y deuda pública."
+      }
+    },
+    {
+      "id": 4487,
+      "expectedAnswer": "Artículo 159",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 159: Regula los doce miembros del Tribunal Constitucional, su nombramiento y mandato."
+      }
+    },
+    {
+      "id": 4489,
+      "expectedAnswer": "Artículo 162",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "CE, art. 162: Identifica sujetos legitimados para los recursos de inconstitucionalidad y amparo.",
+        "question": "¿Qué artículo de la Constitución establece la legitimación para interponer el recurso de inconstitucionalidad y el recurso de amparo?"
+      }
+    },
+    {
+      "id": 4490,
+      "expectedAnswer": "Artículo 164",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "CE, art. 164: Regula publicación, cosa juzgada y efectos de las sentencias constitucionales."
+      }
+    },
+    {
+      "id": 4491,
+      "expectedAnswer": "Artículo 165",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 165: Reserva a ley orgánica el funcionamiento, estatuto y procedimiento del Tribunal Constitucional."
+      }
+    },
+    {
+      "id": 4495,
+      "expectedAnswer": "Artículo 169",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "CE, art. 169: Impide iniciar la reforma durante la guerra o la vigencia de los estados del artículo 116."
+      }
+    },
+    {
+      "id": 4496,
+      "expectedAnswer": "Artículo 7",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TUE, art. 7: Prevé mecanismos ante riesgo claro de violación grave o violación grave y persistente de los valores del artículo 2 TUE."
+      }
+    },
+    {
+      "id": 4497,
+      "expectedAnswer": "Artículo 20",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TUE, art. 20: Regula la cooperación reforzada dentro de las competencias no exclusivas de la Unión."
+      }
+    },
+    {
+      "id": 4498,
+      "expectedAnswer": "Artículo 47",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "TUE, art. 47: Reconoce expresamente la personalidad jurídica de la Unión Europea."
+      }
+    },
+    {
+      "id": 4499,
+      "expectedAnswer": "Artículo 48",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "TUE, art. 48: Distingue procedimientos ordinario y simplificados de revisión de tratados."
+      }
+    },
+    {
+      "id": 4500,
+      "expectedAnswer": "Artículo 49",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "TUE, art. 49: Regula la solicitud de adhesión de un Estado europeo y su procedimiento."
+      }
+    },
+    {
+      "id": 4501,
+      "expectedAnswer": "Artículo 50",
+      "expectedCorrectPosition": 1,
+      "fields": {
+        "explanation": "TUE, art. 50: Regula la notificación de retirada, negociación del acuerdo y eventual reincorporación por el artículo 49."
+      }
+    },
+    {
+      "id": 4502,
+      "expectedAnswer": "Artículo 1",
+      "expectedCorrectPosition": 2,
+      "fields": {
+        "explanation": "CC, art. 1: Enumera ley, costumbre y principios generales del Derecho y sitúa la jurisprudencia como complemento del ordenamiento."
+      }
+    },
+    {
+      "id": 4503,
+      "expectedAnswer": "Artículo 47.2",
+      "expectedCorrectPosition": 3,
+      "fields": {
+        "explanation": "LPACAP, art. 47.2: Declara nulas de pleno derecho las disposiciones administrativas que vulneran normas superiores, entre otros supuestos previstos.",
+        "question": "¿Qué apartado de la Ley 39/2015 declara nulas de pleno derecho las disposiciones administrativas que vulneran la Constitución, las leyes u otras disposiciones de rango superior?"
+      }
+    },
+    {
+      "id": 4504,
+      "expectedAnswer": "Artículo 26",
+      "expectedCorrectPosition": 0,
+      "fields": {
+        "explanation": "Ley del Gobierno, art. 26: Regula la elaboración de anteproyectos de ley, proyectos de real decreto legislativo y normas reglamentarias.",
+        "question": "¿Qué artículo de la Ley 50/1997 regula el procedimiento de elaboración de anteproyectos de ley, proyectos de real decreto legislativo y normas reglamentarias?"
+      }
+    }
+  ],
+  "validation": "Preservar longitud, orden, IDs, respuesta y posición correcta; ninguna modificación de estados o categorías. No tocar otras preguntas.",
+  "sources": [
+    "BOE-A-2017-12902",
+    "BOE-A-2015-11719",
+    "BOE-A-2003-21614",
+    "BOE-A-2012-5730",
+    "BOE-A-1978-31229",
+    "BOE-A-1984-17387",
+    "BOE-A-2015-10565",
+    "BOE-A-1997-25336",
+    "TUE 12016M/TXT",
+    "Código Civil art. 1"
+  ]
+}
