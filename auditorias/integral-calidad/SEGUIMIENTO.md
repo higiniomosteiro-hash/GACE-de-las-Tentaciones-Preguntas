@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **2992 de 4104** preguntas activas. Se han aprobado **2880**, bloqueado **112** y reescrito **2595**. Quedan **1112** sin doble revisión consolidada.
+Doble revisión consolidada de **3032 de 4104** preguntas activas. Se han aprobado **2918**, bloqueado **114** y reescrito **2630**. Quedan **1072** sin doble revisión consolidada.
 
-El registro contiene **79 lotes consolidados**. El último según la cola es el **079**, hasta el ID **2988**.
+El registro contiene **80 lotes consolidados**. El último según la cola es el **080**, hasta el ID **2717**.
 
-El primer lote pendiente de consolidación es el **080** (Derecho Administrativo, Tema 2 · La ley · MAIN y elaboración de normas) y comienza en el ID **2678**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **081** (Derecho Administrativo, Tema 2 · La ley · MAIN y elaboración de normas) y comienza en el ID **2718**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -29,7 +29,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 135 | 8 | 0 | 132 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
-| Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
+| Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 38 | 2 | 60 | 35 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
@@ -121,6 +121,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 - [077](resultados/077.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2887, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2897, 2898, 2899, 2900, 2901, 2902, 2903, 2904, 2905, 2906, 2907, 2908.
 - [078](resultados/078.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 2909, 2910, 2911, 2912, 2913, 2914, 2915, 2916, 2917, 2918, 2919, 2920, 2921, 2922, 2923, 2924, 2925, 2926, 2927, 2928, 2930, 2931, 2932, 2933, 2934, 2935, 2936, 2937, 2938, 2939, 2940, 2941, 2942, 2943, 2944, 2945, 2947, 2948.
 - [079](resultados/079.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 2949, 2950, 2951, 2952, 2953, 2954, 2955, 2956, 2957, 2958, 2959, 2961, 2962, 2963, 2964, 2965, 2966, 2967, 2968, 2969, 2970, 2971, 2972, 2973, 2974, 2975, 2976, 2977, 2978, 2979, 2980, 2981, 2982, 2983, 2984, 2985, 2986, 2987, 2988.
+- [080](resultados/080.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 2678, 2679, 2681, 2682, 2683, 2684, 2685, 2686, 2687, 2688, 2689, 2690, 2691, 2692, 2693, 2694, 2695, 2696, 2697, 2701, 2702, 2703, 2704, 2705, 2706, 2707, 2709, 2710, 2711, 2712, 2713, 2714, 2715, 2716, 2717.
 
 ## Preguntas bloqueadas
 
@@ -236,6 +237,8 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 - ID 2859. El Diario de Sesiones del Senado núm. 68 acredita que el Congreso ya había votado hacia las 12.30 mientras el Senado seguía deliberando antes de votar. La coincidencia del día y la concurrencia de los plenos separados no convierten los votos en simultáneos. Ninguna opción describe íntegramente lo sucedido. Propuesta fuera de este procedimiento: reformular la clave como «Mediante votaciones globales y separadas del Congreso y del Senado el 31 de octubre de 1978». [Lote 076](resultados/076.json)
 - ID 2929. Ambas lecturas confirman la influencia del Consiglio superiore della magistratura italiano, documentado por el CEPC y por el artículo 104 de la Constitución de Italia. El literal protegido dice «Consejo General de la Magistratura» y confunde el nombre con el del órgano español. Propuesta para resolver el bloqueo: «¿Qué órgano italiano sirvió de ejemplo para configurar el órgano de gobierno del Poder Judicial español?», con la opción «El Consejo Superior de la Magistratura italiano» en la posición original. El cambio del literal requiere autorización. [Lote 078](resultados/078.json)
 - ID 2960. «Existencia de un conflicto bélico» puede aludir a un conflicto ajeno a España. Además de las elecciones autonómicas, ese supuesto general permite responder que no concurre el límite constitucional. Propuesta conservando clave e índice: preguntar «¿Qué situación no impide iniciar una reforma constitucional conforme al art. 169 y su remisión al art. 116?» y sustituir el cuarto distractor por «Estar España en tiempo de guerra». [Lote 079](resultados/079.json)
+- ID 2699. El art. 26.5 reserva el plazo de un mes al informe preceptivo que se solicita a otra Administración. El enunciado no precisa esa naturaleza ni delimita el procedimiento aplicable, por lo que también permite considerar la regla general de diez días del art. 80.2 de la Ley 39/2015. Propuesta: «Según el artículo 26.5 de la Ley del Gobierno, ¿en qué plazo se emite un informe preceptivo que se solicita a otra Administración si ninguna norma establece uno distinto?». Conservar la clave literal «1 mes» y su posición. [Lote 080](resultados/080.json)
+- ID 2700. El art. 26.5 reserva el plazo de un mes al informe preceptivo que se solicita a un órgano u organismo dotado de especial independencia o autonomía. El enunciado no precisa esa naturaleza ni delimita el procedimiento aplicable, por lo que también permite considerar la regla general de diez días del art. 80.2 de la Ley 39/2015. Propuesta: «Según el artículo 26.5 de la Ley del Gobierno, ¿en qué plazo se emite un informe preceptivo que se solicita a un órgano u organismo dotado de especial independencia o autonomía si ninguna norma establece uno distinto?». Conservar la clave literal «1 mes» y su posición. [Lote 080](resultados/080.json)
 
 ## Fuentes consultadas
 
@@ -483,7 +486,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1995-24292](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292>) · 10 preguntas.
 - [BOE-A-1995-25444](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444>) · 1 pregunta.
 - [BOE-A-1995-25714](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714>) · 1 pregunta.
-- [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 11 preguntas.
+- [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 51 preguntas.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
 - [BOE-A-1998-19580](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-19580>) · 1 pregunta.
 - [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 36 preguntas.
@@ -498,18 +501,21 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
 - [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 116 preguntas.
-- [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 1 pregunta.
+- [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 2 preguntas.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
-- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 24 preguntas.
+- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 26 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 34 preguntas.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 6 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
 - [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 635 preguntas.
+- [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 1 pregunta.
+- [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 4 preguntas.
 - [BOE-A-2020-7794](<https://www.boe.es/buscar/act.php?id=BOE-A-2020-7794>) · 1 pregunta.
 - [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
 - [BOE-A-2023-23537](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537>) · 2 preguntas.
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 4 preguntas.
+- [BOE-A-2024-3790](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790>) · 2 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
 - [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 6 preguntas.
 - [BOE-A-2026-11848](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848>) · 5 preguntas.

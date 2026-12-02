@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2678,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las iniciativas enumeradas en el encabezamiento y se enfrentan combinaciones próximas de tres tipos de normas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26, encabezamiento y apartado 11)",
+    "revision1": "La regla general cubre anteproyectos de ley, proyectos de real decreto legislativo y normas reglamentarias. Excluir cualquiera de esas categorías contradice el encabezamiento. Los decretos-leyes tienen la aplicación limitada que enumera el apartado 11.",
+    "revision2": "Se aplica el procedimiento general a anteproyectos de ley, proyectos de real decreto legislativo y normas reglamentarias. A y B excluyen una clase incluida, y C sustituye decreto legislativo por decreto-ley, al que solo se aplican ciertos apartados.",
+    "huella": "96b60ac5a28f43a8574727f8ff790c5dc1a877dcdc8ae50d25d2005947ef9848"
+  },
+  {
+    "id": 2679,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la Ley del Gobierno y el momento de la consulta frente al trámite de audiencia y a los informes sobre el proyecto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2 y .6)",
+    "revision1": "La consulta precede a la redacción. Elaborar un borrador, concluir la audiencia o emitir el informe de la Secretaría General Técnica presuponen una fase posterior.",
+    "revision2": "La consulta previa tiene lugar antes de elaborar el texto. Borrador, audiencia sobre el texto e informe SGT pertenecen a momentos posteriores.",
+    "huella": "12406274556eb985c499603edbd758f3edc423368c7b5ae82bef6c7bc06d221f"
+  },
+  {
+    "id": 2680,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El plazo y el cómputo están bien diferenciados y las cuatro alternativas tienen el mismo formato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2 y .6)",
+    "revision1": "El mínimo de consulta previa es quince días naturales. Quince hábiles corresponden al mínimo ordinario de audiencia. Diez naturales y siete hábiles no son el mínimo legal de consulta previa.",
+    "revision2": "El mínimo de consulta previa son quince días naturales. Quince hábiles y siete hábiles pertenecen al régimen de audiencia y diez naturales no es el mínimo legal.",
+    "huella": "d11bc751774ef5290900a7d3a5d4a7ddcff834c07a0e1b54c8527b640a5cd4db"
+  },
+  {
+    "id": 2681,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el tipo de iniciativa y se conservan los canales alternativos, todos plausibles en un procedimiento administrativo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2, párrafo primero)",
+    "revision1": "El precepto remite al portal web del departamento competente. El portal de transparencia, la sede del Consejo de Estado y el BOE tienen otras funciones y no son el soporte señalado.",
+    "revision2": "La Ley del Gobierno exige portal web del departamento competente. Portal general de transparencia, sede del Consejo de Estado y BOE no son el soporte que designa el precepto.",
+    "huella": "9bcd96836e5be4c301daeb1826954f5b15bfbcafc5b27c7f67b3dc753e3c500b"
+  },
+  {
+    "id": 2682,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se unifica el formato de las cuatro clases de alternativas y se distingue la fase de consulta del eventual rango de la norma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2, letra d del contenido de la consulta)",
+    "revision1": "Se recaban posibles soluciones regulatorias y no regulatorias. Limitar la consulta por rango legal, a reglamentos o solo a opciones regulatorias omite una parte exigida del trámite.",
+    "revision2": "Se consulta sobre alternativas regulatorias y no regulatorias. Limitar a rango legal, soluciones normativas o desarrollo reglamentario excluye parte de las alternativas.",
+    "huella": "7cb1351aee19eaebc91b38099410efbc771146db13dd2b0ce6cfcd174029e28c"
+  },
+  {
+    "id": 2683,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la pista gramatical que distinguía la única opción que nombraba directamente un documento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2, motivación de la excepción)",
+    "revision1": "La MAIN debe justificar la causa invocada. Una resolución de inicio, el informe de la Secretaría General Técnica o la exposición de motivos no sustituyen esa justificación específica.",
+    "revision2": "La concurrencia de una causa de omisión debidamente motivada se justifica en la MAIN. Una ficha sin motivación, expediente de inicio o exposición de motivos no la sustituyen.",
+    "huella": "7554ba58098aa2040f4b215d7ae71368138569bd7f7a5f848c3f1b81ce492d68"
+  },
+  {
+    "id": 2684,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la excepción por el alcance parcial y se mantienen alternativas relativas a la extensión de una regulación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2, letra e de las excepciones)",
+    "revision1": "Regular aspectos parciales de una materia está expresamente previsto. Un régimen completo, el alcance multisectorial y el desarrollo general de una ley no constituyen esa causa.",
+    "revision2": "Regular aspectos parciales permite omitir la consulta con motivación. Un régimen completo, el alcance multisectorial o desarrollar generalmente una ley marco no activan por sí solos la excepción de alcance parcial.",
+    "huella": "c797ad03d6913dbe1d47ae1f2dadde51fb97f3b6572a60990ec1dec638f3b36b"
+  },
+  {
+    "id": 2685,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el impacto en la actividad económica del coste presupuestario, las reglas de competencia y las cargas de tramitación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2, letras c y d de las excepciones y motivación)",
+    "revision1": "La letra c exige ausencia de impacto significativo en la actividad económica. La neutralidad presupuestaria, no cambiar reglas de competencia y reducir costes de tramitación no acreditan por sí solas esta causa. La letra d trata separadamente las obligaciones de los destinatarios.",
+    "revision2": "Falta de impacto significativo en la actividad económica es la causa económica expresa. No existe equivalencia automática con la falta de impacto presupuestario, que no cambie competencia o que no haya cargas administrativas relevantes. La falta de obligaciones relevantes constituye otro supuesto.",
+    "huella": "d00f847ba804c2a82043c7504cffdcd4ebcbce8b201921f05ef1e59e22776226"
+  },
+  {
+    "id": 2686,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen cuatro responsables que intervienen en el procedimiento y se eliminan calificativos que anticipaban la incorrección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3, primer párrafo, y .5 y .9)",
+    "revision1": "El centro directivo competente elabora la MAIN. La Secretaría General Técnica informa, la Oficina examina calidad y coordinación, y el titular del departamento eleva determinadas propuestas.",
+    "revision2": "La MAIN la elabora preceptivamente el centro directivo competente. La SGT informa el expediente, la Oficina examina su contenido obligatorio y el ministro proponente no sustituye al centro en la elaboración.",
+    "huella": "560c2b341bea4f5a9a6e7283cd92ed530ca1a35ead3c6c7e3350a47e5d4f0c6d"
+  },
+  {
+    "id": 2687,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se eliminan los adverbios excluyentes de los distractores y se pregunta por la alternativa expresamente exigida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3.a))",
+    "revision1": "La necesidad de una nueva norma debe compararse con no aprobar ninguna regulación. El precepto no impone que en todos los casos se estudie un rango inferior, una modificación de otras normas o un calendario escalonado.",
+    "revision2": "Debe justificarse la necesidad frente a no aprobar regulación. Cambiar rango o redacción y estudiar aportaciones externas no satisfacen por sí solos la comparación mínima.",
+    "huella": "c1e042edfdb1a48de5746ac55d893f4bb8badbb32f2eb6bb0c08dd8ef9408b7a"
+  },
+  {
+    "id": 2688,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan las cuatro opciones en torno al contenido del listado jurídico y se reduce la pista que daba la única formulación positiva.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3.b))",
+    "revision1": "El listado pormenorizado debe identificar las normas que queden derogadas por la entrada en vigor. Un inventario de normas aplicables, un cuadro de modificaciones o un catálogo de disposiciones a desarrollar no cumplen esa exigencia.",
+    "revision2": "Se exige listado pormenorizado de normas derogadas al entrar en vigor la nueva. Relación de afectadas, cláusula genérica o solo reglamentos no satisfacen el contenido.",
+    "huella": "c1eb53ca548501b418bf2689ea621a56ee9821997930c46f0cb8e35f30c5530b"
+  },
+  {
+    "id": 2689,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se proponen métodos de análisis sobre empresas de extensión comparable y se acota a la herramienta expresamente exigida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3.d))",
+    "revision1": "La letra d identifica el test Pyme según la práctica de la Comisión Europea. No exige de modo general una auditoría contable, un estudio de rentabilidad financiera ni una encuesta obligatoria a las asociaciones.",
+    "revision2": "El test Pyme según la práctica de la Comisión Europea forma parte del análisis económico y presupuestario. No hay deber general de coste-beneficio para todas las iniciativas, informe empresarial vinculante o memoria contable en ese precepto.",
+    "huella": "83d12396ca8445e196ea1657311841dd33a14414b16eafd958b60b5b22b43dff"
+  },
+  {
+    "id": 2690,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen formas distintas de evaluar las cargas y se precisa para quién debe estimarse el coste.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3.e))",
+    "revision1": "Se identifican cargas y se cuantifica el coste para la Administración y quienes deban soportarlas, con atención especial a pymes. Identificar sin cuantificar, limitarse al coste interno o aplazar la evaluación incumple la regla.",
+    "revision2": "Deben identificarse las cargas y cuantificarse su coste para Administración y obligados. Identificar sin estimar, medir solo la Administración o aplazar a evaluación posterior son insuficientes.",
+    "huella": "ab95b7bfce2a4b384663c52481323c7564769965142ecfff954a7eb77f26f049"
+  },
+  {
+    "id": 2691,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen ámbitos de análisis comparables y se incorpora el criterio legal de indicadores de partida, resultados e impacto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3.f))",
+    "revision1": "La evaluación considera la eliminación de desigualdades y la igualdad de trato y oportunidades entre mujeres y hombres. El recuento de destinatarios, la distribución territorial de recursos o el coste de las medidas no agotan esa perspectiva.",
+    "revision2": "Se analizan eliminación de desigualdades e igualdad de trato y oportunidades de mujeres y hombres. Porcentaje de destinatarias, solo oportunidades o solo consecuencias presupuestarias no cubren la perspectiva legal.",
+    "huella": "fd828d0993970365db03b53190f852056740739f3571214fb8bd9f22cbd48fa8"
+  },
+  {
+    "id": 2692,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen pares breves de dimensiones climáticas, evitando que la clave sea la única respuesta claramente más corta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.3.h))",
+    "revision1": "Se valora mitigación y adaptación al cambio climático. La compensación, la financiación y el seguimiento aparecen como dimensiones plausibles, pero no sustituyen ninguna de las dos exigidas.",
+    "revision2": "Mitigación y adaptación son las dos perspectivas climáticas. Compensación, competitividad y evaluación ex post pueden relacionarse con otras políticas, pero no son la pareja del precepto.",
+    "huella": "83fdfbbf00ecad3355c018ec937a21e9744a8c3cc7c79ec13ffe684d3d0ca9f4"
+  },
+  {
+    "id": 2693,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija el momento de elevación para aprobación y se ofrecen actuaciones plausibles de planificación sin añadir requisitos inexistentes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a25 (Ley 50/1997, art. 25.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065#a2 (Real Decreto 931/2017, art. 2.1.a.4.º)",
+    "revision1": "La ausencia del plan debe justificarse en la memoria. La normativa no impone aprobación adicional del plan, consulta de treinta días ni suspensión hasta el siguiente plan.",
+    "revision2": "El expediente debe justificar en la MAIN que se eleva una iniciativa no prevista en el Plan. No requiere aprobación previa del órgano del Plan, nueva consulta automática ni espera al siguiente plan.",
+    "huella": "8daeaff7b3735a5898ed7f66d58a4ab999b00a44f224b7bb76ea26fd77cc3e91"
+  },
+  {
+    "id": 2694,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la elevación para decidir los trámites posteriores y se distingue de la elevación para aprobación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.4 y .8)",
+    "revision1": "La primera elevación del apartado 4 se prevé para anteproyectos de ley y proyectos de real decreto legislativo. Incluir reglamentos o decretos-leyes introduce categorías ausentes de ese apartado.",
+    "revision2": "La primera elevación específica corresponde a anteproyecto de ley y proyecto de real decreto legislativo. Reglamentos y decretos-leyes no se incluyen en el apartado 4.",
+    "huella": "bbb785e57fb106c81e2c6b983b0e38f5052550f10d07b9b2c397ba65f904df89"
+  },
+  {
+    "id": 2695,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enfrenta la decisión sobre trámites con otras actuaciones del Gobierno y la tramitación parlamentaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.4, primer párrafo, y .8)",
+    "revision1": "El Consejo decide los trámites posteriores y las consultas, informes y dictámenes convenientes. La aprobación y remisión siguen su régimen propio. La Secretaría General Técnica informa y las Cámaras ordenan su tramitación parlamentaria.",
+    "revision2": "El Consejo decide trámites ulteriores y consultas, dictámenes e informes convenientes y sus condiciones, sin perjuicio de los preceptivos. Aprobación y remisión inmediatas son excepción de urgencia, no regla. No dictamina la constitucionalidad ni fija comparecencias del Congreso en ese trámite.",
+    "huella": "6a8df9521ac5503b971fb181a973e03aa3ceda7bbcbbfcad5fc77c1c3d02306f"
+  },
+  {
+    "id": 2696,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplean órganos reales y se precisa que se trata del examen previo a la elevación para decidir los trámites ulteriores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.4 y .8)",
+    "revision1": "La Comisión General examina la propuesta antes de elevarla al Consejo. La Secretaría General Técnica y la Oficina intervienen por otras vías y la Comisión Delegada no sustituye a la Comisión General en ese trámite.",
+    "revision2": "La Comisión General de Secretarios de Estado y Subsecretarios conoce del texto antes de su primera elevación. SGT y Oficina tienen papel informante distinto; la Comisión no interviene solo después de la sesión.",
+    "huella": "338891ca4f6d4d9b2f6327710a1bb7b12632c65db18ac0fb26d59e66c1919e45"
+  },
+  {
+    "id": 2697,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la dispensa de la primera intervención de la tramitación urgente general y se proponen condiciones alternativas de similar formulación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.4, segundo párrafo) | https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a27 (Ley 50/1997, art. 27)",
+    "revision1": "Por urgencia puede omitirse la primera intervención si ya se practicaron los trámites preceptivos. Haber recabado un informe aislado, contar con una solicitud del centro directivo o haber completado la consulta no equivalen a cumplir todos esos trámites.",
+    "revision2": "La urgencia solo habilita la omisión de primera intervención si se cumplimentaron trámites preceptivos. Consulta o informe de Oficina no sustituyen al resto, y la petición del centro directivo no permite prescindir por sí misma.",
+    "huella": "1577166592e260cabe0c4051b246179da0ebc9ba4b57eb5db47183ab6b50cbd5"
+  },
+  {
+    "id": 2698,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado ya delimita los informes preceptivos, la aplicación supletoria y la excepción del mes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafo segundo)",
+    "revision1": "Diez días es el plazo supletorio ordinario cuando no corresponde el mes. Cinco puede resultar de la reducción urgente, quince es un plazo de otros trámites y un mes corresponde a destinatarios cualificados.",
+    "revision2": "Los informes preceptivos tienen plazo supletorio de diez días cuando la ley no fija otro ni se aplica el supuesto de un mes. Cinco puede resultar en petición urgente, quince es distinto y un mes está excluido.",
+    "huella": "4a0c0cd398c7a6babd7bda17a19715698bb8b62ae72c77523e78e6e433a4aaa2"
+  },
+  {
+    "id": 2699,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El art. 26.5 reserva el plazo de un mes al informe preceptivo que se solicita a otra Administración. El enunciado no precisa esa naturaleza ni delimita el procedimiento aplicable, por lo que también permite considerar la regla general de diez días del art. 80.2 de la Ley 39/2015. Propuesta: «Según el artículo 26.5 de la Ley del Gobierno, ¿en qué plazo se emite un informe preceptivo que se solicita a otra Administración si ninguna norma establece uno distinto?». Conservar la clave literal «1 mes» y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafos segundo y tercero) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a80 (Ley 39/2015, art. 80.1 y 80.2)",
+    "revision1": "La solicitud a otra Administración activa el mes. Diez días es la regla supletoria para otras solicitudes. Quince hábiles y veinte naturales no son los plazos del 26.5 para ese supuesto.",
+    "revision2": "El mes del art. 26.5 se reserva a informes preceptivos solicitados a otra Administración. El original solo dice «informe pedido» y deja abierta su naturaleza. Diez días es plazo general para informes del art. 80.2 LPAC cuando no se aplica regla especial. Quince hábiles y veinte naturales no son la regla.",
+    "huella": "e0dde448d8aaf822bb97b6d03bad52317ea8da7da24122931af2da6028c9224a"
+  },
+  {
+    "id": 2700,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El art. 26.5 reserva el plazo de un mes al informe preceptivo que se solicita a un órgano u organismo dotado de especial independencia o autonomía. El enunciado no precisa esa naturaleza ni delimita el procedimiento aplicable, por lo que también permite considerar la regla general de diez días del art. 80.2 de la Ley 39/2015. Propuesta: «Según el artículo 26.5 de la Ley del Gobierno, ¿en qué plazo se emite un informe preceptivo que se solicita a un órgano u organismo dotado de especial independencia o autonomía si ninguna norma establece uno distinto?». Conservar la clave literal «1 mes» y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafos segundo y tercero) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a80 (Ley 39/2015, art. 80.1 y 80.2)",
+    "revision1": "La especial independencia o autonomía del órgano determina un mes. Diez días es el plazo supletorio general para otros órganos y cinco puede resultar de una petición urgente sobre el plazo ordinario de diez. Quince no es el plazo general del caso.",
+    "revision2": "Se aplica un mes al informe preceptivo de órgano u organismo de especial independencia o autonomía. Sin que el enunciado diga que es preceptivo, también es defendible el plazo general de diez días cuando no opere la regla especial. Quince y cinco días no son la regla general.",
+    "huella": "dbd472da33732be9fe5e052eaf832f7582c333708472f7120092b38d71167f0f"
+  },
+  {
+    "id": 2701,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el máximo de la solicitud motivada del centro directivo y se enfrentan posibles límites de formato comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafo tercero) | https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a27 (Ley 50/1997, art. 27)",
+    "revision1": "El máximo es la mitad del plazo general aplicable, tanto si el plazo ordinario de base es de diez días como si es de un mes. No se restringe a otras administraciones ni se fija en cinco o diez días para todos los casos.",
+    "revision2": "La petición motivada urgente del centro directivo determina un plazo no superior a la mitad del supletorio aplicable. La reducción no se limita a informes de otra Administración y no equivale uniformemente a diez o cinco días.",
+    "huella": "c71361aaeb91798aed9303bc095520de0f92c7d80ccb9c54b876aaed1c6e5e1b"
+  },
+  {
+    "id": 2702,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son órganos que intervienen con otras funciones y sin negaciones que anticipen la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafo cuarto, y .7 y .9) | https://www.boe.es/buscar/act.php?id=BOE-A-2018-50#a2 (Real Decreto 1081/2017, art. 2.1)",
+    "revision1": "La Secretaría General Técnica del ministerio o ministerios proponentes informa obligatoriamente los tres tipos de iniciativas. La Oficina informa sobre calidad. La Subsecretaría y la Abogacía del Estado del departamento tienen otras funciones y no sustituyen ese informe.",
+    "revision2": "La SGT del ministerio o ministerios proponentes informa obligatoriamente anteproyectos, decretos legislativos y proyectos reglamentarios. Oficina y Consejo de Estado cumplen funciones distintas, y la SGT no se reduce a reglamentos.",
+    "huella": "422d44ac4dda316e96188ac7667a2348e9409c89430b1d95af38ce9854a16d03"
+  },
+  {
+    "id": 2703,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita adelantar en el enunciado la mención al régimen de personal que identifica la clave y se precisa que se pregunta por la aprobación previa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafos quinto y séptimo)",
+    "revision1": "La aprobación previa procede por incidencia sobre organización administrativa de la AGE, personal, procedimientos o inspección. El reparto competencial activa un informe de política territorial. La evaluación posterior y las reglas de publicación, por sí solas, no son ese supuesto.",
+    "revision2": "La aprobación previa procede por afectación de organización administrativa de la AGE, régimen de personal, procedimientos o inspección. Reparto competencial puede requerir otro informe territorial. Evaluación ex post y publicación no se enumeran aquí.",
+    "huella": "7d5037ac1e144991dc535ea73efad6ec1cb90509377f5545ce93942e2fa4a2bb"
+  },
+  {
+    "id": 2704,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el hecho que inicia el cómputo y se mantiene la comparación entre cuatro plazos plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafos quinto y sexto)",
+    "revision1": "El art. 26.5 fija quince días sin objeción desde que se reciben la solicitud y los textos definitivos. Diez, veinte y treinta no son el plazo señalado.",
+    "revision2": "Quince días sin objeción desde recepción de solicitud y textos definitivos producen aprobación tácita. Diez es plazo supletorio de informes preceptivos y veinte o treinta no corresponden a esta aprobación.",
+    "huella": "026ed01523aaf373c15b0158e7a54d455012881f2463d8d7935e784a63527181"
+  },
+  {
+    "id": 2705,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el cierre de los informes de la fase de aprobación de la propuesta y se conserva la salvedad relativa al Consejo de Estado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafo quinto, y .8)",
+    "revision1": "Se recaba una vez emitidos los demás informes, con la salvedad del dictamen del Consejo de Estado, y antes de someter la propuesta al órgano competente para promulgarla. Antes de pedir todos los informes, después de haber recibido necesariamente el dictamen o una vez aprobada no son la secuencia legal.",
+    "revision2": "La aprobación se recaba una vez emitidos los demás informes, excepción hecha del dictamen del Consejo de Estado cuando proceda, y antes de someter al órgano competente. Solicitarla al principio, esperar necesariamente al dictamen o hacerlo tras aprobación definitiva contradice esa secuencia.",
+    "huella": "eac2efeb13210e6b3a89713505d3cf649327a762d82d42d97a61ca653798d3dd"
+  },
+  {
+    "id": 2706,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el informe de política territorial frente a otros controles administrativos y se conserva la referencia funcional al ministerio competente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafo séptimo)",
+    "revision1": "La posible afectación del reparto de competencias Estado-comunidades autónomas activa el informe previo. Una modificación de plantillas, un cambio interno o el alcance estatal de una norma no bastan por sí mismos.",
+    "revision2": "El informe territorial es necesario cuando la norma pueda afectar a la distribución de competencias Estado-comunidades autónomas. Ni la aplicación en todo el territorio ni plantilla o régimen ministerial interno sin afectación lo desencadenan.",
+    "huella": "2fe44765b4fc633de26f50a70d3b3504c03bb1c82199d8259bcffd123e637d17"
+  },
+  {
+    "id": 2707,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el motivo que vincula la audiencia a las personas afectadas y se explica la publicación del texto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.6, párrafos primero y segundo)",
+    "revision1": "El apartado 6 se refiere a la afectación de los derechos e intereses legítimos de las personas y menciona expresamente a quienes resulten afectados en sus derechos o intereses legítimos en el segundo párrafo. El impacto empresarial, una derogación y la ausencia del plan no son por sí mismos el presupuesto del trámite.",
+    "revision2": "El precepto manda publicar el texto para audiencia e información cuando afecta derechos e intereses legítimos de las personas. Impacto económico, derogaciones o falta de previsión en Plan no son por sí solos ese presupuesto.",
+    "huella": "ff016f54256743cc16a4ad2a3cebcd68bf0867188a5bd88dd98ddae4c87d13fb"
+  },
+  {
+    "id": 2708,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva la pregunta de memoria que distingue el plazo ordinario de audiencia del plazo de consulta previa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2 y .6)",
+    "revision1": "Son quince días hábiles. Quince naturales corresponde a la consulta previa, diez hábiles no es el mínimo ordinario y tampoco lo son siete naturales.",
+    "revision2": "El mínimo ordinario de audiencia e información públicas es quince días hábiles. Quince naturales corresponde a consulta previa; diez hábiles y siete naturales no son los mínimos ordinarios.",
+    "huella": "53da800feaca55c31fdf3af34159da4964a129365a8dc2e835aff353cf23a692"
+  },
+  {
+    "id": 2709,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por el mínimo del plazo reducido y que la motivación ha de constar en la memoria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.6, párrafo tercero) | https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a27 (Ley 50/1997, art. 27)",
+    "revision1": "El mínimo reducido es siete días hábiles. Cinco naturales y tres hábiles no lo alcanzan. Diez naturales no coincide necesariamente con ese plazo y no es el mínimo legal.",
+    "revision2": "El mínimo reducido es siete días hábiles. Cinco o diez naturales y tres hábiles no reproducen la ley. Exige motivos y constancia en la MAIN y se aplica también con tramitación urgente.",
+    "huella": "ff6ccaed1785f9623b857548738f9dc282ca24fe9747affecb2e14c70c241fe2"
+  },
+  {
+    "id": 2710,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen las causas de dispensa de la audiencia de las de consulta previa y se homogeneiza la formulación de los cuatro supuestos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.2 y .6)",
+    "revision1": "Si el trámite resulta aplicable, solo se puede omitir por graves razones de interés público justificadas. La escasa incidencia económica, el alcance parcial y la ausencia de obligaciones relevantes se contemplan como causas de omisión de consulta previa.",
+    "revision2": "La audiencia puede omitirse por graves razones de interés público que se justifiquen en la MAIN. Falta de impacto económico, regulación parcial y falta de obligaciones relevantes son causas distintas de posible omisión de consulta previa.",
+    "huella": "b7b10c5ee8887015f3e090c248795a90e5b00c3724d993e6360c67a42e075af9"
+  },
+  {
+    "id": 2711,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la distinción entre dictamen preceptivo y solicitud por conveniencia, y se sustituyen fórmulas excluyentes por condiciones comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.7)",
+    "revision1": "Puede recabarse por obligación o conveniencia. Limitarlo al dictamen obligatorio, exigirlo para todo reglamento o supeditarlo a un informe desfavorable de la Secretaría General Técnica recorta o amplía la regla legal.",
+    "revision2": "El dictamen se recaba cuando es preceptivo o conveniente. No se restringe a lo obligatorio, a todos los proyectos reglamentarios ni a informe previo desfavorable de SGT.",
+    "huella": "082405f13b05c206876dcbdf913ba716ab87499cdca9a2dcaea032c8cb368930"
+  },
+  {
+    "id": 2712,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el sometimiento de la propuesta antes de elevarla para aprobación y se ofrecen órganos con otras intervenciones, sin calificativos que anticipen la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.4, .5, .7 y .8)",
+    "revision1": "La propuesta se somete a la Comisión General antes de la elevación para aprobación. La Oficina y la Secretaría General Técnica informan en otros momentos y el Consejo de Estado emite dictamen cuando corresponde.",
+    "revision2": "La Comisión General examina la propuesta antes de elevarla al Consejo para aprobación. Oficina y SGT informan y Consejo de Estado dictamina si procede, sin sustituir decisión ni examen de la Comisión.",
+    "huella": "52d3165f6fe273b8f4acb5c32da43532d384e02a187af59571853713ee6f67dc"
+  },
+  {
+    "id": 2713,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado pregunta por el conjunto de documentos y los distractores combinan piezas reales del expediente sin recurrir a tres respuestas negativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.8) | https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a7 (Ley 19/2013, art. 7.b y d)",
+    "revision1": "La ley exige exposición de motivos y documentación del procedimiento. Remitir solo la memoria, solo informes o solo algunas piezas del expediente omite parte de lo exigido.",
+    "revision2": "Proyecto de ley se remite a Congreso o, en su caso, Senado con exposición de motivos y la documentación de elaboración del art. 7.b y d Ley 19/2013 y su desarrollo. MAIN sola, exposición sola e informes SGT solos son insuficientes.",
+    "huella": "b50c0ab9d95972bfda0895c58d0e44a33619dd54a4034efcf860d9fee2f84327"
+  },
+  {
+    "id": 2714,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el rótulo que utiliza el artículo 26.9 y se menciona separadamente la denominación orgánica completa vigente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.9) | https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790#a1 (Real Decreto 204/2024, art. 1.1, funciones del Ministerio) | https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790#a13 (Real Decreto 204/2024, art. 13.3, adscripción de la Oficina)",
+    "revision1": "La ley dice Ministerio de la Presidencia. Hacienda y Política Territorial tienen otras funciones. El ministerio proponente conserva responsabilidades propias, pero no es el titular de este análisis transversal. La estructura vigente desarrolla la función en el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+    "revision2": "El art. 26.9 dice Ministerio de la Presidencia. Ni Hacienda, ni Política Territorial, ni cada departamento proponente recurren a título propio a ese análisis transversal. La Oficina realiza el examen en la estructura ministerial vigente.",
+    "huella": "00d661d6c4742698f165ab57ffd4d19d05eb763d40ba1aabb60a8bc59e96a1b1"
+  },
+  {
+    "id": 2715,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la función de la Oficina como órgano informante sobre los aspectos enumerados en el artículo 26.9.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-50#a2 (Real Decreto 1081/2017, art. 2.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.9) | https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790#a13 (Real Decreto 204/2024, art. 13.3, adscripción de la Oficina)",
+    "revision1": "La Oficina emite el informe de coordinación y calidad. La Secretaría General Técnica proponente informa conforme al apartado 5, la Comisión General interviene antes de la elevación y el centro directivo redacta la memoria.",
+    "revision2": "La Oficina emite el informe sobre los aspectos del art. 26.9, como técnica, congruencia y MAIN. SGT proponente, Comisión General y centro directivo actúan en elaboración u otros informes, no en esta emisión.",
+    "huella": "069351744bff975fe6d74b2cd996eb2a06166f9da8f462a2c110be483d298bf5"
+  },
+  {
+    "id": 2716,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el momento de solicitar el informe de la Oficina, el momento de emitirlo y la posibilidad de avanzar si transcurre el plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-50#a7 (Real Decreto 1081/2017, art. 7.2 y .5) | https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26 (Ley 50/1997, art. 26.5, párrafo cuarto)",
+    "revision1": "El informe de la Oficina precede por regla general a la solicitud del informe de la Secretaría General Técnica. La aprobación final y el dictamen del Consejo de Estado no determinan esa secuencia. El apartado 5 permite continuar si el plazo vence sin informe.",
+    "revision2": "El informe de Oficina debe ser previo a solicitar el informe SGT. Después de solicitarlo, tras dictamen o simultáneo a aprobación no son el orden normal. Pasado el plazo sin informe, el 7.5 permite continuación.",
+    "huella": "0a62d6a4f4cc926895b74575cf5cd47155360e586f98c1c0b10ca9e21f9a09f7"
+  },
+  {
+    "id": 2717,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el informe cuyo plazo se pregunta y se delimita el supuesto respecto de los reales decretos-leyes y de la tramitación urgente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-50#a7 (Real Decreto 1081/2017, art. 7.5) | https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a27 (Ley 50/1997, art. 27)",
+    "revision1": "El plazo general es quince días. Cinco es la excepción para reales decretos-leyes. Diez días y un mes son plazos de otros informes preceptivos del art. 26.5, y veinte días no es el plazo de la Oficina.",
+    "revision2": "El informe ordinario se elabora en quince días; para reales decretos-leyes cinco. Diez, un mes y veinte no corresponden al plazo general de la Oficina.",
+    "huella": "4f9170ea69915616797c4b4acb81bc55450ede330ef30979bcf8c087083f7364"
+  }
+]
