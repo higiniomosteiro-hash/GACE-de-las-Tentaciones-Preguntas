@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3804 de 4104** preguntas activas. Se han aprobado **3648**, bloqueado **156** y reescrito **3348**. Quedan **300** sin doble revisión consolidada.
+Doble revisión consolidada de **3844 de 4104** preguntas activas. Se han aprobado **3687**, bloqueado **157** y reescrito **3387**. Quedan **260** sin doble revisión consolidada.
 
-El registro contiene **102 lotes consolidados**. El último según la cola es el **102**, hasta el ID **900119**.
+El registro contiene **103 lotes consolidados**. El último según la cola es el **103**, hasta el ID **900159**.
 
-El primer lote pendiente de consolidación es el **103** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900120**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **104** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900160**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -24,8 +24,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [103](en-curso/103-primera-lectura.json) | Primera | 40 de 40 | 900159 | Lectura completa |
-| [103](en-curso/103-segunda-lectura.json) | Segunda | 20 de 40 | 900139 | ID 900140 |
 | [104](en-curso/104-primera-lectura.json) | Primera | 10 de 40 | 900169 | ID 900170 |
 | [104](en-curso/104-segunda-lectura.json) | Segunda | 10 de 40 | 900169 | ID 900170 |
 | [105](en-curso/105-primera-lectura.json) | Primera | 30 de 40 | 900229 | ID 900230 |
@@ -56,7 +54,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 196 | 4 | 0 | 194 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 85 | 1 | 0 | 76 |
-| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 0 | 0 | 300 | 0 |
+| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 39 | 1 | 260 | 39 |
 
 ## Registro por lote
 
@@ -162,6 +160,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [100](resultados/100.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 900034, 900035, 900036, 900037, 900038, 900039, 900040, 900041, 900042, 900043, 900044, 900045, 900046, 900047, 900048, 900049, 900050, 900052, 900053, 900054, 900055, 900056, 900057, 900058, 900059, 900060, 900061, 900062, 900063, 900064, 900065, 900066, 900067, 900068, 900069, 900070, 900071, 900072, 900073.
 - [101](resultados/101.json) · 40 aprobadas, 0 bloqueadas, 31 reescritas. IDs reescritos 900074, 900075, 900076, 900077, 900078, 900079, 900080, 900081, 900082, 900083, 900084, 900086, 900087, 900088, 900089, 900090, 900091, 900092, 900093, 900095, 900097, 900100, 900101, 900102, 900105, 900106, 900109, 900110, 900111, 900112, 900113.
 - [102](resultados/102.json) · 6 aprobadas, 0 bloqueadas, 6 reescritas. IDs reescritos 900114, 900115, 900116, 900117, 900118, 900119.
+- [103](resultados/103.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 900120, 900121, 900122, 900123, 900124, 900125, 900126, 900127, 900128, 900130, 900131, 900132, 900133, 900134, 900135, 900136, 900137, 900138, 900139, 900140, 900141, 900142, 900143, 900144, 900145, 900146, 900147, 900148, 900149, 900150, 900151, 900152, 900153, 900154, 900155, 900156, 900157, 900158, 900159.
 
 ## Preguntas bloqueadas
 
@@ -321,6 +320,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 4659. «Apartarse de la posición parlamentaria» puede referirse al rechazo de la posición común o a la falta de incorporación de enmiendas. En el primer caso se exige unanimidad. Si la Comisión no acepta las enmiendas, el Consejo puede adoptar por mayoría cualificada su propuesta reexaminada sin incorporarlas. Propuesta: «En el antiguo procedimiento de cooperación, ¿qué mayoría necesitaba el Consejo para pronunciarse en segunda lectura si el Parlamento Europeo había rechazado su posición común?». Mantener «Unanimidad» y su posición. [Lote 098](resultados/098.json)
 - ID 4699. El enunciado original permite tanto 28 como 36, pues ambas cifras superan la mitad de los 54 votos. Propuesta: «¿Cuál es el número mínimo de votos necesario para alcanzar la mayoría simple, si los parlamentos nacionales disponen en total de 54 votos?» Conserva la clave «28» y su posición. [Lote 099](resultados/099.json)
 - ID 900051. El enunciado original solo indica la inhabilitación del Rey y la mayoría de edad del heredero. El artículo 59.2 CE exige además que las Cortes Generales reconozcan la imposibilidad del Rey para ejercer su autoridad. Sin ese reconocimiento no se abre la Regencia por esta vía y ninguna alternativa puede asegurarse. Queda bloqueada conforme al ENCARGO. Propuesta: «Si el Rey se inhabilita para ejercer su autoridad, las Cortes Generales reconocen esa imposibilidad y la persona heredera de la Corona es mayor de edad y española, ¿quién asume de inmediato la Regencia?». Se conservan el literal «El Príncipe heredero» y su posición original. [Lote 100](resultados/100.json)
+- ID 900129. El enunciado original pide un conjunto de medidas que el plan «puede incluir». El encabezado del artículo 69.2 permite incluir solo algunas de las medidas. Por tanto, además de la segunda opción, la tercera es admisible si el plan incorpora promoción interna y formación sin prever movilidad forzosa. Propuesta de resolución tras autorización: «¿Qué tres medidas enuncia expresamente el artículo 69.2.d del TREBEP?». Así se pregunta por la enumeración íntegra y se mantiene la clave literal en la segunda posición. [Lote 103](resultados/103.json)
 
 ## Fuentes consultadas
 
@@ -709,7 +709,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 4 preguntas.
 - [BOE-A-2024-3790](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790>) · 2 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
-- [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 6 preguntas.
+- [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 9 preguntas.
+- [BOE-A-2024-8610](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610>) · 13 preguntas.
 - [BOE-A-2026-11848](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848>) · 5 preguntas.
 - [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 73 preguntas.
 - [BOE-A-2026-12037.](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037.>) · 1 pregunta.
@@ -732,7 +733,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1990-18696.](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696.>) · 1 pregunta.
 - [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 6 preguntas.
 - [BOE-A-1994-28970](<https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970>) · 2 preguntas.
-- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 18 preguntas.
+- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 28 preguntas.
 - [BOE-A-1995-8730](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8730>) · 10 preguntas.
 - [BOE-A-1999-10228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-10228>) · 1 pregunta.
 - [BOE-A-1999-8927](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8927>) · 1 pregunta.
@@ -762,7 +763,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 257 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 279 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
@@ -778,7 +779,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2022-4972](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-4972>) · 2 preguntas.
 - [BOE-A-2023-12663](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12663>) · 1 pregunta.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
-- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 31 preguntas.
+- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 56 preguntas.
 - [BOE-A-2023-26452](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26452>) · 2 preguntas.
 - [BOE-A-2024-665](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-665>) · 1 pregunta.
 - [BOE-A-2024-8609](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609>) · 1 pregunta.
