@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2465,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la Ponencia de 1978 y se amplían las adscripciones para distinguir a los cuatro ponentes.",
+    "fuente": "https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (Congreso, Ponencia Constitucional, composición por grupos) | https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (composición oficial, Alianza Popular, UCD, Comunista y Socialista)",
+    "revision1": "Fraga fue el ponente de Alianza Popular. Cisneros era de UCD, Solé Tura del Grupo Comunista y Peces-Barba del Grupo Socialista.",
+    "revision2": "Fraga representó al Grupo Parlamentario de Alianza Popular. Cisneros era de UCD, Solé Tura del Grupo Comunista y Peces-Barba del Socialista. Todos fueron integrantes de la Ponencia y son distractores homogéneos.",
+    "huella": "8560dbf7c11a97d4d84e56f76392dfa150c6f8f4b1eca58adba976322f6b7b16"
+  },
+  {
+    "id": 2466,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el grupo parlamentario que representó a los comunistas en la Ponencia y se distinguen los demás ponentes ofrecidos.",
+    "fuente": "https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (Congreso, Ponencia Constitucional, composición por grupos) | https://blog.congreso.es/1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion/ (Congreso, adscripción política de los siete ponentes) | https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (representación del Grupo Parlamentario Comunista); https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/ (cronología y adscripción PCE)",
+    "revision1": "Solé Tura fue el ponente del Grupo Parlamentario Comunista y el Congreso lo relaciona con PCE (PSUC). Roca fue de Minoría Catalana. Cisneros y Pérez-Llorca, de UCD.",
+    "revision2": "El Congreso identifica a Jordi Solé Tura como ponente del Grupo Parlamentario Comunista. Roca representó a la Minoría Catalana, y Cisneros y Pérez-Llorca, a UCD. Preguntar por representación parlamentaria evita confundir la adscripción a PCE y PSUC con el nombre del grupo.",
+    "huella": "dc5570d06754a33a6802c5ede8c8b1d1537a41de884b0a69c2a0e56f6c609c61"
+  },
+  {
+    "id": 2467,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la denominación parlamentaria Minoría Catalana que emplea el Congreso. Se identifica a Miquel Roca y se conserva la variante del nombre presente en la clave.",
+    "fuente": "https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (Congreso, Ponencia Constitucional, composición por grupos) | https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/ (Congreso, composición inicial y adscripción de Roca al presentar sus votos particulares) | https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (ponencia y representación de la Minoría Catalana); https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=3 (actas, Minoría Vasco-Catalana); https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/ (identificación histórica de Roca)",
+    "revision1": "Roca representó a la Minoría Catalana. El relato parlamentario también habla de la representación de la minoría vasco-catalana. Solé Tura, Herrero y Peces-Barba eran del Grupo Comunista, UCD y Grupo Socialista.",
+    "revision2": "Las actas emplean Minoría Vasco-Catalana y la relación institucional identifica a Miquel Roca Junyent como miembro por la Minoría Catalana. Solé Tura, Herrero de Miñón y Peces-Barba representaron a sus grupos Comunista, UCD y Socialista, respectivamente.",
+    "huella": "8730db3e10b3f4064438a1f62ece841bda3540c814ac83082f4cef75c6486c3f"
+  },
+  {
+    "id": 2468,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el denominador incluye todas las papeletas y se calcula el porcentaje a partir de las cifras de la Junta Electoral Central.",
+    "fuente": "https://www.boe.es/boe/dias/1978/12/22/pdfs/A28934-28934.pdf#page=1 (Acuerdo de la Junta Electoral Central, tabla nacional, fila Totales) | https://blog.congreso.es/6-de-diciembre-del-78/ (Congreso, resultado del referéndum) | https://www.boe.es/boe/dias/1978/12/22/pdfs/A28934-28934.pdf#page=1 (Junta Electoral Central, tabla nacional del referéndum constitucional); https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=1978&idacuerdoinstruccion=25378&idsesion=608&template=Doctrina%2FJEC_Detalle (acta de resultados)",
+    "revision1": "Se registraron 15.706.078 votos favorables y 17.873.301 votantes. El cociente es 87,87 % redondeado a dos decimales. 78, 83 y 93 % no representan el porcentaje sobre el total emitido.",
+    "revision2": "Los sufragios afirmativos fueron aproximadamente el 87,9 % sobre el total de votantes, incluyendo blancos y nulos en el denominador. 78 %, 83 % y 93 % no son aproximaciones razonables a ese porcentaje.",
+    "huella": "e9b7b66f857950623a32ece3da0d8ec9375a2567833a8faf0280a84dc8b842c0"
+  },
+  {
+    "id": 2470,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fundamenta la caracterización del texto como codificado en su estructura de preámbulo, títulos y disposiciones reunidos en un documento oficial. Se ofrecen formas comparables de ordenar normas fundamentales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (texto e índice de la Constitución Española) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (Congreso, «La Constitución de 1978: cifras, fechas y datos de la Constitución más longeva», estructura del texto) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (estructura y publicación de un texto constitucional único); https://www.congreso.es/es/cem/const1978 (aprobación del texto único por las Cortes y ratificación); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (estructura sistemática)",
+    "revision1": "El texto formal de 1978 recoge sistemáticamente el articulado y las disposiciones en una sola Constitución escrita. Los modelos de normas dispersas, compilación exclusivamente consuetudinaria y costumbres flexibles no describen esa forma.",
+    "revision2": "La clasificación formal se deduce de la plasmación escrita y sistemática en un solo texto constitucional. El modelo no es un conjunto de costumbres, ni una ley dispersa y abierta, ni una norma exclusivamente consuetudinaria. «Cerrada» describe aquí la concentración formal del texto constitucional.",
+    "huella": "fc1bf6a88bfc3698e98971a3f567fb8a1c957e866c113e80841923f4bd03ed7b"
+  },
+  {
+    "id": 2471,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia genérica al temario por el criterio de clasificación que el Congreso atribuye a James Bryce.",
+    "fuente": "https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/ (Congreso, «La Constitución y su reforma ordinaria», clasificación de James Bryce) | https://www.cepc.gob.es/publicaciones/monografias/constituciones-flexibles-y-constituciones-rigidas-14 (catálogo oficial del CEPC, monografía de James Bryce); https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/ (clasificación y autoría)",
+    "revision1": "El Congreso identifica a Bryce como autor de la distinción atendiendo al procedimiento de reforma. Kelsen, Hauriou y Dicey son autores plausibles de derecho público, pero el pasaje atribuye esta clasificación a Bryce.",
+    "revision2": "El catálogo acredita la obra de James Bryce y el Congreso le atribuye la distinción por la forma de reforma. Kelsen, Hauriou y Dicey son autores plausibles para una cuestión de doctrina, pero no son los autores de la obra o distinción identificada.",
+    "huella": "b4bbec942770534a9483f8b74c892a3c46fb7e762c800795706404bd5526b723"
+  },
+  {
+    "id": 2472,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye el criterio doctrinal a Bryce y se ofrecen fórmulas alternativas de revisión que tienen relación con constituciones rígidas.",
+    "fuente": "https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/ (Congreso, «La Constitución y su reforma ordinaria», clasificación de James Bryce) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (Constitución Española, art. 167) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (Constitución Española, art. 168) | https://www.cepc.gob.es/publicaciones/monografias/constituciones-flexibles-y-constituciones-rigidas-14 (sinopsis); https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/ (flexibilidad y reforma sin procedimiento especial); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (ejemplo español de especialidad)",
+    "revision1": "Una Constitución flexible puede reformarse por cauces legislativos ordinarios. Exigir referéndum en toda reforma, aprobar en dos legislaturas o prohibir una reforma parcial son restricciones ajenas a esa definición.",
+    "revision2": "Una Constitución flexible puede modificarse por el procedimiento legislativo ordinario. La exigencia de referéndum o dos legislaturas responde a modalidades agravadas, y la imposibilidad de reforma parcial no define la flexibilidad. Los cuantificadores absolutos hacen débiles los tres distractores.",
+    "huella": "724d56eb39078027eb499afa47b8f06e257c15fa1bdf3e9bd9841ba1799624d8"
+  },
+  {
+    "id": 2473,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se comparan artículos numerados y se han contrastado los cuatro textos históricos.",
+    "fuente": "https://www.congreso.es/docu/constituciones/1812/ce1812.pdf#page=100 (Congreso, Constitución de Cádiz, art. 384) | https://www.congreso.es/docu/constituciones/1931/1931_cd.pdf#page=28 (Constitución de 1931, art. 125) | https://www.congreso.es/constitucion/ficheros/historicas/cons_1869.pdf#page=16 (Constitución de 1869, art. 112) | https://www.congreso.es/docu/constituciones/1876/1876_cd.pdf#page=33 (Constitución de 1876, art. 89) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (Constitución Española, art. 169) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (artículos de 1978 y Cádiz); https://www.congreso.es/docu/constituciones/1812/ce1812.pdf#page=100 (art. 384); https://constitucion.congreso.es/estaticos/pdf/historicas/cons_1931.pdf (art. 125); https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/Constitucion1869/detalle/index.html?id=18690607_constitucion (arts. y cierre); https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/Constitucion1876/detalle/index.html?id=18760630_constitucion (art. 89)",
+    "revision1": "Cádiz tiene 384 artículos frente a 169 del texto de 1978. Las de 1931, 1869 y 1876 cierran su numeración ordinaria en los arts. 125, 112 y 89, respectivamente.",
+    "revision2": "La de Cádiz llega al art. 384, frente al 169 de la vigente. La de 1931 termina en 125, la de 1869 es más breve que la de 1978 y la de 1876 llega a 89. Las cuatro constituciones son casos pertinentes.",
+    "huella": "915b426b4c933e84270e5acfb67c8c3eb374a4ff760a98906bc21f98b90b628a"
+  },
+  {
+    "id": 2474,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documenta la denominación en el debate constituyente y se ofrecen etiquetas que distinguen distintas formas de elaboración.",
+    "fuente": "https://www.congreso.es/public_oficiales/L0/SEN/DS/S_1978_067.PDF#page=51 (Diario de Sesiones del Senado, 5 de octubre de 1978, pasaje «Constitución del consenso») | https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (Congreso, Ponencia Constitucional, composición por grupos) | https://www.congreso.es/es/cem/const1978 (descripción en el debate como constitución del consenso); https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional (negociación de la ponencia)",
+    "revision1": "La fórmula Constitución del consenso se usó en el debate de 1978 y describe la participación de fuerzas diversas en la Ponencia. Las opciones otorgada e impuesta se refieren a una decisión unilateral y la opción provisional describe duración, no consenso.",
+    "revision2": "El Congreso documenta que durante el debate se llamó constitución del consenso por la negociación entre fuerzas políticas diversas. Ni otorgada ni impuesta describe el proceso parlamentario y refrendatario, y tampoco fue un texto provisional.",
+    "huella": "5e43b146ed7a259aed17a4cce3af5952f8906dabd6cfcab9ca01d6b943096142"
+  },
+  {
+    "id": 2475,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la atribución al manual por la clasificación doctrinal que emplea el Congreso y se identifica el contenido de los títulos.",
+    "fuente": "https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (Congreso, «La Constitución de 1978: cifras, fechas y datos de la Constitución más longeva», estructura del texto) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (Constitución Española, art. 1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 (Constitución Española, art. 10) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (apartado «Un texto que regula la convivencia», parte dogmática); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (títulos Preliminar y I)",
+    "revision1": "La parte dogmática comprende en esta clasificación principios y valores del Título Preliminar y derechos y deberes del Título I. La orgánica trata instituciones y poderes. Las partes transitoria y derogatoria regulan la transición y la pérdida de vigencia.",
+    "revision2": "La parte dogmática comprende los títulos Preliminar e I en la exposición del Congreso, con principios, valores y derechos. La orgánica articula instituciones; transitoria y derogatoria pertenecen a los bloques finales.",
+    "huella": "3510779c43b467e39619ce2ee11946b29441e1b415c6a8834373d9d9a3b80ca9"
+  },
+  {
+    "id": 2476,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pregunta por una división doctrinal y se fundamenta el contenido orgánico con títulos de instituciones.",
+    "fuente": "https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (Congreso, «La Constitución de 1978: cifras, fechas y datos de la Constitución más longeva», estructura del texto) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (Constitución Española, art. 56) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (Constitución Española, art. 66) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (parte orgánica y organización de poderes); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (títulos II a IX)",
+    "revision1": "La parte orgánica regula instituciones y poderes, entre ellos Corona y Cortes. La parte dogmática trata principios y derechos, el Preámbulo expone fines y la parte transitoria atiende al paso de un régimen a otro.",
+    "revision2": "La parte orgánica regula instituciones y poderes estatales y sus relaciones. La dogmática se centra en principios y derechos, el Preámbulo expone fines generales y las transitorias atienden a situaciones de transición.",
+    "huella": "a4ce12c1d236b60a43f2db6fc4fa8bf1c875ef3831a7aa110fab3f6bbb799b9c"
+  },
+  {
+    "id": 2477,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La categoría y el número son inequívocos y los tres distractores tienen igual formato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cuarta (Constitución Española, disposiciones adicionales primera a cuarta) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (Congreso, «La Constitución de 1978: cifras, fechas y datos de la Constitución más longeva», estructura del texto) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cuarta (disposiciones adicionales primera a cuarta); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (cuatro disposiciones adicionales)",
+    "revision1": "La Constitución contiene cuatro disposiciones adicionales numeradas. Tres excluye la cuarta y cinco y seis añaden disposiciones inexistentes en esa categoría.",
+    "revision2": "El texto tiene cuatro disposiciones adicionales, enumeradas de primera a cuarta. No son tres, cinco o seis. Los distractores son cifras contiguas plausibles.",
+    "huella": "d6de97bcacdb7fedaa2cd318dc0e2b4653c7bb63d00b7e16ffc057b34fbd147c"
+  },
+  {
+    "id": 2478,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la delimitación del texto constitucional y se distingue la disposición propia de la norma de reforma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#novena (Constitución Española, disposiciones transitorias primera a novena) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (disposición transitoria única de la reforma de 2026) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (disposiciones transitorias primera a novena); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (disposición transitoria única de la reforma de 2026); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (nueve transitorias)",
+    "revision1": "El texto contiene nueve transitorias numeradas. La octava no es la última y diez u once contarían disposiciones ajenas a ese texto. La disposición transitoria de la reforma de 2026 pertenece a esa reforma.",
+    "revision2": "El propio texto constitucional tiene nueve transitorias ordinadas. La disposición transitoria única de la reforma de 2026 está en el instrumento de reforma y difiere el efecto de nuevas circunscripciones. Ocho omite una y diez u once agregan disposiciones externas.",
+    "huella": "d80c7e6f5e5125b5ad56121f6b236fc7e36a6717fa9b639c90da85aced2a52ad"
+  },
+  {
+    "id": 2479,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La redacción ya separa el número de disposiciones del número de apartados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#dd (Constitución Española, disposición derogatoria, apartados 1 a 3) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (Congreso, «La Constitución de 1978: cifras, fechas y datos de la Constitución más longeva», estructura del texto) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (disposición derogatoria única, apartados 1 a 3); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (una derogatoria)",
+    "revision1": "Existe una disposición derogatoria. Hay tres apartados dentro de ella, lo que descarta tres como número de disposiciones. Cero y dos contradicen el encabezado único del texto.",
+    "revision2": "La rúbrica «Disposición derogatoria» encabeza tres apartados, no tres disposiciones. Por ello son incorrectas cero, dos y tres.",
+    "huella": "fced57961a1f2278a15e4e7526ff1e53815401dd4c31af4e611b7b750d6828ed"
+  },
+  {
+    "id": 2480,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado ya delimita si el Título Preliminar entra en el recuento. Los distractores son cifras próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Constitución Española, índice de títulos) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (Congreso, «La Constitución de 1978: cifras, fechas y datos de la Constitución más longeva», estructura del texto) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (índice de títulos); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (once títulos contando el Preliminar)",
+    "revision1": "El Título Preliminar se suma a los diez títulos I a X. Diez omite el Preliminar y doce y trece no responden a la estructura oficial.",
+    "revision2": "Hay diez títulos numerados del I al X y un título preliminar. Diez omite el Preliminar y doce y trece no coinciden con la enumeración.",
+    "huella": "419e0c1988d6edd659d5d88136ced7ec40ebe6776ff080b90c07d17be98b6e63"
+  },
+  {
+    "id": 2481,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica por separado cómo se ordenan el artículo 14 y las dos secciones del capítulo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#csegundo (Constitución Española, título I, capítulo segundo, secciones 1.ª y 2.ª) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Título I, capítulo segundo, secciones primera y segunda)",
+    "revision1": "El capítulo II contiene dos secciones. El I regula españoles y extranjeros, el III principios rectores y el IV garantías. Ninguno de estos tres está dividido en dos secciones.",
+    "revision2": "El capítulo segundo, Derechos y libertades, contiene dos secciones con el art. 14 previo a ambas. Los capítulos primero, tercero y cuarto del Título I no tienen esa división.",
+    "huella": "cb78d5522f16e4fa8ef798f40580ff7faf620e14baf5f46f23f41b004db55460"
+  },
+  {
+    "id": 2485,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por normas concretas mencionadas en la lista, con una explicación sobre la derogación previa por la Ley para la Reforma Política.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#dd (Constitución Española, disposición derogatoria, apartado 1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (disposición derogatoria, apartado 1; disposición final y transitoria novena)",
+    "revision1": "La derogatoria deja sin efecto la Ley para la Reforma Política y las anteriores Leyes Fundamentales que enumera en lo que todavía estuvieran vigentes. La final fija la entrada en vigor, la adicional primera trata derechos históricos forales y la transitoria novena aborda la renovación inicial del Tribunal Constitucional.",
+    "revision2": "El apartado 1 de la derogatoria enumera las Leyes Fundamentales que se dejan sin efecto cuando aún subsistieran. La final establece entrada en vigor y publicación; la adicional primera trata derechos históricos forales y la transitoria novena, primera renovación del TC. «Derogó» en la pregunta delata la alternativa.",
+    "huella": "e795de758c2c1cccea494c82d6bfb67b830108bf4d9cc507df569b6d295f7cf2"
+  },
+  {
+    "id": 2486,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pregunta por la iniciativa para promover una reforma constitucional y por la remisión taxativa del artículo 166.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 (Constitución Española, art. 166) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (Constitución Española, art. 87.1 a .3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 (art. 166); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (art. 87.1 a 3)",
+    "revision1": "La iniciativa popular del artículo 87.3 queda fuera de la remisión del artículo 166 a los apartados 1 y 2. Gobierno y Senado figuran en el 87.1 y las Asambleas autonómicas en el 87.2.",
+    "revision2": "La remisión del 166 incluye Gobierno, Congreso, Senado y vías de las asambleas autonómicas de los apartados 1 y 2, pero deja fuera al apartado 3, que regula la iniciativa popular. Las cuatro alternativas son formas plausibles de iniciativa.",
+    "huella": "50c6659da465c7ddddfebd3486e1e2482a53e4d49b185388d0e3502a1bd37eca"
+  },
+  {
+    "id": 2487,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la presentación firmada por diputados de la presentación suscrita por grupos parlamentarios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a146 (Reglamento del Congreso de los Diputados, art. 146.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a146 (Reglamento del Congreso, art. 146.1, texto consolidado); https://www.boe.es/buscar/doc.php?id=BOE-A-2025-15844 (redacción vigente del art. 146.1)",
+    "revision1": "El umbral de miembros de la Cámara es una quinta parte. Una sexta o décima quedan por debajo. Una cuarta es suficiente, pero supera el mínimo. Dos grupos constituyen una vía alternativa.",
+    "revision2": "Una quinta parte de los miembros de la Cámara puede suscribir la proposición. Una sexta y una décima son inferiores; una cuarta podría suscribirla pero no es el mínimo solicitado. La vía alternativa de dos grupos consta expresamente.",
+    "huella": "623de98bdcd5c54191f07f6951e50f1624063bbf5fbb121aea7765551ddee0c6"
+  },
+  {
+    "id": 2488,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado ya pregunta por el mínimo de grupos y permite distinguirlo de los umbrales mayores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a146 (Reglamento del Congreso de los Diputados, art. 146.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a146 (Reglamento del Congreso, art. 146.1, texto consolidado); https://www.boe.es/buscar/doc.php?id=BOE-A-2025-15844 (redacción vigente del art. 146.1)",
+    "revision1": "El artículo 146.1 exige dos grupos para esta vía. Uno es insuficiente. Tres y cuatro pueden superar el mínimo, pero no son el umbral. La quinta parte de los diputados corresponde a otra vía.",
+    "revision2": "Se exigen dos grupos parlamentarios o alternativamente una quinta parte de los miembros de la Cámara. Un grupo por sí solo no cumple la vía de grupos; tres y cuatro superan el número mínimo.",
+    "huella": "f56d79c7920e825c06e26de5b499b5d43455205276b9534290e8d7177ca55181"
+  },
+  {
+    "id": 2489,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El Reglamento establece un umbral de cincuenta senadores de más de un grupo. El enunciado pregunta cuántos pueden presentar la proposición y 55 o 60 también alcanzan ese umbral. Propuesta: «Según el artículo 152 del Reglamento del Senado, ¿cuál es el número mínimo de senadores que pueden presentar una proposición articulada de reforma constitucional, siempre que no pertenezcan todos al mismo grupo parlamentario?». Conservar «50» y las cuatro opciones en sus posiciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a152 (Reglamento del Senado, art. 152)",
+    "revision1": "El 50 es el mínimo reglamentario y 45 queda por debajo. 55 y 60 incluyen al menos cincuenta senadores y pueden cumplir la pluralidad de grupos. El enunciado no pide el mínimo.",
+    "revision2": "El Reglamento fija cincuenta senadores que no pertenezcan a un mismo grupo para presentar una proposición articulada. Cuarenta y cinco quedan por debajo. Cincuenta y cinco y sesenta cuentan como más del mínimo y el enunciado actual sólo pregunta cuántos pueden presentarla.",
+    "huella": "37e85dfe316ee7220d78d4b8a852ffea6c83b04850d60b9f56984487a083c020"
+  },
+  {
+    "id": 2490,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue expresamente la ratificación del principio de reforma tras las elecciones de la votación final del nuevo texto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a159 (Reglamento del Senado, art. 159) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (Constitución Española, art. 168.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a159 (Reglamento del Senado, art. 159); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.2)",
+    "revision1": "La nueva Cámara ratifica por mayoría absoluta de sus miembros. Los dos tercios corresponden al principio de reforma en la Cámara anterior y a la aprobación del texto final en la nueva. Ni tres quintos ni mayoría simple son el umbral de esta ratificación.",
+    "revision2": "El art. 159 exige mayoría absoluta de los miembros de la Cámara recién elegida para ratificar la propuesta. Dos tercios corresponden a aprobación final, tres quintos a la ordinaria y mayoría simple no alcanza el umbral del art. 159.",
+    "huella": "6f6fe339217b0a0b724586256169b2a826131f7fb627e31ea7b1852013bb19af"
+  },
+  {
+    "id": 2491,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El inciso «cuando llega a solicitarse» puede referir la pregunta a una solicitud válida ya presentada. En ese momento la celebración es obligatoria y ninguna opción combina ese carácter con la ratificación vinculante. Propuesta: «Según el artículo 167.3 CE, si se atiende a si es necesaria una solicitud parlamentaria y a los efectos del resultado, ¿qué carácter tiene el referéndum de la reforma ordinaria?». Explicar que lo facultativo es promover la consulta y que, si se solicita válidamente, debe celebrarse para la ratificación. Conservar «Facultativo y vinculante» y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (Constitución Española, art. 167.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a157 (Reglamento del Senado, art. 157, solicitud de referéndum) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (art. 92.1)",
+    "revision1": "El procedimiento ordinario no convoca en todo caso. Cuando una décima parte legitimada lo solicita en plazo, la reforma debe someterse a ratificación. Las tres alternativas consultivas o no vinculantes son falsas. La clave combina rasgos de momentos diferentes sin que el original los delimite.",
+    "revision2": "En la reforma ordinaria, la solicitud es facultativa y, cursada por una décima parte de cualquiera de las Cámaras en plazo, el referéndum debe celebrarse para ratificar. No es consultivo. El enunciado «cuando llega a solicitarse» confunde el carácter facultativo de activarlo con la obligación posterior de celebrarlo. Las opciones obligatorio y consultivo y obligatorio no vinculante son redundantes.",
+    "huella": "4b3e761059e584edd1802fde030238ae96b4eb8b1464dc51e7f6b5a7e0bba3e9"
+  },
+  {
+    "id": 2492,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado identifica la modalidad agravada y las cuatro opciones cruzan de manera homogénea obligatoriedad y eficacia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (Constitución Española, art. 168.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (art. 92.1)",
+    "revision1": "Tras la aprobación parlamentaria el referéndum es preceptivo y ratifica la reforma. Las dos opciones facultativas contradicen la obligación y las dos consultivas contradicen su finalidad ratificadora.",
+    "revision2": "El referéndum de ratificación es preceptivo y vinculante por el 168.3. Facultativo y vinculante corresponde al supuesto del 167.3, preceptivo y consultivo falla en efectos y facultativo y consultivo falla en ambos caracteres.",
+    "huella": "9c1ef9abfc9cd77f1bc3c6f50f7f262cb367ca2be5e688def5acac26dabf15fe"
+  },
+  {
+    "id": 2493,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documenta la iniciativa autonómica y la circunscripción propia, con la fecha de aplicación prevista en la disposición transitoria.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (Reforma de 19 de mayo de 2026, preámbulo, artículo único y disposición transitoria única) | https://www.congreso.es/docu/tramit/LegXV/tramit_pleno20260210_157.pdf#page=1 (Congreso, expediente 101/000002, proposición del Parlamento de las Illes Balears) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 (Constitución Española, art. 13.2 y nota de modificación de 1992) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (Constitución Española, art. 135 y nota de modificación de 2011) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 (reforma del art. 49 de 2024) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (preámbulo y reforma del art. 69.3); https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-5.PDF#page=10 (iniciativa del Parlamento de las Illes Balears, expediente 101/000002)",
+    "revision1": "La proposición del Parlamento balear concluyó con la modificación del art. 69.3 en 2026. Las otras opciones describen reformas reales sobre discapacidad, estabilidad presupuestaria y sufragio municipal de extranjeros, de otro origen.",
+    "revision2": "La iniciativa balear dio lugar a la reforma del art. 69.3 y a circunscripciones separadas de Ibiza y Formentera. Las otras opciones identifican reformas anteriores en 1992, 2011 y 2024. Preguntar en el enunciado por el año 2026 entrega la clave al figurar como año sólo en una opción.",
+    "huella": "c54607a6fa4797310cf6085424da1ad22df8d33aa21ad1a8f63e57be6aba8d73"
+  },
+  {
+    "id": 2494,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son otras fechas reales de tramitación de la misma reforma. Se precisa que se pregunta por la aprobación del Pleno.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (reforma del art. 69.3, fórmula de aprobación parlamentaria, sanción y datos de publicación) | https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-175.PDF#page=72 (Diario de Sesiones del Congreso, núm. 175, pleno del 26 de marzo de 2026, votación final); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (publicación final)",
+    "revision1": "El Congreso aprobó el texto el 26 de marzo. El Senado lo aprobó el 22 de abril, la sanción fue el 19 de mayo y la publicación, el 20 de mayo.",
+    "revision2": "El Pleno del Congreso aprobó el texto la tarde del 26 de marzo de 2026. El 22 de marzo, el 22 de abril y el 26 de abril no son la fecha congresual. El 22 de abril fue la aprobación en el Senado. Las alternativas del 22 de marzo y el 26 de abril caen en domingo y son menos plausibles.",
+    "huella": "379fd33d64faa92c94febbd6335c165af76c03b4f31345ea08c892d7ab4924a2"
+  },
+  {
+    "id": 2495,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enfrentan fechas de distintas fases reales de la reforma y se precisa el órgano que votó el texto.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 (reforma del art. 69.3, fórmula de aprobación parlamentaria, sanción y datos de publicación) | https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_04_22_PLENO&lang=gl_ES (Pleno del Senado de 22 de abril, aprobación de la reforma)",
+    "revision1": "El 22 de abril corresponde a la aprobación del Senado. El 26 de marzo fue la del Congreso, el 19 de mayo la sanción y el 20 de mayo la publicación.",
+    "revision2": "El Senado aprobó la reforma durante la sesión de 22 de abril de 2026. El 26 de marzo corresponde al Congreso y las fechas 22 de marzo y 26 de abril no son la decisión del Senado.",
+    "huella": "a75316bfe0ed1abfa313b33990a0994db94f28fdec11e4aebd5690b9c0ce78f8"
+  },
+  {
+    "id": 2496,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta identifica con precisión el acto relevante. Se mantienen fechas cercanas de formato homogéneo, incluida la de sanción.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 (BOE núm. 43, fecha de publicación y disposición final de entrada en vigor) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 (BOE núm. 43, 17 de febrero de 2024, y disposición final única)",
+    "revision1": "El BOE núm. 43 es de 17 de febrero de 2024. El 15 es la fecha de sanción, el 18 es posterior y el 25 de enero no es una fecha de publicación. La disposición final hace coincidir publicación y vigencia.",
+    "revision2": "La publicación y la entrada en vigor fueron el 17 de febrero de 2024. El 15 de febrero es la fecha de sanción; 18 de febrero y 25 de enero no son la publicación en el BOE. Los distractores comparten formato y se refieren a fechas próximas.",
+    "huella": "2a3f40172eb78afdaa8e0558a54f63e085a25b5b44bd0e299c97900f13eddf92"
+  },
+  {
+    "id": 2637,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibra la distribución entre respuestas afirmativas y negativas, con fundamentos jurídicos distintos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 (Constitución Española, art. 166) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (Constitución Española, art. 87.1 a .3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 (art. 166); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (art. 87.1 a 3)",
+    "revision1": "La remisión del 166 comprende 87.1 y 87.2 y no el 87.3. La presentación en el Senado o el respaldo de 500.000 firmas no cambia la exclusión. Las Asambleas autonómicas también están legitimadas.",
+    "revision2": "El art. 166 remite exclusivamente al 87.1 y 2. Ni tramitar ante el Senado ni reunir quinientas mil firmas activa la iniciativa popular de reforma. Los tres distractores empiezan por sí y la clave es la única negativa.",
+    "huella": "de6b48aad480f660215f37f564f1629f95e78b50f165f59199bf0e46375df933"
+  },
+  {
+    "id": 2638,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto y las alternativas ya distinguen suficientemente los dos procedimientos. Se explicita que la protección se aplica a una modificación parcial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (Constitución Española, art. 168.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (Constitución Española, art. 167.2 y .3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167)",
+    "revision1": "El título II está protegido expresamente por el artículo 168, incluso ante una reforma parcial. El referéndum facultativo y la vía ordinaria con dos tercios del Congreso son del artículo 167. Reformar íntegramente el título II no es condición.",
+    "revision2": "Basta una reforma parcial que afecte al Título II para activar el art. 168. Ni el ordinario con referéndum facultativo ni el ordinario con dos tercios del Congreso sustituyen esta garantía, y no se exige modificar todo el título.",
+    "huella": "f06195c5a81c5e4014dd008f9a39ac2a251a51bfe0cfe152a5da3d8fe8c2754e"
+  },
+  {
+    "id": 2639,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica el acto que inicia el plazo y se identifica el referéndum de ratificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (Constitución Española, art. 167.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3)",
+    "revision1": "El plazo es de quince días desde la aprobación de la reforma por las Cortes. Diez es menor, y veinte y treinta exceden el plazo. Hace falta la solicitud de una décima parte de los miembros de cualquiera de las Cámaras.",
+    "revision2": "El plazo para que una décima parte de cualquiera de las Cámaras solicite el referéndum es de quince días desde la aprobación. Diez, veinte y treinta días no lo son.",
+    "huella": "7fb8c2057905c5dfd5f41b934372bfaad5fe6a7f074e047801d467d96fda9d4a"
+  },
+  {
+    "id": 2820,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La formulación literal y las alternativas de igual estructura son adecuadas para una pregunta de memoria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (Constitución Española, art. 1.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (Constitución Española, art. 9.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (art. 9.3)",
+    "revision1": "El art. 1.1 enuncia libertad, justicia, igualdad y pluralismo político. Las otras opciones sustituyen respectivamente justicia por seguridad, igualdad por solidaridad y pluralismo por participación política.",
+    "revision2": "Los cuatro valores son libertad, justicia, igualdad y pluralismo político. La seguridad aparece como garantía jurídica, y sustituir igualdad por solidaridad o pluralismo por participación se aparta de la enumeración. Los cuatro conjuntos están equilibrados.",
+    "huella": "ae524d30b6ce49c98016b106211cadf14a133f842292b97b2119eb7656c00bb5"
+  },
+  {
+    "id": 2821,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pide una fórmula del artículo 1.1 y se dejan las formulaciones de estructura parecida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (Constitución Española, art. 1.1 y .3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (Constitución Española, art. 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.1 y 3)",
+    "revision1": "El art. 1.1 combina Estado social, democrático y de Derecho. El parlamentarismo se refiere a la forma política del 1.3. La descentralización y la autonomía no forman parte de la definición literal del 1.1.",
+    "revision2": "La fórmula social y democrática de Derecho corresponde al art. 1.1. «Parlamentario» procede de la forma política; «descentralizado» no está en la fórmula y «autonómico» no sustituye a «social». Las cuatro alternativas son plausibles y de longitud similar.",
+    "huella": "609fdbd99a43576ad9d6f556520cdd3915eac96608a28c5e2f28d3dacac25db1"
+  },
+  {
+    "id": 2822,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan las cuatro instituciones como orígenes posibles de los poderes y se elimina la pista de longitud.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (Constitución Española, art. 1.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (Constitución Española, art. 56.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (Constitución Española, art. 66.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (Constitución Española, art. 99) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.2)",
+    "revision1": "Los poderes emanan del pueblo español. La Corona simboliza unidad, las Cortes representan al pueblo y el Congreso interviene en la investidura, pero ninguna de esas tres instituciones es la fuente de los poderes.",
+    "revision2": "Los poderes emanan del pueblo español como titular de la soberanía. Corona, Cortes Generales y Gobierno desempeñan funciones constitucionales propias, pero no son la fuente del conjunto de poderes. La clave actual es visiblemente más breve.",
+    "huella": "39b0959dfe73f92a3d6e361503b2a4f4303b24ac498bcbe04362188281016e4c"
+  },
+  {
+    "id": 2823,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita la exigencia de exactitud y se ofrecen alternativas de construcción comparable sin repetir la literalidad completa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (Constitución Española, art. 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (art. 2)",
+    "revision1": "El artículo 2 fundamenta la CE en la indisoluble unidad de la Nación y habla de patria común e indivisible de todos los españoles. El lugar jurídico de las nacionalidades, las regiones y los Estatutos es distinto.",
+    "revision2": "La cláusula combina unidad indisoluble y patria común e indivisible de todos los españoles. El término Nación española no se sustituye por unidad política de nacionalidades ni unión de regiones, y la garantía no depende de estatutos. Las alternativas compiten en el mismo plano, aunque la última es menos cercana.",
+    "huella": "4eb7dd07e3ef5974c70b8a9f43036616e41216f578b22391a609afee234ae752"
+  },
+  {
+    "id": 2824,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan como distractores distintas combinaciones de principios y categorías territoriales para distinguir el contenido preciso del artículo 2.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (Constitución Española, art. 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 (Constitución Española, art. 137) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a138 (Constitución Española, art. 138) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (art. 2)",
+    "revision1": "El artículo 2 vincula la autonomía de nacionalidades y regiones con su solidaridad. La autonomía municipal y provincial es del art. 137, el equilibrio territorial del 138 y la coordinación administrativa no sustituye a la solidaridad del artículo 2.",
+    "revision2": "El art. 2 garantiza autonomía de nacionalidades y regiones y solidaridad entre todas ellas. Autodeterminación, soberanía de las nacionalidades e independencia constituyen afirmaciones ausentes. Los distractores actuales se alejan visiblemente del marco constitucional.",
+    "huella": "9cd678de7598b6c96a12fdf0ed0f45950d27a07d5fd2a56b53e0ccd91bedafeb"
+  },
+  {
+    "id": 2825,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la pregunta en términos de derecho y deber y se homogeneizan las cuatro combinaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (Constitución Española, art. 3.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (art. 3.1)",
+    "revision1": "El apartado 1 ordena conocer el castellano y da derecho a usarlo. No establece conocerlo como mero derecho ni impone el uso general o en público. Las tres alternativas permutan esos elementos o niegan uno.",
+    "revision2": "Existe deber de conocer el castellano y derecho a usarlo. La opción de uso sin deber omite un elemento, la de conocerlo y deber de usarlo invierte ambos y la de uso público incorpora una limitación y un deber ausentes.",
+    "huella": "6fd89673ea43c0394fd7a55ab4de25d5db67ebf72b5f9ae9eae3280042bddf59"
+  },
+  {
+    "id": 2826,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el instrumento jurídico al que remite directamente el artículo 3.2 y se identifican otras normas plausibles de distinto ámbito.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (Constitución Española, art. 3.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (art. 3.2)",
+    "revision1": "Son los Estatutos. El precepto no remite a un referéndum, a un acuerdo del Consejo de Ministros ni a un régimen estatal único. Una comunidad puede regular el uso de sus lenguas por ley autonómica, pero la remisión constitucional de cooficialidad es estatutaria.",
+    "revision2": "La cooficialidad de las demás lenguas se establece de acuerdo con los estatutos respectivos. Ni referéndum estatal, ni ley orgánica única de lenguas ni acuerdo ministerial figuran en la remisión. Referir el criterio al artículo evita sugerir que el estatuto actúa al margen de la CE.",
+    "huella": "ece3d1d281cdeef4a04985229c67c52af587927a5aab1559e02a5d173f7335b4"
+  },
+  {
+    "id": 2827,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen cuatro formulaciones afirmativas y de extensión comparable. Se mantiene la fórmula constitucional literal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (Constitución Española, art. 3.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (art. 3.3)",
+    "revision1": "El patrimonio cultural se protege y recibe especial respeto. El artículo no menciona una reserva estatal, un deber singular autonómico o la custodia por el legislador.",
+    "revision2": "La riqueza lingüística es patrimonio cultural objeto de especial respeto y protección. Las opciones de protección sin especial respeto, respeto sin protección y reserva exclusiva al Estado omiten o añaden contenido. El enunciado cortado puede convertirse en pregunta independiente.",
+    "huella": "dccd3adb4a3c3bb33cbb61407884ef232b5880789c1f2d48f709c330bcabce63"
+  },
+  {
+    "id": 2828,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La redacción ya identifica la proporción respecto de cada franja, y las opciones cubren las tres posiciones y la hipótesis de anchuras iguales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (Constitución Española, art. 4.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (art. 4.1)",
+    "revision1": "La central amarilla tiene el doble de anchura que cada roja. Ni la roja superior ni la inferior son más anchas. Las tres franjas no tienen igual anchura.",
+    "revision2": "La franja central amarilla tiene el doble de anchura que cada roja. Ninguna roja es la más ancha y las tres no tienen igual anchura. Las rojas superior e inferior son distractores simétricos pero mutuamente excluyentes.",
+    "huella": "9d34e11e61d0bf2b91a6ba9b3412f1c23ce83d56649ffeb3414b7294360f5872"
+  }
+]
