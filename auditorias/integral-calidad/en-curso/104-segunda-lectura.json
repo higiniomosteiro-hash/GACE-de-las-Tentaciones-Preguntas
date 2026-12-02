@@ -2,39 +2,8 @@
   "lote": "104",
   "fase": "segunda_lectura",
   "conciliado": false,
-  "siguiente_id": 900170,
-  "pendientes": [
-    900170,
-    900171,
-    900172,
-    900173,
-    900174,
-    900175,
-    900176,
-    900177,
-    900178,
-    900179,
-    900180,
-    900181,
-    900182,
-    900183,
-    900184,
-    900185,
-    900186,
-    900187,
-    900188,
-    900189,
-    900190,
-    900191,
-    900192,
-    900193,
-    900194,
-    900195,
-    900196,
-    900197,
-    900198,
-    900199
-  ],
+  "siguiente_id": null,
+  "pendientes": [],
   "registros": [
     {
       "id": 900160,
@@ -105,6 +74,216 @@
       "revision2": "Se requiere que conste en la RPT el puesto que vaya a proveerse por funcionario y el de un nuevo contrato laboral fijo. La excepción de la letra f) se refiere a tareas no permanentes mediante contratos de duración determinada con los créditos previstos. OEP y convocatoria no sustituyen ese requisito. «Provisión» no debe entenderse como una regla indiscriminada para movilidad laboral.",
       "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.f)) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21 (Real Decreto-ley 6/2023, art. 109.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a83 (TREBEP, art. 83)",
       "propuesta": "Especificar en el enunciado que se trata de proveer un puesto funcionarial o de formalizar un nuevo contrato laboral fijo. Explicar por qué la excepción temporal no se aplica al puesto fijo del caso."
+    },
+    {
+      "id": 900170,
+      "estado": "aprobada",
+      "revision2": "Las necesidades de nuevo ingreso deben tener asignación presupuestaria. No requieren informe del tribunal, nombramiento previo ni provisión definitiva para su incorporación a la OEP.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1)",
+      "propuesta": "Conservar. Si se reescribe, pedir el requisito presupuestario de la necesidad que se atenderá con personal de nuevo ingreso."
+    },
+    {
+      "id": 900171,
+      "estado": "aprobada",
+      "revision2": "La OEP tiene un plazo básico de ejecución de tres años improrrogables y la ejecución de la convocatoria estatal un máximo de dos años desde su publicación. Las otras opciones invierten los plazos, los hacen prorrogables sin base o toman la convocatoria o el primer ejercicio como inicio incorrecto.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39 (Ley 39/2015, art. 39.2, eficacia supeditada a publicación) | https://dogv.gva.es/datos/2021/06/04/pdf/2021_6261.pdf#page=2 (DOGV núm. 9100, aplicación del plazo a partir de la publicación de la oferta)",
+      "propuesta": "Precisar en el enunciado que el momento de la convocatoria se refiere a su publicación. En la explicación distinguir la obligación de publicar la oferta del cómputo específico del artículo 108.2."
+    },
+    {
+      "id": 900172,
+      "estado": "aprobada",
+      "revision2": "La inclusión de plazas comprometidas comporta convocar los procesos selectivos correspondientes. No supone nombrar interinos, aprobar necesariamente otra RPT ni utilizar un concurso de provisión.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1)",
+      "propuesta": "Conservar. Si se cambian distractores, formularlos como actuaciones posibles de acceso y provisión en paralelo con la clave."
+    },
+    {
+      "id": 900173,
+      "estado": "aprobada",
+      "revision2": "La oferta obliga a convocar sus plazas comprometidas y admite hasta un diez por ciento adicional. No se difieren todas las plazas ni se precisa una segunda oferta idéntica, y las adicionales no sustituyen a las comprometidas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1)",
+      "propuesta": "Mantener la distinción entre obligación de convocar las plazas comprometidas y posibilidad de incluir hasta el diez por ciento adicional."
+    },
+    {
+      "id": 900174,
+      "estado": "aprobada",
+      "revision2": "El incremento de plazas es de hasta el diez por ciento. El siete por ciento alude a la reserva básica de discapacidad y el treinta a la promoción interna estatal. El quince no es el límite adicional del artículo 70.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 (TREBEP, art. 59.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.3 y .4)",
+      "propuesta": "Mantener la referencia a las plazas adicionales de las comprometidas. Distinguir el porcentaje del cupo básico de discapacidad y del cupo estatal que puede tener el mismo número."
+    },
+    {
+      "id": 900175,
+      "estado": "aprobada",
+      "revision2": "El incremento máximo es 24 al calcular el diez por ciento de 240 y el total es 264. 240 prescinde del margen, 250 añade diez plazas y 276 añade un quince por ciento.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1)",
+      "propuesta": "Conservar la base de 240 y preguntar por el total máximo. En la explicación separar el cálculo del incremento y su suma."
+    },
+    {
+      "id": 900176,
+      "estado": "aprobada",
+      "revision2": "El diez por ciento de 150 es 15 y el total es 165. 195 añade un treinta por ciento, 160 añade diez plazas y 150 no utiliza el margen.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1)",
+      "propuesta": "Eliminar del enunciado el porcentaje si se quiere comprobar también el conocimiento del artículo 70.1. Mantener el supuesto y, de forma explícita, la pregunta por el total."
+    },
+    {
+      "id": 900177,
+      "estado": "aprobada",
+      "revision2": "La pregunta pide plazas adicionales, no las totales. El diez por ciento de 150 son 15; 10 confunde porcentaje con plazas y 30 y 45 aplican porcentajes mayores.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1)",
+      "propuesta": "Mantener la diferencia con el total del supuesto anterior. Puede formularse como una comprobación de cuántas plazas más admite el expediente."
+    },
+    {
+      "id": 900178,
+      "estado": "aprobada",
+      "revision2": "El plazo básico improrrogable es de tres años. Un año corresponde a la regla general de la fase de oposición estatal y dos años a la ejecución de la convocatoria estatal. Cuatro años no es el plazo básico.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2)",
+      "propuesta": "Conservar. Es útil explicar la diferencia entre oferta, convocatoria estatal y fase de oposición."
+    },
+    {
+      "id": 900179,
+      "estado": "aprobada",
+      "revision2": "La oferta debe ejecutarse dentro de tres años improrrogables. El texto no concede prórroga motivada ni establece un máximo general de dos años en todas las Administraciones. La regla general de la STS 930/2025 exige el desarrollo íntegro del proceso, por lo que la simple convocatoria no agota el deber.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://sede.gobiernodecanarias.org/boc/boc-a-2026-008-142.pdf#page=6 (BOC 2026/008, anuncio 142, fundamento sobre la STS 930/2025 y el alcance de la ejecución)",
+      "propuesta": "Añadir referencia a la interpretación de la ejecución completa como regla general y mantener separado el plazo específico de la convocatoria estatal."
+    },
+    {
+      "id": 900180,
+      "estado": "aprobada",
+      "revision2": "El punto de partida es la publicación de la OEP, que la hace pública como instrumento previo. La publicación de la convocatoria, la lista de admitidos y el primer ejercicio son actuaciones posteriores del proceso.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39 (Ley 39/2015, art. 39.2, eficacia supeditada a publicación) | https://dogv.gva.es/datos/2021/06/04/pdf/2021_6261.pdf#page=2 (DOGV núm. 9100, aplicación del plazo a partir de la publicación de la oferta)",
+      "propuesta": "Citar los apartados 1 y 2 y la regla sobre eficacia y publicación del artículo 39.2 de la Ley 39/2015. Evitar atribuir al solo artículo 70.1 una fecha inicial que no formula expresamente."
+    },
+    {
+      "id": 900181,
+      "estado": "aprobada",
+      "revision2": "Febrero es el hito de publicación de la oferta. Octubre corresponde a la convocatoria, y las publicaciones de la lista y del nombramiento son actuaciones posteriores, ajenas al inicio del plazo de la OEP.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39 (Ley 39/2015, art. 39.2, eficacia supeditada a publicación) | https://dogv.gva.es/datos/2021/06/04/pdf/2021_6261.pdf#page=2 (DOGV núm. 9100, aplicación del plazo a partir de la publicación de la oferta)",
+      "propuesta": "Presentar el supuesto explícitamente como hipotético y distinguir el plazo básico de la oferta del de la convocatoria estatal."
+    },
+    {
+      "id": 900182,
+      "estado": "aprobada",
+      "revision2": "La OEP o instrumento similar se aprueba anualmente por los órganos de Gobierno. Bienal, semestral y trienal son periodicidades distintas que el TREBEP no establece.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.2)",
+      "propuesta": "Conservar. Usar mayúsculas o minúsculas uniformes con la clave literal."
+    },
+    {
+      "id": 900183,
+      "estado": "aprobada",
+      "revision2": "La aprobación es anual y la publicación corresponde al diario oficial aplicable. La sede electrónica puede servir de publicidad complementaria, pero no sustituye al diario oficial. Tampoco se exige publicación en el BOE para todas las Administraciones ni una periodicidad bienal o trienal.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1 y .2)",
+      "propuesta": "Mantener los dos elementos que se comparan. Explicar que periodicidad anual y plazo de ejecución son conceptos distintos."
+    },
+    {
+      "id": 900184,
+      "estado": "aprobada",
+      "revision2": "La publicación exigida es la del diario oficial correspondiente. Un acta de negociación, la intranet y el registro de personal no sustituyen esa publicación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.2)",
+      "propuesta": "Mantener minúsculas en las cuatro opciones y formular canales de publicación de estructura comparable."
+    },
+    {
+      "id": 900185,
+      "estado": "aprobada",
+      "revision2": "La convocatoria inicial debe publicarse en el mismo año natural que la oferta y se ejecuta en un máximo de dos años desde su publicación. No son doce meses desde la oferta, el año natural siguiente ni tres años para convocar. Un año corresponde a la fase de oposición, con excepción justificada.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Identificar la convocatoria inicial y explicitar que el límite de dos años se cuenta desde la publicación de la convocatoria, no de la OEP."
+    },
+    {
+      "id": 900186,
+      "estado": "aprobada",
+      "revision2": "La OEP puede incorporar medidas derivadas de la planificación de recursos humanos. Las adjudicaciones de destinos, resoluciones de nombramiento y calificaciones se sitúan en fases posteriores de cada proceso.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.3)",
+      "propuesta": "Homogeneizar las mayúsculas y usar la forma de sustantivos en las cuatro alternativas. Mantener el literal en minúscula de la clave."
+    },
+    {
+      "id": 900187,
+      "estado": "aprobada",
+      "revision2": "El artículo 70.3 permite medidas derivadas de la planificación de recursos humanos. Las listas de aprobados, los destinos adjudicados y las calificaciones individuales no se incorporan a la oferta por esa previsión.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (TREBEP, art. 70.1 y .3)",
+      "propuesta": "Puede convertirse en un supuesto sobre una Administración que quiere reunir en el mismo documento las necesidades de ingreso y otras medidas de planificación, sin anticipar la frase de la clave."
+    },
+    {
+      "id": 900188,
+      "estado": "aprobada",
+      "revision2": "La convocatoria inicial de las plazas estatales debe publicarse en el mismo año natural que la oferta. Doce meses, tres años y el año natural posterior no son esa regla. Los tres años corresponden, entre otros supuestos, al límite temporal especial para volver a convocar plazas no cubiertas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Añadir «convocatorias iniciales» al enunciado y distinguir en la explicación la posible nueva convocatoria de plazas ya convocadas y no cubiertas."
+    },
+    {
+      "id": 900189,
+      "estado": "aprobada",
+      "revision2": "Con la premisa de oferta publicada en noviembre de 2026, las convocatorias iniciales deben publicarse dentro del año natural 2026. Las fechas de 2027, el año desde la oferta y el trienio no satisfacen la regla.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Introducir «En un supuesto hipotético» y «convocatorias iniciales». La oferta estatal ordinaria de 2026 se publicó el 7 de mayo, de modo que noviembre es un dato de ejercicio, no esa publicación real."
+    },
+    {
+      "id": 900190,
+      "estado": "aprobada",
+      "revision2": "El plazo máximo de ejecución de la convocatoria estatal es de dos años desde su publicación. Tres años es el plazo básico de ejecución de la OEP y un año corresponde a la fase de oposición salvo causa justificada. Dieciocho meses carece de base en esta regla.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Mencionar en la explicación que el cómputo de los dos años comienza con la publicación de la convocatoria. Mantener el ámbito estatal del artículo 108.2."
+    },
+    {
+      "id": 900191,
+      "estado": "aprobada",
+      "revision2": "Dos años desde la publicación de la convocatoria es el máximo específico. Un año corresponde a la fase de oposición con posible causa justificada. El artículo no fija tres años ni dieciocho meses para ejecutar la convocatoria.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Reducir el distractor «Un año, sin excepción.» a «Un año.» para evitar una pista formal y contrastar el plazo de la oposición con el del proceso."
+    },
+    {
+      "id": 900192,
+      "estado": "aprobada",
+      "revision2": "La publicación de la convocatoria inicia el plazo de dos años. La publicación de la OEP es el hito que determina, entre otras cosas, el año natural de la convocatoria inicial. La aprobación de la lista y el primer ejercicio son actuaciones posteriores que no reinician el plazo.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Precisar en la explicación la diferencia entre publicación de la oferta y de la convocatoria. Las cuatro alternativas son formalmente homogéneas."
+    },
+    {
+      "id": 900193,
+      "estado": "aprobada",
+      "revision2": "El plazo parte de la publicación de la convocatoria. La oferta precede a esa convocatoria, y el fin del plazo de solicitudes y el primer ejercicio constituyen trámites posteriores que no inician su cómputo.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Para distinguirla de 900192, convertir el enunciado en un supuesto que ordene esos cuatro hitos y pregunte cuál inicia el plazo. Mantener literalmente las cuatro alternativas."
+    },
+    {
+      "id": 900194,
+      "estado": "aprobada",
+      "revision2": "La fase de oposición estatal se desarrolla en un año, salvo causa justificada. Dos años corresponde al máximo de ejecución de la convocatoria, tres años al plazo básico de ejecución de la oferta y seis meses no es la regla examinada.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Mantener la excepción en el enunciado y separar en la explicación los plazos del proceso completo y de la oferta."
+    },
+    {
+      "id": 900195,
+      "estado": "aprobada",
+      "revision2": "Para la fase de oposición, un año salvo causa justificada. El curso selectivo del supuesto no cambia este plazo. Dos años se refiere a la ejecución de la convocatoria. La inclusión en la oferta no convierte el plazo en tres años y la norma no impone seis meses.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Identificar expresamente la fase de oposición como objeto de la pregunta y añadir en la explicación cuándo comienza el máximo de dos años de la convocatoria."
+    },
+    {
+      "id": 900196,
+      "estado": "aprobada",
+      "revision2": "La condición exigida es la causa justificada. La petición de un aspirante, un acuerdo inmotivado del tribunal y la existencia de una oferta anterior no acreditan por sí mismos la excepción. Para la oferta estatal de 2026 la causa motivada se justifica ante el departamento competente en función pública.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Conservar la clave. Puede añadirse la concreción del artículo 3.4 del Real Decreto 387/2026 en la explicación con su ámbito temporal."
+    },
+    {
+      "id": 900197,
+      "estado": "aprobada",
+      "revision2": "La opción correcta separa la oposición, ordinariamente de un año, de la ejecución de la convocatoria, con un máximo de dos años a partir de su publicación. La primera alternativa invierte los plazos, la segunda confunde el comienzo con la publicación de la oferta y la cuarta elimina la excepción y computa desde el primer ejercicio.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (RD 387/2026, art. 3.4, convocatorias y plazos)",
+      "propuesta": "Dar a las tres alternativas falsas una extensión comparable y mantener dos afirmaciones en cada una. En la explicación explicitar que «desde la convocatoria» se refiere a su publicación."
+    },
+    {
+      "id": 900198,
+      "estado": "aprobada",
+      "revision2": "La vía de nueva convocatoria queda abierta si no han transcurrido más de tres años desde la publicación de la oferta. Uno y dos años son plazos de la fase de oposición y de ejecución de la convocatoria, y el cuarto año excede el límite. Se requiere informe previo e identificación en la nueva convocatoria.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2)",
+      "propuesta": "Añadir a la explicación que la nueva convocatoria debe identificar las plazas procedentes de convocatorias anteriores y la oferta a la que corresponden."
+    },
+    {
+      "id": 900199,
+      "estado": "aprobada",
+      "revision2": "Después de cuatro años desde la publicación de la oferta no cabe reutilizar sus plazas por esta vía. Identificar la plaza es un requisito adicional que no rehabilita el plazo. El momento de la última convocatoria y la duración de la oposición anterior no modifican el límite.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 (Real Decreto-ley 6/2023, art. 108.2)",
+      "propuesta": "Mantener el hito temporal de la publicación de la oferta y precisar que el supuesto se refiere a una plaza no cubierta al ejecutar la convocatoria anterior."
     }
   ]
 }

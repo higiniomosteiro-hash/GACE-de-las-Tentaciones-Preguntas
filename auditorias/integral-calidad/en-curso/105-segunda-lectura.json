@@ -1,0 +1,230 @@
+{
+  "lote": "105",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": 900230,
+  "pendientes": [
+    900230,
+    900231,
+    900232,
+    900233,
+    900234,
+    900235,
+    900236,
+    900237,
+    900238,
+    900239
+  ],
+  "registros": [
+    {
+      "id": 900200,
+      "revision2": "Contrastadas las cuatro opciones. El informe previo es del departamento competente en función pública. No corresponde al Registro Central de Personal, al Consejo de Estado ni al tribunal de la primera convocatoria.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20",
+      "observaciones": "Mantener el literal «Función Pública» y desarrollar en la explicación que significa departamento con competencias en esa materia. Vincular el informe al plazo legal de nueva convocatoria desde la publicación de la oferta."
+    },
+    {
+      "id": 900201,
+      "revision2": "Contrastadas las cuatro opciones. El trámite del 108.2 es informe previo del departamento competente en función pública. La autorización del primer órgano de selección, el informe de la Comisión Permanente de Selección y la aprobación de puestos por el tribunal no son los trámites previstos.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20",
+      "observaciones": "Acotar a que la nueva convocatoria se efectúa sin que hayan transcurrido más de tres años desde la publicación de la oferta. Que las plazas queden vacantes dentro del plazo no basta para una nueva convocatoria posterior; el precepto denomina «previo» al informe, sin exigir aquí que sea favorable."
+    },
+    {
+      "id": 900202,
+      "revision2": "Contrastadas las cuatro opciones. La convocatoria identifica las plazas procedentes de convocatorias anteriores y la oferta a la que corresponden. Ni una cifra global, ni la fecha de la última prueba, ni los aspirantes identifican esas dos referencias.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20",
+      "observaciones": "Precisar que las plazas quedaron sin cubrir en la ejecución de la convocatoria. Homogeneizar los distractores como pares de datos a identificar, sin «solo» en tres opciones."
+    },
+    {
+      "id": 900203,
+      "revision2": "Contrastadas las cuatro opciones. Se exige identificar las plazas no cubiertas y la oferta de origen. El número agregado, la fecha de la convocatoria anterior y la identidad de personas que no superaron las pruebas no sustituyen esa identificación.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20",
+      "observaciones": "Distinguirla de 900202 con un caso de convocatoria que reúne plazas de varias ofertas y debe trazar a cuál pertenece cada una."
+    },
+    {
+      "id": 900204,
+      "revision2": "Contrastadas las cuatro opciones. El mínimo es 30 % de las plazas de acceso libre. 20 % y 10 % no alcanzan ese umbral, y 7 % es una cifra ajena a la promoción interna asociada al cupo básico de discapacidad.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a59",
+      "observaciones": "Mantener explícito el denominador de plazas de acceso libre y la referencia al ámbito estatal del artículo 108."
+    },
+    {
+      "id": 900205,
+      "revision2": "Contrastadas las cuatro opciones. Con 600 plazas de acceso libre se requieren al menos 180 de promoción interna. 120 y 60 representan 20 % y 10 %; 200 es superior al mínimo y no es su valor.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20",
+      "observaciones": "Es importante preguntar el mínimo exigible. Una cifra superior cumple el porcentaje, pero no es el mínimo."
+    },
+    {
+      "id": 900206,
+      "revision2": "Contrastadas las cuatro opciones. El 30 % de 400 es 120, el mínimo de promoción interna. 28, 80 y 40 representan 7 %, 20 % y 10 %, respectivamente.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20",
+      "observaciones": "Usar «mínimo de plazas de promoción interna que debe incluir la oferta» para evitar denominarlo cupo de discapacidad."
+    },
+    {
+      "id": 900207,
+      "revision2": "Contrastadas las cuatro opciones. Para 1.500 plazas la reserva mínima de discapacidad es 150; dentro de ella se reservan al menos 30 plazas por discapacidad intelectual. 105 es 7 % del total y 3 aplica indebidamente el 2 % a 150; 105 para discapacidad intelectual no es el mínimo.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a59",
+      "observaciones": "Expresar que el 2 % se calcula sobre todas las plazas de la OEP y queda incluido en el cupo general del 10 %, sin añadirse a él."
+    },
+    {
+      "id": 900208,
+      "revision2": "Contrastadas las cuatro opciones. El mínimo total de la Administración del Estado es 10 % por art. 108.4. 7 % es el mínimo básico del TREBEP, 30 % corresponde a promoción interna sobre acceso libre y 2 % al subcupo intelectual sobre el total.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a59",
+      "observaciones": "Formalizar OEP como «oferta de empleo público» o desarrollar la sigla al primer uso. Mantener el ámbito estatal y la reserva total."
+    },
+    {
+      "id": 900209,
+      "revision2": "Contrastadas las cuatro opciones. El 10 % de 800 son 80 plazas, mínimo general de discapacidad. 56 aplica la regla básica del 7 %, 16 es el 2 % del subcupo intelectual y 64 es el 8 % correspondiente al resto si se toma exactamente el mínimo de ambos.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a59",
+      "observaciones": "Mantener que se pregunta por el mínimo total de la Administración del Estado y distinguirlo de los restantes cálculos."
+    },
+    {
+      "id": 900210,
+      "revision2": "Contrastadas las cuatro opciones. El 2 % de todas las plazas es el mínimo de discapacidad intelectual. El 10 % comprende toda discapacidad, el 7 % es el mínimo básico general TREBEP y el 33 % no es el subcupo exigido.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a59",
+      "observaciones": "Indicar que el 2 % queda incluido en el cupo general y se calcula sobre el total ofertado."
+    },
+    {
+      "id": 900211,
+      "revision2": "Contrastadas las cuatro opciones. El 2 % de 800 son 16 plazas. 8 equivale al 1 %, 56 al mínimo básico general del 7 % y 80 al mínimo estatal de toda discapacidad.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a59",
+      "observaciones": "Mantener explícito que son 800 plazas totales de la oferta. La cifra de 16 no se calcula sobre las 80 de discapacidad."
+    },
+    {
+      "id": 900212,
+      "revision2": "Contrastadas las cuatro opciones. El art. 8.1 RD 364/1995 señala el primer trimestre de cada año para la aprobación de la oferta. No establece último trimestre, segundo trimestre ni primer semestre sin concreción.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8",
+      "observaciones": "Mantener «qué prevé el Reglamento» y «en su caso», sin extrapolar a fechas efectivas de ofertas concretas ni a las ofertas específicas del apartado 2."
+    },
+    {
+      "id": 900213,
+      "revision2": "Contrastadas las cuatro opciones. El art. 8.1 atribuye la aprobación al Gobierno, la propuesta al ministro con competencia en Administraciones Públicas y el informe favorable al departamento de Hacienda. Las otras permutaciones atribuyen aprobación al ministro o Secretaría de Estado, alteran proponente o asignan el informe a INAP, Hacienda sin la combinación legal u órgano de selección.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8",
+      "observaciones": "Citar el RD en el enunciado y aclarar las denominaciones originales, Ministro para las Administraciones Públicas y Ministerio de Economía y Hacienda. «Hacienda» y «ministro competente en función pública» son las equivalencias funcionales de la clave."
+    },
+    {
+      "id": 900214,
+      "revision2": "Contrastadas las cuatro opciones. Según 8.1 el informe favorable del Ministerio de Economía y Hacienda precede a la aprobación. No corresponde a la Dirección General de la Función Pública, INAP ni al departamento de adscripción de las plazas.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9",
+      "observaciones": "La Dirección General de la Función Pública emite el informe favorable del art. 9 para las convocatorias de ingreso, que es distinto del acto de aprobación de oferta."
+    },
+    {
+      "id": 900215,
+      "revision2": "Contrastadas las cuatro opciones. El informe de aprobación que exige 8.1 es el de Hacienda. El de Dirección General de la Función Pública es de la convocatoria, por 9; ni la Comisión Permanente de Selección ni la Dirección del INAP informan la aprobación según 8.1.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9",
+      "observaciones": "En la explicación, precisar que para convocar es necesario obtener informe favorable, sin sugerir que Función Pública deba informar favorablemente cualquiera que sea el caso."
+    },
+    {
+      "id": 900216,
+      "revision2": "Contrastadas las cuatro opciones. El art. 8.2 permite excepcionalmente ofertas de empleo público para ámbitos administrativos específicos por necesidades urgentes de incorporación. No las sustituye automáticamente por planes integrales, convocatorias sin oferta previa como regla o planes de movilidad.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8",
+      "observaciones": "Incluir que son ámbitos administrativos específicos y que la previsión es excepcional. Igualar capitalización y estructura de las opciones, preservando la minúscula inicial de la clave con un enunciado de completar si se requiere."
+    },
+    {
+      "id": 900217,
+      "revision2": "Contrastadas las cuatro opciones. Gobierno aprueba la oferta en los términos del art. 8.1, y las convocatorias de ingreso de los departamentos de adscripción requieren informe favorable de la DGFP por 9. Se descartan inversión de funciones, aprobación por INAP y aprobación por Subsecretaría con autorización de la CPS.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9",
+      "observaciones": "Delimitar explícitamente al RD 364/1995 y a la AGE. Desarrollar Dirección General de la Función Pública en la explicación y separar quién convoca del órgano que informa."
+    },
+    {
+      "id": 900218,
+      "revision2": "Contrastadas las cuatro opciones. La Dirección General de la Función Pública informa favorablemente la convocatoria conforme al art. 9. No se asigna a Comisión Permanente de Selección, Dirección del INAP ni Subdirección de Presupuestos.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9",
+      "observaciones": "Aclarar que el departamento de adscripción convoca previo informe favorable de la Dirección General, una vez aprobada la oferta."
+    },
+    {
+      "id": 900219,
+      "revision2": "Contrastadas las cuatro opciones. El art. 9 exige informe favorable de la Dirección General de la Función Pública. El informe de Hacienda es para aprobar la oferta por 8.1, y no se prevé informe favorable del órgano de selección o de la Dirección del INAP.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9",
+      "observaciones": "Diferenciarla de 900218 mediante un supuesto concreto de un departamento que va a convocar el acceso a un cuerpo adscrito a él."
+    },
+    {
+      "id": 900220,
+      "revision2": "Contrastadas las cuatro opciones. Los tres principios del 55.1 son igualdad, mérito y capacidad. Antigüedad y especialización no son sustitutos de capacidad, publicidad figura en 55.2.a y jerarquía no es uno de los tres.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Homogeneizar las mayúsculas de las alternativas para que la clave literal en minúscula no destaque. Identificar los tres como principios constitucionales."
+    },
+    {
+      "id": 900221,
+      "revision2": "Contrastadas las cuatro opciones. El art. 112.2.e añade confidencialidad a independencia y discrecionalidad técnica. No exige publicidad de todas las deliberaciones internas, dependencia jerárquica ni representación sindical.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-24",
+      "observaciones": "Explicar que la imparcialidad y profesionalidad se predican de los miembros y las otras tres garantías de su actuación."
+    },
+    {
+      "id": 900222,
+      "revision2": "Contrastadas las cuatro opciones. La publicidad del art. 55.2.a abarca convocatorias y bases. Ninguna de las opciones que la limita a la convocatoria, lista final o bases generales refleja la extensión de ese inciso.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Evitar que «solo» aparezca en todos los distractores y en ninguno de la clave. Puede preguntarse qué dos documentos quedan alcanzados por la garantía."
+    },
+    {
+      "id": 900223,
+      "revision2": "Contrastadas las cuatro opciones. Si las bases no se hacen públicas, se vulnera específicamente la publicidad de convocatorias y bases. Discrecionalidad, adecuación de pruebas y agilidad corresponden a otros incisos del 55.2.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Concretar que las bases no se publicaron por ninguna vía para evitar dudas si existe remisión a bases previamente publicadas."
+    },
+    {
+      "id": 900224,
+      "revision2": "Contrastadas las cuatro opciones. El art. 55.2.d establece independencia y discrecionalidad técnica. El precepto no impone representación sindical, libertad de modificar bases ni subordinación jerárquica de la calificación.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Homogeneizar las cuatro opciones en pares comparables. Presentar la discrecionalidad dentro de ley y bases."
+    },
+    {
+      "id": 900225,
+      "revision2": "Contrastadas las cuatro opciones. La independencia y discrecionalidad técnica protegen la valoración del tribunal frente a la imposición descrita. Publicidad y transparencia no son la garantía del 55.2.d; agilidad y adecuación se recogen en f y e, respectivamente.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Explicar que el órgano seleccionador queda sometido a legalidad y bases, aun cuando disponga de un margen de apreciación técnica."
+    },
+    {
+      "id": 900226,
+      "revision2": "Contrastadas las cuatro opciones. El 55.2.e exige relación del contenido selectivo con las funciones o tareas a desarrollar. No con experiencia de los miembros del órgano, provisión del primer destino o puestos de cuerpos ajenos a la convocatoria.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Identificar que es acceso al empleo público y homogeneizar las opciones para que la minúscula inicial de la clave no delate la respuesta."
+    },
+    {
+      "id": 900227,
+      "revision2": "Contrastadas las cuatro opciones. La adecuación entre contenido del proceso y funciones o tareas es la garantía del 55.2.e. Imparcialidad y profesionalidad son del inciso c, publicidad del a e independencia y discrecionalidad técnica del d.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a55",
+      "observaciones": "Usar un caso de ejercicios desvinculados de las tareas para evaluar la identificación de la garantía, en vez de repetir en el enunciado la estructura de la respuesta."
+    },
+    {
+      "id": 900228,
+      "revision2": "Contrastadas las cuatro opciones. La accesibilidad garantiza específicamente igualdad de oportunidades en acceso según 112.2.d. Transparencia, imparcialidad y discrecionalidad técnica son garantías distintas de los incisos a y e.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-24",
+      "observaciones": "Citar el apartado y usar un enunciado de completar o alternativas en minúscula para preservar la clave literal sin pista de capitalización."
+    },
+    {
+      "id": 900229,
+      "revision2": "Contrastadas las cuatro opciones. El 112.2.d enuncia la accesibilidad como garantía de igualdad de oportunidades. Confidencialidad y discrecionalidad se refieren a los órganos de selección por e, y agilidad al funcionamiento del proceso por c.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-24",
+      "observaciones": "Diferenciarla de 900228 con un supuesto de barreras de uso de un canal de participación o de los medios de selección."
+    }
+  ]
+}

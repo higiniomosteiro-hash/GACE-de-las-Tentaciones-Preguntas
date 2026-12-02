@@ -1,0 +1,608 @@
+{
+  "lote": "106",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": null,
+  "pendientes": [],
+  "registros": [
+    {
+      "id": 900240,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Reformula como decisión de planificación de la selección y ofrece medidas administrativas cercanas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a56 BOE, TREBEP art. 56.2–3",
+      "revision1": "El 56.2 exige prever la selección de empleados debidamente capacitados; la formación posterior, idéntico nivel en todos los puestos y restringir por vecindad no satisfacen esa obligación.",
+      "changes": {
+        "question": "En el ámbito territorial de una comunidad autónoma con dos lenguas oficiales, ¿qué debe prever la Administración para cubrir los puestos conforme al artículo 56.2 del TREBEP?",
+        "explanation": "La Administración debe prever la selección de empleados debidamente capacitados para los puestos de esos territorios. Los requisitos específicos han de guardar una relación objetiva y proporcionada con las funciones.",
+        "options": [
+          "la formación lingüística solo después de la incorporación",
+          "la selección de personal debidamente capacitado para esos puestos",
+          "la exigencia de idéntico nivel lingüístico con independencia de las tareas",
+          "la reserva de los puestos a quienes tengan la vecindad administrativa"
+        ]
+      }
+    },
+    {
+      "id": 900241,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierte la pregunta casi idéntica a la anterior en una aplicación a dos puestos con funciones distintas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a56 BOE, TREBEP art. 56.2–3",
+      "revision1": "La obligación del 56.2 es prever capacitación. No obliga a nivel idéntico, no permite reserva por vecindad y no excluye la capacitación de la selección.",
+      "changes": {
+        "question": "Una Administración convoca en una comunidad con dos lenguas oficiales una plaza de atención presencial y otra de apoyo interno. ¿Qué obligación común establece el artículo 56.2 del TREBEP?",
+        "explanation": "Cada proceso debe prever la selección de personal capacitado para el puesto. A la hora de concretar requisitos específicos, el artículo 56.3 exige que guarden una relación objetiva y proporcionada con las funciones y las tareas."
+      }
+    },
+    {
+      "id": 900242,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Centra la pregunta en el vínculo funcional y en cómo se formulan los requisitos específicos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a56 BOE, TREBEP art. 56.3",
+      "revision1": "El precepto requiere objetividad, proporción y formulación abstracta y general. La apreciación individual, desvincularlos del puesto o establecerlos para una persona concreta contradice el texto.",
+      "changes": {
+        "question": "Si una Administración añade requisitos específicos a los generales de acceso, ¿cómo deben ser según el artículo 56.3 del TREBEP?",
+        "explanation": "Los requisitos deben guardar una relación objetiva y proporcionada con las funciones y las tareas. Se deben formular de manera abstracta y general.",
+        "options": [
+          "proporcionados a la categoría y concretados individualmente para cada aspirante",
+          "objetivos, proporcionados y formulados abstracta y generalmente",
+          "objetivos, aunque desvinculados de las funciones del puesto",
+          "proporcionados, pero formulados para una persona determinada"
+        ]
+      }
+    },
+    {
+      "id": 900243,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se incorpora una situación concreta para distinguir del ítem sobre enunciación de la regla.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a56 BOE, TREBEP art. 56.3",
+      "revision1": "Una condición personal ajena a tareas incumple 56.3. La conveniencia subjetiva, el presupuesto como único vínculo y la discrecionalidad posconvocatoria tampoco cumplen el requisito.",
+      "changes": {
+        "question": "Una convocatoria exige que los aspirantes hayan residido dos años en el municipio, sin que esa circunstancia guarde relación alguna con las tareas. ¿Qué criterio del artículo 56.3 del TREBEP incumple la convocatoria?",
+        "explanation": "Los requisitos específicos deben basarse en las funciones y tareas que se van a desempeñar y formularse con carácter abstracto y general."
+      }
+    },
+    {
+      "id": 900244,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisa alcance de la regla funcionarial y mejora la alternativa sobre puestos reservados.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61979CJ0149_SUM#page=1 EUR-Lex, TJCE, Comisión/Bélgica, asunto 149/79, reserva de puestos",
+      "revision1": "Art. 57.1 permite igualdad con españoles con exclusión funcional. Ni solo laboral, ni igualdad sin excepción ni promoción interna son el régimen general.",
+      "changes": {
+        "question": "¿Cuál es el régimen general que establece el artículo 57.1 del TREBEP para el acceso de nacionales de otros Estados de la Unión Europea como personal funcionario?",
+        "explanation": "Rige la igualdad de condiciones con los españoles, con la excepción prevista para los puestos vinculados al ejercicio del poder público o a la salvaguardia de intereses públicos en los términos del artículo 57.1.",
+        "options": [
+          "solo como personal laboral fijo",
+          "en igualdad en todos los puestos, incluidos los legalmente reservados",
+          "en igualdad con españoles, salvo excepciones legales",
+          "solo mediante promoción interna"
+        ]
+      }
+    },
+    {
+      "id": 900245,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "El supuesto distingue acceso en igualdad de dispensas legislativas y reservas por funciones.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61979CJ0149_SUM#page=1 EUR-Lex, TJCE, Comisión/Bélgica, asunto 149/79, reserva de puestos",
+      "revision1": "Se parte de puesto no reservado y deben cumplirse requisitos restantes. Estatuto no restringe al contrato laboral ni exige dispensa previa, residencia española o promoción interna.",
+      "changes": {
+        "question": "Una ciudadana italiana reúne los requisitos de una convocatoria para un puesto funcionarial cuyas tareas no están reservadas por el artículo 57.1 del TREBEP. ¿Cómo puede participar?",
+        "explanation": "El artículo 57.1 permite a los nacionales de otros Estados miembros acceder como personal funcionario a puestos no reservados en igualdad de condiciones con los españoles.",
+        "options": [
+          "Puede acceder en igualdad de condiciones que los españoles si cumple los demás requisitos.",
+          "Solo puede participar si la plaza se ofrece como personal laboral.",
+          "Necesita una dispensa de nacionalidad acordada por ley.",
+          "Solo puede participar por promoción interna."
+        ]
+      }
+    },
+    {
+      "id": 900246,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Diferencia el tenor del TREBEP de la interpretación restrictiva de la excepción europea por funciones.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61979CJ0149_SUM#page=1 EUR-Lex, TJCE, Comisión/Bélgica, asunto 149/79, reserva de puestos",
+      "revision1": "La clave reproduce las dos funciones del 57.1; no basta trabajo administrativo, atención a público ni un complemento. El concepto europeo de empleo en la administración se aplica restrictivamente en función de las tareas.",
+      "changes": {
+        "question": "Según el tenor del artículo 57.1 del TREBEP, ¿con qué funciones se vincula la excepción al acceso de nacionales de otros Estados miembros como funcionarios?",
+        "explanation": "El Estatuto atiende a si el empleo, directa o indirectamente, implica participar en el ejercicio del poder público o en funciones de salvaguardia de intereses del Estado o de las Administraciones. La reserva se interpreta restrictivamente conforme a la jurisprudencia europea.",
+        "options": [
+          "gestión de expedientes o atención al público en cualquier puesto",
+          "pertenencia a un cuerpo funcionarial o desempeño de tareas de apoyo",
+          "manejo interno de datos o tramitación de cualquier expediente administrativo",
+          "ejercicio del poder público o salvaguardia de intereses públicos"
+        ]
+      }
+    },
+    {
+      "id": 900247,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "El supuesto compara dos títulos distintos de acceso y deja claras las clases de puesto.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1 y .4",
+      "revision1": "La nacional francesa accede al puesto funcionarial no reservado por 57.1 y el residente legal al laboral por 57.4; quedan descartadas las tres opciones que excluyen o invierten esos accesos.",
+      "changes": {
+        "question": "Una ciudadana francesa aspira a un puesto funcionarial sin reserva de nacionalidad. Una persona de un tercer Estado con residencia legal en España aspira a un puesto laboral. ¿Qué permite el artículo 57 del TREBEP?",
+        "explanation": "La nacional de otro Estado miembro puede acceder al puesto funcionarial no reservado en igualdad de condiciones. La residencia legal en España permite acceder como personal laboral en los términos del apartado 4."
+      }
+    },
+    {
+      "id": 900248,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Homogeneiza las alternativas y diferencia separación de hecho y separación de derecho.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1–2",
+      "revision1": "El art. 57.2 exige que no exista separación de derecho cualquiera que sea la nacionalidad. Ni separación de hecho, ni duración mínima ni empadronamiento son condiciones de ese precepto.",
+      "changes": {
+        "question": "Para acogerse al régimen del artículo 57.2 del TREBEP como cónyuge de una persona española o nacional de otro Estado de la Unión, ¿qué condición matrimonial exige la ley?",
+        "explanation": "La extensión se aplica con independencia de la nacionalidad del cónyuge siempre que no exista separación de derecho.",
+        "options": [
+          "no estar separado de hecho",
+          "acreditar una duración mínima de cinco años de matrimonio",
+          "acreditar empadronamiento en el mismo domicilio",
+          "no estar separado de derecho"
+        ]
+      }
+    },
+    {
+      "id": 900249,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Presenta el caso desde la perspectiva del hecho excluyente y sustituye una alternativa con referente ambiguo.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.2",
+      "revision1": "La separación de derecho excluye por el vínculo matrimonial. Nacionalidad distinta, matrimonio reciente y ausencia de descendientes comunes no impiden la extensión por sí solos.",
+      "changes": {
+        "question": "Una persona de un tercer Estado quiere acogerse al artículo 57.2 del TREBEP por su matrimonio con una persona española. ¿Qué circunstancia impide la extensión por esa vía?",
+        "explanation": "El artículo 57.2 excluye la extensión al cónyuge separado de derecho. La regla se aplica con independencia de su nacionalidad.",
+        "options": [
+          "Estar separado de derecho.",
+          "Tener una nacionalidad distinta de la de su cónyuge.",
+          "Haber contraído matrimonio hace menos de un año.",
+          "No tener descendientes comunes."
+        ]
+      }
+    },
+    {
+      "id": 900250,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "El original pregunta qué descendientes pueden acogerse sin acreditar dependencia. Las opciones de menores de 16 y de 18 describen también descendientes comprendidos en el grupo de menores de 21 cuando se cumplen las demás condiciones. Propuesta: pedir el límite exacto de edad hasta el que no se exige dependencia, con la clave «menores de 21 años» en su posición actual.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.2",
+      "revision1": "El tenor enumera a todos los menores de 21 y a los mayores dependientes. Menores de 16 y menores de 18 son subconjuntos que también podrían satisfacer la proposición del original; menores de 25 sin más incluye supuestos que no cumplen.",
+      "changes": {}
+    },
+    {
+      "id": 900251,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conserva una pregunta sobre la regla completa para distinguirla del ítem del umbral.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.2",
+      "revision1": "El artículo incluye menores de 21 o mayores de dicha edad dependientes y descarta límite de 18 o 25 y exclusión por edad sin atender a dependencia.",
+      "changes": {
+        "question": "Cumplidas las demás condiciones del artículo 57.2 del TREBEP, ¿qué regla de edad y dependencia se aplica a los descendientes?",
+        "explanation": "La extensión comprende a los menores de veintiún años y a los mayores de esa edad que sean dependientes, en los términos del artículo 57.2."
+      }
+    },
+    {
+      "id": 900252,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Circunscribe el supuesto a lo que habilita por sí misma la residencia legal.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.4 y .5",
+      "revision1": "Residencia legal en España permite acceso como personal laboral. Carrera, interinidad y eventual no quedan comprendidos en la habilitación del 57.4.",
+      "changes": {
+        "question": "¿A qué clase de personal puede acceder por su sola condición de residente legal en España una persona extranjera no comprendida en los apartados 1 a 3 del artículo 57 del TREBEP?",
+        "explanation": "El artículo 57.4 permite acceder como personal laboral en igualdad de condiciones con los españoles. Deben cumplirse los demás requisitos de la convocatoria.",
+        "options": [
+          "personal funcionario de carrera",
+          "personal funcionario interino",
+          "personal laboral",
+          "personal eventual"
+        ]
+      }
+    },
+    {
+      "id": 900253,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica la regla a quien valora dos convocatorias y contrasta dos tipos de relación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1–5",
+      "revision1": "Al cubrirse dos puestos con estatuto distinto, el supuesto no apunta a funcionario ni de carrera ni interino. El apartado 4 habilita la vía laboral en igualdad.",
+      "changes": {
+        "question": "Una persona con residencia legal en España carece de una habilitación de los apartados 1 a 3 del artículo 57 del TREBEP. Le interesan una plaza laboral y una funcionarial. ¿A cuál puede acceder por su condición de residente legal?",
+        "explanation": "La residencia legal en España permite el acceso como personal laboral en igualdad de condiciones con los españoles. El apartado 4 no extiende por sí solo esa habilitación a la plaza funcionarial.",
+        "options": [
+          "Personal funcionario de carrera si la plaza está abierta a nacionales de la Unión Europea.",
+          "Personal laboral, en igualdad de condiciones que los españoles.",
+          "Personal funcionario interino si la plaza es temporal.",
+          "Personal funcionario y personal laboral por igual."
+        ]
+      }
+    },
+    {
+      "id": 900254,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conserva la reserva formal de ley y contrasta órganos convocantes, negociadores y reguladores.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.5",
+      "revision1": "El TREBEP exige una ley de Cortes Generales o de asamblea legislativa autonómica para eximir por interés general. Resolución, acuerdo de mesa y orden reglamentaria no satisfacen la reserva.",
+      "changes": {
+        "question": "¿Mediante qué instrumento puede eximirse, por razones de interés general, del requisito de nacionalidad para acceder como personal funcionario?",
+        "explanation": "El artículo 57.5 del TREBEP reserva esa exención a una ley de las Cortes Generales o de una asamblea legislativa autonómica."
+      }
+    },
+    {
+      "id": 900255,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Identifica el ámbito del mínimo estatal y distingue el cupo de vacantes del objetivo de plantilla.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 BOE, RDL 6/2023 art. 108.4 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946 BOE, RD 387/2026, art. 4",
+      "revision1": "Siete por ciento básico, diez del art. 108.4 y dos de efectivos. Las alternativas invierten las cifras, confunden el objetivo y la reserva o usan el umbral individual de discapacidad.",
+      "changes": {
+        "question": "¿Qué combinación distingue el mínimo de reserva de vacantes en el TREBEP, el mínimo de la Administración del Estado que se rige por el artículo 108.4 del RDL 6/2023 y el objetivo de plantilla?",
+        "explanation": "La reserva básica de vacantes es al menos del 7 % y la estatal en ese ámbito, del 10 %. Ambos marcos fijan el objetivo de alcanzar progresivamente el 2 % de los efectivos y prevén reservar al menos el 2 % de las plazas ofertadas para discapacidad intelectual.",
+        "options": [
+          "La reserva básica es al menos 7 %, la estatal al menos 10 % y el objetivo de efectivos es 2 %.",
+          "La reserva básica es al menos 10 %, la estatal al menos 7 % y el objetivo de efectivos es 2 %.",
+          "La reserva básica es al menos 2 %, la estatal al menos 7 % y el objetivo de efectivos es 10 %.",
+          "La reserva básica es al menos 7 %, la estatal al menos 10 % y el objetivo de efectivos es 7 %."
+        ]
+      }
+    },
+    {
+      "id": 900256,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Separa la norma básica de los mínimos sectoriales y del objetivo de presencia en plantilla.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 BOE, RDL 6/2023 art. 108.4",
+      "revision1": "El mínimo básico es 7 %. El 10 % corresponde al ámbito del art. 108.4; el 2 % es objetivo de plantilla y mínimo reservado para discapacidad intelectual. El 5 % no es el mínimo básico del TREBEP.",
+      "changes": {
+        "explanation": "El artículo 59.1 fija un mínimo básico del 7 % de vacantes. En la Administración del Estado a la que se aplica el artículo 108.4 del RDL 6/2023, el mínimo es el 10 %."
+      }
+    },
+    {
+      "id": 900257,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "La condición de estar sujeta a la regla básica no excluye que la Administración esté sujeta además al mínimo estatal del 10 %, por lo que 35 y 50 plazas pueden corresponder a mínimos aplicables en distintos ámbitos. Propuesta: preguntar cuántas plazas exige como mínimo el 7 % del artículo 59.1 en 500 vacantes, sin otras reglas de reserva. Mantiene «35 plazas.» y su posición.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20 BOE, RDL 6/2023 art. 108.4 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946 BOE, RD 387/2026, art. 4",
+      "revision1": "El resultado básico es 35; para una Administración del Estado cubierta por el art. 108.4 es al menos 50. El enunciado no identifica la Administración ni restringe el cálculo a la regla básica; 10 y 25 no resultan de esos mínimos.",
+      "changes": {}
+    },
+    {
+      "id": 900258,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Separa la magnitud de plantilla de porcentajes de la oferta o del grado individual.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1",
+      "revision1": "El objetivo de efectivos es 2 %, no 7 % básico de vacantes, 10 % estatal de vacantes ni 33 % de grado individual.",
+      "changes": {
+        "question": "¿En qué porcentaje de los efectivos totales de cada Administración cifra el artículo 59.1 del TREBEP el objetivo progresivo de presencia de personas con discapacidad?",
+        "explanation": "El objetivo es alcanzar progresivamente el 2 % de los efectivos totales de cada Administración Pública. El cupo mínimo de reserva en la oferta de empleo público es una magnitud diferente."
+      }
+    },
+    {
+      "id": 900259,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingue mediante un caso la obligación de ofertar plazas y el objetivo de efectivos reales.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1",
+      "revision1": "El objetivo del artículo es 2 % sobre efectivos de cada Administración. Siete y diez aluden a reservas de vacantes en regímenes distintos; 2 % de plazas ofertadas no es objetivo de plantilla.",
+      "changes": {
+        "question": "Un informe de personal propone medir si se ha alcanzado el objetivo del artículo 59.1 del TREBEP contando solo las plazas de la última oferta de empleo público. ¿Cómo debe formularse el objetivo?",
+        "explanation": "El objetivo se calcula sobre los efectivos totales de la Administración. El 2 % de las plazas ofertadas para discapacidad intelectual es una regla distinta, relativa a la oferta."
+      }
+    },
+    {
+      "id": 900260,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisa la vía del reconocimiento de grado y el alcance de las asimilaciones de la ley vigente.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4 BOE, art. 4.2 RDL 1/2013 en redacción de la Ley 4/2026 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a2 BOE, RD 2271/2004 art. 2.1",
+      "revision1": "El grado reconocido de referencia es al menos 33. Treinta, diez y siete faltan al umbral; el 7 % corresponde al cupo básico de plazas. Ley 4/2026 introdujo asimilación de la situación de dependencia solo en ámbitos expresamente previstos.",
+      "changes": {
+        "question": "Si la discapacidad se acredita mediante el reconocimiento de un grado, ¿cuál es el umbral general para el cupo reservado al que remite el artículo 59.1 del TREBEP?",
+        "explanation": "El artículo 4.2 del RDL 1/2013 fija como referencia un grado reconocido del 33 % o superior. Las asimilaciones de ese artículo se aplican en sus respectivos ámbitos y condiciones.",
+        "options": [
+          "igual o superior al 7 %",
+          "igual o superior al 30 %",
+          "igual o superior al 33 %",
+          "igual o superior al 65 %"
+        ]
+      }
+    },
+    {
+      "id": 900261,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierte el segundo ítem del 33 % en un caso de inclusión del punto de corte.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4 BOE, art. 4.2 RDL 1/2013 en redacción de la Ley 4/2026 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.1",
+      "revision1": "Un grado reconocido del 33 % alcanza el umbral. Excluir el grado exacto o fijar 10 o 65 contradice el párrafo primero del art. 4.2.",
+      "changes": {
+        "question": "En el cupo de la oferta de empleo público, una aspirante acredita un grado de discapacidad exactamente del 33 %. ¿Qué umbral general de grado reconocido explica si cumple ese requisito?",
+        "explanation": "El artículo 4.2 del RDL 1/2013 incluye el grado reconocido del 33 %. Para obtener plaza también hay que superar el proceso y acreditar la compatibilidad con las tareas, conforme al artículo 59.1 del TREBEP."
+      }
+    },
+    {
+      "id": 900262,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingue ajustes del desarrollo de las pruebas de cambios en el nivel exigido.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a8 BOE, RD 2271/2004 art. 8",
+      "revision1": "Tiempos y medios se ajustan razonablemente. Rebaja automática, exención general y sustitución de ejercicios por méritos no se derivan de la obligación.",
+      "changes": {
+        "question": "¿Qué ajustes deben preverse para que las personas con discapacidad puedan realizar las pruebas selectivas conforme al artículo 59.2 del TREBEP?",
+        "explanation": "La Administración debe establecer las adaptaciones y los ajustes razonables necesarios de tiempos y medios para la selección. Los ajustes facilitan la realización de las pruebas en igualdad de condiciones.",
+        "options": [
+          "reducciones automáticas de la nota mínima",
+          "ajustes razonables de tiempos y medios",
+          "exenciones generales de ejercicios",
+          "sustitución automática de las pruebas por valoración de méritos"
+        ]
+      }
+    },
+    {
+      "id": 900263,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Diferencia dos momentos de la adaptación en un caso práctico.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59 BOE, TREBEP art. 59.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a8 BOE, RD 2271/2004 art. 8 | https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a10 BOE, RD 2271/2004 art. 10",
+      "revision1": "El 59.2 combina ajustes en selección con adaptaciones tras superarla. Limitar a tiempo, limitar al puesto o sustituir ajustes por rebajas ignora parte de la obligación.",
+      "changes": {
+        "question": "Una aspirante necesita apoyos para realizar las pruebas y podría requerir una adaptación del puesto si supera el proceso. ¿Qué medidas prevé el artículo 59.2 del TREBEP?",
+        "explanation": "Durante el proceso pueden establecerse ajustes de tiempos y medios. Una vez superado, la Administración adapta el puesto a las necesidades acreditadas de la persona."
+      }
+    },
+    {
+      "id": 900264,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Homogeneiza las alternativas y precisa la incorporación por orden de puntuación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a3 BOE, RD 2271/2004 art. 3.2 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946 BOE, RD 387/2026, art. 4",
+      "revision1": "El art. 3.2 prevé inclusión según puntuación si aprueba ejercicios y queda sin plaza en el cupo, con mejor nota que otros del general. No implica plaza adicional, repetición ni permanencia en el cupo hasta otra oferta.",
+      "changes": {
+        "question": "En un proceso ordinario de ingreso, una aspirante del cupo de discapacidad supera los ejercicios, queda sin plaza en su cupo y obtiene más puntos que aspirantes del turno general. ¿Qué le corresponde hacer al amparo del artículo 3.2 del RD 2271/2004?",
+        "explanation": "La aspirante debe ser incluida en el turno general por su orden de puntuación.",
+        "options": [
+          "permanecer en su cupo hasta la siguiente oferta",
+          "obtener una plaza adicional fuera del número convocado",
+          "integrarse en el turno general por puntuación",
+          "repetir los ejercicios con el turno general"
+        ]
+      }
+    },
+    {
+      "id": 900265,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se compara el contenido de pruebas y listas en la convocatoria ordinaria.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a3 BOE, RD 2271/2004 art. 3.2–3 | https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a8 BOE, RD 2271/2004 art. 8 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946 BOE, RD 387/2026, art. 4",
+      "revision1": "El contenido es idéntico con ajustes y existe inclusión en acceso general por puntuación en el supuesto previsto. Listas procesales diferenciadas y conclusión con relación única son compatibles; ni descuentos ni convocatorias independientes obligatorias.",
+      "changes": {
+        "question": "Según el artículo 3 del RD 2271/2004, ¿cómo se coordinan los turnos general y de discapacidad en una convocatoria ordinaria?",
+        "explanation": "El contenido de las pruebas es idéntico, sin perjuicio de las adaptaciones del artículo 8. El reglamento permite la inclusión por puntuación en el turno general cuando se dan las condiciones del artículo 3.2 y prevé una relación final única."
+      }
+    },
+    {
+      "id": 900266,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Corrige el régimen verbal de la explicación y separa desiertas de promoción y acceso libre.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a5 BOE, RD 2271/2004 art. 5.2 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946 BOE, RD 387/2026, art. 4",
+      "revision1": "En promoción interna las vacantes reservadas desiertas se acumulan al turno ordinario de esa promoción. Otra oferta, turno libre y cupo intelectual no son su destino por este precepto.",
+      "changes": {
+        "question": "En la Administración General del Estado, ¿a qué turno deben acumularse las plazas reservadas a personas con discapacidad que quedan desiertas en un proceso de promoción interna conforme al artículo 5.2 del RD 2271/2004?",
+        "explanation": "Las plazas desiertas se acumulan a las del turno ordinario de promoción interna. La OEP de 2026 también distingue este supuesto de las plazas desiertas en el acceso libre.",
+        "options": [
+          "el siguiente proceso de nuevo ingreso",
+          "el turno general de acceso libre",
+          "el cupo de discapacidad intelectual de la siguiente oferta",
+          "el turno ordinario de promoción interna"
+        ]
+      }
+    },
+    {
+      "id": 900267,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica el destino de las vacantes desiertas a una convocatoria que reúne acceso libre y promoción.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a5 BOE, RD 2271/2004 art. 5.2 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946 BOE, RD 387/2026, art. 4",
+      "revision1": "Aunque los procesos se convoquen conjuntamente, las reservas desiertas de promoción se acumulan a su turno ordinario. La acumulación a libre, diferimiento necesario o amortización no proceden.",
+      "changes": {
+        "question": "La AGE convoca conjuntamente acceso libre y promoción interna. Quedan desiertas tres plazas del cupo de discapacidad en promoción interna. ¿Qué destino establece para ellas el artículo 5.2 del RD 2271/2004?",
+        "explanation": "Las tres plazas se acumulan a las del turno ordinario del proceso de promoción interna, aunque ambos procesos se hayan convocado conjuntamente."
+      }
+    },
+    {
+      "id": 900268,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Especifica tipo de convocatoria, motivos acreditados y alcance del cambio.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a9 BOE, RD 2271/2004 art. 9",
+      "revision1": "El convocante puede alterar mínimamente el orden en ámbito fijado y con razones acreditadas. Cambiar toda la clasificación, reasignar fuera del ámbito y elegir sin justificación quedan fuera de la regla.",
+      "changes": {
+        "question": "Tras superar una convocatoria ordinaria con plazas reservadas para personas con discapacidad, una aspirante acredita dificultades de desplazamiento. ¿Qué puede solicitar al elegir destino conforme al artículo 9 del RD 2271/2004?",
+        "explanation": "Puede pedir una modificación mínima de la prelación en la elección de destino dentro del ámbito territorial de la convocatoria. El órgano convocante decide si está justificada y limita el cambio a lo necesario.",
+        "options": [
+          "una alteración general de la clasificación del proceso",
+          "una elección preferente de puestos fuera del ámbito territorial de la convocatoria",
+          "una adjudicación preferente para cualquier destino sin valoración de la justificación",
+          "una alteración mínima del orden de prelación"
+        ]
+      }
+    },
+    {
+      "id": 900269,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Separa la solicitud motivada del órgano que asume la implementación y la financiación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a10 BOE, RD 2271/2004 art. 10.1–2",
+      "revision1": "Ministerio u organismo de adscripción valora, ejecuta y financia. Tribunal, INAP y órgano evaluador de discapacidad no sustituyen al organismo de destino.",
+      "changes": {
+        "question": "Una funcionaria con discapacidad pide adaptar el puesto solicitado y adjunta el informe del órgano competente. ¿Quién asume la valoración, la realización y la financiación de los ajustes que procedan?",
+        "explanation": "El artículo 10.2 del RD 2271/2004 atribuye esas tres tareas al ministerio u organismo de adscripción del puesto. Pueden aplicarse las ayudas o subvenciones disponibles.",
+        "options": [
+          "El ministerio u organismo de adscripción valora, realiza y financia las adaptaciones que procedan.",
+          "El órgano de selección, por haber evaluado a la aspirante.",
+          "El órgano técnico que emitió el informe de compatibilidad.",
+          "El Instituto Nacional de Administración Pública, cualquiera que sea el destino."
+        ]
+      }
+    },
+    {
+      "id": 900270,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Usa alternativas con tipos de órgano diferenciados.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.1",
+      "revision1": "Los órganos de selección son colegiados. El artículo 60.1 no permite órganos unipersonales, meramente consultivos ni fundados en representación.",
+      "changes": {
+        "question": "¿Cómo se organizan los órganos de selección del artículo 60.1 del TREBEP respecto al número y la actuación de sus miembros?",
+        "explanation": "Son órganos colegiados. Su composición debe respetar la imparcialidad y la profesionalidad de sus miembros y tender a la paridad.",
+        "options": [
+          "unipersonales como regla general",
+          "unipersonales con vocales consultivos",
+          "colegiados solo en procesos con más de una prueba",
+          "colegiados"
+        ]
+      }
+    },
+    {
+      "id": 900271,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Identifica el ámbito estatal y la fuente de las exclusiones adicionales al régimen básico.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-27 BOE, art. 115.2 RDL 6/2023",
+      "revision1": "El art. 115.2 excluye a alto cargo, funcionario interino y laboral no fijo, todos incluidos en la premisa. Las alternativas con uno o dos sujetos omiten exclusiones estatales.",
+      "changes": {
+        "question": "Para un órgano de selección de la Administración General del Estado se propone a una persona con consideración de alto cargo, a una funcionaria interina y a un empleado laboral no fijo. ¿Quiénes están excluidos por el artículo 115.2 del RDL 6/2023?",
+        "explanation": "El artículo 115.2 excluye expresamente a los tres. En la regulación básica del artículo 60.2 del TREBEP aparecen los funcionarios interinos junto al personal de elección o designación política y el eventual."
+      }
+    },
+    {
+      "id": 900272,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantiene una pregunta por el objetivo del artículo y sustituye opciones de otro tema.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.1",
+      "revision1": "El TREBEP expresa una tendencia a la paridad entre mujer y hombre. No limita a presidencia, no prescribe alternancia y no exige igualdad numérica exacta en cualquier composición.",
+      "changes": {
+        "question": "¿A qué objetivo de composición por sexos deben tender los órganos de selección conforme al artículo 60.1 del TREBEP?",
+        "explanation": "El artículo 60.1 establece que se tenderá a la paridad entre mujeres y hombres en el órgano de selección. Su composición debe ajustarse a la imparcialidad y la profesionalidad.",
+        "options": [
+          "la igualdad exacta en el número de miembros de cada sexo en todos los órganos",
+          "la alternancia por sexo en la presidencia entre convocatorias sucesivas",
+          "la paridad limitada a la presidencia y a la secretaría",
+          "la paridad entre mujeres y hombres"
+        ]
+      }
+    },
+    {
+      "id": 900273,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingue imparcialidad y profesionalidad de la forma de expresar el objetivo de paridad.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.1",
+      "revision1": "El artículo exige imparcialidad y profesionalidad y señala una tendencia a la paridad. La igualdad numérica exacta universal, limitar la paridad a cargos y prescindir de profesionalidad contradicen la fórmula.",
+      "changes": {
+        "question": "Al constituir un órgano de selección, ¿cómo se combinan los criterios profesionales y de composición por sexos en el artículo 60.1 del TREBEP?",
+        "explanation": "La composición debe respetar la imparcialidad y la profesionalidad de los miembros. El mismo precepto establece que se tenderá a la paridad entre mujeres y hombres."
+      }
+    },
+    {
+      "id": 900274,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Presenta alternativas paralelas para distinguir exclusión e hipotéticas dispensas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.2",
+      "revision1": "La prohibición alcanza a los interinos con independencia de titulación o acuerdo y no hay salvedad de suplencia en el artículo 60.2.",
+      "changes": {
+        "question": "¿Qué regla establece el artículo 60.2 del TREBEP para incorporar a funcionarios interinos como miembros de órganos de selección?",
+        "explanation": "El artículo 60.2 excluye expresamente a los funcionarios interinos de estos órganos.",
+        "options": [
+          "admisión por acuerdo unánime del órgano",
+          "admisión si cuentan con la titulación adecuada",
+          "exclusión expresa",
+          "admisión exclusivamente en calidad de suplentes"
+        ]
+      }
+    },
+    {
+      "id": 900275,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Plantea un nombramiento concreto de vocal en un órgano de selección.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.2",
+      "revision1": "La exclusión de interinos opera para todos los puestos de integrante y no se salva por titulación, antigüedad ni ajenidad al cuerpo convocado.",
+      "changes": {
+        "question": "Una Administración propone a una funcionaria interina como vocal porque tiene la titulación requerida y pertenece a una escala distinta de la convocada. ¿Puede ser miembro del órgano según el artículo 60.2 del TREBEP?",
+        "explanation": "La prohibición se aplica a los funcionarios interinos cualquiera que sea el puesto de miembro que se les proponga."
+      }
+    },
+    {
+      "id": 900276,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Centra las alternativas en formas de integrar el órgano como miembro.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.2 y .3",
+      "revision1": "El personal eventual no puede formar parte. Limitar el cargo a vocal, hacerlo suplente o actuar sin voto no convierte en posible su incorporación como integrante.",
+      "changes": {
+        "question": "¿Qué regla establece el artículo 60.2 del TREBEP sobre la pertenencia del personal eventual a órganos de selección?",
+        "explanation": "El personal eventual está expresamente excluido como integrante de los órganos de selección.",
+        "options": [
+          "Puede formar parte como vocal sin desempeñar la presidencia",
+          "Puede formar parte como suplente",
+          "Puede formar parte como miembro con voz sin voto",
+          "No puede formar parte"
+        ]
+      }
+    },
+    {
+      "id": 900277,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica la prohibición a una designación individual con titulación, separando elegibilidad y forma de pertenencia.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.2–3",
+      "revision1": "El eventual queda excluido incluso si es vocal, actúa a título individual o cumple titulación. El art. 60.3 no convierte a personas excluidas en elegibles.",
+      "changes": {
+        "question": "Una empleada eventual reúne la titulación exigida y se propone que actúe a título individual como vocal. ¿Puede integrar el órgano conforme al artículo 60.2 del TREBEP?",
+        "explanation": "Actuar a título individual es la regla general de pertenencia del artículo 60.3. El artículo 60.2 excluye expresamente al personal eventual."
+      }
+    },
+    {
+      "id": 900278,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingue el nombramiento personal de la representación de quien lo propone.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.3",
+      "revision1": "Se pertenece a título individual en todos los casos. Representar al cuerpo, sindicato o persona que efectuó el nombramiento contradice el artículo.",
+      "changes": {
+        "question": "¿A qué título pertenece cada integrante a un órgano de selección según el artículo 60.3 del TREBEP?",
+        "explanation": "Cada integrante pertenece al órgano a título individual y no en representación ni por cuenta de otra persona o entidad.",
+        "options": [
+          "en representación del cuerpo de procedencia",
+          "en representación del personal que participa en el proceso",
+          "en representación de quien efectúa el nombramiento",
+          "a título individual"
+        ]
+      }
+    },
+    {
+      "id": 900279,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Plantea un mandato de una entidad proponente y pregunta por la forma de pertenencia.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a60 BOE, TREBEP art. 60.1 y .3",
+      "revision1": "Las instrucciones no se amparan en una relación de representación. La pertenencia individual alcanza a presidencia, vocales y otros miembros; el art. 60.3 excluye las otras tres opciones.",
+      "changes": {
+        "question": "Una entidad propone a un miembro de un tribunal de selección y pretende darle instrucciones de voto como si este fuera su representante. ¿Qué regla establece el artículo 60.3 del TREBEP?",
+        "explanation": "La pertenencia se ejerce a título individual, con independencia de quién haya promovido la designación. El integrante no ocupa el puesto como representante de la entidad."
+      }
+    }
+  ]
+}

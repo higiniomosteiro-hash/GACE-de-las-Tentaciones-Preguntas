@@ -2,18 +2,8 @@
   "lote": "104",
   "fase": "primera_lectura",
   "conciliado": false,
-  "siguiente_id": 900170,
+  "siguiente_id": 900180,
   "pendientes": [
-    900170,
-    900171,
-    900172,
-    900173,
-    900174,
-    900175,
-    900176,
-    900177,
-    900178,
-    900179,
     900180,
     900181,
     900182,
@@ -208,6 +198,153 @@
           "La inscripción en el registro de personal sustituye en ambos casos la inclusión en la RPT."
         ],
         "explanation": "Los puestos deben figurar detallados en la RPT para su provisión por personal funcionario o para formalizar nuevos contratos laborales fijos. El artículo contempla una excepción para ciertas tareas no permanentes mediante contratación temporal con cargo a los créditos que señala."
+      }
+    },
+    {
+      "id": 900170,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Pregunto por el requisito de financiación y confronto cuatro situaciones presupuestarias próximas. Mantengo el nivel de memoria.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "Se exige asignación presupuestaria. Una previsión sin crédito, la ausencia de dotación hasta nombrar y el uso de una dotación ajena no cumplen la regla.",
+      "changes": {
+        "question": "¿Qué requisito presupuestario deben reunir las necesidades de personal de nuevo ingreso para incluirse en la oferta de empleo público según el TREBEP?",
+        "options": [
+          "previsión de financiación futura sin crédito asignado",
+          "asignación presupuestaria",
+          "dotación presupuestaria solo después del nombramiento",
+          "financiación con cargo a créditos destinados a un fin distinto"
+        ],
+        "explanation": "El artículo 70.1 incluye en la OEP o instrumento similar las necesidades de recursos humanos con asignación presupuestaria que se cubran mediante personal de nuevo ingreso."
+      }
+    },
+    {
+      "id": 900171,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "Bloqueo. Los dos plazos son correctos, pero la clave atribuye a todo el marco básico un dies a quo expreso desde la publicación de la OEP. Los artículos 70.1 y 70.2 no lo precisan: uno fija el plazo y el otro la publicidad. La STS 930/2025 fija el alcance de la ejecución íntegra, excluye el cómputo de su cuestión casacional y emplea la aprobación al razonar. La publicación sí es un anclaje en regulaciones específicas, como el artículo 48.4 gallego. Propongo contrastar el plazo de ejecución de una OEP gallega con el plazo de una convocatoria estatal, e identificar la publicación de cada una, conservando el literal y su posición. Otra vía sería omitir el dies a quo del TREBEP, previa autorización de cambio de clave.",
+      "fuente": "TREBEP, art. 70.1 y 70.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70) y Real Decreto-ley 6/2023, art. 108.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758) y STS 930/2025, de 9 de julio, rec. 5278/2023, ECLI:ES:TS:2025:3549, FJ quinto, pp. 6–10 (https://www.stepv.upv.es/wp-content/uploads/2026/02/STS_3549_2025.pdf) y Ley 2/2015 de empleo público de Galicia, art. 48.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-5677#a48)",
+      "revision1": "La combinación protegida acierta tres años para la OEP y dos desde la publicación de la convocatoria estatal, pero no queda acreditada como enunciado básico general en la parte que fija un punto inicial desde la publicación. Las otras opciones, que invierten los puntos de partida, permiten prorrogar o cambian las duraciones, tampoco satisfacen las dos reglas.",
+      "changes": {}
+    },
+    {
+      "id": 900172,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingo el compromiso de convocar de la aprobación de una RPT, la provisión y el nombramiento directo. Mantengo una pregunta sencilla de memoria.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "La aprobación de la OEP implica convocar los procesos para plazas comprometidas. No implica nombramientos directos ni la convocatoria de concursos de provisión o una nueva RPT.",
+      "changes": {
+        "question": "¿Qué obligación establece el artículo 70.1 del TREBEP respecto de las plazas de nuevo ingreso comprometidas en la oferta de empleo público?",
+        "options": [
+          "nombrar directamente al personal temporal que las ocupa",
+          "aprobar una nueva relación de puestos de trabajo",
+          "convocar los procesos selectivos correspondientes",
+          "proveer las plazas mediante concurso de traslados"
+        ],
+        "explanation": "El artículo 70.1 obliga a convocar los procesos selectivos correspondientes a las plazas comprometidas. La oferta fija el plazo máximo en que deben convocarse."
+      }
+    },
+    {
+      "id": 900173,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Planteo un caso de aplicación que diferencia plazas comprometidas, margen adicional y modificación de la oferta. Presento alternativas de convocatoria con formato comparable.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "Se convocan los procesos de las plazas comprometidas y se puede incluir hasta un diez por ciento adicional. No se difiere la convocatoria hasta el final de la vigencia, no se limita al margen ni hay que duplicar la oferta.",
+      "changes": {
+        "question": "Al preparar las convocatorias de una OEP ya publicada, una Administración quiere incluir las plazas comprometidas y otras adicionales. ¿Qué regla establece el artículo 70.1 del TREBEP?",
+        "options": [
+          "Convocar los correspondientes procesos selectivos, incluyendo en su caso hasta un diez por ciento adicional.",
+          "Convocar únicamente las plazas comprometidas que sigan vacantes cuando expire el plazo de la oferta.",
+          "Aprobar previamente otra oferta con las mismas plazas para poder convocarlas.",
+          "Aplicar obligatoriamente el diez por ciento adicional en todas las convocatorias."
+        ],
+        "explanation": "Debe convocar los procesos de las plazas comprometidas. Puede añadir plazas hasta un diez por ciento adicional en los términos del artículo 70.1. El porcentaje adicional es un máximo, sin obligación de agotarlo."
+      }
+    },
+    {
+      "id": 900174,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Especifico la base del porcentaje y conservo cifras próximas, entre ellas dos que corresponden a conceptos distintos de empleo público.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70) y TREBEP, art. 59.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59) y Real Decreto-ley 6/2023, art. 108.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758)",
+      "revision1": "El límite adicional es el 10 % de las plazas comprometidas. El 7 % se refiere a reserva por discapacidad y el 30 % a promoción interna estatal. El 15 % no es el límite del artículo 70.1.",
+      "changes": {
+        "question": "¿Cuál es el porcentaje máximo de plazas adicionales que se puede convocar sobre las plazas comprometidas en una oferta de empleo público conforme al TREBEP?",
+        "explanation": "El artículo 70.1 admite hasta un diez por ciento adicional sobre las plazas comprometidas. Este margen es distinto de los cupos de reserva."
+      }
+    },
+    {
+      "id": 900175,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo un caso de cálculo práctico y confronto total sin incremento, incremento fijo y otro porcentaje. Explicito que se busca el máximo total.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "El diez por ciento de 240 es 24. Las 250 confunden porcentaje y número fijo, 240 omite el margen y 276 equivale al 15 %.",
+      "changes": {
+        "question": "Una OEP compromete 240 plazas de nuevo ingreso. Si la Administración utiliza todo el margen adicional que permite el artículo 70.1 del TREBEP, ¿cuántas plazas puede convocar como máximo en total?",
+        "explanation": "El margen máximo es de 24 plazas, el 10 % de 240. Sumado a las plazas comprometidas, da un máximo de 264 plazas."
+      }
+    },
+    {
+      "id": 900176,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aclaro que se busca el total con el margen agotado. Las cifras representan cálculos distintos con la misma base.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "El diez por ciento de 150 es 15. El total es 165. La opción de 195 usa un 30 %, la de 160 añade diez plazas y la de 150 omite el incremento.",
+      "changes": {
+        "question": "Una oferta compromete 150 plazas. ¿Cuántas puede convocar en total si aplica el margen máximo adicional del 10 %?",
+        "explanation": "El 10 % de 150 son 15 plazas. Al añadirlas a las 150 comprometidas, el total máximo es de 165 plazas."
+      }
+    },
+    {
+      "id": 900177,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingo el número adicional del total mediante un distractor de 165 plazas. Mantengo los datos exactos de la oferta.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "Pueden añadirse 15 plazas. Diez confunde el porcentaje con una cantidad, treinta duplica el incremento y 165 es el total tras sumarlo.",
+      "changes": {
+        "question": "Una OEP compromete 150 plazas. ¿Cuántas plazas adicionales permite convocar como máximo el artículo 70.1 del TREBEP?",
+        "options": [
+          "10 plazas.",
+          "30 plazas.",
+          "15 plazas.",
+          "165 plazas."
+        ],
+        "explanation": "El margen es de hasta el 10 % de las plazas comprometidas. El 10 % de 150 son 15 plazas adicionales."
+      }
+    },
+    {
+      "id": 900178,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo cuatro plazos homogéneos y acoto al plazo improrrogable que fija literalmente el TREBEP para ejecutar la oferta.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "La ley establece tres años improrrogables. Los plazos de dos o un año en el régimen estatal se refieren a otros hitos y el de cuatro años no es el plazo básico de ejecución de la oferta.",
+      "changes": {
+        "question": "¿Qué plazo improrrogable fija literalmente el artículo 70.1 del TREBEP para la ejecución de la oferta de empleo público?",
+        "explanation": "La ejecución de la oferta de empleo público o instrumento similar debe desarrollarse dentro del plazo improrrogable de tres años."
+      }
+    },
+    {
+      "id": 900179,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierto la repetición abstracta en un caso de ejecución del proceso. Incorporo la jurisprudencia reciente sobre el alcance general del plazo y evito equipararlo al de la convocatoria estatal.",
+      "fuente": "TREBEP, art. 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70) y STS 930/2025, de 9 de julio, rec. 5278/2023, ECLI:ES:TS:2025:3549, FJ quinto, pp. 6–10 (https://www.stepv.upv.es/wp-content/uploads/2026/02/STS_3549_2025.pdf)",
+      "revision1": "La ejecución debe desarrollarse dentro de tres años. La jurisprudencia exige como regla general completar el proceso selectivo, por lo que la simple convocatoria no basta. La ley no contempla una prórroga ordinaria por un año ni un plazo básico de dos años.",
+      "changes": {
+        "question": "Una Administración pretende dejar incompleto el proceso selectivo al vencer el plazo de ejecución de su OEP, sin concurrir ninguna circunstancia excepcional. ¿Qué regla básica resulta aplicable?",
+        "options": [
+          "Debe desarrollarse dentro del plazo improrrogable de tres años.",
+          "Debe desarrollarse en tres años, prorrogables en todo caso por un año mediante resolución motivada.",
+          "Debe desarrollarse en dos años improrrogables en todas las Administraciones.",
+          "Basta publicar la convocatoria en tres años, con independencia de cuándo finalice el proceso."
+        ],
+        "explanation": "El artículo 70.1 fija tres años improrrogables para la ejecución de la oferta. El Tribunal Supremo interpreta que, como regla general, el proceso selectivo ha de desarrollarse íntegramente dentro de ese plazo."
       }
     }
   ]

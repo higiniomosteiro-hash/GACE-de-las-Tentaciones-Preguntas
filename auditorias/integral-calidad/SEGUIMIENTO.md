@@ -24,9 +24,13 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [104](en-curso/104-primera-lectura.json) | Primera | 10 de 40 | 900169 | ID 900170 |
-| [104](en-curso/104-segunda-lectura.json) | Segunda | 10 de 40 | 900169 | ID 900170 |
-| [105](en-curso/105-primera-lectura.json) | Primera | 30 de 40 | 900229 | ID 900230 |
+| [104](en-curso/104-primera-lectura.json) | Primera | 20 de 40 | 900179 | ID 900180 |
+| [104](en-curso/104-segunda-lectura.json) | Segunda | 40 de 40 | 900199 | Lectura completa |
+| [105](en-curso/105-primera-lectura.json) | Primera | 40 de 40 | 900239 | Lectura completa |
+| [105](en-curso/105-segunda-lectura.json) | Segunda | 30 de 40 | 900229 | ID 900230 |
+| [106](en-curso/106-primera-lectura.json) | Primera | 40 de 40 | 900279 | Lectura completa |
+| [106](en-curso/106-segunda-lectura.json) | Segunda | 30 de 40 | 900269 | ID 900270 |
+| [107](en-curso/107-primera-lectura.json) | Primera | 20 de 40 | 900299 | ID 900300 |
 
 
 ## Cobertura por tema
