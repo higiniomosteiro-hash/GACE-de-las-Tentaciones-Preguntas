@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3743,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hace competir cuatro criterios dobles en una sustitución concreta.",
+    "fuente": "LOTC 7.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, art. 7.3)",
+    "revision1": "Preside el magistrado de la Sala de mayor antigüedad y en igualdad el de mayor edad. El magistrado joven, la procedencia gubernamental y el presidente de la otra Sala carecen de preferencia.",
+    "revision2": "El régimen se refiere a la Presidencia de la Sala Segunda, no a la del Pleno. La antigüedad es el criterio primario y la edad solo desempata. La propuesta reciente de un órgano externo y la presidencia de la otra Sala no confieren la sustitución.",
+    "huella": "7918381c5221308c168bcdebf6fd3ac6786974538dda4bcaa3d2b5068ebf964b"
+  },
+  {
+    "id": 3744,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta cuatro reglas de sustitución por antigüedad y edad, sin diferencias de formato.",
+    "fuente": "LOTC 6.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto (LOTC, art. 6.2)",
+    "revision1": "Si faltan presidente y vicepresidente se aplica antigüedad en el cargo, seguida de mayor edad. Secretaría General y órgano proponente no intervienen, y juventud invierte el criterio.",
+    "revision2": "Agotadas las dos presidencias titulares, la sustitución se atribuye al magistrado más antiguo en el cargo, y entre los de igual antigüedad al mayor. No se designa por procedencia de la propuesta, juventud ni por ser Secretario General.",
+    "huella": "27c86aeb913805993f4d9a1349722d65552e8f016e6bde86b62899896e961723"
+  },
+  {
+    "id": 3745,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Centra la explicación en la causa de cese del supuesto y su umbral.",
+    "fuente": "LOTC 23.1.5.º y 23.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1 y 2)",
+    "revision1": "Dejar de atender con diligencia los deberes es el quinto supuesto y necesita tres cuartas partes del total de miembros. Absoluta o simple y dos tercios de presentes no cumplen el umbral.",
+    "revision2": "La falta de diligencia en los deberes es el quinto supuesto. Se exige el voto de tres cuartas partes de los miembros del Pleno, sin sustituir el denominador por los asistentes. La mayoría simple solo corresponde a incapacidad e incompatibilidad sobrevenida.",
+    "huella": "112cf384e6ed42c5d5892c193531f86eb1cf6eab60c1102d8f0ad346b7b01d83"
+  },
+  {
+    "id": 3746,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide el mínimo, para evitar que diez se lea como un número igualmente suficiente.",
+    "fuente": "LOTC 23.1.6.º y 23.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1 y 2)",
+    "revision1": "Quebrantar la reserva del cargo requiere tres cuartas partes: nueve de doce. Siete y ocho quedan por debajo y diez es una cifra superior a la exigida.",
+    "revision2": "Violar la reserva es el sexto supuesto. El umbral es 3/4 de todos los miembros, que da nueve con doce en ejercicio. Ocho refleja dos tercios, siete la mayoría absoluta y diez supera el mínimo.",
+    "huella": "ff90f66c077aec8c56174554964697fb274a2f98f75ca193bd53c742bc6f3103"
+  },
+  {
+    "id": 3747,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica al afectado como uno de los doce y contextualiza el procesamiento.",
+    "fuente": "LOTC 24 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticuatro (LOTC, art. 24)",
+    "revision1": "Tres cuartas partes de los miembros reunidos en Pleno: nueve de doce. Seis, siete u ocho son insuficientes. «Otro» puede sugerir trece magistrados en el supuesto.",
+    "revision2": "La suspensión previa exige tres cuartas partes de los miembros del Tribunal reunido en Pleno. Si el órgano lo componen doce, se necesitan nueve votos; los demás números corresponden a umbrales inferiores.",
+    "huella": "f9bd0ad6d6373c380624db01b96a8636ccf3366275c11d10bfbd4096b387af5d"
+  },
+  {
+    "id": 3748,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ajusta el verbo a la potestad legal y compara titulares en formato paralelo.",
+    "fuente": "LOTC 23.1.1.º y 2.º, y 23.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1 y 2)",
+    "revision1": "La presidencia decreta el cese tanto por renuncia como por expiración. El CGPJ y el Senado proponen magistrados pero no decretan esos ceses; el Pleno decide sobre otras causas.",
+    "revision2": "La renuncia se acepta por la Presidencia y tanto ese cese como el producido por expiración son decretados por ella. Las mayorías anotadas en los distractores confunden atribuciones de otros órganos con la competencia de la Presidencia.",
+    "huella": "42c2678b4472908aea1867121fab03c50b9feed8babc9cc52711234b9d4a5868"
+  },
+  {
+    "id": 3749,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el supuesto en una actividad concreta y contrasta cuatro reglas de voto del mismo órgano.",
+    "fuente": "LOTC 23.1.4.º y 23.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1 y 2)",
+    "revision1": "La incompatibilidad sobrevenida es el cuarto supuesto y exige mayoría simple del Pleno. La mayoría reforzada se aplica a otros motivos y ni el Congreso ni las Salas deciden.",
+    "revision2": "La incompatibilidad sobrevenida es la cuarta causa y el Pleno decide por mayoría simple; las tres cuartas partes se reservan a otros supuestos. El Congreso y las Salas no intervienen en el acuerdo.",
+    "huella": "aebf9ff7065b9863d3bea6aee78ff4dd497f3398a7756a576201bdb02951b3b4"
+  },
+  {
+    "id": 3750,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La referencia expresa al apartado distingue la pregunta de un recuento de todas las formas de quedar vacante.",
+    "fuente": "LOTC 23.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1 y 2)",
+    "revision1": "El apartado 1 lista siete causas numeradas. El fallecimiento aparece en la regla competencial del apartado 2, por lo que ocho confunde el número de la lista con ese caso.",
+    "revision2": "El primer apartado ordena los supuestos desde primero hasta séptimo. El fallecimiento, previsto al regular quién declara la vacante en el apartado segundo, no integra esta enumeración. Las cuatro cifras son comparables.",
+    "huella": "43ba811e035570e33261e833fffcaffdb2c6a5ca210c53cfc167db953536729d"
+  },
+  {
+    "id": 3751,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El supuesto pide expresamente el mínimo de presencia y no los votos a favor.",
+    "fuente": "LOTC 14 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce (LOTC, art. 14)",
+    "revision1": "El quórum exige dos tercios de los miembros en ejercicio, ocho de doce. Seis o siete son insuficientes y nueve es superior al mínimo.",
+    "revision2": "El requisito es de presencia, no de votos favorables. Con doce integrantes, dos tercios equivalen a ocho. Seis y siete no bastan, y nueve no es el mínimo.",
+    "huella": "4a15bfdb371bee2638b822ed96ada6f5e4036506428f1cd279556815e16f6cdc"
+  },
+  {
+    "id": 3752,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son cifras próximas y el enunciado separa quórum de mayoría de decisión.",
+    "fuente": "LOTC 7.2 y 14 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, art. 7.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce (LOTC, art. 14)",
+    "revision1": "Se necesitan cuatro de los seis integrantes para adoptar acuerdos. Tres equivale a la mitad y cinco o seis superan el mínimo.",
+    "revision2": "El quórum de la Sala se calcula como dos tercios de quienes la componen en ese momento. Para seis magistrados son cuatro. Los otros valores comparan umbrales inferiores o superiores sin pistas de formato.",
+    "huella": "a1ee77ccb76838ea1597226a2b97912a7d2fcbe83e8aa0e4ed45208be031d73e"
+  },
+  {
+    "id": 3753,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Evita que se evalúe si un grupo mayor de tres también podría formular la propuesta.",
+    "fuente": "LOTC 10.1.n (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez (LOTC, art. 10.1.n)",
+    "revision1": "El precepto habla de propuesta de la presidencia o de tres magistrados. Dos, cuatro y seis no son las cifras que menciona.",
+    "revision2": "El número previsto para una propuesta colegiada es tres, sin perjuicio de que el Presidente pueda proponerla por su cuenta. Conviene preguntar por el número requerido, pues un grupo mayor también incluiría tres firmantes.",
+    "huella": "c86d8241519ff3e194c2de0ffc3777b9d29db93d6728c0a26736402b49574691"
+  },
+  {
+    "id": 3754,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene la modalidad de selección identificada y explica la distinción con la adscripción temporal.",
+    "fuente": "LOTC 97.1 y disposición adicional primera.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#primera-2 (LOTC, disposición adicional primera.1)",
+    "revision1": "Dieciséis es el techo de letrados seleccionados por concurso-oposición. El límite no cubre por sí solo a quienes son de adscripción temporal; doce, veinte y veinticuatro no son la cifra legal.",
+    "revision2": "El límite es de 16 para los seleccionados mediante concurso-oposición y no alcanza por sí mismo a los letrados de adscripción temporal. Los tres números alternativos son comparables y no reproducen el límite.",
+    "huella": "949a6c5a26a05d09d6e1a6720ca6418966293ec3653ba9d3f02f74531d84c6ac"
+  },
+  {
+    "id": 3755,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta especifica antigüedad en esa función y las cuatro opciones compiten como posibles umbrales.",
+    "fuente": "ROP del TC 24 (https://www.boe.es/buscar/act.php?id=BOE-A-1990-18696#art24) | LOTC 99.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1990-18696#art24 (Reglamento de Organización y Personal del Tribunal Constitucional, art. 24)",
+    "revision1": "Para la elección por el Pleno se exige al menos tres años como letrado al servicio del TC. Dos no alcanza el requisito y cinco o seis son superiores al mínimo.",
+    "revision2": "La elección por el Pleno requiere un mínimo de tres años de antigüedad como letrado al servicio del Tribunal. Dos es insuficiente y cinco y seis superan el mínimo, que es lo preguntado.",
+    "huella": "b2b5867365ef3a02308ebbc365e49bba9f3e5fb10db6b55f2836b79043ce8c1b"
+  },
+  {
+    "id": 3756,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la duración ordinaria y mantiene la excepción de cese previo.",
+    "fuente": "ROP del TC 2.d y 24 (https://www.boe.es/buscar/act.php?id=BOE-A-1990-18696#art24) | LOTC 99.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1990-18696#art24 (Reglamento de Organización y Personal del Tribunal Constitucional, art. 24) y https://www.boe.es/buscar/act.php?id=BOE-A-1990-18696#art2 (art. 2.d)",
+    "revision1": "El Reglamento establece un nombramiento de tres años sin perjuicio de remoción por el Pleno. Nueve corresponde a magistrados y cinco o seis no son su mandato.",
+    "revision2": "El nombramiento dura tres años y la remoción compete al Pleno. Nueve, seis y cinco son períodos homogéneos que el Reglamento no fija para este nombramiento.",
+    "huella": "80b4bb0962f68987bf4fd330d578c6ad33d541c4ce38903b5cc3e861fe8ef45c"
+  },
+  {
+    "id": 3757,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Distingue claramente duración máxima y discrecionalidad para fijar un plazo inferior.",
+    "fuente": "LOTC 89.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentaynueve (LOTC, art. 89.1)",
+    "revision1": "El plazo de práctica de prueba lo fija el TC con un máximo de treinta días. Quince y veinte son plazos de otros trámites y sesenta supera el tope.",
+    "revision2": "La discreción sobre forma y tiempo no permite superar treinta días. Quince y veinte caben dentro del período, pero no son su máximo, y sesenta lo excede.",
+    "huella": "6299d96a702438192c2e6caa488f8b6fc5efbdc5b745bae915d8262d92b9f0ea"
+  },
+  {
+    "id": 3758,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La notificación está expresada como hito distinto de la publicación de la sentencia.",
+    "fuente": "LOTC 93.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres (LOTC, art. 93.1)",
+    "revision1": "Las partes disponen de dos días desde la notificación de la sentencia para pedir aclaración. Tres es plazo para súplica y uno o cinco no son el plazo legal.",
+    "revision2": "Se puede solicitar aclaración durante dos días contados desde la notificación de la sentencia. No es el plazo de súplica de tres días ni corre desde la publicación. Los distractores ofrecen intervalos comparables.",
+    "huella": "3d91b635df2e03cc4897885252fa57af54da07f8eab9eeb2fc5f7f7fff1440b8"
+  },
+  {
+    "id": 3759,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Subraya que se pregunta por el régimen general cuando cabe súplica.",
+    "fuente": "LOTC 93.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres (LOTC, art. 93.2)",
+    "revision1": "El plazo general de interposición son tres días. Dos corresponde a resolver una vez oídas las partes; cinco y diez son distractores homogéneos.",
+    "revision2": "Cuando cabe súplica contra auto o providencia, se interpone en tres días y no tiene efecto suspensivo. Dos días corresponde al tiempo de resolución tras la audiencia, no a interposición.",
+    "huella": "8c2ed466e00d2541d10a6a2b10a55be88f6bd0ea262abbc62acbe30861260350"
+  },
+  {
+    "id": 3760,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Identifica el trámite de audiencia y evita mezclarlo con el cómputo de presentación.",
+    "fuente": "LOTC 93.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres (LOTC, art. 93.2)",
+    "revision1": "El plazo común de audiencia iguala el de interposición, tres días. Dos es el de resolución posterior y cinco o diez no rigen aquí.",
+    "revision2": "El precepto concede audiencia por igual tiempo que la interposición, cuyo plazo es de tres días. Los dos días corresponden al plazo subsiguiente de resolución y cinco y diez no rigen la audiencia general.",
+    "huella": "8ad1fbffeeefdc1d49de5d1524522d8d362b273c661186fe45f70363c5b1ceb9"
+  },
+  {
+    "id": 3761,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Completa el enunciado para que sea autocontenido.",
+    "fuente": "LOTC 93.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres (LOTC, art. 93.2)",
+    "revision1": "Se resuelve en los dos días siguientes una vez transcurrida la audiencia común. Los tres días pertenecen a los trámites anteriores, y diez o quince no rigen la resolución.",
+    "revision2": "Concluida la audiencia común, el Tribunal tiene los dos días siguientes para resolver. Tres días corresponde a interponer y a la audiencia; diez y quince no se fijan en este trámite.",
+    "huella": "5ae9c13ebb7d2cba340ef0226dcc7f0d2c4365915b6e28095fecb577507dbee2"
+  },
+  {
+    "id": 3762,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores pasan a ser días concretos de la misma semana.",
+    "fuente": "CE 164.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 (CE, art. 164.1)",
+    "revision1": "La cosa juzgada se adquiere el día siguiente a la publicación: martes. Lunes confunde ese efecto con la publicación y jueves o un mes alteran el cómputo.",
+    "revision2": "La cosa juzgada se adquiere el día siguiente a la publicación: martes si ésta fue el lunes. La regla no depende de la notificación. El plazo de un mes desentona como distractor frente a días concretos.",
+    "huella": "2bc6bfa32bab730bdd1c2f903e2d7417ebfef90a2ecc5be15ce79a9a28ed364d"
+  },
+  {
+    "id": 3763,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide tanto el resultado como el umbral para que las dos negativas no puedan leerse como respuestas completas.",
+    "fuente": "CE 162.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | LOTC 32.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE, art. 162.1.a) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC, art. 32.1.c)",
+    "revision1": "Cuarenta y nueve no bastan. El umbral es al menos cincuenta; cuarenta y cuarenta y cinco quedan por debajo y sesenta excede el mínimo.",
+    "revision2": "El grupo de cuarenta y nueve queda por debajo de los cincuenta diputados requeridos. Un grupo mayor puede ejercer la acción, de modo que el requisito es un umbral y no exige exactamente sesenta.",
+    "huella": "9a67abff2ce1fb9ecdc5eb6a0a1959bb15b4bd9514e63f2d586cda20d7278df7"
+  },
+  {
+    "id": 3764,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta procedencia y fundamento y sustituye los seis meses arbitrarios por un supuesto institucional cercano.",
+    "fuente": "LOTC 33.1–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC, art. 33.1–3)",
+    "revision1": "El Defensor está legitimado pero no dispone del plazo de nueve meses, reservado a presidencia y ejecutivos autonómicos. Apoyo de otra agrupación legitimada no le transmite ese plazo.",
+    "revision2": "El Defensor del Pueblo está legitimado en el régimen ordinario, pero el plazo ampliado se reserva al Presidente del Gobierno y ejecutivos autonómicos. La intervención de diputados no extiende el plazo de este legitimado y seis meses no corresponde a la excepción.",
+    "huella": "f6102a8b5cc3feee462ee88f30e47439b84f233543f6c692be68686200f08ce7"
+  },
+  {
+    "id": 3765,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave agrupa comunicación y publicación en una pregunta sobre qué debe hacerse dentro de tres meses. La STC 100/2020, FJ 2, admite la publicación posterior si se comunica a tiempo. Propuesta: preguntar por los requisitos de comunicación y publicidad, detallando que los tres meses se aplican a la comunicación.",
+    "fuente": "LOTC, art. 33.2.c (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres) | STC 100/2020, FJ 2 (https://hj.tribunalconstitucional.es/es/Resolucion/Show/26367) | ATC 25/2026, FJ 3 (https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/32080)",
+    "revision1": "El acuerdo de inicio se comunica al TC dentro de tres meses y se inserta en ambos diarios. Ni autorización del Tribunal, publicación única ni aviso al Supremo sustituyen esos requisitos.",
+    "revision2": "El planteamiento exige un acto dentro de tres meses, pero la clave agrupa la comunicación y la publicación. La ley vincula el plazo de tres meses a poner el acuerdo en conocimiento del Tribunal y exige adicionalmente insertarlo en los dos diarios oficiales. La STC 100/2020 admite el recurso con publicación del acuerdo después de tres meses y comunicación en plazo. Ninguna alternativa distingue ambas obligaciones sin atribuir también a la publicación el límite de tres meses o negar que deba publicarse.",
+    "huella": "12089e3655db43a0b969ede6bb4c1530bb584d33be0facd555c4cf4199a55b3a"
+  },
+  {
+    "id": 3766,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conserva opciones simétricas y detalla legitimación y punto de partida.",
+    "fuente": "LOTC 33.1–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC, art. 33.1 y 2)",
+    "revision1": "Tres meses es la regla y nueve la excepción negociadora para quienes pueden usarla. Las otras parejas cambian el plazo general, el excepcional o ambos.",
+    "revision2": "El régimen ordinario es de tres meses y el especial de nueve para los legitimados pertinentes si concurren los requisitos de negociación. Dos, seis y doce no sustituyen ninguno de esos plazos.",
+    "huella": "c99fc20c0ec13ce0595f67f1b9895481af3809508b68693e41da92d9c35e5b35"
+  },
+  {
+    "id": 3767,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Define el punto de partida y el total de la ampliación.",
+    "fuente": "LOTC 34.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycuatro (LOTC, art. 34.2)",
+    "revision1": "En el recurso son diez días para dictar sentencia desde el fin de las alegaciones y hasta treinta con motivación. Quince es el plazo para alegar o el ordinario de sentencia en la cuestión, y veinte o sesenta no son el tope.",
+    "revision2": "El plazo judicial de diez días corre tras concluir los quince concedidos para personarse y alegar. La ampliación motivada alcanza un máximo total de treinta días, no treinta añadidos. Los pares incorrectos confunden el plazo de alegar o el tope de ampliación.",
+    "huella": "188f03222efbdac1a08d521aabd8751186c3c7a0bb0fa2b1a4360a3b1533c21f"
+  },
+  {
+    "id": 3768,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Obliga a identificar el efecto y su fundamento, con cuatro razones comparables.",
+    "fuente": "CE 161.2 y 162.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | LOTC 30 y 32.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreinta (LOTC, art. 30) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (CE, art. 161.2)",
+    "revision1": "El grupo parlamentario puede recurrir sin provocar suspensión. La eventual excepción requiere impugnación gubernamental en los términos del 161.2; el carácter autonómico ni el plazo ni el número bastan.",
+    "revision2": "La providencia de admisión no suspende la ley por el solo hecho de que se recurra a tiempo ni porque lo hagan cincuenta diputados. El régimen especial requiere impugnación gubernamental e invocación del art. 161.2 CE. La pregunta debe pedir conclusión y fundamento para que las dos respuestas negativas se distingan por la premisa.",
+    "huella": "7fd952bb76e5e30bf751562dfa8800f361ae183421abdf015a8da2e620eb13f2"
+  },
+  {
+    "id": 3769,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Identifica dos fases y no deja deducir el plazo de resolución por longitud.",
+    "fuente": "LOTC 35.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC, art. 35.2)",
+    "revision1": "La audiencia dura diez días comunes e improrrogables y una vez acabada el juez resuelve por auto en tres días. Cinco, diez y quince son plazos próximos de formato igual.",
+    "revision2": "El auto se dicta en tres días sin más trámite tras la audiencia común de diez días. Diez no es el plazo de decisión y ni cinco ni quince están previstos para ese auto.",
+    "huella": "569c548cb69d1ab60aaebb102b0ed62165bf4a78df32801587fe558a2d32c158"
+  },
+  {
+    "id": 3770,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Especifica tanto el tipo de cuestión como la publicación que empieza el cómputo.",
+    "fuente": "LOTC 37.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC, art. 37.2)",
+    "revision1": "Quienes fueron parte disponen de quince días desde que se publica en el BOE la admisión. Treinta suma indebidamente fases, y diez o veinte no sirven para comparecer.",
+    "revision2": "Las partes del proceso judicial pueden personarse en quince días desde que se publique la admisión en el BOE. Los veinte y treinta días recuerdan otros procesos, pero no corresponden a este trámite; diez tampoco.",
+    "huella": "1fc08e5d6301d621ea55d68b757209018ad941bc075518f1eb1c7db77f91234b"
+  },
+  {
+    "id": 3771,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Precisa quién alega y distingue su plazo adicional del plazo concedido para personarse.",
+    "fuente": "LOTC 37.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC, art. 37.2 y 3)",
+    "revision1": "Tras el plazo de personación, las partes del litigio disponen de otros quince días para alegar. Las otras cifras son igualmente expresadas y no corresponden a este segundo plazo.",
+    "revision2": "El apartado 2 concede otros quince días para alegar a las partes del proceso de origen. Se distingue del plazo común de quince días para los órganos emplazados del apartado 3. Las otras opciones ofrecen duraciones distintas sin una segunda respuesta correcta.",
+    "huella": "248530b1c9fe3398c6700c0853e1ec487e32b67c04cab5c0662ccec146b91432"
+  },
+  {
+    "id": 3772,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica el plazo común y que el límite es total.",
+    "fuente": "LOTC 37.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC, art. 37.3)",
+    "revision1": "Tras el plazo común de alegaciones la sentencia se dicta en quince días o hasta treinta por resolución motivada. Diez corresponde al recurso, sesenta y veinte no son el máximo.",
+    "revision2": "Terminado el plazo común de alegaciones de los órganos emplazados, la sentencia se dicta en quince días o, si se motiva, dentro de un máximo total de treinta. Los diez días corresponden al recurso, no a la cuestión.",
+    "huella": "094d5e453865ac7140a536fe97580977cfd120417edbd83dc9e00e8cf0c2f0df"
+  },
+  {
+    "id": 3773,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide la comparación completa en vez de anunciar el plazo de la cuestión.",
+    "fuente": "LOTC 34.2 y 37.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycuatro (LOTC, art. 34.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC, art. 37.3)",
+    "revision1": "La cuestión tiene quince días y el recurso diez. Los treinta días son el límite ampliado para ambos, no el plazo ordinario. La opción de diez para ambos desconoce la regla de cuestión.",
+    "revision2": "La cuestión tiene quince días ordinarios y el recurso diez. Los treinta días de ambos son topes de ampliación motivada. Conviene igualar el detalle de las cuatro opciones para que la única clave no destaque por formato.",
+    "huella": "982c79c9532b83cdb16f887cbd1ff32a933584a31193fd1364eac7979aa325e5"
+  },
+  {
+    "id": 3774,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La secuencia identifica desde qué acto procede la personación y quién decide la cuestión.",
+    "fuente": "LOTC 35.2 y 37.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC, art. 35.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC, art. 37.2)",
+    "revision1": "Diez para audiencia, tres para que el juez resuelva y quince para personarse desde la publicación de la admisión. Las alternativas trasladan plazos entre etapas o introducen plazos de otros trámites.",
+    "revision2": "Son diez días comunes e improrrogables de audiencia, tres para que el órgano judicial decida por auto y quince para personarse tras la publicación. Ninguna otra secuencia conserva esos tres plazos en el orden legal.",
+    "huella": "88d6690ed3552a38a6a6c44b904871d9b3a4bf6dbc967b929d99e7a1fbf57e27"
+  },
+  {
+    "id": 3775,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Añade caso de requerimiento y el hito de emplazamiento.",
+    "fuente": "CE 95.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | LOTC 78.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95 (CE, art. 95.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho (LOTC, art. 78.1 y 2)",
+    "revision1": "El Gobierno o cualquiera de las Cámaras puede requerir. El solicitante y los restantes legitimados cuentan con un mes desde emplazamiento para opinión fundada; quince, diez y tres meses son erróneos.",
+    "revision2": "Solicitante y restantes legitimados cuentan con un mes después del emplazamiento para expresar opinión fundada. Los diez y quince días de otros procedimientos no se trasladan aquí ni existe el plazo de tres meses propuesto.",
+    "huella": "35999e4b9b0d5e7f2a761092bb8da457cb7d29ad463458259b87695974847bae"
+  },
+  {
+    "id": 3776,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto excluye aclaraciones adicionales para pedir el plazo ordinario con precisión.",
+    "fuente": "LOTC 78.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho (LOTC, art. 78.2 y 3)",
+    "revision1": "La declaración debe emitirse dentro del mes posterior al término de opiniones, salvo ampliación equivalente al tiempo para aclaraciones y de hasta treinta días. Quince o tres días y tres meses no son el plazo ordinario.",
+    "revision2": "Concluido el mes de opiniones, el Tribunal emite la declaración en el mes siguiente. Si pide aclaraciones, añade solo el tiempo concedido para contestar, que no puede exceder de treinta días. Las alternativas restantes no identifican el plazo ordinario.",
+    "huella": "0a836e802d560a585b53aad97230fcc0331efea2a8a2ee35a7fd9753c7d7568b"
+  },
+  {
+    "id": 3777,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Referencia a los plazos ordinarios y a la posibilidad excepcional ya recogida.",
+    "fuente": "LOTC 78.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | CE 95.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho (LOTC, art. 78.2 y 3)",
+    "revision1": "Opiniones y declaración tienen un mes cada una, con ampliación posible para la segunda. Cada distractor cambia al menos una etapa en idéntico orden.",
+    "revision2": "Primero transcurre un mes para que opinen los órganos emplazados y después un mes para la declaración vinculante. La posible ampliación afecta al segundo. Las demás combinaciones no reproducen ambos períodos.",
+    "huella": "643c638bdb5399f5578b2f4ba7f5f518054fad3dee16c6f6a3c734fc2af83ed3"
+  },
+  {
+    "id": 3778,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Homogeneiza unidades y precisa que es el texto aprobado por las Cortes.",
+    "fuente": "LOTC 79.1–4 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, art. 79.2 y 4)",
+    "revision1": "Plazo de tres días desde BOCG del texto aprobado. Diez y quince son alternativas de igual unidad; tres meses mezcla unidad y resulta descartable por la formulación «cuántos días».",
+    "revision2": "El término de tres días empieza al publicarse en el BOCG el texto definitivo aprobado por las Cortes. Tres meses pertenece al recurso ordinario; usar solo días en las opciones elimina la pista que genera preguntar cuántos días con una opción en meses.",
+    "huella": "b3973308bb6eb85a36104cafbc3e457874aea91aae2cbfd1db949edeb659a3d5"
+  },
+  {
+    "id": 3779,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Denomina con precisión el objeto del recurso.",
+    "fuente": "LOTC 79.2 y 79.6 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, art. 79.1 y 6)",
+    "revision1": "Seis meses desde interposición e improrrogables. Nueve o tres son plazos de interposición del recurso ordinario; un año supera el máximo. El objeto de la vía previa es proyecto o propuesta aprobados, no Estatuto en vigor.",
+    "revision2": "El plazo de seis meses es improrrogable y empieza con la interposición. El recurso previo se dirige contra proyectos o propuestas de reforma estatutaria, no contra un Estatuto vigente.",
+    "huella": "cfe934465e7f1d352ed505d2299d39457731d3a639637a37fef772e0c2218808"
+  },
+  {
+    "id": 3780,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Deja explícito el orden de la pareja en un supuesto con publicación.",
+    "fuente": "LOTC 79.4 y 79.6 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, art. 79.4 y 6)",
+    "revision1": "Tres días desde publicación en BOCG y seis meses improrrogables desde interposición. Las demás opciones cambian uno o ambos plazos y se expresan del mismo modo.",
+    "revision2": "Se separa el plazo de tres días desde el BOCG para interponer del plazo de seis meses desde la interposición para decidir. Los tres meses no son la regla de interposición en esta vía; tres y nueve meses tampoco son el tope de resolución.",
+    "huella": "60e09b9f3c3ac743a0876277c2628a538d549c34656822ece2f7855c603b14ab"
+  },
+  {
+    "id": 3781,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece alternativas de suspensión parcial y completa y añade la condición tras un fallo estimatorio.",
+    "fuente": "LOTC 79.4–5 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, art. 79.4 y 5)",
+    "revision1": "La interposición suspende trámites subsiguientes y, si hay referéndum preceptivo, no se convoca antes de resolución y eventual corrección de los preceptos. Suspender solo publicación o solo referéndum no describe el alcance total.",
+    "revision2": "La suspensión recae automáticamente sobre todos los trámites subsiguientes y el referéndum preceptivo ni siquiera se convoca mientras subsista el efecto. Las alternativas parciales no recogen ese alcance. Si se declaran preceptos inconstitucionales, la convocatoria espera también su corrección por las Cortes.",
+    "huella": "c09b211d1fb9b26de92b0bd5e7bdb0187b641a878d1cc5ab93578d669bd8b5a1"
+  },
+  {
+    "id": 3782,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Precisa que el amparo judicial se define por el origen de la lesión y añade los tres puntos de partida.",
+    "fuente": "LOTC 42, 43.1–2 y 44.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos (LOTC, art. 42), https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres (LOTC, art. 43.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro (LOTC, art. 44.2)",
+    "revision1": "El amparo parlamentario son tres meses desde firmeza interna, el ejecutivo veinte días desde notificación de la resolución judicial y el judicial treinta días desde esa notificación. Todas las opciones contienen las mismas duraciones en distinto orden.",
+    "revision2": "Tres meses se cuentan desde la firmeza interna del acto parlamentario sin valor de ley. Veinte días corresponden al acto del Ejecutivo tras agotarse la vía judicial y treinta a la lesión judicial inmediata y directa. Los pares de días no son intercambiables.",
+    "huella": "52a8c020bdae7da844e6c53b2f5c9547d1e110809bbbf361dd031bdf2a722a6e"
+  }
+]
