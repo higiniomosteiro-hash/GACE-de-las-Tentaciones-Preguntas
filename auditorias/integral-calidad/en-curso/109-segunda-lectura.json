@@ -1,0 +1,170 @@
+{
+  "lote": "109",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": 900380,
+  "pendientes": [
+    900380,
+    900381,
+    900382,
+    900383,
+    900384,
+    900385,
+    900386,
+    900387,
+    900388,
+    900389,
+    900390,
+    900391,
+    900392,
+    900393,
+    900394,
+    900395,
+    900396,
+    900397,
+    900398,
+    900399
+  ],
+  "registros": [
+    {
+      "id": 900360,
+      "revision2": "La tercera identifica al órgano convocante, que puede requerir la relación al órgano de selección. Este recibe el requerimiento, la autoridad que nombra no es titular en cuanto tal y ninguna Dirección General lo es necesariamente. La capitalización revela una pista.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 61.8, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61",
+      "propuesta": "Igualar minúsculas y usar órganos sin «de oficio exclusivamente», «en todos los casos» ni «necesariamente». Explicar igualdad inicial entre plazas y propuestas y renuncia anterior al nombramiento o toma de posesión."
+    },
+    {
+      "id": 900361,
+      "revision2": "La segunda es la consecuencia cuando 38 son menos que 40. Una renuncia no basta, el órgano de selección no lo requiere después de la toma de posesión y vacantes sin suficiente nota no habilitan esta relación.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.10, párrafos primero y segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26 | TREBEP art. 61.8 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61",
+      "propuesta": "Mencionar «del Real Decreto-ley 6/2023». Usar distracciones creíbles que mantengan las plazas y alteren solo el elemento de propuesta inicial."
+    },
+    {
+      "id": 900362,
+      "revision2": "La cuarta conserva el suelo fijado por la convocatoria. El primer ejercicio no prueba esa puntuación por sí solo, y ni la nota del último propuesto ni la media constituyen el umbral. La clave es única pero la única inicial minúscula.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.10, párrafo primero | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Formular todos los distratores como umbrales de puntuación y en minúsculas. Aclarar que se toma a quienes siguen a las personas propuestas por orden de prelación."
+    },
+    {
+      "id": 900363,
+      "revision2": "La cuarta exige alcanzar la mínima de convocatoria. Participación en una prueba o simple admisión no cumplen ese estándar, y no se exige empatar con el último propuesto. La igualdad inicial de plazas y propuestas y la renuncia preposesión son correctas en el caso.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.10 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Usar opciones de longitud paralela y diferenciar el umbral de la posición en el orden de prelación en la explicación."
+    },
+    {
+      "id": 900364,
+      "revision2": "La cuarta reproduce el tenor literal de veinte días naturales. Quince naturales y diez hábiles tienen distinta duración, y veinte hábiles no es el cómputo que dice ese artículo. El acotamiento a «literal» resuelve la diferencia con plazos de bases concretas.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 23.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23",
+      "propuesta": "Eliminar de la explicación «convocatorias citadas en los apuntes» si no se identifica una convocatoria oficial. Si se indica un ejemplo, citar las bases concretas y mantener explícito el objetivo de literalidad."
+    },
+    {
+      "id": 900365,
+      "revision2": "La segunda recoge veinte días naturales desde publicación en BOE de relaciones definitivas de aprobados. Las otras opciones cambian tanto plazo como hito: nombramiento, último ejercicio o lista provisional. No hay doble clave conforme al tenor literal.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 23.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23",
+      "propuesta": "Diferenciar del ítem de memoria con un supuesto de publicación. Para mayor dificultad hacer que las alternativas modifiquen solo el cómputo o el hito."
+    },
+    {
+      "id": 900366,
+      "revision2": "La segunda refleja ambas consecuencias. No existe nombramiento provisional, ampliación automática ni conversión a plaza interina y la cláusula de fuerza mayor se mantiene. Anulación afecta a las actuaciones de esa persona.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 23.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "Acotar al artículo 23.2 e incluir en los distractores nombramiento condicionado, pérdida del nombramiento con actuaciones válidas o aplazamiento sin nombramiento para mantener plausibilidad."
+    },
+    {
+      "id": 900367,
+      "revision2": "La cuarta es el resultado de falta de documentos sin fuerza mayor. Ni prácticas ni nombramiento provisional proceden, y no hay derecho conservado con posesión suspendida. Posible responsabilidad por falsedad es distinta de la consecuencia administrativa.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 23.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "Mantener supuesto. Precisar en explicación que la salvedad de responsabilidad rige si hubo falsedad en la solicitud, no por el simple retraso documental."
+    },
+    {
+      "id": 900368,
+      "revision2": "La segunda se ajusta a efectuar después el curso e intercalarse en el lugar por puntuación. La primera pierde esa ubicación y las dos restantes prevén exención o repetición total, inexistentes. La fuerza mayor debe apreciarla la Administración.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 24.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a24",
+      "propuesta": "Armonizar opciones en minúsculas y desarrollar en explicación la ubicación correspondiente a puntuación obtenida, no simplemente «conservar nota»."
+    },
+    {
+      "id": 900369,
+      "revision2": "La segunda identifica resolución motivada de la autoridad que convocó, a propuesta del órgano que evaluó el curso. No declara Registro Central, el tribunal no sustituye a la autoridad sin motivación y una Secretaría de Estado no prescinde del evaluador por su mero rango.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 24.1, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a24",
+      "propuesta": "Formular todas las opciones con órgano decisor y proponente, sin volver a negar en un distractor la motivación que ya exige el enunciado."
+    },
+    {
+      "id": 900370,
+      "revision2": "La primera contiene los cuatro requisitos en el orden legal. Las notas no sustituyen al nombramiento, la elección de destino y la toma de posesión son actos distintos y el alta en nómina no integra la secuencia. Solo la clave enumera cuatro elementos y no usa un marcador restrictivo.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 62.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "Plantear cuatro secuencias de cuatro elementos, variando un requisito o el orden de dos. Indicar en explicación que el nombramiento es de órgano competente, se publica en el diario oficial correspondiente y la toma de posesión ha de ser en plazo."
+    },
+    {
+      "id": 900371,
+      "revision2": "La cuarta aplica que, sin posesión en plazo, faltaría el último requisito constitutivo. Ni acatamiento ni superación de oposición ni publicación de aprobados equivalen a su cumplimiento.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 62.1.a–d | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62 | RDL 6/2023 art. 114.12 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Explicitar que el nombramiento se publicó y la persona acató el ordenamiento. Igualar los distractores en longitud y mantener la ausencia de justificación."
+    },
+    {
+      "id": 900372,
+      "revision2": "La cuarta combina Constitución, Estatuto solo en su caso y resto del ordenamiento. Reglamento de ingreso o normas del departamento no agotan el ordenamiento, y Estatuto no es siempre exigible.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 62.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "Formular cuatro listas próximas y evitar «sin incluir» solo en distractores. Una confusión adecuada es omitir el resto del ordenamiento o hacer incondicional el Estatuto."
+    },
+    {
+      "id": 900373,
+      "revision2": "La primera recoge el alcance completo. El TREBEP o las normas del cuerpo no sustituyen la mención al resto del ordenamiento, y el Estatuto no se exige incondicionalmente ni sustituye Constitución. La clave es la única que no usa términos absolutos.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 62.1.c–d | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "Trasladar a una Administración autonómica en la que proceda Estatuto y equilibrar las cuatro formulaciones con términos próximos."
+    },
+    {
+      "id": 900374,
+      "revision2": "La tercera conserva ambas consecuencias. No hay nombramiento condicionado al deseo del aspirante ni condición provisional ni ratificación por tribunal. El apartado opera al comprobar acreditación tras aprobar, antes del nombramiento.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "El distractor de ratificación por tribunal puede sustituirse por «que se mantiene la propuesta y se suspende la toma de posesión». Asegurar que «actuaciones de nombramiento» no se extiende a todo el proceso o a otros aspirantes."
+    },
+    {
+      "id": 900375,
+      "revision2": "La primera aplica la falta comprobada del requisito. Un periodo de prueba no habilita a adquirirlo extemporáneamente y no existe nombramiento de carrera provisional o eficaz con evaluación posterior.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+      "propuesta": "Mantener distinción entre carecer de requisito y subsanar una acreditación formal. Igualar las alternativas en extensión."
+    },
+    {
+      "id": 900376,
+      "revision2": "La cuarta es el plazo para personal de carrera a partir de publicación del nombramiento. Un mes corresponde al cambio de localidad, quince hábiles confunde cómputo y veinte naturales es el plazo literal de documentación del RD 364/1995.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Explicitar que el nombramiento no implica cambio de localidad de residencia. Añadir fecha inicial en explicación."
+    },
+    {
+      "id": 900377,
+      "revision2": "La tercera reproduce duración, tipo de día y momento de la publicación para el funcionario de carrera. La primera cambia el cómputo, la segunda la duración y la cuarta usa el supuesto de traslado. El enunciado abrevia «funcionario de nuevo ingreso» y no identifica expresamente «de carrera».",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Añadir «de carrera», para que no se lea como inclusiva del interino estatal, cuyo plazo es el día siguiente. Convertir en caso sin cálculo de fechas."
+    },
+    {
+      "id": 900378,
+      "revision2": "La tercera es el plazo cuando el nombramiento conlleva cambio de localidad. Dos meses y veinte hábiles no están previstos y quince naturales es la regla general de carrera sin cambio.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Precisar que el cambio es consecuencia del nombramiento y que el cómputo parte de su publicación. No convertir un mes en treinta días."
+    },
+    {
+      "id": 900379,
+      "revision2": "La segunda es el plazo especial. Quince naturales corresponde al supuesto que no exige traslado, veinte hábiles y dos meses no son los del artículo. El enunciado distingue correctamente causa y tipo de personal.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Diferenciar de 900378 con un caso de cambio de localidad por nombramiento y usar explicación con fecha inicial de la publicación."
+    }
+  ]
+}

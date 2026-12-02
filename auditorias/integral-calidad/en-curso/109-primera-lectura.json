@@ -1,0 +1,196 @@
+{
+  "lote": "109",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 900370,
+  "pendientes": [
+    900370,
+    900371,
+    900372,
+    900373,
+    900374,
+    900375,
+    900376,
+    900377,
+    900378,
+    900379,
+    900380,
+    900381,
+    900382,
+    900383,
+    900384,
+    900385,
+    900386,
+    900387,
+    900388,
+    900389,
+    900390,
+    900391,
+    900392,
+    900393,
+    900394,
+    900395,
+    900396,
+    900397,
+    900398,
+    900399
+  ],
+  "registros": [
+    {
+      "id": 900360,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se igualan sintaxis y capitalización de los órganos y se mantiene el supuesto de renuncias.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 61.8, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "El órgano convocante puede requerir la relación al órgano de selección. Ni la iniciativa del tribunal ni el nombramiento ni la competencia general en función pública atribuyen ese requerimiento por sí solos.",
+      "changes": {
+        "options": [
+          "el órgano de selección",
+          "la autoridad competente para nombrar",
+          "el órgano convocante",
+          "la Dirección General de la Función Pública"
+        ],
+        "explanation": "El artículo 61.8 atribuye el requerimiento al órgano convocante si inicialmente se propusieron tantas personas como plazas y se producen renuncias antes del nombramiento o de la toma de posesión."
+      }
+    },
+    {
+      "id": 900361,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se confrontan dos síes y dos noes, cada uno vinculado a una condición distinta del caso.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.10, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758; BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 61.8, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La renuncia previa a tomar posesión aporta una condición, pero faltó proponer tantas personas como plazas. La falta de una segunda renuncia y la posible cobertura de una única plaza no son las razones que establece el artículo.",
+      "changes": {
+        "question": "En un proceso estatal de 40 plazas, el órgano de selección propone inicialmente a 38 aspirantes. Uno renuncia antes de tomar posesión. ¿Puede el órgano convocante pedir una relación complementaria al amparo del artículo 114.10 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Sí, porque la renuncia es anterior a la toma de posesión.",
+          "No, pues no se propuso inicialmente igual número de aspirantes que de plazas.",
+          "Sí, porque la relación podría limitarse a cubrir la plaza de la persona que renuncia.",
+          "No, porque solo se puede pedir si se producen al menos dos renuncias."
+        ],
+        "explanation": "El artículo 114.10 impide requerir la relación si no se habían propuesto tantas personas aspirantes como plazas convocadas. En este caso se propusieron 38 para 40 plazas."
+      }
+    },
+    {
+      "id": 900362,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se uniforma la forma de las opciones y se concreta que la relación se refiere a posibles nombramientos de carrera.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.10, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "Las personas que siguen por orden deben haber obtenido la puntuación mínima de la convocatoria. El primer ejercicio, la nota del último propuesto y la media de quienes aprobaron no constituyen el umbral.",
+      "changes": {
+        "question": "¿Qué requisito de puntuación exige el artículo 114.10 del Real Decreto-ley 6/2023 a quienes se incluyan en una relación complementaria para posible nombramiento como personal funcionario de carrera?",
+        "options": [
+          "haber alcanzado la puntuación mínima del primer ejercicio solamente",
+          "haber alcanzado la misma puntuación que la última persona propuesta",
+          "haber alcanzado la media de puntuaciones de las personas propuestas",
+          "haber alcanzado la puntuación mínima de la convocatoria"
+        ],
+        "explanation": "La relación puede incluir a quienes siguen en orden de prelación y han obtenido la puntuación mínima que exige la convocatoria."
+      }
+    },
+    {
+      "id": 900363,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se conserva un supuesto en el que concurren la propuesta completa y la renuncia anterior a la posesión.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.10, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "Los aspirantes adicionales siguen en orden de prelación y deben alcanzar la nota mínima. Ni estar admitido ni participar en el primer ejercicio son suficientes y no se exige empatar con el último propuesto.",
+      "changes": {
+        "explanation": "Pueden integrar la relación quienes sigan a las personas propuestas en el orden de prelación y hayan alcanzado la puntuación mínima fijada en la convocatoria."
+      }
+    },
+    {
+      "id": 900364,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se precisa que se pregunta por el tenor literal y se suprime la mención a apuntes sin identificar.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 23.1, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729; BOE, Resolución de 23 de diciembre de 2025 de la Secretaría de Estado de Función Pública, base 10.2, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27159",
+      "revision1": "El reglamento dice veinte días naturales. Veinte días hábiles figura en convocatorias concretas, pero no es el tenor literal del art. 23.1, y los diez o quince días tampoco son su plazo.",
+      "changes": {
+        "question": "¿Qué plazo fija literalmente el artículo 23.1 del Real Decreto 364/1995 para que los aspirantes propuestos aporten sus documentos tras publicarse en el BOE la relación definitiva de aprobados?",
+        "explanation": "El artículo 23.1 fija veinte días naturales desde que se publiquen en el BOE las relaciones definitivas de aprobados."
+      }
+    },
+    {
+      "id": 900365,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "La fórmula de tenor literal distingue el reglamento de las bases de convocatorias concretas.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 23.1, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "El plazo literal son veinte días naturales a partir de la publicación de la relación definitiva en el BOE. Los demás cambian la unidad, duración o hecho que inicia el cómputo.",
+      "changes": {
+        "options": [
+          "Veinte días hábiles desde la publicación en el BOE de la relación definitiva.",
+          "Veinte días naturales desde la publicación en el BOE de la relación definitiva.",
+          "Diez días hábiles desde la publicación en el BOE de la relación definitiva.",
+          "Quince días naturales desde la publicación en el BOE de la relación definitiva."
+        ]
+      }
+    },
+    {
+      "id": 900366,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se comparan cuatro combinaciones sobre nombramiento y actuaciones del aspirante.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 23.2, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "Sin fuerza mayor, queda impedido el nombramiento y se anulan las actuaciones del aspirante. El nombramiento provisional, la ampliación automática y una plaza interina no son consecuencias previstas.",
+      "changes": {
+        "question": "Un aspirante propuesto no presenta en plazo la documentación exigida y no concurre fuerza mayor. ¿Qué consecuencia prevé el artículo 23.2 del Real Decreto 364/1995?",
+        "options": [
+          "nombramiento provisional y aplazamiento de la toma de posesión",
+          "imposibilidad de nombramiento y anulación de actuaciones",
+          "ampliación automática del plazo y conservación de las actuaciones",
+          "suspensión del nombramiento y conservación de las actuaciones"
+        ],
+        "explanation": "Cuando no concurre fuerza mayor, el artículo 23.2 impide el nombramiento y anula las actuaciones del aspirante que no aportó la documentación en plazo."
+      }
+    },
+    {
+      "id": 900367,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se conserva un supuesto aplicado y se delimita la posible responsabilidad por falsedad a los casos en que proceda.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 23.2, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "La falta de documentos sin fuerza mayor impide el nombramiento y anula las actuaciones. Ni la condición en prácticas ni el nombramiento provisional ni una mera suspensión de posesión proceden.",
+      "changes": {
+        "explanation": "El artículo 23.2 impide nombrar al aspirante y anula sus actuaciones. Puede exigirse además responsabilidad si incurrió en falsedad en la solicitud."
+      }
+    },
+    {
+      "id": 900368,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se identifica a la Administración como competente para apreciar la fuerza mayor y se armoniza el formato.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 24.2, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "La causa apreciada permite completar el curso después conforme al lugar que corresponde a la puntuación obtenida. No se pierde esa puntuación, no se dispensa el curso ni se repite el proceso entero.",
+      "changes": {
+        "question": "Si la Administración aprecia una causa de fuerza mayor debidamente justificada que impide realizar el curso selectivo, ¿qué permite el artículo 24.2 del Real Decreto 364/1995?",
+        "options": [
+          "realizarlo posteriormente sin conservar la puntuación",
+          "realizarlo posteriormente según la puntuación",
+          "obtener el nombramiento sin realizar el curso",
+          "repetir el proceso selectivo conservando la puntuación del curso"
+        ],
+        "explanation": "Puede realizarse posteriormente e intercalarse al aspirante en el lugar que corresponda a la puntuación obtenida. La misma regla se aplica al período de prácticas."
+      }
+    },
+    {
+      "id": 900369,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Las cuatro opciones proponen una autoridad que resuelve y, en su caso, una instancia proponente.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 24.1, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "Resuelve motivadamente la autoridad convocante a propuesta del órgano que evalúa el curso. Ni el Registro, ni el tribunal por sí mismo, ni una Secretaría de Estado al margen del órgano evaluador realizan la combinación exigida.",
+      "changes": {
+        "options": [
+          "El órgano responsable de la evaluación, a propuesta de la autoridad convocante.",
+          "La autoridad convocante, a propuesta del órgano responsable de la evaluación.",
+          "La autoridad convocante, a propuesta del órgano de selección que evaluó la oposición.",
+          "El órgano responsable de la evaluación, a propuesta de la Dirección General de la Función Pública."
+        ],
+        "explanation": "Si el aspirante no supera el curso selectivo, pierde el derecho al nombramiento mediante resolución motivada de la autoridad convocante, previa propuesta del órgano que evalúa el curso."
+      }
+    }
+  ]
+}

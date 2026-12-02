@@ -1,0 +1,303 @@
+{
+  "lote": "110",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": null,
+  "pendientes": [],
+  "registros": [
+    {
+      "id": 900400,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingue la simultaneidad de una adquisición posterior y concreta qué nacionalidades contempla el precepto.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a65 BOE, TREBEP art. 65 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1 y .3",
+      "revision1": "Para evitar la pérdida ha de adquirirse simultáneamente otra nacionalidad española, UE o equiparada por tratado aplicable. Residencia, antigüedad y solicitud pendiente no equivalen.",
+      "changes": {
+        "question": "Si un funcionario pierde la nacionalidad que se tuvo en cuenta al nombrarlo, ¿qué circunstancia evita que pierda también su condición conforme al artículo 65 del TREBEP?",
+        "explanation": "La excepción exige que adquiera simultáneamente la nacionalidad de España, de otro Estado miembro de la Unión o de un Estado al que se aplique la libre circulación de trabajadores en virtud de los tratados previstos por el precepto.",
+        "options": [
+          "acreditación de una antigüedad de diez años",
+          "obtención simultánea de un permiso de residencia",
+          "presentación de una solicitud de nacionalidad aún sin resolver",
+          "adquisición simultánea de otra nacionalidad habilitante"
+        ]
+      }
+    },
+    {
+      "id": 900401,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica la excepción a dos nacionalidades de Estados miembros y a un puesto no reservado.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a65 BOE, TREBEP art. 65 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57 BOE, TREBEP art. 57.1",
+      "revision1": "La adquisición simultánea alemana tras pérdida de la francesa mantiene la condición. La norma no reenvía a rehabilitación, conversión contractual o autorización del órgano inicial.",
+      "changes": {
+        "question": "Una funcionaria de un puesto sin reserva de nacionalidad pierde la nacionalidad francesa, determinante de su nombramiento, al mismo tiempo que adquiere la alemana. ¿Qué efecto produce el artículo 65 del TREBEP?",
+        "explanation": "El artículo 65 mantiene la condición cuando se adquiere simultáneamente otra nacionalidad habilitante. El puesto del supuesto admite el acceso de nacionales de otros Estados de la Unión Europea."
+      }
+    },
+    {
+      "id": 900402,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Separa la clasificación del apartado 1 de modalidades y supuestos próximos de Seguridad Social.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.1–2",
+      "revision1": "El 67.1 enumera voluntaria, forzosa y por los supuestos de incapacidad permanente. Parcial, anticipada como modalidad separada e incapacidad temporal no figuran en esa enumeración.",
+      "changes": {
+        "question": "¿Qué tres modalidades enumera el artículo 67.1 del TREBEP para la jubilación de los funcionarios?",
+        "explanation": "El apartado distingue la jubilación voluntaria, la forzosa y la causada por declaración de incapacidad permanente para las funciones del cuerpo o escala o por reconocimiento de la pensión de incapacidad permanente que el precepto indica.",
+        "options": [
+          "voluntaria, forzosa y parcial",
+          "forzosa, parcial y anticipada",
+          "voluntaria, forzosa y por incapacidad permanente",
+          "voluntaria, forzosa y por incapacidad temporal"
+        ]
+      }
+    },
+    {
+      "id": 900403,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica cada modalidad a su hecho determinante y diferencia el caso de la memorización del listado.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.1–2",
+      "revision1": "Solicitarla con requisitos cumplidos es voluntaria, alcanzar edad legal es forzosa y declaración de incapacidad permanente para el cuerpo es el supuesto c. Ni parcial ni temporal ni anticipada como categoría autónoma encajan.",
+      "changes": {
+        "question": "Tres funcionarios se jubilan por estos motivos, en este orden: solicitud reuniendo los requisitos, cumplimiento de la edad legal y declaración de incapacidad permanente para las funciones de su escala. ¿Cómo clasifica esos supuestos el artículo 67.1 del TREBEP?",
+        "explanation": "En ese orden, corresponden a las letras a), b) y c) del artículo 67.1. La tercera abarca también el reconocimiento de la pensión por incapacidad permanente en los términos previstos por el precepto.",
+        "options": [
+          "Voluntaria, forzosa y por declaración de incapacidad permanente en los términos del precepto.",
+          "Forzosa, voluntaria y por incapacidad permanente.",
+          "Voluntaria, parcial y por incapacidad permanente.",
+          "Voluntaria, forzosa y por incapacidad temporal."
+        ]
+      }
+    },
+    {
+      "id": 900404,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conserva el ámbito literal del apartado 3 y diferencia la prolongación y los regímenes específicos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.3–4",
+      "revision1": "Sesenta y cinco es la edad de oficio del primer párrafo del 67.3. Setenta es el tope de prolongación general; sesenta y sesenta y siete no son el valor del primer párrafo.",
+      "changes": {
+        "question": "¿Qué edad fija el primer párrafo del artículo 67.3 del TREBEP para declarar de oficio la jubilación forzosa, sin perjuicio de sus excepciones y del régimen del apartado 4?",
+        "explanation": "El primer párrafo del artículo 67.3 fija los 65 años. Este apartado también regula la posible prolongación del servicio activo y exceptúa a quienes tengan normas estatales específicas de jubilación."
+      }
+    },
+    {
+      "id": 900405,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Introduce un caso acotado y diferencia la aplicación de oficio de la posibilidad de prolongar.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.3–4",
+      "revision1": "En el supuesto solo resulta aplicable primer párrafo 67.3, que establece 65. No son 60, 67 ni 70 sin solicitud y resolución de prolongación.",
+      "changes": {
+        "question": "A un funcionario le resulta aplicable la regla del artículo 67.3 del TREBEP. Carece de un régimen estatal específico, está fuera del supuesto del apartado 4 y no solicita prolongación. ¿A qué edad se declara de oficio la jubilación forzosa?",
+        "explanation": "Cuando rige el primer párrafo del artículo 67.3, la jubilación forzosa se declara de oficio al cumplir 65 años."
+      }
+    },
+    {
+      "id": 900406,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisa la solicitud y el deber de resolución motivada según el marco de las leyes de función pública.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.3",
+      "revision1": "El segundo párrafo 67.3 permite solicitar permanencia como máximo hasta 70. Las otras edades (67, 72 y 75) no son el tope de esa regla.",
+      "changes": {
+        "question": "Según el artículo 67.3 del TREBEP, ¿hasta qué edad permite solicitar como máximo la prolongación en servicio activo la regla general?",
+        "explanation": "El límite es de 70 años en los términos de las leyes de función pública de desarrollo. La Administración competente debe motivar su decisión de aceptar o denegar la solicitud."
+      }
+    },
+    {
+      "id": 900407,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Identifica el umbral exacto de la regla general de Clases Pasivas y distingue otros períodos de referencia.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a28 BOE, art. 28.2.b RDL 670/1987 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.2",
+      "revision1": "El art. 28.2.b pide 60 cumplidos y 30 de servicios efectivos reconocidos. Setenta y treinta y cinco, sesenta y quince, sesenta y cinco y treinta no reproducen la pareja requerida.",
+      "changes": {
+        "question": "Según la regla general del artículo 28.2.b de la Ley de Clases Pasivas del Estado, ¿qué edad mínima y cuántos años de servicios efectivos reconocidos se exigen para la jubilación voluntaria?",
+        "explanation": "La jubilación voluntaria se declara a solicitud de la persona interesada cuando ha cumplido 60 años de edad y tiene reconocidos 30 años de servicios efectivos al Estado. Pueden existir reglas específicas de cómputo o de anticipación.",
+        "options": [
+          "60 años de edad y 30 de servicios efectivos al Estado, con los demás requisitos legales.",
+          "65 años de edad y 30 de servicios efectivos al Estado.",
+          "60 años de edad y 15 de servicios efectivos al Estado.",
+          "60 años de edad y 35 de servicios efectivos al Estado."
+        ]
+      }
+    },
+    {
+      "id": 900408,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Contiene la remisión al régimen aplicable y distingue edad ordinaria, anticipación y prolongación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.3–4 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a205 BOE, art. 205.1.a y disposición transitoria séptima del RDL 8/2015",
+      "revision1": "La edad es la de la pensión contributiva RGSS sin reductor por edad. Sesenta y cinco a cualquier cotización, anticipada y 70 no son la regla del apartado 4.",
+      "changes": {
+        "question": "Para el personal funcionario del Régimen General de la Seguridad Social, ¿qué edad toma como referencia para la jubilación forzosa el artículo 67.4 del TREBEP?",
+        "explanation": "El artículo 67.4 remite a la edad prevista en el Régimen General para la pensión contributiva de jubilación sin coeficiente reductor por razón de edad.",
+        "options": [
+          "la edad de 65 años con independencia de los años cotizados",
+          "la edad ordinaria de acceso a la pensión sin coeficiente reductor",
+          "la edad exigida para la jubilación anticipada voluntaria",
+          "la edad de 70 años prevista como tope general de prolongación"
+        ]
+      }
+    },
+    {
+      "id": 900409,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Plantea una aplicación individual y precisa en la explicación que pueden variar las condiciones de cotización.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67 BOE, TREBEP art. 67.3–4 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a205 BOE, art. 205.1.a y disposición transitoria séptima del RDL 8/2015",
+      "revision1": "El Régimen General conduce a edad de pensión contributiva sin coeficiente de edad. Las edades fijas 65 y 70 y la anticipada son alternativas incompatibles con aplicar siempre esa referencia.",
+      "changes": {
+        "question": "Una funcionaria incluida en el Régimen General cumple 65 años. Antes de declarar su jubilación forzosa, ¿qué edad debe comprobar la Administración según el artículo 67.4 del TREBEP?",
+        "explanation": "La Administración comprueba la edad que corresponda a la funcionaria para acceder a la pensión contributiva sin coeficiente reductor por razón de edad conforme al Régimen General. Para determinarla se aplican las reglas de edad y cotización de ese régimen."
+      }
+    },
+    {
+      "id": 900410,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisa que importa la firmeza de la sentencia y contrapone el alcance de la pena especial.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a66 BOE, TREBEP art. 66",
+      "revision1": "La absoluta firme alcanza a todos los empleos o cargos del condenado. La limitación a los especificados en sentencia corresponde a la especial; ni último destino ni libre designación delimitan el efecto.",
+      "changes": {
+        "question": "Cuando adquiere firmeza una sentencia que impone inhabilitación absoluta como pena principal o accesoria, ¿a qué empleos o cargos públicos alcanza la pérdida de la condición funcionarial?",
+        "explanation": "Conforme al artículo 66 del TREBEP, la inhabilitación absoluta firme afecta a todos los empleos y cargos públicos que tenga la persona condenada.",
+        "options": [
+          "solo los empleos o cargos especificados en la sentencia",
+          "solo los empleos derivados del último nombramiento",
+          "solo los puestos provistos por libre designación",
+          "todos los empleos o cargos públicos que se tengan"
+        ]
+      }
+    },
+    {
+      "id": 900411,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica el alcance de la inhabilitación absoluta a un caso con varios empleos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a66 BOE, TREBEP art. 66",
+      "revision1": "La pena absoluta en sentencia firme alcanza simultáneamente a todos, también ajenos a los hechos o al puesto principal. No se restringe a lista de cargos que indique la sentencia.",
+      "changes": {
+        "question": "Una sentencia firme impone a un funcionario inhabilitación absoluta por hechos relacionados con uno solo de sus empleos públicos. Según el artículo 66 del TREBEP, ¿qué empleos o cargos públicos quedan afectados?",
+        "explanation": "La pérdida de la condición afecta a todos los empleos o cargos que tuviera, aunque los hechos de la condena guarden relación con uno solo."
+      }
+    },
+    {
+      "id": 900412,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingue el efecto delimitado de la pena especial y evita criterios ajenos a la sentencia.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a66 BOE, TREBEP art. 66",
+      "revision1": "La inhabilitación especial firme afecta a lo especificado en la sentencia. Todos los empleos es regla de absoluta; decisión unilateral del superior o limitar a puestos del mismo cuerpo no es la regla.",
+      "changes": {
+        "question": "¿A qué empleos o cargos públicos alcanza la pérdida de la condición funcionarial cuando la sentencia que impone inhabilitación especial adquiere firmeza?",
+        "explanation": "El artículo 66 del TREBEP limita el efecto a los empleos o cargos públicos especificados en la sentencia.",
+        "options": [
+          "todos los empleos y cargos públicos que tenga la persona condenada",
+          "los puestos que determine el superior jerárquico",
+          "todos los puestos adscritos al cuerpo o escala mencionado, aunque no figuren en la sentencia",
+          "los empleos o cargos especificados en la sentencia"
+        ]
+      }
+    },
+    {
+      "id": 900413,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica la limitación a los cargos determinados y contrasta sus efectos con una sanción disciplinaria.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a66 BOE, TREBEP art. 66",
+      "revision1": "La sentencia firme basta para perder los cargos especificados. No afecta en general a todos o a todo el departamento ni requiere una sanción de separación del servicio.",
+      "changes": {
+        "question": "Una sentencia firme impone inhabilitación especial a un funcionario para un cargo concreto, que señala expresamente. ¿Qué alcance tiene la pérdida según el artículo 66 del TREBEP?",
+        "explanation": "La pérdida alcanza a los cargos o empleos públicos especificados en la sentencia. Su efecto deriva de la firmeza de la condena."
+      }
+    },
+    {
+      "id": 900414,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Separa las causas objetivas de las que permiten rehabilitación excepcional o acceso por nueva selección.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 BOE, TREBEP art. 68.1–2",
+      "revision1": "El 68.1 contempla pérdida de nacionalidad y jubilación por incapacidad permanente para el servicio. Renuncia, jubilación voluntaria, separación disciplinaria y cualquier condena no dan rehabilitación reglada.",
+      "changes": {
+        "question": "¿En cuáles de estos casos debe concederse la rehabilitación solicitada si desaparece la causa objetiva de pérdida de la condición, conforme al artículo 68.1 del TREBEP?",
+        "explanation": "La rehabilitación reglada procede a solicitud de la persona interesada cuando desaparece la causa objetiva de pérdida de la nacionalidad o de jubilación por incapacidad permanente para el servicio.",
+        "options": [
+          "separación del servicio o renuncia voluntaria",
+          "pérdida de nacionalidad o jubilación por incapacidad permanente",
+          "renuncia voluntaria o jubilación por cumplimiento de la edad",
+          "inhabilitación penal o separación del servicio"
+        ]
+      }
+    },
+    {
+      "id": 900415,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Pregunta por causas alternativas en el contexto de la desaparición acreditada del motivo de extinción.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 BOE, TREBEP art. 68.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64 BOE, TREBEP art. 64.3",
+      "revision1": "Solo la pérdida de nacionalidad y la jubilación por incapacidad se encuadran en 68.1. Renuncia permite nuevo ingreso por selección en 64.3; lo penal es excepcional y separación y jubilación por edad no entran.",
+      "changes": {
+        "question": "Una antigua funcionaria acredita que ha desaparecido la causa objetiva de la extinción y solicita recuperar su condición. ¿Qué dos causas de extinción permiten la concesión reglada del artículo 68.1 del TREBEP?",
+        "explanation": "Si la relación terminó por pérdida de nacionalidad o jubilación por incapacidad permanente para el servicio y desaparece la causa objetiva, la rehabilitación solicitada se debe conceder."
+      }
+    },
+    {
+      "id": 900416,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Identifica el régimen estatutario posterior del silencio para la rehabilitación penal y distingue el texto reglamentario anterior.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 BOE, TREBEP art. 68.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1998-29722#a7 BOE, RD 2669/1998 art. 7.3",
+      "revision1": "El 68.2 impone desestimación por falta de resolución expresa en plazo. El sentido estimatorio genérico del RD anterior no prevalece para la rehabilitación excepcional por condena penal; caducidad y suspensión de condena son efectos ajenos.",
+      "changes": {
+        "question": "Según el artículo 68.2 del TREBEP, ¿qué sentido tiene el silencio al vencer el plazo para resolver una solicitud de rehabilitación excepcional por inhabilitación penal?",
+        "explanation": "La falta de resolución expresa en plazo tiene sentido desestimatorio en este supuesto. El artículo 68.2 del TREBEP prevalece aquí sobre la regla reglamentaria general anterior del artículo 7.3 del RD 2669/1998.",
+        "options": [
+          "estimatorio",
+          "desestimatorio",
+          "de caducidad del procedimiento",
+          "de suspensión de la ejecución de la condena"
+        ]
+      }
+    },
+    {
+      "id": 900417,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aplica el silencio a un hecho concreto y distingue el efecto administrativo del penal.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 BOE, TREBEP art. 68.2",
+      "revision1": "Se entiende desestimada la petición. El transcurso del plazo no la estima, no produce caducidad que rehabilite ni suspende la condena penal.",
+      "changes": {
+        "question": "Un antiguo funcionario solicita rehabilitación excepcional tras perder su condición por inhabilitación penal. Vence el plazo para resolver sin resolución expresa. ¿Qué efecto prevé el artículo 68.2 del TREBEP?",
+        "explanation": "Se entiende desestimada la solicitud de rehabilitación excepcional por inhabilitación penal al transcurrir el plazo sin resolución expresa."
+      }
+    },
+    {
+      "id": 900418,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Señala el acto de referencia del cómputo y la concurrencia del cambio de circunstancias.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-29722#a7 BOE, RD 2669/1998 art. 7.8 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 BOE, TREBEP art. 68.2",
+      "revision1": "El artículo 7.8 exige transcurso de dos años desde resolución desestimatoria con variación de circunstancias y requisitos. Tres meses, un año y cinco años no son el período fijado.",
+      "changes": {
+        "question": "En el procedimiento de la AGE, además de haber variado las circunstancias y requisitos exigidos, ¿cuál es el plazo mínimo desde la resolución desestimatoria para pedir otra vez rehabilitación por inhabilitación penal?",
+        "explanation": "El artículo 7.8 del RD 2669/1998 exige que hayan transcurrido dos años desde la resolución desestimatoria. También deben haber variado las circunstancias y requisitos exigidos."
+      }
+    },
+    {
+      "id": 900419,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisa los dos procedimientos estatales y distingue órgano resolutorio y órgano instructor.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 BOE, TREBEP art. 68.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-1998-29722#a3 BOE, RD 2669/1998 art. 3.1–2",
+      "revision1": "Acreditar desaparición en nacionalidad o jubilación por incapacidad origina rehabilitación reglada. Tras pena de inhabilitación es excepcional y resuelve Consejo de Ministros. No es automática ni se invierten regímenes.",
+      "changes": {
+        "question": "¿Qué distingue en la AGE la rehabilitación tras pérdida de nacionalidad o jubilación por incapacidad permanente de la solicitada tras perder la condición por inhabilitación penal?",
+        "explanation": "La primera es reglada si desaparece la causa objetiva y se solicita. En la segunda, el Consejo de Ministros valora las circunstancias y entidad del delito y puede conceder la rehabilitación con carácter excepcional. La instrucción corresponde a la Secretaría de Estado competente a través de la Dirección General de la Función Pública."
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "lote": "108",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": 900330,
+  "pendientes": [
+    900330,
+    900331,
+    900332,
+    900333,
+    900334,
+    900335,
+    900336,
+    900337,
+    900338,
+    900339,
+    900340,
+    900341,
+    900342,
+    900343,
+    900344,
+    900345,
+    900346,
+    900347,
+    900348,
+    900349,
+    900350,
+    900351,
+    900352,
+    900353,
+    900354,
+    900355,
+    900356,
+    900357,
+    900358,
+    900359
+  ],
+  "registros": [
+    {
+      "id": 900320,
+      "revision2": "Contrastadas las cuatro opciones. El art. 15.1 exige publicar convocatoria y bases en el BOE. El Registro Central de Personal, el boletín interno y el portal del INAP no sustituyen esa publicación.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15",
+      "observaciones": "Los tres distractores fallan también por no ser diarios oficiales o por «exclusivamente». Homogeneizar las alternativas como diarios oficiales de diferentes ámbitos, conservando el literal en minúscula."
+    },
+    {
+      "id": 900321,
+      "revision2": "Contrastadas las cuatro opciones. Las bases vinculan a Administración, órganos de selección y participantes, y su modificación tras publicarse se somete estrictamente al procedimiento administrativo común. No son libremente modificables por Administración o tribunal y su vinculación no se limita a algunos sujetos.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "observaciones": "Mencionar los apartados 4 y 5. Una sola opción contiene simultáneamente todos los sujetos y la regla de modificación, por lo que conviene comparar opciones paralelas."
+    },
+    {
+      "id": 900322,
+      "revision2": "Contrastadas las cuatro opciones. El art. 15.3 señala el informe favorable de la Dirección General de la Función Pública para que el departamento convocante apruebe bases generales. No lo atribuye a Secretaría de Estado, Dirección del INAP ni Hacienda.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15",
+      "observaciones": "Citar el 15.3 en el enunciado y delimitar a las bases generales que aprueba el departamento convocante para sucesivas convocatorias. Homogeneizar capitalización."
+    },
+    {
+      "id": 900323,
+      "revision2": "Contrastadas las cuatro opciones. El 15.3 exige informe favorable de la Dirección General de la Función Pública. El informe de Hacienda concierne a la aprobación de la oferta conforme a 8.1, y no compete aquí a la Comisión Permanente de Selección ni al órgano de cada futura convocatoria.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a8",
+      "observaciones": "Retirar la explicación dentro del distractor de Hacienda para igualar las opciones. Mantener el supuesto de bases para sucesivas convocatorias."
+    },
+    {
+      "id": 900324,
+      "revision2": "Contrastadas las cuatro opciones. El 15.4 vincula a los tres, Administración, órgano de selección y participantes. Las otras opciones omiten uno o dos sujetos que incluye expresamente el precepto.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "observaciones": "Poner tres sujetos en cada alternativa para que la clave no se deduzca solo por longitud y evitar el exclusivo «solo» en todos los distractores."
+    },
+    {
+      "id": 900325,
+      "revision2": "Contrastadas las cuatro opciones. El art. 15.4 vincula a Administración, tribunales o comisiones y a quienes participen. No restringe la vinculación a órgano y aspirantes, a Administración y órgano, ni a aspirantes admitidos definitivamente.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "observaciones": "Diferenciarla de 900324 mediante un supuesto de apartamiento de las bases y alternativas paralelas por colectivos."
+    },
+    {
+      "id": 900326,
+      "revision2": "Contrastadas las cuatro opciones. Las reglas del procedimiento administrativo común son las exigidas por el 15.5 tras publicación. No bastan las normas internas del tribunal, el acuerdo sin procedimiento ni seguir sin más las reglas de aprobación de oferta.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15",
+      "observaciones": "Citar que el Reglamento habla de sujeción estricta y refiere tanto convocatoria como sus bases. Homogeneizar opción inicial en minúscula."
+    },
+    {
+      "id": 900327,
+      "revision2": "Contrastadas las cuatro opciones. La modificación queda sometida a las normas del procedimiento administrativo común. No se autoriza acuerdo mayoritario del órgano selector, modificación libre hasta cierre ni necesidad de nueva OEP en todos los casos.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15",
+      "observaciones": "Puede diferenciarse de 900326 con un cambio concreto de las condiciones de una base publicada, sin prejuzgar si resulta jurídicamente admisible."
+    },
+    {
+      "id": 900328,
+      "revision2": "Contrastadas las cuatro opciones. El 114.11.a exige número de plazas, oferta que las autoriza, clasificación profesional y cuerpo, escala o categoría. Una cifra global o solo cuerpo no identifican la oferta; tampoco se trata de asignar puestos futuros.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "observaciones": "Indicar el inciso a y conservar el literal «las plazas y la oferta de origen». Usar alternativas paralelas que combinen dos datos."
+    },
+    {
+      "id": 900329,
+      "revision2": "Contrastadas las cuatro opciones. En el 114.11.a las bases identifican plazas y oferta de empleo público de autorización. Número total sin oferta, futuros adjudicatarios y fecha de aprobación de la relación de puestos no cumplen el requisito.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "observaciones": "Aclarar que se pregunta qué debe constar sobre las plazas, y que además el inciso a requiere clasificación y cuerpo, escala o categoría. Diferenciar la autorización por oferta de la convocatoria."
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "lote": "108",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 900350,
+  "pendientes": [
+    900350,
+    900351,
+    900352,
+    900353,
+    900354,
+    900355,
+    900356,
+    900357,
+    900358,
+    900359
+  ],
+  "registros": [
+    {
+      "id": 900320,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Homogeneizar los distractores como diarios oficiales y delimitar el ingreso a cuerpos y escalas estatales.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.1)",
+      "revision1": "El apartado 1 ordena publicar la convocatoria y sus bases juntas en el BOE. El Registro Central de Personal, un boletín interno y el portal del INAP no son el diario oficial previsto y delatan por descarte la respuesta.",
+      "changes": {
+        "question": "¿Dónde se publican las convocatorias de ingreso en cuerpos y escalas de la Administración General del Estado junto con sus bases según el artículo 15.1 del Real Decreto 364/1995?",
+        "options": [
+          "el BOE",
+          "el diario oficial de la comunidad autónoma donde se realiza la prueba",
+          "el boletín oficial de la provincia donde radica el órgano convocante",
+          "el Diario Oficial de la Unión Europea"
+        ]
+      }
+    },
+    {
+      "id": 900321,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Usar en las alternativas una estructura comparable de sujetos vinculados y forma de modificación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.4 y .5)",
+      "revision1": "Las bases publicadas vinculan a las tres partes. La Administración y el órgano de selección no pueden cambiarlas unilateralmente al margen del procedimiento, y los aspirantes también quedan vinculados.",
+      "changes": {
+        "options": [
+          "Las bases vinculan al órgano de selección y aspirantes, y la Administración las modifica hasta el nombramiento mediante acuerdo del órgano convocante.",
+          "Las bases vinculan a Administración, órgano de selección y aspirantes, y se modifican según el procedimiento administrativo común.",
+          "Las bases vinculan a Administración y aspirantes, y pueden modificarse mediante acuerdo motivado del órgano de selección.",
+          "Las bases vinculan a Administración y órgano de selección, y es suficiente publicar su nueva redacción para modificarlas."
+        ],
+        "explanation": "Las bases vinculan a la Administración, al órgano de selección y a quienes participan. Una vez publicadas, su modificación queda sujeta al procedimiento administrativo común."
+      }
+    },
+    {
+      "id": 900322,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Eliminar la pista de mayúscula de una única opción y usar órganos de identificación comparable.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.3)",
+      "revision1": "Emite el informe favorable la Dirección General de la Función Pública. El departamento convocante aprueba, y ni la Secretaría de Estado, la Dirección del INAP ni el Ministerio de Hacienda son el órgano informante atribuido por el apartado.",
+      "changes": {
+        "options": [
+          "la Dirección General de la Función Pública",
+          "la Secretaría de Estado de Función Pública",
+          "la Dirección del INAP",
+          "la Subsecretaría del departamento convocante"
+        ]
+      }
+    },
+    {
+      "id": 900323,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Retirar la referencia extránea al trámite de oferta de empleo y mantener ámbitos orgánicos plausibles.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.3)",
+      "revision1": "El visto bueno corresponde a Función Pública y las bases las aprueba el departamento. La Comisión Permanente y los órganos de selección intervienen en otros aspectos. Un eventual informe sobre OEP no se aplica a la aprobación de bases generales.",
+      "changes": {
+        "options": [
+          "El de la Dirección General de Presupuestos.",
+          "El de la Comisión Permanente de Selección.",
+          "El de la Dirección General de la Función Pública.",
+          "El de la Subsecretaría del departamento convocante."
+        ]
+      }
+    },
+    {
+      "id": 900324,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Evitar que la única opción sin «solo» y la más larga revele la clave.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.4)",
+      "revision1": "Quedan vinculados la Administración, los tribunales o comisiones y quienes participan. Las tres alternativas falsas omiten respectivamente al órgano de selección, a Administración y tribunal, y a los participantes.",
+      "changes": {
+        "question": "¿Qué sujetos están vinculados por las bases de una convocatoria de ingreso regulada por el Real Decreto 364/1995?",
+        "options": [
+          "la Administración, los aspirantes y el departamento que informó las bases",
+          "la Administración, el órgano de selección y los aspirantes",
+          "el órgano de selección, los aspirantes y las organizaciones sindicales informadas",
+          "la Administración, el órgano de selección y los representantes del personal"
+        ],
+        "explanation": "El artículo 15.4 vincula a la Administración, al tribunal o Comisión Permanente de Selección y a quienes participan en las pruebas."
+      }
+    },
+    {
+      "id": 900325,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Evitar que las tres opciones falsas empiecen por «Solo» y mantener el nivel de memoria.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.4)",
+      "revision1": "Las bases publicadas vinculan a los tres sujetos. Las dos parejas de sujetos omiten uno de ellos, y la vinculación no se limita a los aspirantes admitidos definitivamente.",
+      "changes": {
+        "options": [
+          "A la Administración, al órgano de selección y a quienes participen.",
+          "Al órgano convocante, a las unidades de personal y al órgano de selección.",
+          "A la Administración, al órgano que informó las bases y a quienes participen.",
+          "Al órgano de selección, a la unidad que custodia los exámenes y a quienes participen."
+        ]
+      }
+    },
+    {
+      "id": 900326,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uniformar minúsculas y presentar cuatro conjuntos de reglas con forma paralela.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.5)",
+      "revision1": "La convocatoria y las bases publicadas se modifican con estricta sujeción al procedimiento común. Ni las normas internas del tribunal, el acuerdo sin procedimiento ni la tramitación de la oferta proporcionan esa vía.",
+      "changes": {
+        "options": [
+          "las reglas internas del órgano de selección",
+          "las reglas del procedimiento administrativo común",
+          "las reglas de la instrucción del órgano convocante",
+          "las reglas de aprobación de la oferta de empleo público"
+        ]
+      }
+    },
+    {
+      "id": 900327,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Expresar las alternativas como regímenes de modificación comparables.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a15 (Real Decreto 364/1995, art. 15.5)",
+      "revision1": "El fin del plazo de solicitudes no abre una excepción. La mayoría del órgano de selección no basta y la oferta de empleo público no es el procedimiento de modificación. La sujeción al procedimiento común es la regla expresa.",
+      "changes": {
+        "options": [
+          "Su modificación queda sujeta al régimen interno de acuerdos del órgano de selección.",
+          "Su modificación queda sujeta al plazo de solicitudes y al acuerdo del órgano convocante.",
+          "Su modificación queda sujeta a las normas del procedimiento administrativo común.",
+          "Su modificación queda sujeta al procedimiento de aprobación de una nueva oferta de empleo."
+        ]
+      }
+    },
+    {
+      "id": 900328,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservar el literal «las plazas y la oferta de origen» y precisar en la explicación que se exige número de plazas y no una relación futura de destinos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26 (Real Decreto-ley 6/2023, art. 114.11.a)",
+      "revision1": "La letra a exige el número de plazas, la OEP de autorización, la clasificación y el cuerpo, escala o categoría. El total sin oferta y el cuerpo o escala sin oferta son incompletos. No exige conocer ya los destinos específicos de todas las personas aprobadas.",
+      "changes": {
+        "question": "¿Qué debe identificar la convocatoria estatal respecto de las plazas conforme al artículo 114.11.a) del Real Decreto-ley 6/2023?",
+        "options": [
+          "las plazas y la oferta de origen",
+          "el número global de plazas y el calendario de ejercicios",
+          "los puestos de destino y las unidades que los solicitan",
+          "el cuerpo o escala y la fecha de aprobación de la relación de puestos"
+        ],
+        "explanation": "El artículo 114.11.a) exige el número de plazas y la oferta de empleo público que las autoriza. También exige la clasificación profesional y el cuerpo, escala o categoría."
+      }
+    },
+    {
+      "id": 900329,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aclarar exactamente qué dato de las plazas se publica y dar a las alternativas una estructura comparable.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26 (Real Decreto-ley 6/2023, art. 114.11.a)",
+      "revision1": "La convocatoria debe indicar número de plazas y oferta de autorización. El total aislado omite la oferta, las personas adjudicatarias no están determinadas en la convocatoria y la fecha de la relación de puestos no sustituye a la oferta.",
+      "changes": {
+        "options": [
+          "El número de plazas y la fecha de aprobación de las bases generales.",
+          "Los puestos de destino y el departamento que los ha solicitado.",
+          "Las plazas que se convocan y la oferta de empleo público a la que corresponden.",
+          "El cuerpo o escala de ingreso y la fecha de aprobación de la relación de puestos."
+        ],
+        "explanation": "La convocatoria incluye el número de plazas y la oferta de empleo público que las autoriza. El artículo 114.11.a) exige además la clasificación profesional y el cuerpo, escala o categoría."
+      }
+    },
+    {
+      "id": 900330,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisar qué competencia se pregunta y dar opciones con denominaciones institucionales uniformes.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 (Real Decreto 364/1995, art. 17) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14448 (Resolución de 29 de junio de 2026, firma y parte dispositiva)",
+      "revision1": "El texto menciona la Secretaría de Estado para la Administración Pública. Su equivalente actual en la función es la Secretaría de Estado de Función Pública, como confirma la resolución anual de 2026. El tribunal, el INAP y el Consejo de Ministros no realizan ese sorteo.",
+      "changes": {
+        "question": "¿Qué órgano determina mediante sorteo público el orden de actuación de los aspirantes a las pruebas selectivas de ingreso en la AGE?",
+        "options": [
+          "la Comisión Permanente de Selección",
+          "la Secretaría de Estado competente en función pública",
+          "la Dirección del INAP",
+          "el Consejo de Ministros"
+        ],
+        "explanation": "El artículo 17 del Real Decreto 364/1995 atribuye el sorteo a la Secretaría de Estado para la Administración Pública. La Resolución de 29 de junio de 2026 muestra que hoy ejerce esa función la Secretaría de Estado de Función Pública."
+      }
+    },
+    {
+      "id": 900331,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Diferenciar la denominación histórica que aparece en el reglamento de la que figura en la resolución vigente.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 (Real Decreto 364/1995, art. 17) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14448 (Resolución de 29 de junio de 2026, firma y parte dispositiva)",
+      "revision1": "El órgano competente es la Secretaría de Estado. La Dirección General de la Función Pública y la Dirección del INAP pueden intervenir en otras actuaciones de selección, pero no determinan por sorteo el orden. Tampoco se confía a cada tribunal.",
+      "changes": {
+        "explanation": "El artículo 17 atribuye el sorteo a la Secretaría de Estado para la Administración Pública. En la organización actual lo realiza la Secretaría de Estado de Función Pública, como recoge la Resolución de 29 de junio de 2026."
+      }
+    },
+    {
+      "id": 900332,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Quitar la pista de capitalización y preguntar por la unidad a la que se aplica un sorteo.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 (Real Decreto 364/1995, art. 17) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14448 (Resolución de 29 de junio de 2026, firma y parte dispositiva)",
+      "revision1": "El reglamento agrupa las pruebas de ingreso de cada año en un único sorteo. No se repite por convocatoria, por cuerpo o por ejercicio.",
+      "changes": {
+        "question": "¿Cómo organiza el artículo 17 del Real Decreto 364/1995 el sorteo del orden de actuación para las pruebas de ingreso que se celebren durante un mismo año?",
+        "options": [
+          "un único sorteo público",
+          "un sorteo público por convocatoria",
+          "un sorteo público por cuerpo o escala",
+          "un sorteo público por ejercicio"
+        ]
+      }
+    },
+    {
+      "id": 900333,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distinguir la formulación abstracta del artículo 17 de las fechas que fija la resolución que publica el resultado.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 (Real Decreto 364/1995, art. 17) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14448 (Resolución de 29 de junio de 2026, firma y parte dispositiva)",
+      "revision1": "De acuerdo con el tenor reglamentario, el resultado se aplica a todas las pruebas de ingreso del año. Ni una convocatoria, una oferta ni un cuerpo o escala originan un sorteo propio. La resolución anual concreta su alcance para pruebas que se convoquen durante el período de vigencia indicado.",
+      "changes": {
+        "options": [
+          "Un sorteo independiente para todas las pruebas de cada convocatoria.",
+          "Un sorteo independiente para los procesos de cada oferta de empleo público.",
+          "Un sorteo por cada cuerpo y escala con independencia de las convocatorias.",
+          "Un único sorteo para todas las pruebas de ingreso que se celebren durante el año."
+        ],
+        "explanation": "El artículo 17 prevé un sorteo único para las pruebas de ingreso del año. La resolución que publica su resultado concreta a qué convocatorias se aplica."
+      }
+    },
+    {
+      "id": 900334,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantener la delimitación a la literalidad e ilustrar la diferencia con un caso oficial verificable en la explicación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.1) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 4.6)",
+      "revision1": "La literalidad del reglamento dice veinte días naturales, contados desde el siguiente al de la publicación de la convocatoria. Diez hábiles y un mes son otros plazos; veinte hábiles es el régimen de la convocatoria general consultada, no el tenor del artículo.",
+      "changes": {
+        "explanation": "El artículo 18.1 dice veinte días naturales desde el día siguiente a la publicación de la convocatoria en el BOE. En un proceso concreto se aplica el plazo de sus bases. La convocatoria general de 24 de noviembre de 2026 fija veinte días hábiles en la norma común 4.6."
+      }
+    },
+    {
+      "id": 900335,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisar qué documentación aportan las personas propuestas e identificar los dos hitos en la explicación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 (Real Decreto 364/1995, art. 23.1) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 4.6 y 10.2)",
+      "revision1": "Literalmente los dos plazos son veinte días naturales, con inicio asociado respectivamente a la publicación de la convocatoria y a la publicación de las relaciones definitivas de aprobados en el BOE. Las alternativas con días hábiles no reproducen los preceptos, aunque ambas fases son de veinte días hábiles en la convocatoria oficial de 2026 examinada.",
+      "changes": {
+        "question": "Según el tenor de los artículos 18.1 y 23.1 del Real Decreto 364/1995, ¿qué plazos se establecen para presentar la solicitud y para que las personas propuestas acrediten sus requisitos?",
+        "options": [
+          "20 días naturales para cada trámite, con diferentes hitos iniciales.",
+          "20 días hábiles para cada trámite, con diferentes hitos iniciales.",
+          "10 días hábiles para la solicitud y 20 días naturales para la documentación.",
+          "20 días naturales para la solicitud y 10 días hábiles para la documentación."
+        ],
+        "explanation": "El artículo 18.1 fija veinte días naturales a partir del día siguiente a la publicación de la convocatoria en el BOE. El artículo 23.1 fija veinte días naturales desde la publicación en el BOE de la relación definitiva de aprobados. Para una convocatoria concreta, consulta sus bases."
+      }
+    },
+    {
+      "id": 900336,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Mantener las cuatro alternativas y la precisión sobre el tenor reglamentario.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.1) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 4.6)",
+      "revision1": "El punto inicial es el día siguiente al de la publicación de la convocatoria en el BOE. Ni el día de la publicación, la aprobación de la convocatoria ni la publicación de la OEP son el hito reglamentario. La convocatoria reciente conserva el hito aunque cuenta días hábiles.",
+      "changes": {}
+    },
+    {
+      "id": 900337,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Dar a la pregunta un contexto propio para evitar la duplicación del ID 900336.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.1) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 4.6)",
+      "revision1": "El precepto manda empezar el cómputo el día posterior al de publicación de la convocatoria. Quedan fuera el mismo día de publicación, la aprobación de la OEP y la lista provisional posterior al cierre.",
+      "changes": {
+        "question": "La oferta de empleo público ya está aprobada y la convocatoria se publica ahora en el BOE. Según el artículo 18.1 del Real Decreto 364/1995, ¿desde qué día se cuenta el plazo para presentar solicitudes?"
+      }
+    },
+    {
+      "id": 900338,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Las alternativas son fechas identificables y homogéneas. Distinguir cumplimiento y acreditación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.2)",
+      "revision1": "Los requisitos se refieren a la fecha de expiración del plazo de presentación. El primer ejercicio, la publicación de aprobados y el nombramiento son hitos posteriores en los que no cabe adquirir a tiempo lo que faltaba.",
+      "changes": {
+        "explanation": "Las condiciones exigidas deben reunirse cuando expira el plazo de presentación de solicitudes. Su acreditación documental puede producirse en un trámite posterior."
+      }
+    },
+    {
+      "id": 900339,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Las opciones originales dejan una sola respuesta negativa. Plantear cuatro hitos diferentes para que se distinga el fundamento.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.1)",
+      "revision1": "La titulación se obtiene fuera del plazo de requisitos. Ni la lista provisional, el primer ejercicio ni el trámite de subsanación amplían la fecha de cumplimiento. En el supuesto, obtenerla después es distinto de acreditar después un título que ya se tenía.",
+      "changes": {
+        "question": "Una persona obtiene el título exigido después del cierre de solicitudes, antes de la lista provisional de admitidos. Según el artículo 18.2 del Real Decreto 364/1995, ¿qué conclusión procede?",
+        "options": [
+          "No, porque debía reunirlo el día en que se publicó la convocatoria.",
+          "No, porque debía reunirlo antes del primer día de presentación de solicitudes.",
+          "No, porque debía reunirlo en la fecha de expiración del plazo de solicitudes.",
+          "No, porque debía reunirlo el día en que presentó su solicitud."
+        ],
+        "explanation": "El requisito de titulación debe reunirse al expirar el plazo de solicitudes. La subsanación puede servir para acreditar un requisito que ya se cumplía en esa fecha."
+      }
+    },
+    {
+      "id": 900340,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Eliminar la pista de mayúscula y el verbo «declarar» del enunciado, que favorecía la única opción formalmente equivalente.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.2)",
+      "revision1": "Basta manifestar en la solicitud que se reúnen todas las condiciones a la fecha de cierre. No se exige la prueba documental definitiva para esta regla reglamentaria, ni cabe trasladar el cumplimiento al primer ejercicio o a la publicación de la oferta.",
+      "changes": {
+        "question": "¿Qué exige el artículo 18.2 del Real Decreto 364/1995 respecto al cumplimiento de requisitos para admitir inicialmente a una persona a las pruebas selectivas?",
+        "options": [
+          "manifestar que se reunirán las condiciones antes del primer ejercicio",
+          "aportar con la solicitud los documentos acreditativos de todas las condiciones",
+          "manifestar en la solicitud que se reúnen las condiciones exigidas",
+          "manifestar en la solicitud que se reunían las condiciones al publicarse la oferta de empleo público"
+        ],
+        "explanation": "El artículo 18.2 permite admitir a la persona que manifieste en su solicitud que reúne todas las condiciones exigidas a la fecha de expiración del plazo de presentación."
+      }
+    },
+    {
+      "id": 900341,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantener la distinción entre declaración y acreditación y dar a las alternativas un nivel comparable de especificidad.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 (Real Decreto 364/1995, art. 23.1)",
+      "revision1": "La manifestación en la solicitud se refiere a la fecha de expiración del plazo. La documentación íntegra no se aporta necesariamente antes de solicitar, la fecha del primer ejercicio es posterior y no es posible adquirir los requisitos después del plazo.",
+      "changes": {
+        "options": [
+          "Manifestar en la solicitud que se reúnen todas las condiciones exigidas al expirar el plazo de presentación.",
+          "Acreditar al presentar la solicitud todas las condiciones exigidas en la fecha de publicación de la convocatoria.",
+          "Manifestar en la solicitud que se reunirán todas las condiciones antes del primer ejercicio.",
+          "Acreditar al presentar la titulación y manifestar que se reunirán las demás condiciones antes del nombramiento."
+        ]
+      }
+    },
+    {
+      "id": 900342,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Nombrar la tasa estatal por derechos de examen y detallar los demás presupuestos en la explicación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053#a18 (Ley 66/1997, art. 18.Cinco.b)",
+      "revision1": "El mínimo legal es un mes anterior a la fecha de la convocatoria estatal. Un año y seis meses pueden satisfacer la condición pero no son su mínimo. Diez días quedan por debajo. El requisito temporal no activa la exención sin las demás condiciones.",
+      "changes": {
+        "question": "¿Qué mínimo de inscripción como demandante de empleo exige la Ley 66/1997 antes de la fecha de la convocatoria estatal para la exención de la tasa por derechos de examen?",
+        "explanation": "La Ley 66/1997 exige figurar como demandante de empleo durante al menos el mes anterior a la convocatoria. Ese período debe cumplir además las condiciones relativas a ofertas de empleo adecuado y a acciones de promoción, formación o reconversión. Las rentas mensuales tampoco pueden superar el salario mínimo interprofesional."
+      }
+    },
+    {
+      "id": 900343,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Mantener el hito oficial y los distractores de duración o anclaje distintos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053#a18 (Ley 66/1997, art. 18.Cinco.b)",
+      "revision1": "La norma fija al menos un mes antes de la fecha de la convocatoria. El cierre de solicitudes y el primer ejercicio son referencias posteriores; quince días previos a la convocatoria siguen siendo insuficientes.",
+      "changes": {}
+    },
+    {
+      "id": 900344,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Vincular la pregunta a la norma aplicable y distinguir dictar de publicar la resolución.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.1)",
+      "revision1": "Expirado el plazo de solicitudes, la autoridad convocante tiene como máximo un mes para dictar la resolución. Diez días hábiles es la subsanación; veinte naturales se refiere a otros trámites del reglamento, y dos meses exceden la norma.",
+      "changes": {
+        "question": "Según el artículo 20.1 del Real Decreto 364/1995, ¿en qué plazo máximo desde el cierre de solicitudes debe dictarse la resolución que aprueba la lista de personas admitidas y excluidas?",
+        "explanation": "La autoridad convocante tiene un mes como máximo para dictar la resolución. Esta se publica en el BOE e indica, entre otros datos, el plazo de diez días hábiles para subsanar."
+      }
+    },
+    {
+      "id": 900345,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Contrastar la adquisición fuera de plazo con la acreditación de una condición ya reunida.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 (Real Decreto 364/1995, art. 18.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.1)",
+      "revision1": "Obtener la titulación durante la subsanación es adquirir el requisito extemporáneamente. La subsanación no modifica automáticamente el cierre, el primer ejercicio no es hito de cumplimiento y el órgano de selección no puede dispensar el título por votación.",
+      "changes": {
+        "options": [
+          "La subsanación no permite adquirir después del cierre un requisito que debía reunirse entonces.",
+          "La subsanación permite adquirir la titulación hasta que se apruebe la lista definitiva de personas admitidas.",
+          "La subsanación permite completar la titulación si se acredita antes de comenzar el primer ejercicio.",
+          "La subsanación permite que el órgano de selección exima de la titulación si la persona tiene experiencia equivalente."
+        ],
+        "explanation": "La aspirante debía reunir la titulación al vencer el plazo de solicitudes. El plazo de subsanación permite corregir un defecto en su acreditación si el requisito ya se reunía entonces."
+      }
+    },
+    {
+      "id": 900346,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Nombrar el defecto que se subsana para fijar el ámbito del plazo y conservar las cuatro opciones.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.1)",
+      "revision1": "El plazo de subsanación es diez días hábiles. La coincidencia del número con diez naturales no salva la clase de días. Veinte hábiles y quince naturales tampoco figuran como plazo de subsanación en el apartado.",
+      "changes": {
+        "question": "¿Qué plazo señala la resolución de admisión para subsanar defectos de las solicitudes según el artículo 20.1 del Real Decreto 364/1995?"
+      }
+    },
+    {
+      "id": 900347,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Conservar el supuesto de exclusión provisional y las alternativas homogéneas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.1)",
+      "revision1": "La persona excluida por un defecto subsanable dispone de diez días hábiles. El artículo no permite contar diez días naturales ni ampliar a quince o veinte hábiles por tratarse de una exclusión.",
+      "changes": {}
+    },
+    {
+      "id": 900348,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Formular las alternativas como conjuntos paralelos de condiciones y explicar la obligación relativa a excluidos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.2)",
+      "revision1": "Las dos condiciones son acumulativas. El acuerdo del órgano sin previsión de la convocatoria y la previsión sin permitirlo el procedimiento son insuficientes. La resolución debe mantener la relación de excluidos, sus causas y el plazo para subsanar.",
+      "changes": {
+        "question": "¿Qué condiciones permiten omitir la exposición pública de la lista de personas admitidas según el artículo 20.2 del Real Decreto 364/1995?",
+        "options": [
+          "el procedimiento lo permite y el órgano de selección lo acuerda aunque la convocatoria guarde silencio",
+          "la resolución recoge los excluidos y el órgano de selección lo acuerda aunque el procedimiento no lo permita",
+          "la convocatoria lo prevé y la autoridad convocante lo autoriza aunque el procedimiento no lo permita",
+          "el procedimiento lo permite y la convocatoria lo prevé"
+        ],
+        "explanation": "Deben darse las dos condiciones. La resolución publicada en el BOE debe indicar el comienzo de los ejercicios y recoger la relación de personas excluidas, las causas de exclusión y el plazo para subsanar."
+      }
+    },
+    {
+      "id": 900349,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantener la pregunta y precisar en la explicación la obligación que subsiste respecto de las personas excluidas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.2)",
+      "revision1": "El artículo exige que el procedimiento lo permita y que la convocatoria lo especifique. Carece de umbral de cien aspirantes y no autoriza a decidirlo al margen de las bases. La relación de excluidos con causas sí debe publicarse.",
+      "changes": {
+        "explanation": "La lista de personas admitidas puede dejar de exponerse si lo permite el procedimiento y lo prevé la convocatoria. En ese caso, la resolución en el BOE recoge la relación de personas excluidas, sus causas y el plazo de subsanación."
+      }
+    }
+  ]
+}
