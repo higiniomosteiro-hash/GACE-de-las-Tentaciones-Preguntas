@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3230,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el objeto de la clasificación en un supuesto de contratación. Las demás opciones corresponden a categorías distintas del esquema subjetivo.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 3.1.c, 3.2.a y 3.3.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1.c, 3.2.a y 3.3.a LCSP",
+    "revision1": "La universidad pública está expresamente incluida en el artículo 3.1.c y la remisión del 3.2.a la considera Administración Pública. Es además poder adjudicador por el 3.3.a, por lo que son falsas las tres alternativas que le niegan alguna de estas categorías.",
+    "revision2": "El art. 3.1.c incluye a las universidades públicas en el sector público. El 3.2.a remite a esa letra para calificarlas como Administraciones Públicas y el 3.3.a las considera también poderes adjudicadores. Las otras opciones les niegan alguna de esas condiciones.",
+    "huella": "f749ef963e7a3775c2785fe580200d787dedec2dded0cf760e69cd2f507493f3"
+  },
+  {
+    "id": 3231,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El artículo 9 es inequívoco y se concreta en la explicación el apartado que excluye las compraventas y otros negocios patrimoniales inmobiliarios.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 9.2, por contraste con arts. 6, 10 y 11, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 9.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 6 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 10 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 11 LCSP",
+    "revision1": "El apartado 2 del artículo 9 excluye los negocios patrimoniales sobre inmuebles. El artículo 6 trata de convenios y encomiendas, el 10 de exclusiones financieras y el 11 de otros supuestos.",
+    "revision2": "La compraventa y otros negocios patrimoniales relativos a inmuebles se excluyen por el art. 9.2. El 6 regula convenios y encomiendas, el 10 negocios financieros y el 11 otras exclusiones.",
+    "huella": "c7d4b87b7343488bc73d03fe4b222c95fe4782a3c14746f6006a32b16f0f2877"
+  },
+  {
+    "id": 3232,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina del supuesto la calificación anticipada de patrimonial. La adquisición de un edificio existente permite distinguir el supuesto de la contratación de obras.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 9.2, por contraste con arts. 6, 10 y 11, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 9.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 6 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 10 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 11 LCSP",
+    "revision1": "La compra del inmueble existente es compraventa excluida por el artículo 9.2. No es convenio o encomienda del 6, exclusión financiera del 10 ni una de las otras exclusiones del 11.",
+    "revision2": "La compra ordinaria de un inmueble ya construido cae en el art. 9.2. Convenios, negocios financieros y relaciones laborales corresponden a otros preceptos de exclusión.",
+    "huella": "c588f32bf4902523e34926a880830838b74c3f208a669dc05b16559d0229810d"
+  },
+  {
+    "id": 3233,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas presentan un régimen principal y una regla de aplicación complementaria. Solo una aplica la normativa especial y recurre a los principios de la LCSP para dudas y lagunas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 4 y 6.1; contraste con art. 25.1.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 25.1.b LCSP",
+    "revision1": "La normativa especial es la principal. Los principios de la LCSP colman dudas y lagunas. Aplicar toda la LCSP, excluir sus principios o tratar el negocio como contrato administrativo especial contradice el precepto.",
+    "revision2": "Los negocios excluidos se rigen por normas especiales y los principios de la LCSP ayudan a resolver dudas y lagunas. No rige íntegramente la LCSP ni se prescinde de todo principio suyo. El contrato administrativo especial es una figura diferente.",
+    "huella": "c0a3a81ecf1427fdf716af48f80e9c52483c01011a26d1b4cb7294634adbfaa5"
+  },
+  {
+    "id": 3234,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta solicita el régimen del convenio y la regla supletoria para ajustarse a las cuatro respuestas completas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 4 y 6.1; contraste con art. 25.1.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 6 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 25.1.b LCSP",
+    "revision1": "Aunque el convenio cumpla las condiciones de exclusión del artículo 6, mantiene sus normas especiales y puede acudir a los principios de la LCSP para resolver dudas y lagunas. Las otras opciones aplican el articulado íntegro, excluyen toda aplicación de los principios o lo consideran contrato administrativo especial.",
+    "revision2": "Si el convenio está excluido se aplica su normativa especial y se integran dudas y lagunas con los principios de la LCSP. Las otras opciones invierten la regla, excluyen indebidamente los principios o confunden el negocio con un contrato administrativo especial.",
+    "huella": "f25202004165ee7e52531a352ca092c5b072c6a7e8be198e2ba5aeee3fb2c3ca"
+  },
+  {
+    "id": 3235,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta identifica los dos supuestos del apartado 1 y las opciones son artículos cercanos de la misma sección. La explicación especifica la disposición exacta.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 11.1, por contraste con arts. 6, 9 y 10, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 11.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 6 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 9 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 10 LCSP",
+    "revision1": "El artículo 11.1 excluye tanto la relación funcionarial como los contratos regulados por la legislación laboral. Los artículos 6, 9 y 10 regulan convenios y encomiendas, exclusiones patrimoniales y exclusiones financieras.",
+    "revision2": "El art. 11.1 excluye la relación de servicio funcionarial y los contratos laborales. Los otros artículos se refieren a convenios, dominio y patrimonio, y ámbito financiero.",
+    "huella": "3373459e7ab75b2d206b6450bc159080a7dac34909b5531cebe3b64a0657c9a5"
+  },
+  {
+    "id": 3236,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la pregunta a la exclusión de la relación laboral y se distingue de la contratación pública de prestaciones a una empresa.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 11.1, por contraste con arts. 6, 9 y 10, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 11.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 6 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 9 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 10 LCSP",
+    "revision1": "El negocio es un contrato de trabajo, excluido por el 11.1. Los artículos 6, 9 y 10 no regulan esta exclusión, sino convenios y encomiendas, negocios patrimoniales y financieros.",
+    "revision2": "Un contrato de trabajo de una entidad pública está regulado por legislación laboral y cae en el art. 11.1. No constituye por ese solo hecho convenio, negocio patrimonial ni operación financiera.",
+    "huella": "c33df85f4b807f3d73587ae1622b1c46897464282aab0cb17f837b8851a24f2c"
+  },
+  {
+    "id": 3237,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta usa «adquisición de energía», sin anticipar el término de la clave. Los otros tipos de contrato son distintos y la explicación identifica el apartado exacto.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 16.3.d y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16.3.d LCSP",
+    "revision1": "La adquisición de energía es suministro por el artículo 16.3.d. No se encarga una prestación de hacer propia de servicios, la ejecución de obras ni su explotación con riesgo.",
+    "revision2": "Comprar energía eléctrica es suministro por inclusión expresa de energía primaria o transformada en el art. 16.3.d. No se encarga una actividad autónoma, una obra ni el derecho de explotar una obra.",
+    "huella": "7794c1361cb9e8a3ed821d0169a6a47bf889e871747750417a05fe675bd056cc"
+  },
+  {
+    "id": 3238,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso identifica una compra de electricidad como prestación única, sin confundirla con un encargo de obras o de mantenimiento.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 16.3.d y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16.3.d LCSP",
+    "revision1": "El hospital adquiere energía, supuesto expresamente comprendido en el artículo 16.3.d. Servicios, obras y concesión de obras tienen por objeto prestaciones distintas.",
+    "revision2": "La compra de electricidad del hospital es suministro. La condición del centro no convierte la adquisición de energía en servicios u obras, y falta el objeto propio de una concesión de obras.",
+    "huella": "6714dadc43a3fbcbca95624c04cc8a845701ff0e444400caeadae0fcaf26e2e6"
+  },
+  {
+    "id": 3239,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se encarga desarrollar un programa conforme a especificaciones propias y se fundamenta la excepción respecto de los programas estándar.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 15.1, 16.3.b y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16.3.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP",
+    "revision1": "El software desarrollado a medida se califica como servicio por el artículo 16.3.b. El suministro es el régimen de los programas estándar y las dos opciones restantes no corresponden a la programación.",
+    "revision2": "El software desarrollado a medida es la excepción de servicios del art. 16.3.b. El suministro es la regla de adquisición o cesión de programas estándar, y no es obra ni se encomienda explotación de un servicio.",
+    "huella": "33d94da88c795cdd9d24cc7fcf0c14e95500a03680e78e747ff66b5ca7ca28dc"
+  },
+  {
+    "id": 3240,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe una aplicación creada a partir de requisitos propios de la Administración. Se evita que «exclusiva» pueda confundirse con una licencia exclusiva de un programa estándar.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 15.1, 16.3.b y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16.3.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP",
+    "revision1": "Encargar la programación de una aplicación diseñada para la AGE es un servicio conforme al artículo 16.3.b. No es adquirir software estándar, realizar obra ni otorgar un derecho de explotación con riesgo.",
+    "revision2": "Encargar programar una aplicación específica se califica como servicio. La mera cesión de uso de un programa estándar sería suministro; obras y concesión de servicios no se describen.",
+    "huella": "0895b6f3f0dfd87b900977c1dabb837048f158d0fe4807f596ee9657588bb072"
+  },
+  {
+    "id": 3241,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el negocio tiene por objeto adquirir o ceder el uso del programa estándar. Los distractores usan las denominaciones de tipos de contrato.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 15.1, 16.3.b y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16.3.b LCSP | https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf#page=9 Informe JCCPE 13/2021, conclusiones",
+    "revision1": "La adquisición o licencia de uso de un programa de catálogo está incluida en el suministro del artículo 16.3.b. Las obras y concesiones de obras no versan sobre esa adquisición y el servicio es la excepción del software a medida.",
+    "revision2": "La adquisición o licencia de un programa estándar es suministro, incluso si se pone a disposición en la nube sin desarrollo a medida. Obras y concesión de obras no encajan, y servicios a medida describe la excepción opuesta.",
+    "huella": "9ae894cadad657a5eda3113bf8cce4c0b4ced45c1ae645493761ee48831f276e"
+  },
+  {
+    "id": 3242,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla el ejemplo de licencia estándar y se descarta la confusión con un encargo de programación. Los distractores identifican tipos de contrato.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 15.1, 16.3.b y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16.3.b LCSP | https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf#page=9 Informe JCCPE 13/2021, conclusiones",
+    "revision1": "El derecho de uso de un programa estándar es suministro. La excepción de servicios corresponde a los programas a medida, y la compra de licencias no constituye obra ni concesión de obras.",
+    "revision2": "La licencia de un programa estándar vale como suministro por cesión del derecho de uso. Servicios a medida correspondería al encargo de desarrollo, y ninguna opción de obra responde al objeto.",
+    "huella": "3008e96d244510e1114f196d7ebf923d2f89d884987e0d7903b33b38c7de6e23"
+  },
+  {
+    "id": 3243,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "En el formato de memoria se pregunta directamente por la definición de obras. Se mantiene la comparación con tres preceptos de clases contractuales afines.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1 a 13.3, 14.1, 15.1 y 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP",
+    "revision1": "La ampliación de un inmueble puede consistir en ejecutar una obra, tipo definido en el artículo 13. El 14 define su concesión, el 15 la concesión de servicios y el 17 los servicios.",
+    "revision2": "El art. 13 contiene la definición de obras. El 14 define su concesión y 15 y 17 describen concesión de servicios y servicios, respectivamente.",
+    "huella": "f94e681bd1bd5eb8dfa8f9a088308cab24b1b4684ccf096f89b04313fd489e08"
+  },
+  {
+    "id": 3244,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado original solo menciona un expediente de construcción. El artículo 13 define el contrato de obras, el artículo 14 permite ejecutar obras en una concesión de obras y el artículo 285.2 prevé que el contrato de concesión de servicios también pueda incluirlas. Faltan datos sobre el objeto y la contraprestación para que la clave sea única. Enunciado propuesto: «Un ayuntamiento paga un precio a una empresa para construir y entregar una biblioteca municipal. El ayuntamiento conserva la explotación del edificio. ¿Qué artículo de la LCSP define el tipo contractual de este encargo?». Mantener «Artículo 13» en su posición y las otras tres opciones en su orden. La explicación identificaría la ejecución de la obra por precio del artículo 13.1.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.1, 14.1, 15.1, 17 y 285.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Un encargo para ejecutar la obra se subsume en el artículo 13. Los artículos 14 y 15 regulan concesiones, que incluyen derechos de explotación con transferencia de riesgo, y el 17 las prestaciones de hacer distintas de obra o suministro.",
+    "revision2": "El art. 13 define el contrato de obras, pero identificar únicamente un «expediente de construcción» no permite determinar el tipo. El art. 14 también comprende ejecución de obras y el art. 285.2 permite obras en una concesión de servicios del art. 15. El art. 17 regula servicios.",
+    "huella": "223a872ea0b22219ba8e9c0272e04ed9d96f07de81037ab1273feb72a21a2d34"
+  },
+  {
+    "id": 3245,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan diferentes riesgos y fuentes de retribución con redacciones de longitud cercana. La explicación incorpora la exposición efectiva a pérdidas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13, 14.1 y 14.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.1 y 14.4 LCSP",
+    "revision1": "El artículo 14.4 exige transferir riesgo operacional real con el derecho de explotación. Cobrar tarifas exclusivamente no es obligatorio, el incumplimiento de obligaciones no equivale al riesgo operacional y una garantía total excluye la exposición real.",
+    "revision2": "La explotación de una concesión de obras implica transferir riesgo operacional real. Las tarifas exclusivas no son requisito y una garantía total anula el riesgo. Incumplir obligaciones de construcción no describe exposición a demanda o suministro.",
+    "huella": "781fba231720f967a1d7043e5929144c5b6dfce8b8ce245ddac72998b93d8357"
+  },
+  {
+    "id": 3246,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el contrato por la ejecución y explotación de la propia obra y se pregunta por el requisito que distingue esta figura de la simple ejecución.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13, 14.1 y 14.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.1 y 14.4 LCSP",
+    "revision1": "El derecho de explotación de un aparcamiento construido en virtud del contrato caracteriza la concesión de obras si existe transferencia real del riesgo operacional. Ni las tarifas, ni las penalidades contractuales, ni la garantía total desempeñan esa función.",
+    "revision2": "Dentro de la comparación indicada, la concesión de obras requiere transferencia real del riesgo operacional. Tarifas e ingresos garantizados no lo sustituyen. Penalidades de construcción y cobertura de costes no satisfacen el criterio.",
+    "huella": "04199719e58c96ed60eac6a86f99ef2fcb7ce57dca0f19b16e7f9ac2ada9bb5d"
+  },
+  {
+    "id": 3247,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el contraste entre riesgo, forma de cobro, garantías y construcción. Se explica la remisión específica entre los artículos 15 y 14.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 14.4, 15.1 y 15.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.1–2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 285.2 LCSP",
+    "revision1": "El artículo 15.2 exige transferir el riesgo operacional. El pago por tarifas no es un requisito único, la cobertura total excluye el riesgo y construir una obra no es condición necesaria del contrato.",
+    "revision2": "El art. 15.2 exige transferir el riesgo operacional del art. 14.4. No hacen falta tarifas exclusivas ni construir previamente una obra. Garantizar todos los costes e inversiones contradice la exposición al riesgo.",
+    "huella": "0d471a452c002a88b43fb9dec6c42efd6cafebcbd4fc6e5702bac79d830fe7c0"
+  },
+  {
+    "id": 3248,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se convierte la variación de ingresos en un dato que permite valorar la existencia del riesgo, sin presumir que toda variación sea una pérdida real.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 14.4, 15.1 y 15.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.1–2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 285.2 LCSP",
+    "revision1": "La dependencia del número de usuarios puede generar riesgo de demanda, pero la calificación requiere una transferencia real. No exige financiación exclusiva por tarifas, garantía administrativa total ni construcción previa.",
+    "revision2": "Para una concesión de servicios se necesita riesgo operacional real. La variación de ingresos según usuarios puede reflejar riesgo de demanda, pero una garantía que cubra inversiones y costes puede impedirlo. Tarifas obligatorias y previa construcción no son condiciones.",
+    "huella": "af06e85febd41156a5503cf498764586cbcf79668e60381b63694e60c87f6248"
+  },
+  {
+    "id": 3249,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por una condición necesaria en funcionamiento normal y se explica el requisito adicional de exposición real a las incertidumbres del mercado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 14.4, párrafos primero a cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP",
+    "revision1": "Sin garantía de recuperación de las inversiones y los costes se cumple una condición del artículo 14.4. La garantía total, las meras penalidades y una pérdida nominal no equivalen a riesgo operacional.",
+    "revision2": "El art. 14.4 exige que, en funcionamiento normal, no estén garantizadas recuperación de inversiones y cobertura de costes. La garantía total, las penalidades de incumplimiento y una pérdida nominal no acreditan el riesgo definido.",
+    "huella": "cbe1f6cda56ce28d91499468aa68ad4c1bc9718fdf66e281efab93dcf2b7b70b"
+  },
+  {
+    "id": 3250,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica al diseño económico de una concesión y se distingue la condición sobre inversiones y costes de las pérdidas puramente nominales y las penalidades.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 14.4, párrafos primero a cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP",
+    "revision1": "En funcionamiento normal debe existir la posibilidad de no recuperar las inversiones ni cubrir los costes de explotación. Una garantía total, las meras penalidades y una pérdida desdeñable no acreditan el riesgo operacional.",
+    "revision2": "Ante explotación normal, la recuperación de inversiones y la cobertura de costes no pueden estar garantizadas para que exista riesgo operacional. Las otras opciones expresan garantía completa, riesgo de incumplimiento o pérdida insignificante.",
+    "huella": "a0c018a07e613ebb169696c503be82bd3943a82f3fa4bba1c1040173e45578c6"
+  },
+  {
+    "id": 3251,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas presentan combinaciones plausibles de riesgos y la explicación define las dos modalidades previstas legalmente.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 14.4, párrafos primero a cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP",
+    "revision1": "El artículo 14.4 contempla demanda, suministro o los dos. La construcción y la financiación pueden implicar riesgos, pero no constituyen las modalidades legales. La demanda tampoco excluye el riesgo de suministro.",
+    "revision2": "El riesgo operacional puede ser de demanda, de suministro o de ambos. El precepto no enumera construcción o financiación como modalidades y tampoco excluye el riesgo de suministro.",
+    "huella": "d073685f3089bb9d15661ed6831499e7590196f960b495cc37e2ed31ed5009bd"
+  },
+  {
+    "id": 3252,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige el sentido del desajuste en el riesgo de suministro. Se distingue la posibilidad de que la prestación no se adapte a la demanda de la incertidumbre sobre la utilización efectiva.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 14.4, párrafos primero a cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.2 LCSP",
+    "revision1": "La utilización efectiva corresponde al riesgo de demanda y la posibilidad de que la prestación no se ajuste a las necesidades del mercado corresponde al riesgo de suministro. La ley admite ambos o cualquiera por separado y no exige acumular riesgos de construcción o financiación.",
+    "revision2": "La utilización efectiva corresponde a demanda y la posibilidad de que la prestación no se ajuste a esa demanda es riesgo de suministro. La norma admite ambos y cada uno por separado. Construcción y financiación no integran la enumeración que se pregunta.",
+    "huella": "0d028702304ba0df82c6c2f1d3b4c15f71c0be4588fe3718c53c865f4cbc91fa"
+  },
+  {
+    "id": 3253,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las respuestas mantienen dos afirmativas y dos negativas. La explicación distingue el modo de retribución de la condición legal determinante.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 14.4, 15.1, 15.2 y 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.1–2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 29.6 LCSP",
+    "revision1": "Cobrar tarifas puede formar parte de un derecho de explotación, pero sin exposición a pérdidas de mercado no basta. Tampoco un plazo superior a cinco años convierte el contrato en concesión ni es necesaria la retribución íntegra por la Administración.",
+    "revision2": "Cobrar tarifas no acredita por sí mismo una transferencia real del riesgo. Ni superar cinco años ni cobrar íntegramente de la Administración son requisitos generales. Una concesión de servicios puede combinar derecho a explotar y precio.",
+    "huella": "55661ba41b2661f6ac1e6a1a6a68ebc6751a32c4551f87608f5317072f31a354"
+  },
+  {
+    "id": 3254,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que existe derecho de explotación y que la garantía comprende la recuperación de las inversiones y la cobertura de los costes. El modo de cobro no anticipa por sí solo la naturaleza contractual.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 14.4, 15.1, 15.2 y 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.1–2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 29.6 LCSP",
+    "revision1": "Si la empresa tiene garantizado recuperar inversiones y cubrir costes en condiciones normales, las entradas no prueban una pérdida potencial real. Ni el plazo ni que paguen los usuarios o la Administración sustituyen la transferencia de riesgo.",
+    "revision2": "Si se garantiza inversión y costes en funcionamiento normal, cobrar entradas no basta. Cinco años no es duración mínima y la retribución íntegra de la Administración tampoco es requisito. El criterio es la transferencia real.",
+    "huella": "1728de9487ba4f651fe0734aec9e0485dfaf1c14c279f48e57466a2bede20640"
+  },
+  {
+    "id": 3255,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la descripción legal del primer establecimiento. Las demás intervenciones representan reforma, restauración y reparación.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.2 a 4 y 6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.2–4 y 232.6 LCSP",
+    "revision1": "La creación de un bien inmueble es primer establecimiento. La ampliación de un inmueble existente se encuadra en la reforma, reparar una construcción manteniendo su funcionalidad histórica corresponde a restauración si conserva su estética y valor, y los daños accidentales se reparan.",
+    "revision2": "Primer establecimiento crea un bien inmueble. La ampliación es reforma, la reparación que conserva estética, valor histórico y funcionalidad define restauración, y el daño accidental determina reparación.",
+    "huella": "cc04a267459feb23b0859b74c8503212bcee00d0d29f1cae747b6cf53c282084"
+  },
+  {
+    "id": 3256,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se simplifica el supuesto a la construcción de un edificio en un solar sin edificar. Se conserva la comparación entre cuatro tipos legales de obra.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.2, 3, 4 y 7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.2–4 y 232.7 LCSP",
+    "revision1": "Crear un edificio en un terreno sin edificar es primer establecimiento. La reforma, rehabilitación y gran reparación presuponen intervenir sobre una construcción o inmueble existente.",
+    "revision2": "La construcción de un edificio nuevo es primer establecimiento. Reforma y rehabilitación operan sobre una construcción existente. La gran reparación exige daño accidental y afectación principal a estructura resistente.",
+    "huella": "f697af83f9f79714b945e24d82d98574b1a80726c5f40ba80f0f0214b6e4b792"
+  },
+  {
+    "id": 3257,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la selección entre cuatro intervenciones y se concreta en la explicación que las obras de reforma se realizan sobre inmuebles existentes.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.2 a 5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.2–5 LCSP",
+    "revision1": "La ampliación y modernización de un inmueble existente forman parte de la reforma. Crear un inmueble es primer establecimiento, reparar daño accidental corresponde a reparación y enmendar desgaste por uso natural corresponde a conservación.",
+    "revision2": "Ampliar o modernizar inmueble existente encaja en reforma. Crear un inmueble es primer establecimiento, el daño accidental es reparación y el desgaste natural corresponde a conservación.",
+    "huella": "2b53a4ab979032d97b0d8e125f180b8c85906e1864579aa40ccbb1ac8c66d440"
+  },
+  {
+    "id": 3258,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso describe la extensión de una construcción existente e identifica las cuatro clases legales sin repetir la denominación de la clave.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.2 a 5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.2–5 LCSP",
+    "revision1": "Añadir superficie a un edificio existente encaja en reforma. El primer establecimiento crea un bien inmueble nuevo y la conservación o reparación simple remedian, respectivamente, desgaste natural o un daño accidental sin afectación fundamental de la estructura.",
+    "revision2": "Ampliar superficie de un edificio ya existente es reforma. No se crea un inmueble distinto ni se corrige daño accidental o deterioro por uso ordinario.",
+    "huella": "adada2820d6d8e765759e4bc381243d5d7b2c762a083cd2cb11beb371f3b6a44"
+  },
+  {
+    "id": 3259,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se eliminan absolutos que hacían fáciles de descartar los distractores y se comparan condiciones técnicas o económicas de la intervención.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.4 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.3–5 LCSP",
+    "revision1": "La diferencia es la afección fundamental a la estructura resistente. Ni el umbral de clasificación, ni el cambio de funcionalidad, ni el desgaste normal determinan una gran reparación.",
+    "revision2": "La reparación es grande si la reparación afecta fundamentalmente a la estructura resistente. Umbral de clasificación y alteración de funcionalidad no son criterios. El desgaste habitual se encuadra en conservación.",
+    "huella": "a4b5fea362f110de6f689a605fb006140b712d145fa6d2a0ad2cb8a40c0c4ebd"
+  },
+  {
+    "id": 3260,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la paráfrasis de la ley por un ejemplo de daño accidental que afecta a los elementos portantes.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.2, 4 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.2 y 232.4–5 LCSP",
+    "revision1": "El daño accidental y la afectación fundamental de la estructura resistente determinan la gran reparación. Una reparación simple no afecta fundamentalmente a la estructura, una conservación remedia desgaste normal y aquí no se crea un inmueble.",
+    "revision2": "Accidente y afectación fundamental de estructura resistente sitúan la intervención en gran reparación. Sería simple si no afectara fundamentalmente a esa estructura. Conservación y nueva creación describen supuestos distintos.",
+    "huella": "75301e96f6bdfc163d091beca74aa742827cc50516bee822fef4ba890722bfdc"
+  },
+  {
+    "id": 3261,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la comparación con reparación y reforma. La explicación distingue las causas del menoscabo y el carácter de las obras de mantenimiento.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.3 a 5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.3–5 LCSP",
+    "revision1": "El artículo 232.5 atribuye carácter de conservación a reparar el desgaste del uso natural y equipara las obras de mantenimiento. La reparación simple y la gran reparación responden a causas fortuitas o accidentales, y la reforma tiene un objeto de ampliación, mejora u otras actuaciones semejantes.",
+    "revision2": "El art. 232.5 califica como conservación la reparación de deterioro por uso natural y atribuye a mantenimiento el mismo carácter. Reparación simple y gran reparación se refieren a causas fortuitas o accidentales y la reforma tiene distinto objeto.",
+    "huella": "12e8c3b827a7146f690399c43fed5ad49308b0af03f0e9c9e937481f4f3f5db3"
+  },
+  {
+    "id": 3262,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta un desperfecto atribuible al uso ordinario para que la distinción con la reparación sea aplicable al caso.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.3 a 5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.3–5 LCSP",
+    "revision1": "La causa es el desgaste natural, lo que determina conservación. El supuesto no describe ni accidente para calificar reparación simple o gran reparación, ni ampliación, mejora o adaptación propias de la reforma.",
+    "revision2": "El menoscabo derivado exclusivamente del uso natural se remedia con conservación. No es reforma ni una reparación simple o grande de origen accidental.",
+    "huella": "55c862ba6c71bdfbb0c352bc5c35af650260f07bb6b26087b016168d46d66b5d"
+  },
+  {
+    "id": 3263,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara que la nueva funcionalidad compatible constituye un elemento de la definición de rehabilitación y se conserva la clave literal.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.4 a 7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.4–7 LCSP",
+    "revision1": "La rehabilitación aporta una nueva funcionalidad compatible. La restauración mantiene la existente. Ni la reparación de daños accidentales ni la corrección del desgaste por uso ordinario definen por sí solas estas categorías.",
+    "revision2": "La rehabilitación preserva estética y valor histórico y dota de funcionalidad nueva compatible. Restaurar conserva la función previa. La afectación estructural accidental remite a reparación y el uso ordinario a conservación.",
+    "huella": "a1a1bbab75d9250edd29c9fbed254fe56f98bcf63881cd16206d267789515449"
+  },
+  {
+    "id": 3264,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la distinción a un edificio histórico al que se da un uso distinto respetando sus elementos y valores originales.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, art. 232.2 y 5 a 7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 232.2 y 232.5–7 LCSP",
+    "revision1": "El nuevo uso compatible, junto con conservar estética y valor histórico, identifica la rehabilitación. La restauración mantiene la función original, la conservación remedia desgaste por uso natural y el primer establecimiento crea un bien inmueble.",
+    "revision2": "Reparar el edificio preservando estética y valor histórico y dotarlo de un nuevo uso compatible es rehabilitación. Restauración mantiene función previa, conservación atiende desgaste y primer establecimiento crea un inmueble.",
+    "huella": "ee01d3f7a934be7bf965b7b539c51f72e23f88c8ae265d8af55ff49d7a16c703"
+  },
+  {
+    "id": 3265,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la referencia a la regla general de obra completa. La explicación distingue la entrega al uso de la contratación excepcional por partes.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.3 y 30.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13.3 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 30.4 LCSP",
+    "revision1": "La obra completa debe poder entregarse al uso general o al servicio previsto e incluir todos los elementos necesarios. La exigencia no se limita a contratación armonizada. Una fase sin sustantividad ni autorización y unos elementos principales sin los imprescindibles no cumplen la regla.",
+    "revision2": "La regla general pide una obra completa apta para su entrega a uso general o servicio, con los elementos necesarios. No se limita a regulación armonizada, no permite una fase indefinible sin autorización ni prescindir de elementos imprescindibles.",
+    "huella": "27bc1b7f10e5bd56f0e2d5dbee7413c6ca58cc2c0757b594508f6620bb4b05f2"
+  },
+  {
+    "id": 3266,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene el caso de la parte sin utilización independiente y se explicita que la autorización administrativa debe fundar la conveniencia de contratarla.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 13.3 y 30.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13.3 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 30.4 LCSP",
+    "revision1": "La falta de uso independiente no impide contratar la parte si puede definirse sustancialmente mediante proyecto independiente y precede autorización motivada del órgano de contratación. La mesa, un porcentaje del presupuesto o el umbral del contrato menor no sustituyen ninguno de esos requisitos.",
+    "revision2": "Cuando la parte no puede utilizarse de forma independiente, debe poder definirse sustancialmente en un proyecto independiente y preceder autorización del órgano de contratación que funde la conveniencia. Umbral de menor, autorización de mesa o porcentaje del presupuesto no la sustituyen.",
+    "huella": "2a5e9f59eed4a301fb42ace27894c7ea52d6e26992d5ed22848795d05c54ca69"
+  },
+  {
+    "id": 3267,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones remiten a definiciones o regímenes cercanos de la LCSP. La explicación recoge la remisión legal del contrato mixto.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 18.1 y 34.2, por contraste con 16, 17 y 19, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 19 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 34.2 LCSP",
+    "revision1": "El artículo 18 define el contrato mixto y regula su preparación y adjudicación, con remisión al artículo 34.2. Los artículos 16 y 17 definen suministro y servicios, y el 19 trata la regulación armonizada.",
+    "revision2": "El art. 18.1 define el contrato mixto por prestaciones de tipos diferentes y remite al 34.2 para celebrarlo. El 16 define suministro, el 17 servicios y el 19 trata regulación armonizada.",
+    "huella": "56634a4097ced7ef0f8f16aeccbee097432f86e476a643b8265d4504c2c82cd2"
+  },
+  {
+    "id": 3268,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica que hay un contrato único y se distinguen la determinación de su objeto principal y las condiciones para reunir prestaciones en una unidad funcional.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 18.1 y 34.2, por contraste con 16, 17 y 19, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 19 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 34.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 99.7 LCSP",
+    "revision1": "El artículo 18 define el contrato mixto y rige su preparación y adjudicación. Los artículos 16 y 17 definen por separado las clases de suministro y servicios, y el 19 delimita los contratos sujetos a regulación armonizada.",
+    "revision2": "Un único contrato con prestaciones de suministro y servicios es mixto, con reglas del art. 18 y condiciones del 34.2. Los arts. 16 y 17 describen los tipos que se combinan y el 19 la sujeción a reglas armonizadas. Una sola licitación con lotes no implica por sí sola un contrato único.",
+    "huella": "59d5b2a484c344d9c551ba0a8bdff8e41f5d4e3b0a2fd4ffe81884b054815771"
+  },
+  {
+    "id": 3269,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la clave y se precisa el fin que debe atender la unidad funcional. Los distractores presentan coincidencias que no demuestran vinculación ni complementariedad.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado, arts. 18.1 y 34.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 34.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18.1 LCSP",
+    "revision1": "El artículo 34.2 exige vinculación directa y complementariedad que obliguen a tratar las prestaciones como una unidad funcional. Coincidir en plazos, adjudicatario previsto o CPV no establece por sí solo ese vínculo.",
+    "revision2": "La fusión exige vinculación directa y complementariedad que obliguen a unidad funcional. Coincidencia de plazos, previsión de un mismo adjudicatario y coincidencia del CPV no sustituyen esos requisitos.",
+    "huella": "a98d6314e3ec682c5ade5a37d292c94cfc5841616b0008cb71218ae1f6599c9b"
+  }
+]
