@@ -1,0 +1,402 @@
+[
+  {
+    "id": 886,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas designan instancias internas que podrían intervenir en el reparto y el enunciado separa proponer de establecer.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adoce (LOTC, art. 12) | BOE, LOTC art. 12, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adoce",
+    "revision1": "El Pleno establece el turno, mientras que la iniciativa corresponde a su Presidente. El Vicepresidente, el Secretario General y la Sala Primera carecen de iniciativa propia en este reparto.",
+    "revision2": "El artículo separa la propuesta del acuerdo del Pleno. La vicepresidencia, una de las Salas y la secretaría general son órganos o cargos del entorno institucional, pero ninguno ostenta esa iniciativa por su sola condición.",
+    "huella": "67c5f620ad03ecffbcd995decb61d721aef13e78068d3e3ef284dbdeddd37a31"
+  },
+  {
+    "id": 887,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La mención de la mayoría solo en una alternativa y la inclusión del Supremo desequilibraban un contraste entre órganos del propio Tribunal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atrece (LOTC, art. 13) | BOE, LOTC art. 13, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atrece",
+    "revision1": "El art. 13 reserva al Pleno la decisión de apartarse de su doctrina. Una Sección o cualquiera de las Salas puede aplicar doctrina en su ámbito, pero ninguna puede adoptar esta decisión por sí misma.",
+    "revision2": "El objeto que se remite es el apartamiento de doctrina ya sentada por el Tribunal. Sección y Sala carecen de esa facultad y el Supremo queda fuera del procedimiento. El inciso de mayoría simple solo en una opción rompe el paralelismo.",
+    "huella": "823e478e3172082135d6c2673e9aff9e63011b0134d2191e6be0bf886ebbe62b"
+  },
+  {
+    "id": 888,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La respuesta afirmativa era la única breve y el recurso al CGPJ sugería descartes sin conocer la regulación del amparo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo (LOTC, art. 8.3) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaydos (LOTC, art. 52.2) | BOE, LOTC art. 8.3, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo y BOE, LOTC art. 52.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaydos",
+    "revision1": "El art. 8.3 permite que la Sección resuelva en los términos de la ley. Tras las alegaciones y si hay doctrina consolidada aplicable, el art. 52.2 confía a la Sala la opción de deferir la resolución sin imponer solicitud de parte ni autorización plenaria.",
+    "revision2": "Una Sección puede dictar sentencia si la Sala difiere el recurso y resulta aplicable doctrina consolidada. El mandato del CGPJ es un supuesto artificial y la opción que menciona al Pleno confunde asuntos asumidos por este con una competencia exclusiva.",
+    "huella": "bc8ac2bae8578e8ffcf0d1761883c4a71853e4c62113e2f7de680f33ad503924"
+  },
+  {
+    "id": 889,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por la institución y se incluyen órganos proponentes que pueden confundirse con quien verifica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asegundo (LOTC, art. 2.1.g) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez (LOTC, art. 10.1.i) | BOE, LOTC art. 2.1.g, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asegundo y BOE, LOTC art. 10.1.i, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez",
+    "revision1": "El art. 2.1.g atribuye la verificación al Tribunal Constitucional y el 10.1.i la asigna internamente al Pleno. Ni el Congreso, ni el Consejo de Ministros, ni el CGPJ adquieren esa potestad al proponer candidaturas.",
+    "revision2": "La verificación es una atribución del TC, ejercida por el Pleno. El Ministerio Fiscal y el Supremo no intervienen como verificadores y el Consejo de Ministros no adquiere ese poder por la capacidad proponente del Gobierno.",
+    "huella": "19492bde2c702afa863c7984570459bef4a2196e3f9ab5cec02409d06fb6ea29"
+  },
+  {
+    "id": 890,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta expresamente por el Pleno y se sustituyen dos cargos externos por posibles criterios de suplencia internos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto (LOTC, art. 6.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, art. 9.4) | BOE, LOTC art. 6.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto y BOE, LOTC art. 9.4, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno",
+    "revision1": "El Vicepresidente ocupa la primera posición en la cadena de suplencia. La antigüedad, y después la edad, solo se aplican si también falta; la designación como ponente no da la presidencia del Pleno.",
+    "revision2": "La vicepresidencia es la primera sustitución en el Pleno. El magistrado de mayor antigüedad entra en juego si faltan ambos cargos. El Fiscal General y quien preside el Congreso son externos y la juventud es el criterio opuesto al subsidiario de mayor edad.",
+    "huella": "878ae200603849d4397fc08c7a1190e13e9548cfe2c1d27209506146b7ec5be2"
+  },
+  {
+    "id": 891,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas pasan a ser criterios personales de desempate y se identifica la votación final.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, art. 9.2) | BOE, LOTC art. 9.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno",
+    "revision1": "Después del empate de la última votación, la prioridad la fija la antigüedad en el cargo de magistrado del Tribunal. La edad solo opera a igualdad de antigüedad y la carrera previa no interviene.",
+    "revision2": "El último empate activa primero la antigüedad del magistrado en el cargo. La edad solo opera cuando esa antigüedad coincide. Gobierno y sorteo quedan excluidos y el primero rompe la forma nominal de las otras opciones.",
+    "huella": "0983f837431c520fda616b523710ad0390e397796b6e79b520c058743561a886"
+  },
+  {
+    "id": 892,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan el empate en la última votación y la igualdad de antigüedad y se retira el orden alfabético como descarte evidente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, art. 9.2) | BOE, LOTC art. 9.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno",
+    "revision1": "La regla subsidiaria es la mayor edad una vez agotadas votaciones y antigüedad en el Tribunal. No se recupera el resultado de la primera votación ni se toma en cuenta la antigüedad profesional previa.",
+    "revision2": "Repetido el empate y equiparada la antigüedad en el TC, la edad se aplica en sentido descendente. Menor edad es un rival directo, mientras que sorteo y orden alfabético son criterios ajenos pero paralelos.",
+    "huella": "d5b2fcf395d3b6f3973e8d57e1679da3ab3afcc3f6de518d5e377a168946bd81"
+  },
+  {
+    "id": 893,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el periodo ordinario para distinguirlo de la prórroga en caso de renovación pendiente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, art. 9.4) | BOE, LOTC arts. 9.2 y 9.4, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno",
+    "revision1": "El mandato del Vicepresidente dura tres años. Los dos, cuatro y cinco años no corresponden al período de la elección plenaria prevista en este apartado.",
+    "revision2": "El apartado cuarto fija expresamente la duración de la vicepresidencia en tres años y remite al segundo para la forma de elección. Los tres plazos alternativos son próximos, de formato idéntico y carecen de excepciones propias.",
+    "huella": "a78ad7650cce431aa63710ac1d71cb1e22222b76ab7a6402b8f433322d83d86f"
+  },
+  {
+    "id": 894,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se unifican la sintaxis y la extensión de las alternativas y se sustituyen referencias parlamentarias ajenas a la prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (LOTC, art. 16.3, párrafo segundo) | BOE, LOTC art. 16.3, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis",
+    "revision1": "Ambos mandatos trienales se prorrogan hasta que se produzca la renovación y tomen posesión los nuevos magistrados. La sola publicación de los nombramientos, el calendario siguiente o una elección posterior de la Presidencia no son el hito legal.",
+    "revision2": "La norma prorroga conjuntamente las funciones y exige renovación y toma de posesión, que pueden ser actos distintos. La alusión al presidente de las Cortes desvía a un puesto ajeno y puede descartarse sin conocer la norma.",
+    "huella": "5e8020e300b6bc2da3fd34f51a3b373ec6ba0cdaba04301d8352053e8f7988ac"
+  },
+  {
+    "id": 895,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones confrontan decisiones de la misma elección y los criterios subsidiarios pueden atraer a quien confunde su orden.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, art. 9.2) | BOE, LOTC art. 9.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno",
+    "revision1": "Ante el empate en segunda votación se realiza otra. La antigüedad y edad se aplican si vuelve a empatarse y no se vuelve a exigir mayoría absoluta.",
+    "revision2": "Con empate en segunda ronda hay una votación adicional. Las dos propuestas directas confunden el momento del desempate subsidiario y volver a exigir mayoría absoluta desplaza el procedimiento a la primera ronda.",
+    "huella": "01ad0dbf5c531563b515f12aed716d24bc7fc2e30b04f108d4264f8eb6ca31e2"
+  },
+  {
+    "id": 896,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equiparan las opciones breves y se plantean las dos posibles asimetrías entre las Cámaras.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (LOTC, art. 16.2) | BOE, LOTC art. 16.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis",
+    "revision1": "El requisito de comparecencia previa alcanza a las candidaturas propuestas por ambas Cámaras. Cada reglamento determina las condiciones de la comparecencia, sin que la ley la reserve a una sola Cámara.",
+    "revision2": "La comparecencia es previa y alcanza a ambos grupos de candidatos. El Senado no es la única Cámara y la propuesta del Gobierno no participa de este trámite parlamentario. La mención al Gobierno es fácilmente descartable porque queda fuera de las dos procedencias preguntadas.",
+    "huella": "a17cecc923d62439dbe958d5e4a8cd15c9279dbd96efe5cbda663954292eaa3f"
+  },
+  {
+    "id": 897,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la petición presidencial del inicio efectivo del procedimiento por los órganos proponentes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecisiete (LOTC, art. 17.1) | BOE, LOTC art. 17.1, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecisiete",
+    "revision1": "El Presidente del Tribunal solicita la iniciación a los presidentes de los órganos proponentes. El Pleno, la Secretaría General y la Vicepresidencia no reciben atribución propia en este trámite.",
+    "revision2": "La iniciativa sale de la Presidencia del TC y los destinatarios son las presidencias de los órganos proponentes. Las tres alternativas se mantienen dentro del mismo Tribunal y no adquieren la competencia por la intervención de este en la renovación.",
+    "huella": "e6e91bdea3f61a7de5884acb7d6eeda10f82bfe3dd761276772331c041288c57"
+  },
+  {
+    "id": 898,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el doble interrogativo y se pregunta por la duración del período anterior a la expiración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecisiete (LOTC, art. 17.1) | BOE, LOTC art. 17.1, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecisiete",
+    "revision1": "La solicitud se formula antes de que comiencen los cuatro meses que preceden a la expiración. No se formula dentro de ese tramo ni se fija en dos, tres o cinco meses.",
+    "revision2": "La referencia legal es anterior al comienzo de los cuatro meses finales. Las tres duraciones rivales son igualmente plausibles sin conocer la norma. El giro «antes de los ¿cuántos» interrumpe la sintaxis.",
+    "huella": "34615a1fdbf0a4751719e83657b26837be7865991f35f458925c8fc75f21df17"
+  },
+  {
+    "id": 899,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen las consultas accesorias por alternativas que se distinguen por quién hace la propuesta para cubrir la vacante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (LOTC, art. 16.5, primera frase) | BOE, LOTC art. 16.5, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis",
+    "revision1": "Una vacante distinta de la expiración se cubre por el mismo procedimiento que el nombramiento sustituido y por el resto de su mandato. No se traslada la propuesta al siguiente turno, al Pleno ni a las Cortes en sesión conjunta.",
+    "revision2": "La cobertura anticipada sigue el procedimiento de designación de la plaza concreta. Ninguna de las cadenas de consulta de los distractores es aplicable con carácter general, incluso cuando Gobierno o Congreso hubieran propuesto al magistrado saliente.",
+    "huella": "579ca89e3f4a187651be2b63d762041e8e0727f5af79d76c827c479f49b78c33"
+  },
+  {
+    "id": 900,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplazan la duración indefinida y la duplicación del mandato por cómputos comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (LOTC, art. 16.5, segunda frase) | BOE, LOTC arts. 16.3 y 16.5, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis",
+    "revision1": "El tiempo de retraso reduce el mandato del magistrado entrante. No se suma, no se toma la fecha de la propuesta como inicio del cómputo ni se conserva la duración íntegra.",
+    "revision2": "El retraso repercute solo en el cómputo de los nuevos designados para ese tercio. El mandato indefinido y el doble de duración resultan descartables sin Derecho y la última opción es mucho más larga que la correcta.",
+    "huella": "675797b2213641b786821bdf05d605b11cac19c9bb64447b026c074a07f5f39b"
+  },
+  {
+    "id": 901,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el supuesto por la carencia de nacionalidad española y los distractores enuncian otros vínculos que hipotéticamente podrían sustituirla.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciocho (LOTC, art. 18) | BOE, LOTC art. 18, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciocho",
+    "revision1": "La LOTC exige ciudadanía española junto a la competencia y experiencia profesionales. Ser ciudadano de la Unión, tener residencia permanente o acreditar ejercicio en España no suple ese requisito.",
+    "revision2": "El lugar de ejercicio, la ciudadanía europea y la residencia permanente no equivalen a nacionalidad española. El requisito legal es personal y opera junto al umbral profesional.",
+    "huella": "cec5dbff37760ecbd637e481db7314731c1eace609cd0abafd7f4b28794fea47"
+  },
+  {
+    "id": 902,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se eliminan las tres exclusiones caricaturescas y se distinguen condición profesional y procedencia de la propuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciocho (LOTC, art. 18) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, art. 159.1 y 2) | BOE, LOTC art. 18, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciocho y BOE, LOTC art. 19.1, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve",
+    "revision1": "Los fiscales figuran entre las profesiones admitidas si se cumplen los restantes requisitos. Ni la Constitución ni el art. 18 LOTC vinculan esa procedencia en exclusiva a las propuestas del Gobierno o del CGPJ.",
+    "revision2": "El origen fiscal está expresamente incluido, aunque ejercer simultáneamente actividad propia de la carrera fiscal es incompatible. Cada negativa actual invoca una profesión exclusiva distinta, de modo que se pueden desechar entre ellas sin recordar la regla.",
+    "huella": "a454d0fd319cb20c0c073a6b599fca3f37489c028e148b96cc131c3e5b425545"
+  },
+  {
+    "id": 904,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan autoridades del ámbito del nombramiento o cese, en lugar de la Mesa del Congreso como mero descarte.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1, primer supuesto) | BOE, LOTC art. 23.1, causa primera, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres",
+    "revision1": "La aceptación de la renuncia es competencia del Presidente del Tribunal, como su posterior declaración de cese. El Pleno interviene en otras causas de cese, mientras que el Gobierno y el Rey intervienen en el nombramiento.",
+    "revision2": "La aceptación de la renuncia es una facultad específica de la Presidencia del TC. El Rey nombra, el Gobierno propone parte de los nombramientos y una Mesa parlamentaria no tramita el cese, por lo que faltan alternativas internas plausibles.",
+    "huella": "ca320ef502c6dc24cee63eea1121ae28db915c2a2702f1290ebc100a541e444b"
+  },
+  {
+    "id": 905,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todos los distractores designan autoridades y se elimina una mayoría añadida a un solo distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1, segundo supuesto, y 23.2) | BOE, LOTC art. 23.1, causa segunda, y art. 23.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres y BOE, LOTC art. 17.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecisiete",
+    "revision1": "El vencimiento del nombramiento es el segundo supuesto y lo decreta el Presidente del Tribunal. No corresponde al Pleno, al Rey ni al órgano proponente.",
+    "revision2": "Expiración del plazo y continuación temporal de funciones son cuestiones distintas. El decreto corresponde al Presidente, mientras que la mayoría de tres cuartos corresponde a otras causas de cese. CGPJ y Senado formulan propuestas de nombramiento.",
+    "huella": "0b8d214e3f620a1e436f1c568a9e0ac3e9fbd38a653de8e0d9af0b3a2990ab84"
+  },
+  {
+    "id": 906,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cambia la unanimidad por mayoría absoluta como umbral distractor más cercano a las alternativas restantes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1, cuarto supuesto, y 23.2) | BOE, LOTC art. 23.1, causa cuarta, y art. 23.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres",
+    "revision1": "La incompatibilidad sobrevenida es la cuarta causa de cese y el Pleno decide por mayoría simple. Las tres cuartas partes se aplican a otras causas, mientras que dos tercios y absoluta no son la mayoría del acuerdo aquí.",
+    "revision2": "Al tratarse del cuarto supuesto, el acuerdo requiere mayoría simple. Tres cuartos es una regla real de otros casos, dos tercios se puede confundir con el cuórum y unanimidad es una alternativa de votación inequívocamente errónea.",
+    "huella": "72084f1533b9beee6ccb4581c9b87d25ff37d6a4477e85360b2dc9dce810bfcd"
+  },
+  {
+    "id": 907,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que la causa de incapacidad es una de las previstas para miembros del Poder Judicial y se conserva la competencia del Pleno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, art. 23.1, tercer supuesto, y 23.2) | BOE, LOTC art. 23.1, causa tercera, y art. 23.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres",
+    "revision1": "El tercer supuesto de cese toma las causas de incapacidad del régimen de los miembros del Poder Judicial. El 23.2 fija mayoría simple, no absoluta, de tres cuartos ni de dos tercios.",
+    "revision2": "La incapacidad prevista para los miembros del Poder Judicial cae en la causa tercera. Tres cuartos corresponde a otros ceses, mientras que dos tercios alude a un cuórum y la absoluta eleva la exigencia de voto.",
+    "huella": "3ca9ad33a652f8796ff160796cf52604aa80eeb80cfde681743f6b0eb6a38913"
+  },
+  {
+    "id": 908,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica el inicio del cómputo que distingue los diez días de la exigencia adicional de cesar antes de la toma de posesión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, art. 19.2) | BOE, LOTC art. 19.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve",
+    "revision1": "Se computan diez días tras la propuesta: el transcurso de cinco, quince o veinte días no activa la presunción de rechazo en el plazo legal. El candidato también debe cesar antes de tomar posesión.",
+    "revision2": "Transcurridos diez días desde la propuesta sin cesar, la ley entiende que se rechaza el cargo. La toma de posesión exige haber cesado previamente. Las cifras de cinco, quince y veinte días son distractores homogéneos.",
+    "huella": "1d5d5411fa102c62e323260faf94245c3eb9f758e94ed3d65abff5997a31e319"
+  },
+  {
+    "id": 909,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ajusta la longitud de las cuatro consecuencias y se mantiene el contraste entre entender aceptado el cargo y entenderlo rechazado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, art. 19.2) | BOE, LOTC art. 19.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve",
+    "revision1": "Agotado el plazo sin cese, la ley interpreta la omisión como no aceptación del cargo. No prevé aceptación presunta, aplazamiento ni prórroga del plazo.",
+    "revision2": "La inactividad produce falta de aceptación y no una demora de la toma de posesión con el cargo intacto. Los otros efectos tienen cierta cercanía procesal, aunque la opción de suspensión sobresale por su longitud.",
+    "huella": "3701c3be525a763fc435ed004b347c8e0152b6c3a4530090ddf91c9e8bf08bed"
+  },
+  {
+    "id": 910,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presentan las cuatro situaciones administrativas con su denominación, sin aclaración adicional en una sola opción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinte (LOTC, art. 20) | BOE, LOTC art. 20, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinte",
+    "revision1": "La norma coloca a la persona nombrada en servicios especiales dentro de su carrera de origen. No permanece en activo ni pasa a excedencia voluntaria o suspensión de funciones.",
+    "revision2": "La situación se aplica en la carrera de origen. Servicio activo, suspensión y excedencia son categorías distinguibles y ninguna describe el régimen que el artículo asigna a jueces y fiscales nombrados magistrados.",
+    "huella": "a5fb3450660b72c620bff59e2d961c05a9190df694ac3fbbb462b99fea26112a"
+  },
+  {
+    "id": 911,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan cargos personales en las cuatro opciones para comprobar quién recibe el juramento o la promesa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintiuno (LOTC, art. 21) | BOE, LOTC art. 21, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintiuno",
+    "revision1": "La LOTC dispone que el Presidente y los demás magistrados presten juramento o promesa ante el Rey. El Congreso, el Gobierno y el CGPJ no reciben ese juramento aunque participen en propuestas de nombramiento.",
+    "revision2": "La norma designa al Rey para recibir el juramento o promesa. La presidencia del Congreso, la del Gobierno y la del propio Tribunal desempeñan funciones distintas en el nombramiento o funcionamiento del órgano.",
+    "huella": "023ecaede792621ecd956f8ad2154b2327c745d4c6421d9877d420d48dab6a0e"
+  },
+  {
+    "id": 912,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se igualan las dos respuestas incondicionadas y se contrastan dos posibles vías de responsabilidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintidos (LOTC, art. 22) | BOE, LOTC art. 22, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintidos",
+    "revision1": "La protección alcanza las opiniones expresadas al ejercer funciones constitucionales. La LOTC no abre una excepción penal o disciplinaria por el contenido de esas opiniones.",
+    "revision2": "La protección alcanza a las opiniones expresadas en ejercicio de funciones y no depende de un órgano autorizante. El pronombre mínimo contrasta con un sí universal y menciones implausibles al Senado y la vía gubernativa.",
+    "huella": "71a3603a5defed5608815ad7ad8c16a6a11eac91feadd63761456fef4681ebf2"
+  },
+  {
+    "id": 913,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen mecanismos ajenos a la garantía por figuras jurídicas aplicables a la protección de cargos públicos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintidos (LOTC, art. 22) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, art. 159.5) | BOE, LOTC art. 22, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintidos y BOE, CE art. 159.5, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159",
+    "revision1": "La garantía que limita el cese y la suspensión a las causas legales es la inamovilidad. Aforamiento, inviolabilidad e inmunidad aluden a protecciones distintas.",
+    "revision2": "La inamovilidad protege el mandato dentro de los límites legales. Libre designación, revocación y confianza son mecanismos que intuitivamente debilitan la estabilidad del cargo y facilitan acertar sin recordar la garantía concreta.",
+    "huella": "d470a078eb94c91a88958f0f261347f8559b48ef8d9ed7e54a3ff67b6af6ace1"
+  },
+  {
+    "id": 914,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retiran dos autoridades políticas como distractores y se distinguen tres posibles decisores judiciales o internos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticuatro (LOTC, art. 24) | BOE, LOTC art. 24, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticuatro",
+    "revision1": "Ante el procesamiento, el Tribunal puede acordar la suspensión previa con tres cuartos del Pleno. Ni la Presidencia ni el instructor pueden acordarla por esta vía y el acuerdo puede preceder a una condena.",
+    "revision2": "El procesamiento permite al Tribunal adoptar la suspensión cautelar si votan a favor tres cuartas partes de sus miembros en Pleno. Congreso y Gobierno no pueden acordarla, y la negativa absoluta ignora los dos supuestos legales.",
+    "huella": "d434b028906b12cb1cbb69cc514081fba51989dc3a8d2a3c43a4a4a6d7323a7b"
+  },
+  {
+    "id": 915,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son períodos próximos expresados en años. Se pregunta por el mínimo de desempeño, no por la duración de la remuneración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticinco (LOTC, art. 25.1) | BOE, LOTC art. 25.1, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticinco",
+    "revision1": "El mínimo legal para adquirir la remuneración transitoria es de tres años. Dos no bastan y cuatro o cinco no constituyen el umbral mínimo.",
+    "revision2": "Se pregunta por el servicio ya prestado, cuyo umbral es de tres años. El año de transición es la duración del derecho, mientras que los otros tres valores propuestos son plazos de servicio plausibles aunque incorrectos.",
+    "huella": "84d315224aa582097502aec91e37e6a04e839c51e7b0150173e0f418573afbf9"
+  },
+  {
+    "id": 916,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro duraciones se expresan del mismo modo y tres años funciona como distractor al ser el requisito de acceso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticinco (LOTC, art. 25.1) | BOE, LOTC art. 25.1, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticinco",
+    "revision1": "Quien cumple el requisito de desempeño cobra el equivalente a la remuneración de su cese durante un año. Los tres años corresponden al mínimo previo de servicio, no al período abonado.",
+    "revision2": "La prestación dura un año y el umbral de tres años se refiere al previo desempeño del cargo. Ambas cifras se distinguen bien y dos y cuatro años funcionan como alternativas temporales del mismo tipo.",
+    "huella": "65c24d8ab5f9a704e8be8bb7abc39b48731d043f6ff2af8015dabaedaea918ac"
+  },
+  {
+    "id": 917,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora una afirmación tan breve como la clave y se comparan dos posibles excepciones concretas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, art. 19.1, primer supuesto) | BOE, LOTC art. 19.1, incompatibilidad primera, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve",
+    "revision1": "El cargo de Defensor del Pueblo es expresamente incompatible. Ni renunciar a su retribución ni una supuesta dispensa plenaria permite el ejercicio simultáneo.",
+    "revision2": "La incompatibilidad entre los dos cargos opera por su titularidad, sin atender a cobros, autorización ni duración. El límite de tres meses carece de base y las tres salvedades sobredimensionan los distractores frente a la clave de dos letras.",
+    "huella": "b87f00a084396ac99f22ddae6507f723db0db353e6e4d4ecb9e0464035b7a9d2"
+  },
+  {
+    "id": 918,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibra la clave breve con una afirmación breve y se formulan dos excepciones por ámbito y retribución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, art. 19.1, séptimo supuesto) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, art. 159.4) | BOE, LOTC art. 19.1, incompatibilidad séptima, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve",
+    "revision1": "El ejercicio de la abogacía es actividad profesional y la incompatibilidad no distingue las materias de la actuación ni si está remunerada.",
+    "revision2": "La norma excluye ejercer la profesión durante el cargo, sin distinguir jornada ni especialidad o conceder al Pleno dispensas. El enunciado debe conservar «ejercer» para que no se lea como la titulación o procedencia de un abogado.",
+    "huella": "17898337d385821fe27be36cbefdb073b6b84ca0fd7d313467d65242fc04dc8d"
+  },
+  {
+    "id": 919,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la autorización del CGPJ por condiciones de compatibilidad que pertenecen al propio ejercicio mercantil.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, art. 19.1, séptimo supuesto) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, art. 159.4) | BOE, LOTC art. 19.1, incompatibilidad séptima, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve",
+    "revision1": "El desempeño de una actividad mercantil es incompatible por sí mismo. La LOTC no establece excepciones por ausencia de remuneración o por horario de ejercicio.",
+    "revision2": "La prohibición alcanza el desempeño de una actividad mercantil sin excepciones por comunicación, horario o autorización del CGPJ. La mera tenencia pasiva de bienes sería una situación distinta que no conviene introducir sin delimitarla.",
+    "huella": "43e4231b6ce6471fde22c899429d8cda62b4232d6729a3e2a7f7bd079fb2d93e"
+  },
+  {
+    "id": 920,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el enunciado al artículo que enumera las dos vías y se iguala la estructura de los pares para que la clave no destaque por longitud.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintinueve (LOTC, art. 29.1) | BOE, LOTC art. 29.1, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintinueve",
+    "revision1": "El art. 29.1 recoge el recurso y la cuestión planteada por un órgano judicial. El amparo, la súplica y el conflicto negativo se rigen por otros cauces y no integran el par del artículo.",
+    "revision2": "Las dos vías enumeradas son recurso y cuestión promovida por jueces y tribunales. Amparo, súplica y conflicto son figuras distintas. Conviene circunscribir la pregunta al artículo porque la LOTC contiene también otros cauces con control de constitucionalidad.",
+    "huella": "8b3f85cddab64d3be398fc3bad354e4d3e37c875b5bf2cbae049b057f0afc43f"
+  },
+  {
+    "id": 921,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el Estatuto en vigor del proyecto o reforma sometido a control previo y se emparejan las respuestas breves.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete (LOTC, art. 27.2.a), https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintinueve (LOTC, art. 29.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, art. 79.9) | BOE, LOTC art. 27.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete",
+    "revision1": "Los Estatutos vigentes figuran entre las normas que pueden declararse inconstitucionales. El art. 79.9 confirma que, una vez vigente el texto, caben recurso y cuestión, de modo que no se exige una reforma en trámite ni se limita el control al recurso.",
+    "revision2": "Un Estatuto aprobado está incluido expresamente entre las normas declarables inconstitucionales. El Supremo y el Senado no dictan esa declaración y la inmunidad no existe. Diferenciar el Estatuto en vigor del proyecto o propuesta evita confundir la vía previa.",
+    "huella": "42dd8db4ced2e80513fdb7f9272528e13557040a72be7b621a9163d7b41b897b"
+  },
+  {
+    "id": 922,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el tratado vigente del control previo y se sustituyen instituciones ajenas por límites jurídicos plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete (LOTC, art. 27.2.c) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC, art. 32.1) | BOE, LOTC art. 27.2.c, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete y BOE, CE art. 95.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95",
+    "revision1": "El art. 27.2.c somete los tratados al control y el art. 32.1 reconoce legitimación a actores distintos del Presidente del Gobierno. La denuncia del tratado no es condición del control constitucional.",
+    "revision2": "Los tratados pueden ser objeto de declaración de inconstitucionalidad aun después de celebrados y publicados. El control previo es otra posibilidad y no excluye el posterior. TJUE y Gobierno son distractores débiles cuando la pregunta versa sobre constitucionalidad española.",
+    "huella": "83f0f711f7fe1d126768d580c42a12e1100a0022222e7051020366c0ec60f86b"
+  },
+  {
+    "id": 923,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se revisan las restricciones alternativas para que se refieran al alcance o la legitimación del mismo control.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete (LOTC, art. 27.2.d) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC, art. 32.1) | BOE, LOTC art. 27.2.d, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete",
+    "revision1": "Los Reglamentos de las Cámaras están incluidos en el control normativo. No se exige lesión de un derecho fundamental, ni tiene el Defensor del Pueblo legitimación exclusiva.",
+    "revision2": "La regla incluye expresamente los reglamentos de ambas Cámaras. La jurisdicción del Supremo, la supuesta inmunidad y la iniciativa del Rey son ajenas a este control. «Control de constitucionalidad» permite precisar que se refiere a declaración de inconstitucionalidad.",
+    "huella": "9c9f4628704c1b09e03c66dd2f39e3b285deafb6350d4f74796c7dd7028cd06e"
+  },
+  {
+    "id": 924,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones contraponen dos restricciones procesales a la afirmación y negación de la competencia, sin recurrir a un referéndum.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete (LOTC, art. 27.2.e) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC, art. 32.1) | BOE, LOTC art. 27.2.e, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete y BOE, CE art. 153.a, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a153",
+    "revision1": "Las leyes autonómicas están expresamente comprendidas y la delegación legislativa no es condición general. El recurso no queda reservado al Gobierno.",
+    "revision2": "La competencia del TC comprende leyes de las comunidades autónomas. Ni el referéndum ni la Sala territorial ofrecen control equivalente. La salvedad de delegación legislativa no afecta a la pregunta formulada sobre leyes.",
+    "huella": "21e7cdfdc7c143919c546a6775e20ad79366781e33db41b3efabcd27dc5901f3"
+  },
+  {
+    "id": 925,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta el control sobre disposiciones gubernamentales con fuerza de ley y se confrontan dos clases de normas de ese rango.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (CE, art. 161.1.a) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete (LOTC, art. 27.2.b) | BOE, CE art. 161.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 y BOE, LOTC arts. 27.1 y 27.2.b y e, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete",
+    "revision1": "La competencia del Tribunal alcanza tanto a decretos-leyes como a decretos legislativos estatales. La salvedad de la delegación legislativa no excluye el control del Tribunal Constitucional.",
+    "revision2": "El TC enjuicia normas con fuerza de ley tanto estatales como autonómicas. «Solo si son reglamentos» mezcla dos categorías de rango y «únicamente los tratados» omite la clase que menciona la Constitución.",
+    "huella": "077f7fdbd57f53858a7801153cc30eb490f48b00a32415bec47448080a170cb3"
+  },
+  {
+    "id": 926,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan hitos próximos de la formación de una ley y se conserva la distinción entre publicación y entrada en vigor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayuno (LOTC, art. 31) y https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC, art. 33.1 y 2) | BOE, LOTC art. 31, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayuno y BOE, LOTC art. 33.1 y 33.2, https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres",
+    "revision1": "El acto determinante para abrir el plazo de interposición es la publicación oficial, no la aprobación parlamentaria, la sanción ni la entrada en vigor. Los tres meses son el plazo ordinario, sin perjuicio de la excepción del art. 33.2.",
+    "revision2": "La publicación oficial abre la vía aun cuando la entrada en vigor se difiera. La tramitación, la aprobación de un proyecto y cualquier momento anterior a la publicación no bastan. El plazo ordinario de tres meses es correcto y tiene una excepción condicionada.",
+    "huella": "f9d9788becbe23525f7e2e6e7dd238593b35946e1e2e7aee05272c5ab460f834"
+  }
+]
