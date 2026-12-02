@@ -66,7 +66,7 @@ La APK Android privada 714 se compiló desde la rama `v7-candidata-banco-auditad
 
 **Validación real de Android.** El responsable del proyecto confirmó el 2 de diciembre de 2026 que instaló la APK 714 encima de la 713 en su Android personal. Conservó sus datos, puntuaciones, progreso y trofeos y confirmó un funcionamiento general satisfactorio.
 
-La publicación definitiva en `v7-contenidos` queda pendiente de validar la compatibilidad con iPhone. Se mantiene la referencia de recuperación `065c06b8364d9f9c70d6e0789db9367ffc1d3c1f`. [Producción actual](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/commit/065c06b8364d9f9c70d6e0789db9367ffc1d3c1f)
+La publicación definitiva en `v7-contenidos` se completó el 2 de diciembre de 2026 con autorización expresa del responsable (véase cierre de publicación al final). La prueba específica en Safari de iPhone permanece pendiente. Se mantiene la referencia de recuperación `065c06b8364d9f9c70d6e0789db9367ffc1d3c1f`. [Producción actual](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/commit/065c06b8364d9f9c70d6e0789db9367ffc1d3c1f)
 
 ### Reglas de conservación del progreso
 
@@ -76,7 +76,7 @@ La publicación definitiva en `v7-contenidos` queda pendiente de validar la comp
 
 ### Bajas definitivas autorizadas
 
-Estos **167 IDs** deben llevar `inactive: true` al publicar el candidato y permanecer inactivos en las ampliaciones y restauraciones posteriores. Comprobar la lista completa contra los dos bancos antes de cada publicación. La lista registra la decisión definitiva de retirada y su aplicación en producción sigue pendiente. [Motivos y ficha por ID](BLOQUEOS.md)
+Estos **167 IDs** deben llevar `inactive: true` al publicar el candidato y permanecer inactivos en las ampliaciones y restauraciones posteriores. Comprobar la lista completa contra los dos bancos antes de cada publicación. La lista registra la decisión definitiva de retirada, aplicada en producción el 2 de diciembre de 2026. [Motivos y ficha por ID](BLOQUEOS.md)
 
 ```json
 [
@@ -100,3 +100,11 @@ Estos **167 IDs** deben llevar `inactive: true` al publicar el candidato y perma
 2. Obtener **dos revisiones independientes, jurídicas y de calidad**, por cada pregunta nueva antes de incorporarla. Cada lectura comprueba con fuentes oficiales vigentes el enunciado, la clave, cada distractor y la explicación. Registrar por ID ambas lecturas, la referencia exacta y el resultado.
 3. Resolver las discrepancias antes de publicar. Mantener fuera del banco activo los casos bloqueados y verificar integridad, compatibilidad del progreso y exclusión de las bajas en los modos de juego. Registrar el commit y verificar después los archivos efectivamente servidos.
 4. Mantener la revisión de las preguntas ya aprobadas. Reabrir exclusivamente los IDs afectados por un error detectado o por un cambio normativo.
+
+
+### Cierre de publicación — 2 de diciembre de 2026
+
+- **Base oficial publicada:** rama `v7-contenidos`, commit [`20ba72c8227ff3da4c71b4e2a9150eade5006d34`](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/commit/20ba72c8227ff3da4c71b4e2a9150eade5006d34). Partir de esta base o de sus sucesores verificados para toda ampliación, nunca de ZIP históricos.
+- Publicación autorizada expresamente por el responsable. Se trasladaron conjuntamente y exclusivamente los tres blobs del candidato `f2d0cbbb8d03216626dfa78dd1392f4ad043b400`: `auditorias/questions-v7-candidate.json`, `auditorias/defensor-v7-audit.json` y `hoy-estudiamos/programa.json`. Los demás archivos de producción permanecen intactos. Se comprobó el nuevo HEAD y se volvieron a leer los tres archivos de producción: 5.124 IDs únicos, 3.937 activas, 1.187 inactivas y `ue-reforma` con 24 de 24 elegibles. Las 167 bajas definitivas quedan aplicadas.
+- Respaldo de producción anterior: rama `v7-respaldo-antes-auditoria-2026-12-02`, commit `065c06b8364d9f9c70d6e0789db9367ffc1d3c1f`. No restaurar directamente ese banco a clientes que ya aceptaron las bajas: conservar las inactivaciones definitivas y comprobar compatibilidad antes de cualquier reversión.
+- Android 714 validado por el propietario sobre 713; laboratorio web de pruebas conserva 1.790 puntos al cambiar de banco, según el propietario. La prueba específica en Safari/iPhone real, los rankings conectados en el laboratorio web y la recepción del banco definitivo en dispositivos tras esta publicación siguen sin verificarse. No se modificaron APK, Netlify ni Firebase durante esta publicación.
