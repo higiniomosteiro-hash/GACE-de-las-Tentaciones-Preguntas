@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **2724 de 4104** preguntas activas. Se han aprobado **2619**, bloqueado **105** y reescrito **2345**. Quedan **1380** sin revisar.
+Avance parcial de **2752 de 4104** preguntas activas. Se han aprobado **2647**, bloqueado **105** y reescrito **2373**. Quedan **1352** sin revisar.
 
-El primer lote pendiente es el **073** (Gestión Financiera, Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado), desde el ID **2590**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **074** (Organización del Estado, Tema 1 · Constitución: estructura, contenido y reforma), desde el ID **2187**. La [cola](cola.json) conserva el orden para reanudar.
 
 En el lote 062 las 24 claves ocupan la primera posición en el banco de partida. Se conservó su posición según el encargo. En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` conserva la cita original.
 
@@ -22,7 +22,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 326 | 21 | 0 | 310 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 135 | 8 | 0 | 132 |
-| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 226 | 14 | 28 | 225 |
+| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 0 | 0 | 240 | 0 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
@@ -109,6 +109,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - [070](resultados/070.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 1981, 1983, 2073, 2074, 2075, 2076, 2077, 2078, 2079, 2080, 2081, 2082, 2083, 2084, 2085, 2086, 2087, 2088, 2090, 2091, 2092, 2093, 2094, 2095, 2096, 2097, 2098, 2099, 2100, 2101, 2102, 2103, 2104, 2105, 2106, 2107, 2108, 2109, 2110.
 - [071](resultados/071.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 2111, 2112, 2113, 2115, 2116, 2117, 2118, 2119, 2120, 2121, 2122, 2123, 2124, 2125, 2126, 2127, 2128, 2129, 2130, 2131, 2132, 2133, 2134, 2135, 2136, 2138, 2139, 2140, 2141, 2142, 2143, 2144, 2145, 2147, 2148, 2149, 2150, 2151.
 - [072](resultados/072.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 2152, 2153, 2154, 2155, 2156, 2157, 2158, 2159, 2161, 2162, 2163, 2164, 2165, 2166, 2167, 2168, 2169, 2170, 2171, 2172, 2173, 2174, 2176, 2177, 2179, 2180, 2181, 2182, 2183, 2184, 2185, 2186, 2585, 2586, 2587, 2588, 2589.
+- [073](resultados/073.json) · 28 aprobadas, 0 bloqueadas, 28 reescritas. IDs reescritos 2590, 2591, 2592, 2593, 2594, 2595, 2596, 2597, 2598, 2599, 2600, 2601, 2602, 2603, 2604, 2605, 2606, 2607, 2608, 2609, 2610, 2611, 2612, 2613, 2614, 2615, 2616, 2618.
 
 ## Preguntas bloqueadas
 
@@ -442,11 +443,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 173 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 186 preguntas.
+- [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
-- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 98 preguntas.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 116 preguntas.
 - [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 1 pregunta.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
@@ -457,8 +459,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 635 preguntas.
 - [BOE-A-2020-7794](<https://www.boe.es/buscar/act.php?id=BOE-A-2020-7794>) · 1 pregunta.
 - [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
-- [BOE-A-2023-23537](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537>) · 1 pregunta.
-- [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
+- [BOE-A-2023-23537](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537>) · 2 preguntas.
+- [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 4 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
 - [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 6 preguntas.
 - [BOE-A-2026-11848](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848>) · 5 preguntas.
@@ -655,6 +657,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [RegladegastoCCAA_Edición2015_DEF_ 30deoctubre.pdf](<https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/InformacionGeneral/Documents/Manual_AATT/RegladegastoCCAA_Edici%C3%B3n2015_DEF_%2030deoctubre.pdf>) · 1 pregunta.
 - [fiscal-spa.pdf](<https://www.imf.org/-/media/files/publications/reo/whd/2020/oct/spanish/fiscal-spa.pdf>) · 1 pregunta.
 - [paneurope-the-parent-idea-of-a-united-europe](<https://www.international-paneuropean-union.eu/index.php/en/pan-european-union/paneurope-the-parent-idea-of-a-united-europe>) · 1 pregunta.
+- [20260721-referencia-rueda-de-prensa-ministros.aspx](<https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20260721-referencia-rueda-de-prensa-ministros.aspx>) · 1 pregunta.
 - [the-organisation-for-european-economic-co-operation-oeec.html](<https://www.oecd.org/es/about/history/the-organisation-for-european-economic-co-operation-oeec.html>) · 1 pregunta.
 - [text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html](<https://www.oecd.org/es/about/legal/text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html>) · 1 pregunta.
 - [3AF70.HTML](<https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/1990-1999/1995-1999/1999/3AF70.HTML>) · 4 preguntas.
@@ -665,8 +668,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [index.html](<https://www.senado.es/web/conocersenado/normas/reglamentootrasnormassenado/detallesreglamentosenado/index.html>) · 1 pregunta.
 - [N_23_E_R_2_101_1_2_198_1_2.HTM](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2023Ley/MaestroDocumentos/PGE-ROM/doc/HTM/N_23_E_R_2_101_1_2_198_1_2.HTM>) · 1 pregunta.
 - [N_25P_E_R_31_107_1_1_2_1_1.HTM](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/doc/HTM/N_25P_E_R_31_107_1_1_2_1_1.HTM>) · 1 pregunta.
-- [Indice.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm>) · 37 preguntas.
-- [N_25P_E_R_31.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm>) · 37 preguntas.
+- [Indice.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm>) · 38 preguntas.
+- [N_25P_E_R_31.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm>) · 38 preguntas.
 - [TOMO Informe de alineamiento con la Transición Ecológica.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf>) · 18 preguntas.
 - [PGE2025Prorroga.aspx](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx>) · 32 preguntas.
 - [LIBRO AZUL 2005 v2.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202005/PROYECTO%202005/LIBRO%20AZUL%202005%20v2.pdf>) · 3 preguntas.

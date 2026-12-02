@@ -1,0 +1,282 @@
+[
+  {
+    "id": 2590,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el mayor ingreso durante el ejercicio del superávit de liquidación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 12.5, 30 y 31 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.5, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El 12.5 destina íntegramente el exceso de ingreso a reducir deuda. El techo no autoriza gastar ese exceso, ni existe mandato de reservarlo o aumentar el Fondo.",
+    "revision2": "La obligación general afecta a todo el exceso de ingresos sobre lo previsto. Ni el margen hasta el techo de gasto, ni una reserva futura, ni la dotación inicial del Fondo sustituyen ese destino.",
+    "huella": "01247ff2638728938b1ba756cad2528fe360f946219a87e4894ebd6668a222a1"
+  },
+  {
+    "id": 2591,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por los tres subsectores de la regla de gasto con alternativas de formato homogéneo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 2.1 y 12.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "La regla del 12.1 se refiere a central, autonómico y local. La Seguridad Social es un subsector distinto en el 2.1 y no sustituye a ninguno en este precepto.",
+    "revision2": "El límite general de variación del gasto computable comprende Administración Central, comunidades autónomas y corporaciones locales. Sustituir alguna por Seguridad Social u organismos reguladores, o excluir al nivel local, altera el ámbito.",
+    "huella": "1038c1ba7c287698ae0d01aa73e41a174db62f2d295f248b65808eb7c4e1b893"
+  },
+  {
+    "id": 2592,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide identificar un empleo computable ante tres exclusiones expresas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 12.2 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.2, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "Un empleo no financiero corriente con fondos propios integra la base si no hay exclusión. Intereses, desempleo no discrecional y financiación finalista por otra Administración se excluyen.",
+    "revision2": "Un gasto corriente no financiero con recursos propios entra si es un empleo no financiero en términos del SEC y no concurre exclusión. Las otras opciones describen tres exclusiones expresas distintas.",
+    "huella": "35b6abb36d8f75010fe518755e958e885bce0eba44386060c8dcfb88ff9ff4b5"
+  },
+  {
+    "id": 2593,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se solicita el método de cálculo y se distingue la base de las exclusiones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 12.2 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 12.2, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "Se parte de empleos no financieros del Sistema Europeo de Cuentas y se aplican exclusiones. La cifra no equivale a empleos financieros, ni a todos los no financieros, ni solo a gastos corrientes.",
+    "revision2": "La base son empleos no financieros definidos en términos SEC, con exclusiones. Las otras opciones cambian a empleos financieros, suprimen las exclusiones o reducen la base al gasto corriente.",
+    "huella": "d55cbaaf23ab5a8ac422c6564e5e50531f3ad3dd4ad035ed6ec37ebdae885cf6"
+  },
+  {
+    "id": 2594,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide la forma en que se fija el límite, con la tasa de la regla de gasto como distractor cercano.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 12.1 y 30.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 12.1 y 30.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El techo autoriza hasta una cuantía de asignación. Variación del gasto computable y tasa de referencia de PIB medio plazo corresponden al 12.1, y no rige un porcentaje de ingresos.",
+    "revision2": "El art. 30.1 define un límite cuantitativo de gasto no financiero. Las alternativas porcentuales confunden la regla de gasto o un porcentaje de ingresos con el techo.",
+    "huella": "9f18cc28602993d32f25594f52866872cc58c25e37a827a9f1290d1eb47ef705"
+  },
+  {
+    "id": 2595,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen cuatro pares de referencias fiscales y se atribuye la exigencia al artículo aplicable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 30.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 30.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El límite debe ser coherente con estabilidad y regla de gasto. Índice de precios, saldo de tesorería y variación de ingresos no forman la pareja exigida.",
+    "revision2": "La ley exige simultáneamente objetivo de estabilidad y regla de gasto. Deuda, IPC, tesorería o ingresos no reemplazan ninguno de esos dos parámetros.",
+    "huella": "3c07acf7edceb457596345f584074cacc525d5c2ffd348cd7c609b30ff5c1033"
+  },
+  {
+    "id": 2596,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro combinaciones de tres subsectores, evitando que el número de términos revele la clave.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 2.1 y 30.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 30.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "La obligación alcanza Estado, comunidades autónomas y corporaciones locales. No se restringe a entes con déficit y la Seguridad Social no sustituye a los tres enumerados.",
+    "revision2": "Se impone al Estado, a las comunidades autónomas y a las corporaciones locales. La obligación no depende del déficit ni excluye a uno de esos niveles.",
+    "huella": "91329e3b66cf480aa31c9b07c09011ff8876acf420c7256ad773d8a138896f41"
+  },
+  {
+    "id": 2597,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la finalidad del techo en la fase de elaboración y se distinguen otras restricciones fiscales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 12.1, 13.1 y 30.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 12.1 y 30.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "Según el 30.1 marca la asignación máxima de recursos. El crecimiento interanual computable, el reconocimiento de obligaciones y el saldo de deuda son magnitudes diferentes.",
+    "revision2": "El techo marca la asignación máxima de recursos del presupuesto. El porcentaje de variación se asocia a la regla de gasto y las otras alternativas remiten a ejecución presupuestaria o deuda.",
+    "huella": "603097c1c8fa5d7be4aa4616cb50afdb7d61537f791aa8061afae0e7baff480f"
+  },
+  {
+    "id": 2598,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan las magnitudes de la regla y el techo con alternativas de estructura similar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 12.1 y 30.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 12.1 y 30.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "La regla fiscal restringe la variación del gasto computable respecto de una tasa de referencia. El techo del 30.1 restringe la cuantía de recursos no financieros. No se intercambian ambas magnitudes.",
+    "revision2": "El límite de la variación computable y la cuantía máxima presupuestaria son conceptos diferentes. Los distractores permutan sus unidades, los convierten en porcentajes del PIB o invierten la función.",
+    "huella": "b894b8de3644ab6eeb8253e6781ad20b2955074dc5ad3bafa489dd8e7976c2b3"
+  },
+  {
+    "id": 2599,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el momento del acuerdo del ejercicio al que se refiere el límite y se ancla la pregunta a un acuerdo oficial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 15.1 y 30.1 | https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20260721-referencia-rueda-de-prensa-ministros.aspx Consejo de Ministros de 21 de julio de 2026, acuerdo de objetivos y techo de gasto.",
+    "revision1": "El artículo 15.1 obliga a que el acuerdo incluya el techo de gasto, pero no usa expresamente «ejercicio siguiente». El acuerdo de 21 de julio de 2026 distingue el techo del presupuesto estatal para 2027 de los objetivos para 2027–2029, lo que permite preservar la clave en ese caso.",
+    "revision2": "El art. 15.1 obliga a incluir el límite del presupuesto estatal y vincula expresamente tres ejercicios a los objetivos. El documento oficial del Consejo de Ministros corrobora que el techo se establece para el presupuesto del ejercicio siguiente. No se incorpora tras la tramitación parlamentaria ni después de liquidar el anterior.",
+    "huella": "1f4628b1ab7496dbb2c6ef3098c40e8c6eac26de617843036d6a72ff3231a9ee"
+  },
+  {
+    "id": 2600,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisan la necesidad inaplazable, la falta de dotación adecuada y el ámbito estatal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 31 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El fondo atiende necesidades inaplazables no discrecionales sin dotación adecuada. El techo no habilita automáticamente, ni equivalen a usar el fondo una transferencia sin crédito o una generación sin requisitos.",
+    "revision2": "El Fondo está específicamente previsto para dotar necesidades estatales inaplazables no discrecionales sin crédito adecuado. Una transferencia, una generación y el cambio en el techo no constituyen ese mecanismo específico.",
+    "huella": "47d45b81240bafccf36451b3556bc930148709c6ec5ba2be2018e4ea71c371c6"
+  },
+  {
+    "id": 2601,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta conjuntamente por porcentaje y base. Se mantiene una opción que usa la base correcta con porcentaje incorrecto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, primer párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El fondo equivale al 2 % de gastos no financieros después de las exclusiones. Ingresos y gastos incluyendo operaciones financieras no son la base y el 3 % no es el tipo.",
+    "revision2": "Se fija un 2 % del gasto para operaciones no financieras después de excluir la financiación territorial de los sistemas respectivos consignada en sección independiente. Ingresos, gasto financiero y porcentaje del 3 % carecen de apoyo.",
+    "huella": "a46fbde8813d6aeda3f177496cca0de265d8a81059ffbc17b0a62c59188456d3"
+  },
+  {
+    "id": 2602,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el cálculo se practica sobre el presupuesto estatal y se comparan partidas deducibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, primer párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "Han de coincidir finalidad de financiar a las Administraciones territoriales conforme a sus sistemas y consignación en sección independiente. No se excluyen en bloque transferencias, inversión real ni personal.",
+    "revision2": "La exclusión requiere que el crédito financie a comunidades autónomas o entidades locales conforme a sus sistemas y se consigne en sección independiente. No se excluyen por su sola naturaleza las transferencias corrientes, inversiones reales o personal.",
+    "huella": "4dd4d948c436eb528eaf43f600f9f8a2677608f6234dd8303bc97b007f3d867f"
+  },
+  {
+    "id": 2603,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la propuesta ministerial, el acuerdo del Consejo y la autorización posterior de la modificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.2 | BOE, Ley 47/2003, General Presupuestaria, art. 50.2, primer párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Real Decreto 829/2023, art. 5, https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537",
+    "revision1": "El Consejo de Ministros aprueba la aplicación a propuesta de Hacienda. No corresponde al ministro acordar por propuesta de IGAE, ni al Congreso ni a la Comisión Delegada.",
+    "revision2": "El acuerdo lo adopta el Consejo de Ministros. El precepto aún dice «Ministro de Economía y Hacienda» y la cartera vigente de Hacienda asume la materia presupuestaria. Ni la IGAE, ni el Congreso ni la Comisión Delegada tienen la decisión o iniciativa indicadas en los distractores.",
+    "huella": "79cab814e6e3dc4874c70a6e2db8d59d7346aceeda6a75d541b2cf3c211569ff"
+  },
+  {
+    "id": 2604,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el informe a las Cortes sobre utilización del fondo y se conservan periodicidades comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.2 | BOE, Ley 47/2003, General Presupuestaria, art. 50.2, segundo párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "La ley exige remisión trimestral por la Oficina Presupuestaria. Mensual, semestral y anual no son la periodicidad establecida.",
+    "revision2": "El Gobierno remite un informe trimestral por la Oficina Presupuestaria de las Cortes. Mensual, semestral y anual no son las frecuencias previstas.",
+    "huella": "d00592bbba1c6c1756c0e346fe2388b6d4f48923a0126266fbba24e54c30d2d9"
+  },
+  {
+    "id": 2605,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por una decisión discrecional sin cobertura y se distinguen motivos posibles de uso del Fondo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1, último párrafo | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El último párrafo prohíbe cubrir decisiones discrecionales sin consignación. Ni un acuerdo motivado ni la inversión voluntaria ni el carácter sobrevenido alteran la prohibición.",
+    "revision2": "Hay una prohibición expresa para modificaciones destinadas a decisiones discrecionales carentes de cobertura. La novedad, la motivación del Consejo de Ministros y el carácter inversor del programa no convierten ese gasto en elegible.",
+    "huella": "19b9b8a498da39ca24c497e54e77505fab2c5ffd234d3b3ac6d76bf506fd01f7"
+  },
+  {
+    "id": 2606,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la agrupación en letras del precepto para evitar confundir tres grupos con cuatro denominaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, arts. 50.1.a a c, 54, 55, 58 y 59 | BOE, Ley 47/2003, General Presupuestaria, arts. 50.1, 54, 55, 58 y 59, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El 50.1 enumera ampliaciones, extraordinarios o suplementos e incorporaciones. Transferencias y generaciones no figuran en esas letras. El art. 59 establece una salvedad.",
+    "revision2": "Los tres grupos de la enumeración legal son ampliaciones, extraordinarios o suplementos e incorporaciones. Los otros conjuntos incluyen transferencias o generaciones, ajenas a esa enumeración. El art. 59 delimita financiación en determinados supuestos.",
+    "huella": "1012a89552ed390c3eb6d0d9d90f8e2b56caf6c4af5bfb63039a884cd55e8db5"
+  },
+  {
+    "id": 2607,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la secuencia entre aplicación del Fondo y autorización de la modificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.2 | BOE, Ley 47/2003, General Presupuestaria, art. 50.2, primer párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El acuerdo de aplicación debe ser previo a la autorización, no simultáneo, posterior ni dependiente de haber ejecutado ya la modificación.",
+    "revision2": "Primero se acuerda aplicar el Fondo, después se autoriza la modificación. Una ratificación en el mismo ejercicio, la previa ejecución o la simultaneidad sin prioridad no se ajustan a la secuencia legal.",
+    "huella": "ee0bbc881f42ec1ccd1bc2f41bb1cb50d2c8d32155749799cfe2299a72ff888d"
+  },
+  {
+    "id": 2608,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la pregunta a los entes obligados por el artículo 31 y se identifica quién fija cuantía y condiciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 31 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 31, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 | BOE, Real Decreto Legislativo 2/2004, arts. 111 y 135, https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+    "revision1": "El artículo 31 atribuye esa determinación a cada Administración incluida. No la centraliza en el Estado, ni fija idéntica cifra, ni deja fuera a todas las entidades locales.",
+    "revision2": "Cada Administración incluida determina la cuantía y condiciones en su ámbito. No decide solo la AGE, el Gobierno estatal para todas, ni solo las comunidades autónomas. Localmente la obligación del art. 31 se refiere al ámbito de los arts. 111 y 135.",
+    "huella": "64df1d7e8e699c6fee76b1c4881c540f49b04ae765ac36a55859b0c023bf1ec0"
+  },
+  {
+    "id": 2609,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el ámbito de aplicación al tipo de entidad local que debe constituir la dotación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 31 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 31, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El 2 % LGP es estatal. La entidad local incluida en el artículo 31 fija su dotación en su ámbito, sin mínimo o máximo uniforme deducido del precepto estatal ni base universal de ingresos.",
+    "revision2": "El 2 % se fija para el Estado. La cuantía local se determina conforme al marco aplicable; no es una tasa general, mínimo estatal o máximo local, ni se impone el cálculo sobre ingresos municipales.",
+    "huella": "12aa6fc4f5fc1cc0cd8b963a44b6f27be68bfa9973d3b74afd8358315be24c16"
+  },
+  {
+    "id": 2610,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan los requisitos de exclusión y se pide la dotación del fondo en euros.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, primer párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "Se excluyen 20 de 100 millones, dejando base de 80. Su 2 % es 1,6 millones. Dos millones aplican el tipo sobre toda la base bruta.",
+    "revision2": "La base legal es 80 millones de euros y el 2 % da 1,6 millones. Dos millones olvida la exclusión, y 1,8 y 1,2 resultan de bases distintas de la del caso.",
+    "huella": "d54c6b23e372f4ab6345a57d949a1319eddbdb5ac1344d68e0bb80a247ff4430"
+  },
+  {
+    "id": 2611,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia genérica a apuntes por el documento oficial del ejercicio consultado.",
+    "fuente": "https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm SEPG, presupuesto prorrogado para 2026, Serie Roja, sección 35 y secciones 32, 34 y 36 | Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 32, 34, 35 y 36, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm",
+    "revision1": "El índice identifica el Fondo en sección 35. El 32 es el ministerio de Inclusión, el 34 relaciones con la UE y 36 los Fondos de Compensación Interterritorial.",
+    "revision2": "En el presupuesto prorrogado para 2026, el Fondo figura en la 35. Las otras opciones corresponden a Inclusión, Seguridad Social y Migraciones (32), relaciones financieras con la Unión Europea (34) y Fondos de Compensación Interterritorial (36).",
+    "huella": "d42cd48ed16c03bd99088315c6e71fe350f6d0903f01796af3aed4982181ba18"
+  },
+  {
+    "id": 2612,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa la falta de previsión de la necesidad de atender inmediatamente el gasto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1, primer y último párrafos | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "La posibilidad de aplazar impide apreciar el carácter inaplazable. No bastan falta de previsión, no discrecionalidad aislada o saldo disponible.",
+    "revision2": "La posibilidad de aplazar la necesidad impide acudir al Fondo aunque sea imprevista o no discrecional y haya saldo. Además, debe faltar dotación de crédito adecuada. Ningún distractor satisface la condición de urgencia.",
+    "huella": "2b1e59c3fe97be646b17c0eee5d94fabbe5b92920b1ee335dff9eb2577df9fd4"
+  },
+  {
+    "id": 2613,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen reserva para necesidades sobrevenidas y límite de asignación al formular el presupuesto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 12.1, 30.1 y 31 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 50.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 30.1 y 31, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 | BOE, Ley 47/2003, General Presupuestaria, art. 50.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El fondo dota ciertas necesidades no previstas y el techo limita la asignación no financiera. La tasa interanual afecta a la regla de gasto, no a estas dos figuras.",
+    "revision2": "El Fondo financia determinadas modificaciones para necesidades inaplazables no discrecionales y el techo limita la asignación de recursos no financieros. Las alternativas invierten funciones, los equiparan a la regla o describen una tasa como Fondo.",
+    "huella": "58c572ac55b448aa8da98aa2997eb715283f80985ff9f5028b1f3c79fd47fc8d"
+  },
+  {
+    "id": 2614,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la mención a apuntes por el procedimiento legal vigente tras un rechazo del Senado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 15.6, redacción de la Ley Orgánica 2/2024 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 15.6, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 | BOE, Ley Orgánica 2/2024, disposición final cuarta, https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936",
+    "revision1": "Con aprobación inicial del Congreso y rechazo del Senado, el Pleno del Congreso puede ratificar por mayoría simple. La primera absoluta no basta por sí sola, no se piden tres quintos y el nuevo acuerdo se exige si fracasa la ratificación.",
+    "revision2": "El texto consolidado vigente ordena una nueva votación del Pleno del Congreso tras rechazo del Senado y permite ratificar por mayoría simple. La primera mayoría absoluta no suple la segunda votación, tres quintos no se exigen y el rechazo senatorial no produce devolución inmediata. La admisión del recurso 8177/2024 no desplazó el texto consultado.",
+    "huella": "86174f9ee61e1ff4ffc5e1cf63a9318f2ff1e7bda0642c45adea3468c0946cc7"
+  },
+  {
+    "id": 2615,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita a objetivos de estabilidad y de deuda para el conjunto y sus subsectores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 15.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 15.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El horizonte es de tres ejercicios siguientes. Uno alude a un presupuesto anual y ni cuatro ni cinco son el período fijado.",
+    "revision2": "Los objetivos abarcan los tres ejercicios siguientes, tanto para el conjunto como para cada subsector. El horizonte anual es distinto del de estabilidad y deuda, y los de cuatro o cinco no aparecen en el precepto.",
+    "huella": "1b2a43cc36e675d621fb789f5b11c0b848e2ddf49cc9293d45691dae23209241"
+  },
+  {
+    "id": 2616,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen el informe anterior a la propuesta ministerial y el informe anterior al acuerdo gubernamental.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, arts. 15.1 y 16 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 16, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "AIReF informa antes de que Hacienda formule la propuesta. El CPFF informa en la fase de decisión gubernamental, y la CNAL y el Tribunal de Cuentas no informan esa propuesta individual.",
+    "revision2": "Antes de que Hacienda formule la propuesta de objetivos individuales emite informe AIReF. El Consejo de Política Fiscal y Financiera informa en la fase posterior antes de que el Gobierno los fije. CNAL y Tribunal de Cuentas no informan esta propuesta.",
+    "huella": "320ca25f1a98f5b47a72bedd3134c76871d1de3ce5105775ddb92b68a4f8002d"
+  },
+  {
+    "id": 2618,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el semestre en que se adopta el acuerdo y se distingue del plazo para solicitar informes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 Ley Orgánica 2/2012, art. 15.1 | BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, art. 15.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El Gobierno fija objetivos en el primer semestre de cada año. El 1 de abril es el plazo para remitir propuestas a órganos consultivos y las alternativas de segundo semestre o ejercicio siguiente no describen el mandato.",
+    "revision2": "La regla legal sitúa el acuerdo en el primer semestre de cada año. El segundo semestre, el último trimestre del año precedente y el primer trimestre del ejercicio siguiente no corresponden al plazo.",
+    "huella": "b78aadd4eaaecdf0202b5715651b025d53d6100b69cfea1948749004e46a4e84"
+  }
+]
