@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1001,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pide la fecha que figura en la denominación. Los distractores representan hitos reales de aprobación, publicación y vigencia general.",
+    "fuente": "BOE, Ley 9/2017, encabezamiento, data de sanción y disposición final 16.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | Tribunal de Cuentas, informe de fiscalización publicado por Resolución de la Comisión Mixta de 27 de diciembre de 2017, PDF p. 9, https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf#page=9",
+    "revision1": "La pregunta del banco activo pide la fecha de la Ley, que es el 8 de noviembre de 2017. El 9 de noviembre es la publicación, el 8 de noviembre de 2018 no corresponde a un hito de esta ley y el 14 de noviembre de 2011 identifica el Real Decreto Legislativo 3/2011.",
+    "revision2": "La fecha de la ley es 8 de noviembre de 2017, distinta de su publicación el 9. Noviembre de 2018 no es la fecha de la norma y el 14 de noviembre de 2011 corresponde al texto refundido anterior.",
+    "huella": "292f0e32da62a17d8a83c7eaf064360a161c48879781ff97ed2635da62e67e45"
+  },
+  {
+    "id": 1002,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La fecha de publicación se distingue de la sanción, la aprobación y la vigencia general. Se sustituye una fecha sin relación con el procedimiento por la del acuerdo del Congreso.",
+    "fuente": "BOE, Ley 9/2017, encabezamiento, data de sanción y disposición final 16.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | Tribunal de Cuentas, informe de fiscalización publicado por Resolución de la Comisión Mixta de 27 de diciembre de 2017, PDF p. 9, https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf#page=9",
+    "revision1": "La ficha recoge la publicación en el BOE del 9 de noviembre de 2017, en el número 272. El 8 de noviembre es la fecha de la ley, el 9 de marzo de 2018 es la entrada en vigor general y el 8 de noviembre de 2018 no identifica ninguno de esos hitos.",
+    "revision2": "El BOE núm. 272 publicó la Ley el 9 de noviembre de 2017. El 8 corresponde a la fecha de la Ley, el 9 de marzo de 2018 a la entrada en vigor general y el 8 de noviembre de 2018 no coincide con ninguno.",
+    "huella": "2f1cf02119dba8a77bea7b85f8e90677d99887d08e4c941c844aedc6efdb2ae8"
+  },
+  {
+    "id": 1003,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta se vincula al título y la explicación se apoya en la disposición final quinta. Las tres alternativas remiten a otras combinaciones del paquete o de su normativa precedente.",
+    "fuente": "BOE, Ley 9/2017, preámbulo I-II, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, disposición final quinta, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 encabezamiento y ficha de publicación de la Ley 9/2017 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 preámbulo I LCSP | https://boe.es/buscar/doc.php?id=BOE-A-2020-1651&lang=es preámbulo del Real Decreto-ley 3/2020, contratación en sectores especiales",
+    "revision1": "El encabezamiento y la disposición final quinta recogen la Directiva 2014/23/UE, de concesiones, y la Directiva 2014/24/UE, de contratación pública. Los otros pares de 2014 incluyen la 2014/25/UE, de sectores especiales, y el par de 2004 pertenece al marco anterior.",
+    "revision2": "El título menciona 2014/23/UE y 2014/24/UE. Los dos pares que incluyen 2014/25/UE mezclan la directiva de sectores especiales y las de 2004 pertenecen al marco anterior.",
+    "huella": "4d2359dc875c44d35c2787991290ded7e3930046bd338d0b3cae36c30f6f60fe"
+  },
+  {
+    "id": 1004,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se propone un contexto que distingue la norma general del régimen de sectores especiales. Las alternativas contienen directivas de 2014 y se precisa qué parte de la Directiva 2014/23/UE corresponde al régimen especial.",
+    "fuente": "BOE, Ley 9/2017, preámbulo I-II, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, disposición final quinta, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Directiva 2014/55/UE, encabezamiento y art. 1, https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80922 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 encabezamiento y ficha de publicación de la Ley 9/2017 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 preámbulo I LCSP | https://boe.es/buscar/doc.php?id=BOE-A-2020-1651&lang=es preámbulo del Real Decreto-ley 3/2020, contratación en sectores especiales",
+    "revision1": "La Ley 9/2017 identifica dos directivas del paquete de 2014, las 2014/23/UE y 2014/24/UE. Los pares con 2014/25/UE mezclan la relativa a sectores especiales. Las directivas 2004/17/CE y 2004/18/CE corresponden al marco normativo sustituido.",
+    "revision2": "La identificación expresa en la Ley 9/2017 es concesiones y contratación pública general. Los pares con 2014/25/UE introducen la directiva propia de sectores especiales y el par de 2004 es anterior.",
+    "huella": "753e2134d6160f1645a0b58d2d3722d29c52b3f09bcec7264c09794dacfdb6fd"
+  },
+  {
+    "id": 1005,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los números 2, 3 y 5 son distractores homogéneos. Se identifican los libros con su materia para justificar el recuento.",
+    "fuente": "BOE, Ley 9/2017, preámbulo IV, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 preámbulo IV LCSP, estructura en cuatro libros",
+    "revision1": "El título preliminar es independiente y le siguen los libros I, II, III y IV. Por ello, contar 2 o 3 omite libros y contar 5 añade uno inexistente.",
+    "revision2": "El preámbulo confirma que al título preliminar le siguen cuatro libros. Dos, tres y cinco alteran el número de libros de la estructura oficial.",
+    "huella": "676ca2c4d258ae1ceab731d3be441e668a6c2b5f6c2081f3dd8c1da9e8348505"
+  },
+  {
+    "id": 1006,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa qué libro está dedicado específicamente a los contratos de las Administraciones Públicas y se distinguen los cuatro títulos.",
+    "fuente": "BOE, Ley 9/2017, preámbulo IV, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 preámbulo IV LCSP, estructura en cuatro libros",
+    "revision1": "El preámbulo IV y la rúbrica del libro II identifican los contratos de las Administraciones Públicas como su materia específica. Los libros I, III y IV regulan, respectivamente, elementos generales, contratos de otros entes y organización administrativa.",
+    "revision2": "El Libro II lleva por título contratos de las Administraciones Públicas. El Libro I es configuración general, el III contratos de otros entes y el IV organización administrativa.",
+    "huella": "df042316754237e2f4a36201f41f9cef9a3da4ec4cc2e41adf2ec8899efab5bf"
+  },
+  {
+    "id": 1007,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ancla la respuesta en el contexto histórico que identifica el preámbulo. Se conservan las cuatro alternativas de política europea.",
+    "fuente": "BOE, LCSP, preámbulo I, relación entre Europa 2020 y contratación pública, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El preámbulo I menciona Europa 2020. Lisboa fue una estrategia anterior, la Agenda 2030 aborda el desarrollo sostenible y Horizonte 2020 corresponde al programa marco de investigación e innovación.",
+    "revision2": "El preámbulo menciona la Estrategia Europa 2020. Lisboa, Agenda 2030 y Horizonte 2020 no son la estrategia allí identificada para la función de la contratación.",
+    "huella": "b1ab95fb4e066d51a7a71fd3745052f453197bdce5b4b859f10dc4343802dd3b"
+  },
+  {
+    "id": 1008,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ancla la respuesta en el contexto histórico que identifica el preámbulo. Se conservan las cuatro alternativas de política europea.",
+    "fuente": "BOE, LCSP, preámbulo I, relación entre Europa 2020 y contratación pública, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La expresión «crecimiento inteligente, sostenible e integrador» aparece en el preámbulo I ligada a Europa 2020. Horizonte 2020 comparte el año pero es el programa marco de investigación e innovación; Lisboa y Agenda 2030 son marcos diferentes.",
+    "revision2": "El apartado I vincula crecimiento inteligente, sostenible e integrador con Europa 2020. Aunque Horizonte 2020 comparte el año en el nombre, no es la estrategia de esa frase. Lisboa y Agenda 2030 también quedan fuera de esa mención.",
+    "huella": "ed310c333a88a12f852c93f3dd727d8203a242d9a2d64d596a4d48cc3c7148d7"
+  },
+  {
+    "id": 1009,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones remiten a preceptos contiguos. Se concreta el contenido que permite diferenciarlos.",
+    "fuente": "BOE, Ley 9/2017, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 4 LCSP",
+    "revision1": "El art. 1 lleva por rúbrica objeto y finalidad. El art. 2 regula el ámbito de aplicación, el 3 el ámbito subjetivo y el 4 los negocios excluidos.",
+    "revision2": "El art. 1 comienza «Objeto y finalidad». El 2 regula el ámbito de aplicación, el 3 el ámbito subjetivo y el 4 los negocios excluidos.",
+    "huella": "bed96eea9209523cb402c89fdafa869ab75c00e4e0fc4900de8a172654a9678a"
+  },
+  {
+    "id": 1010,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva una lista de artículos contiguos y se indica con mayor precisión cómo presenta la ley los principios y el uso de fondos.",
+    "fuente": "BOE, Ley 9/2017, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 1.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 4 LCSP",
+    "revision1": "El art. 1.1 recoge libertad de acceso a licitaciones, publicidad, transparencia e integridad. El 2 trata de contratos onerosos y ámbito, el 3 de entidades y el 4 de exclusiones.",
+    "revision2": "El art. 1.1 enuncia libertad de acceso, publicidad, transparencia e integridad en conexión con la contratación. Los arts. 2 y 3 delimitan el ámbito y el art. 4 regula los negocios excluidos.",
+    "huella": "f5bae10e1f6337b75c676e8028f774b20485bb4cf9e5dce9535cf6003cc2a031"
+  },
+  {
+    "id": 1011,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la fórmula legal y se reemplazan distractores ajenos a la práctica de adjudicación por precio, plazo y solvencia.",
+    "fuente": "BOE, Ley 9/2017, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 145.1 y 145.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 1.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 145.1 LCSP",
+    "revision1": "El artículo 1.1 enuncia la selección de la oferta económicamente más ventajosa. El menor precio no es obligatorio en todo contrato, la solvencia es un requisito del licitador y la máxima calidad por sí sola no reproduce el objetivo de selección.",
+    "revision2": "El art. 1.1 exige seleccionar la oferta económicamente más ventajosa. No identifica toda adjudicación con el menor precio, mayor solvencia del licitador o máxima calidad al margen de criterios económicos.",
+    "huella": "72cc0cc969cdc9e84654daeb559cc5fdfda9f92364d5e59e321abaabd7a7146c"
+  },
+  {
+    "id": 1012,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina del enunciado la pista que descartaba la opción del menor importe y se incorporan criterios de adjudicación plausibles.",
+    "fuente": "BOE, Ley 9/2017, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 145.1 y 145.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 1.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 145.1 LCSP",
+    "revision1": "El objetivo de seleccionar la oferta económicamente más ventajosa admite valorar precio y calidad. El artículo 1.1 no exige elegir siempre el menor precio, la mayor solvencia ni la calidad al margen de criterios económicos.",
+    "revision2": "La combinación de precio y calidad puede servir a la selección de la oferta económicamente más ventajosa. Menor precio obligatorio, solvencia por encima de criterios y calidad técnica al margen de valoración económica son interpretaciones incorrectas.",
+    "huella": "e59afb1b84d46282f5e7ed859111a326d7fac734e12db425751b245cb0658088"
+  },
+  {
+    "id": 1013,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la pregunta sobre la regla legal del beneficio económico, con cuatro afirmaciones paralelas como opciones.",
+    "fuente": "BOE, Ley 9/2017, art. 2.1, segundo párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 2.1 LCSP",
+    "revision1": "El beneficio económico directo o indirecto permite apreciar onerosidad. La ley no exige un pago directo del órgano contratante ni limita el beneficio indirecto a contratos armonizados o a concesiones.",
+    "revision2": "Existe onerosidad si el contratista obtiene beneficio económico directo o indirecto. Ni pago directo necesario, ni sujeción armonizada ni concesión son condiciones del beneficio indirecto.",
+    "huella": "106cad681dcf5a8d2755ab31a62cc849ec026183e40be9b377582f0d310bb8d0"
+  },
+  {
+    "id": 1014,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La situación plantea la obtención de ingresos de terceros, evitando repetir en el enunciado la expresión que contiene la clave. Se pregunta por la regla y se conserva la posición de las alternativas.",
+    "fuente": "BOE, Ley 9/2017, art. 2.1, segundo párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 2.1 LCSP",
+    "revision1": "El beneficio indirecto que obtiene el empresario cumple el artículo 2.1 si es económico. No es preciso que el órgano contratante pague directamente ni que se trate de un contrato armonizado o de una concesión.",
+    "revision2": "El beneficio indirecto es suficiente para la onerosidad del art. 2.1. No se restringe a concesiones o contratos armonizados ni se exige pago directo. Las alternativas son afirmaciones, aunque el enunciado pregunta sí o no.",
+    "huella": "468fe5a6ce5faaa9a3e2cb4b1cc13f9187603239c5748f9bf202205fc8d5ea4f"
+  },
+  {
+    "id": 1015,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la pregunta sobre la identificación de prestaciones contractuales y se precisa en la explicación la norma europea aplicable.",
+    "fuente": "BOE, Ley 9/2017, art. 2.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; EUR-Lex, Reglamento (CE) 2195/2002, art. 1 y anexo I, https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 2.4 LCSP | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02002R2195-20220710 Reglamento (CE) 2195/2002 consolidado",
+    "revision1": "La nomenclatura exigida por el artículo 2.4 es CPV. CPA clasifica productos por actividad y CNAE y NACE son nomenclaturas de actividades, ajenas a la identificación de la prestación prevista en ese artículo.",
+    "revision2": "El art. 2.4 prescribe CPV para codificar las prestaciones. CPA, CNAE y NACE son nomenclaturas distintas y no son la que la LCSP señala para ese fin.",
+    "huella": "59317cbd5b21b81e75b72ac5801c9b84f109ecd9bb73a4bd85769cec6f84d2a2"
+  },
+  {
+    "id": 1016,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la codificación de las prestaciones a un anuncio de licitación, con cuatro siglas de nomenclaturas como opciones.",
+    "fuente": "BOE, Ley 9/2017, art. 2.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; EUR-Lex, Reglamento (CE) 2195/2002, art. 1 y anexo I, https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 2.4 LCSP | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02002R2195-20220710 Reglamento (CE) 2195/2002 consolidado",
+    "revision1": "La nomenclatura exigida por el artículo 2.4 es CPV. CPA clasifica productos por actividad y CNAE y NACE son nomenclaturas de actividades, ajenas a la identificación de la prestación prevista en ese artículo.",
+    "revision2": "El CPV identifica la prestación objeto del contrato según el art. 2.4. Las otras tres siglas no aparecen como alternativa de codificación de la prestación prevista en ese apartado.",
+    "huella": "df1054737106e31aba73d4c6f681aeb2105c38a28f769f86b39a1b246f6c7bf4"
+  },
+  {
+    "id": 1017,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el esquema de los apartados 1 a 3, con mención al alcance especial de los apartados 4 y 5. Las opciones recogen categorías de entidades en vez de órganos de contratación.",
+    "fuente": "BOE, Ley 9/2017, art. 3.1 a 3.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1–5 LCSP | https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116 Dictamen 1116/2015 del Consejo de Estado, análisis del ámbito subjetivo y del art. 3.4 del anteproyecto",
+    "revision1": "El sector público es el conjunto más amplio. Las Administraciones Públicas están entre los poderes adjudicadores y los órganos de contratación estatales no son un nivel alternativo de la clasificación.",
+    "revision2": "En el esquema de tres categorías del art. 3.1–3, el sector público es la categoría amplia y Administraciones Públicas y poderes adjudicadores más restringidas. Los órganos de contratación no son una de esas tres categorías. La explicación absoluta necesita advertir que 3.4 y 3.5 regulan supuestos particulares.",
+    "huella": "dd0b0b507808ef9cb233cce82305a4af009c184ef8edc275d057224f505b5954"
+  },
+  {
+    "id": 1018,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se limita la pregunta a la enumeración del apartado 1 y se explica el alcance particular del apartado 4 para determinadas entidades privadas.",
+    "fuente": "BOE, Ley 9/2017, art. 3.1 a 3.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1–5 LCSP | https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116 Dictamen 1116/2015 del Consejo de Estado, análisis del ámbito subjetivo y del art. 3.4 del anteproyecto",
+    "revision1": "Los poderes adjudicadores incluyen a las Administraciones Públicas y, en el esquema general del art. 3, el sector público es la categoría más amplia. Los órganos de contratación no son otro conjunto subjetivo equiparable.",
+    "revision2": "Sector público es el conjunto más amplio del esquema dado. El apartado 2 identifica Administraciones Públicas dentro de él y el 3 incluye a estas entre los poderes adjudicadores. Los órganos de contratación no son la categoría subjetiva más amplia.",
+    "huella": "1328c078d23ffa3690d10b9f71103b9b66f1d551bfa940c5dcfea2f291ad25df"
+  },
+  {
+    "id": 1019,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centra la calificación en la entidad local. Las cuatro alternativas combinan tres caracterizaciones y la explicación fundamenta la triple condición.",
+    "fuente": "BOE, Ley 9/2017, art. 3.1.a, 3.2.a y 3.3.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1.a, 3.2.a y 3.3.a LCSP",
+    "revision1": "El municipio integra la Administración local y el Ayuntamiento es su órgano de gobierno. La contratación local se encuadra en Administración Pública, poder adjudicador y sector público; no hay excepción por ser local.",
+    "revision2": "El ayuntamiento corresponde a la Administración municipal, contemplada en los arts. 3.1.a y 3.2.a. Por el art. 3.3.a es poder adjudicador. Las otras tres opciones omiten alguna categoría que le corresponde o lo excluyen del sector.",
+    "huella": "6bba812a0468d45aad1c7d5fb9cffebdd40f15b7546e7dabde094e188884c69a"
+  },
+  {
+    "id": 1020,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide la clasificación completa de la entidad contratante en un caso práctico. Todas las alternativas conservan el mismo número de categorías.",
+    "fuente": "BOE, Ley 9/2017, art. 3.1.a, 3.2.a y 3.3.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1.a, 3.2.a y 3.3.a LCSP",
+    "revision1": "La inclusión municipal en las letras a) de los tres apartados relevantes hace única la solución. El municipio no queda fuera de la ley por su naturaleza local y no es un poder adjudicador ajeno a la categoría de Administración Pública.",
+    "revision2": "El municipio integra la Administración local y pertenece al sector público. La remisión del 3.2.a confirma que es Administración Pública y el 3.3.a que es poder adjudicador. Las tres alternativas omiten o niegan alguna condición.",
+    "huella": "ae8f95a1c6739226e4b0f0c8ce99c14e399c7f618d232cc79e83dafe1ac91965"
+  },
+  {
+    "id": 1021,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el esquema de categorías del artículo 3. Las tres opciones restantes representan clasificaciones subjetivas y la explicación distingue la pertenencia al sector público de la condición de Administración Pública.",
+    "fuente": "BOE, Ley 9/2017, arts. 3.1.e, 3.2 y 3.3.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1.e, 3.2 y 3.3.b LCSP",
+    "revision1": "La fundación pública queda incluida en el sector público por el 3.1.e y es poder adjudicador por el 3.3.b, sin encuadrarse en el 3.2. Las alternativas restantes la consideran Administración Pública, le niegan la condición de poder adjudicador o la excluyen del sector.",
+    "revision2": "Una fundación pública está en el sector público por 3.1.e y es poder adjudicador por 3.3.b, sin quedar encuadrada como Administración Pública en el 3.2. Por ello son falsas las tres clasificaciones restantes.",
+    "huella": "64165e239145561829ea434e512f4409b2294703834967e6845c690dc3fb0503"
+  },
+  {
+    "id": 1022,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza una condición legal de fundación pública como supuesto de aplicación y se da el fundamento de la clasificación.",
+    "fuente": "BOE, Ley 9/2017, arts. 3.1.e, 3.2 y 3.3.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 3.1.e, 3.2 y 3.3.b LCSP",
+    "revision1": "Que se adjudique un contrato no altera su clasificación subjetiva. La fundación pública es poder adjudicador del sector público sin ser Administración Pública; las tres opciones restantes contradicen alguno de los apartados 1, 2 o 3.",
+    "revision2": "La condición de fundación pública es decisiva y no depende del calificativo «ordinario» del contrato. Es poder adjudicador del sector público que no es Administración Pública. Las demás clasificaciones contradicen 3.1.e, 3.2 o 3.3.b.",
+    "huella": "bf53b3154af7409bbaa8d189e7d8ae5bf4703703124fe6a9f3def367516e78e4"
+  },
+  {
+    "id": 1023,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son tramos reales de la ley. Se concreta el régimen de la sección sobre exclusiones.",
+    "fuente": "BOE, Ley 9/2017, sección segunda del capítulo I del título preliminar, arts. 4 a 11, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 11, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 11 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&tn=2 estructura del título preliminar y arts. 19–23, 61–69 y 99–105",
+    "revision1": "Los artículos 4 a 11 integran la sección de exclusiones. Los arts. 19 a 23 se refieren a regulación armonizada, los 61 a 69 a partes y capacidad, y los 99 a 105 al objeto y elementos económicos del contrato.",
+    "revision2": "La sección segunda del capítulo I del título preliminar comprende los arts. 4 a 11. El art. 4 establece el régimen general y 5–11 describen exclusiones. Los arts. 19–23 son regulación armonizada, 61–69 pertenecen a las partes del contrato y 99–105 a objeto y aspectos económicos.",
+    "huella": "f0d06bf8f83f573b2e909236258e926ef48af3df291ae4462d175f2eccf31f17"
+  },
+  {
+    "id": 1024,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el intervalo de artículos sin adelantar el número inicial y se conserva la referencia al régimen especial como contexto jurídico.",
+    "fuente": "BOE, Ley 9/2017, sección segunda del capítulo I del título preliminar, arts. 4 a 11, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 11, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 11 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&tn=2 estructura del título preliminar y arts. 19–23, 61–69 y 99–105",
+    "revision1": "La mención original al artículo 4 permite descartar los otros tres intervalos sin conocer la ley. El 4 al 11 es el único que abarca la sección de exclusiones; los restantes van sobre contratación armonizada, partes u objeto y precio.",
+    "revision2": "La sección comprende el régimen de los excluidos y sus tipos en 4–11. Los rangos 61–69, 99–105 y 19–23 son secciones o materias diferentes. El número 4 impreso en el enunciado delata la única respuesta que lo incluye.",
+    "huella": "dcdf3e6b09384cc1af9bbc4d89d88ee6ef40215316cf30a2f342f2c21610463f"
+  },
+  {
+    "id": 1025,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el negocio consiste en adquirir el inmueble. Las demás opciones distinguen contratos privados sujetos a la LCSP y dos contratos administrativos.",
+    "fuente": "BOE, Ley 9/2017, arts. 9.2 y 12 a 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 9.2 LCSP",
+    "revision1": "La compraventa ordinaria de un inmueble es un negocio patrimonial privado excluido por el artículo 9.2. Ser privado no lo sujeta a la LCSP. Tampoco es un suministro de bienes muebles ni un contrato administrativo especial.",
+    "revision2": "El art. 9.2 excluye la compraventa ordinaria de inmueble y la remite a la legislación patrimonial. Tiene carácter privado, pero la primera opción añade sujeción a la LCSP. Suministro y contrato administrativo especial no son la calificación dada.",
+    "huella": "7b36dcf6feecff12adac108714b247a263b417502bff571927442bd2c35ed825"
+  },
+  {
+    "id": 1026,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el negocio consiste en adquirir el inmueble. Las demás opciones distinguen contratos privados sujetos a la LCSP y dos contratos administrativos.",
+    "fuente": "BOE, Ley 9/2017, arts. 9.2 y 12 a 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 9.2 LCSP",
+    "revision1": "La compraventa ordinaria de un inmueble es un negocio patrimonial privado excluido por el artículo 9.2. Ser privado no lo sujeta a la LCSP. Tampoco es un suministro de bienes muebles ni un contrato administrativo especial.",
+    "revision2": "Comprar un local ya construido por compraventa ordinaria es negocio patrimonial excluido. No es suministro de muebles ni contrato administrativo especial; el carácter privado no implica sujeción a la LCSP.",
+    "huella": "301edc7185ff7aa981a20168034f0d6856cde67215227ed32cb51b553c0eb610"
+  },
+  {
+    "id": 1027,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la comparación entre preceptos contiguos y se explica el contenido principal del artículo 13.",
+    "fuente": "BOE, Ley 9/2017, art. 13.1 y 13.2; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 12 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP",
+    "revision1": "El art. 13 define el contrato de obras. El art. 12 remite a las normas de calificación, el 14 define la concesión de obras y el 15 la de servicios.",
+    "revision2": "El art. 13 define el contrato de obras. El 12 clasifica, el 14 define concesión de obras y el 15 concesión de servicios. El art. 13 incluye trabajos de construcción o ingeniería civil y determinadas mejoras del medio físico.",
+    "huella": "553b2999d2f95b040e21f459fb3bd9f69b44a4efc24d8e002d3c288c42839bf3"
+  },
+  {
+    "id": 1028,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se transforma el ejemplo en un encargo concreto sin revelar el nombre del tipo contractual y se conservan los números de artículos como distractores.",
+    "fuente": "BOE, Ley 9/2017, art. 13.1 y 13.2; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 12 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP",
+    "revision1": "La construcción de un edificio por encargo municipal encaja en el art. 13. El art. 12 solo establece el criterio general de calificación y los arts. 14 y 15 describen concesiones, que requieren derecho de explotación con riesgo.",
+    "revision2": "Construir un edificio municipal por encargo sin encomienda de explotación es un ejemplo de obra del art. 13. El 12 trata calificación general y 14–15 las concesiones.",
+    "huella": "6d783496aa1572c1ff06e4807572714f241ec29bd2e835ff151fd66ed6ff445f"
+  },
+  {
+    "id": 1029,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica la contraprestación y la transferencia del riesgo en lugar de limitarse a mencionar la explotación.",
+    "fuente": "BOE, Ley 9/2017, art. 14.1 y 14.4; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 12 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP",
+    "revision1": "El art. 14 define la concesión de obras. El 12 trata de calificación, el 13 del contrato de obras y el 15 de la concesión de servicios. El derecho de explotación con riesgo distingue la concesión del contrato de obras.",
+    "revision2": "El art. 14 define la concesión de obras y su riesgo. El 12 reúne clases, el 13 define obras y el 15 concesión de servicios.",
+    "huella": "d26ce588c11d0b73ae0b5b1edaa89832abe9e04f2d13f497ae40e13bfee414f9"
+  },
+  {
+    "id": 1030,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado original no permite distinguir la concesión de obras del artículo 14 de la concesión de servicios del artículo 15 con obras instrumentales. El artículo 285.2 prevé expresamente que la concesión de servicios puede comprender la ejecución de obras. Se documenta una propuesta que preserva la clave. Enunciado propuesto: «Un ayuntamiento encarga la construcción de un puente y concede a la empresa, como contraprestación, el derecho a explotar la propia obra mediante peaje. La empresa soporta el riesgo de que la demanda no permita recuperar la inversión ni cubrir los costes, y el contrato no le encomienda gestionar un servicio distinto de la explotación del puente. ¿En qué artículo se define este contrato?». Mantener «Artículo 14» y las otras tres opciones en su orden. La explicación identificaría la ejecución de la obra, el derecho de explotación y la transferencia del riesgo de demanda.",
+    "fuente": "BOE, Ley 9/2017, art. 14.1 y 14.4; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.1 y 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.1–2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 285.2 LCSP | BOE, LCSP, art. 285.2, párrafo sobre obras incluidas en concesiones de servicios, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La construcción y explotación de una infraestructura con transferencia del riesgo encaja en el art. 14. El 13 no comprende ese derecho como contraprestación, el 15 se centra en gestionar un servicio y el 12 delimita la calificación en general.",
+    "revision2": "El art. 14 cubre la ejecución y explotación de la obra con transferencia del riesgo. El supuesto también puede encajar en el art. 15 si se encomienda principalmente la gestión de un servicio y la construcción es instrumental. El art. 285 prevé que una concesión de servicios comprenda obras. El 13 y el 12 no definen ninguna de esas dos concesiones.",
+    "huella": "cb86645e0dedba5d050dfa110fb770fe70c75e5534a026ba0fe235c5fa513186"
+  },
+  {
+    "id": 1031,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica quién encomienda la gestión, cuál es la contraprestación y qué papel cumple el riesgo operacional.",
+    "fuente": "BOE, Ley 9/2017, art. 15.1 y 15.2, por remisión al art. 14.4; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP",
+    "revision1": "La concesión de servicios aparece en el art. 15. El 13 corresponde a obras, el 14 a la concesión de obras y el 16 al suministro.",
+    "revision2": "El art. 15 define concesión de servicios y el 14 define concesión de obras. El art. 13 regula obras y el 16 suministro.",
+    "huella": "f00873c77cf4bb3dc11ebf23de3977f509e9086c62179d3034e189af0e9db8aa"
+  },
+  {
+    "id": 1032,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica el precepto a la explotación de un servicio de competencia del poder adjudicador, con asunción de riesgo de demanda por el gestor.",
+    "fuente": "BOE, Ley 9/2017, art. 15.1 y 15.2, por remisión al art. 14.4; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 13 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP",
+    "revision1": "La gestión onerosa de un servicio con derecho de explotación y riesgo operacional es la concesión de servicios del art. 15. La concesión de obras exige prestaciones propias de obras; los arts. 13 y 16 definen obras y suministros.",
+    "revision2": "La gestión del servicio con explotación y riesgo encaja en el art. 15. El art. 14 aporta la definición de riesgo por remisión, pero regula concesión de obras. El 13 y el 16 no responden al supuesto.",
+    "huella": "beae5b82ea8c939a06db41aa4f91807611a0c5f8b768a54484e8be5c633b2a74"
+  },
+  {
+    "id": 1033,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el contraste entre artículos próximos y se expone el objeto principal del suministro y un ejemplo legal.",
+    "fuente": "BOE, Ley 9/2017, art. 16.1 a 16.3; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP",
+    "revision1": "El art. 16 define el suministro. El 14 trata de la concesión de obras, el 15 de la de servicios y el 17 de servicios.",
+    "revision2": "El suministro está definido en el art. 16. Los arts. 14–15 son concesiones y el 17 servicios. Los programas informáticos a medida se consideran servicios como excepción.",
+    "huella": "9006e6c8b1f9e65ccdd30cbf5cc3928c7ff43a59a8c993de9dc94c22e8e6017e"
+  },
+  {
+    "id": 1034,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso ya no anticipa el término suministro y se refiere a un bien mueble que no suscita la excepción del software a medida.",
+    "fuente": "BOE, Ley 9/2017, art. 16.1 a 16.3; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP",
+    "revision1": "La compra o el arrendamiento de bienes muebles corresponde al art. 16. Los arts. 14 y 15 se refieren a concesiones y el art. 17 a prestaciones de hacer como los servicios.",
+    "revision2": "El supuesto de adquisición o arrendamiento de bienes muebles corresponde al art. 16. Los arts. 14 y 15 definen concesiones y el 17 servicios.",
+    "huella": "2e541408ff9f0507faa968ec58b4fa94761fd5bfc0258280dc085754cb7495c2"
+  },
+  {
+    "id": 1035,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la identificación de un artículo entre preceptos contiguos y se añade la definición antes de exponer su límite material.",
+    "fuente": "BOE, Ley 9/2017, art. 17; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18 LCSP",
+    "revision1": "El art. 17 define los servicios. El 18 corresponde a los mixtos, el 16 a los suministros y el 15 a las concesiones de servicios.",
+    "revision2": "El art. 17 define los servicios. El art. 15 es concesión de servicios, el 16 suministro y el 18 mixtos. El ejercicio de autoridad queda excluido del objeto de este contrato.",
+    "huella": "aa443931191b17b529f39a6fb43b4db1be96e467bbefed0e0a5ff78cea980f79"
+  },
+  {
+    "id": 1036,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pasa de reproducir parte del artículo a reconocer el tipo contractual en una actividad concreta sin derecho de explotación.",
+    "fuente": "BOE, Ley 9/2017, art. 17; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 16 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18 LCSP",
+    "revision1": "Una prestación de hacer distinta de obra o suministro encaja en el art. 17. El art. 15 exige derecho de explotación con riesgo, el 16 regula suministros y el 18, combinaciones de prestaciones de distinta clase.",
+    "revision2": "El art. 17 define la prestación de hacer como actividad o resultado distinto de obra o suministro. El art. 15 se refiere a gestión de servicio con derecho de explotación, el 16 a suministro y el 18 a contratos de más de una clase.",
+    "huella": "2b4b2927427a5d6b029284b7115357b24b3b6301801d8b45411db52aaca3a1d5"
+  },
+  {
+    "id": 1037,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica qué regula el artículo 18 y se atribuye al artículo 34.2 la exigencia de vinculación, complementariedad y tratamiento conjunto.",
+    "fuente": "BOE, Ley 9/2017, art. 18.1; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 34.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 19 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 20 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 34.2 LCSP",
+    "revision1": "El art. 18 regula los contratos mixtos. El art. 17 define servicios, el 19 delimita los contratos sujetos a regulación armonizada y el 20 fija el umbral aplicable a obras y concesiones.",
+    "revision2": "El art. 18 define y regula contratos mixtos. El 17 regula servicios y los arts. 19 y 20 la sujeción a regulación armonizada. Las exigencias de vinculación directa, complementariedad y unidad funcional vienen del 34.2, al que remite el 18.1.",
+    "huella": "b85fb473de47d66cf988444859160ae39bef20076c1d3eb7d83b6537dfe30349"
+  },
+  {
+    "id": 1038,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que existe un único contrato con prestaciones complementarias de distinta clase y que se pregunta por las reglas de adjudicación.",
+    "fuente": "BOE, Ley 9/2017, art. 18.1; título preliminar, capítulo II, sección 1.ª, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 34.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 18 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 19 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 20 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 34.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 99.7 LCSP",
+    "revision1": "Cuando la adjudicación es de un contrato mixto, las reglas son las del art. 18. La mera coincidencia de prestaciones en una licitación no basta. El art. 17 define servicios y los arts. 19 y 20 se refieren a contratación armonizada.",
+    "revision2": "El art. 18 regula la calificación del contrato mixto único, a diferencia del 17 para servicios y de 19–20 para regulación armonizada. El art. 34.2 fija las condiciones para unir prestaciones y adjudicar por lotes no implica por sí mismo un contrato mixto.",
+    "huella": "313f1433b1282f1f637127413cd6a261d308dd07fde656ebbf513a3f9c980f6f"
+  },
+  {
+    "id": 1039,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el contrato de servicios de la concesión y se sustituyen circunstancias anecdóticas por elementos habituales de gestión y remuneración.",
+    "fuente": "BOE, Ley 9/2017, art. 14.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 15.1 y 15.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 17 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 29.6 LCSP",
+    "revision1": "La transferencia real del riesgo operacional distingue la concesión de servicios. El artículo 15 admite un precio junto con el derecho de explotación, el mero riesgo de incumplimiento no equivale al riesgo operacional y el plazo superior a cinco años no es requisito.",
+    "revision2": "La concesión de servicios exige transferir riesgo operacional real. El derecho de explotación puede ir acompañado de un precio y no exige tarifas al usuario. El riesgo de incumplimiento no equivale a riesgo de demanda o suministro. El art. 29.6 no exige superar cinco años.",
+    "huella": "80020b3acc57815c16ce5eaeba64002fc7966719301ef149f3ccc0d785848a5b"
+  },
+  {
+    "id": 1040,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica que, en funcionamiento normal, el Ayuntamiento garantiza tanto la recuperación de las inversiones como la cobertura de los costes. Las alternativas se refieren a otras condiciones plausibles de la gestión indirecta.",
+    "fuente": "BOE, Ley 9/2017, art. 14.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902; BOE, Ley 9/2017, art. 15.1 y 15.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 14.4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 15.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 art. 29.6 LCSP",
+    "revision1": "La garantía de recuperación de inversiones y cobertura de costes en condiciones normales impide apreciar una exposición real a pérdidas. Cobrar a los usuarios, soportar consecuencias del incumplimiento o superar cinco años son cuestiones diferentes.",
+    "revision2": "Si el precio garantiza recuperar inversiones y cubrir costes en condiciones normales, falta la transferencia efectiva del riesgo operacional. Ni tarifas obligatorias ni plazo superior a cinco años son requisitos generales. El riesgo de incumplir no sustituye al operacional.",
+    "huella": "6f0ead59db7ec083ba966ebeaceb886a83b5fa0f37e1ac739026b4a763f245dc"
+  }
+]
