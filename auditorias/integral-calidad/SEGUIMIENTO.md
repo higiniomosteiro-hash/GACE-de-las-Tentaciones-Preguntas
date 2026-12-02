@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3279 de 4104** preguntas activas. Se han aprobado **3134**, bloqueado **145** y reescrito **2846**. Quedan **825** sin doble revisión consolidada.
+Doble revisión consolidada de **3314 de 4104** preguntas activas. Se han aprobado **3168**, bloqueado **146** y reescrito **2880**. Quedan **790** sin doble revisión consolidada.
 
-El registro contiene **87 lotes consolidados**. El último según la cola es el **087**, hasta el ID **3687**.
+El registro contiene **88 lotes consolidados**. El último según la cola es el **088**, hasta el ID **3722**.
 
-El primer lote pendiente de consolidación es el **088** (Contratos del Sector Público, Tema 1 · Especial · Régimen jurídico y jurisdicción) y comienza en el ID **3688**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **089** (Identifica el artículo, Contratos del Sector Público) y comienza en el ID **4095**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -33,7 +33,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
-| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 77 | 3 | 35 | 77 |
+| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 111 | 4 | 0 | 111 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
 | Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
@@ -131,6 +131,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 - [085](resultados/085.json) · 21 aprobadas, 6 bloqueadas, 21 reescritas. IDs reescritos 3581, 3586, 3588, 3589, 3590, 3591, 3592, 3593, 3594, 3595, 3596, 3597, 3599, 3600, 3601, 3602, 3603, 3604, 3605, 3606, 3607.
 - [086](resultados/086.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 3608, 3609, 3610, 3611, 3612, 3613, 3614, 3615, 3616, 3617, 3619, 3620, 3621, 3622, 3623, 3625, 3626, 3627, 3628, 3629, 3630, 3631, 3632, 3633, 3634, 3635, 3636, 3637, 3638, 3639, 3640, 3641, 3642, 3643, 3644, 3645, 3646, 3647.
 - [087](resultados/087.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 3648, 3649, 3650, 3651, 3652, 3653, 3654, 3655, 3656, 3657, 3658, 3659, 3660, 3661, 3662, 3663, 3664, 3665, 3666, 3667, 3668, 3669, 3670, 3671, 3672, 3673, 3674, 3675, 3676, 3677, 3678, 3679, 3680, 3681, 3682, 3683, 3685, 3686, 3687.
+- [088](resultados/088.json) · 34 aprobadas, 1 bloqueadas, 34 reescritas. IDs reescritos 3688, 3689, 3690, 3691, 3692, 3693, 3694, 3695, 3696, 3697, 3698, 3699, 3700, 3701, 3702, 3703, 3704, 3705, 3706, 3707, 3708, 3709, 3710, 3711, 3712, 3713, 3714, 3715, 3716, 3717, 3718, 3720, 3721, 3722.
 
 ## Preguntas bloqueadas
 
@@ -279,6 +280,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 - ID 3618. «Encarga» también puede referirse a un encargo a medio propio. Cumplidos los requisitos del art. 32.1, esa operación no se considera contrato, por lo que la opción de negocio o relación excluidos también es defendible. Propuesta conservando clave e índice: «Una comunidad autónoma adjudica a una empresa externa un contrato oneroso para desarrollar un programa informático a medida. ¿Qué naturaleza tiene el contrato?». Explicar que el desarrollo a medida es un servicio del art. 16.3.b. [Lote 086](resultados/086.json)
 - ID 3624. El enunciado acredita carácter administrativo por declaración legal. El fundamento 6 de la Resolución DGSJFP de 11/04/2022 incluye entre los especiales los declarados expresamente «así» por una ley. El Dictamen del Consejo de Estado 1116/2015 enumera por separado los declarados administrativos por ley y los que tienen naturaleza especial por el giro o la finalidad específica, sobre la misma fórmula después aprobada. La ley hipotética no declara el carácter especial y el enunciado no aporta otro criterio para afirmarlo con rigor. Propuesta conservando clave e índice: «Una Administración Pública celebra un contrato sujeto a la LCSP cuyo objeto no corresponde a los tipos del art. 25.1.a. Una ley sectorial lo declara administrativo y lo vincula al giro específico de la Administración contratante. ¿En qué categoría se encuadra?». Explicar la conexión con el giro específico y la aplicación preferente de las normas específicas. [Lote 086](resultados/086.json)
 - ID 3684. La frase «sin ejercicio de potestades públicas» solo descarta una parte de la excepción. Todavía puede discutirse una actuación de la concedente en ejercicio de una obligación administrativa derivada de la LCSP, supuesto contencioso. Por ejemplo, el artículo 274.2 prevé la audiencia del acreedor hipotecario antes de resolver por incumplimiento y el 276.a impone recabar certificación registral cuando haya cargas inscritas. Propuesta: «El concesionario de una obra y su banco litigan únicamente sobre las cuotas de un préstamo privado y no se impugna ninguna actuación de la Administración concedente». Mantener literal y posición de la clave. [Lote 087](resultados/087.json)
+- ID 3719. Bloqueo. La clave acierta en la naturaleza privada, pero atribuye conjuntamente los artículos 321 y 322 a la preparación y adjudicación. El artículo 321 regula la adjudicación y el 322 los efectos, la modificación y la extinción, además de la responsabilidad por defectos o errores en el supuesto específico del apartado 2. Propongo en la misma posición «Porque su contrato es privado y se rige por el artículo 321 para la adjudicación y el artículo 322 para los efectos, la modificación y la extinción». Cambiar el literal de la clave requiere autorización. [Lote 088](resultados/088.json)
 
 ## Fuentes consultadas
 
@@ -554,7 +556,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2001-24963](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-24963>) · 1 pregunta.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 11 preguntas.
-- [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 1 pregunta.
+- [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 2 preguntas.
 - [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 186 preguntas.
 - [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
@@ -573,7 +575,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 822 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 857 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
 - [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
