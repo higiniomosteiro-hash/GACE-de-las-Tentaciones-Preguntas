@@ -1,0 +1,232 @@
+[
+  {
+    "id": 2058,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia genérica a apuntes por el marco legal de la regla de gasto y se usan cuatro categorías de transferencias comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (art. 12.2 LO 2/2012)",
+    "revision1": "Se excluyen las transferencias a comunidades autónomas y corporaciones locales vinculadas a sus sistemas de financiación. La sección de origen, tratarse de gasto de capital o el mero destinatario autonómico no bastan.",
+    "revision2": "El 12.2 excluye las transferencias ligadas a financiación autonómica y local. No excluye por su mera clase todas las transferencias ministeriales, de capital a empresas o cualquier subvención autonómica. Una subvención podría quedar fuera por otra causa, pero no de forma general.",
+    "huella": "a7ccf15b6d11363d7c80bd8d55880c54af6fd4ccb822ec33cb86cb3d4fec3b4c"
+  },
+  {
+    "id": 2059,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea una decisión previa a asignar créditos y se distinguen la cifra máxima y la tasa aplicable a la variación del gasto computable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a30 (art. 30.1 LO 2/2012); https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (art. 12.1 LO 2/2012)",
+    "revision1": "El techo es un límite cuantitativo de gasto no financiero coherente con estabilidad y regla de gasto. No es el volumen de intereses, el máximo de ingresos ni la tasa de referencia de crecimiento.",
+    "revision2": "El límite es cuantitativo y recae sobre gasto no financiero. Ha de ser coherente con el objetivo de estabilidad y la regla de gasto. No es gasto financiero, techo tributario ni tasa porcentual equiparada al PIB.",
+    "huella": "68feb1dc456d3a4f60ed43b5333fc0ca255daa87c13d4baab43c600280c3be82"
+  },
+  {
+    "id": 2060,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan las cuatro enumeraciones y se retiran los adverbios que permitían descartar opciones por su forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a30 (art. 30.1 LO 2/2012)",
+    "revision1": "El 30.1 obliga al Estado, las comunidades autónomas y las corporaciones locales. Sustituir alguno por Seguridad Social u organismos empresariales altera la enumeración.",
+    "revision2": "El 30.1 menciona Estado, comunidades autónomas y corporaciones locales. No exige por esa misma regla aprobación separada de Seguridad Social o entes empresariales. Las opciones incompletas eliminan administraciones que sí figuran.",
+    "huella": "27c155e3441756b0f2f67b2d09ca1be24df9005b73b0c4d30b21ca20aa48eef3"
+  },
+  {
+    "id": 2061,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de gasto urgente y se ofrecen cuatro finalidades presupuestarias con estructura similar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 (art. 50.1 LGP)",
+    "revision1": "La ausencia de dotación adecuada habilita estudiar el Fondo si la necesidad es no discrecional e inaplazable. Programas discrecionales, insuficiencias habituales y sustitución del Fondo de Reserva no son sus fines.",
+    "revision2": "El fondo atiende necesidad inaplazable no discrecional con dotación ausente o insuficiente. No sustituye una reserva de Seguridad Social y no es una vía genérica para decisiones de programas nuevos o excesos sistemáticos.",
+    "huella": "62d89f0601f19470b68885a9bb8c250569dfac74351a76113f3df62043c9c439"
+  },
+  {
+    "id": 2062,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se pregunta por el cálculo de la dotación estatal y se plantean cuatro fórmulas de base, porcentaje y exclusiones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 (art. 50.1 LGP)",
+    "revision1": "Se aplica el 2 % a gastos no financieros excluyendo la financiación territorial consignada en sección independiente. Incluir operaciones financieras, calcular sobre ingresos o usar un porcentaje del 3 % altera la regla.",
+    "revision2": "La dotación es el 2 % del gasto para operaciones no financieras con exclusión de los gastos destinados a los sistemas de financiación autonómica y local que se consignan en sección independiente. Los otros distractores alteran base, porcentaje o naturaleza de la cifra.",
+    "huella": "ed660c395e08415f4a495eeb0589ab99633653ca629bf636ae6719933f8a073a"
+  },
+  {
+    "id": 2063,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la propuesta del titular de Hacienda, el acuerdo del Consejo de Ministros y la autorización posterior de la modificación de crédito. La explicación recoge la denominación ministerial literal del artículo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 (art. 50.2 LGP)",
+    "revision1": "El Consejo de Ministros aprueba la aplicación por acuerdo a propuesta de Hacienda. La Dirección General de Presupuestos, una comisión parlamentaria o el ministro por sí solo no aprueban la aplicación.",
+    "revision2": "La aplicación se aprueba por acuerdo del Consejo de Ministros a propuesta ministerial antes de autorizar las modificaciones. La Dirección General, la Comisión del Congreso y el propio ministro no son el órgano decisor que designa el 50.2. La denominación ministerial literal del artículo es «Ministro de Economía y Hacienda».",
+    "huella": "fdd278a7d4d3711eb91f2b6ba5bbfe3d4fb343d25d3a297a54c5f68cc7799383"
+  },
+  {
+    "id": 2064,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas son periodicidades de formato y extensión comparables y se identifica el informe legal sin pistas adicionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 (art. 50.2 LGP)",
+    "revision1": "El Gobierno remite un informe trimestral a las Cortes mediante la Oficina Presupuestaria. No tiene periodicidad anual, semestral ni mensual.",
+    "revision2": "Informe trimestral del Gobierno a través de la Oficina Presupuestaria de las Cortes. Anual, semestral y mensual no son periodicidades del mandato. Las opciones son comparables.",
+    "huella": "b98075e2f8487ac845bca9634e79c527909da7ec8a5c71a880476cff007fee57"
+  },
+  {
+    "id": 2065,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la lista completa y se ofrecen cuatro combinaciones entre tipos reales de modificación presupuestaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 (art. 50.1 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a54 (art. 54 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a55 (art. 55 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a58 (art. 58 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a59 (art. 59 LGP)",
+    "revision1": "El Fondo financia ampliaciones, extraordinarios, suplementos e incorporaciones cuando proceda y con la salvedad del artículo 59. Las transferencias o generaciones no integran la lista del artículo 50.1.",
+    "revision2": "La lista incluye ampliaciones, extraordinarios, suplementos e incorporaciones. Transferencias y generaciones ordinarias no figuran, y omitir ampliaciones o incorporaciones hace incompletas las listas alternativas. Se aplica la salvedad del 59.",
+    "huella": "eb9bf08ec1193845b64b4eb37715942db7770a324e2cfbf532f6e6b665fe55fb"
+  },
+  {
+    "id": 2066,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la liquidación con superávit y se diferencia la prioridad de la Seguridad Social del destino establecido para otros niveles de gobierno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a32 (art. 32.1 y 32.2 LO 2/2012)",
+    "revision1": "Para la Seguridad Social tiene prioridad el Fondo de Reserva a fin de atender necesidades futuras. La reducción de endeudamiento neto es la regla de Estado, comunidades y corporaciones locales, no la prioridad preguntada.",
+    "revision2": "El superávit se aplica prioritariamente al Fondo de Reserva de Seguridad Social. Las otras opciones trasladan los recursos a administraciones territoriales, operaciones o reducciones de deuda ajenas a esta regla.",
+    "huella": "34cb81f1517a6957dffea79cd3d147f5839142b9266ac8a5e20329efe94d17a2"
+  },
+  {
+    "id": 2067,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el régimen excepcional del Estado y comunidades autónomas y se construyen cuatro listas de circunstancias comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11 (art. 11.3 y 11.4 LO 2/2012); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (art. 135.4 CE)",
+    "revision1": "El artículo 11.3 enumera catástrofes naturales, recesión grave o emergencia extraordinaria. Una caída de recaudación, inversión estratégica o desequilibrio local no son causas tasadas por sí mismas.",
+    "revision2": "Estado y comunidades autónomas pueden incurrir excepcionalmente en déficit estructural por catástrofe, recesión grave o emergencia extraordinaria en las condiciones legales. No basta una caída de ingresos, calificación ministerial estratégica ni desequilibrio local.",
+    "huella": "bbcd8a8213cab932fae2e060b8e92a4d999611199006126dc3e44591a4514269"
+  },
+  {
+    "id": 2068,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la repetición de la palabra prudencia en el enunciado y se corrige el fundamento directo al artículo 4.3.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a4 (art. 4.3 LO 2/2012); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a111 (art. 111.3 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a13 (art. 13.2 LO 2/2012, prohibición de endeudamiento neto al superar el límite)",
+    "revision1": "La LO 2/2012 somete las operaciones financieras a prudencia financiera para cumplir la sostenibilidad. Presupuesto bruto, neutralidad y especialidad son conceptos distintos. El art. 13.2 citado originalmente regula el endeudamiento neto al superar el límite.",
+    "revision2": "Prudencia financiera es la regla de las operaciones financieras para sostenibilidad. Presupuesto bruto y neutralidad impositiva pertenecen a otros planos, y no existe capacidad ilimitada de endeudamiento por la norma. La explicación original atribuye erróneamente la regla general al 13.2, que establece una prohibición cuando se supera el límite.",
+    "huella": "a87edf402451aa8bc8da89e5d04aeb38e0816bbbc446973ba79c9c0ea6769490"
+  },
+  {
+    "id": 2069,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia a los apuntes por un caso de ingresos mayores a los previstos y se plantean cuatro destinos presupuestarios alternativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (art. 12.5 LO 2/2012)",
+    "revision1": "El artículo 12.5 destina íntegramente el exceso a reducir deuda pública. El Fondo de Contingencia, los créditos adicionales y las inversiones no son los destinos de la regla.",
+    "revision2": "El 12.5 manda destinar íntegramente el exceso sobre ingresos previstos a reducir el nivel de deuda pública. Incremento automático del crédito, mayor fondo o inversión real no reemplazan ese destino.",
+    "huella": "de02636c920f9c28199413253bde612a9d4e8fff164e6c09884c4196a35481ea"
+  },
+  {
+    "id": 2070,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica mediante un caso el sujeto del apartado 2.2 y se comparan tres conceptos de equilibrio con una magnitud de deuda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a2 (art. 2.1 y 2.2 LO 2/2012); https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a3 (art. 3.2 y 3.3 LO 2/2012)",
+    "revision1": "La estabilidad de estos entes es equilibrio financiero. El equilibrio o superávit estructural se aplica a Administraciones Públicas, y ni superávit tributario ni un porcentaje de deuda son la definición.",
+    "revision2": "El art. 3.3 usa posición de equilibrio financiero para los sujetos del 2.2. Equilibrio o superávit estructural corresponde a AAPP, superávit tributario no es la definición y el 13 % es una referencia de deuda autonómica.",
+    "huella": "f792252d62e7314fe1c7dcd38b2a44ee994598784562e29ded85178c247a3b0d"
+  },
+  {
+    "id": 2071,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula el supuesto por subsector y se plantean cuatro fundamentos de excepción comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11 (art. 11.5 LO 2/2012)",
+    "revision1": "La excepción de la Seguridad Social depende de la normativa del Fondo de Reserva. La reducción de gasto, el mayor techo o una autorización parlamentaria ordinaria no sustituyen ese fundamento.",
+    "revision2": "El 11.5 contempla déficit estructural de Seguridad Social en las finalidades y condiciones de la normativa de su Fondo de Reserva. No basta aprobar techo, una inversión empresarial o una autorización de comisión. El límite de Administración central se minora de forma equivalente.",
+    "huella": "c7fdd21fddf828d4884699fa6029c5332be77bc61368b44ec943a1edcc9a697d"
+  },
+  {
+    "id": 2072,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el exceso sobre el límite de deuda y se formulan cuatro consecuencias alternativas sobre nuevas operaciones y gestión de deuda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a13 (art. 13.1 a 13.3 LO 2/2012)",
+    "revision1": "Se prohíben operaciones de endeudamiento neto mientras se supere el límite. La ley no impone amortizar toda deuda ese ejercicio ni habilita deuda exterior o nuevas operaciones por un umbral general del PIB.",
+    "revision2": "Superado el límite, el 13.2 impide el endeudamiento neto. No da libertad para deuda exterior, no ordena amortizar toda deuda ese ejercicio y el 60 % es referencia agregada nacional, no autorización individual sobre PIB propio.",
+    "huella": "d3cf45064b4391eaf91f65f4aaeef5482b9881a349702599f2c1df72f1b369ca"
+  },
+  {
+    "id": 2619,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el caso a un presupuesto limitativo y se formulan las alternativas como combinaciones comparables de naturaleza de ingresos y gastos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33 (art. 33.1 y 33.2 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a46 (art. 46 LGP)",
+    "revision1": "Los créditos del presupuesto limitativo fijan un máximo de obligaciones reconocibles. Los estados de ingresos prevén los derechos a reconocer. No existe la misma naturaleza para ambas cifras.",
+    "revision2": "En presupuesto limitativo el crédito autoriza un máximo de gasto, mientras ingresos son previsiones. No tienen ambos máxima fuerza limitativa o carácter estimativo. La cuarta opción invierte ambas magnitudes. El sector público tiene también presupuestos estimativos.",
+    "huella": "a94f04a77d86d9f4569ade0568272c35fed424ac1474911350aa6b39402d95ee"
+  },
+  {
+    "id": 2620,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta directa de memoria y cuatro alternativas cronológicas uniformes se ajustan a la regla constitucional de anualidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (art. 134.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 (art. 27.1 LGP)",
+    "revision1": "Los Presupuestos Generales del Estado tienen carácter anual. Bienal, trienal y cuatrienal no son su periodicidad, aunque exista programación plurianual.",
+    "revision2": "La CE atribuye carácter anual a los PGE. Bienio, trienio y cuatrienio no son su periodicidad; la programación plurianual opera como marco compatible. Opciones homogéneas.",
+    "huella": "1af8207286b4274961b8c1d6d07c55500ef809c8e9b82eafda4e4cae95f033b2"
+  },
+  {
+    "id": 2621,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la ausencia de autorización legal para compensar y se plantean cuatro denominaciones presupuestarias próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 (art. 27.4 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (art. 134.2 CE)",
+    "revision1": "La aplicación presupuestaria por el importe íntegro de derechos y obligaciones corresponde al presupuesto bruto. Consolidación, unidad y programación son reglas o técnicas de distinto alcance.",
+    "revision2": "El presupuesto bruto exige aplicar derechos y obligaciones por su importe íntegro, con las salvedades legales. El neto permitiría compensar; unidad y especialidad cuantitativa tienen objetos diferentes.",
+    "huella": "f4e6436f2a5d8bcbae7b546cdbf97c72552df2a3e6e81ed949ea6734cc379231"
+  },
+  {
+    "id": 2622,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la exigencia constitucional de inclusión íntegra de ingresos y gastos y se mantiene el formato homogéneo de las opciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (art. 134.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33 (art. 33.1 y 33.2 LGP)",
+    "revision1": "La universalidad exige que el ámbito presupuestario comprenda todo el gasto y el ingreso. La unidad relaciona las cuentas en un presupuesto, la especialidad concierne al destino del crédito y la anualidad a su horizonte.",
+    "revision2": "Universalidad exige incluir la totalidad de ingresos y gastos. La unidad atiende a su reunión en un presupuesto, la especialidad cualitativa al destino del crédito y la anualidad a la dimensión temporal.",
+    "huella": "d478c3e3c832c69ebc524a2591b77cf0349b13c75c716d809d0f691569451382"
+  },
+  {
+    "id": 2623,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la autorización a la Ley presupuestaria y se explicita que el gestor cambia el destino sin modificar el crédito.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 (art. 27.2 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a42 (art. 42 LGP)",
+    "revision1": "La especialidad cualitativa limita el crédito a su finalidad. La cuantía no se altera en el caso, tampoco el ejercicio ni el órgano titular.",
+    "revision2": "Cambiar el destino del crédito sin modificación legal vulnera la especialidad cualitativa. La cuantitativa afecta al importe, la temporal al ejercicio y la orgánica a la asignación institucional, ausentes del supuesto.",
+    "huella": "e3dafdb1a4efa33fbb58038b2ceb4bea4bb7c9b4757a0ac080fa38d3779a9812"
+  },
+  {
+    "id": 2624,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retira del enunciado la expresión que repetía la clave y se usa un concepto documentado en material público universitario.",
+    "fuente": "https://cuadrodemando.unizar.es/TemasCG/Presupuestos_TIPO/20-presupuesto-base-cero.html (Universidad de Zaragoza, Cómo elaborar un Presupuesto Base Cero); https://canal.uned.es/video/6abf9dd850e55128790611b8 (UNED, Análisis Comparativo de los Sistemas de Presupuesto por Programas y Presupuesto Base Cero)",
+    "revision1": "La técnica justifica cada partida y actividad sin usar como punto de partida el gasto anterior. El presupuesto incremental parte de una dotación previa. La presupuestación por programas o por ejecución persigue otros objetivos y no exige por sí la justificación sin base histórica.",
+    "revision2": "El presupuesto base cero reexamina y justifica las partidas cada vez que se presupuesta. El incremental y el de base histórica toman como referencia la asignación previa. El presupuesto por programas organiza recursos por objetivos y no equivale por sí solo a base cero. «Desde cero» en la propia pregunta facilita reconocer la etiqueta.",
+    "huella": "0398682fe2698746ee51e73a608d688e31157ffe8a8a6470e0fcce0bc138cb03"
+  },
+  {
+    "id": 2625,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se convierte la definición en un supuesto que exige identificar la fase a partir de dos indicadores de ejecución comparados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a70 (art. 70.1 y 70.2 LGP); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a71 (art. 71 LGP); https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/#page=13 (INAP, El presupuesto por programas en la Administración local española, control de la gestión)",
+    "revision1": "La revisión de resultados efectiva frente a los objetivos es control. Planificación, programación y presupuestación son fases de definición y asignación previas, aunque se sirvan de los datos de control.",
+    "revision2": "El control contrasta resultados y objetivos y señala desviaciones. Planificar fija los objetivos, programar estructura actuaciones y presupuestar asigna recursos. El texto metodológico y el balance de resultados de la LGP respaldan la diferencia.",
+    "huella": "4accf76edeaad7136917f31b0d8ecc03492ba8c33ce02b9a7aa87a1f327d27ee"
+  },
+  {
+    "id": 2626,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplaza la referencia a apuntes por la distinción doctrinal comprobada y se presenta un presupuesto que incluye recursos de endeudamiento.",
+    "fuente": "https://e-publica.unizar.es/wp-content/uploads/2021/02/HP1-Tema-9-nov2010rev.pdf#page=16 (material docente de Hacienda Pública de la Universidad de Zaragoza, Tema 9, apartado sobre el equilibrio formal); https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a3 (art. 3.2 LO 2/2012); https://portal.uned.es/Publicaciones/htdocs/pdf.jsp?articulo=6501203CP01A01 (Hacienda Pública, capítulo 2, apartado sobre el equilibrio formal o contable); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 9 de ingresos: pasivos financieros)",
+    "revision1": "El equilibrio formal compara totales previstos, con las operaciones financieras incluidas. Ni el saldo corriente ni el no financiero ni la estabilidad estructural equivalen a esos totales.",
+    "revision2": "El equilibrio formal expresa la igualdad de los totales previstos al considerar también los recursos financieros. La igualdad de saldos corrientes o no financieros y la ausencia de déficit estructural son condiciones de otra naturaleza. Hay respaldo técnico para la clave sin identificar los «apuntes» del enunciado.",
+    "huella": "32e833f92592beb0b0183794d88fe834b60e0ac3b495e14ddae4a9dcd5a34258"
+  }
+]
