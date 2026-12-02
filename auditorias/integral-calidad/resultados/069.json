@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1865,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el problema de concordancia y se pide aplicar la clasificación a una figura tributaria concreta. Se atribuye la numeración al anexo de la Orden.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 2 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=45 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 45 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "El IVA figura como concepto 210 del capítulo 2. El 4 corresponde a transferencias corrientes, el 3 a tasas, precios públicos y otros ingresos y el 1 a impuestos directos y cotizaciones sociales.",
+    "revision2": "El capítulo 2 recoge impuestos indirectos, como IVA e impuestos especiales. El 4 corresponde a transferencias corrientes, el 3 a tasas y el 1 a impuestos directos y cotizaciones.",
+    "huella": "8ca6201ca6baa65d7432e65bea1cb9675b4d3aa971c96b3a7009d968b0ee73bb"
+  },
+  {
+    "id": 1867,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de ingreso por precio público y se diferencia del capítulo igual en estados de gastos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 3 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=46 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 46 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "Los precios públicos figuran bajo el artículo 31 del capítulo 3. Los capítulos 4, 5 y 2 recogen transferencias corrientes, ingresos patrimoniales e impuestos indirectos, respectivamente.",
+    "revision2": "El capítulo 3 recoge tasas, precios públicos y otros ingresos; el 4 transferencias corrientes, el 5 ingresos patrimoniales y el 2 impuestos indirectos.",
+    "huella": "4b923624ce45df6f0aed821b05b498425d10e5d349b5c3cf2a07151fd21eab36"
+  },
+  {
+    "id": 1869,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa un supuesto en el que el destino corriente excluye las transferencias de capital y se precisa que se trata de ingresos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 4 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=48 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 48 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "La transferencia recibida para financiar funcionamiento va al capítulo 4. El 5 es para ingresos patrimoniales, el 3 para tasas y otros ingresos y el 6 para enajenación de inversiones reales.",
+    "revision2": "El capítulo 4 corresponde a transferencias corrientes. El 5 recoge ingresos patrimoniales, el 3 tasas y otros ingresos y el 6 enajenación de inversiones reales.",
+    "huella": "406de24c9c56398436d38512ad2871b53a0a3045228fdecd84238cef7991bcc2"
+  },
+  {
+    "id": 1871,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por un rendimiento patrimonial inequívoco y se mantiene el foco en el estado de ingresos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 5 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=49 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 49 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "Los dividendos figuran en el artículo 53 del capítulo 5. El 7 agrupa transferencias de capital, el 6 enajenación de inversiones reales y el 4 transferencias corrientes.",
+    "revision2": "Los ingresos patrimoniales corresponden al capítulo 5. El 7 son transferencias de capital, el 6 enajenación de inversiones reales y el 4 transferencias corrientes.",
+    "huella": "c0d6ad418e61a5af4353a7a8ae718a9a76a8534c38b21f45ead1a6dd5a835544"
+  },
+  {
+    "id": 1873,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la definición repetida por la venta de un activo real y se precisa que el reintegro de capital corresponde a otro artículo del mismo capítulo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 6 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=50 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 50 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "El concepto 610 recoge la venta de edificios y otras construcciones. El 7 es transferencias de capital, el 5 ingresos patrimoniales y el 8 activos financieros.",
+    "revision2": "La enajenación de inversiones reales es capítulo 6. El 7 corresponde a transferencias de capital, el 5 a ingresos patrimoniales y el 8 a activos financieros. El artículo 68 incluye reintegros por operaciones de capital.",
+    "huella": "27d248184e335af0a346ea64143d645e21969e630758db68e3263faa19f3d11b"
+  },
+  {
+    "id": 1875,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la recepción de una transferencia de capital de la venta de bienes y de la financiación reembolsable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 7 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=50 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 50 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=51 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 51 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "El capítulo 7 recoge transferencias de capital. El 6 es enajenación de inversiones reales, el 9 pasivos financieros y el 8 activos financieros.",
+    "revision2": "El capítulo 7 identifica las transferencias de capital. El 6 recoge enajenación de inversiones reales, el 9 pasivos financieros y el 8 activos financieros.",
+    "huella": "5c4c7e8735ea454de33b79a04df17d2732c6c8137080897bd303b54b6271154f"
+  },
+  {
+    "id": 1877,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se recupera el principal de un préstamo concedido y se evita confundirlo con los intereses.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 8 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=51 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 51 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "El reembolso del principal de un préstamo concedido figura en activos financieros, capítulo 8. El 7 recoge transferencias de capital, el 6 ventas de inversiones reales y el 9 pasivos financieros.",
+    "revision2": "El capítulo 8 corresponde a activos financieros, con enajenación de títulos y reintegros de préstamos concedidos. El 7 contiene transferencias de capital, el 6 enajenación real y el 9 pasivos financieros.",
+    "huella": "f763f3c8c115cd8c6507625e4f6eb77dc72e89adce6d9835f83de5f76ddf39eb"
+  },
+  {
+    "id": 1879,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por emisión de deuda en el estado de ingresos y se sustituye la referencia genérica por la clasificación que numera los capítulos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo III, capítulo 9 de ingresos) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 (Ley 47/2003, art. 41.b)) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=52 Orden HAC/974/2025, elaboración de PGE 2026, anexo III, clasificación económica de los ingresos, p. 52 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 art. 41.b Ley General Presupuestaria",
+    "revision1": "El artículo 90 corresponde a la emisión de deuda en euros dentro del capítulo 9. El 8 son activos financieros, el 6 enajenación de inversiones reales y el 7 transferencias de capital.",
+    "revision2": "El capítulo 9 de ingresos recoge pasivos financieros e incluye emisión de deuda y préstamos recibidos. El 8 son activos financieros, el 6 enajenación real y el 7 transferencias de capital.",
+    "huella": "d51e75bcd8f944796d05fafaa7f526f074502483e96374e8971fe1f66b588565"
+  },
+  {
+    "id": 1881,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El rótulo «Pagas extraordinarias» identifica tanto el 120.06, dentro de Retribuciones básicas, como el 124.06, dentro de Retribuciones de funcionarios en prácticas. Falta precisar qué concepto se pregunta. Propuesta: «Dentro del concepto 120 de retribuciones básicas del personal funcionario, ¿qué subconcepto recoge las pagas extraordinarias?». Conservar «Código 120.06» en su posición y usar 120.02, 120.05 y 120.07 como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, artículo 12, subconceptos 120.06 y 124.06) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=36 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 36 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37",
+    "revision1": "El 120.06 es una asignación válida y el 124.06 también se denomina «Pagas extraordinarias» en el anexo. Las otras opciones, 151, 150 y 153, son conceptos distintos y su longitud deja el subconcepto como única opción de cinco dígitos.",
+    "revision2": "En el concepto 120 de retribuciones básicas de funcionarios, el subconcepto 06 recoge pagas extraordinarias. Los conceptos 151, 150 y 153 corresponden a gratificaciones, productividad y dedicación especial. También existen pagas extraordinarias en 124.06 para funcionarios en prácticas.",
+    "huella": "24e5dba9d54532ffc4657f1c7083c7fa623587d27d56c98a2d6e33774b650068"
+  },
+  {
+    "id": 1883,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan los distractores en el nivel de concepto y se reemplaza la referencia a un cuadro interno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, artículos 15 y 16, conceptos 150, 151, 153 y 160) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "El 150 es Productividad. El 151 son gratificaciones, el 153 complemento de dedicación especial y el 160 cuotas sociales. El antiguo 160.00 era un subconcepto.",
+    "revision2": "Productividad es el concepto 150 dentro de incentivos al rendimiento. 151 son gratificaciones, 153 dedicación especial y 160.00 cuotas a la Seguridad Social.",
+    "huella": "61688b5b21542cdef24fcb85e0e9c49373e1749adda56485e1c968deb9a56265"
+  },
+  {
+    "id": 1885,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el concepto y se contrastan cuatro códigos del mismo nivel de gastos de personal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, artículos 15 y 16, conceptos 150, 151, 153 y 160) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "El 151 identifica las gratificaciones. El 150 es productividad, el 160 cuotas sociales y el 153 complemento de dedicación especial. El 160.00 original tenía un nivel de detalle distinto.",
+    "revision2": "Gratificaciones corresponde al 151. El 150 retribuye productividad, el 160.00 son cuotas de Seguridad Social y el 153 es dedicación especial.",
+    "huella": "b499fff467a06c596e3b5bdb5fc599c3079345e367c2bd6e3c949e3e58a60b5b"
+  },
+  {
+    "id": 1887,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide la clasificación oficial por concepto y se elimina el único código de cinco dígitos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, artículos 15 y 16, conceptos 153, 160, 151 y 150) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "El 153 identifica el complemento de dedicación especial. 160, 151 y 150 corresponden a cuotas sociales, gratificaciones y productividad, respectivamente.",
+    "revision2": "El 153 es el concepto de complemento de dedicación especial. El 160.00 clasifica cuotas de Seguridad Social, el 151 gratificaciones y el 150 productividad.",
+    "huella": "e03e71cdd400e5ae7cda44f5bd1ae4ccd967e5c82b2c9908c3c5a7b4b4b301c9"
+  },
+  {
+    "id": 1889,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que son cuotas del empleador y se evita la coletilla ajena sobre vinculación del crédito.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 160, subconceptos 00 a 03) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "El 160.00 es Seguridad Social. 160.02, 160.01 y 160.03 se destinan al ISFAS, MUFACE y MUGEJU, respectivamente. Son distractores comparables del concepto 160.",
+    "revision2": "Dentro de cuotas sociales del concepto 160, 00 corresponde a Seguridad Social, 01 MUFACE, 02 ISFAS y 03 MUGEJU.",
+    "huella": "bfc81a9023889baa23a295f3fcec126a3e0df0f9aadab0430cbf394b27670bae"
+  },
+  {
+    "id": 1891,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla y se especifica que se pregunta por el subconcepto de gasto, no por una cotización como ingreso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 160, subconceptos 00 a 03) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "160.01 corresponde a MUFACE. Las opciones 160.02, 160.00 y 160.03 son ISFAS, Seguridad Social y MUGEJU, respectivamente.",
+    "revision2": "MUFACE es 160.01. Los otros tres subconceptos son ISFAS 160.02, Seguridad Social 160.00 y MUGEJU 160.03.",
+    "huella": "d8d05124cc7077699c68f4fb407d5af37f927f101cc8bbbea1a6efbed778be5d"
+  },
+  {
+    "id": 1893,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el organismo por su nombre y se distingue la cuota del empleador del presupuesto de ingresos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 160, subconceptos 00 a 03) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "160.02 es ISFAS. 160.01 se asigna a MUFACE, 160.03 a MUGEJU y 160.00 a Seguridad Social.",
+    "revision2": "ISFAS es 160.02. Los demás son MUFACE 160.01, MUGEJU 160.03 y Seguridad Social 160.00.",
+    "huella": "c46e61488f9f868e6ac1e73f528bfb613ea8a8dd41b50a606c17e59e79b9f609"
+  },
+  {
+    "id": 1895,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla y se actualiza la referencia de la codificación económica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 160, subconceptos 00 a 03) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=37 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 37 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "El 160.03 recoge MUGEJU. 160.00, 160.02 y 160.01 identifican Seguridad Social, ISFAS y MUFACE.",
+    "revision2": "MUGEJU es el subconcepto 160.03. La Seguridad Social tiene 160.00, ISFAS 160.02 y MUFACE 160.01.",
+    "huella": "0b1bf5a11af92306cd90b1799b74beb7f6d45426da6a929c6179a6a5be8bfa7c"
+  },
+  {
+    "id": 1897,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplaza una cuota social por otro gasto social de personal y se precisa el nivel de codificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 162, subconceptos 00, 01, 02 y 04) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "162.00 es formación y perfeccionamiento. El transporte de personal (162.02), la acción social (162.04) y los economatos y comedores (162.01) son gastos distintos del mismo concepto.",
+    "revision2": "Formación y perfeccionamiento figura como 162.00; 162.01 son economatos y comedores, 162.04 acción social y 160.03 cuotas MUGEJU.",
+    "huella": "39c3f63005e9a595db7efaf832fdc3996773688cb061a99ea93474575890fcef"
+  },
+  {
+    "id": 1899,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se clasifican economatos y comedores frente a tres subconceptos próximos en el mismo concepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 162, subconceptos 00, 01, 02 y 04) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "162.01 identifica los economatos y comedores. 162.02 es transporte de personal, 162.04 acción social y 162.00 formación y perfeccionamiento.",
+    "revision2": "Economatos y comedores es 162.01. Los otros códigos son 160.03 MUGEJU, 162.04 acción social y 162.00 formación y perfeccionamiento.",
+    "huella": "ba63a51b609e355447d5bda4075dd4505d987bb7cc9bcd36f1b6d925a696ed72"
+  },
+  {
+    "id": 1901,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el distractor de otro concepto y se pide distinguir los cuatro subconceptos de gastos sociales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 162, subconceptos 00, 01, 02 y 04) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38",
+    "revision1": "162.04 es acción social. 162.00 se destina a formación y perfeccionamiento, 162.01 a economatos y comedores y 162.02 a transporte de personal.",
+    "revision2": "Acción social identifica el 162.04. El 162.00 es formación y perfeccionamiento, el 162.01 economatos y comedores y el 160.03 MUGEJU.",
+    "huella": "3d7003e3171a1b85c7c5fe66d362068b39bc3c0b363d03df2d779363865d23c5"
+  },
+  {
+    "id": 1903,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la pista de longitud con cuatro conceptos que clasifican distintos arrendamientos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, artículo 20, conceptos 200, 202, 203 y 205) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "El 202 recoge arrendamientos de edificios y otras construcciones. El 200 es terrenos y bienes naturales, el 203 maquinaria, instalaciones y utillaje y el 205 mobiliario y enseres.",
+    "revision2": "El 202 es arrendamientos de edificios y otras construcciones. 226.01 son atenciones protocolarias, 225.02 tributos locales y 221.09 labores FNMT.",
+    "huella": "d837fe367fb841f5652ee133a5fba99eac07a7e1f980735b64cc743e5d6af83c"
+  },
+  {
+    "id": 1905,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el subconcepto oficial y se sustituyen opciones de otros conceptos por suministros del mismo nivel.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 221, subconceptos 00, 05, 09 y 11) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "221.09 recoge las labores de la Fábrica Nacional de Moneda y Timbre. 221.00 es energía eléctrica, 221.05 alimentación y 221.11 suministros de repuestos de maquinaria, utillaje y medios de transporte.",
+    "revision2": "221.09 identifica labores de la FNMT. 226.01 son atenciones protocolarias, 226.08 gastos reservados y 225.02 tributos locales.",
+    "huella": "837e33a004e5c42839c9304101a96a7d42f89627b734b9aa0d5bb61cc61145f7"
+  },
+  {
+    "id": 1907,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea un tributo de una entidad local española y se recurre a subconceptos del mismo bloque tributario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 225, subconceptos 00, 01, 02 y 15) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "El 225.02 agrupa los tributos locales y cubre el supuesto. 225.15 es tributos en el exterior, 225.01 tributos autonómicos y 225.00 tributos estatales.",
+    "revision2": "Los tributos locales son 225.02. El 226.08 son gastos reservados, 227.05 procesos electorales y 226.01 atenciones protocolarias.",
+    "huella": "46efd8644ad31178f906d3397e43007a54407b622dec20c9a3e92873eb42a3a6"
+  },
+  {
+    "id": 1909,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplazan dos distractores de otros conceptos por subconceptos de gastos diversos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 226, subconceptos 01, 02, 06 y 08) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "226.01 recoge atenciones protocolarias y representativas. 226.06 son reuniones, conferencias y cursos, 226.02 publicidad y propaganda y 226.08 gastos reservados.",
+    "revision2": "Las atenciones protocolarias y representativas son 226.01. Los otros códigos corresponden a procesos electorales 227.05, tributos locales 225.02 y gastos reservados 226.08.",
+    "huella": "05ef78c5363d9a2cbdf35d8a194a2881de1400b540b65ac0db17fe3d2facd4f4"
+  },
+  {
+    "id": 1911,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el nivel de clasificación y se usan distractores del mismo concepto de gastos diversos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 226, subconceptos 01, 03, 07 y 08) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "226.08 identifica los gastos reservados. 226.03 clasifica los jurídicos y contenciosos, 226.01 las atenciones protocolarias y 226.07 las oposiciones y pruebas selectivas.",
+    "revision2": "El subconcepto 226.08 es gastos reservados. El 225.02 son tributos locales, 226.01 atenciones protocolarias y 227.05 procesos electorales.",
+    "huella": "92ddfc4f6bac09552c113db02038129e9a78d5ad1b348d2080e1a10276882015"
+  },
+  {
+    "id": 1913,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado distingue el subconcepto económico y las alternativas pasan a ser partidas del mismo concepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, concepto 227, subconceptos 00, 01, 05 y 06) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "El 227.05 corresponde a procesos electorales y consultas populares. 227.00 es limpieza y aseo, 227.01 seguridad y 227.06 estudios y trabajos técnicos.",
+    "revision2": "Procesos electorales y consultas populares es 227.05. 226.08, 225.02 y 226.01 corresponden a gastos reservados, tributos locales y atenciones protocolarias.",
+    "huella": "91efbf04b38bfd8351f5f7010f32821f9f3959abc13eddc095a679ae1ebb2956"
+  },
+  {
+    "id": 1915,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen cuatro conceptos de indemnizaciones por razón del servicio y se elimina la pista de longitud.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, artículo 23, conceptos 230 a 233) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 39",
+    "revision1": "230 corresponde a dietas. 231 recoge locomoción, 232 traslado y 233 otras indemnizaciones.",
+    "revision2": "Dietas es el concepto 230 dentro del artículo 23, indemnizaciones por razón del servicio. Los demás códigos son atenciones protocolarias, gastos reservados y procesos electorales, subconceptos de otro artículo.",
+    "huella": "64fa45cdbf7c2357cc3ce655d886e08dbecf1c844e6c1f63ebd240dd50327f7f"
+  },
+  {
+    "id": 1917,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la clasificación oficial y las alternativas remiten a programas de Justicia que cumplen funciones próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo I, grupo 111, programas 111N a 111Q) | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a6 (Orden HAC/557/2026, art. 6.1.1) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=16 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 16 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=17 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 17 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=22 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 22 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=24 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 24",
+    "revision1": "111Q es formación del personal de la Administración de Justicia. 111O identifica selección y formación de jueces, 111N dirección y servicios generales y 111P documentación y publicaciones judiciales.",
+    "revision2": "El programa 111Q es Formación del Personal de la Administración de Justicia, en el grupo 111 y de carácter instrumental o de gestión. 132A es Seguridad ciudadana, 929N Fondo de contingencia y 456B Protección y mejora del medio ambiente.",
+    "huella": "d24ba60faab433711d9dc0bfc6c76e7400843ece44ed0875da1cd4dbff5c17f9"
+  },
+  {
+    "id": 1919,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrastan programas reales del mismo grupo de actuaciones medioambientales con igual tipo de código.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo I, grupo 456, programas 456B a 456E) | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a6 (Orden HAC/557/2026, art. 6.1.1) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=16 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 16 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=17 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 17 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=22 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 22 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=24 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 24",
+    "revision1": "456B identifica la protección y mejora del medio ambiente. 456C es protección y mejora del medio natural, 456D actuación en la costa y 456E reto demográfico y lucha contra la despoblación.",
+    "revision2": "456B es Protección y mejora del medio ambiente, en el grupo 456 y finalista. 929N es Fondo de contingencia, 111Q formación en Justicia y 132A Seguridad ciudadana.",
+    "huella": "5c60cdbc012b34191af602613f71ed8610bbc887059371225d02019b300f76ab"
+  },
+  {
+    "id": 1921,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se actualiza la fuente y se enfrentan códigos reales de seguridad y de política penitenciaria que mantienen el mismo formato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo I, grupos 132 y 133, programas 132A a 132C y 133A) | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a6 (Orden HAC/557/2026, art. 6.1.1) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=16 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 16 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=17 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 17 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=22 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 22 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=24 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 24",
+    "revision1": "132A es seguridad ciudadana. 132B recoge seguridad vial, 132C actuaciones policiales en materia de droga y 133A centros e instituciones penitenciarias.",
+    "revision2": "132A es Seguridad ciudadana en el grupo de Seguridad y Orden Público. 456B pertenece a actuaciones medioambientales, 111Q a Justicia y 929N al fondo de contingencia.",
+    "huella": "1ce06047ca9d77d612746e635b78700817ac05f28581d923d1d3e526daf6082c"
+  },
+  {
+    "id": 1923,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide por el programa y se ofrecen códigos reales de gestión presupuestaria o contingencias, todos en el área 9.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo I, grupos 923, 929 y 931, programas 923O, 929D, 929N y 931N) | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a6 (Orden HAC/557/2026, art. 6.1.1) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=16 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 16 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=17 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 17 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=22 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 22 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=24 Orden HAC/974/2025, elaboración de PGE 2026, anexo I, clasificación por programas de gasto general, p. 24",
+    "revision1": "929N identifica el Fondo de Contingencia de ejecución presupuestaria. 929D cubre contingencias asociadas a la DANA, 931N corresponde a política presupuestaria y 923O a gestión de la deuda y de la tesorería del Estado.",
+    "revision2": "929N identifica el Fondo de contingencia de ejecución presupuestaria. 456B, 111Q y 132A son los programas medioambiental, formación de Justicia y seguridad ciudadana, respectivamente. La N señala carácter instrumental o de gestión.",
+    "huella": "22a1b254dba5445777df372dcb7360ddda8878917141fabf94ab20598dbda62b"
+  },
+  {
+    "id": 1925,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa un supuesto con centros responsables y se evita la fórmula telegráfica del enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (Ley 47/2003, art. 40.1.a)) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 art. 40.1.a-c Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 art. 37.2.f Ley General Presupuestaria",
+    "revision1": "Orgánica agrupa créditos por centros gestores, secciones y servicios. La territorial sitúa la inversión, los programas responden a objetivos y la económica distingue la naturaleza del crédito.",
+    "revision2": "La orgánica identifica secciones y servicios de los centros gestores. Territorial se refiere a localización de inversiones, por programas a objetivo y económica a naturaleza del gasto.",
+    "huella": "6801ab972d5ecf93cb5a869e6a06d98e0fdbe1c745a1b54aa3463d6586bde410"
+  },
+  {
+    "id": 1927,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la identificación de objetivos y se distingue la finalidad de la unidad responsable y del tipo de gasto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (Ley 47/2003, art. 40.1.b)) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 art. 40.1.a-c Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 art. 37.2.f Ley General Presupuestaria",
+    "revision1": "Los créditos agrupados por objetivos siguen la clasificación por programas. La económica agrupa por naturaleza, la orgánica por asignación a gestores y la territorial por localización de inversiones.",
+    "revision2": "Por programas ordena créditos según finalidades y objetivos. Económica identifica naturaleza, orgánica centros gestores y territorial distribución geográfica.",
+    "huella": "42e1ce049ead763ba8a1ea1deb4d7e064d0a2408b003ae7594f68c0dffd32630"
+  },
+  {
+    "id": 1929,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la distinción práctica entre gastos de naturaleza diferente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (Ley 47/2003, art. 40.1.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 art. 40.1.a-c Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 art. 37.2.f Ley General Presupuestaria",
+    "revision1": "Económica diferencia gastos de personal, gastos corrientes en bienes y servicios y operaciones de capital. Orgánica clasifica quién gestiona, programas con qué objetivo y territorial dónde se proyecta la inversión.",
+    "revision2": "La clasificación económica agrupa créditos por su naturaleza y se desglosa en capítulos, artículos, conceptos y subconceptos. La orgánica identifica centros, por programas fines y territorial distribución geográfica.",
+    "huella": "82edd8d4b83f024551bf7c2b3f649858f875a25cfd1aaf64a07905c389dae217"
+  },
+  {
+    "id": 1931,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sitúa la información geográfica en el anexo plurianual de inversión pública, con su denominación legal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 (Ley 47/2003, art. 37.2.f)) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (Ley 47/2003, art. 40.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 art. 37.2.f Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 art. 40.1 Ley General Presupuestaria",
+    "revision1": "Territorial relaciona el proyecto con el lugar en que se ejecuta. La orgánica identifica gestores, la clasificación por programas finalidades y la económica la naturaleza del crédito.",
+    "revision2": "Territorial identifica la distribución geográfica en el anexo plurianual de proyectos de inversión pública. Orgánica, por programas y económica clasifican los estados de gastos con otros criterios.",
+    "huella": "1b6b6df97d610b5b11f8a3ae0024fd5ab35f8cec93eba183d893e21be9786472"
+  },
+  {
+    "id": 1933,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta una actuación previa a la tramitación parlamentaria y se distingue la participación de Hacienda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (Constitución Española, art. 134.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a36 (Ley 47/2003, art. 36.2 y .5) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 art. 134.1 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a36 art. 36.4 y 36.5 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 art. 37.1 Ley General Presupuestaria",
+    "revision1": "La remisión ministerial de propuestas a Hacienda y la elevación del anteproyecto al Gobierno son elaboración. El control fiscaliza, la ejecución gestiona créditos y la aprobación parlamentaria se produce tras el examen del proyecto.",
+    "revision2": "Elaboración es la formación de propuestas y anteproyecto, que Hacienda eleva al Gobierno. Control fiscaliza, ejecución gestiona y aprobación corresponde a la tramitación de Cortes.",
+    "huella": "0659a25e86d42c55d25ded668f811b1b00d7e90eca6d32dbfb0274fe47f5014a"
+  },
+  {
+    "id": 1935,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado, las cuatro fases ofrecidas y el fundamento constitucional ya permiten identificar una sola respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (Constitución Española, art. 134.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 art. 134.1 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 art. 37.1 Ley General Presupuestaria",
+    "revision1": "Examen, enmienda y aprobación del proyecto corresponden a las Cortes. Elaboración corresponde al Gobierno, ejecución a la gestión del presupuesto en vigor y control a la fiscalización.",
+    "revision2": "Las Cortes examinan, enmiendan y aprueban en la fase de aprobación. La elaboración corresponde al Gobierno, la ejecución a gestión posterior y el control no es el trámite legislativo de aprobación.",
+    "huella": "76498fa3919aed5c3cd34fa1360362712b67a5bec49da1d0009e05def61b2d1a"
+  },
+  {
+    "id": 1937,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen los actos de aplicación del presupuesto en vigor de la aprobación de la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 (Ley 47/2003, art. 73.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a80 (Ley 47/2003, art. 80.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 art. 73.1 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a80 art. 80.1 Ley General Presupuestaria",
+    "revision1": "Reconocer derechos de ingreso, reconocer obligaciones y ordenar el pago forman parte de la ejecución. Preparar el proyecto es elaboración, aprobar la ley es aprobación y fiscalizar los actos es control.",
+    "revision2": "La ejecución comprende gestionar derechos de ingresos y las fases de gastos, desde aprobación de gasto hasta pago material. Elaborar, aprobar la ley y fiscalizar son funciones distintas.",
+    "huella": "018b292e47e02ddb6a5f1f787768551fb2d2258a9e5f8a287fbf8c42c388e3d2"
+  },
+  {
+    "id": 1939,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza un supuesto de fiscalización externa para que la función de control quede delimitada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140 (Ley 47/2003, art. 140.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140 art. 140.1 y 140.2 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a142 art. 142 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a71 art. 71 Ley General Presupuestaria",
+    "revision1": "Fiscalizar cómo se gestionaron los fondos es control. La ejecución es la gestión objeto de ese examen, y elaboración y aprobación son la preparación y la adopción de la ley.",
+    "revision2": "La fiscalización y revisión de resultados pertenece al control de la gestión. Ejecución es la realización de operaciones, elaboración prepara el proyecto y aprobación decide sobre él.",
+    "huella": "5d703f31c787a3f5336a5d8861381817b3dd1e5c9ace301b0ee28ce012ae638c"
+  },
+  {
+    "id": 1977,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las operaciones agrupadas bajo cuatro capítulos y se explica por qué los gastos financieros del capítulo 3 son corrientes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (Ley 47/2003, art. 40.1.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, capítulos 1 a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 art. 40.1.c Ley General Presupuestaria | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=36 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 36 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=38 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 38 | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=40 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 40",
+    "revision1": "El personal, los bienes y servicios, los gastos financieros y las transferencias corrientes ocupan los capítulos 1 a 4. El fondo se separa en el capítulo 5, las operaciones de capital en 6 y 7 y las financieras en 8 y 9.",
+    "revision2": "Los capítulos 1 a 4 de gastos son operaciones corrientes. Incluyen personal, bienes y servicios, gastos financieros y transferencias corrientes. Las operaciones financieras son 8 y 9, las de capital 6 y 7 y el fondo de contingencia es capítulo 5.",
+    "huella": "74dc32579338244ac72626aee0d3334a42b7a2c49b1252734b5d4affae8f8ac2"
+  },
+  {
+    "id": 1979,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica la denominación completa del capítulo y el alcance de la respuesta abreviada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (Ley 47/2003, art. 40.1.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 (Orden HAC/557/2026, anexo II, capítulo 5, artículos 50 y 51) | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=40 Orden HAC/974/2025, elaboración de PGE 2026, anexo II, clasificación económica del gasto, p. 40 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 art. 40.1.c Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 art. 50 Ley General Presupuestaria",
+    "revision1": "El capítulo 5 se denomina Fondo de contingencia y otros imprevistos. Las operaciones de capital se clasifican en los capítulos 6 y 7, las financieras en 8 y 9 y las corrientes en 1 a 4.",
+    "revision2": "El capítulo 5 tiene la categoría específica Fondo de contingencia y otros imprevistos. No se agrupa en operaciones de capital, financieras ni corrientes. El anexo distingue fondo y otros imprevistos dentro de él.",
+    "huella": "fcc57933e2465c65f38b7c2edaf88920d6dae212478b9be44e5002c0d4daf792"
+  }
+]

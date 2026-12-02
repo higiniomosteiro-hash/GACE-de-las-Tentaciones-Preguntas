@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **2564 de 4104** preguntas activas. Se han aprobado **2466**, bloqueado **98** y reescrito **2193**. Quedan **1540** sin revisar.
+Avance parcial de **2604 de 4104** preguntas activas. Se han aprobado **2505**, bloqueado **99** y reescrito **2231**. Quedan **1500** sin revisar.
 
-El primer lote pendiente es el **069** (Gestión Financiera, Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado), desde el ID **1865**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **070** (Gestión Financiera, Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado), desde el ID **1981**. La [cola](cola.json) conserva el orden para reanudar.
 
 En el lote 062 las 24 claves ocupan la primera posición en el banco de partida. Se conservó su posición según el encargo. En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` conserva la cita original.
 
@@ -22,7 +22,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 326 | 21 | 0 | 310 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 135 | 8 | 0 | 132 |
-| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 73 | 7 | 188 | 73 |
+| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 112 | 8 | 148 | 111 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 0 | 0 | 240 | 0 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
@@ -105,6 +105,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - [066](resultados/066.json) · 23 aprobadas, 0 bloqueadas, 21 reescritas. IDs reescritos 2058, 2059, 2060, 2061, 2062, 2063, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 2619, 2621, 2622, 2623, 2624, 2625, 2626.
 - [067](resultados/067.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 1649, 1655, 1657, 1659, 1661, 1663, 1665, 1667, 1669, 1671, 1673, 1675, 1677, 1679, 1681, 1699, 1701, 1703, 1705, 1707, 1709, 1713, 1715, 1717, 1719, 1721, 1723, 1725, 1727, 1729, 1731, 1733, 1737, 1771, 1775, 1777, 1779, 1781, 1783.
 - [068](resultados/068.json) · 34 aprobadas, 6 bloqueadas, 34 reescritas. IDs reescritos 1785, 1789, 1795, 1797, 1799, 1801, 1803, 1805, 1807, 1809, 1811, 1813, 1815, 1817, 1819, 1821, 1827, 1829, 1833, 1835, 1837, 1839, 1841, 1843, 1845, 1847, 1849, 1851, 1853, 1855, 1857, 1859, 1861, 1863.
+- [069](resultados/069.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 1865, 1867, 1869, 1871, 1873, 1875, 1877, 1879, 1883, 1885, 1887, 1889, 1891, 1893, 1895, 1897, 1899, 1901, 1903, 1905, 1907, 1909, 1911, 1913, 1915, 1917, 1919, 1921, 1923, 1925, 1927, 1929, 1931, 1933, 1937, 1939, 1977, 1979.
 
 ## Preguntas bloqueadas
 
@@ -206,6 +207,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - ID 1823. La prórroga acredita 09, Aportaciones al Mutualismo Administrativo, y 10, Contratación Centralizada. El informe oficial de 2023 las clasifica por separado para su análisis. Propuesta: acreditar la agrupación conjunta en el cuadro citado o autorizar una pregunta que identifique ambas denominaciones. [Lote 068](resultados/068.json)
 - ID 1825. La prórroga acredita 34, Relaciones Financieras con la Unión Europea, y 35, Fondo de Contingencia. El informe de 2023 las sitúa en grupos metodológicos distintos. Propuesta: recuperar la página exacta del cuadro para comprobar la agrupación de ambas en 2026. [Lote 068](resultados/068.json)
 - ID 1831. Las secciones 36 y 37 corresponden a Fondos de Compensación Interterritorial y Otras Relaciones Financieras con Entes Territoriales. El informe de 2023 las analiza como transferencias. Propuesta: acreditar la clasificación conjunta del cuadro citado para conservar la clave o autorizar una pregunta por las denominaciones oficiales. [Lote 068](resultados/068.json)
+- ID 1881. El rótulo «Pagas extraordinarias» identifica tanto el 120.06, dentro de Retribuciones básicas, como el 124.06, dentro de Retribuciones de funcionarios en prácticas. Falta precisar qué concepto se pregunta. Propuesta: «Dentro del concepto 120 de retribuciones básicas del personal funcionario, ¿qué subconcepto recoge las pagas extraordinarias?». Conservar «Código 120.06» en su posición y usar 120.02, 120.05 y 120.07 como distractores. [Lote 069](resultados/069.json)
 
 ## Fuentes consultadas
 
@@ -397,7 +399,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 693 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 695 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
@@ -426,7 +428,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 126 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 144 preguntas.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
@@ -444,7 +446,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
 - [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 6 preguntas.
-- [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 5 preguntas.
+- [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 37 preguntas.
 - [BOE-A-2026-8287](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-8287>) · 1 pregunta.
 - [BOE-A-1918-3941](<https://www.boe.es/buscar/doc.php?id=BOE-A-1918-3941>) · 1 pregunta.
 - [BOE-A-1965-16228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1965-16228>) · 1 pregunta.
@@ -526,6 +528,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [DOUE-Z-2007-70005](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005>) · 5 preguntas.
 - [DOUE-Z-2016-70015](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015>) · 15 preguntas.
 - [BOE-A-2018-10655](<https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf>) · 6 preguntas.
+- [BOE-A-2025-17504](<https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf>) · 32 preguntas.
 - [BOE-A-1994-626](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626>) · 7 preguntas.
 - [BOE-A-2009-17492](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-17492>) · 1 pregunta.
 - [BOE-A-2009-18898](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898>) · 6 preguntas.
