@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3424 de 4104** preguntas activas. Se han aprobado **3276**, bloqueado **148** y reescrito **2987**. Quedan **680** sin doble revisión consolidada.
+Doble revisión consolidada de **3446 de 4104** preguntas activas. Se han aprobado **3298**, bloqueado **148** y reescrito **3009**. Quedan **658** sin doble revisión consolidada.
 
-El registro contiene **91 lotes consolidados**. El último según la cola es el **091**, hasta el ID **4213**.
+El registro contiene **92 lotes consolidados**. El último según la cola es el **092**, hasta el ID **4235**.
 
-El primer lote pendiente de consolidación es el **092** (Identifica el artículo, Gestión financiera) y comienza en el ID **4214**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **093** (Identifica el artículo, Recursos humanos) y comienza en el ID **4236**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -14,7 +14,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 
 El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 3536–3565, 3566–3587 y 3588–3607. En esos 107 IDs la posición de la clave repite el ciclo 4, 3, 2, 1. El patrón permite anticipar respuestas al recorrer el banco en su orden original. El encargo exige conservar tanto el orden como el literal y la posición de las claves. Si se autoriza una actuación posterior, puede evaluarse un orden de presentación aleatorio que mantenga los identificadores y el progreso almacenado.
 
-En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2. Las posiciones se conservaron.
+En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2 · lote 092, 3, 4, 1, 2. Las posiciones se conservaron.
 
 
 ## Cobertura por tema
@@ -37,7 +37,7 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 111 | 4 | 0 | 111 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 68 | 2 | 0 | 67 |
-| Identifica el artículo · Gestión financiera | 62 | 40 | 0 | 22 | 40 |
+| Identifica el artículo · Gestión financiera | 62 | 62 | 0 | 0 | 62 |
 | Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
 | Identifica el artículo · Global · Todas las normas | 33 | 0 | 0 | 33 | 0 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 0 | 0 | 200 | 0 |
@@ -137,6 +137,7 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 - [089](resultados/089.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 4095, 4096, 4097, 4100, 4101, 4102, 4103, 4104, 4105, 4107, 4108, 4109, 4110, 4111, 4112, 4113, 4114, 4115, 4116, 4117, 4118, 4119, 4120, 4122, 4123, 4125, 4126, 4127, 4128, 4130, 4131, 4132, 4133, 4134, 4135, 4137, 4138.
 - [090](resultados/090.json) · 30 aprobadas, 0 bloqueadas, 30 reescritas. IDs reescritos 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151, 4152, 4153, 4154, 4155, 4156, 4157, 4158, 4159, 4164, 4165, 4166, 4167, 4168, 4169, 4170, 4171, 4172.
 - [091](resultados/091.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4174, 4175, 4176, 4177, 4178, 4179, 4180, 4181, 4182, 4183, 4184, 4185, 4186, 4187, 4188, 4189, 4190, 4191, 4192, 4193, 4194, 4195, 4196, 4197, 4198, 4199, 4200, 4201, 4202, 4203, 4204, 4205, 4206, 4207, 4208, 4209, 4210, 4211, 4212, 4213.
+- [092](resultados/092.json) · 22 aprobadas, 0 bloqueadas, 22 reescritas. IDs reescritos 4214, 4215, 4216, 4217, 4218, 4219, 4220, 4221, 4222, 4223, 4224, 4225, 4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235.
 
 ## Preguntas bloqueadas
 
@@ -564,7 +565,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2001-24963](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-24963>) · 1 pregunta.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 11 preguntas.
 - [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 2 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 198 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 220 preguntas.
 - [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
