@@ -2,25 +2,17 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3172 de 4104** preguntas activas. Se han aprobado **3036**, bloqueado **136** y reescrito **2748**. Quedan **932** sin doble revisión consolidada.
+Doble revisión consolidada de **3199 de 4104** preguntas activas. Se han aprobado **3057**, bloqueado **142** y reescrito **2769**. Quedan **905** sin doble revisión consolidada.
 
-El registro contiene **84 lotes consolidados**. El último según la cola es el **084**, hasta el ID **3580**.
+El registro contiene **85 lotes consolidados**. El último según la cola es el **085**, hasta el ID **3607**.
 
-El primer lote pendiente de consolidación es el **085** (Contratos del Sector Público, Tema 1 · Especial · ¿Quién es quién en el sector público?) y comienza en el ID **3581**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **086** (Contratos del Sector Público, Tema 1 · Especial · Régimen jurídico y jurisdicción) y comienza en el ID **3608**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
 En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` mantiene la cita original.
 
 El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 3536–3565, 3566–3587 y 3588–3607. En esos 107 IDs la posición de la clave repite el ciclo 4, 3, 2, 1. El patrón permite anticipar respuestas al recorrer el banco en su orden original. El encargo exige conservar tanto el orden como el literal y la posición de las claves. Si se autoriza una actuación posterior, puede evaluarse un orden de presentación aleatorio que mantenga los identificadores y el progreso almacenado.
-
-## Lecturas guardadas para reanudar
-
-Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
-
-| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
-| --- | --- | ---: | ---: | --- |
-| [085](en-curso/085-primera-lectura.json) | Primera | 10 de 27 | 3590 | ID 3591 |
 
 
 ## Cobertura por tema
@@ -40,7 +32,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
-| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 60 | 20 | 27 | 60 |
+| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
@@ -136,6 +128,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [082](resultados/082.json) · 19 aprobadas, 1 bloqueadas, 19 reescritas. IDs reescritos 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2767, 2768, 2769, 2770, 2771, 2772, 2773, 2774, 2775, 2776, 2777.
 - [083](resultados/083.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 3501, 3502, 3503, 3504, 3505, 3506, 3507, 3508, 3509, 3510, 3511, 3512, 3513, 3514, 3515, 3516, 3517, 3518, 3519, 3520, 3521, 3522, 3523, 3524, 3525, 3526, 3527, 3528, 3529, 3530, 3531, 3534, 3536, 3537, 3538, 3539, 3540.
 - [084](resultados/084.json) · 23 aprobadas, 17 bloqueadas, 23 reescritas. IDs reescritos 3541, 3542, 3543, 3544, 3545, 3546, 3547, 3548, 3549, 3550, 3554, 3562, 3564, 3566, 3567, 3568, 3569, 3570, 3571, 3574, 3578, 3579, 3580.
+- [085](resultados/085.json) · 21 aprobadas, 6 bloqueadas, 21 reescritas. IDs reescritos 3581, 3586, 3588, 3589, 3590, 3591, 3592, 3593, 3594, 3595, 3596, 3597, 3599, 3600, 3601, 3602, 3603, 3604, 3605, 3606, 3607.
 
 ## Preguntas bloqueadas
 
@@ -275,6 +268,12 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 3575. La forma de fondo estatal sin personalidad solo asegura la inclusión en el sector público. El TACRC ha clasificado al Fondo de Restauración Ecológica y Resiliencia como Administración Pública por el artículo 3.2.b) pese a carecer de personalidad. El enunciado no aporta los datos que permiten excluir ese encuadre. Propuesta: «Una ley estatal crea un fondo sin personalidad jurídica, cuya única función es financiar en condiciones de mercado operaciones industriales y mercantiles. El fondo no tiene encomendada otra misión de interés general. ¿Qué categoría tiene el fondo conforme al artículo 3 de la LCSP?». Conservar «Sector público que no es poder adjudicador» en su posición original. [Lote 084](resultados/084.json)
 - ID 3576. La adscripción autonómica no resuelve la naturaleza, la finalidad, la dependencia ni la financiación del fondo. La interpretación que el TACRC aplicó al FRER se basa en el artículo 3.2.b), que no se limita al sector estatal. El enunciado no permite descartar que el fondo sea Administración Pública. Propuesta: «Una comunidad autónoma constituye un fondo sin personalidad jurídica que se dedica exclusivamente a respaldar operaciones mercantiles a precios de mercado. No tiene encomendada una misión de interés general ajena a esa actividad. ¿Qué categoría tiene el fondo según la LCSP?». Conservar «Sector público que no es poder adjudicador» en su posición original. [Lote 084](resultados/084.json)
 - ID 3577. La naturaleza de fondo y la financiación pública no excluyen la condición de Administración Pública. El TACRC aplicó el artículo 3.2.b) al FRER tras examinar su finalidad, vinculación y financiación, pese a su falta de personalidad. El enunciado no aporta esos datos para elegir una sola opción. Propuesta: «Un fondo público de financiación carece de personalidad jurídica y se destina exclusivamente a financiar ventas industriales en condiciones de mercado, sin otra misión encomendada. ¿En qué categoría de la LCSP se encuadra el fondo?». Conservar «Sector público que no es poder adjudicador» en su posición original. [Lote 084](resultados/084.json)
+- ID 3582. Bloqueo. Conocer que las dos sociedades fundadoras no son poderes adjudicadores permite excluir la condición de la asociación por el artículo 3.3.e. Falta precisar, sin embargo, para qué se creó la asociación y si algún poder adjudicador financia mayoritariamente su actividad, controla su gestión o designa la mayoría de su órgano de gobierno. Si concurriese una finalidad de interés general no mercantil y alguno de estos vínculos, podría ser poder adjudicador por la letra d. Propongo añadir que se creó solo para comercializar excedentes de las socias a precios de mercado y que ningún poder adjudicador ejerce esos vínculos. La clave y su posición se pueden conservar. [Lote 085](resultados/085.json)
+- ID 3583. Bloqueo. La asociación cumple el artículo 3.1.k y la naturaleza de sus fundadoras excluye el 3.3.e. La expresión «promoción mercantil» es insuficiente para saber si la asociación se creó para satisfacer necesidades generales no industriales o mercantiles y quién la financia o controla. Propongo describir una asociación que solo presta servicios de promoción comercial a sus miembros a precios de mercado, financiada por sus cuotas y sin control ni nombramientos de un poder adjudicador. Se conservarían el literal y la posición de la clave. [Lote 085](resultados/085.json)
+- ID 3584. Bloqueo. Las dos diputaciones aportan en conjunto el 60 % del capital; la pertenencia al sector público es inequívoca. Vender exclusivamente mercancías de consumo en competencia describe la actividad, pero no indica la finalidad constitutiva ni si opera con precios de mercado, finalidad lucrativa y asunción del riesgo económico. Podría haberse creado para asegurar un aprovisionamiento de interés general en condiciones no mercantiles pese a competir con otros operadores. Propongo especificar que se constituyó únicamente para vender al por menor con ánimo de lucro, fija sus precios en el mercado y asume pérdidas sin garantía pública. La clave se mantendría. [Lote 085](resultados/085.json)
+- ID 3585. Bloqueo. El 55 % público da pertenencia al sector público y el organismo autónomo satisface el vínculo de control, pero desarrollar una actividad industrial ordinaria no excluye que la entidad haya sido creada además para una necesidad general no industrial o mercantil. Propongo especificar que se constituyó para comercializar exclusivamente los productos de su propia actividad industrial con ánimo de lucro, a precios de mercado y asumiendo las pérdidas. Literal y posición de la clave quedarían intactos. [Lote 085](resultados/085.json)
+- ID 3587. Bloqueo. El artículo 3.1.k incorpora la asociación al sector público y el 3.3.e no se aplica si todos sus miembros quedan fuera de los poderes adjudicadores. La asociación podría reunir sin embargo los requisitos por sí misma conforme al 3.3.d; no se describe su objeto ni la financiación, gestión o nombramientos. Propongo precisar que sirve sólo para realizar compras comerciales conjuntas de sus socios y que ningún poder adjudicador financia mayoritariamente su actividad, controla su gestión o nombra a más de la mitad del órgano correspondiente. [Lote 085](resultados/085.json)
+- ID 3598. Bloqueo. Ser contratista de una universidad pública y carecer de participación y control públicos no descarta que la entidad haya sido creada para necesidades de interés general no mercantiles y reciba mayoritariamente subvenciones de poderes adjudicadores o de otros sujetos del sector público. Tampoco se explicitan los nombramientos. Propongo concretar que es una sociedad de limpieza a precios de mercado, con socios y administradores privados, que recibe únicamente el precio de los servicios prestados y no subvenciones. La respuesta y su posición quedarían intactas. [Lote 085](resultados/085.json)
 
 ## Fuentes consultadas
 
@@ -430,6 +429,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:52006XG1229(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29>) · 11 preguntas.
 - [EUR-Lex, CELEX:52009DC0699](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52009DC0699>) · 1 pregunta.
 - [EUR-Lex, CELEX:52020XG0131(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52020XG0131%2801%29>) · 2 preguntas.
+- [EUR-Lex, CELEX:61998CJ0380](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A61998CJ0380>) · 3 preguntas.
 - [EUR-Lex, CELEX:62003CJ0208](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62003CJ0208>) · 1 pregunta.
 - [EUR-Lex, CELEX:62006CJ0393](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62006CJ0393>) · 3 preguntas.
 - [EUR-Lex, CELEX:62024CA0418](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CA0418>) · 1 pregunta.
@@ -437,6 +437,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, ecli:ECLI:EU:C:2010:642](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642>) · 6 preguntas.
 - [EUR-Lex, oj:JOL_2011_091_R_0001_01](<https://eur-lex.europa.eu/legal-content/es/TXT/?uri=oj%3AJOL_2011_091_R_0001_01>) · 1 pregunta.
 - [EUR-Lex, oj:JOL_2013_300_R_NS0003](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003>) · 7 preguntas.
+- [EUR-Lex, ecli:ECLI:EU:C:1998:525](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?anchor=&uri=ecli%3AECLI%3AEU%3AC%3A1998%3A525>) · 1 pregunta.
 - [EUR-Lex, CELEX:11992E008](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A11992E008>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016M006](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A12016M006>) · 1 pregunta.
 - [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001>) · 6 preguntas.
@@ -449,7 +450,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
 - [EUR-Lex, CELEX:32021D0856](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32021D0856>) · 1 pregunta.
 - [EUR-Lex, CELEX:61996CJ0360_SUM](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM>) · 20 preguntas.
+- [EUR-Lex, CELEX:61998CJ0380](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61998CJ0380>) · 3 preguntas.
 - [EUR-Lex, CELEX:61999CJ0470](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470>) · 4 preguntas.
+- [EUR-Lex, ecli:ECLI:EU:C:2003:300](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300>) · 5 preguntas.
 - [EUR-Lex, OJ:C:2010:009E:0067:0068:ES:PDF](<https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2010%3A009E%3A0067%3A0068%3AES%3APDF>) · 1 pregunta.
 - [legissum:l33501](<https://eur-lex.europa.eu/summary/ES/legissum%3Al33501>) · 1 pregunta.
 - [eu-enlargement_es](<https://european-union.europa.eu/principles-countries-history/eu-enlargement_es>) · 10 preguntas.
@@ -507,6 +510,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [R24628-24896.pdf](<https://www.boe.es/boe/dias/1989/08/01/pdfs/R24628-24896.pdf>) · 1 pregunta.
 - [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
+- [BOE-A-1885-6627](<https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627>) · 5 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 25 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
 - [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 904 preguntas.
@@ -558,9 +562,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 26 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 51 preguntas.
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
-- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 13 preguntas.
+- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 14 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 715 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 742 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
 - [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
@@ -568,6 +572,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
 - [BOE-A-2021-8447](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447>) · 1 pregunta.
 - [BOE-A-2023-23537](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537>) · 2 preguntas.
+- [BOE-A-2023-7053](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053>) · 4 preguntas.
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 4 preguntas.
 - [BOE-A-2024-3790](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790>) · 2 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
@@ -659,6 +664,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [DOUE-L-1988-81332](<https://www.boe.es/buscar/doc.php?id=DOUE-L-1988-81332>) · 1 pregunta.
 - [DOUE-L-2008-80475](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2008-80475>) · 1 pregunta.
 - [DOUE-L-2011-80736](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736>) · 1 pregunta.
+- [DOUE-L-2014-80598](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80598>) · 3 preguntas.
 - [DOUE-L-2014-80922](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80922>) · 1 pregunta.
 - [DOUE-L-2017-82123](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82123>) · 1 pregunta.
 - [DOUE-L-2020-80111](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80111>) · 3 preguntas.

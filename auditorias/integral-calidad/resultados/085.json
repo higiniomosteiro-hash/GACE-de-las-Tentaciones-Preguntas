@@ -1,0 +1,272 @@
+[
+  {
+    "id": 3581,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo «PA» por hechos que muestran la naturaleza mercantil y aclaro que la forma es de derecho público. La vinculación autonómica permite distinguir la pertenencia al sector público de las otras dos categorías.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.g, 3.2.b y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, Korhonen y otros, C-18/01, apdos. 48–51 (https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300#page=19) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (LCSP, art. 3.1.g, 3.2.b y 3.3.d) | https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80598 (Directiva 2014/24/UE, considerando 10 y art. 2.1.4)",
+    "revision1": "La personalidad propia y la vinculación permiten aplicar 3.1.g. El supuesto excluye los requisitos de poder adjudicador del 3.3.d y, por tanto, los de Administración Pública del 3.2.b.",
+    "revision2": "La vinculación autonómica y la personalidad pública integran al ente en el sector. Sin creación para necesidades generales no mercantiles no es poder adjudicador y tampoco cumple el requisito de poder adjudicador del 3.2.b para Administración. Fuera del sector contradice la adscripción. «Sin requisitos de PA» entrega la respuesta.",
+    "huella": "d1195f1b3ce68e5ae2411436028b99db4a7eef2c74cc7871b437ef46abd84b7a"
+  },
+  {
+    "id": 3582,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. Conocer que las dos sociedades fundadoras no son poderes adjudicadores permite excluir la condición de la asociación por el artículo 3.3.e. Falta precisar, sin embargo, para qué se creó la asociación y si algún poder adjudicador financia mayoritariamente su actividad, controla su gestión o designa la mayoría de su órgano de gobierno. Si concurriese una finalidad de interés general no mercantil y alguno de estos vínculos, podría ser poder adjudicador por la letra d. Propongo añadir que se creó solo para comercializar excedentes de las socias a precios de mercado y que ningún poder adjudicador ejerce esos vínculos. La clave y su posición se pueden conservar.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.k y 3.3.d–e (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y k, y 3.3.d y e)",
+    "revision1": "La condición de sector público sí se deduce de los miembros conforme al apartado 1.k. Ser Administración Pública o estar fuera del sector público no encaja en el supuesto. Entre las dos opciones de sector público, la ausencia del supuesto de asociación de poderes adjudicadores no excluye la vía de calificación propia del 3.3.d.",
+    "revision2": "La asociación de sociedades públicas comprendidas en el art. 3.1.h queda incluida por la letra k. Sus miembros no son poderes adjudicadores y no activa la letra e. Si la asociación se crea para fines comerciales y carece de vínculo autónomo con un poder adjudicador, tampoco lo es por la letra d. No se convierte en Administración por asociarse.",
+    "huella": "a8b49c8fc80fbe2a33db54851414385f81d0497c067e79ba9c83c5204c560d51"
+  },
+  {
+    "id": 3583,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. La asociación cumple el artículo 3.1.k y la naturaleza de sus fundadoras excluye el 3.3.e. La expresión «promoción mercantil» es insuficiente para saber si la asociación se creó para satisfacer necesidades generales no industriales o mercantiles y quién la financia o controla. Propongo describir una asociación que solo presta servicios de promoción comercial a sus miembros a precios de mercado, financiada por sus cuotas y sin control ni nombramientos de un poder adjudicador. Se conservarían el literal y la posición de la clave.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.g y 3.1.k, 3.3.d–e (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, Korhonen y otros, C-18/01, apdos. 48–51 (https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300#page=19) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.g y k, y 3.3.d y e)",
+    "revision1": "La propia finalidad y dependencia de la asociación, además de la condición de las tres EPE, son decisivas en el supuesto residual del artículo 3.3.d. Las opciones de poder adjudicador sin ser Administración y sector público sin ser poder adjudicador no se distinguen con seguridad.",
+    "revision2": "Las entidades públicas empresariales forman parte del sector, y la asociación creada por ellas también. Ni las integrantes ni la asociación orientada a la promoción mercantil reúnen las notas del 3.3.d en el caso. Ninguna regla le atribuye naturaleza administrativa.",
+    "huella": "2b1c4ddd2f6d0c56c48fac6c8ea9ef8fcebcb6834e678712613267ee99835c40"
+  },
+  {
+    "id": 3584,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. Las dos diputaciones aportan en conjunto el 60 % del capital; la pertenencia al sector público es inequívoca. Vender exclusivamente mercancías de consumo en competencia describe la actividad, pero no indica la finalidad constitutiva ni si opera con precios de mercado, finalidad lucrativa y asunción del riesgo económico. Podría haberse creado para asegurar un aprovisionamiento de interés general en condiciones no mercantiles pese a competir con otros operadores. Propongo especificar que se constituyó únicamente para vender al por menor con ánimo de lucro, fija sus precios en el mercado y asume pérdidas sin garantía pública. La clave se mantendría.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, Korhonen y otros, C-18/01, apdos. 48–51 (https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300#page=19) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.a y h, y 3.3.d) | https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80598 (Directiva 2014/24/UE, considerando 10 y art. 2.1.4)",
+    "revision1": "La actividad descrita puede ser mercantil ordinaria o instrumentar una necesidad de interés general no mercantil con control público. Quedar fuera del sector público y ser Administración Pública no procede para esta sociedad. Las dos clasificaciones restantes dependen de la finalidad y condiciones que faltan.",
+    "revision2": "La participación conjunta de dos diputaciones al 60 % supera el umbral; la actividad exclusiva de venta de bienes de consumo, si constituye su finalidad fundacional, no satisface la prueba de necesidades generales no mercantiles. La sociedad tampoco es una de las Administraciones listadas. La mera competencia no resolvería sola la prueba.",
+    "huella": "ec6a8e4c27aacacf32674b034ef0cf4557b83df2224a159014315c970dea50c6"
+  },
+  {
+    "id": 3585,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. El 55 % público da pertenencia al sector público y el organismo autónomo satisface el vínculo de control, pero desarrollar una actividad industrial ordinaria no excluye que la entidad haya sido creada además para una necesidad general no industrial o mercantil. Propongo especificar que se constituyó para comercializar exclusivamente los productos de su propia actividad industrial con ánimo de lucro, a precios de mercado y asumiendo las pérdidas. Literal y posición de la clave quedarían intactos.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h, 3.2 y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, Korhonen y otros, C-18/01, apdos. 48–51 (https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300#page=19) y TJUE, BFI Holding, C-360/96, apdos. 52–55 y cita de Mannesmann, C-44/96, apdo. 25 (https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?anchor=&uri=ecli%3AECLI%3AEU%3AC%3A1998%3A525) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c y h, apartados 2 y 3.3.d)",
+    "revision1": "La respuesta depende del requisito material del artículo 3.3.d, que la actividad industrial por sí sola no desmiente. Las dos opciones plausibles son poder adjudicador sin condición de Administración o sector público sin ser poder adjudicador.",
+    "revision2": "El organismo autónomo está comprendido en 3.1.c y su participación pública superior al 50 % permite incluir la sociedad por h. El control público no suple la necesidad de un propósito general no mercantil para el 3.3.d. La forma societaria y la actividad descrita no la convierten en Administración.",
+    "huella": "d311c738859e6c68f15222262894db7ab2059e32680c0f15cddb10baec6d16a0"
+  },
+  {
+    "id": 3586,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el tipo de caso y sustituyo la conclusión «no satisface requisitos» por características que permiten aplicar la ley. Identifico la personalidad propia y el carácter mercantil de la actividad.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.g, 3.2.b y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, Korhonen y otros, C-18/01, apdos. 48–51 (https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300#page=19) | https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80598 Directiva 2014/24/UE, considerando 10 y art. 2.1.4 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.g, 3.2.b y 3.3.d)",
+    "revision1": "El supuesto de derecho público y dependencia local cumple 3.1.g. Las ventas a precios de mercado con riesgo propio, como única finalidad constitutiva, excluyen el requisito material del 3.3.d y la condición del 3.2.b.",
+    "revision2": "Una persona jurídica de derecho público dependiente de la diputación está en el sector. Si se creó para actividad mercantil y obtiene los ingresos principalmente de ventas de mercado, no concurren el carácter de poder adjudicador ni las condiciones adicionales de Administración del 3.2.b. Fuera del sector contradice la dependencia orgánica.",
+    "huella": "22737dd67e41971a9d84146375b3dd2765748613f369e15b5e93b9eb5c84ffcc"
+  },
+  {
+    "id": 3587,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. El artículo 3.1.k incorpora la asociación al sector público y el 3.3.e no se aplica si todos sus miembros quedan fuera de los poderes adjudicadores. La asociación podría reunir sin embargo los requisitos por sí misma conforme al 3.3.d; no se describe su objeto ni la financiación, gestión o nombramientos. Propongo precisar que sirve sólo para realizar compras comerciales conjuntas de sus socios y que ningún poder adjudicador financia mayoritariamente su actividad, controla su gestión o nombra a más de la mitad del órgano correspondiente.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.k y 3.3.d–e (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y k, y 3.3.d y e)",
+    "revision1": "La identificación de las sociedades miembro permite descartar que sea una asociación de poderes adjudicadores, pero no elimina una posible calificación individual conforme a la letra d. Por ello podrían proceder dos de las opciones originales.",
+    "revision2": "La asociación de sociedades mercantiles públicas es parte del sector por la letra k. Una asociación de estas integrantes no adquiere por esa vía carácter de poder adjudicador ni la naturaleza de Administración. Conviene descartar de forma expresa un título autónomo del 3.3.d.",
+    "huella": "f2a7b62c2e2355c6884c2db015158120546d11a3f7fd5940be8a14c210f292ed"
+  },
+  {
+    "id": 3588,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo la pregunta de clasificación y sitúo el dato de capital y control en un caso empresarial concreto. Expreso la ausencia de vínculos relevantes en la explicación.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y 3.1.j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y j, 3.2 y 3.3.d)",
+    "revision1": "Capital privado, actividad mercantil y ausencia de financiación, control y nombramientos públicos excluyen las vías previstas de integración. Por ello no puede ubicarse en ninguna de las tres alternativas de sector público.",
+    "revision2": "No hay participación pública ni control alternativo societario, ni dependencia por financiación, gestión o nombramientos. Ninguna Administración ni poder adjudicador dirige la sociedad. La titularidad íntegra de particulares no excluye sola todo título, pero los datos negativos del caso sí lo hacen.",
+    "huella": "af0cfbb0e7080344d2fc5714a16697fead39cb0b24c8968b38ec90479f8f9631"
+  },
+  {
+    "id": 3589,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo una descripción genérica por hechos sobre fundadores, financiación y gestión que permiten comparar los apartados j y k.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.j–k (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.j y k, y 3.3.d y e)",
+    "revision1": "No la constituyen entidades públicas y no existe financiación mayoritaria, control o nombramientos públicos. Por tanto no encajan las categorías de sector público, poder adjudicador o Administración Pública.",
+    "revision2": "Integrantes particulares no convierten la asociación en una asociación del sector o de poderes adjudicadores. Aunque una asociación pueda tener fines de interés general, sin financiación mayoritaria, control o nombramientos públicos no basta para j o d. No se trata de una Administración.",
+    "huella": "f64a5343cc2926c89fc4cc93fcdaadbabdc3f17af426d0fc164893d61e43a5cf"
+  },
+  {
+    "id": 3590,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo en el enunciado la constitución, el patrimonio, los votos y el control para aplicar el test de fundaciones públicas y el supuesto residual.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.e y 3.1.j, 3.3.b y d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.e, sus tres criterios alternativos, art. 3.1.j y art. 3.3.b y d)",
+    "revision1": "Una fundación puede ser pública por cualquiera de los requisitos alternativos del artículo 3.1.e. Ninguno concurre y tampoco hay dependencia pública por el 3.1.j.",
+    "revision2": "La dotación y patrimonio privados, el patronato privado y la falta de dependencia excluyen los tres criterios alternativos de fundación pública y la cláusula residual. Una fundación privada sin esos vínculos no es un poder adjudicador ni una Administración por su forma.",
+    "huella": "f3917a99a077f87ec5288e903ef7cd9bfb4bd109d755392984b38b330985abd4"
+  },
+  {
+    "id": 3591,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el formato de memoria y ubico el caso en la diferencia entre empresario licitador y entidad contratante. Elimino la introducción sobre el opositor.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Ley 9/2017, art. 65.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3, ámbito subjetivo de entidades contratantes) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65 (personas naturales que pueden ser contratistas)",
+    "revision1": "Una persona física que concurre como profesional por cuenta propia puede ser contratista conforme al artículo 65. La presentación de una oferta no la encuadra en ninguna de las categorías del artículo 3.1.",
+    "revision2": "El empresario individual actúa como licitador persona física, no como ente contratante del sector. Su participación no lo convierte en Administración, poder adjudicador no administrativo ni otro ente público. La eventual adjudicación tampoco cambia esa conclusión.",
+    "huella": "96d27806cbafa70084d14e7ee8c59cd63812038743b4232ca7442ff6081f5a24"
+  },
+  {
+    "id": 3592,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencio el papel del contratista del de la entidad contratante y especifico explotación, capital y financiación como hechos del caso.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Ley 9/2017, art. 65.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1, 2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65 (aptitud de contratistas) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61998CJ0380#page=12 (STJUE University of Cambridge, aps. 21 y 24–25)",
+    "revision1": "La empresa presta el servicio a cambio del precio y conserva capital y control privados. La adjudicación no activa la participación, el control ni ninguna categoría del artículo 3.1.",
+    "revision2": "La empresa de limpieza es contratista del ayuntamiento. El contrato y el precio no crean participación pública, control de gestión, designación de administradores ni financiación estructural. No entra en las tres categorías de entidades públicas del caso.",
+    "huella": "1104fe3a773c1deaff7a463544b533c52d279c88b7ce4f37f3b378a14b586ab4"
+  },
+  {
+    "id": 3593,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Concreto quién subcontrata y paga a la empresa para distinguir correctamente contratista principal, subcontratista y entidad pública contratante.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Ley 9/2017, art. 215.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a215) y art. 216.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a216) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a215 (art. 215.1 y 4, relación de subcontratación)",
+    "revision1": "El subcontratista se obliga frente al contratista principal. La obra pública no determina que el subcontratista privado forme parte del sector público.",
+    "revision2": "Subcontratar una parte de una obra vincula normalmente a la empresa con el contratista principal. No le otorga personalidad administrativa ni poder adjudicador ni la integra en el sector por sí solo.",
+    "huella": "9a43b89b3722d11158c421bcdfa508875a8a1ad044095542d03fa96959039a1c"
+  },
+  {
+    "id": 3594,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uso hechos sobre organización y financiación de la universidad en lugar de decir que no reúne otros supuestos del artículo 3.1.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.c y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, University of Cambridge, C-380/98, apdos. 21 y 24 (https://eur-lex.europa.eu/legal-content/ES/TXT/?qid=1782838894500&uri=CELEX%3A61998CJ0380) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c y j, art. 3.2.a y art. 3.3.d)",
+    "revision1": "El artículo 3.1.c incluye las universidades públicas. Esta es privada y se financia y gobierna privadamente, por lo que tampoco se integra por el supuesto residual del 3.1.j.",
+    "revision2": "El art. 3.1.c se refiere a universidades públicas. La docencia universitaria no basta para una privada y sin financiación pública mayoritaria, control o nombramientos tampoco entra por la cláusula residual. No corresponde ninguna de las tres categorías de entidades integradas.",
+    "huella": "a8a7de542c693dd5fcc6a373a53a511b28820b550f9619af91e6f0ed803e5ba5"
+  },
+  {
+    "id": 3595,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el 49 % y describo hechos de control mediante votos y nombramientos. Preciso el objeto mercantil para descartar el supuesto residual.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Código de Comercio, art. 42.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y j, art. 3.3.d) | https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42 (art. 42, criterios de control de grupo) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053#a4 (art. 4 y derogatoria única.a de la Ley 6/2023)",
+    "revision1": "La participación inferior al 50 % no es suficiente por sí misma. El caso sitúa los votos y el nombramiento del órgano de administración en manos privadas y no describe una finalidad de interés general no mercantil.",
+    "revision2": "Con 49 % de aportación de la comunidad y sin control societario no entra por la letra h. La aportación minoritaria no acredita las condiciones residuales. Tampoco es Administración ni poder adjudicador por su sola participación minoritaria.",
+    "huella": "b0481592bc1e871d7e3e2e0b1dc0b17b77e828f1b6bb89af19655eddd4050ac5"
+  },
+  {
+    "id": 3596,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el 50 % exacto y se concretan los votos, los nombramientos y los pactos para aplicar la condición alternativa de control.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Código de Comercio, art. 42.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h, umbral superior a 50 % y posible control | art. 3.1.j) | https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42 (art. 42) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053#a4 (art. 4 y derogatoria única.a de la Ley 6/2023)",
+    "revision1": "El 50 % exacto no es una participación superior al 50 %. Sin control u otro supuesto legal no procede ninguna categoría del sector público.",
+    "revision2": "El 50 % exacto no es superior al 50 %. Sin control efectivo por votos o nombramientos ni otro título de integración, no entra en el sector y no alcanza ninguna categoría de órgano contratante público.",
+    "huella": "f440e0d7bf7fce73058e85cdf3abed30195a41b83a9c237058756edde21b97b7"
+  },
+  {
+    "id": 3597,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Doy hechos separados sobre aportaciones fundacionales, patrimonio permanente, votos y dependencia, con un supuesto de interés general que exige aplicar los requisitos legales.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.e y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.e, 1.º a 3.º, y j | art. 3.3.b y d)",
+    "revision1": "Ninguno de los tres supuestos alternativos de fundación pública concurre. Incluso si satisface necesidades de interés general, faltan financiación pública mayoritaria, control o nombramientos públicos para el supuesto residual.",
+    "revision2": "No hay aportación pública mayoritaria ni mayoría de votos públicos, pero el supuesto debe descartar también que el patrimonio proceda mayoritariamente de bienes o derechos públicos aportados o cedidos permanentemente. Sin ninguno de los tres criterios y sin la dependencia residual, se descartan Administración, poder adjudicador y entidad pública no adjudicadora.",
+    "huella": "e2ede5b5f8f95f6b639bf652882513255e9f54b2e7477de365a6666da3b37062"
+  },
+  {
+    "id": 3598,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. Ser contratista de una universidad pública y carecer de participación y control públicos no descarta que la entidad haya sido creada para necesidades de interés general no mercantiles y reciba mayoritariamente subvenciones de poderes adjudicadores o de otros sujetos del sector público. Tampoco se explicitan los nombramientos. Propongo concretar que es una sociedad de limpieza a precios de mercado, con socios y administradores privados, que recibe únicamente el precio de los servicios prestados y no subvenciones. La respuesta y su posición quedarían intactas.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, arts. 3.1.h y j, y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, University of Cambridge, C-380/98, apdos. 21 y 24 (https://eur-lex.europa.eu/legal-content/ES/TXT/?qid=1782838894500&uri=CELEX%3A61998CJ0380) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c, h y j, apartados 2 y 3) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61998CJ0380#page=12 (STJUE University of Cambridge, aps. 21 y 24–25)",
+    "revision1": "El precio por servicios no prueba financiación institucional, pero el supuesto no dice que sea lo único que recibe. La falta de datos de financiación, objeto y nombramientos deja abiertas la exclusión y la posible integración por la letra j, con eventual condición de poder adjudicador por 3.3.d.",
+    "revision2": "La universidad pública está dentro del sector, pero su contratista no comparte su condición por prestar servicios. El precio es contraprestación y no acredita dependencia estructural, participación accionarial ni nombramientos. Ninguna de las clases públicas le corresponde.",
+    "huella": "884418eff029cfeacd947bcd0f7234a869d3cfc7c84bbbc89611cee0a3e24fdf"
+  },
+  {
+    "id": 3599,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclaro que los pagos se abonan como contraprestación de actos asistenciales concretos, y descarto otras formas de dependencia. El caso permite distinguir precio y financiación pública.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y TJUE, University of Cambridge, C-380/98, apdos. 21 y 24 (https://eur-lex.europa.eu/legal-content/ES/TXT/?qid=1782838894500&uri=CELEX%3A61998CJ0380) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y j, 3.2 y 3.3.d) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61998CJ0380#page=12 (STJUE University of Cambridge, aps. 21 y 24–25)",
+    "revision1": "La contraprestación concreta no demuestra dependencia financiera, y el supuesto excluye participación y dependencia públicas. La prestación de servicios sanitarios no convierte por sí sola el hospital en entidad pública.",
+    "revision2": "El interés sanitario y cobrar contratos públicos no acreditan por sí mismos una posición pública. En términos del caso, el precio negociado responde a prestaciones contractuales y no es financiación que genere dependencia por sí. Descartada ésta y la participación, no cabe Administración, poder adjudicador ni otra entidad del sector.",
+    "huella": "bebf725fb605de3e76d97dacc737d9b6309f1ea2c09e60093b9ad5cb0282d6d7"
+  },
+  {
+    "id": 3600,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Expreso la actividad aseguradora privada mediante el cobro de primas e identifico la ausencia de colaboración con la Seguridad Social. Distingo dos clases de mutuas en la explicación.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.f y j, y 3.3.c (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.f y 3.3.c, categorías de mutuas, y criterios generales) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a81 (art. 81, autorización y registro)",
+    "revision1": "La inclusión expresa y la calificación como poder adjudicador se refieren a las mutuas colaboradoras con la Seguridad Social. La mera forma mutual aseguradora no da lugar a dicha inclusión.",
+    "revision2": "La inclusión expresa se refiere a mutuas colaboradoras con la Seguridad Social. Una aseguradora privada sin colaboración ni otros vínculos públicos no es Administración, poder adjudicador ni entidad del sector. La denominación «mutua» por sí sola no determina la categoría.",
+    "huella": "46deacf71459d9f72c99d3dc60c053c01da445e273796e64410d827ea47b7282"
+  },
+  {
+    "id": 3601,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que la participación municipal minoritaria no se acompaña de control sobre los votos, la gestión ni los nombramientos.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Código de Comercio, art. 42.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.a, h y j, y art. 3.3.d) | https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42 (art. 42) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053#a4 (art. 4)",
+    "revision1": "El 10 % no alcanza el umbral. El municipio designa a un miembro de cinco y carece de otras facultades de control. La actividad comercial y el vínculo minoritario no justifican las otras tres opciones.",
+    "revision2": "El 10 % municipal se computa para el capital, pero no es mayoría y no da control en el supuesto. No concurre finalidad de interés general no mercantil con dependencia que funde la cláusula residual. Municipio y sociedad no comparten categoría administrativa ni de poder adjudicador por la participación.",
+    "huella": "1d2d3ca4eecd221554c548c424274c8828ce73dc8e5d96633fe3c364160b1a0b"
+  },
+  {
+    "id": 3602,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Retiro el dato que anticipaba el veredicto jurídico y explicito fundadores, financiación, control y nombramientos con hechos deportivos concretos.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.j y k (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.j y k, y art. 3.3.d y e)",
+    "revision1": "La asociación no fue constituida por entidades del sector público. Las cuotas y precios privados y el gobierno por sus socios excluyen las formas de dependencia requeridas en el artículo 3.1.j.",
+    "revision2": "La actividad deportiva no da por sí sola el carácter de entidad del sector, y la venta de servicios tampoco lo concede. No la constituyen entes públicos, no consta que un sujeto público financie la mayoría, controle o nombre y no es Administración. «No reúne ningún criterio» anticipa la solución.",
+    "huella": "e218771fa70a03c7a8ed3f791671c98684bbd68eeaf3d0d876cc2974b060480a"
+  },
+  {
+    "id": 3603,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que la participación en el procedimiento se produce como oferente y que la gestión de la empresa permanece privada.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Ley 9/2017, art. 65.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3, entidades contratantes) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65 (licitador o contratista)",
+    "revision1": "Presentar ofertas no otorga naturaleza pública. Sin titularidad, control o financiación públicos, una empresa comercial no adquiere la condición de Administración Pública, poder adjudicador o entidad del sector público.",
+    "revision2": "La sociedad de particulares interviene en la licitación del Estado como candidata al contrato y no como poder adjudicador, Administración ni entidad pública no adjudicadora. No hay participación pública o dependencia que la incluya.",
+    "huella": "b90dbb55146ca3fa7c2951a84821369a4efd52ccfbd02e47d0461c935b28cc52"
+  },
+  {
+    "id": 3604,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hago verificable el control privado mediante los votos y los nombramientos. Mantengo el reparto de capital 40/60 y una actividad mercantil sin otro motivo de integración.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Código de Comercio, art. 42.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y j, 3.3.d) | https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42 (art. 42) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053#a4 (art. 4)",
+    "revision1": "La participación pública del 40 % no supera el umbral y no hay control público de grupo. Tampoco aparece una necesidad general no industrial o mercantil.",
+    "revision2": "El 40 % público no supera el umbral. La letra h puede operar sin mayoría de capital si hay control societario, pero el supuesto dice que corresponde a particulares. Tampoco se activa la cláusula residual ni adquiere la condición de Administración o poder adjudicador.",
+    "huella": "28182f651f10aab3e29e6433827bd33b139e547d9466a841e9b557c76bd6873e"
+  },
+  {
+    "id": 3605,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se trata de una subvención corriente minoritaria, ajena al patrimonio fundacional permanente. Explicito origen patrimonial, votos y gestión en lugar de negar genéricamente los criterios.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.e y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.e, 1.º a 3.º, y j | art. 3.3.b y d)",
+    "revision1": "La subvención minoritaria no equivale a aportación mayoritaria ni al patrimonio público permanente. Con control y patronato privados, tampoco activa el supuesto residual de dependencia.",
+    "revision2": "Una subvención de cuantía minoritaria no acredita aportación fundacional mayoritaria, patrimonio de origen público permanente superior al 50 % ni mayoría de votos públicos. Aun si persigue un fin de interés general, sin financiación mayoritaria o control público tampoco entra por la cláusula residual. No corresponde ninguna categoría interna del art. 3.",
+    "huella": "b05d70c7b1c1c3a2cae06069bf645b4d9e3fd9ec9b592fa73c3a8722af0bf52d"
+  },
+  {
+    "id": 3606,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo un caso de memoria sobre un proveedor persona física e identifico el pago como precio de un suministro concreto.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) y Ley 9/2017, art. 65.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a65 (personas físicas contratistas)",
+    "revision1": "Quien factura es un profesional por cuenta propia y no una entidad contratante. El organismo autónomo sí integra el sector público, pero el proveedor no adquiere la misma naturaleza por cobrarle un suministro.",
+    "revision2": "El autónomo que suministra y factura actúa como proveedor individual de un organismo autónomo, sin adquirir el estatuto de éste. No encaja en Administración, poder adjudicador ni ente público no adjudicador.",
+    "huella": "b8f959b150b3d70831f984eec0dce730b27f77ce4d0a2135154393b92da3cb1b"
+  },
+  {
+    "id": 3607,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Concreto capital, derecho de voto, nombramientos y financiación con un supuesto de sociedad anónima para que la clasificación resulte de hechos y no de la mención genérica a que es privada.",
+    "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h y j, 3.2 y 3.3.d) | https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627#a42 (art. 42)",
+    "revision1": "No hay participación ni control por sujetos públicos y los ingresos proceden de su actividad comercial. La forma de sociedad anónima no determina pertenencia al sector público.",
+    "revision2": "Ningún accionista pertenece al sector, y no consta control, financiación mayoritaria ni nombramientos públicos que activen otra vía. La sociedad anónima no se convierte en Administración, poder adjudicador ni otra entidad pública por su actividad comercial. «Financiación pública relevante» es impreciso frente a «mayoritaria».",
+    "huella": "228c02ab0436e26a4507a1be3b876ab20765ce7fbdc50041f8928b8c88b977aa"
+  }
+]
