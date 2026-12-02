@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3823,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso distingue profesión de procedencia y actividad durante el mandato. Se mejoran las alternativas sobre el alcance de la incompatibilidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — CE, arts. 159.2 y 159.4. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve — LOTC, art. 19.1, causa séptima. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, 18 y 19.1.7.º; CE art. 159.2 y 159.4). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE art. 159.2 y 159.4).",
+    "revision1": "El ejercicio profesional de la abogacía es incompatible aunque solo se presten servicios extrajudiciales o en otros órdenes jurisdiccionales. La ley tampoco lo permite con una autorización del Pleno. La explicación distingue el acceso al Tribunal de las incompatibilidades del mandato.",
+    "revision2": "Haber sido abogado permite pertenecer a una de las profesiones de acceso, pero ejercer abogacía durante el mandato es incompatible. El veto no depende de la materia de los clientes ni del tribunal ante el que actúe. La cuarta opción confunde acceso e incompatibilidad y añade un absoluto fácilmente descartable.",
+    "huella": "a221a558276c7a007a018ff5c27314d29b10db8862652f808fc086888eef9e2a"
+  },
+  {
+    "id": 3824,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen consecuencias próximas a la toma de posesión y a la situación del candidato. Se precisa en la explicación que la consecuencia es la no aceptación del cargo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve — LOTC, art. 19.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve (LOTC, 19.2).",
+    "revision1": "El plazo de diez días corre desde la propuesta. Su transcurso sin cese no suspende ni remite la incompatibilidad al día de la toma de posesión ni abre un plazo de subsanación. La ley tiene el cargo por no aceptado.",
+    "revision2": "Cumplidos diez días desde la propuesta sin cesar en la actividad incompatible, se entiende que la persona no acepta. Ni se prorroga el plazo ni hay sanción patrimonial o suspensión automática de la actividad. Los tres efectos alternativos tienen naturalezas diferentes y la sanción pecuniaria es distante.",
+    "huella": "d78263c05b4583bc7310363cb6463d86b7593bef459f9903d6e002d5dc57d224"
+  },
+  {
+    "id": 3825,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se eliminan opciones enfáticas y se contrasta antigüedad y edad con la suplencia del Pleno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — LOTC, art. 7.2 y 7.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — art. 6.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 7.2 y 7.3).",
+    "revision1": "En la Sala Primera preside su magistrado de mayor antigüedad y, en igualdad, el de mayor edad. El vicepresidente es suplente preferente en el Pleno, la edad sola no rige y el Pleno no nombra suplente para cada ausencia.",
+    "revision2": "La Sala Primera se cubre por antigüedad y subsidiariamente edad; el vicepresidente preside la Segunda. Ni la inversión de criterios ni una designación puntual del Pleno responden al artículo, y «en todo caso» del primer distractor delata su límite.",
+    "huella": "a7ce75d3007cf3dbd21e48710b3e5d75594eb5393c181fa499e014666cbf7e10"
+  },
+  {
+    "id": 3826,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica a A y B como los dos miembros más antiguos disponibles y se evita usar nueve años exactos de mandato para el ejemplo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — LOTC, art. 7.1 y 7.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — art. 6.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 7.1 y 7.2).",
+    "revision1": "En la Sala Primera, ocho años frente a seis hacen prevalecer a A. La mayor edad de B no desempata cuando las antigüedades son distintas. Tampoco se requiere acuerdo del Pleno ni procede la suplencia por el vicepresidente que rige para el Pleno.",
+    "revision2": "Entre A y B debe prevalecer A por antigüedad, incluso siendo menor; la edad solo desempata. La designación del Pleno y la intervención del vicepresidente no son el sistema de esta Sala. El supuesto no dice que A y B sean los magistrados disponibles de mayor antigüedad entre los miembros presentes.",
+    "huella": "dc9591c6db07a4c164e91e1a178dc3dc9ca3a50379e8e805f1a68d1be2ca9a80"
+  },
+  {
+    "id": 3827,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se limita la pregunta a los integrantes de la Sala Segunda y se ofrecen métodos de selección comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — LOTC, art. 7.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 7.3).",
+    "revision1": "Ante la ausencia del vicepresidente, preside quien tenga mayor antigüedad y, si hay empate, mayor edad. La edad preferente, la elección de la Sala y la prelación por turno carecen de apoyo en el precepto.",
+    "revision2": "La regla de la Sala Segunda ordena antigüedad seguida de edad. Las otras opciones trasladan al presidente de otra Sala, invierten criterios o introducen designación del Pleno. La palabra «siempre» simplifica indebidamente el descarte de una de ellas.",
+    "huella": "3f9012254ee853ea0bf384407b25edb822293d68da9afc0a893f15c123720b63"
+  },
+  {
+    "id": 3828,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones exponen una regla para cada órgano y comparan las combinaciones entre vicepresidente y magistrados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — LOTC, art. 6.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — art. 7.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 6.2 y 7.2). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto (LOTC art. 6.2).",
+    "revision1": "Sin el presidente, el vicepresidente es el primer suplente del Pleno. En Sala Primera, el criterio inicial es antigüedad. Aplicar una única regla en ambos órganos o intercambiar sus reglas no refleja los arts. 6.2 y 7.2.",
+    "revision2": "Primero el vicepresidente en Pleno; en Sala Primera la regla es el magistrado de la Sala más antiguo. La opción de vicepresidente para ambas extiende indebidamente el Pleno, la de secretario no tiene base y la última intercambia los órdenes. La respuesta más extensa destaca.",
+    "huella": "cdc8be5c3aa8ab3af574cb1869295b50fb6af1d85d0a0f7a10f08c053d19c261"
+  },
+  {
+    "id": 3829,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que la súplica procede en el caso y se iguala el nivel de detalle temporal de las alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres — LOTC, art. 93.1 y 93.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres (LOTC, 93.1 y 93.2).",
+    "revision1": "La aclaración debe pedirse en dos días desde la notificación de la sentencia y la súplica en tres días. Las otras opciones invierten los plazos, aplican dos días a ambos o trasladan a la aclaración el plazo de tres días.",
+    "revision2": "La aclaración de sentencia corre dos días desde la notificación y la súplica procedente tiene tres. La permuta 3/2 y los pares 2/2 y 10/10 son incompatibles con la ley, pero el supuesto no dice si contra ese auto procede la súplica y solo la clave explicita el inicio desde notificación.",
+    "huella": "3fa21ddbf241df4a397b1b3889fc6b655542dda56d87514b69843442f9347859"
+  },
+  {
+    "id": 3830,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones admiten la gratuidad y divergen sobre los criterios de imposición de costas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaycinco — LOTC, art. 95.1 y 95.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaycinco (LOTC, 95.1 y 95.2).",
+    "revision1": "El Tribunal puede imponer costas a quien sostuvo posiciones infundadas con temeridad o mala fe. La sola desestimación, la condición de demandante o el mero rechazo de diligencias no son el criterio legal, tal como aclara la explicación.",
+    "revision2": "La gratuidad general convive con costas para posiciones infundadas en las que haya temeridad o mala fe. No hay automatismo por desestimar, prohibición absoluta de costas ni un requisito penal. La clave es la única que ofrece un criterio procesal matizado y su longitud destaca.",
+    "huella": "0fb17948119401bef521e95e1decb28118561a3c8a1d441a9e41705a8b8d60db"
+  },
+  {
+    "id": 3831,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro intervalos tienen estructura y escala homogéneas y la pregunta distingue la sanción pecuniaria de las costas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaycinco — LOTC, art. 95.2 y 95.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaycinco (LOTC, 95.3 y 95.4).",
+    "revision1": "La sanción posible comprende de 600 a 3.000 euros. Las franjas 300 a 1.500, 1.000 a 6.000 y 600 a 6.000 no coinciden con los extremos legales. La explicación separa esta sanción de las costas.",
+    "revision2": "El intervalo de la sanción es de 600 a 3.000 euros ante temeridad o abuso de derecho al formular esos recursos. Las tres franjas alternativas se solapan y se presentan igual. La explicación separa bien la sanción de las costas.",
+    "huella": "e1a6113f6a56964d33fcd4c4390798bb232973203649af0b1a09f2c27433d485"
+  },
+  {
+    "id": 3832,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de objeción a la aclaración y se comparan instituciones procesales cercanas en lugar de una apelación inverosímil.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 — CE, art. 164.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres — LOTC, art. 93.1 y 93.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventaytres (LOTC, 93.1; CE art. 164.1). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 (CE art. 164.1).",
+    "revision1": "La objeción es incorrecta porque la LOTC permite aclarar a petición de parte dentro de dos días. La aclaración no es un recurso, no exige acuerdo de todas las partes y no es una súplica del fiscal contra la sentencia.",
+    "revision2": "La irrecurribilidad no impide pedir aclaraciones en dos días desde la notificación. Equipararla a un recurso o negar toda actuación posterior es falso. La apelación ante Sala Segunda no es una salida plausible frente a la sentencia.",
+    "huella": "affcb8eb49a0b58215778bcb16cb989c1c78179c3a79d9c0c52179454bb21bc2"
+  },
+  {
+    "id": 3833,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen los absolutos por distintos órganos y momentos de atribución, con una única regla válida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez — LOTC, art. 10.1.b. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo — art. 8.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez (LOTC, 10.1.b).",
+    "revision1": "Cuando se trata de mera aplicación de doctrina, cabe que el Pleno defiera el recurso a una Sala en la admisión. La Sección no puede atribuirlo por sí, y ni una petición de la Sala ni la conclusión de alegaciones sustituyen el momento previsto.",
+    "revision2": "En asuntos de mera aplicación de doctrina cabe atribución por el Pleno a una Sala en la admisión. La Sección ni atribuye por sí sola ni la Sala es órgano exclusivo; la regla de competencia plenaria admite esta excepción. Los absolutos de dos distractores facilitan desecharlos.",
+    "huella": "763795ccec3c6cbb286ec3806993b7067922f4bc447e266902837dd450c48f28"
+  },
+  {
+    "id": 3834,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acortan los distractores para que la clave no pueda inferirse por la longitud y se identifican intervinientes verosímiles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez — LOTC, art. 10.1.b. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo — art. 8.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez (LOTC, 10.1.b y 8.2). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo (LOTC art. 8.2).",
+    "revision1": "El Pleno indica la doctrina al atribuir el recurso a la Sala, aunque una Sección participe en la admisión, la Sala lo resuelva y el órgano recurrente pueda alegar doctrina en la demanda.",
+    "revision2": "Al atribuir el recurso, el Pleno ha de señalar la doctrina aplicable. La Sección puede intervenir en admisión, la Sala aplica la doctrina dada y la parte puede alegarla, pero ninguna cumple esa designación. El formato de nombres internos y funcionales es suficiente si se evita «por libre elección».",
+    "huella": "dcd4ee22bf25eca1b2a0a32bafaaade82076409ee3edc12336d9c8328c9f4bef"
+  },
+  {
+    "id": 3835,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen los distractores externos por vías internas plausibles y se evita que se descarte la modificación sin comunicar al Pleno por la sola redacción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atrece — LOTC, art. 13. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aonce — LOTC, art. 11. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atrece (LOTC, 13).",
+    "revision1": "Apartarse de un precedente exige someter la cuestión a decisión del Pleno. Una decisión de la propia Sala, de la otra Sala o conjunta entre ambas Salas no cumple el cauce.",
+    "revision2": "Si la Sala considera necesario apartarse de doctrina precedente, debe someter el asunto al Pleno. No cambia por sí sola la doctrina, ni el Supremo autoriza ni Fiscalía decide. Las alusiones a órganos externos delatan dos distractores.",
+    "huella": "8e0f75cf87002af47e2b5deed31a57a1ca9dc0184c1de848af07a96e9e13597c"
+  },
+  {
+    "id": 3836,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro enunciados proponen repartos entre Pleno y Salas con detalle similar, en lugar de asignar cuestiones al Gobierno o a órganos externos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez — LOTC, art. 10.1.c. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adoce — art. 12. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez (LOTC, 10.1.c).",
+    "revision1": "El Pleno conoce de las que se reserva y las demás pasan a las Salas, con turno objetivo. No es precisa solicitud de Sala, tampoco hay competencia plenaria universal y el turno no determina los asuntos reservados al Pleno.",
+    "revision2": "El Pleno se reserva ciertas cuestiones y el resto va a Salas por turno objetivo. No corresponden todas a Secciones ni son planteadas por el Gobierno. Dos respuestas exclusivas y la única opción que distribuye funciones anticipan la solución.",
+    "huella": "b1b2b710f9916eb8b56e82b44d219b7550218fcf23c9bd76c489a5bb3f85d143"
+  },
+  {
+    "id": 3837,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan las remisiones a reglas de legitimación de distintos procedimientos constitucionales, con extensiones similares.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve — LOTC, art. 79.2 y 79.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos — art. 32. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 — CE, art. 162.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, 79.3 y 32; CE art. 162.1.a). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE art. 162.1.a).",
+    "revision1": "El art. 79.3 remite específicamente a la legitimación para recurrir Estatutos de Autonomía. Tener legitimación para amparo, para conflictos Estado-comunidades autónomas o para solicitar control previo de tratados no cumple por sí esa remisión.",
+    "revision2": "La legitimación previa se remite a la del recurso contra el estatuto. El Gobierno como tal no monopoliza la acción, Fiscalía no está en la lista y los senadores no están excluidos. La clave destaca como fórmula general frente a tres combinaciones excluyentes.",
+    "huella": "448c41cba725ddf79781453633465d37abdc5195086276ece872c5c2c2738b7c"
+  },
+  {
+    "id": 3838,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones detallan la legitimación propia de ambos órganos, sin añadir exclusiones ajenas a esa comparación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve — LOTC, art. 79.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos — art. 32.1.b. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 — CE, art. 162.1.a y 162.1.b. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, 32.1.b, 46 y 79.3; CE art. 162.1.a y b). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.1.b). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis (LOTC art. 46). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE art. 162.1).",
+    "revision1": "El Defensor está legitimado para recurrir un Estatuto y para su recurso previo. El Fiscal tiene legitimación propia en amparo, no en ese procedimiento. Son incorrectas las combinaciones que atribuyen legitimación al fiscal o que la niegan al defensor.",
+    "revision2": "El Defensor está legitimado en el recurso previo estatutario y el Fiscal lo está para amparo, no para el previo. Las cuatro permutaciones de legitimación son distintas, pero la última añade una restricción que se excluye por conocimiento independiente.",
+    "huella": "0134e3e8423105d886edf6c1c23813b2b1e1e244ddfdd9a7f3d20cd883f3be99"
+  },
+  {
+    "id": 3839,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas vinculan de modo comparable la condición del Defensor con el plazo o hito de publicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve — LOTC, art. 79.3 y 79.4. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos — art. 32.1.b. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve (LOTC, 32.1.b, 79.3 y 79.4). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.1.b).",
+    "revision1": "El Defensor está legitimado para recurrir dentro de los tres días desde la publicación del texto aprobado en el Boletín Oficial de las Cortes Generales. Los diez días y la publicación en el BOE no coinciden con la regla. La opción de tres días desde la publicación parlamentaria falla si niega la legitimación del Defensor.",
+    "revision2": "El Defensor puede recurrir en tres días desde la publicación del texto aprobado en el Boletín Oficial de las Cortes Generales. Seis meses es plazo del Tribunal para resolver y la entrada en vigor no se espera. La combinación de firmas no condiciona al Defensor. La clave larga tiene la única fecha completa.",
+    "huella": "d652b361a24da42751cdba7781dd54f1b24750899a39fdad1cb0f5d1ffc098c9"
+  },
+  {
+    "id": 3840,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones introducen posibles límites en función del promotor, el acto impugnado o la personación de otra institución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaysiete — LOTC, art. 47.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis — art. 46.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaysiete (LOTC, 47.2).",
+    "revision1": "El Ministerio Fiscal interviene en todos los amparos, aunque no los haya promovido. La ley tampoco limita su intervención a actos parlamentarios o a procesos en los que se persone el Abogado del Estado.",
+    "revision2": "La intervención del Ministerio Fiscal abarca todos los procesos de amparo independientemente de quién demande. Ni la iniciativa del Fiscal, ni la procedencia parlamentaria, ni designación de Sala condicionan esa función.",
+    "huella": "ffa75110656be537a76d9791d5d16029224f679d5cf666a7b6446e43a26047be"
+  },
+  {
+    "id": 3841,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la iniciativa procesal del Fiscal en nombre propio y se evita confundir la firma de un escrito con la legitimación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 — CE, art. 162.1.a y 162.1.b. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos — LOTC, art. 32. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis — art. 46.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC, 32 y 46; CE art. 162.1.a y b). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis (LOTC art. 46). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE art. 162.1).",
+    "revision1": "El Fiscal no figura entre quienes pueden interponer recurso de inconstitucionalidad. Su intervención en amparo no le otorga esa legitimación ni puede suplirse por una ratificación del Defensor o una alegación de interés público.",
+    "revision2": "El Fiscal no está legitimado para promover recurso de inconstitucionalidad, aunque pueda interponer amparo. Ni una aprobación ulterior del Defensor ni su intervención previa en amparo sustituyen la legitimación. Una firma es indicio, pero la condición relevante es la de único promotor.",
+    "huella": "8e325ea777a888333dd772bd156d1f2487b7fd985dff04084ab3a367eea1ed8a"
+  },
+  {
+    "id": 3842,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores proponen distintos apoyos ajenos como condición y el enunciado deja claro que pregunta por legitimación individual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincobis — LOTC, art. 75 bis.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — art. 75 ter.1 y 75 ter.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter (LOTC, 75 bis.1, 75 ter.1.a y 75 ter.2). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincobis (LOTC art. 75 bis.1).",
+    "revision1": "La provincia destinataria única dispone de legitimación propia. Ni la aprobación autonómica, ni el apoyo municipal, ni la agrupación de provincias son exigibles por ese título. El acuerdo de su pleno y el dictamen previo siguen siendo requisitos de procedimiento.",
+    "revision2": "Si la provincia es destinataria única tiene legitimación individual, aunque necesita acuerdo de su pleno conforme al apartado 2. Ni autorización autonómica ni apoyos mínimos exigidos a grupos se aplican. El número de provincias del Estado no es la referencia territorial de la regla colectiva.",
+    "huella": "8c9ec91b8cc4208cd8a19ef7fab7fbeab5a4ee093f1bba3fd4eb798304b88c8d"
+  },
+  {
+    "id": 3843,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen hipótesis de legitimación inframunicipal que reutilizan condiciones auténticas de otros sujetos sin convertirlas en requisitos válidos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincobis — LOTC, art. 75 bis.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — art. 75 ter.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tercera-2 — disposiciones adicionales tercera y cuarta. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter (LOTC, 75 ter.1).",
+    "revision1": "Los entes inframunicipales no figuran en la legitimación general del art. 75 ter.1. Ni ser destinatario único, ni alcanzar una cuota de entes o habitantes, ni un acuerdo del pleno municipal les atribuye legitimación propia. Las legitimaciones especiales de las disposiciones adicionales tampoco los comprenden.",
+    "revision2": "El listado general no incorpora a una entidad inframunicipal. Los umbrales de agrupación se refieren a municipios o provincias y la regla de destinatario único tampoco se extiende a la entidad menor. La explicación «no incluye expresamente» puede sugerir que queda indeterminado el alcance del catálogo.",
+    "huella": "7b9d118c6db2262f3acfc4f47910fe9a3d943105017225012e78ef82daf7297c"
+  },
+  {
+    "id": 3844,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta si alcanzan ambos umbrales, ya que el número de municipios iguala el mínimo. Los distractores presentan cálculos correctos con umbrales jurídicos incorrectos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — LOTC, art. 75 ter.1.b y 75 ter.1.c. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter (LOTC, 75 ter.1.b).",
+    "revision1": "Seis de 42 iguala un séptimo y el 18 % supera un sexto. Exigir un sexto municipal o una quinta parte poblacional modifica los umbrales. Tampoco rigen un octavo y un décimo, aunque esas cifras den el mismo resultado afirmativo.",
+    "revision2": "La fracción 6/42 es exactamente un séptimo y el 18 % excede un sexto. Quedan satisfechas ambas condiciones si se trata de la población oficial del ámbito de aplicación. «Superan el mínimo» es equívoco porque el umbral de municipios se alcanza sin excederlo. La mitad es el esquema de provincias y 7/42 o 10 % no son el umbral.",
+    "huella": "7349f687e17a37954a1a4e3503bc23aa9f25c688ecc2dba8ed7f4931f1fcbc6d"
+  },
+  {
+    "id": 3845,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se buscan decisiones de terminación procesal sometidas a esa regla y se comparan tríadas de resoluciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis — LOTC, art. 86.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta — art. 50.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis (LOTC, 86.1).",
+    "revision1": "Inadmisión inicial, desistimiento y caducidad siguen la regla del auto salvo excepción legal. La desestimación y la estimación resuelven el fondo, y admitir a trámite no termina el proceso. Las providencias de inadmisión de amparo ilustran la excepción.",
+    "revision2": "Como regla, inadmisión inicial, desistimiento y caducidad van por auto. La primera alternativa contradice la salvedad legal del enunciado, una excluye caducidad y otra cambia a providencia. Solo la clave se limita a enumerar resoluciones aunque la pregunta pide esa enumeración.",
+    "huella": "92f9eb58cf5a0d7f71bc98071ec931dd553ffc284af62a67da8d1965b94149ca"
+  },
+  {
+    "id": 3846,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones asignan las mismas dos formas según distintos criterios, sin absolutos que delaten el distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis — LOTC, art. 86.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis (LOTC, 86.1).",
+    "revision1": "La LOTC distingue auto y providencia por la motivación y la naturaleza del contenido. Una resolución de oficio o a instancia de parte no determina por sí la forma, como tampoco quién la dicta. La opción de motivación invertida contradice el texto.",
+    "revision2": "Para las otras resoluciones la regla usa auto si son motivadas y providencia si no lo son, según el contenido. La inversión es falsa, la finalización no es el criterio de este inciso y la aplicación universal se opone a la propia distinción.",
+    "huella": "d729c63dd0a6664888dc1b4cf64ae3bd63c768f806a9182d1702fa3afa67e054"
+  },
+  {
+    "id": 3847,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue en las alternativas la forma de inadmisión y si hace falta identificar el requisito ausente, sin referencias a una vista irrelevante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta — LOTC, art. 50.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis — art. 86.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta (LOTC, 50.3 y 86.1). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis (LOTC art. 86.1).",
+    "revision1": "La inadmisión por esta vía se acuerda mediante providencia que identifica el requisito omitido. Un auto que lo detalle, una providencia que lo omita y una sentencia no son la forma legal prevista en el art. 50.3.",
+    "revision2": "La inadmisión por falta de un requisito de amparo se acuerda en providencia que identifica ese requisito. El precepto especial se impone a la regla general de auto, y no resuelve el fondo por sentencia. La clave es la única providencia y dos distractores casi se duplican.",
+    "huella": "5fc6d9ebce5573541dfb4d53440dffd8dbf0e1d9cf3b89da207cc0b96fd7bd2e"
+  },
+  {
+    "id": 3848,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la falta de legitimación a quien promueve el conflicto y se iguala la extensión de las formas procesales alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquinquies — LOTC, art. 75 quinquies.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis — art. 86.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquinquies (LOTC, 75 quinquies.1 y 86.1).",
+    "revision1": "El art. 75 quinquies.1 dispone auto motivado para la inadmisión. El defecto no se resuelve en sentencia de fondo ni mediante providencia, y un auto sin motivación no respeta la regla específica.",
+    "revision2": "La inadmisión inicial acordada por falta de legitimación requiere auto motivado. No cabe providencia ni sentencia sobre constitucionalidad. Dos distractores representan la misma forma y la clave es la única brevísima.",
+    "huella": "85407b841567f7165adbffa90da9755d67ed96dea48b341cf6fa06f818bd4b8b"
+  },
+  {
+    "id": 3860,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se expresan las cuatro opciones en fracciones y se precisa el cuerpo de referencia de la mayoría.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — CE, art. 159.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "El Senado propone cuatro magistrados por tres quintos de sus miembros, la misma mayoría que el Congreso. Las fracciones de dos tercios, la mitad y tres cuartos son umbrales distintos.",
+    "revision2": "La base es el número de miembros del Senado y el umbral tres quintos. Dos tercios, absoluta y simple son umbrales distintos, pero se comparan fracciones con denominaciones de mayorías.",
+    "huella": "fadc923907291ebc8d109159543712fc128747da8888cf7f493ec9d8df3b959b"
+  },
+  {
+    "id": 3867,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el umbral exacto y se comparan límites de experiencia cercanos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — CE, art. 159.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciocho — LOTC, art. 18. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.2; LOTC art. 18). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciocho (LOTC art. 18).",
+    "revision1": "La Constitución pide más de quince años y no incluye a quien complete exactamente quince. Pedir más de dieciocho sería más estricto y al menos doce insuficiente. La explicación recoge la diferencia entre superar e igualar quince.",
+    "revision2": "El mínimo legal exige superar quince años; «al menos 15» incluye indebidamente quince exactos. Doce y veinte no son el umbral que fija la Constitución. Los cuatro requisitos usan estructura y longitud casi idénticas.",
+    "huella": "ae7dc0750a61530aa53e6110b211c2fdad746c2a495feddb2728a150362fbe94"
+  },
+  {
+    "id": 3887,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige el inicio del cómputo en la explicación, vinculándolo al requerimiento posterior a la admisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentayuno — LOTC, art. 51.1 y 51.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentayuno (LOTC, 51.1 y 51.2).",
+    "revision1": "La Sala requiere el envío en un plazo de hasta diez días. Veinte y quince son plazos superiores al legal y cinco podría darse en un requerimiento concreto, pero no es el máximo permitido.",
+    "revision2": "El requerido remite las actuaciones o testimonio en el plazo señalado por la Sala, como máximo diez días. Cinco podría ser plazo fijado en un caso concreto pero no el máximo; quince y veinte lo exceden. «Tras la admisión» puede leerse como inicio en lugar del requerimiento.",
+    "huella": "905de15b64cbc513e0b559b031bb2c6c730596fbb7306bfd6afefd211e3689f1"
+  },
+  {
+    "id": 3889,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro plazos tienen formato homogéneo y el enunciado separa la vista de los trámites iniciales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaydos — LOTC, art. 52.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentayuno — art. 51.1 y 51.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaydos (LOTC, 52.1).",
+    "revision1": "El plazo común de vista para alegaciones no excede de veinte días. Diez se emplea para remisión de actuaciones o comparecencia, y quince y treinta no son el máximo de este trámite. La explicación acierta en la identificación de los sujetos de la vista.",
+    "revision2": "Veinte días es el límite del plazo común para la vista de actuaciones y alegaciones. Diez puede confundirse con remisión previa o sentencia, y quince y treinta son magnitudes próximas que no coinciden. El enunciado delimita la fase.",
+    "huella": "a210a02e9eed5a03c68a0a1e376895bb1b0635dc609c018e66a268f16512b373"
+  },
+  {
+    "id": 3901,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija el mismo hito que el precepto, el día señalado para la vista o la deliberación, en vez de un momento posterior impreciso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaydos — LOTC, art. 52.1 y 52.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaydos (LOTC, 52.3).",
+    "revision1": "La Sala o Sección sentencia en diez días desde el día señalado. Veinte corresponde al máximo para alegaciones. Cinco y quince son plazos diferentes al del artículo para dictar sentencia.",
+    "revision2": "El plazo de sentencia es de diez días desde el señalado para la vista o deliberación. Veinte se asocia a alegaciones y cinco y quince no tienen base en esta fase. «Cuánto plazo» es gramaticalmente mejorable y el inicio exacto está en la explicación.",
+    "huella": "d3f653c9e77fc52f29a594fe03fe4130e70d13512d77f674735844f99c62b62b"
+  },
+  {
+    "id": 3938,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplazan autoridades ajenas por órganos internos con distintos papeles en el procedimiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta — LOTC, art. 50.1 y 50.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta (LOTC, 50.2).",
+    "revision1": "La mayoría favorable que no alcanza unanimidad obliga a pasar la decisión a la Sala respectiva. Ni el Pleno ni la presidencia deciden por esta remisión. La Sección no puede convertir la mayoría en admisión por una segunda votación.",
+    "revision2": "La Sala respectiva resuelve cuando hay mayoría favorable a admitir pero no unanimidad en la Sección. Pleno, Secretaría General y Presidencia del Congreso no reciben la decisión. Un órgano parlamentario es fácilmente descartable frente a las alternativas del propio Tribunal.",
+    "huella": "c75976353d83cee93567389f1177e7cc1fd7055fb568df8d728dde542793c88b"
+  },
+  {
+    "id": 3941,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el plazo legal y se precisa cuándo produce la suspensión la formulación de la impugnación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 — CE, art. 161.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaysiete — LOTC, art. 77. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (CE, 161.2; LOTC art. 77). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaysiete (LOTC art. 77).",
+    "revision1": "El Tribunal tiene hasta cinco meses para ratificar o levantar la suspensión salvo sentencia previa. Los máximos de tres, cuatro y seis meses se apartan de la previsión concordante de la Constitución y la LOTC.",
+    "revision2": "El máximo es cinco meses, salvo sentencia anterior. Tres, cuatro y seis son distractores homogéneos. El efecto suspensivo del procedimiento del art. 77 se produce al comunicarse por el TC la formulación de la impugnación.",
+    "huella": "3c196d77b35c4273dd0423d25c9fe16ba47af42d39aa4704ecbe4c821d711132"
+  },
+  {
+    "id": 3943,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por el contenido del título IX, y no por todas las alusiones al Tribunal en otros preceptos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tix — CE, título IX, arts. 159 a 165. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tix (CE, título IX, arts. 159 a 165).",
+    "revision1": "El título IX empieza en el 159 y acaba en el 165. El art. 158 pertenece al título VIII, el 166 al X y terminar en el 164 omite el mandato de regulación por ley orgánica.",
+    "revision2": "El título IX abre con la composición en 159 y termina en la remisión orgánica del 165. Las alternativas desplazan solo uno o ambos límites y se presentan de forma idéntica.",
+    "huella": "610edef39d65e613bd15cbecb59e7747b5451f819b73f11c57e102883dc9aea1"
+  },
+  {
+    "id": 3944,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan los umbrales como fracciones y se distingue el número de miembros de la Cámara como base de cómputo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — CE, art. 159.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "La propuesta de cuatro candidatos del Congreso exige los votos de tres quintos de sus miembros. La mitad, dos tercios y tres cuartos son umbrales diferentes. La explicación mantiene el reparto de cuatro de doce.",
+    "revision2": "Se requiere tres quintos de los miembros del Congreso. Dos tercios no es la cifra y las mayorías simple o absoluta son umbrales inferiores distintos. El cambio entre fracción y nombre genérico rompe el paralelismo visual.",
+    "huella": "9d9a3b0e0ea9e50e05cb2f59d272a091422e036d7b07bdec14e0798105ba112a"
+  },
+  {
+    "id": 3946,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones son órganos del propio Tribunal para evitar que la clave destaque por su adscripción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.1. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 — CE, art. 160. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.1; CE art. 160). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 (CE art. 160).",
+    "revision1": "El Pleno elige al presidente entre sus miembros en votación secreta y lo propone al Rey para su nombramiento. La primera Sala, la segunda y las Secciones no tienen atribuida la elección.",
+    "revision2": "El Pleno elige mediante voto secreto y propone el nombramiento al Rey. Congreso, CGPJ y Gobierno intervienen en proponer magistrados, pero no la presidencia. La única opción del TC destaca por pertenencia y el posesivo «sus miembros» puede reforzarla.",
+    "huella": "cf975c80ea32a4df54fa79f4721166d637f59e449f9ac03a4fb3221ad248049e"
+  },
+  {
+    "id": 3947,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el período del nombramiento y se refleja en la explicación la posible prórroga ligada a la renovación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 — CE, art. 160. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — art. 16.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.3 y 16.3; CE art. 160). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (LOTC art. 16.3). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 (CE art. 160).",
+    "revision1": "La duración del nombramiento es de tres años. Cuatro, cinco y dos años no son el período fijado. El eventual desfase con la renovación activa la prórroga legal, que afecta al desempeño efectivo y no al período inicial.",
+    "revision2": "El nombramiento ordinario dura tres años y admite una reelección. Dos, cuatro y cinco no son el período fijado. El mandato efectivo puede prorrogarse si su final no coincide con la renovación del Tribunal.",
+    "huella": "f35a8781d02fcb1b4d5570d311117de0512a09a5e80633a6534f6f2288cb1ddb"
+  },
+  {
+    "id": 3948,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la pregunta a la expiración del período regulado y se mantienen las cuatro alternativas de frecuencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.3. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 — CE, art. 160. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.3; CE art. 160). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 (CE art. 160).",
+    "revision1": "La LOTC permite una reelección al expirar el nombramiento. Cero, dos y tres no reproducen la regla. La explicación separa duración trienal y número de reelecciones.",
+    "revision2": "Una sola reelección sigue al período de nombramiento. Dos y tres exceden la posibilidad legal y ninguna la elimina. La explicación distingue el mandato inicial de la reelección.",
+    "huella": "8db2f0fcebfe12ad42111c981e2c43fe5a320f5d1c2d6955db38eb6acfc18782"
+  },
+  {
+    "id": 3949,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa una fórmula que pregunta solo por el número de Salas sin sugerir que son la única forma organizativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — LOTC, art. 7.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — art. 6.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 6.1 y 7.1).",
+    "revision1": "Dos Salas es el número legal. Una, tres y cuatro se apartan del artículo. La explicación distingue Salas, Pleno y Secciones y mantiene los seis integrantes por Sala.",
+    "revision2": "Son dos Salas y cada una tiene seis integrantes; Pleno y Secciones son formas de actuación distintas. Uno, tres y cuatro se presentan en una misma escala numérica.",
+    "huella": "b9c9d1639f6ffc2df053d1934d25b461f8d6cadf12062d21fa2e9d25ded0dfde"
+  },
+  {
+    "id": 3950,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores son cifras próximas, con una sola cifra por opción, y el enunciado dice cada Sala.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — LOTC, art. 7.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez — art. 10.1.j. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 7.1).",
+    "revision1": "Cada Sala tiene seis magistrados nombrados por el Pleno. Las cantidades de cuatro, cinco y siete son distintas de la composición ordinaria que fija la LOTC. La explicación recoge el número de Salas y el órgano de nombramiento.",
+    "revision2": "Cada Sala tiene seis magistrados nombrados por el Pleno. Cinco, siete y cuatro son recuentos próximos de igual forma. La explicación añade la existencia de dos Salas, distinta de su composición individual.",
+    "huella": "740f393cf5bed5dd86305b1a13c1d7e94101ee780b53901ebb0229dc99439578"
+  }
+]
