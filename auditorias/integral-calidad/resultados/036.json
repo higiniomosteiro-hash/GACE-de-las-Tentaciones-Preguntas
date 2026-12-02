@@ -1,0 +1,402 @@
+[
+  {
+    "id": 738,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el contexto de la acepción formal y se explica por qué las fuentes gubernamentales propuestas no satisfacen ese criterio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (art. 66.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (art. 97 CE); https://hj.tribunalconstitucional.es/es/Resolucion/Show/71 (STC 29/1982, FJ 2)",
+    "revision1": "La ficha identifica al órgano legislativo como criterio formal. El artículo 66.2 atribuye la potestad legislativa estatal a las Cortes. La STC distingue las leyes parlamentarias y las disposiciones gubernamentales con fuerza de ley. Los tres distractores describen fuentes del Gobierno u otro órgano reglamentario.",
+    "revision2": "El criterio formal atiende a que la norma emane del órgano legislativo. Las alternativas sobre delegación y extraordinaria y urgente necesidad describen potestades normativas del Gobierno de los arts. 82 y 86, y la cuarta identifica la potestad reglamentaria. La clave abarca también normas emanadas de parlamentos autonómicos.",
+    "huella": "907118dc8aea8f7f2dd4f3526dd668791fe953abdce40d0d0c82535779034344"
+  },
+  {
+    "id": 739,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta atribuye al Tema 2 del CEF una acepción doctrinal precisa. El original y su edición no están accesibles para contrastarla. El Anuario confirma la generalidad como rasgo material sin establecer como criterio suficiente la combinación de escritura y generalidad. Propuesta: identificar la edición y página del Tema 2 original o localizar una fuente doctrinal accesible que enuncie ambos rasgos y citarla expresamente en el enunciado.",
+    "fuente": "https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf#page=14 (p. 184, criterio de generalidad); hoy-estudiamos/la-ley-y-fuerza-de-ley.md, § 1, línea 7 (ficha derivada del repo); falta la página del original del Tema 2 del CEF o una fuente independiente con la definición exacta.",
+    "revision1": "La ficha derivada del Tema 2 reúne forma escrita y generalidad. El artículo doctrinal del Anuario alojado por el BOE corrobora la generalidad y distingue ley material y formal. Falta contraste independiente de que la escritura y la generalidad basten conjuntamente para caracterizar esa acepción amplia.",
+    "revision2": "La clave expresa una convención doctrinal sobre escritura y generalidad. Las otras opciones describen rango, origen parlamentario o normas generales incluso no escritas. No consta una versión accesible del «tema» invocado que permita comprobar que emplea precisamente la acepción material amplia y excluye la formulación sobre reglas generales incluso no escritas.",
+    "huella": "995c9a13ca7d41179a9561772cd5cd582046045acf1b95779886cc0743a731e4"
+  },
+  {
+    "id": 740,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas varían el umbral, la Cámara o el objeto de la votación, sin modificar la naturaleza de la pregunta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (art. 81.2 CE)",
+    "revision1": "El apartado 2 requiere mayoría absoluta del Congreso en la votación final del conjunto. Las votaciones por artículos, la mayoría en ambas Cámaras y tres quintos son condiciones distintas.",
+    "revision2": "La mayoría absoluta corresponde al Congreso y se comprueba en la votación final del conjunto. La votación por artículos, la exigencia bilateral y los tres quintos cambian un elemento relevante en cada distractor.",
+    "huella": "a01d3a827e46e038ca2a8e33d9f6eab70f6346c53ea7cc6a970411cff663acf8"
+  },
+  {
+    "id": 741,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son apartados identificados por su numeración, por lo que se corrige la unidad que pide el enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (art. 81.1 y 81.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.1 CE)",
+    "revision1": "El 81.1 enumera las materias. El 81.2 regula la votación reforzada. El 82.1 habilita la delegación legislativa y el 86.1 regula el decreto-ley.",
+    "revision2": "El apartado 81.1 contiene la enumeración. El 81.2 trata la mayoría y votación; 82.1 regula la delegación legislativa y 86.1 los decretos-leyes. Citas de formato uniforme.",
+    "huella": "b04c1a0767608625c7072915f8c98918c80c56b9ad0322fddd17991b44d469e9"
+  },
+  {
+    "id": 742,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equipara la longitud de los distractores y se eligen materias reconocibles que no aparecen en la reserva del artículo 81.1.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (art. 81.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103 (art. 103.3 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 (art. 72.1 CE)",
+    "revision1": "El régimen electoral general está expresamente en 81.1. El ejercicio de los derechos de la sección segunda queda sujeto a reserva de ley de 53.1. La regulación estatutaria funcionarial se contempla en 103.3. El régimen de votación parlamentaria no integra el régimen electoral general.",
+    "revision2": "El régimen electoral general aparece expresamente. La reserva en derechos fundamentales es más estrecha que la totalidad del capítulo II. Los principios rectores no están íntegramente sometidos a ley orgánica y las bases del estatuto funcionarial no reciben tal reserva.",
+    "huella": "7438ee7f26c5a9becc0ad3f8580d83f1d1e047d2d50161a9f65c4cf590def243"
+  },
+  {
+    "id": 743,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se detallan las modalidades de iniciativa de las asambleas autonómicas y la remisión acotada a los apartados 1 y 2.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 (art. 166 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (art. 87.1 a 87.3 CE)",
+    "revision1": "El Gobierno y ambas Cámaras están en 87.1, y las asambleas en 87.2. La primera alternativa excluye a las asambleas, la segunda al Senado y la cuarta incorpora la iniciativa popular de 87.3.",
+    "revision2": "El 166 remite a los apartados 1 y 2 del 87: Gobierno, Congreso, Senado y asambleas autonómicas en sus modalidades. La primera opción excluye asambleas, la segunda al Senado y la cuarta incorpora la vía popular del 87.3.",
+    "huella": "f652e279d74c2619066b0a50dff1ee8fb07be7cb42fa3bca864a9fa07f072526"
+  },
+  {
+    "id": 744,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye el distractor de mayor longitud por otra combinación plausible y se sitúa la votación en el trámite anterior a la comisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 167.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1 CE)",
+    "revision1": "En el trámite inicial son tres quintos en cada Cámara. Dos tercios corresponden al procedimiento agravado o al Congreso en la vía subsidiaria. La mayoría absoluta aislada o conjunta no basta.",
+    "revision2": "El procedimiento ordinario comienza con tres quintos de cada Cámara. Dos tercios de cada una encajan en el art. 168, la mayoría absoluta de ambas es insuficiente y el umbral mixto del cuarto distractor no corresponde a ninguno de los 167.1–2.",
+    "huella": "1a944c143ba3f809608ac95c38914d67066631686fdeaed344250214fc7dc769"
+  },
+  {
+    "id": 745,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se menciona el fracaso del trámite previo completo y se expresan todas las opciones como mayorías del Congreso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 167.2 CE)",
+    "revision1": "Dos tercios es el umbral del Congreso cuando la vía del apartado 1 no ha prosperado y el Senado ha votado favorablemente por mayoría absoluta. Tres quintos, mayoría absoluta y mayoría simple no son el umbral del apartado 2.",
+    "revision2": "Con el procedimiento anterior agotado y el voto favorable de la mayoría absoluta del Senado, el Congreso puede aprobar por dos tercios. Tres quintos es el umbral ordinario bilateral, mayoría absoluta por sí sola resulta insuficiente y la opción mixta intercambia los requisitos.",
+    "huella": "e7119445a1804a858b8cc7d5857d0cd6017391b55c8723101ef0f066daff30f6"
+  },
+  {
+    "id": 746,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta usa «puede pedir» y ofrece cuatro fracciones suficientes para solicitar el referéndum. Propuesta: «¿Qué fracción mínima de los miembros de cualquiera de las Cámaras debe solicitar el referéndum para que se celebre en una reforma del artículo 167 CE?». La clave literal y su posición se mantienen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3 CE); https://constitucion.congreso.es/imprimir-articulo?numero=167 (sinopsis, apartado III)",
+    "revision1": "El Congreso interpreta expresamente el requisito como una décima parte al menos. Una quinta parte, una cuarta parte y un tercio también rebasan el umbral.",
+    "revision2": "Una décima parte de cualquiera de las Cámaras es el mínimo del art. 167.3. La pregunta usa «puede pedir», sin pedir el mínimo. Una quinta parte, una cuarta parte o un tercio también pueden reunir al menos los apoyos que les permitirían presentar la solicitud; los cuatro valores son compatibles con esa formulación.",
+    "huella": "01bcf65dbc4341a85fc70927d9800c311cb69ac3c8d5f3336a43b954f98622d9"
+  },
+  {
+    "id": 747,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta expresamente por el plazo completo, contado desde que las Cortes aprueban la reforma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3 CE)",
+    "revision1": "Quince días es el plazo constitucional. Diez sería un momento dentro del plazo, mientras que veinte y treinta exceden su límite.",
+    "revision2": "La solicitud puede formularse en los quince días siguientes a la aprobación. Diez, veinte y treinta días no describen el plazo constitucional. Distractores próximos y de formato idéntico.",
+    "huella": "7594eccdaaa4d45bc232e3e8eec481868192e41725d0073e70ccf3af03790c11"
+  },
+  {
+    "id": 748,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta permite distinguir el umbral inicial agravado de los del procedimiento ordinario. Las opciones tienen la misma estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 CE)",
+    "revision1": "Dos tercios en cada Cámara. Los tres quintos son propios del trámite ordinario inicial. Una mayoría absoluta en cualquiera de las Cámaras no basta.",
+    "revision2": "La aprobación del principio de reforma exige dos tercios en cada Cámara. Ni tres quintos de ambas, ni dos tercios de una con mayoría absoluta de otra, ni mayoría absoluta de ambas bastan.",
+    "huella": "0ba298b8638ba486fc900cd9ed25cc7539dda6160919de01918e083c22187b07"
+  },
+  {
+    "id": 749,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acortan los distractores y se proponen otras actuaciones próximas de los procedimientos de reforma. La clave conserva su literal y deja de destacar por brevedad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1 a 168.3 CE)",
+    "revision1": "El artículo 168.1 sitúa la disolución justo después de aprobar el principio. Elaborar el texto definitivo, aprobarlo y ratificarlo en referéndum pertenecen a fases posteriores.",
+    "revision2": "La disolución inmediata sigue a la aprobación inicial del principio. Los distractores la posponen al texto o referéndum, o prolongan la legislatura; ninguno respeta la secuencia del 168.1–3. La clave destaca por brevedad.",
+    "huella": "fea938c3832df03e0dd794289e4aa704b04223bde9e653349f3b705216a2198d"
+  },
+  {
+    "id": 750,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el texto ya está aprobado y se equilibran las fórmulas alternativas frente a una clave breve.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.2 y 168.3 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3 CE)",
+    "revision1": "El artículo 168.3 ordena el referéndum tras la aprobación parlamentaria. La petición por una minoría es propia del 167.3. Una convocatoria facultativa y un acuerdo específico del Congreso no son requisitos del 168.3.",
+    "revision2": "Una vez aprobada la reforma se somete a referéndum de ratificación. Las tres alternativas condicionales incorporan solicitudes o acuerdos adicionales. La décima parte de una Cámara pertenece al procedimiento ordinario y la clave es muy breve.",
+    "huella": "19fe2f93f71635666ebbe2e0f22f896d4421c0b1e6b83723ddefdfbd5861d793"
+  },
+  {
+    "id": 751,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el alcance de la prohibición de iniciar la reforma y se ajustan las alternativas a situaciones constitucionales concretas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (art. 169 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (art. 116.1 a 116.4 CE)",
+    "revision1": "El artículo 169 comprende el tiempo de guerra y los tres estados previstos en 116. Una suspensión de derechos al margen de esos supuestos no es una causa enumerada en 169.",
+    "revision2": "La guerra y los tres estados del art. 116 impiden iniciar una reforma. La primera alternativa excluye alarma, la segunda omite guerra, alarma y excepción, y la cuarta añade una suspensión de derechos desvinculada del estado declarado.",
+    "huella": "d078ecf45f0a161529140cd30320f4f031eefe3f1a2ff9ed3229eb9b519106b5"
+  },
+  {
+    "id": 752,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el apartado constitucional y se explica el alcance de la habilitación y el control parlamentario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (art. 150.1 a 150.3 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149 (art. 149.1 CE)",
+    "revision1": "El 150.1 regula la ley marco. El 150.2 trata la transferencia o delegación de facultades. El 150.3 contempla la armonización. El 149.1 enumera competencias del Estado.",
+    "revision2": "Las leyes marco se regulan en 150.1. Los apartados 2 y 3 se refieren a transferencia/delegación y armonización; 149.1 enumera competencias exclusivas estatales. Opciones homogéneas.",
+    "huella": "95fd5e0d460c6928f7498c73473fede290fcb534ff3b11de5df4f6f5aa096613"
+  },
+  {
+    "id": 753,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las alternativas para que la clave no destaque por su menor longitud.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (art. 150.1 y 150.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82 CE)",
+    "revision1": "Ley orgánica es el instrumento de transferencia o delegación del 150.2. La ley marco del 150.1 tiene otro objeto. La ley ordinaria y el decreto legislativo no satisfacen la reserva orgánica en este supuesto.",
+    "revision2": "La transferencia o delegación de facultades estatales se formaliza en ley orgánica. Ley ordinaria con mayoría absoluta, ley marco y decreto legislativo son figuras distintas. La clave es la única alternativa sin añadidos.",
+    "huella": "e0d1c70c039aafa7a75e976fa55c39d8a476dec582c1f5e4947714b90f3a7580"
+  },
+  {
+    "id": 754,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la apreciación parlamentaria de la necesidad de armonizar de la aprobación posterior de la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (art. 150.3 CE)",
+    "revision1": "El 150.3 exige mayoría absoluta en ambas Cámaras para apreciar esa necesidad. Mayoría simple del Senado, dos tercios solo del Congreso y tres quintos de cada Cámara son relaciones diferentes.",
+    "revision2": "La necesidad de armonizar por interés general se aprecia por mayoría absoluta de cada Cámara. Tres quintos de ambas supera el umbral, absoluta del Congreso y simple del Senado no lo cumple y dos tercios del Congreso omite al Senado.",
+    "huella": "2016ee9dc6aa16e9cc6f74d52897a5260af0d0cade9939a7a7e344c6e3051452"
+  },
+  {
+    "id": 755,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica que se pregunta por una exclusión expresa. Los tres distractores describen materias ordinarias concretas y permiten aplicar la lista constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 (art. 75.2 y 75.3 CE)",
+    "revision1": "Los Presupuestos Generales del Estado están en la lista de exclusiones. Los tres distractores describen proyectos o proposiciones ordinarios que no aparecen excluidos por su materia en el enunciado.",
+    "revision2": "La aprobación de PGE queda excluida de la delegación. Las tres alternativas ordinarias no identifican una materia exceptuada. El segundo distractor declara expresamente que no contiene materias reservadas y permite descartarlo sin conocer la norma.",
+    "huella": "56b6c803fa554bf0d29c011622daeef291f2f488e4facaca67e16ace5e43a1eb"
+  },
+  {
+    "id": 756,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El 87.2 permite que una asamblea autonómica solicite al Gobierno que adopte un proyecto, por lo que un proyecto promovido por la asamblea puede estar incluido en la categoría de proyecto del Gobierno. Propuesta: preguntar cómo se denomina, según el artículo 88 CE, la iniciativa aprobada en Consejo de Ministros y remitida al Congreso y sustituir la opción solapada por «Proposición de ley de una asamblea autonómica».",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a88 (art. 88 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (art. 87.1 y 87.2 CE)",
+    "revision1": "El artículo 87.2 permite a una asamblea solicitar al Gobierno que adopte un proyecto. La opción que habla de un proyecto promovido por una asamblea es compatible con que la iniciativa formal y la remisión sean del Gobierno. Las dos proposiciones de ley no son proyectos del artículo 88.",
+    "revision2": "El Consejo de Ministros aprueba y remite proyectos de ley. La primera y cuarta opciones tratan la iniciativa como proposición. Una asamblea autonómica sí puede solicitar al Gobierno que adopte un proyecto, por lo que la segunda opción puede describir el origen de un proyecto del Gobierno en un supuesto particular.",
+    "huella": "58180ed8f13667dd2d1131e92c7400489e2f8844eb7dbfe1a0b62f2a0dd5f133"
+  },
+  {
+    "id": 757,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se añade al enunciado el momento de recepción y se mantiene el plazo urgente como distractor contextual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2 y 90.3 CE)",
+    "revision1": "El plazo ordinario es de dos meses desde la recepción. Veinte días naturales corresponde al procedimiento urgente. Uno y tres meses son plazos distintos.",
+    "revision2": "Dos meses desde la recepción es la regla general. Veinte días naturales corresponden a urgencia. Un mes y tres meses son plazos distintos y homogéneos.",
+    "huella": "527df48bebb4f6b86b082c2ffb8baa21e20f3a46cc0d7f290369c7bdc1429ccf"
+  },
+  {
+    "id": 758,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la vaga referencia a la actuación del Senado por las dos actuaciones cuyo plazo se reduce.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2 y 90.3 CE)",
+    "revision1": "El apartado 3 fija veinte días naturales. Quince o treinta días naturales cambian la duración, y veinte días hábiles cambian el cómputo.",
+    "revision2": "La urgencia declarada por el Gobierno o el Congreso reduce el plazo del Senado a veinte días naturales. Quince y treinta cambian el número y veinte hábiles cambia el cómputo, sin otras pistas.",
+    "huella": "8dbf18df4c437cf0a217b71d169f868edc0c1871f339e018d098550ce336ce97"
+  },
+  {
+    "id": 759,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia el acuerdo del Senado para vetar del trámite posterior en el Congreso, sin introducir condiciones que alteren la regla general.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2 CE)",
+    "revision1": "El veto exige mayoría absoluta del Senado. La mayoría simple interviene en la eventual ratificación del texto por el Congreso después de dos meses y en la votación de enmiendas. Los umbrales de tres quintos o dos tercios no corresponden a este veto.",
+    "revision2": "El veto exige mayoría absoluta del Senado. Simple no alcanza el umbral; tres quintos y dos tercios no son la mayoría requerida. El levantamiento por el Congreso es una fase distinta.",
+    "huella": "6ca9c8a793dd8e0b9169dbacbc80dae7fba83d9a16a755368f909b1225d3f97a"
+  },
+  {
+    "id": 760,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta y las cuatro alternativas identifican inequívocamente un plazo de sanción. Se mejora la explicación sobre el resto de actuaciones regias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91 (art. 91 CE)",
+    "revision1": "Quince días es el único plazo recogido en el artículo 91. Los distractores presentan tres duraciones plausibles y de estructura paralela.",
+    "revision2": "El plazo de sanción es de quince días. Diez, veinte y treinta son períodos distintos. La orden de publicación inmediata pertenece a la misma previsión pero es un acto posterior.",
+    "huella": "0fc7431c2f7258db4b7d7f96674a570cda4d695c8e79a0c46ac45bc08cc77138"
+  },
+  {
+    "id": 761,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara que se pregunta tanto por el proponente como por el órgano que autoriza previamente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (art. 92.2 CE)",
+    "revision1": "Propone el presidente del Gobierno, autoriza el Congreso y convoca el Rey. El Consejo de Ministros y el presidente del Senado no proponen este referéndum. El Congreso da la autorización en vez de formular la propuesta.",
+    "revision2": "El presidente del Gobierno propone y el Congreso autoriza previamente. El Consejo de Ministros y el presidente del Senado no son proponentes, y el Congreso no propone ni es autorizado por el presidente del Gobierno.",
+    "huella": "6a97c9ac5c9e338663311db91a75f4dd0b5f9e5a9a510dced7a2a382a4e2c89f"
+  },
+  {
+    "id": 762,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige la unidad normativa, ya que las alternativas identifican apartados, y se formula completa la reserva de ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (arts. 53.1 y 53.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (art. 81.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.1 CE)",
+    "revision1": "El apartado 53.1 exige ley para regular el ejercicio de los derechos y libertades del capítulo segundo y obliga a respetar su contenido esencial. El 53.2 regula vías de tutela, el 81.1 materias orgánicas y el 86.1 los límites del decreto-ley.",
+    "revision2": "El límite del contenido esencial aparece en el 53.1. El 53.2 regula tutela judicial y amparo, el 81.1 la reserva orgánica y el 86.1 los límites del decreto-ley. Formato homogéneo.",
+    "huella": "51c9a24dbccd2cd74d9cbe9abac77b82c1cc4dae430cee227fd9753ffba03a30"
+  },
+  {
+    "id": 763,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equiparan los nombres de las cuatro clases de ley y se precisa el alcance de la refundición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.1, 82.2 y 82.5 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (art. 150.1 CE)",
+    "revision1": "La ley ordinaria autoriza refundir textos. La ley de bases sirve al texto articulado. Una ley marco habilita normas legislativas autonómicas y la delegación del artículo 82 excluye las materias del 81.",
+    "revision2": "La refundición de varios textos se delega mediante ley ordinaria. La ley de bases se usa para formar articulados nuevos, la ley marco atribuye facultades autonómicas y «ley orgánica de delegación legislativa» no describe la vía del 82.2.",
+    "huella": "accfd00b3e5a43462d3812b0d21e648573974775daef8bbffbc6b608ae751722"
+  },
+  {
+    "id": 764,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan las clases de ley y se identifica al Gobierno como destinatario de la delegación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.2 y 82.4 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (art. 150.1 y 150.2 CE)",
+    "revision1": "Una ley de bases habilita el texto articulado. La ley ordinaria de refundición, la ley marco y la ley orgánica de transferencia tienen finalidades distintas.",
+    "revision2": "La ley de bases es la vía para formar un texto articulado. La ley ordinaria de refundición cumple otra función y ley marco y ley orgánica de transferencia pertenecen al art. 150. Las tres opciones falsas son más largas que la clave.",
+    "huella": "c37440e3f71d141409a665844b1874ce008ed3eb32e380859cb974bb00b4c1be"
+  },
+  {
+    "id": 765,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa una pregunta directa sobre el requisito temporal, con cuatro alternativas que atribuyen una condición temporal a la delegación o al texto de habilitación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.2 y 82.3 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.2 CE)",
+    "revision1": "El plazo debe fijarse al conferir la delegación. La refundición no exime del requisito. La Constitución no establece una caducidad general de treinta días y la vigencia de la ley habilitante tampoco puede sustituir el plazo de ejercicio.",
+    "revision2": "La delegación exige plazo incluso si es de refundición, hay control posterior o se agotará por publicación. Las tres alternativas afirmativas introducen condiciones que no dispensan del plazo.",
+    "huella": "34d9e7e11f25ce4d6bcfbdbbf1d55085c3ffd995132f11452d3cd1816217fdc1"
+  },
+  {
+    "id": 766,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la autorización de subdelegar de forma que todas las alternativas respondan a una única cuestión jurídica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.3 CE)",
+    "revision1": "El artículo 82.3 impide habilitar al Gobierno para subdelegar a autoridades distintas de él. Un acuerdo del Consejo de Ministros y la ley de bases no crean excepciones. El supuesto de subdelegación en otro órgano colegiado tampoco está previsto.",
+    "revision2": "La delegación no permite subdelegar a autoridad distinta del Gobierno. Un acuerdo a favor de un ministro, autorización de la ley de bases o limitación a refundición no son excepciones. El artículo en la clave es el desajuste de formato más visible.",
+    "huella": "53f1542db1a6e8c85457dbcda1d1c3eaab30d5d73e0b4c3e165e4b2b97217498"
+  },
+  {
+    "id": 767,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplaza la referencia a la refundición por una actuación compatible con el ejercicio de la delegación y se expresan todas las opciones en infinitivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83 (art. 83.a y 83.b CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.4 CE)",
+    "revision1": "El artículo 83.a impide que el Gobierno quede autorizado a modificar la propia ley de bases. La retroactividad está prohibida por la letra b). Aprobar el texto articulado y aplicar los criterios de la ley son rasgos de la delegación.",
+    "revision2": "Modificar la propia ley de bases es la prohibición expresa de 83.a. La refundición corresponde a otra clase de ley por el 82.2, aunque este distractor puede confundir entre prohibición expresa y falta de competencia. La delimitación de criterios es obligatoria y el desarrollo ajustado a las bases es el fin de un texto articulado.",
+    "huella": "b2ace64be25b45789617d1161c473f492402c8e7c023c8aef8ca72894b503115"
+  },
+  {
+    "id": 769,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se recorta el distractor más largo y se distingue la denominación de la legislación delegada de otras disposiciones normativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a85 (art. 85 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.1 CE)",
+    "revision1": "El artículo 85 da el nombre de decretos legislativos. Los decretos-leyes nacen del presupuesto de urgencia, los reglamentos ejecutivos tienen carácter reglamentario y la ley de delegación habilita la legislación posterior del Gobierno.",
+    "revision2": "«Decretos legislativos» es la denominación constitucional. Decretos-leyes pertenecen a la urgencia, reales decretos de desarrollo son reglamentarios y leyes directamente aprobadas por las Cortes no contienen legislación gubernamental delegada.",
+    "huella": "c290c0617e6b5e7f19e465d641df76fbcc440847bcbac47eae3220f10ac108a8"
+  },
+  {
+    "id": 770,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen distractores que combinan presupuestos reales de distintas potestades del Gobierno, con formulación paralela.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.2 CE)",
+    "revision1": "El 86.1 exige extraordinaria y urgente necesidad. La urgencia por sí sola resulta insuficiente. La ley de bases y la ley ordinaria de refundición son instrumentos de delegación legislativa.",
+    "revision2": "La necesidad debe ser extraordinaria y urgente. La urgencia con delegación previa añade un requisito de otro instrumento. La necesidad ordinaria y la habilitación por ley de bases tampoco encajan en el decreto-ley.",
+    "huella": "62584f2019120351b2e2eee95ed30641cfc631ccca9260810898b260a11ca6ff"
+  },
+  {
+    "id": 771,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todos los plazos propuestos comienzan tras la promulgación, con lo que el distractor referido al Senado deja de ser descartable por el órgano mencionado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.3 CE)",
+    "revision1": "La votación de totalidad debe producirse en los treinta días siguientes a la promulgación. Veinte días, quince días y dos meses son plazos de otros trámites.",
+    "revision2": "Los treinta días se cuentan desde la promulgación. Quince días y dos meses desde el mismo hito son erróneos; veinte días desde la recepción por el Senado cambia cámara, hito y plazo, y resulta fácil de descartar.",
+    "huella": "4385e6e93355272086b4cce15caa5b5c7a222dc97a3d0bd7e2ac125197f7a711"
+  },
+  {
+    "id": 772,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reduce la diferencia de longitud entre las alternativas. Todas identifican un órgano o una forma de reunión parlamentaria y la explicación distingue convalidación y tramitación de la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.2 y 86.3 CE)",
+    "revision1": "El 86.2 reserva al Congreso la votación de totalidad. Una eventual tramitación posterior como proyecto de ley puede implicar a ambas Cámaras conforme al 86.3.",
+    "revision2": "La Constitución atribuye la convalidación al Congreso. Ni el Senado con ulterior ratificación, ni las dos Cámaras por separado, ni una sesión conjunta tienen esa función. La clave destaca por brevedad frente a los dos primeros distractores.",
+    "huella": "ef7a3f71afc30b595e3562a3c7d35362bb5550cb4fd8c940218b2cbab2bb71c7"
+  },
+  {
+    "id": 773,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mejora la homogeneidad de las alternativas y se documenta la diferencia entre convalidación y aprobación posterior de una ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (art. 86.2 y 86.3 CE); https://hj.tribunalconstitucional.es/es/Resolucion/Show/71 (STC 29/1982, FJ 2)",
+    "revision1": "La STC 29/1982, FJ 2, distingue la pervivencia del decreto-ley convalidado de su sustitución por una ley parlamentaria si finaliza el procedimiento del artículo 86.3. La convalidación tampoco convierte la disposición en decreto legislativo ni la hace ley orgánica.",
+    "revision2": "La convalidación no transforma el decreto-ley en ley formal. La ley posterior exige su propia tramitación, tampoco se convierte automáticamente en decreto legislativo ni adquiere rango orgánico por su materia. La clave es más larga y contiene dos proposiciones equivalentes.",
+    "huella": "74ea74f9e3251b9897d49994d6f6810d817e775631eff17802eec75e6bbbbcec"
+  },
+  {
+    "id": 774,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta pide identificar un órgano, pero la clave designa un orden jurisdiccional compuesto por varios órganos. Las otras opciones son un tribunal, una sala y un órgano consultivo. Propuesta: «¿Qué orden jurisdiccional conoce, conforme a la Ley 29/1998, de la impugnación de un decreto legislativo por exceso de delegación?». Ofrecer como distractores las jurisdicciones civil, penal y social.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a1 (art. 1.1 LJCA); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.6 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a6 (art. 6 LJCA)",
+    "revision1": "El artículo 1.1 LJCA atribuye expresamente a los juzgados y tribunales contencioso-administrativos el control de los excesos de delegación. Los órdenes civil, penal y social no tienen esa competencia. El artículo 82.6 permite establecer fórmulas adicionales de control.",
+    "revision2": "La LJCA atribuye el control por exceso a los órganos de la jurisdicción contencioso-administrativa. La jurisdicción es el orden al que pertenecen esos órganos, no un órgano individual, que es lo que pide el enunciado. La exclusividad del TC es falsa; Sala de lo Civil y Consejo de Estado carecen de esta competencia.",
+    "huella": "f2a8caa7f25738aeceb1a9d4660e3ee15d1a1a2ef547c9339bfaca7069c36b61"
+  },
+  {
+    "id": 775,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incluye la enmienda en el enunciado y se explica el remedio legislativo previsto, manteniendo las otras opciones como órganos plausibles del procedimiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a84 (art. 84 CE)",
+    "revision1": "El artículo 84 atribuye al Gobierno la facultad de oposición. El Congreso, la Mesa del Senado y una comisión desempeñan funciones parlamentarias, pero no son titulares de esta facultad específica.",
+    "revision2": "La facultad de oposición corresponde al Gobierno. Congreso, Mesa del Senado y comisión competente no reciben esa facultad del 84. La norma comprende tanto proposiciones como enmiendas contrarias a delegación vigente.",
+    "huella": "d1f852b2af91254212637e4699d7559e76e62bb867759d80b382e3c653139884"
+  },
+  {
+    "id": 776,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cita el artículo aplicable en el enunciado y se equiparan las alternativas con distintas maneras plausibles de fijar o sustituir el plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.2, 82.3 y 82.5 CE)",
+    "revision1": "Una habilitación de refundición sin plazo es contraria al artículo 82.3. Que varias leyes sean objeto de refundición es justamente lo que contempla el 82.2. La fijación posterior por el Ejecutivo o la vigencia general de la ley habilitante no reemplazan el plazo.",
+    "revision2": "La delegación expresa y de materia concreta requiere plazo. La mera armonización, un plazo fijado luego por el Gobierno y la vigencia de la ley no sustituyen el plazo de ejercicio. Opciones cercanas al mismo supuesto.",
+    "huella": "858036b5e0e9c809391a4eba841f98866561abba0af7ed06c965de08afa38575"
+  },
+  {
+    "id": 777,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica que se trata de elaborar una regulación nueva y se mantienen cuatro técnicas normativas como opciones paralelas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (art. 82.1, 82.2 y 82.4 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (art. 150.1 CE)",
+    "revision1": "Un texto articulado de nueva regulación requiere ley de bases. La ley ordinaria del artículo 82.2 se emplea para refundir. La delegación excluye las materias orgánicas y la ley marco habilita a las comunidades autónomas.",
+    "revision2": "Para delegar la formación de un texto articulado en materia no orgánica se exige ley de bases y delimitación de objeto, alcance, principios y criterios. Refundición ordinaria, ley orgánica de delegación y ley marco no habilitan esta forma de legislación estatal delegada.",
+    "huella": "3e68f07725c4fe2f87314e03f511dc7701083eca60d9067d044ef9c8532d62e1"
+  },
+  {
+    "id": 778,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se añade al caso el fracaso de la vía de la comisión paritaria y se centran los distractores en umbrales de la votación subsidiaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 167.2 CE)",
+    "revision1": "La falta inicial de dos mayorías de tres quintos activa la comisión paritaria, no directamente el apartado 2. Cuando también fracasa ese intento, el voto favorable de la mayoría absoluta del Senado permite la aprobación por dos tercios del Congreso.",
+    "revision2": "Dos tercios del Congreso es la salida del art. 167.2 si falla el procedimiento del apartado anterior y el Senado ha aprobado por mayoría absoluta. Tres quintos sin otra condición, dos tercios del Senado y la mayoría absoluta conjunta no son esa salida. El relato omite el intento de acuerdo por comisión paritaria.",
+    "huella": "9a0506ef127889a83ead20a15238c1401fc6d5fe65499ae8337454d55feb4d6b"
+  }
+]
