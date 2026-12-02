@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3270,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conservan los tres criterios falsos, todos plausibles para organizar una contratación. Se hace explícita en la explicación la finalidad de la unidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 34.2",
+    "revision1": "El art. 34.2 exige vinculación directa, complementariedad y necesidad de tratamiento como unidad funcional. Plazos, adjudicatario o CPV coincidentes no sustituyen esa relación. Los tres distractores revelan su propia insuficiencia al negar la vinculación o la complementariedad.",
+    "revision2": "No basta que las prestaciones coincidan en plazos, previsión de adjudicatario o código CPV. El artículo 34.2 exige nexo directo y una complementariedad que haga necesario tratarlas unitariamente para atender una necesidad o fin institucional. Las tres alternativas se delatan al admitir de forma expresa la falta de nexo.",
+    "huella": "acf826871f818e1b175f79b2e7ac4ed90c981381dd61aff6d294199b26d77d30"
+  },
+  {
+    "id": 3271,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplaza la opción del menor valor, deducible por oposición, por un criterio posible al decidir la estructura de un contrato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 18.1.a, 100.1 y 101.1.a",
+    "revision1": "El artículo remite al mayor valor estimado de cada categoría. El presupuesto con IVA, la preferencia por servicios y el menor VE son criterios distintos. El hecho de que sea una prestación de hacer no crea preferencia.",
+    "revision2": "El criterio específico se basa en el mayor valor estimado de los respectivos servicios o suministros. El presupuesto con IVA es otra magnitud y el menor valor o una preferencia automática por servicios invierten o eluden la comparación.",
+    "huella": "00ec7235ec3505bf4e7890a7addd96388aba41380c5ee9f2973709e745b2c4bb"
+  },
+  {
+    "id": 3272,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita escoger por descarte de una obra inexistente. Los tres distractores usan criterios de servicios, valor total o ejecución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 18.1.a y 101.1.a",
+    "revision1": "Suministro por 90.000 € frente a servicios por 40.000 € determina las normas de adjudicación. Ni la prestación de hacer, ni ajustes posteriores del precio, ni el importe agregado introducen obras o cambian el criterio del VE.",
+    "revision2": "El valor del suministro, 90.000 €, supera al del servicio, 40.000 €. El carácter de hacer y el eventual precio de adjudicación no son criterios del artículo 18.1.a. El subtotal tampoco da lugar a un contrato de obras. La pregunta solicita criterio, pero la clave responde con las normas aplicables.",
+    "huella": "a4bbf24842aaac1de3b41f39cecb920cd056fd1884ef399164c5df658322c464"
+  },
+  {
+    "id": 3273,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la regla a obras y servicios y se eliminan absolutos que delatan los distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 18.1.a",
+    "revision1": "La regla aplicable a obras y servicios es el carácter de la prestación principal. El mayor VE aparece para combinaciones de suministros y servicios o de servicios especiales y otros servicios. El 18.3 puede exigir un proyecto de obra sin convertir el contrato en concesión ni dar preferencia automática a servicios.",
+    "revision2": "En el mixto de obras y servicios rige el carácter de la prestación principal. El mayor valor es una regla expresamente formulada para combinaciones distintas, y la presencia de obras no convierte el contrato en concesión ni da prioridad a servicios.",
+    "huella": "f9a1e2b7db8f5590f189fefda7c0f537378af33817db4efed4c287d9dab7624c"
+  },
+  {
+    "id": 3274,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso parte de un único contrato válidamente fusionado y contrasta cuatro criterios de adjudicación verosímiles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 18.1.a, 18.3 y 34.2",
+    "revision1": "Dada la fusión válida de obra y servicios, el 18.1.a ordena atender al carácter de la prestación principal. La sola condición de servicio, la existencia de obras y una comparación indiscriminada de valores no sustituyen el criterio. El contenido y los distractores repiten 3273.",
+    "revision2": "Una vez admitido el mixto de obra y servicios, el artículo 18.1.a remite al carácter de la prestación principal. No se aplica por defecto ni una concesión, ni la primacía del servicio, ni el mayor valor como regla universal. «A qué carácter» anticipa palabras de la clave.",
+    "huella": "9010cde56b0f3135296dafdbc8dd06afd3a63e9354acda5144e58055263b9895"
+  },
+  {
+    "id": 3275,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas son documentos del expediente y la expresión efectos, cumplimiento y extinción delimita el contenido.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 18.1 y 122.2",
+    "revision1": "El régimen de efectos, cumplimiento y extinción se detalla en el PCAP. El pliego de prescripciones técnicas, anuncio e informe de necesidad son documentos distintos. El inciso de contratos mixtos del 122.2 figura expresamente entre los que conserva la STC 68/2021.",
+    "revision2": "El artículo 122.2 sitúa en el pliego de cláusulas administrativas particulares el detalle de efectos, cumplimiento y extinción según las prestaciones fusionadas. El pliego técnico, el anuncio y el informe de necesidad tienen finalidades distintas.",
+    "huella": "31ccf7251aecb74f6fb064a75c8e48ef775fdc4f9e6d915e3bac9edd5a646111"
+  },
+  {
+    "id": 3276,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto se diferencia del anterior y se mantiene la comparación entre cuatro documentos funcionalmente distintos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 122.2, inciso relativo a los contratos mixtos",
+    "revision1": "El 122.2 exige concretar este régimen en las cláusulas administrativas particulares. Los otros tres documentos no cumplen esa función. Repite 3275 con reordenación de las mismas opciones.",
+    "revision2": "El pliego administrativo es el documento exigido por el artículo 122.2. La publicidad de la licitación y la justificación de la necesidad no sustituyen esa previsión, y el pliego técnico cumple una función diferente.",
+    "huella": "c477c0fc03d4402b84fce2dc5d7e99e90c44b432bc20eab760259ca80e758db3"
+  },
+  {
+    "id": 3277,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por el contrato menor ordinario. Las cuatro duraciones representan un año, la excepción complementaria y otras referencias cercanas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.7 y 29.8",
+    "revision1": "El máximo ordinario es un año. Nueve meses no es el límite; dos años tampoco. Treinta meses es el límite excepcional de determinados servicios complementarios de un contrato menor de obras, no la regla general.",
+    "revision2": "Un año es el límite general del artículo 29.8. Nueve meses no es ese máximo, dos años lo exceden y treinta meses pueden corresponder solo a la excepción del 29.7.",
+    "huella": "915d5976f8d6013c98b15e1ab270db196712f901147a8340518c22734a0c9078"
+  },
+  {
+    "id": 3278,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado aporta la dependencia, la garantía y la liquidación sin anticipar el límite de la excepción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 29.7, 29.8 y 118",
+    "revision1": "Treinta meses es el máximo de la excepción. Doce meses es el límite ordinario; veinticuatro no es el tope y treinta y seis lo supera. Se exige art. 118 y que el exceso quede justificado por la garantía y los trabajos de liquidación del principal.",
+    "revision2": "El servicio complementario puede llegar a treinta meses si se cumplen los requisitos legales. Los doce meses son el máximo general, veinticuatro no agota el tope especial y treinta y seis lo rebasa.",
+    "huella": "b0c4ea3d1b3f3e80530ad3cbaa71a7d4ada3135190769081cfbc259dcaec8f51"
+  },
+  {
+    "id": 3279,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el artículo al enunciado y se elimina su repetición en los distractores, que representan motivos habituales para pactar una prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.8",
+    "revision1": "El 29.8 impide prorrogar el contrato menor. La duración acumulada inferior al año, previsión en el expediente y mantenimiento del objeto y VE no operan como excepciones. El artículo en la clave contribuye a una pista de formato.",
+    "revision2": "El artículo 29.8 prohíbe prorrogar los contratos menores. Llegar hasta un año, preverlo en expediente o mantener objeto y valor no crean excepciones. El enunciado y la clave repiten el número de artículo y solo la clave empieza por no.",
+    "huella": "aec6696d4d535803b62ddeeaf63ea42f1fced464599e8af85ec3aa4755a4fdca"
+  },
+  {
+    "id": 3280,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se mantiene un caso que obliga a distinguir plazo inicial y prórroga. Las tres alternativas falsas plantean condiciones habituales de ampliación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.8",
+    "revision1": "Pactar un suministro menor por seis meses no permite prorrogarlo por otros seis. No habilitan una prórroga ni el límite anual, ni la previsión documental, ni la identidad de VE y prestación.",
+    "revision2": "El contrato menor de suministro no puede extenderse con una prórroga aunque la suma propuesta sea de doce meses. La previsión inicial y la identidad de valor y prestación son irrelevantes.",
+    "huella": "a931b4712e1c7667c9750098155589c500b87eed5f4b2422932d4ee1de95cce2"
+  },
+  {
+    "id": 3281,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el servicio de prestación sucesiva y se excluyen las duraciones excepcionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafos primero a cuarto",
+    "revision1": "Cinco años es el plazo máximo ordinario de servicios sucesivos contando prórrogas. Diez y veinticinco años provienen de concesiones; un año de contratación menor. La duración mayor del art. 29.4 requiere justificación especial.",
+    "revision2": "El máximo ordinario para los servicios de prestación sucesiva es cinco años con prórrogas. Diez y veinticinco corresponden a categorías concesionales y un año al contrato menor ordinario.",
+    "huella": "5c2a9dac3ee31bd2bc8b9c1c04e65796ed42df17feb77bbdde382ae5058f41db"
+  },
+  {
+    "id": 3282,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene el cálculo concreto y se mejora el distractor sobre el número de prórrogas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.2 y 29.4",
+    "revision1": "Tres años iniciales y dos prórrogas de un año suman cinco. No hay un máximo ordinario de cuatro años o una única prórroga. El límite se aplica a la suma, no al plazo inicial de forma aislada.",
+    "revision2": "Tres años más dos prórrogas anuales totalizan cinco, dentro del límite. No hay un máximo ordinario de cuatro ni una restricción general a una sola prórroga. La otra opción afirmativa admite el supuesto por un fundamento incorrecto.",
+    "huella": "d8a7ed0810b79f05e194d5567a3f54244c139a88d41108fa1347e924b65e6ee6"
+  },
+  {
+    "id": 3283,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el límite general incluidas prórrogas. Se contextualiza la ampliación extraordinaria prevista para restablecer el equilibrio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6.a, b y c",
+    "revision1": "Cuarenta años es el límite máximo computable de la concesión de obras con prórrogas. Diez y veinticinco corresponden a categorías de concesión de servicios. Sesenta excede el límite. La duración concreta superior a cinco años también depende de la recuperación razonable de inversiones.",
+    "revision2": "La letra a fija cuarenta años como límite general de concesión de obras, contando prórrogas. Diez y veinticinco son otros supuestos y sesenta excede el límite. El mismo apartado regula ampliaciones de plazo para restablecer el equilibrio en sus términos.",
+    "huella": "8ded49805e20c5ed5cd26f2010723135a2c7d0a69b918156a10b72442f348707"
+  },
+  {
+    "id": 3284,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen un plazo inicial y una prórroga que suman exactamente el límite. Se explicita que la justificación de la inversión cubre toda la duración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6.a",
+    "revision1": "35 + 5 = 40 y no rebasa el límite. La prórroga sí computa; 25 años corresponden a otra categoría y el 29.6 no establece un límite general de un año para la prórroga. Alcanzar el tope no valida por sí sola la ampliación ni sustituye las demás condiciones.",
+    "revision2": "Treinta y cinco más cinco son cuarenta. Es compatible con el límite general si la recuperación está justificada. La prórroga computa, no hay tope ordinario de veinticinco ni un máximo legal general de una prórroga anual.",
+    "huella": "8f0e56e81694ce922182554f211a11fc2008334f5b5b9287e39d71dd86291b07"
+  },
+  {
+    "id": 3285,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "«Ordinaria» no precisa si la explotación es sanitaria. Tanto diez como veinticinco años pueden ser el límite legal del supuesto descrito. Propuesta de enunciado: «¿Cuál es el límite general de una concesión que únicamente comprende la explotación de un servicio no sanitario, incluidas las prórrogas?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6, letras a a c",
+    "revision1": "Veinticinco años corresponde a la concesión de servicios no sanitarios fuera de la combinación de obra y explotación. Cuarenta es el tope de 29.6.a, diez el de servicios sanitarios no incluidos en a), y cinco el umbral que activa el criterio de recuperación, no el límite general.",
+    "revision2": "Una concesión de servicios sin obras puede ser no sanitaria, con tope de veinticinco años, o sanitaria, con tope de diez. «Ordinaria» no especifica el objeto y ambos límites figuran entre las opciones.",
+    "huella": "5a8f1729c52c07ef43e5e5ec86dd9d5866f28cd2eea2ae293906961a243e17a3"
+  },
+  {
+    "id": 3286,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La explotación sin obra ni naturaleza sanitaria puede ser una concesión o un servicio sucesivo. Propuesta: especificar la transferencia de riesgo operacional al adjudicatario de la concesión y pedir el techo ordinario con prórrogas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 15, 17 y 29.4/6",
+    "revision1": "Veinticinco años solo se desprende si es concesión de servicios no sanitarios sin obra. El supuesto dice que se licita la explotación, pero no identifica concesión ni transferencia de riesgo y permite un servicio ordinario de prestación sucesiva con máximo de cinco años, también ofrecido. Diez y cuarenta describen otras concesiones.",
+    "revision2": "Licitar la explotación de un servicio no identifica que se atribuya al concesionario un derecho de explotación con transferencia de riesgo operacional. Sin ese dato cabe una concesión no sanitaria de veinticinco años o un servicio de prestación sucesiva de cinco años, ambos ofrecidos.",
+    "huella": "b90437a3d8f453d06f68943221475834cf32a3d74b46f548ecb316d9256fe230"
+  },
+  {
+    "id": 3287,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se pide el límite general total y se mantienen las duraciones de las figuras próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6.a, b y c",
+    "revision1": "Diez años se aplica al servicio sanitario fuera del supuesto de obras y explotación de la letra a. Veinticinco años corresponde a no sanitarios y cuarenta a la letra a. Cinco años opera como umbral del cálculo de recuperación, no como techo.",
+    "revision2": "La concesión sanitaria que queda fuera de la letra a se rige por los diez años de la letra c. Veinticinco y cuarenta corresponden a otras categorías y cinco es el punto a partir del cual se exige calcular la recuperación, no este techo.",
+    "huella": "b10db7baa7322b3ed774a8d45edc5e4c58f99af8a3ca4acc91d3b0f6c574e0d9"
+  },
+  {
+    "id": 3288,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la formulación telegráfica por un caso de explotación sanitaria sin obras y se explicita el cómputo total.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6.a y c",
+    "revision1": "La condición de concesión sanitaria sin obras sitúa el máximo en 29.6.c, diez años. Veinticinco y cuarenta son otras categorías, cinco es otro hito del cálculo contractual. Misma memoria que 3287.",
+    "revision2": "Diez años es el tope ordinario que incluye prórrogas en una concesión sanitaria ajena a la letra a. Los otros números remiten a otras categorías o a la recuperación de inversiones.",
+    "huella": "9dacfe6fbb69260f4e8bb9ac5e4caa12d93433dad9c4e0beff518365fb02c686"
+  },
+  {
+    "id": 3289,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva la pregunta porque distingue los topes de tres tipos de concesión y el alcance del cómputo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6.a, b y c",
+    "revision1": "La combinación de obras y explotación del servicio entra en 29.6.a: cuarenta años con prórrogas. Diez y veinticinco corresponden a otras concesiones. La opción de cuarenta que excluye las prórrogas omite expresamente su cómputo.",
+    "revision2": "La concesión de servicios que reúne obra y explotación cae en la letra a. Cuarenta es el número correcto solo si computa las prórrogas. Diez y veinticinco pertenecen a los supuestos de las letras c y b.",
+    "huella": "92961ce1442e5479e2bd0c7c04272113d2989990ac6691eb406f5196959b186b"
+  },
+  {
+    "id": 3290,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se mantienen explicaciones alternativas de extensión con criterios distintos sobre inversiones, rendimiento, nivel máximo y plazo de obra.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.6, párrafos segundo a cuarto",
+    "revision1": "Con más de cinco años debe limitarse al tiempo razonable para recuperar las inversiones junto con un rendimiento del capital. Se toman en cuenta inversión inicial y sobrevenida vinculada a objetivos contractuales. No procede excluir el rendimiento, fijar cuarenta en automático o contar solo la ejecución material.",
+    "revision2": "Por encima de cinco años, el plazo no puede pasar del tiempo razonable para recuperar las inversiones más un rendimiento sobre el capital. Se incluyen las inversiones iniciales y las de toda la vida concesional. El plazo meramente constructivo y los cuarenta automáticos no cumplen la regla.",
+    "huella": "a85ce6eee5256fbe747ba3b8b8ecf35363f83ff74fa701acc753c82baf63e297"
+  },
+  {
+    "id": 3291,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores se sitúan en reglas de duración, regulación armonizada y calificación contractual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.1 y 29.4",
+    "revision1": "El límite general de cinco años del 29.4 atañe a suministros y servicios de prestación sucesiva. Ser un típico administrativo, ser SARA o ser privado no convierten en aplicable el tope a la obra ordinaria.",
+    "revision2": "Los cinco años del 29.4 pertenecen a suministros y servicios de prestación sucesiva. Su ámbito no depende de la regulación armonizada, la naturaleza privada ni el carácter administrativo típico de la obra. El alcance de obras se determina por el 29.1 y las reglas aplicables al contrato.",
+    "huella": "9bfd33c60ce5f11e99406eacec03e4dee2b88d29c5cee626043299cdc276ebc2"
+  },
+  {
+    "id": 3292,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva la aplicación a una obra de seis años, con finalidad diferente de la pregunta de memoria anterior.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.1 y 29.4",
+    "revision1": "Seis años justificados de ejecución de una obra no están impedidos por el 29.4, que se dirige a prestaciones sucesivas de suministros y servicios. Umbral SARA y naturaleza pública o privada no alteran el ámbito de esa regla. Es una aplicación cercana de 3291.",
+    "revision2": "El artículo 29.4 no impide que una obra con duración motivada se ejecute en seis años. Tampoco establece excepciones diferenciadas según carácter privado o SARA. La regla general atiende a naturaleza, financiación y concurrencia periódica.",
+    "huella": "38458791fad4c15865dd875d47f3812ed4466a0e0ddd51e5342ce5547950b7a0"
+  },
+  {
+    "id": 3293,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparten una estructura que obliga a identificar tanto el órgano competente como la forma de acordar la prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.2",
+    "revision1": "La prórroga la acuerda el órgano de contratación y no cabe por consentimiento tácito. La mesa y el contratista no la acuerdan; ni el pliego ni la inalteración de condiciones permiten consentimiento tácito.",
+    "revision2": "El órgano de contratación acuerda la prórroga y no cabe que se produzca por consentimiento tácito. La mesa y el contratista no son quienes deciden. Ni preverlo en el pliego ni conservar condiciones permiten un consentimiento tácito. El enunciado ya afirma que una forma de consentimiento no se admite.",
+    "huella": "6469558be538bebb5782944ae585c88f9aba4dcf3837e9ca5d967c9bf297ff6f"
+  },
+  {
+    "id": 3294,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva el supuesto porque probar la previsión en el pliego, mantener condiciones o respetar el tope no suple el acto de prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.2",
+    "revision1": "Continuar ejecutando tras el vencimiento sin acuerdo no genera prórroga tácita. Mantener condiciones, prever la opción en el pliego o no exceder cinco años carece de efecto constitutivo.",
+    "revision2": "La continuación de hecho no sustituye al acuerdo exigido. Tampoco basta una previsión en el pliego, el mantenimiento de las condiciones o seguir por debajo de cinco años. La clave es la única opción negativa.",
+    "huella": "c5e6653ebc95bff2860db44514c3a5c48acdf2cc93b18aaa4e8942418d928ff0"
+  },
+  {
+    "id": 3295,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica que se pide el mínimo legal, en un contrato al que se aplica el preaviso y cuyo pliego no aumenta el plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.2",
+    "revision1": "Dos meses es el preaviso mínimo por defecto para hacer obligatoria la prórroga ordinaria. Una semana y quince días no lo alcanzan. Seis meses podría exigirse en el pliego, pero no es el mínimo general. No se requiere preaviso para contratos de duración inferior a dos meses.",
+    "revision2": "Dos meses antes de finalizar el contrato es el preaviso mínimo general para que vincule ordinariamente. Una semana y quince días quedan cortos. Seis meses podría ser un plazo superior del pliego, pero no el mínimo general.",
+    "huella": "d42e145e16af6bb3ffe6b840637b530a447fe1f970e01868c684b6fe3f986c8b"
+  },
+  {
+    "id": 3296,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija un servicio anual sin plazo mayor en el pliego. El mínimo se mide frente al vencimiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.2",
+    "revision1": "Para un contrato anual de servicios sin plazo mayor de pliego, el mínimo de preaviso es dos meses. Quince días y una semana son inferiores, y seis meses excede el mínimo aunque puede preavisarse con mayor antelación.",
+    "revision2": "En un servicio anual no rige la excepción de duración inferior a dos meses. Los quince días y una semana no alcanzan la antelación general y seis meses no es el mínimo salvo una previsión mayor.",
+    "huella": "db912d13863b12e04c26a9091a45fa441fcaba6a9a5fa193e25910e8c5e7d569"
+  },
+  {
+    "id": 3297,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se trata de la regla estatal general y se incluyen intervalos que remiten a figuras cercanas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 29.2 y 198.4, 198.5, 198.6 y 198.8",
+    "revision1": "El 29.2 remite a la demora en abonar el precio superior a seis meses del 198.6. Una semana, quince días y un mes no son el umbral general. El 198.8 permite que las comunidades autónomas reduzcan plazos en su ámbito.",
+    "revision2": "El 29.2 remite a la causa resolutoria de 198.6 por más de seis meses de impago. Semana, quince días y un mes no son el umbral ordinario. El 198.8 faculta a las comunidades autónomas para reducir los plazos del 198.6 en su ámbito.",
+    "huella": "da326959ff6f0d3197eb051af0366638833b2d65cb0308ee548b1bd99f2bd2fc"
+  },
+  {
+    "id": 3298,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se alinea el supuesto con el efecto de la causa de resolución y se conservan distractores que distinguen obligación, plazo y automatismo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 29.2 y 198.6",
+    "revision1": "Si la demora superior a seis meses da lugar a la causa resolutoria del 198.6, el contratista no está obligado a aceptar la prórroga. El preaviso no restablece esa obligatoriedad, no se exige demora superior a doce y no hay prórroga automática.",
+    "revision2": "Con más de seis meses de demora y la causa del 198.6, la prórroga no resulta obligatoria para el contratista. El preaviso no elimina la excepción, no se esperan doce meses y no hay prórroga automática por el tiempo de mora.",
+    "huella": "a819ce0e0195a7ba7cc61d89bf332a7a64d50d8d11e9a3603f4a7a097991f91b"
+  },
+  {
+    "id": 3299,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta expresamente por el tope. Se mantiene la fecha de inicio del nuevo contrato como límite si llega antes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafo final",
+    "revision1": "El máximo de continuidad es nueve meses, y se detiene antes si empieza el nuevo contrato. Doce y quince meses y dos años exceden el tope. Es una potestad condicionada a interés público, imprevisibilidad y publicidad o invitación tempestiva.",
+    "revision2": "El último párrafo de 29.4 permite mantener la prestación hasta el inicio de ejecución del nuevo contrato, con techo de nueve meses. Doce, quince y veinticuatro lo superan.",
+    "huella": "ddf35b26af9b9f65fa04e56baf35b70ea713f56186f58dd925112359ab0b1e03"
+  },
+  {
+    "id": 3300,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorporan el interés público y el carácter imprevisible para el órgano de contratación. Los restantes requisitos se dan por cumplidos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafo final",
+    "revision1": "Con las demás condiciones dadas, la continuidad alcanza como máximo nueve meses. Seis es un lapso posible pero no el tope; doce y quince son excesivos. El inicio de ejecución del nuevo contrato puede acortar la continuidad.",
+    "revision2": "Cuando concurren los requisitos de continuidad no interrumpida, el máximo es nueve meses, y la prórroga termina antes si empieza la ejecución del nuevo contrato. Seis es un lapso posible pero no el máximo. Doce y quince lo superan.",
+    "huella": "849bb17d3a460dc6ae5d59178ff671aab57f7dd3eb1f9a420e364755746c9009"
+  },
+  {
+    "id": 3301,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara que la vía de adjudicación corresponde al nuevo contrato. Las opciones mantienen la comparación entre cuatro plazos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafo final",
+    "revision1": "El anuncio de la nueva licitación debe publicarse con al menos tres meses de antelación al fin del contrato originario. Dos o un mes no bastan; quince días corresponde al envío de invitaciones para un nuevo contrato basado o específico.",
+    "revision2": "En la vía de anuncio de licitación, deben mediar al menos tres meses antes del fin del contrato original. Dos y un mes no bastan. Quince días corresponde a invitaciones para el nuevo contrato basado o específico, no al anuncio.",
+    "huella": "dbd3b2d21945f1b12fdb3ad5e9253bcee46a93a1eca48c48fbb59c417753e06c"
+  },
+  {
+    "id": 3302,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplaza la repetición literal por un supuesto que identifica el nuevo contrato y el trámite de anuncio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafo final",
+    "revision1": "La antelación mínima de publicación es tres meses. Un mes y dos meses incumplen el mínimo. Quince días corresponde a invitaciones para un nuevo contrato basado o específico, y no a la publicación del anuncio. Repite el hecho de 3301.",
+    "revision2": "La publicación del anuncio debe preceder al vencimiento del contrato originario al menos tres meses. Los plazos de dos o un mes no alcanzan el mínimo y quince días corresponde al supuesto alternativo de invitaciones.",
+    "huella": "06f71d123c50d08b50a65b660f2b24c7761daa989dbb50f5264c1044de2b70e4"
+  },
+  {
+    "id": 3303,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La alusión a las invitaciones de la nueva contratación puede leerse de forma coherente. Se explicita cuál de los contratos ha de ser basado o específico.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafo final",
+    "revision1": "Si el nuevo contrato es basado en acuerdo marco o específico de un SDA, el mínimo para enviar sus invitaciones es quince días. Tres meses es el mínimo del anuncio ordinario y dos y seis meses no son el mínimo especial. «En un contrato» deja indeterminado si habla del nuevo o del que vence.",
+    "revision2": "Las invitaciones para el nuevo contrato basado o específico se deben enviar al menos quince días antes de finalizar el contrato originario. Tres meses es el mínimo de anuncio, y dos o seis meses no expresan el mínimo de invitación.",
+    "huella": "2ad5ff78239e6c728bd1fe44ca7402de286a9e78a62e5c0324521025c3e8fbd8"
+  },
+  {
+    "id": 3304,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La calificación de específico se atribuye al contrato que se pretende prorrogar, pero el plazo depende del procedimiento del nuevo contrato. Propuesta: indicar que el nuevo servicio se adjudicará mediante un contrato específico y medir el envío frente a la fecha de vencimiento del originario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 29.4, párrafo final",
+    "revision1": "El enunciado califica de específico el contrato cuya continuidad se quiere acordar. La excepción de quince días del 29.4 requiere que sea específico el nuevo contrato. Si el nuevo contrato es ordinario, la ley exige publicación del anuncio tres meses antes y no estas invitaciones. Dos y seis meses no constituyen el mínimo de ninguno de esos supuestos.",
+    "revision2": "El dato de quince días corresponde al envío de invitaciones del nuevo contrato específico y se mide desde el fin del originario. La descripción solo identifica de forma explícita como específico el contrato que se pretende prorrogar.",
+    "huella": "b1a02b67fa7016a5cdf70600fc1663bc7d648735db5dbf352632c94a5aab72c1"
+  },
+  {
+    "id": 3305,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla en el enunciado y se indica que el importe se compara con el umbral que corresponda al tipo de contrato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 19.1, 20 a 22 y 100.1/101.1",
+    "revision1": "Se compara el valor estimado sin IVA con los umbrales SARA. PBL con IVA y precio final son magnitudes distintas, y la garantía definitiva es un instrumento de cobertura, no base del umbral.",
+    "revision2": "El artículo 19.1 remite al valor estimado de 101, que prescinde del IVA. El presupuesto base de licitación, el precio final y la garantía definitiva tienen funciones distintas y no son la base de comparación.",
+    "huella": "e8803f0f3392652c1a2d26d2dcff73b6ff77fd41cdb11bbaaef3272630efe542"
+  },
+  {
+    "id": 3306,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen las siglas que sugerían la respuesta por un caso con presupuesto y valor distintos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 19.1, 21.1.b, 100.1 y 101.1.a | https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, artículo único.1.b",
+    "revision1": "El umbral se compara con el VE sin IVA. Presupuesto base, precio final y garantía tienen funciones diferentes. La oposición entre PBL con IVA y VE sin IVA ya aparece casi literalmente en el enunciado, lo que facilita el acierto sin saber qué exige el 19.1.",
+    "revision2": "El valor estimado sin IVA es la base para comprobar el umbral. El presupuesto incluye IVA como regla general con excepciones. La mención en el enunciado del tratamiento de ambos importes resulta redundante y repite la opción correcta.",
+    "huella": "cb3f8330f2c98ef262b819cff967d81a4fcaf5632c0b74c845170effbc0e1336"
+  },
+  {
+    "id": 3307,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifican las prórrogas previstas, que se computan al estimar el contrato antes de su adjudicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.2.a",
+    "revision1": "El valor estimado integra todas las prórrogas eventuales previstas aunque no se hayan ejecutado. No se excluyen todas, ni se incluye solo la primera, ni se espera a la ejecución. El artículo incluye también cualquier opción eventual.",
+    "revision2": "Se computa el valor de todas las prórrogas eventuales previstas. El cálculo previo no depende de haber ejercitado la prórroga ni se restringe a la primera. El 101.2.a incluye además las opciones eventuales.",
+    "huella": "fd5fde7bfccd83201f338c5c1effa49c83e5f813a2f9d8e8a4d1dcd1b9413ea8"
+  },
+  {
+    "id": 3308,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El importe anual se presenta como estimación y no queda claro si hay un precio total especificado. Propuesta: fijar 180.000 € sin IVA de precio total para el plazo inicial y 60.000 € para cada prórroga prevista.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 101.1.a, 101.2.a y 101.11.d",
+    "revision1": "Los 180.000 € computan solo el período inicial y 240.000 € omite una prórroga en el cálculo ordinario. 363.000 € añade el 21 % de IVA al valor correcto de 300.000 €. Es útil explicitar el precio total de cada período para evitar una lectura conforme a la regla especial de servicios sin precio total del 101.11.d. El artículo 101.11.d puede conducir a 240.000 € si no se ha especificado un precio total. Ese dato debe precisarse para que la clave sea única.",
+    "revision2": "El cálculo es 60.000 × cinco años, igual a 300.000 €. 180.000 y 240.000 omiten dos o una prórrogas. 363.000 corresponde a añadir un 21 % de IVA al valor correcto, que se calcula sin IVA.",
+    "huella": "986f66dc31a7f156851e7f4cb7e827d3d2f437ec3c4560c54b7fa61aad38edc1"
+  },
+  {
+    "id": 3309,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la referencia a la regulación armonizada y se mantiene expresamente el período de vigencia de los umbrales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 19.1, 20.1 y 22.1.c | https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, artículo único.1.a, b y c",
+    "revision1": "5.404.000 euros es el umbral de obras 2026–2027. 5.538.000 euros era la cifra anterior; 221.000 euros era el anterior umbral ordinario de suministros o servicios de determinados órganos, y 750.000 euros es del anexo IV. Cuatro opciones homogéneas.",
+    "revision2": "El umbral de obras es 5.404.000 € para 2026–2027 y comprende los contratos de valor estimado igual o superior a esa cifra que cumplan las demás condiciones. 5.538.000 € es el umbral anterior de obras, 221.000 € fue un umbral de suministros y servicios, y 750.000 € corresponde a determinados servicios del anexo IV.",
+    "huella": "9d1e2bc9405cfc2e1e7034628a6d1582b109c57d12a3bfcc34f283ed417ced66"
+  }
+]
