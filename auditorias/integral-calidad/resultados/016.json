@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2559,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro órganos del ámbito parlamentario en vez de organismos judiciales y consultivos ajenos a la rendición de cuentas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaydos (LO 3/1981, art. 32.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaydos art. 32.2 LO 3/1981; #aonce art. 11.1–2",
+    "revision1": "La gravedad o urgencia justifica el informe extraordinario. Si las Cámaras no están reunidas, lo reciben las Diputaciones Permanentes. Ni las Mesas, ni la Comisión Mixta, ni las Juntas de Portavoces son las destinatarias de ese informe.",
+    "revision2": "El informe extraordinario por gravedad o urgencia se dirige a las Diputaciones Permanentes cuando no hay reunión de las Cámaras. El Consejo de Estado es consultivo, el CGPJ gobierna el Poder Judicial y los parlamentos autonómicos no son las Cámaras destinatarias.",
+    "huella": "dac4e8a4888929cbabf58e3ae3a8386075bfc5c54843cf2ae5d819168df62b07"
+  },
+  {
+    "id": 2560,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se igualan las dos opciones breves y se plantean sendas distinciones por tipo de informe.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaydos (LO 3/1981, art. 32.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaydos art. 32.1–3 LO 3/1981",
+    "revision1": "La regla de publicación alcanza a los informes anuales y también a los extraordinarios cuando se presentan. Ni la regla se limita a uno de los tipos ni la publicación es facultativa.",
+    "revision2": "La publicación abarca tanto cada informe anual como los extraordinarios que se emitan. No es secreta, no depende de la presencia de resoluciones judiciales y no se restringe a extraordinarios. La clave monosilábica destaca frente a los distractores.",
+    "huella": "7c72662d85aba39fbeab3105f0bde5cd1056e6bc294ce3c768d4dc27afe9a9e2"
+  },
+  {
+    "id": 2561,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen la obligación general de identificar y el consentimiento ministerial por condiciones relacionadas con los datos y la obstrucción de la investigación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres (LO 3/1981, art. 33.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinticuatro (LO 3/1981, art. 24.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres art. 33.2 LO 3/1981; #aveinticuatro art. 24.1",
+    "revision1": "El informe no debe contener datos que hagan identificable al interesado. El art. 24.1 permite destacar conductas hostiles o entorpecedoras de organismos y personal de la Administración. La ley no establece una excepción general por consentimiento o por firmeza del expediente.",
+    "revision2": "El informe anual omite datos que permitan identificación pública. La salvedad expresa atañe a destacar una actitud persistentemente hostil o entorpecedora conforme al art. 24.1. La pertenencia a una comisión o el consentimiento ministerial no son excepciones de la ley.",
+    "huella": "5ddaf0483665833a14959a2aa6ef547237453af082299cf9325998d39df88fb9"
+  },
+  {
+    "id": 2562,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas son piezas de información presupuestaria. Se precisa que el anexo se remite a las Cortes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres (LO 3/1981, art. 33.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres art. 33.3 LO 3/1981; #atreintaysiete art. 37",
+    "revision1": "El anexo contiene la liquidación del presupuesto propio del período. El art. 33.3 no pide una previsión futura ni una relación de modificaciones presupuestarias o compromisos de gasto pendientes.",
+    "revision2": "El anexo a las Cortes refleja la liquidación del presupuesto propio del período, no el presupuesto territorial, la deuda pública ni la información fiscal de reclamantes. Esta última opción ni siquiera es información presupuestaria de la institución.",
+    "huella": "4d2f2a5b6346b2d2b7b0c58ff35b063db655f577d6719e880bab62c08093d74e"
+  },
+  {
+    "id": 2563,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan autoridades que pueden asistir o intervenir en el trámite parlamentario para contrastar quién expone el resumen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres (LO 3/1981, art. 33.4) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres art. 33.4 LO 3/1981; https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art11 art. 11.1 del Reglamento",
+    "revision1": "El Defensor presenta el resumen ante los Plenos y los grupos pueden fijar su postura. La presidencia de una Cámara, la presidencia de la Comisión Mixta y el Adjunto Primero no tienen atribuida esa exposición ordinaria.",
+    "revision2": "El Defensor presenta el resumen ante cada Pleno. La intervención parlamentaria posterior consiste en que los grupos fijan su posición, no en que el Secretario General del Senado u otro cargo exponga el resumen. Justicia y Presidencia del TC son externos al trámite.",
+    "huella": "0b853a6dace68a995b917c1fb23a2419a63956c33bd3d009345a992be08030b6"
+  },
+  {
+    "id": 2564,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la designación de asesores de la conformidad parlamentaria exigida para nombrar adjuntos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaycuatro (LO 3/1981, art. 34) y https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo (LO 3/1981, art. 8.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaycuatro art. 34 LO 3/1981; #aoctavo art. 8.2; https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art33 art. 33.2 del Reglamento | https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art18 (Reglamento, art. 18.1.a)",
+    "revision1": "La ley atribuye al Defensor la designación dentro del presupuesto y de acuerdo con su Reglamento. La Secretaría General prepara propuestas y la Junta de Coordinación y Régimen Interior informa, pero ninguna de ellas nombra. La Comisión Mixta interviene en la conformidad a los nombramientos de adjuntos.",
+    "revision2": "La designación de asesores se atribuye al Defensor conforme al Reglamento y al presupuesto. No se somete a votación individual del Congreso, a diferencia de la intervención parlamentaria en nombramientos de adjuntos, y no compete a Hacienda ni al CGPJ.",
+    "huella": "6b4089f47b575c49f20d84d84e097d07a3b8e7760cabbbf7c9cc5406695c98c5"
+  },
+  {
+    "id": 2565,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones describen adscripciones institucionales comparables y se explicita que la consideración dura mientras se presta servicio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaycinco (LO 3/1981, art. 35.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaycinco art. 35.1–2 LO 3/1981",
+    "revision1": "La ley los considera personal al servicio de las Cortes mientras permanezcan en la institución. Ello no los sitúa al servicio de Justicia, del Gobierno ni del Tribunal de Cuentas.",
+    "revision2": "La consideración durante el servicio es la de personal al servicio de las Cortes, aunque proceda de una Administración. Ni el vínculo previo con la Justicia o entes locales ni un supuesto estatuto sanitario modifican la calificación en la oficina.",
+    "huella": "d8fa703c7c43512ea796f9ce51804d48bf7af5b02b3613374a4e4e147c2d172d"
+  },
+  {
+    "id": 2566,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el error de concordancia y se contraponen tres límites plausibles de la reserva de plaza y destino.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaycinco (LO 3/1981, art. 35.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaycinco art. 35.2 LO 3/1981",
+    "revision1": "El funcionario conserva reserva de la plaza y del destino que tenía antes de adscribirse. Se computa la duración a todos los efectos. La ley no reduce la reserva a solo plaza, solo destino o el primer año.",
+    "revision2": "Al funcionario se le reservan tanto la plaza como el destino anterior, con cómputo a todos los efectos. No pierde la plaza, no se transforma en laboral fijo y no existe condición de retorno en un año. La primera alternativa tiene discordancia con «la plaza».",
+    "huella": "1fa6d36f9383c3ffdb0d7797c12c5efedd49d1c7485761c7eae779cf8af0dec9"
+  },
+  {
+    "id": 2567,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen hitos del Congreso y del calendario por posibles fases del relevo del Defensor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintayseis (LO 3/1981, art. 36) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintayseis art. 36 LO 3/1981; #aquinto art. 5.4",
+    "revision1": "Adjuntos y asesores cesan cuando toma posesión el nuevo Defensor. La expiración del mandato anterior, la vacante y la publicación del nombramiento son acontecimientos distintos.",
+    "revision2": "El cese automático se liga a la toma de posesión de un nuevo titular. La disolución y el fin de legislatura por sí solos no activan el cese, y el cambio de año no interviene. Los adjuntos pueden desempeñar interinamente funciones del Defensor.",
+    "huella": "6575337e8a119b9f95ccca0bc0e7dbfe895c9e3c0c0abc0c97158ad0541c3457"
+  },
+  {
+    "id": 2568,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones identifican presupuestos de instituciones estatales plausibles y presentan la misma estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaysiete (LO 3/1981, art. 37) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaysiete art. 37 LO 3/1981",
+    "revision1": "La dotación es una partida de los Presupuestos de las Cortes Generales. Ni el Ministerio de la Presidencia, ni el Consejo General del Poder Judicial, ni el Tribunal de Cuentas integran esa partida en sus propios presupuestos.",
+    "revision2": "La partida se integra en los Presupuestos de las Cortes Generales. El Ministerio de Justicia y el CGPJ tienen dotaciones distintas y ni la supervisión autonómica ni la cooperación territorial hacen autonómico su presupuesto.",
+    "huella": "e4a8c33b7e97adb25c944fd3522931b7f98842974876d62f1081b257e7480dfc"
+  },
+  {
+    "id": 2569,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el papel institucional y se comparan figuras de prevención y asistencia vinculadas a la materia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#dfunica (LO 3/1981, disposición final única, apartados primero y segundo) y https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128 (Protocolo facultativo, arts. 2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#dfunica disposición final única, apartado primero, LO 3/1981 | Convenio Europeo para la prevención de la tortura, art. 1 (https://www.boe.es/buscar/doc.php?id=BOE-A-1989-15618)",
+    "revision1": "La ley asigna al Defensor las funciones del Mecanismo Nacional. El subcomité previsto en el Protocolo es un órgano distinto, el Consejo Asesor coopera con el mecanismo y la función de la Fiscalía es diferente.",
+    "revision2": "El Defensor ejerce las funciones del Mecanismo Nacional de Prevención. La atribución es preventiva y de supervisión, no fiscal, judicial ni de enjuiciamiento. Su título formal es la única opción que menciona un mecanismo preventivo.",
+    "huella": "390fb28961df4af3672b98873a1aa7ccc6e82a43b9efb8b4712775e2c0a066a0"
+  },
+  {
+    "id": 2570,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave indica que preside el adjunto a quien se delegue «esa función», cuyo antecedente en el enunciado es presidir el Consejo. La presidencia titular corresponde legalmente al adjunto que recibe las funciones del Mecanismo, y el Reglamento prevé que el otro lo supla en caso de ausencia o vacante. Propuesta: preguntar «¿Quién asume la presidencia titular del Consejo Asesor cuando el Defensor del Pueblo delega la función de ejercer los cometidos del Mecanismo Nacional de Prevención de la Tortura?» y explicar que se delega el ejercicio del Mecanismo, del que deriva la presidencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#dfunica (LO 3/1981, disposición final única, apartado segundo) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#dfunica disposición final única, apartado segundo, LO 3/1981; https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art12 art. 12.3 y #art19 art. 19.3 del Reglamento",
+    "revision1": "El Consejo es presidido por el adjunto a quien el Defensor delega las funciones del Mecanismo. No se efectúa una delegación independiente de la presidencia. Ninguna de las otras tres autoridades integra la regla legal.",
+    "revision2": "Preside el Adjunto que recibe la delegación de las funciones del Mecanismo, no una autoridad judicial, fiscal o gubernamental. El otro Adjunto puede sustituirlo por ausencia o vacante conforme al Reglamento. La presidencia titular no es la función delegada: deriva de la delegación de las funciones del Mecanismo.",
+    "huella": "3bc456c7f28b5b2dac6b2d9e93dc4703d398fc9513b976a2e7e7b2d7da5acc5d"
+  },
+  {
+    "id": 2571,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores pasan a contrastar órdenes o criterios de preferencia entre los dos adjuntos reales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo (LO 3/1981, art. 8.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo art. 8.1 LO 3/1981; #aquinto art. 5.4",
+    "revision1": "Primero sustituye el Adjunto Primero y después el Segundo, tanto en imposibilidad temporal como en cese. La prioridad no se invierte ni depende de la causa de la sustitución.",
+    "revision2": "La sustitución se ordena primero por el Adjunto Primero y luego por el Segundo. Los secretarios generales y las presidencias del Congreso no forman parte del régimen de suplencia, y el último distractor invierte la prelación.",
+    "huella": "de2ef67714364be2bf95a2b7d4dd345f0fa168ec697196600df285b77eec62d7"
+  },
+  {
+    "id": 2572,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utilizan instancias parlamentarias para distinguir quién presta la conformidad previa y quién nombra.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo (LO 3/1981, art. 2.6) y https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo (LO 3/1981, art. 8.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo art. 2.6 LO 3/1981; #aoctavo art. 8.2; https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art13 art. 13.1 del Reglamento",
+    "revision1": "La Comisión Mixta presta conformidad a las propuestas del Defensor, que efectúa el nombramiento. La decisión no corresponde a las Mesas, las Diputaciones Permanentes o los Plenos por separado.",
+    "revision2": "El nombramiento corresponde al Defensor y la conformidad previa parlamentaria se canaliza a través de la Comisión Mixta que se relaciona con él. Consejo de Estado, de Ministros y TC no intervienen en esa conformidad.",
+    "huella": "9c8213c3bcad8af109467aef359f37f303c7efaaaa71c2e4d5a64780fc61da05"
+  },
+  {
+    "id": 2573,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se igualan las respuestas directas y se contraponen dos posibilidades de publicación parcial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo (LO 3/1981, art. 8.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo art. 8.3 LO 3/1981; https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art13 art. 13.3 del Reglamento",
+    "revision1": "La ley exige publicar el nombramiento de ambos adjuntos en el BOE. El Reglamento aplica el deber de publicación una vez obtenida la conformidad y no distingue entre ellos.",
+    "revision2": "La publicación de ambos nombramientos en el BOE es obligatoria, no potestativa del Defensor ni sustituible por un diario de sesiones. El acto tampoco queda secreto. La respuesta «Sí» es la única sin una condición.",
+    "huella": "3def4e0ad9c8b4067f2e0af88736789b875c14c55e5e5c06c4ebf9c431ffeae7"
+  },
+  {
+    "id": 2574,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la solicitud parlamentaria motivada de las quejas generales y se retira la pista de los dos «solo» de los distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez (LO 3/1981, art. 10.1 a 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez art. 10.1–3 LO 3/1981",
+    "revision1": "Un diputado individual puede presentar el escrito motivado. Los cargos administrativos enumerados no tienen esa legitimación por su cargo y no pueden presentar quejas sobre asuntos de su propia competencia.",
+    "revision2": "Un diputado puede solicitar mediante escrito motivado la intervención en calidad de parlamentario. La autoridad administrativa no puede presentar queja en asunto de su competencia y ninguna de las dos presidencias tiene la legitimación exclusiva que ofrecen los distractores.",
+    "huella": "6549bdbcdd257217e139a31216d0e52d567c86be07efa45e9a761190625045e9"
+  },
+  {
+    "id": 2575,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones enuncian consecuencias de la minoría de edad y se evita que solo la clave desarrolle su fundamento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez (LO 3/1981, art. 10.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquince (LO 3/1981, art. 15.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez art. 10.1 LO 3/1981; #aquince art. 15.2",
+    "revision1": "La minoría de edad no impide dirigirse al Defensor si se invoca interés legítimo. La ley no exige esperar a la mayoría de edad, utilizar procurador ni obtener autorización del representante legal como requisito general.",
+    "revision2": "La minoría no impide dirigirse al Defensor si se invoca interés legítimo. No se exige procurador y las Cortes no autorizan la presentación. El cumplimiento de los dieciocho años corresponde a otras condiciones, como la elegibilidad del propio Defensor.",
+    "huella": "28a2de776c7433074842f5c2166fc93b0a8ca5d0ef39e9358452fcf2133f9716"
+  },
+  {
+    "id": 2576,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparan condiciones de investigación y evitan que la única negativa pueda distinguirse sin atender a su fundamento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto (LO 3/1981, art. 6.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto art. 6.1 LO 3/1981; #anoveno art. 9.2",
+    "revision1": "La autonomía excluye instrucciones de toda autoridad, también la Presidencia del Gobierno. Un trámite, una urgencia o la pertenencia del investigado a un órgano ejecutivo no crean excepciones.",
+    "revision2": "El Defensor actúa según su criterio y no recibe instrucciones de autoridad alguna, aunque investigue a ministros, haya urgencia o exista acuerdo gubernamental. La autonomía es compatible con rendir cuenta a las Cortes.",
+    "huella": "2d79ed237229b16173d012122b9c12d4babf7a96365666973f62c27711c8dcde"
+  },
+  {
+    "id": 2577,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son órganos con competencia penal en otros supuestos y se explicita la excepción por inviolabilidad funcional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto (LO 3/1981, art. 6.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto art. 6.2–3 LO 3/1981",
+    "revision1": "La Sala de lo Penal del Tribunal Supremo decide en exclusiva sobre inculpación, prisión, procesamiento y juicio. Otras salas y secciones penales no conocen de este aforamiento.",
+    "revision2": "La Sala de lo Penal del Supremo tiene competencia exclusiva fuera del ámbito de inviolabilidad durante el mandato. El TC no tiene jurisdicción penal. El TSJ de Madrid y la Audiencia Provincial son jurisdicción ordinaria sin ese aforamiento.",
+    "huella": "ad4c1f064065d64b063b9823d3c6be8c98853c57ceb9c4d891271d40ba5011d9"
+  },
+  {
+    "id": 2578,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan actuaciones que podrían confundirse con una excepción a la protección frente a la detención y se retira la orden administrativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto (LO 3/1981, art. 6.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto art. 6.2–3 LO 3/1981",
+    "revision1": "La única excepción a la prohibición de detener o retener en este contexto es el flagrante delito. Abrir una investigación, la inculpación y el procesamiento son actos procesales que por sí solos no satisfacen ese requisito.",
+    "revision2": "El art. 6.3 exige flagrancia para detener o retener en el ejercicio del cargo, fuera de la inviolabilidad funcional. Una autorización parlamentaria, orden administrativa o la calificación de delito leve no sustituye la flagrancia.",
+    "huella": "c4bea975e6ad7355388394d4357db506b5b1a2e9a32151b356501d768e61af35"
+  },
+  {
+    "id": 2579,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se añade una negación tan breve como la clave y se comparan límites posibles por forma de la opinión y tipo de responsabilidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto (LO 3/1981, art. 6.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto art. 6.2 LO 3/1981",
+    "revision1": "La inviolabilidad cubre opiniones formuladas en el ejercicio de competencias propias, sin exigir que sean escritas ni limitarse a la vía penal.",
+    "revision2": "La inviolabilidad cubre tanto las opiniones emitidas como los actos realizados en las competencias propias del cargo. No se limita a resoluciones escritas ni depende del permiso del Senado o de abandonar el cargo. La opción afirmativa de una palabra destaca.",
+    "huella": "dcab2810df02f115adb8bbb25ed3781ef7699f7a0a786165770ab9c88a95ae9b"
+  },
+  {
+    "id": 2580,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta solicita un requisito y los distractores contrastan condiciones de acceso que podrían confundirse con él.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez (LO 3/1981, art. 10.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez art. 10.1 y 10.3 LO 3/1981",
+    "revision1": "El artículo admite a toda persona física o jurídica que invoque un interés legítimo. No exige acreditar un derecho subjetivo, representar a una asociación ni haber intervenido antes en el expediente.",
+    "revision2": "La legitimación general exige invocar interés legítimo y puede corresponder a persona física o jurídica. La residencia o nacionalidad no restringen la presentación. Ser funcionario no es requisito y la autoridad administrativa tiene una exclusión concreta.",
+    "huella": "9b511e77ea92b01bd343a4082759e2d21290f5983f1b2a6a6ab34b75bf6562a7"
+  },
+  {
+    "id": 2582,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparten el registro y acuse de recibo para que la elección dependa de qué se hace con la queja.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.1 a 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete art. 17.1–3 LO 3/1981; #aquince art. 15.1–2",
+    "revision1": "Tras registrar y acusar recibo, se tramita o se rechaza por escrito motivado. El registro no supone admisión automática ni una resolución vinculante o remisión judicial obligatoria.",
+    "revision2": "Registrar y acusar recibo precede a tramitar o rechazar por escrito motivado. No se garantiza admisión ni se resuelve con fuerza vinculante. No se remiten automáticamente las quejas a jueces.",
+    "huella": "b89e75c9d831fc5cb6ca21e92bfaa76a74919229cde84dfa1da827bd72076e85"
+  },
+  {
+    "id": 2583,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presentan alternativas de respuesta administrativa relacionadas con el deber examinado y se elimina la supuesta condena judicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete art. 17.2 LO 3/1981",
+    "revision1": "El Defensor vela por la resolución expresa en tiempo y forma de peticiones y recursos. El silencio no satisface ese deber y el precepto no lo supedita al requerimiento o a que se trate de un recurso.",
+    "revision2": "El Defensor debe vigilar que la Administración resuelva expresamente en tiempo y forma. El silencio no es la respuesta debida y la ley no exige orden parlamentaria ni sentencia previa para que exista este deber en el ámbito preguntado.",
+    "huella": "8359f3309d430287f969385e00c1722d4b0fa5b377cd6a4ee2ea77bfa0d2d3cd"
+  },
+  {
+    "id": 2584,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los otros identificadores corresponden a leyes orgánicas reales y comparten el formato de la clave.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325 (LO 3/1981, título y art. 1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (CE, art. 54) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 art. 54 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aprimero Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo, art. 1",
+    "revision1": "El art. 54 remite a una ley orgánica y el BOE identifica esta como LO 3/1981, de 6 de abril. Las restantes corresponden al Tribunal Constitucional, el régimen electoral general y el Código Penal.",
+    "revision2": "La ley orgánica identificada en la clave es la de la institución prevista en el art. 54. Las demás son leyes orgánicas reales y con fechas comparables, pero regulan Tribunal Constitucional, régimen electoral y Código Penal.",
+    "huella": "47be942bcfe3c22d4722eb3592caf73423daba92d3e38183f0cff3f3e66ffed6"
+  },
+  {
+    "id": 2634,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores ponen a prueba la frontera entre supervisión y potestad de modificar o anular.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (CE, art. 54) y https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho (LO 3/1981, art. 28.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta (LO 3/1981, art. 30.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 art. 54 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho art. 28.1; #atreinta art. 30.1–2; https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art27 art. 27.2 del Reglamento",
+    "revision1": "El Defensor puede formular recomendaciones y sugerir cambios de criterio. No puede anular, sustituir ni suspender por sí la resolución sancionadora, aunque la Administración ignore una recomendación.",
+    "revision2": "El Defensor puede recomendar cambios y dirigirse a autoridades, sin competencia para modificar, anular, sustituir ni suspender el acto a raíz de la queja. La ausencia de respuesta permite escalar la recomendación, no ejecutarla.",
+    "huella": "a4729d69195c81be5ff156fc321eda5171044365df30ea4eb59958a6bb41d536"
+  },
+  {
+    "id": 2635,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contraponen vías de tutela y su orden sin recortar el ámbito del derecho de amparo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, art. 53.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 art. 53.2 CE",
+    "revision1": "El art. 53.2 prevé el procedimiento preferente y sumario ante tribunales ordinarios y, en su caso, el amparo ante el Tribunal Constitucional. La objeción de conciencia del art. 30 se menciona separadamente solo respecto de este último recurso.",
+    "revision2": "Para igualdad y derechos de la sección primera existe tutela prioritaria y sumaria ante jueces ordinarios, más amparo cuando proceda. No es alternativa exclusiva entre jurisdicciones ni protege de igual forma toda la sección segunda. Solo el amparo se extiende expresamente a la objeción de conciencia.",
+    "huella": "c825e3270e2356dab89171c8cde1fcdafec17d7b037bf57a0de0b6c173d3d138"
+  },
+  {
+    "id": 2636,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores describen atribuciones del Defensor que no contestan por qué son inadmisibles instrucciones de un ministro.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto (LO 3/1981, art. 6.1 y 2), https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#anoveno (LO 3/1981, art. 9.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (CE, art. 54) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto art. 6.1 LO 3/1981; #aprimero art. 1; https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 art. 54 CE",
+    "revision1": "El principio que excluye instrucciones es la autonomía funcional del art. 6.1. La inviolabilidad responde a responsabilidad por actos u opiniones, y la rendición de cuentas o la iniciativa de oficio tienen otro objeto.",
+    "revision2": "Aceptar instrucciones ministeriales vulneraría la autonomía en el desempeño. Rendir cuentas a las Cortes no es sometimiento funcional a un Gobierno y no hay dependencia del ministro ni autorización gubernamental de las investigaciones.",
+    "huella": "0d7eae84b3ca2865a5c1faf7b5ce27c28395a100204d16875a84d7fad67dc943"
+  },
+  {
+    "id": 2989,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen exageraciones sobre la admisión de prueba por garantías constitucionales recogidas en artículos cercanos en materia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 (CE, art. 24.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (CE, art. 17.3 y 4) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a121 (CE, art. 121) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 art. 24.2 CE",
+    "revision1": "La pertinencia de la prueba es la garantía expresa del art. 24.2. La información de los motivos de detención, el habeas corpus y la indemnización por error judicial se regulan en otros artículos.",
+    "revision2": "La garantía es utilizar pruebas pertinentes para la defensa. No existe admisión de cualquier prueba ni derecho a obtener siempre la solicitada. El precepto garantiza también asistencia letrada, sin consagrar una renuncia universal a ella.",
+    "huella": "e681ecbfe372cd41e2313378f5e88b7509b16baf7cd6a1a51e0b9fa808be3a5b"
+  },
+  {
+    "id": 2990,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas son criterios de identificación de las confesiones y se retiran el reconocimiento por el TC y la inscripción en toda la Unión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (CE, art. 16.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 art. 16.3 CE",
+    "revision1": "La Constitución nombra a la Iglesia Católica y añade las demás confesiones. No condiciona esta formulación a que sean mayoritarias, a que hayan firmado acuerdos ni al ámbito registral.",
+    "revision2": "El mandato de cooperación se refiere a la Iglesia Católica y a otras confesiones. No se condiciona en el texto al reconocimiento por el TC ni a una inscripción en toda la Unión Europea. Aconfesionalidad no significa limitar la cooperación a una sola iglesia.",
+    "huella": "7881315fb50a69be22d151708350ec6ca96c3ceca1ac0c9c695b126bf025c9b7"
+  },
+  {
+    "id": 2991,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan garantías del mismo artículo para distinguir sus diferentes apartados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 (CE, art. 18.1 a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 art. 18.1–2 CE",
+    "revision1": "La intimidad personal y familiar figura en el primer apartado con el honor y la propia imagen. La inviolabilidad del domicilio, el secreto de las comunicaciones y las limitaciones al uso de la informática corresponden a otros apartados.",
+    "revision2": "El 18.1 reconoce la intimidad personal y familiar, no limita su ámbito a cargos públicos o empresas y no la confunde con domicilio, tratado aparte. Las restricciones categóricas de los distractores delatan la respuesta amplia.",
+    "huella": "2f4e16d76bcca3fc02ac711a5923af88bdab2d162642a54806e3d612afda8684"
+  },
+  {
+    "id": 2992,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son objetivos de política pública de extensión comparable y evitan exclusiones artificiales por sector.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 (CE, art. 49.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 art. 49.2 CE, redacción de la reforma de 15 de febrero de 2024",
+    "revision1": "El texto vigente exige plena autonomía e inclusión social en entornos universalmente accesibles. La participación de las organizaciones también se fomenta, pero no sustituye esos fines. La norma no restringe la inclusión al trabajo ni la accesibilidad a servicios públicos.",
+    "revision2": "El texto exige plena autonomía e inclusión social en entornos accesibles universalmente. La inclusión no se limita a educación, la accesibilidad a bienes estatales y la autonomía a centros adaptados.",
+    "huella": "6fa031ce3003f6400d829bfdaaa194947ff7472ff86006171597f01ec7129ac6"
+  },
+  {
+    "id": 2993,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifican los estados en el enunciado y se retira el distractor sobre formación universitaria, ajeno a la comparación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE, art. 55.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (CE, art. 20.1.a–c) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 (CE, art. 18.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 art. 55.1 CE; #a20 art. 20.1.a–d y 20.5 CE",
+    "revision1": "El art. 55.1 permite suspender el art. 20.1.a en excepción o sitio. No enumera la libertad de cátedra, la creación artística o el honor. La lista sí incluye las otras garantías que menciona del art. 20.",
+    "revision2": "El art. 20.1.a figura en la enumeración de suspensiones del 55.1. No figuran libertad de cátedra, creación artística ni educación universitaria. También son suspendibles otros apartados del 20, pero no todas las libertades del artículo.",
+    "huella": "9c2f13dece0c3b448726ea861646bb7e558feb89ba3fd44a25c374f9a3f2f7c1"
+  },
+  {
+    "id": 2994,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas pasan a ser deberes públicos reconocidos en preceptos cercanos, diferenciados por su objeto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a44 (CE, art. 44.1 y 2), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a46 (CE, art. 46) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a48 (CE, art. 48) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a44 art. 44.1–2 CE; #a53 art. 53.3",
+    "revision1": "El apartado 1 ordena promover y tutelar el acceso a la cultura. La ciencia se regula en el apartado 2, el patrimonio en el art. 46 y la participación juvenil en el art. 48.",
+    "revision2": "El mandato público combina promoción, tutela y acceso general a la cultura. No limita por nacionalidad, subvención o titularidad institucional. Los tres distractores son prohibiciones fácilmente descartables sin conocer el artículo.",
+    "huella": "f21772ae1a9d4943d66f75e50195858e6288891e4829cf314619f957c2ab8223"
+  },
+  {
+    "id": 2995,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrastan límites plausibles al derecho a no declarar en vez de una obligación de responder a todo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (CE, art. 17.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 art. 17.3 CE; #a24 art. 24.2",
+    "revision1": "El art. 17.3 impide obligar al detenido a declarar. La garantía no depende de la presencia de abogado ni desaparece por el órgano ante el que se practique la diligencia.",
+    "revision2": "La persona detenida no puede ser obligada a declarar, con independencia de si ha solicitado abogado y ante autoridad policial o judicial. El texto exige además información inmediata y comprensible.",
+    "huella": "62363a3b4cb66201bfd9f695e60f6937f9f71a8d40a26fbdd961601e1f52f276"
+  },
+  {
+    "id": 2996,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cada alternativa enumera tres medios y se distingue la mención expresa del ámbito general del derecho.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 (CE, art. 18.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 art. 18.3 CE",
+    "revision1": "Las tres modalidades mencionadas son las postales, telegráficas y telefónicas. La falta de mención literal de modalidades más recientes no las excluye de la protección general del secreto.",
+    "revision2": "Se mencionan especialmente las comunicaciones postales, telegráficas y telefónicas. Certificadas, bancarias, audiovisuales y telemáticas no integran ese trío textual, sin que la garantía general dependa de la tecnología enumerada.",
+    "huella": "b6fbf751f2040463d2d4db2916e5f8f2c056f254a932a0b7f385509cf1eddfb4"
+  },
+  {
+    "id": 2997,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara el sentido de cuatro reglas de restricción y se evita que solo la clave invoque una garantía contra el control previo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (CE, art. 20.2, 4 y 5) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 art. 20.2 y 20.4–5 CE",
+    "revision1": "El art. 20.2 excluye toda censura previa, aunque otras limitaciones legítimas se regulen en preceptos distintos. Resolución judicial, medio autorizado o previsión legal no convierten un control previo en censura permitida.",
+    "revision2": "El texto excluye toda censura previa. Ni autorización gubernamental, municipal o de las Cortes es una condición. El secuestro de publicaciones mediante resolución judicial y los límites sustantivos del apartado 4 tienen un régimen distinto.",
+    "huella": "814e5f07367a7537dcee18bca73b1ae6f66388a595eee097d15386abd6e3b0d3"
+  },
+  {
+    "id": 2998,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan combinaciones de restricciones en lugar de repetir variantes de extensión desigual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez (LO 3/1981, art. 10.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez art. 10.1 LO 3/1981",
+    "revision1": "Ninguna de las cuatro circunstancias impide acudir al Defensor si se invoca interés legítimo. Nacionalidad, residencia, sexo y minoría de edad son exclusiones expresas de los motivos de inadmisibilidad.",
+    "revision2": "Nacionalidad, residencia, sexo y edad no son impedimentos autónomos, con interés legítimo invocado. La ley protege también otras situaciones de sujeción, por lo que ciudadanía española, residencia nacional y mayoría de edad no son requisitos.",
+    "huella": "a81d5e8a354c5feacd2b9e92cc645b395292cda826c38fe05d27b7a765f99b45"
+  },
+  {
+    "id": 2999,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utilizan cuatro formulaciones sanitarias para requerir el conocimiento de la garantía concreta del primer apartado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 (CE, art. 43.1 y 2), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a41 (CE, art. 41), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a45 (CE, art. 45.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 (CE, art. 15) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 art. 43.1–2 CE",
+    "revision1": "El art. 43.1 reconoce la protección de la salud. El segundo apartado encomienda medidas preventivas y prestaciones al poder público, pero el primero no formula el derecho como una prestación básica, una garantía de prevención aislada ni un acceso gratuito a toda prestación.",
+    "revision2": "La formulación del apartado 1 es el derecho a la protección de la salud. El apartado 2 remite a la ley y no consagra elección irrestricta, cotización como requisito constitucional ni gratuidad de cualquier tratamiento en cualquier país.",
+    "huella": "f6c8f908516f0dafe13d8b60582d868e47481da28468c21c39248d0a005dbd82"
+  },
+  {
+    "id": 3000,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la falta de cobertura legal en la alternativa reglamentaria y se aclara la relación entre reserva de ley y desarrollo reglamentario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 (CE, art. 31.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 art. 31.3 CE; https://www.boe.es/buscar/doc.php?id=BOE-A-2019-8644 STC 63/2019, FJ 5.c",
+    "revision1": "El precepto exige que las prestaciones personales o patrimoniales públicas se establezcan con arreglo a la ley. La reserva no se satisface con una habilitación reglamentaria autónoma ni exige en todo caso ley orgánica.",
+    "revision2": "La reserva de ley también alcanza prestaciones no tributarias. Puede existir desarrollo reglamentario con criterios legales, pero ni un reglamento autónomo ni el acuerdo del órgano establecen por sí solos la prestación. La Constitución no exige específicamente una ley orgánica.",
+    "huella": "ad7883b8e2963e1697915a8474582d522e6547921b47db9effa5467cb03ab4b4"
+  }
+]
