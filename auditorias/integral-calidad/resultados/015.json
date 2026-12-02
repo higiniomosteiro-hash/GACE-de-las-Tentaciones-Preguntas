@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2519,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enfrenta la regla a salvedades de alcance próximo y ofrece una negativa de igual longitud.",
+    "fuente": "LO 3/1981, art. 17.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.1).",
+    "revision1": "El rechazo se formaliza por escrito motivado. La motivación no depende de la cuantía ni de una petición de las Cortes, y debe distinguirse de orientar al interesado, que es potestativo.",
+    "revision2": "El rechazo debe constar por escrito y con motivos; orientar sobre otras vías es facultativo. No depende de intervención del Congreso ni de importe, y presumir motivación no satisface la forma exigida. El «Sí» es la única respuesta breve.",
+    "huella": "deb9f7e3b9405d643f8ea62b9301aef48aab298d9502f71f7f96f026a0d2fd5b"
+  },
+  {
+    "id": 2520,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la decisión legal sobre la queja y distingue rechazo obligatorio y potestativo.",
+    "fuente": "LO 3/1981, art. 17.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.3).",
+    "revision1": "Las quejas anónimas deben rechazarse, aunque su contenido verse sobre un derecho fundamental o pueda comprobarse de oficio de otro modo. Las causas de mala fe o falta de fundamento facultan para rechazar.",
+    "revision2": "La regla de quejas anónimas es imperativa; se diferencia de los motivos facultativos de falta de fundamento y mala fe. El carácter de funcionario o la materia fundamental no dispensan identificación. Tres afirmativas categóricas anticipan la negación.",
+    "huella": "d85d50fa6277942b1f4ef0e095b8eb80d3429fbf3e08a90faa15d3eeeedc67fa"
+  },
+  {
+    "id": 2521,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Separa el acto administrativo de la decisión sobre la queja en un supuesto concreto.",
+    "fuente": "LO 3/1981, art. 17.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.3).",
+    "revision1": "Las decisiones dictadas en este procedimiento no admiten recurso según la norma. Alzada y reposición son figuras propias de los actos administrativos, y el interesado conserva los recursos contra el acto subyacente.",
+    "revision2": "La decisión de rechazo de la queja no admite recurso. Esto no cierra los cauces para combatir el acto administrativo de origen. Los nombres de alzada, reposición y contencioso no se aplican al rechazo y hacen que «No» sea la única opción formalmente distinta.",
+    "huella": "766089c7c224ce5b395c10873427eedf84e0b9c481a023c88ffc5463c113dc8c"
+  },
+  {
+    "id": 2522,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por los dos planos del examen y alinea cuatro combinaciones de alcance.",
+    "fuente": "LO 3/1981, art. 17.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.2).",
+    "revision1": "No puede examinar la queja individual pendiente de resolución judicial. Sí puede investigar los problemas generales que se desprendan de las quejas. El Fiscal no autoriza excepciones.",
+    "revision2": "Si está pendiente la resolución judicial, se excluye el examen individual, pero sobreviven las investigaciones sobre problemas generales. No hay sustitución del juez ni permiso del Fiscal. La última alternativa traslada el juicio a otro momento y no responde adecuadamente a la pendencia.",
+    "huella": "933d77b286da44b4e759c638703d5861dcf3f8ec6ee3bdf5584a09d5cbaae22f"
+  },
+  {
+    "id": 2523,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Delimita la demanda sobre el mismo asunto y propone cuatro efectos sobre el expediente.",
+    "fuente": "LO 3/1981, art. 17.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.2).",
+    "revision1": "Si el interesado lleva ese asunto a la vía judicial cuando el Defensor lo examina, se suspende el examen individual. Ni se afecta al pleito ni se convierte en otro procedimiento.",
+    "revision2": "La demanda o recurso posterior de la persona interesada suspende el examen individual por el Defensor, no la demanda ni el tratamiento de problemas generales. El Defensor no anula ni convierte el proceso en amparo. Algunas alternativas no son formas de actuación del Defensor.",
+    "huella": "8d069f4e408ddb8a1592a14bbd6bdc3ace635256353a9429576cc4028ce9e5a3"
+  },
+  {
+    "id": 2524,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue potestad de rechazo, rechazo obligatorio y regla de admisión.",
+    "fuente": "LO 3/1981, art. 17.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete (LO 3/1981, art. 17.3).",
+    "revision1": "Perjudicar un derecho legítimo de tercero es causa potestativa de rechazo. No se requiere condena ni intervención parlamentaria.",
+    "revision2": "El perjuicio a un derecho legítimo ajeno faculta a rechazar, sin imponer rechazo necesario. Ni el Congreso decide el caso ni es imprescindible condena. «No, nunca» y la extensión desigual facilitan el descarte.",
+    "huella": "87c41727e2b277bea1c04241e35fdd7233a8472eb172bb5f3208835536e00cdb"
+  },
+  {
+    "id": 2525,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el plazo en la petición de informe escrito y compara quién valora las circunstancias.",
+    "fuente": "LO 3/1981, art. 18.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adieciocho (LO 3/1981, art. 18.1).",
+    "revision1": "Puede ampliarse si el Defensor aprecia circunstancias que lo aconsejan. La jefatura informante no decide sola, y la Comisión Mixta y el órgano judicial no autorizan la ampliación.",
+    "revision2": "El Defensor puede ampliar el máximo inicial de quince días si aprecia circunstancias suficientes. No requiere autorización parlamentaria ni judicial. La alternativa negativa es la única que presenta el plazo como improrrogable y las demás compiten por la autoridad competente.",
+    "huella": "323c91d268b10e6f91bf3202889c90eb8dc77308e247c3b403073715d10b5340"
+  },
+  {
+    "id": 2526,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Varia la prioridad y la urgencia como dos dimensiones de la misma obligación.",
+    "fuente": "LO 3/1981, art. 19.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecinueve (LO 3/1981, art. 19.1).",
+    "revision1": "El deber de auxiliar es preferente y urgente para todos los poderes públicos. No depende de recursos agotados, autorización judicial ni disponibilidad presupuestaria.",
+    "revision2": "El auxilio se presta con preferencia y urgencia. No queda supeditado a agotar recursos, disponibilidad de fondos o autorización judicial. La pregunta pide «cómo» pero varios distractores responden «cuándo» o «bajo qué condición».",
+    "huella": "be60cd72139b345410f0fe2bb030f2fd7dd2527859893ec20ee251dfec6081b5"
+  },
+  {
+    "id": 2527,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta una visita concreta y compara quién puede realizarla.",
+    "fuente": "LO 3/1981, art. 19.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecinueve (LO 3/1981, art. 19.2 y 19.3).",
+    "revision1": "Las visitas permiten comprobar datos, entrevistar y estudiar expedientes en centros de cualquier Administración, personalmente o mediante adjuntos o delegados. No requieren permiso del Consejo de Ministros.",
+    "revision2": "La visita puede realizarla el titular, su adjunto o un delegado. No está restringida a la Administración estatal y la investigación no se limita a informes; tampoco media autorización del Consejo de Ministros. La clave es la única opción con una identificación plausible del investigador.",
+    "huella": "ef87e1ffb581b52fd183c2662e546b28b746c4d93be83977e9b7f2b8a4ea6386"
+  },
+  {
+    "id": 2528,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa la comunicación en la apertura de la investigación sobre el ejercicio de funciones.",
+    "fuente": "LO 3/1981, art. 20.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinte (LO 3/1981, art. 20.1).",
+    "revision1": "La comunicación se dirige al interesado y a su superior inmediato o entidad de dependencia. El Ministerio Fiscal recibe hechos presuntamente delictivos en otro supuesto; las otras autoridades no sustituyen al superior.",
+    "revision2": "El aviso corresponde al afectado y a su inmediato superior u organismo de dependencia. La inspección, el Fiscal, el ministerio y las Cortes pueden intervenir en otras hipótesis pero no sustituyen esa comunicación. Los pares se presentan de forma homogénea.",
+    "huella": "f01643a7887c8db50a2134ed73db7bc8b271a5e40c9fe63015269a7d57c5b076"
+  },
+  {
+    "id": 2529,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa un caso de requerimiento escrito y pregunta por el umbral exacto.",
+    "fuente": "LO 3/1981, art. 20.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinte (LO 3/1981, art. 20.2).",
+    "revision1": "El plazo fijado para contestar por escrito nunca puede ser inferior a diez días. Cinco queda por debajo; quince y veinte pueden concederse, pero no son el mínimo.",
+    "revision2": "El plazo fijado no puede bajar de diez días. Cinco incumple el mínimo y quince o veinte podrían concederse, pero no son el límite inferior. La estructura de las cuatro cifras es igual.",
+    "huella": "c2d3c5bb10ce75f1eca0eee9fd67da5eb38b9d4c9200854c0fbd0409592e6433"
+  },
+  {
+    "id": 2530,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene la unidad de todas las opciones y diferencia la prórroga del plazo inicial.",
+    "fuente": "LO 3/1981, art. 20.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinte (LO 3/1981, art. 20.2).",
+    "revision1": "A instancia de parte, la prórroga puede concederse por exactamente la mitad del plazo dado. Un tercio, el doble y que no exista cuantía prefijada contradicen la fórmula legal.",
+    "revision2": "La extensión es la mitad del plazo concedido si se solicita y se concede. Doble, tercio e indefinida son reglas distintas. La opción correcta repite «plazo inicialmente concedido» y es la más larga.",
+    "huella": "0b107ac46665943e9f2589c5bdda53c910606a44143bf1c5592a8c20536126a7"
+  },
+  {
+    "id": 2531,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara fórmulas de reserva y publicidad cercanas al procedimiento.",
+    "fuente": "LO 3/1981, art. 20.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinte (LO 3/1981, art. 20.4).",
+    "revision1": "El testimonio personal se mantiene reservado, con las obligaciones procesales de denuncia de hechos posiblemente delictivos. Ni la publicidad general ni su exclusión probatoria son el régimen del artículo.",
+    "revision2": "El testimonio personal es reservado sin perjuicio de las normas de la Ley de Enjuiciamiento Criminal sobre denuncia. Ni publicidad general ni publicación en BOE son la regla y la reserva no impide usar el testimonio en la investigación.",
+    "huella": "151911d1ecd34f6bff77f4261a30ec7e6f951334cbd220263029aacb3b79c98f"
+  },
+  {
+    "id": 2532,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Varía forma y destinatarios sin trasladar la decisión a otros órganos.",
+    "fuente": "LO 3/1981, art. 21 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiuno (LO 3/1981, art. 21).",
+    "revision1": "El superior que prohíbe responder debe motivar por escrito y dirigirlo al funcionario y al Defensor. Una instrucción interna, verbal o a un solo destinatario resulta insuficiente.",
+    "revision2": "La prohibición se comunica por escrito motivado al funcionario y al Defensor. El trámite verbal y la circular no cumplen los dos destinatarios, y el Consejo de Ministros no adopta la prohibición por decreto.",
+    "huella": "65b9b6470af6e38caf901acee0e825a48d9e9faec9369462684cd59203318a3a"
+  },
+  {
+    "id": 2533,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Equilibra respuestas breves y confusiones plausibles con el procedimiento de denegación.",
+    "fuente": "LO 3/1981, art. 22.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintidos (LO 3/1981, art. 22.1).",
+    "revision1": "Puede solicitar documentos clasificados como secretos. La certificación y la decisión del Gobierno entran en juego si no se remiten, sin autorización previa para solicitarlos.",
+    "revision2": "El Defensor puede solicitar documentos secretos. No necesita desclasificación ni permiso parlamentario. La autoridad que puede denegar su remisión es el Consejo de Ministros y se exige certificación, de modo que pedir no equivale a recibir siempre.",
+    "huella": "26d22acb48c944a207db078fc52b6218d10ca3331bc6092087716db12fad6c92"
+  },
+  {
+    "id": 2534,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue el órgano competente en un caso de reserva alegada por el departamento.",
+    "fuente": "LO 3/1981, art. 22.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintidos (LO 3/1981, art. 22.1).",
+    "revision1": "La no remisión debe acordarla el Consejo de Ministros. Ni el departamento que custodia el documento ni una autoridad parlamentaria deciden por sí solos.",
+    "revision2": "La decisión de no remitir es colegiada del Consejo de Ministros y no del autor del documento, subsecretaría o Congreso. Los tres órganos son comparables y la explicación menciona la exigencia de acreditar el acuerdo.",
+    "huella": "0ccceb0c00c6b767d0f675a319175540ff13ae226ca9a1b58de5cd8f36b34dec"
+  },
+  {
+    "id": 2535,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa cuatro documentos posibles y separa certificar la denegación de reiterar la clasificación.",
+    "fuente": "LO 3/1981, art. 22.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintidos (LO 3/1981, art. 22.1).",
+    "revision1": "La negativa se acompaña de certificación del acuerdo denegatorio. Ni una orden, ni un informe sin acuerdo, ni una autorización judicial acreditan la decisión exigida.",
+    "revision2": "La negativa debe ir documentada con la certificación del acuerdo del Consejo de Ministros. Una orden verbal, un informe que no acredite acuerdo o una autorización judicial no cumplen la forma. La única opción que dice «certificación» admite distractores documentales más cercanos.",
+    "huella": "efa47977dc2a4259c0d649cb87bbcd0f390f59722722df9676bc107b02139989"
+  },
+  {
+    "id": 2536,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta órganos parlamentarios y gubernativos plausibles para ese aviso.",
+    "fuente": "LO 3/1981, art. 22.3 y 2.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintidos (LO 3/1981, art. 22.3 y 2.2). https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo (art. 2).",
+    "revision1": "El Defensor informa a la Comisión Mixta cuando el documento no remitido puede afectar decisivamente a la investigación. No acude por ello al ámbito penal ni a un supervisor financiero.",
+    "revision2": "Se informa a la Comisión Mixta competente si el Defensor entiende que el documento puede afectar decisivamente a la investigación. Audiencia Nacional, Fiscalía Europea y Banco de España no son interlocutores de ese control y se descartan por tipo de materia.",
+    "huella": "7df827287111d76b3074ba905349e9c51269bdc49fed8e64df9a50cac4465aab"
+  },
+  {
+    "id": 2537,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara cuatro grados de acceso durante la investigación.",
+    "fuente": "LO 3/1981, art. 22.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintidos (LO 3/1981, art. 22.2).",
+    "revision1": "La investigación y sus trámites se realizan con reserva absoluta respecto a particulares y órganos públicos. Los informes pueden incorporar consideraciones pertinentes; no se publica el expediente íntegro.",
+    "revision2": "Las actuaciones se tramitan con la más absoluta reserva, sin perjuicio de lo que se incluya en informes a Cortes. No son públicas ni se publican íntegramente en BOE. Tres distractores describen variantes de publicidad y dejan aislada la clave.",
+    "huella": "45b167e7ab012ae3fab6b0e23432810d1bcc9d3a130ac55f09c8c0468a963fdf"
+  },
+  {
+    "id": 2538,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta destinatarios y conserva la facultad de formular criterio.",
+    "fuente": "LO 3/1981, art. 23 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintitres (LO 3/1981, art. 23).",
+    "revision1": "El escrito se dirige al funcionario y se traslada en la misma fecha al superior jerárquico. No se trata de la noticia inicial de la queja ni de un parte a las Cortes.",
+    "revision2": "Si la queja parece originada por un abuso y el Defensor escribe al funcionario, traslada el escrito al superior en la misma fecha. Las opciones externas no intervienen. El uso técnico de «traslado» se refiere al superior, pero ambos reciben el escrito.",
+    "huella": "b868936d0a790b319f9c99bcb4c25d85e389b05f39f71dc95ac1b93b29da937b"
+  },
+  {
+    "id": 2539,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara respuestas que combinan apercibimiento y rendición de cuentas.",
+    "fuente": "LO 3/1981, art. 24.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinticuatro (LO 3/1981, art. 24.1).",
+    "revision1": "La obstrucción persistente puede destacarse en informe anual y dar lugar a otro especial. La Ley no atribuye destitución, nulidad presupuestaria ni inhabilitación.",
+    "revision2": "El obstáculo persistente puede motivar un informe especial además de tratarse en el anual. El Defensor no destituye, inhabilita ni anula presupuestos. Todas las alternativas ajenas describen potestades ejecutivas que no forman parte del mecanismo.",
+    "huella": "d41da428955beef5a8524d299f59159d483a06d100d53317ce87d267927637e0"
+  },
+  {
+    "id": 2540,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por estado y norma de derogación y enfrenta cambios normativos plausibles.",
+    "fuente": "LO 3/1981, art. 24.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinticuatro) | LO 10/1995, disposición derogatoria única.1.f (https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinticuatro (LO 3/1981, art. 24.2 y disposición derogatoria única.1.f de la LO 10/1995). https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444 (disposición derogatoria única.1.f y art. 502.2). https://www.boe.es/buscar/doc.php?id=BOE-T-1996-24338 (STC 162/1996).",
+    "revision1": "El Código Penal de 1995 derogó expresamente el apartado 2. No se derogó el apartado 1 ni se sustituyó el tipo por una sanción administrativa de 2015.",
+    "revision2": "El apartado 2 ya no rige: el consolidado de la LO 3/1981 señala la derogación expresa y la STC 162/1996 la confirma, pese a que la disposición derogatoria del Código Penal cita erróneamente la numeración de la ley. El apartado 1 sigue vigente y la obstrucción se contempla en el art. 502.2 CP.",
+    "huella": "2c70404a2f333c77fb54c6f539f3d374396946df59d3b1ec389b0fc4b650ea23"
+  },
+  {
+    "id": 2541,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara destinatarios del área jurisdiccional y fiscal para exigir conocer el cauce específico.",
+    "fuente": "LO 3/1981, art. 25.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinticinco (LO 3/1981, art. 25.1).",
+    "revision1": "Conocidos hechos posiblemente delictivos durante el ejercicio, debe avisar de inmediato al Fiscal General del Estado. Las otras instituciones no son el cauce indicado en la ley.",
+    "revision2": "El conocimiento de hechos presumiblemente delictivos obliga a informar de inmediato al Fiscal General del Estado. Tribunal de Cuentas, Presidencia del Senado y Junta Electoral son instituciones sin esa función; conviene ofrecer cargos de la Fiscalía u órganos penales cercanos.",
+    "huella": "d33a28c1309be84805558065dde37d9fe1f74f55c1fbe9fc6d08e86bcf7c0da4"
+  },
+  {
+    "id": 2542,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene el objeto del seguimiento y usa autoridades con relación próxima al expediente.",
+    "fuente": "LO 3/1981, art. 25.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinticinco (LO 3/1981, art. 25.2).",
+    "revision1": "El Fiscal General del Estado informa periódicamente o a solicitud del Defensor sobre el trámite de las actuaciones que este instó. No compete al Congreso, a la Abogacía estatal ni al órgano de gobierno del Supremo.",
+    "revision2": "El Fiscal General informa periódicamente o cuando lo solicita el Defensor sobre actuaciones iniciadas a su instancia. Congreso, Abogacía y Sala de Gobierno no informan por este precepto. Las instituciones resultan dispares para un seguimiento penal.",
+    "huella": "7c9307bc1cfbbed5b7ef3332d42b04ac938ae90f784bbf9baeee9123f64b15c4"
+  },
+  {
+    "id": 2543,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara decisiones y requisitos previos de extensión similar.",
+    "fuente": "LO 3/1981, art. 26 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiseis (LO 3/1981, art. 26).",
+    "revision1": "La Ley permite la acción de oficio contra autoridades y demás personas al servicio civil del orden gubernativo o administrativo, incluido el local, sin reclamación previa escrita. No se reserva al Fiscal.",
+    "revision2": "Es posible la acción de oficio contra autoridades y demás agentes civiles gubernativos o administrativos sin reclamación previa escrita. No es exclusiva de Fiscalía o procesos electorales y no requiere esa reclamación. El distractor electoral queda lejos del supuesto.",
+    "huella": "ff11aaca17273fd19279d08372b651f433896836dd147a6e24bf0721937a9778"
+  },
+  {
+    "id": 2544,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide identificar partida y condición y utiliza presupuestos que podrían confundirse.",
+    "fuente": "LO 3/1981, art. 27 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintisiete (LO 3/1981, art. 27).",
+    "revision1": "Si el particular no promovió la queja, se compensan gastos y perjuicios materiales causados por llamarlo a informar, con cargo al presupuesto del Defensor y previa justificación.",
+    "revision2": "Los gastos y perjuicios materiales del particular que no promovió la queja se compensan con cargo al presupuesto del Defensor previa justificación. No se cargan al propio particular ni al TC o una Cámara. Solo una opción menciona un presupuesto y el requisito, lo que destaca.",
+    "huella": "b936a57fba5295f68a5bcf483ea01468a463afcab182c2635c93a77d0a957ab3"
+  },
+  {
+    "id": 2545,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Emplea dos respuestas breves y dos condicionantes próximos al procedimiento.",
+    "fuente": "LO 3/1981, art. 28.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho (LO 3/1981, art. 28.1).",
+    "revision1": "El Defensor carece de competencia para anular actos administrativos. Lesionar derechos del título I u obtener apoyos no cambia su potestad de formular sugerencias.",
+    "revision2": "El Defensor carece de competencia para anular o modificar el acto administrativo. Puede sugerir cambios en criterios. No hay excepción por mayoría, tipo de derecho o carácter ejecutivo del escrito. «No» es visualmente singular.",
+    "huella": "8dadde32620f247f2ad3ff5ce247b8ab7588cb0b714ae86073d38a0204aa27b7"
+  },
+  {
+    "id": 2546,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Centra las alternativas en efectos posibles sobre el criterio utilizado.",
+    "fuente": "LO 3/1981, art. 28.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho (LO 3/1981, art. 28.1).",
+    "revision1": "Puede sugerir la modificación de criterios que se usaron para producir actos y resoluciones. No puede anularlos ni asumir una potestad de validación o destitución.",
+    "revision2": "Lo que se sugiere modificar son los criterios de producción de actos, no se puede decretar su nulidad ni destituir a su autor. La ratificación parlamentaria no se contempla. La pregunta sobre criterios permite descartar opciones que recaen sobre otros objetos.",
+    "huella": "e0d28a3c9a0a650510241c79205849ed53b13ec6671b0375967315982f100e54"
+  },
+  {
+    "id": 2547,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa la conclusión dentro de una investigación y contrapone propuestas al mismo destinatario.",
+    "fuente": "LO 3/1981, art. 28.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho (LO 3/1981, art. 28.2).",
+    "revision1": "Si de la investigación se desprende que aplicar rigurosamente la norma puede producir injusticia o perjuicio, puede sugerir su modificación al legislador competente o a la Administración. No legisla ni formula sentencias.",
+    "revision2": "Si sus investigaciones lo convencen de que la aplicación estricta de una norma puede causar injusticia, puede sugerir su modificación al legislador competente o a la Administración. El Defensor no deroga, dicta sentencias ni aprueba decretos-leyes. La única alternativa formulada como sugerencia es fácilmente visible.",
+    "huella": "4c5339f56ee439d3045a2b19485b5ad8d8eeed2904b27d250bd33f947c4ba9ac"
+  },
+  {
+    "id": 2548,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica servicios habilitados y compara actuaciones administrativas plausibles.",
+    "fuente": "LO 3/1981, art. 28.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintiocho (LO 3/1981, art. 28.3).",
+    "revision1": "El supuesto preciso es un servicio prestado por particulares mediante acto administrativo habilitante. El Defensor puede instar el ejercicio de inspección y sanción; no ordena revocar ni asume esas facultades.",
+    "revision2": "Cuando investiga servicios prestados por particulares mediante un acto habilitante puede instar las potestades administrativas de inspección y sanción. No convierte al particular en funcionario ni extingue de modo automático la habilitación. «Actividad privada» es más amplia que el supuesto expreso.",
+    "huella": "db91bff64b6214685c092d28a7c989913e993f285942001fe2f0967d7a806032"
+  },
+  {
+    "id": 2549,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enfrenta pares de procedimientos constitucionales próximos, sin mezclar jurisdicciones ajenas.",
+    "fuente": "LO 3/1981, art. 29 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | CE 162.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintinueve (LO 3/1981, art. 29; CE art. 162.1.a y b; LOTC arts. 32.1.b y 46.1). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE art. 162). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.1.b). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis (LOTC art. 46).",
+    "revision1": "El Defensor cuenta con legitimación expresa para inconstitucionalidad y amparo. Los conflictos constitucionales y el control previo de tratados tienen otros cauces y titulares.",
+    "revision2": "Inconstitucionalidad y amparo son las vías que puede promover el Defensor. Las otras parejas mezclan jurisdicción ordinaria o procedimientos administrativos y ninguna son dos vías constitucionales. Se puede llegar a la respuesta por el vocabulario de la pregunta.",
+    "huella": "bc24433df4147f964c19604405a22897dd0329a8e4adee9659393af9661093d7"
+  },
+  {
+    "id": 2550,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Alinea negativas y límites plausibles de legitimación.",
+    "fuente": "LO 3/1981, art. 29 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | CE 162.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162) | LOTC 32.1.b (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintinueve (LO 3/1981, art. 29; CE art. 162.1.a; LOTC art. 32.1.b). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE art. 162.1.a). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.1.b).",
+    "revision1": "La Constitución legitima expresamente al Defensor y la LOTC concreta los objetos impugnables. No necesita aval del Senado ni se limita a leyes autonómicas.",
+    "revision2": "El Defensor tiene legitimación directa, sin restricción a normas autonómicas o aval del Senado, y el Gobierno no es titular único. La respuesta «Sí» destaca entre tres fórmulas cualificadas.",
+    "huella": "ba7a938bcd468ee005be3f55626e3270742237d882b761b65c612eb2821980d1"
+  },
+  {
+    "id": 2551,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Incluye escenarios de amparo reales como restricciones incorrectas.",
+    "fuente": "LO 3/1981, art. 29 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | CE 162.1.b (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162) | LOTC 46.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintinueve (LO 3/1981, art. 29; CE art. 162.1.b; LOTC art. 46). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE art. 162.1.b). https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis (LOTC art. 46).",
+    "revision1": "El Defensor puede interponer amparo por sí mismo en los términos legales, sin autorización parlamentaria. La legitimación no se limita a personas físicas ni al ámbito estatal.",
+    "revision2": "El Defensor está legitimado en amparo en nombre propio. No requiere representar a un diputado ni se restringe a actuaciones estatales. También pueden estar legitimadas personas jurídicas y el Fiscal, por lo que la primera alternativa es falsa en dos sentidos.",
+    "huella": "b810468f1abda2c1beeead34575ac6e9e17221296878f0415e88a55fa4861856"
+  },
+  {
+    "id": 2552,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Distingue la contestación de la eventual adopción de medidas adecuadas.",
+    "fuente": "LO 3/1981, art. 30.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta (LO 3/1981, art. 30.1).",
+    "revision1": "La respuesta escrita debe recibirse en plazo de un máximo de un mes. Quince y diez son cifras de otros trámites, y dos meses exceden la cuantía.",
+    "revision2": "La contestación escrita es obligatoria en un máximo de un mes. Diez y quince días se corresponden con otros plazos de investigación y dos meses exceden la regla. Las unidades día/mes no introducen una pista única.",
+    "huella": "5dde2584bbc6eefe3e0f50fb56f1d2888b1dd0feace12d38f1fb7049453786bf"
+  },
+  {
+    "id": 2553,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta cuatro pares de actuaciones de supervisión sobre autoridades y funcionarios.",
+    "fuente": "LO 3/1981, art. 30.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta (LO 3/1981, art. 30.1).",
+    "revision1": "La Ley permite recordatorios del deber legal y sugerencias de nuevas medidas, junto con advertencias y recomendaciones. No dictamina resoluciones ejecutivas ni hace normas.",
+    "revision2": "Junto a recomendaciones y advertencias cabe formular recordatorios de deberes y sugerencias de nuevas medidas. El Defensor no legisla ni decide judicialmente. Las tres opciones ajenas son intervenciones tan distantes que basta reconocer la naturaleza de la institución.",
+    "huella": "70fba226db00b04ebff124781df231796f3474eed6b9cf475cba89689231fc51"
+  },
+  {
+    "id": 2554,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Propone destinatarios distintos de una posible elevación y evita opciones ajenas al procedimiento.",
+    "fuente": "LO 3/1981, art. 30.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta (LO 3/1981, art. 30.2).",
+    "revision1": "Si la autoridad no adopta una medida en plazo razonable o no explica por qué, el Defensor puede remitir los antecedentes y recomendaciones al ministro o autoridad máxima. No multa ni destituye.",
+    "revision2": "Si no se toma medida adecuada en tiempo razonable o no se justifican las razones, puede elevar antecedentes y recomendaciones al ministro o a la máxima autoridad administrativa. No hay multas coercitivas, disolución ni destitución. Estas potestades ajenas no son distractores competitivos.",
+    "huella": "8f37aeb0af79cf085934119266567d933bfe808ca524e3c83f87e07f053f823c"
+  },
+  {
+    "id": 2555,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Incluye el criterio de solución viable y compara documentos institucionales.",
+    "fuente": "LO 3/1981, art. 30.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta (LO 3/1981, art. 30.2).",
+    "revision1": "Tras la elevación, si no hay justificación adecuada y el Defensor considera que era viable una solución positiva, se refleja el asunto y responsables en informe anual o especial. No se trata de un registro ni una resolución sancionadora.",
+    "revision2": "Ante falta de justificación adecuada, si el Defensor veía posible una solución positiva, el caso va al informe anual o especial con nombres. Sentencia, decreto y Registro no son documentos de rendición de cuentas del Defensor. El enunciado omite la valoración de que la solución positiva era posible.",
+    "huella": "97d878985a9ccc5c0b19eaa3b7b9a755a7240efe40f3d6000c98e451eb0d4124"
+  },
+  {
+    "id": 2556,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Empareja el sí y el no y ofrece restricciones del propio procedimiento.",
+    "fuente": "LO 3/1981, art. 31.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintayuno (LO 3/1981, art. 31.1).",
+    "revision1": "Debe informar al interesado de resultados, gestión y respuesta de la autoridad, salvo información reservada o secreta. Congreso y sentencia no condicionan ese deber.",
+    "revision2": "El interesado recibe información sobre gestión, resultados y respuesta de la Administración, salvo materia reservada por naturaleza o declarada secreta. No se precisa orden del Congreso ni sentencia. El «Sí» es la única opción breve y el absoluto de secreto contradice la excepción del enunciado.",
+    "huella": "44316b15802eca189275085f502b1d651e1e7a6bbcda97747c0f24d876fec8a5"
+  },
+  {
+    "id": 2557,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Precisa destinatario y compara distintas formas de responder.",
+    "fuente": "LO 3/1981, art. 31.2 y 10.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintayuno (LO 3/1981, art. 31.2 y 10.2). https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez (art. 10.2).",
+    "revision1": "Si decide no intervenir, lo razona al parlamentario o comisión competente que pidió la actuación. Pedir conformidad del Consejo y remitir a la Audiencia no son trámites del artículo.",
+    "revision2": "Al decidir no intervenir debe informar razonadamente al parlamentario o comisión solicitante. No media aprobación de Consejo de Ministros ni remisión judicial automática. El único distractor de comunicación directa admite otras alternativas más cercanas.",
+    "huella": "f595952d2aa79c02cf48f2129ccfe5d0ecd00d3293ced59733a803033ba7ca1f"
+  },
+  {
+    "id": 2558,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son frecuencias comparables y se pregunta por rendición ordinaria.",
+    "fuente": "LO 3/1981, art. 32.1–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaydos (LO 3/1981, art. 32.1 y 32.2).",
+    "revision1": "Informa anualmente a las Cortes en periodo ordinario. Mensual, quinquenal y semestral no son frecuencias exigidas; en gravedad o urgencia cabe informe extraordinario.",
+    "revision2": "La gestión se comunica anualmente a las Cortes en período ordinario de sesiones. Semestral y mensual son otras cadencias plausibles y cada cinco años puede confundirse con el mandato. Los informes extraordinarios no alteran la periodicidad del ordinario.",
+    "huella": "c6754d7012e40e22d0ac81e445223c30cca969dc3190d8004647477e98707c90"
+  }
+]
