@@ -16,6 +16,19 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 
 En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2 · lote 092, 3, 4, 1, 2 · lote 093, 1, 2, 3, 4. Las posiciones se conservaron.
 
+## Lecturas guardadas para reanudar
+
+Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
+
+| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
+| --- | --- | ---: | ---: | --- |
+| [095](en-curso/095-primera-lectura.json) | Primera | 30 de 40 | 4535 | ID 4536 |
+| [095](en-curso/095-segunda-lectura.json) | Segunda | 40 de 40 | 4545 | Lectura completa |
+| [096](en-curso/096-primera-lectura.json) | Primera | 30 de 40 | 4575 | ID 4576 |
+| [096](en-curso/096-segunda-lectura.json) | Segunda | 30 de 40 | 4575 | ID 4576 |
+| [097](en-curso/097-primera-lectura.json) | Primera | 15 de 40 | 4600 | ID 4601 |
+| [098](en-curso/098-primera-lectura.json) | Primera | 10 de 40 | 4635 | ID 4636 |
+
 
 ## Cobertura por tema
 

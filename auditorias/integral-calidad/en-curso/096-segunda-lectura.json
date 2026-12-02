@@ -1,0 +1,230 @@
+{
+  "lote": "096",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": 4576,
+  "pendientes": [
+    4576,
+    4577,
+    4578,
+    4579,
+    4580,
+    4581,
+    4582,
+    4583,
+    4584,
+    4585
+  ],
+  "registros": [
+    {
+      "id": 4546,
+      "revision2": "El Estado envía a un representante de rango ministerial. El Tratado no exige rango parlamentario nacional, diplomático de carrera ni judicial. Los dos «necesariamente» desequilibran las alternativas.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.2); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (art. 16.2)",
+      "propuesta": "Usar los rangos «Parlamentario», «Diplomático», «Ministerial» y «Judicial» con la misma forma."
+    },
+    {
+      "id": 4547,
+      "revision2": "El representante debe poder comprometer a su gobierno y ejercer voto. No vota por delegación del Parlamento Europeo, no representa a la Comisión y su actuación no se limita a consulta.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.2); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (art. 16.2)",
+      "propuesta": "Mantener las dos facultades y hacer que cada distractor compare qué órgano representa y qué tipo de voto podría ejercer."
+    },
+    {
+      "id": 4548,
+      "revision2": "El Consejo ejerce ambas funciones conjuntamente con el Parlamento. El Consejo Europeo fija orientaciones sin legislar, la Comisión impulsa propuestas y el Tribunal de Cuentas fiscaliza. Las cuatro alternativas son instituciones pertinentes.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.1); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (arts. 14–17 TUE); https://www.consilium.europa.eu/es/council-eu/ (papel del Consejo)",
+      "propuesta": "Puede mantenerse, precisando el nombre «Consejo de la Unión Europea»."
+    },
+    {
+      "id": 4549,
+      "revision2": "El Consejo también define políticas y ejerce coordinación en las condiciones de los tratados. Control judicial y sanción, auditoría externa y dirección de parlamentos nacionales no son las otras funciones enunciadas.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.1); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (art. 16.1)",
+      "propuesta": "Homogeneizar con funciones institucionales reales, como orientación política general, iniciativa normativa o control político de la Comisión."
+    },
+    {
+      "id": 4550,
+      "revision2": "Asuntos Generales y Asuntos Exteriores figuran expresamente en el art. 16.6. ECOFIN, Justicia e Interior, Competitividad, Medio Ambiente y Agricultura y Pesca son otras formaciones. Eurogrupo es una reunión informal y no una formación.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.6); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (TFUE art. 236.a); https://www.consilium.europa.eu/es/council-eu/ (formaciones)",
+      "propuesta": "Usar en todos los distractores pares de formaciones reales, con las denominaciones «Justicia y Asuntos de Interior» y «Agricultura y Pesca»."
+    },
+    {
+      "id": 4551,
+      "revision2": "El Consejo institucional lista diez formaciones de una misma institución. Siete, ocho y doce no coinciden con la organización oficial. Dos están previstas expresamente en el Tratado.",
+      "estado": "aprobada",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/ (diez formaciones); https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (art. 16.6); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (art. 236.a TFUE)",
+      "propuesta": "Sustituir «esquema estudiado» por «organización actual del Consejo de la Unión Europea»."
+    },
+    {
+      "id": 4552,
+      "revision2": "Asuntos Generales vela por la coherencia de las distintas formaciones, prepara reuniones del Consejo Europeo y asegura su seguimiento. ECOFIN, Competitividad y Justicia e Interior no tienen esa función transversal.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.6); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (art. 16.6); https://www.consilium.europa.eu/es/council-eu/ (Consejo de Asuntos Generales)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4553,
+      "revision2": "Asuntos Exteriores elabora la acción exterior según las líneas estratégicas del Consejo Europeo y vela por su coherencia. Asuntos Generales coordina trabajos, ECOFIN se ocupa de asuntos económicos y Medio Ambiente de su sector.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.6); https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/fac/ (funciones de Asuntos Exteriores)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4554,
+      "revision2": "ECOFIN es la formación de asuntos económicos y financieros. El Eurogrupo reúne informalmente a los ministros de la zona euro, Coreper I es un órgano preparatorio y Antici es un grupo de apoyo, no formaciones. Sólo la clave pertenece a la categoría pedida.",
+      "estado": "aprobada",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/ (lista de formaciones); https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/ecofin/ (Consejo de Asuntos Económicos y Financieros)",
+      "propuesta": "Sustituir al menos los dos órganos preparatorios por formaciones del Consejo como «Asuntos Generales» y «Competitividad». Si se conserva Eurogrupo, explicar la diferencia."
+    },
+    {
+      "id": 4555,
+      "revision2": "El calendario ordinario de reuniones en Luxemburgo comprende abril, junio y octubre. Las otras ternas incluyen meses ajenos a la previsión. Se trata de la sede de reuniones en esos meses y no de la sede institucional.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=65 (Protocolo n.º 6, artículo único, letra b); https://www.consilium.europa.eu/es/council-eu/ (lugar de reuniones ministeriales)",
+      "propuesta": "Puede mantenerse. En el enunciado se puede citar el Protocolo n.º 6 para fijar el marco."
+    },
+    {
+      "id": 4556,
+      "revision2": "El Consejo tiene sede en Bruselas. Estrasburgo es la sede del Parlamento Europeo, Fráncfort la del BCE y La Haya la de Europol. Celebrar reuniones en Luxemburgo no desplaza la sede.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=65 (Protocolo n.º 6, artículo único, letra b); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (Protocolo n.º 6)",
+      "propuesta": "Cambiar La Haya por «Luxemburgo» como distractor próximo y mantener una explicación que distinga sede y reuniones."
+    },
+    {
+      "id": 4557,
+      "revision2": "Convoca la presidencia del Consejo por iniciativa propia, de un miembro o de la Comisión. Presidente del Parlamento, secretario general de la Comisión y presidente del Consejo Europeo no convocan sus reuniones.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (TFUE art. 237); https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_237/oj/spa (art. 237)",
+      "propuesta": "Puede mantenerse. En el enunciado decir «Consejo de la Unión Europea» para hacer inequívoco el antecedente."
+    },
+    {
+      "id": 4558,
+      "revision2": "A iniciativa de la Comisión se puede convocar. Tribunal de Cuentas, BCE y Comité de las Regiones no tienen esa iniciativa en el art. 237. La presidencia puede actuar por sí misma.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (TFUE art. 237); https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_237/oj/spa (art. 237)",
+      "propuesta": "Suprimir «exclusivamente» del BCE para que las cuatro alternativas sean nombres institucionales o de organismos."
+    },
+    {
+      "id": 4559,
+      "revision2": "Cada grupo predeterminado tiene tres Estados. Dos, cuatro y seis no son el tamaño de estos grupos. El grupo cubre dieciocho meses.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32009D0881 (Decisión 2009/881/UE, art. 1.1); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (Declaración n.º 9, art. 1.1); https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/ (organización por tríos)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4560,
+      "revision2": "El programa común cubre dieciocho meses. La presidencia individual con programa detallado es semestral. Doce, veinticuatro y treinta no equivalen a los tres turnos.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32009D0881 (Decisión 2009/881/UE, art. 1.1 y 1.2); https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/ (programa de 18 meses)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4561,
+      "revision2": "El turno individual ordinario es de seis meses. Dieciocho es el programa común, doce no es un turno individual y dos años y medio corresponde a otros mandatos, como la presidencia del Eurogrupo. El grupo puede convenir otros arreglos.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32009D0881 (Decisión 2009/881/UE, art. 1.2); https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/ (rotación semestral)",
+      "propuesta": "Usar «30 meses» en lugar de «2 años y medio» para mantener las cuatro duraciones en meses."
+    },
+    {
+      "id": 4562,
+      "revision2": "Asuntos Exteriores queda exceptuada de la rotación ordinaria y la preside el alto representante. Generales, ECOFIN y Agricultura y Pesca siguen la presidencia rotatoria. En reuniones de Asuntos Exteriores sobre comercio común actúa la Presidencia rotatoria.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (arts. 16.9 y 18.3 TUE); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32009D0881 (art. 1); https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/fac/ (presidencia ordinaria y composición Comercio)",
+      "propuesta": "Mantener el enfoque en sistema ordinario y mencionar la particularidad de Comercio si se detalla que preside el alto representante."
+    },
+    {
+      "id": 4563,
+      "revision2": "Irlanda tiene asignado el segundo semestre de 2026. Lituania y Grecia continúan el trío en 2027, y España no ocupa ese turno. Fijar fechas evita depender del presente de la pregunta.",
+      "estado": "aprobada",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/ (Irlanda, julio–diciembre 2026); https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/ (trío Irlanda, Lituania y Grecia); https://eur-lex.europa.eu/eli/dec/2016/1316/oj?locale=es (orden de presidencias)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4564,
+      "revision2": "Lituania tiene el primer semestre de 2027. Irlanda ocupa el anterior, Grecia el siguiente y Chipre tiene el primer semestre de 2026. Los distractores son turnos próximos.",
+      "estado": "aprobada",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/ (Lituania, enero–junio 2027); https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/ (trío Irlanda, Lituania y Grecia); https://eur-lex.europa.eu/eli/dec/2016/1316/oj?locale=es (orden de presidencias)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4565,
+      "revision2": "Grecia tiene el segundo semestre de 2027 y cierra el trío; Irlanda y Lituania ocupan los dos anteriores. Polonia no corresponde a ese turno. Las alternativas mantienen el mismo formato.",
+      "estado": "aprobada",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/ (Grecia, julio–diciembre 2027); https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/ (trío Irlanda, Lituania y Grecia); https://eur-lex.europa.eu/eli/dec/2016/1316/oj?locale=es (orden de presidencias)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4566,
+      "revision2": "El Eurogrupo es una reunión informal de ministros de los Estados que tienen el euro. No es una institución ni una formación del Consejo, tampoco un comité de representantes permanentes. Las alternativas contraponen categorías coherentes.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=83 (Protocolo n.º 14, art. 1); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (art. 137 TFUE y Protocolo n.º 14)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 4567,
+      "revision2": "La primera reunión tuvo lugar en Luxemburgo el 4 de junio de 1998. Enero de 1999 se asocia a la introducción del euro, diciembre de 2009 al Tratado de Lisboa y febrero de 1992 a la firma de Maastricht. Ninguno es el mes de la primera reunión.",
+      "estado": "aprobada",
+      "fuente": "https://www.consilium.europa.eu/es/history/?taxonomyId=800bbdac-845d-492c-876b-8cf61e9b195a (cronología institucional, 4 de junio de 1998) | https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=83 (reconocimiento en Protocolo n.º 14)",
+      "propuesta": "¿En qué mes y año se celebró la primera reunión del Eurogrupo según la cronología oficial del Consejo?"
+    },
+    {
+      "id": 4568,
+      "revision2": "El art. 1 asigna participación a la Comisión e invitación al BCE. Parlamento, Consejo Europeo, TJUE y Tribunal de Cuentas no tienen esos papeles por el protocolo. La alternativa con Comisión en segundo lugar invierte parte de la regla.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=83 (Protocolo n.º 14, art. 1)",
+      "propuesta": "Mantener el formato de parejas en el mismo orden y aclarar que se pregunta primero por quien participa y después por quien se invita."
+    },
+    {
+      "id": 4569,
+      "revision2": "El protocolo atribuye la elección a los ministros y computa mayoría de los Estados del euro. El procedimiento oficial del Consejo expresa operativamente la mayoría simple de los votos de sus ministros de Finanzas. No se aplica unanimidad de toda la UE ni mayoría del Consejo Europeo o del Parlamento.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=83 (Protocolo n.º 14, art. 2); https://www.consilium.europa.eu/es/eurogroup/president/election-procedure/ (votos de ministros de Finanzas y mayoría simple)",
+      "propuesta": "Precisar que se pregunta por el voto de los ministros en el procedimiento de elección. En la explicación distinguir el cómputo por Estados en el protocolo y su ejercicio por los ministros representantes."
+    },
+    {
+      "id": 4570,
+      "revision2": "Dos años y medio es la duración del mandato. Seis meses y dieciocho son períodos de la presidencia rotatoria individual y por tríos. Cinco años no corresponde a esta presidencia.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4#page=83 (Protocolo n.º 14, art. 2); https://www.consilium.europa.eu/es/eurogroup/president/election-procedure/ (mandato)",
+      "propuesta": "Si se retocan distractores, usar todos como períodos institucionales plausibles. Puede mantenerse."
+    },
+    {
+      "id": 4571,
+      "revision2": "La mayoría cualificada es la regla supletoria del Consejo. Unanimidad y mayoría simple son supuestos previstos para materias determinadas. Consenso es regla general de otro órgano, el Consejo Europeo.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.3); https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (arts. 15.4 y 16.3 TUE)",
+      "propuesta": "Puede mantenerse, escribiendo el nombre completo del Consejo de la Unión Europea."
+    },
+    {
+      "id": 4572,
+      "revision2": "La mitad de 27 es 13,5 y se requiere mayoría de los miembros, por lo que bastan catorce votos favorables. Quince es mínimo por Estados de la mayoría cualificada ordinaria, dieciocho y veinte sobrepasan el mínimo simple.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (TFUE art. 238.1) | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_238/oj/spa (mayoría simple)",
+      "propuesta": "Precisar que se pregunta el mínimo de votos favorables."
+    },
+    {
+      "id": 4573,
+      "revision2": "El mínimo del art. 16.4 son quince Estados. Catorce no alcanzan el mínimo y dieciocho o veinte son superiores. Además se necesita el porcentaje de población exigido.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.4); https://www.consilium.europa.eu/es/council-eu/how-does-the-council-vote/qualified-majority/ (regla 55 % y 65 %)",
+      "propuesta": "Añadir «si participan los veintisiete Estados» y mantener el verbo «mínimo»."
+    },
+    {
+      "id": 4574,
+      "revision2": "Para propuestas ajenas a Comisión y alto representante hacen falta al menos 72 % de los Estados, que representen al menos el 65 % de población. El 55 % corresponde a la regla ordinaria, 65 % es umbral demográfico y 75 % no es el umbral legal.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 (TFUE art. 238.2); https://www.consilium.europa.eu/es/council-eu/how-does-the-council-vote/qualified-majority/ (mayoría reforzada)",
+      "propuesta": "Precisar que se pregunta por el porcentaje mínimo de Estados si participan los veintisiete."
+    },
+    {
+      "id": 4575,
+      "revision2": "El mínimo de número de Estados de la minoría de bloqueo ordinaria es cuatro. Tres no bastan en esa regla y cinco o seis no son el mínimo. La cifra no demuestra por sí sola que se satisfaga el criterio demográfico del bloqueo.",
+      "estado": "aprobada",
+      "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.4, párrafo segundo); https://www.consilium.europa.eu/es/council-eu/how-does-the-council-vote/qualified-majority/ (minoría de bloqueo)",
+      "propuesta": "Puede mantenerse como pregunta por el número mínimo, con explicación diferenciada de los criterios de Estados y de población."
+    }
+  ]
+}

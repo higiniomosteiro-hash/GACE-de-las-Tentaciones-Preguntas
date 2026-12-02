@@ -1,0 +1,293 @@
+{
+  "lote": "097",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 4601,
+  "pendientes": [
+    4601,
+    4602,
+    4603,
+    4604,
+    4605,
+    4606,
+    4607,
+    4608,
+    4609,
+    4610,
+    4611,
+    4612,
+    4613,
+    4614,
+    4615,
+    4616,
+    4617,
+    4618,
+    4619,
+    4620,
+    4621,
+    4622,
+    4623,
+    4624,
+    4625
+  ],
+  "registros": [
+    {
+      "id": 4586,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se sustituye a los eurodiputados y comisarios por otros representantes de Estados en instituciones de la Unión y se precisa el rango de los integrantes.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/ (Consejo, Coreper II, composición, formaciones y Grupo Antici) | https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II)",
+      "revision1": "Coreper II reúne a los representantes permanentes de los Estados miembros, con rango de embajador. Los adjuntos integran Coreper I, los ministros asisten a las formaciones del Consejo y los jefes de Estado o de Gobierno se reúnen en el Consejo Europeo.",
+      "changes": {
+        "question": "¿Quiénes integran el Coreper II, una de las dos partes del Comité de Representantes Permanentes?",
+        "explanation": "Cada Estado miembro está representado en el Coreper II por su representante permanente ante la Unión. Los representantes permanentes adjuntos integran el Coreper I.",
+        "options": [
+          "Representantes permanentes adjuntos",
+          "Ministros de Asuntos Exteriores",
+          "Representantes permanentes titulares",
+          "Jefes de Estado o de Gobierno"
+        ]
+      }
+    },
+    {
+      "id": 4587,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se describe la función concreta del grupo y se ofrecen nombres de grupos intersectoriales y órganos de coordinación comparables.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-i/ (Consejo, Coreper I, composición, formaciones y Grupo Mertens) | https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/ (Consejo, Coreper II, composición, formaciones y Grupo Antici) | https://skribi.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/political-security-committee/ (Consejo, Comité Político y de Seguridad, Grupo Nicolaidis)",
+      "revision1": "El grupo Mertens prepara las reuniones de Coreper I. Antici prepara las de II, Nicolaidis las del Comité Político y de Seguridad y Eurogrupo reúne a ministros de la zona euro.",
+      "changes": {
+        "question": "¿Qué grupo de trabajo intersectorial, formado por colaboradores de los representantes permanentes adjuntos, prepara las reuniones del Coreper I?",
+        "explanation": "El Grupo Mertens ayuda a preparar las reuniones del Coreper I y a anticipar las posiciones que se debatirán en ellas.",
+        "options": [
+          "Antici",
+          "Mertens",
+          "Nicolaidis",
+          "Eurogrupo"
+        ]
+      }
+    },
+    {
+      "id": 4588,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se identifica el apoyo a los representantes titulares y se ofrece el grupo Nicolaidis como distractor de función preparatoria análoga.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/ (Consejo, Coreper II, composición, formaciones y Grupo Antici) | https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-i/ (Consejo, Coreper I, composición, formaciones y Grupo Mertens) | https://skribi.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/political-security-committee/ (Consejo, Comité Político y de Seguridad, Grupo Nicolaidis)",
+      "revision1": "El Grupo Antici prepara Coreper II. Mertens apoya Coreper I, Nicolaidis prepara el Comité Político y de Seguridad y Eurogrupo es otro ámbito de coordinación.",
+      "changes": {
+        "question": "¿Qué grupo de trabajo, integrado por colaboradores de los representantes permanentes, prepara las reuniones del Coreper II?",
+        "explanation": "El Grupo Antici prepara las reuniones del Coreper II y ayuda a conocer con antelación las posiciones de las delegaciones.",
+        "options": [
+          "Antici",
+          "Mertens",
+          "Nicolaidis",
+          "Eurogrupo"
+        ]
+      }
+    },
+    {
+      "id": 4589,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se sustituye la referencia genérica a la clasificación estudiada por el reparto que publica el Consejo.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II)",
+      "revision1": "El Consejo enumera seis formaciones para Coreper I y cuatro para Coreper II. Diez es el total de formaciones y ocho no corresponde a ninguna de las dos partes.",
+      "changes": {
+        "question": "Según el reparto general que publica el Consejo de la Unión Europea, ¿cuántas de sus formaciones prepara el Coreper I?",
+        "explanation": "El Consejo atribuye seis formaciones al Coreper I. Entre ellas están Competitividad, Medio Ambiente y Transporte, Telecomunicaciones y Energía."
+      }
+    },
+    {
+      "id": 4590,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se contrasta el número con las restantes formaciones y se usa la denominación institucional completa.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/ (Consejo, Coreper II, composición, formaciones y Grupo Antici)",
+      "revision1": "Las cuatro son Asuntos Generales, Asuntos Exteriores, Asuntos Económicos y Financieros y Justicia y Asuntos de Interior. Seis corresponde a Coreper I, diez es el total y dos omite parte de la lista.",
+      "changes": {
+        "question": "Según el reparto general del Consejo de la Unión Europea, ¿cuántas de sus formaciones prepara el Coreper II?",
+        "explanation": "El Coreper II prepara cuatro formaciones: Asuntos Generales, Asuntos Exteriores, Asuntos Económicos y Financieros, y Justicia y Asuntos de Interior."
+      }
+    },
+    {
+      "id": 4591,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se pregunta por el reparto general entre formaciones y se homogeneizan las opciones como órganos preparatorios de distinta función.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/agrifish/ (Consejo, preparación del Consejo de Agricultura y Pesca) | https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/working-party-on-fisheries-policy/ (Consejo, Grupo Política de Pesca)",
+      "revision1": "El Consejo atribuye Agricultura y Pesca a Coreper I en el reparto general. El Comité Especial de Agricultura y el Grupo Política de Pesca intervienen en trabajos especializados, y Coreper II prepara otras formaciones.",
+      "changes": {
+        "question": "En el reparto general de trabajo entre formaciones del Consejo, ¿qué órgano tiene asignada la preparación de Agricultura y Pesca, junto con los órganos especializados que intervienen en sus materias?",
+        "explanation": "En el reparto general, Agricultura y Pesca corresponde al Coreper I. También intervienen el Comité Especial de Agricultura y varios grupos de trabajo especializados.",
+        "options": [
+          "COREPER II",
+          "COREPER I",
+          "Comité Especial de Agricultura",
+          "Grupo Política de Pesca"
+        ]
+      }
+    },
+    {
+      "id": 4592,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "El enunciado admite cuatro órganos preparatorios plausibles y distingue una formación completa de sus grupos sectoriales.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf (Consejo, lista de órganos preparatorios ST 16830/25)",
+      "revision1": "Competitividad corresponde a Coreper I. Coreper II prepara otras cuatro formaciones. Competitividad y Crecimiento es un grupo sectorial y Política Comercial se ocupa del comercio común.",
+      "changes": {
+        "question": "¿A qué órgano atribuye el Consejo la preparación de su formación de Competitividad en el reparto general de sus diez formaciones?",
+        "explanation": "Competitividad es una de las seis formaciones preparadas por el Coreper I, que está integrado por los representantes permanentes adjuntos.",
+        "options": [
+          "COREPER I",
+          "COREPER II",
+          "Grupo Competitividad y Crecimiento",
+          "Comité de Política Comercial"
+        ]
+      }
+    },
+    {
+      "id": 4593,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se ofrecen órganos con trabajo real en transporte o telecomunicaciones y se pregunta por la formación en conjunto.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf (Consejo, lista de órganos preparatorios ST 16830/25)",
+      "revision1": "La formación de Transporte, Telecomunicaciones y Energía corresponde a Coreper I. Coreper II prepara otras formaciones y los dos grupos de trabajo se ocupan de líneas sectoriales, no de la formación completa.",
+      "changes": {
+        "question": "¿Qué órgano preparatorio tiene asignado el conjunto de la formación de Transporte, Telecomunicaciones y Energía en el reparto general del Consejo?",
+        "explanation": "El Coreper I prepara esta formación en el reparto general. Los grupos de trabajo especializados intervienen en materias como transportes terrestres o telecomunicaciones.",
+        "options": [
+          "COREPER II",
+          "Grupo Transportes Terrestres",
+          "Grupo Telecomunicaciones y Sociedad de la Información",
+          "COREPER I"
+        ]
+      }
+    },
+    {
+      "id": 4594,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se distingue el reparto general al Coreper de los apoyos que prestan dos grupos ambientales especializados.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf (Consejo, lista de órganos preparatorios ST 16830/25)",
+      "revision1": "Medio Ambiente es una formación preparada por Coreper I. Coreper II tiene cuatro formaciones distintas. Los grupos de Medio Ambiente y Aspectos Internacionales se ocupan de áreas especializadas de esa formación.",
+      "changes": {
+        "question": "¿Qué órgano tiene asignada la preparación de la formación de Medio Ambiente en el reparto general de las formaciones del Consejo?",
+        "explanation": "El Consejo atribuye la formación de Medio Ambiente al Coreper I. En su preparación también intervienen grupos especializados de medio ambiente.",
+        "options": [
+          "COREPER II",
+          "Grupo Medio Ambiente",
+          "COREPER I",
+          "Grupo Aspectos Internacionales del Medio Ambiente"
+        ]
+      }
+    },
+    {
+      "id": 4595,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se ofrecen órganos de educación o cultura plausibles y se especifica que se pregunta por la formación completa.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf (Consejo, lista de órganos preparatorios ST 16830/25)",
+      "revision1": "Coreper I prepara Educación, Juventud, Cultura y Deporte. Coreper II tiene otras formaciones. Los comités de Educación y Asuntos Culturales intervienen en ámbitos específicos, por lo que no reciben la atribución general de la formación.",
+      "changes": {
+        "question": "¿A qué órgano corresponde preparar la formación completa de Educación, Juventud, Cultura y Deporte en el reparto general del Consejo?",
+        "explanation": "Esta formación corresponde al Coreper I en el reparto general. El Comité de Educación y el Comité de Asuntos Culturales tienen cometidos sectoriales.",
+        "options": [
+          "COREPER II",
+          "COREPER I",
+          "Comité de Educación",
+          "Comité de Asuntos Culturales"
+        ]
+      }
+    },
+    {
+      "id": 4596,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se usa la denominación oficial de la formación y se distingue la coordinación general de las funciones consultivas especializadas.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf (Consejo, lista de órganos preparatorios ST 16830/25)",
+      "revision1": "Empleo, Política Social, Sanidad y Consumidores se asigna a Coreper I. Coreper II prepara otras formaciones y los comités de Empleo y Protección Social desarrollan funciones consultivas sectoriales.",
+      "changes": {
+        "question": "¿Qué órgano se encarga de preparar, en el reparto general del Consejo, la formación de Empleo, Política Social, Sanidad y Consumidores?",
+        "explanation": "La formación se asigna al Coreper I. El Comité de Empleo y el Comité de Protección Social se ocupan de ámbitos sectoriales de sus trabajos.",
+        "options": [
+          "COREPER I",
+          "COREPER II",
+          "Comité de Empleo",
+          "Comité de Protección Social"
+        ]
+      }
+    },
+    {
+      "id": 4597,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se emplean cuatro conjuntos de formaciones reales de estructura comparable y se aclaran las abreviaturas de la clave.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/ (Consejo, Coreper II, composición, formaciones y Grupo Antici)",
+      "revision1": "Solo el conjunto de Generales, Exteriores, ECOFIN y Justicia e Interior está enteramente en Coreper II. El primero mezcla ECOFIN con tres de I, el segundo contiene cuatro de I y el tercero mezcla Generales con tres de I.",
+      "changes": {
+        "question": "¿Qué conjunto está formado únicamente por formaciones del Consejo que prepara el Coreper II?",
+        "explanation": "El Coreper II prepara Asuntos Generales, Asuntos Exteriores, Asuntos Económicos y Financieros (ECOFIN), y Justicia y Asuntos de Interior.",
+        "options": [
+          "Agricultura y Pesca, Medio Ambiente, ECOFIN y Competitividad",
+          "Educación y Cultura, Empleo y Sanidad, Medio Ambiente y Agricultura",
+          "Transporte y Energía, Competitividad, Asuntos Generales y Educación",
+          "Asuntos Generales, Asuntos Exteriores, ECOFIN y Justicia e Interior"
+        ]
+      }
+    },
+    {
+      "id": 4598,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Las alternativas distinguen cargo titular y adjunto y la Presidencia que corresponde a la fecha de la reunión.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-i/ (Consejo, Coreper I, composición, formaciones y Grupo Mertens) | https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82406 (Reglamento interno del Consejo, art. 19.4) | https://www.consilium.europa.eu/media/63470/20213371_pdf_qc0221838esn_002.pdf#page=25 (Consejo, observaciones sobre el Reglamento interno, presidencias de Coreper I y II)",
+      "revision1": "El adjunto del Estado que ejerce la Presidencia preside Coreper I. El titular de la Presidencia en ejercicio preside II. Los titulares o adjuntos de mandatos anteriores y posteriores no le sustituyen en el reparto ordinario.",
+      "changes": {
+        "question": "¿Quién preside el Coreper I mientras su Estado ejerce la Presidencia rotatoria del Consejo?",
+        "explanation": "El Coreper I lo preside el representante permanente adjunto del Estado que ejerce la Presidencia del Consejo de Asuntos Generales.",
+        "options": [
+          "El representante permanente del Estado que ejerce la presidencia",
+          "El representante permanente adjunto del Estado que ejercerá la presidencia siguiente",
+          "El representante permanente adjunto del Estado que ejerce la presidencia",
+          "El representante permanente adjunto del Estado que ejerció la presidencia anterior"
+        ]
+      }
+    },
+    {
+      "id": 4599,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se eliminan cargos ajenos al Coreper y se ofrecen cuatro delegaciones o cargos plausibles.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/ (Consejo, Coreper II, composición, formaciones y Grupo Antici) | https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82406 (Reglamento interno del Consejo, art. 19.4) | https://www.consilium.europa.eu/media/63470/20213371_pdf_qc0221838esn_002.pdf#page=25 (Consejo, observaciones sobre el Reglamento interno, presidencias de Coreper I y II)",
+      "revision1": "El representante permanente titular del Estado que ejerce la Presidencia preside Coreper II. Su adjunto preside Coreper I y los titulares de presidencias siguiente y anterior no presiden la reunión ordinaria.",
+      "changes": {
+        "question": "¿Quién preside el Coreper II mientras su Estado ejerce la Presidencia rotatoria del Consejo?",
+        "explanation": "El Coreper II lo preside el representante permanente del Estado que ejerce la Presidencia del Consejo de Asuntos Generales.",
+        "options": [
+          "El representante permanente adjunto del Estado que ejerce la presidencia",
+          "El representante permanente titular del Estado que ejerce la presidencia",
+          "El representante permanente titular del Estado de la presidencia siguiente",
+          "El representante permanente titular del Estado de la presidencia anterior"
+        ]
+      }
+    },
+    {
+      "id": 4600,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se especifica que es una distinción general y se proponen pares de funciones comparables en vez de atribuciones ajenas al Coreper.",
+      "fuente": "https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/ (Consejo, composición y trabajo del Coreper I y II) | https://www.consilium.europa.eu/media/30542/qc3112311esc.pdf#page=21 (Consejo, El Consejo de la Unión Europea, distinción técnica y política) | https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/767207/EPRS_BRI%282025%29767207_EN.pdf#page=2 (Parlamento Europeo, EPRS, distribución general de funciones del Coreper)",
+      "revision1": "Coreper I atiende cuestiones generalmente técnicas o sectoriales. Coreper II prepara asuntos políticos y económicos horizontales. Invertir los perfiles o atribuir asuntos exteriores, justicia e interior a I contradice el reparto.",
+      "changes": {
+        "question": "¿Qué diferencia caracteriza, en términos generales, el tipo de asuntos que preparan COREPER I y COREPER II?",
+        "explanation": "Ambos preparan los trabajos del Consejo. Coreper I trata generalmente cuestiones más técnicas y sectoriales. Coreper II se ocupa de asuntos políticos y económicos de carácter transversal.",
+        "options": [
+          "I trata asuntos más técnicos; II, asuntos más políticos",
+          "I trata asuntos más políticos; II, asuntos más técnicos",
+          "I trata asuntos exteriores; II, asuntos sociales y ambientales",
+          "I trata asuntos de justicia e interior; II, asuntos de transporte y energía"
+        ]
+      }
+    }
+  ]
+}

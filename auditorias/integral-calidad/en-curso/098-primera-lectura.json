@@ -1,0 +1,214 @@
+{
+  "lote": "098",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 4636,
+  "pendientes": [
+    4636,
+    4637,
+    4638,
+    4639,
+    4640,
+    4641,
+    4642,
+    4643,
+    4644,
+    4645,
+    4646,
+    4647,
+    4648,
+    4649,
+    4650,
+    4651,
+    4652,
+    4653,
+    4654,
+    4655,
+    4656,
+    4657,
+    4658,
+    4659,
+    4660,
+    4661,
+    4662,
+    4663,
+    4664,
+    4665
+  ],
+  "registros": [
+    {
+      "id": 4626,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se distinguen la sustitución del presidente y las reglas aplicables a otros comisarios.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 246, y TUE, art. 17.7, párrafo primero",
+      "revision1": "Se aplica el procedimiento de elección del art. 17.7 TUE, párrafo primero, solo por el resto del mandato. No existe sucesión automática. Ni elección unilateral sin propuesta ni nombramiento por el Consejo que se aplica a otros miembros.",
+      "changes": {
+        "question": "Si el presidente de la Comisión dimite durante su mandato, ¿cómo se cubre su vacante conforme al artículo 246 TFUE?",
+        "explanation": "El presidente se sustituye por el tiempo restante. El Consejo Europeo propone una candidatura y el Parlamento Europeo la elige conforme al artículo 17.7, párrafo primero, TUE.",
+        "options": [
+          "Mediante sucesión automática del primer vicepresidente hasta el fin del mandato",
+          "Mediante designación por el Consejo, previa consulta al Parlamento, para el tiempo restante",
+          "Mediante el procedimiento de elección correspondiente para el tiempo restante",
+          "Mediante elección por el Parlamento sin propuesta del Consejo Europeo"
+        ]
+      }
+    },
+    {
+      "id": 4627,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se comparan instrumentos de control del Parlamento con el único que obliga a la dimisión colectiva.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, art. 17.8, y TFUE, arts. 226, 230, 234 y 319",
+      "revision1": "La censura aprobada produce dimisión colectiva de comisarios. La denegación de aprobación de gestión, una investigación parlamentaria y una pregunta seguida de debate tienen funciones de control distintas.",
+      "changes": {
+        "question": "¿Qué instrumento del Parlamento Europeo puede obligar a los miembros de la Comisión a dimitir colectivamente?",
+        "explanation": "Si prospera la moción de censura, dimiten colectivamente los miembros de la Comisión. El alto representante dimite de las funciones que ejerce dentro de la Comisión.",
+        "options": [
+          "Pregunta oral con debate",
+          "Moción de censura",
+          "Resolución de una comisión de investigación",
+          "Denegación de la aprobación de la gestión presupuestaria"
+        ]
+      }
+    },
+    {
+      "id": 4628,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se acota la independencia al ejercicio de funciones como comisario y se ofrecen condiciones breves y equivalentes.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, arts. 17.3 y 18.2–4, y TFUE, art. 245",
+      "revision1": "El art. 17.3 impide pedir o aceptar instrucciones de gobiernos, instituciones, órganos u organismos, sin perjuicio de funciones del alto representante del 18.2. No hay excepción para su país, ni por autorización ni por ámbito exterior de la Comisión.",
+      "changes": {
+        "question": "¿Puede un comisario que actúa en el ejercicio de sus funciones en la Comisión aceptar instrucciones del Gobierno de su Estado miembro?",
+        "explanation": "La independencia del artículo 17.3 TUE impide que los comisarios soliciten o acepten instrucciones de gobiernos u otras instituciones, órganos u organismos. El artículo 245 TFUE también obliga a los Estados a respetar esa independencia.",
+        "options": [
+          "No",
+          "Con autorización",
+          "En asuntos exteriores",
+          "Por interés nacional"
+        ]
+      }
+    },
+    {
+      "id": 4629,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se pregunta por el principio de deliberación y responsabilidad colectiva, con otros principios institucionales como alternativas.",
+      "fuente": "https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa/pdf#page=8 EUR-Lex, Decisión (UE) 2024/3080, considerando 4 y arts. 1–2 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 TUE, art. 17.6 y 8, y TFUE, art. 250",
+      "revision1": "La colegialidad supone participación en la decisión y responsabilidad política colectiva. Subsidiariedad delimita actuación de Unión, atribución delimita competencias y proporcionalidad limita su ejercicio.",
+      "changes": {
+        "question": "¿Qué principio exige que las decisiones de la Comisión se sometan a debate colectivo y que sus miembros asuman colectivamente la responsabilidad política por ellas?",
+        "explanation": "La colegialidad rige el funcionamiento de la Comisión y su responsabilidad política. El Reglamento interno permite procedimientos escritos y habilitaciones en los términos que establece.",
+        "options": [
+          "Subsidiariedad",
+          "Atribución",
+          "Proporcionalidad",
+          "Colegialidad"
+        ]
+      }
+    },
+    {
+      "id": 4630,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se identifica qué institución establece y dispone la publicación de sus reglas de funcionamiento.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 249.1",
+      "revision1": "El 249.1 atribuye establecimiento y publicación a la Comisión. Consejo Europeo, Parlamento y TJUE no tienen función aprobatoria en ese reglamento.",
+      "changes": {
+        "question": "¿Quién establece y publica el reglamento interno que rige el funcionamiento de la Comisión Europea y sus servicios?",
+        "explanation": "El artículo 249.1 TFUE confía a la Comisión el establecimiento y la publicación de su reglamento interno."
+      }
+    },
+    {
+      "id": 4631,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se actualiza la explicación al Reglamento vigente de 2024 y se diferencia la regla ordinaria de las convocatorias extraordinarias.",
+      "fuente": "https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa/pdf#page=8 EUR-Lex, Decisión (UE) 2024/3080, art. 7.1–2",
+      "revision1": "El 7.2 dispone por regla general una reunión semanal. Quincenal, mensual y trimestral no corresponden a esa pauta. Las extraordinarias pueden convocarse cuando se consideren necesarias.",
+      "changes": {
+        "question": "Según el Reglamento interno de la Comisión Europea, ¿con qué periodicidad se celebran por regla general sus reuniones ordinarias?",
+        "explanation": "El artículo 7 de la Decisión (UE) 2024/3080 establece como pauta ordinaria una reunión por semana. También permite al presidente convocar reuniones extraordinarias cuando lo considere necesario.",
+        "options": [
+          "Quincenalmente",
+          "Semanalmente",
+          "Mensualmente",
+          "Trimestralmente"
+        ]
+      }
+    },
+    {
+      "id": 4632,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se contrasta la confidencialidad de la deliberación con la publicación de las actas ordinarias una vez aprobadas.",
+      "fuente": "https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa/pdf#page=8 EUR-Lex, Decisión (UE) 2024/3080, arts. 14.1–2 y 16.5",
+      "revision1": "El reglamento niega publicidad a las reuniones y protege sus debates. La publicidad de actas no autoriza asistir, no obliga a retransmitir ni depende del tipo de voto.",
+      "changes": {
+        "question": "¿Qué régimen de publicidad tienen las reuniones ordinarias de la Comisión Europea, con independencia de que después se publiquen sus actas ordinarias?",
+        "explanation": "El Reglamento interno mantiene el carácter no público de las reuniones y la confidencialidad de los debates. Las actas ordinarias se hacen públicas tras su aprobación.",
+        "options": [
+          "No son públicas",
+          "Son públicas al deliberar sobre un acto legislativo",
+          "Son públicas si se someten decisiones a votación",
+          "Son públicas cuando sus actas se van a publicar"
+        ]
+      }
+    },
+    {
+      "id": 4633,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se pregunta expresamente por el umbral mínimo y se distingue la mayoría de miembros del número de asistentes.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 250 | https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa/pdf#page=8 Decisión (UE) 2024/3080, arts. 11 y 13",
+      "revision1": "Mayoría de 27 miembros exige 14. El 13 queda por debajo; 18 representa dos tercios y 27 unanimidad sin ser el mínimo. Mayoría no se calcula sobre asistentes.",
+      "changes": {
+        "question": "Si la Comisión está compuesta por 27 miembros, ¿cuántos votos favorables necesita como mínimo para adoptar un acuerdo por la regla del artículo 250 TFUE?",
+        "explanation": "La mayoría se calcula sobre los miembros de la Comisión. En un colegio de 27 miembros, el menor número que supera la mitad es 14.",
+        "options": [
+          "13",
+          "18",
+          "27",
+          "14"
+        ]
+      }
+    },
+    {
+      "id": 4634,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se mantiene la antelación mínima y se presentan cuatro plazos diferentes en la misma unidad.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 249.2",
+      "revision1": "La regla exige al menos un mes antes de abrirse el período de sesiones. Dos, tres o cuatro meses también anticiparían el informe, pero no son el mínimo normativo solicitado.",
+      "changes": {
+        "question": "¿Qué antelación mínima a la apertura del período de sesiones del Parlamento Europeo fija el TFUE para que la Comisión publique su informe general anual de actividades de la Unión?",
+        "explanation": "El artículo 249.2 TFUE exige publicar el informe general anual al menos un mes antes de la apertura del período de sesiones del Parlamento Europeo.",
+        "options": [
+          "Dos meses",
+          "Tres meses",
+          "Un mes",
+          "Cuatro meses"
+        ]
+      }
+    },
+    {
+      "id": 4635,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se pregunta por la dirección política y organizativa interna sin tratar al Consejo como órgano que decide sobre ella.",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, art. 17.6.a–b | https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa/pdf#page=8 Decisión (UE) 2024/3080, art. 3.1–2",
+      "revision1": "El presidente de la Comisión define orientaciones y organización interna. Ni la Secretaría General ni el Consejo Europeo o el Alto Representante tienen esa atribución general.",
+      "changes": {
+        "question": "Dentro de la Comisión Europea, ¿a quién corresponde fijar las orientaciones con arreglo a las que actúa y determinar su organización interna?",
+        "explanation": "El artículo 17.6 TUE atribuye estas dos funciones al presidente de la Comisión para asegurar coherencia, eficacia y colegialidad.",
+        "options": [
+          "A la Secretaría General de la Comisión",
+          "Su presidente",
+          "Al Consejo Europeo",
+          "Al alto representante para Asuntos Exteriores"
+        ]
+      }
+    }
+  ]
+}
