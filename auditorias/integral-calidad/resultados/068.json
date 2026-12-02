@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1785,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la rúbrica oficial de aportaciones y se distingue la categoría didáctica de la denominación de una sección.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 09, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 09, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "La sección 09 es Aportaciones al Mutualismo Administrativo. Su destino no la convierte en presupuesto de la Seguridad Social. Tampoco es un ministerio ni un órgano con dotación diferenciada.",
+    "revision2": "La sección 09 se denomina Aportaciones al mutualismo administrativo. Hacienda la incluye expresamente entre las secciones no orgánicas en el § 1.2 del informe de 2023. No figura como órgano institucional, departamento ministerial ni subsector de la Seguridad Social. Este último distractor es verosímil por el contenido del mutualismo.",
+    "huella": "a30b3ba921f46e6f939824d566341a6b8dee46c7be75e9262f96d168ed610661"
+  },
+  {
+    "id": 1787,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La sección 34 es Relaciones Financieras con la Unión Europea. El informe de 2023 la incluye en su grupo metodológico de transferencias y el Libro Azul de 2005 emplea un criterio histórico más amplio. Propuesta: aportar el cuadro citado para acreditar la clasificación de 2026 o autorizar una pregunta por la correspondencia entre código y denominación.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 34, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 34, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59 y SEPG, Libro Azul del Proyecto PGE 2005, índice de tomos, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202005/PROYECTO%202005/LIBRO%20AZUL%202005%20v2.pdf#page=118. Falta el cuadro original del Tema 2 de Cristina Corredoira o una fuente oficial que acredite su agrupación en el presupuesto prorrogado de 2026.",
+    "revision1": "Relaciones Financieras con la Unión Europea es la rúbrica de la sección 34. No identifica un ministerio, un órgano con dotación diferenciada ni el presupuesto de Seguridad Social.",
+    "revision2": "El índice de la prórroga acredita 34, Relaciones Financieras con la Unión Europea. No es un ministerio, la Seguridad Social ni un órgano con dotación diferenciada. El informe de 2023 la incluye en el grupo metodológico de transferencias y el Libro Azul de 2005 la incluía históricamente entre las no orgánicas. Falta acreditar qué agrupación amplia se usa específicamente en 2026.",
+    "huella": "b0799952e1290b7a3d3f0bf51fa006274d9aca9589473dd697ac26f30ffbcaf1"
+  },
+  {
+    "id": 1789,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio prorrogado y la rúbrica oficial. Los otros tres códigos se contrastan en el mismo índice.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 15, 14, 13, 16, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 13 a 16, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm",
+    "revision1": "La sección 15 es el Ministerio de Hacienda. El 14 corresponde a Defensa, el 13 a Presidencia, Justicia y Relaciones con las Cortes y el 16 a Interior.",
+    "revision2": "El Ministerio de Hacienda figura en la 15. El 14 corresponde a Defensa, el 13 a Presidencia, Justicia y Relaciones con las Cortes, y el 16 a Interior. Los tres números son plausibles y están inequívocamente descartados.",
+    "huella": "a64794c7619c3a2323df757f338444954a72eb8b7758a6847631b37fbd55019e"
+  },
+  {
+    "id": 1791,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El índice de la prórroga acredita 36, Fondos de Compensación Interterritorial. La clasificación metodológica de Hacienda de 2023 no la incluye en el grupo de la clave. Propuesta: aportar el cuadro docente exacto y usar la denominación en plural, o autorizar una pregunta por el código de la sección.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 36, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 36, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59 y SEPG, Libro Azul del Proyecto PGE 2005, índice de tomos, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202005/PROYECTO%202005/LIBRO%20AZUL%202005%20v2.pdf#page=118. Falta el cuadro original del Tema 2 de Cristina Corredoira o una fuente oficial que acredite su agrupación en el presupuesto prorrogado de 2026.",
+    "revision1": "La rúbrica 36 es Fondos de Compensación Interterritorial. Es una sección no orgánica del cuadro y no un departamento, órgano con dotación diferenciada o presupuesto de Seguridad Social.",
+    "revision2": "La denominación oficial de 2026 es Fondos de Compensación Interterritorial, en plural. La sección no se identifica con un ministerio, la Seguridad Social ni un órgano con dotación diferenciada. La fuente metodológica de 2023 la separa como transferencia. El Libro Azul de 2005 apoya el uso histórico más amplio.",
+    "huella": "8f3216e679000c0e34270a192c9d5b8fa4f2aad77aeb2755ab6603652bca5920"
+  },
+  {
+    "id": 1793,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El índice de la prórroga identifica 38 como Sistemas de Financiación de Entes Territoriales. La documentación oficial consultada no acredita su pertenencia al grupo didáctico de la clave en 2026. Propuesta: recuperar el cuadro original o autorizar una pregunta por el código oficial.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 38, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 38, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59. Falta el cuadro original del Tema 2 de Cristina Corredoira o una fuente oficial que acredite su agrupación en el presupuesto prorrogado de 2026.",
+    "revision1": "La sección 38 recoge sistemas de financiación de entes territoriales. No es un ministerio, un órgano con dotación diferenciada ni la Seguridad Social.",
+    "revision2": "En 2026, 38 identifica Sistemas de Financiación de Entes Territoriales. La denominación excluye ministerio, órgano institucional y subsector de Seguridad Social. Hacienda la encuadra en transferencias para su análisis de 2023. Falta el cuadro que acredite su inclusión en el grupo amplio de la clave.",
+    "huella": "19d8a6a65c6f12d95099a6d424189633c698a034c6f7efb383ea24e132e7da83"
+  },
+  {
+    "id": 1795,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La rúbrica completa permite verificar el carácter ministerial en el índice del ejercicio, sin extender el código a ejercicios distintos.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 13, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 13, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "El 13 identifica Presidencia, Justicia y Relaciones con las Cortes como ministerio. La mención de las Cortes no lo convierte en el órgano del código 02. Tampoco es una sección no orgánica ni Seguridad Social.",
+    "revision2": "La 13 corresponde al Ministerio de la Presidencia, Justicia y Relaciones con las Cortes. La mención de Cortes en el nombre del departamento no lo convierte en el órgano de la sección 02. La sección es departamental, diferente de una sección no orgánica y del subsector Seguridad Social.",
+    "huella": "6db873bfd02c796c07a47ea3f79e2a664a09063a6e707d368d4a47a5e68a2c96"
+  },
+  {
+    "id": 1797,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documenta el código del departamento estatal en la prórroga y se conserva la comparación entre los cuatro grupos del cuadro.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 15, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 15, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "El 15 identifica al Ministerio de Hacienda y pertenece a secciones orgánicas ministeriales. No es ni órgano con dotación diferenciada, ni sección no orgánica, ni Seguridad Social.",
+    "revision2": "Hacienda es un departamento ministerial. El rótulo «órganos con dotación diferenciada» resulta interpretable en sentido amplio en vista de sus propios créditos, aunque en este cuadro se usa como grupo institucional. Seguridad Social y secciones no orgánicas se descartan.",
+    "huella": "e836b89cfbede4034f538687d9f2d3dd9877c1258f204f1fcfaa51c7a67ec7a2"
+  },
+  {
+    "id": 1799,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se verifica la rúbrica actual del departamento para el ejercicio consultado y se explica su encuadramiento.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 17, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 17, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "La sección 17 es la del Ministerio de Transportes y Movilidad Sostenible. Las restantes categorías corresponden a órganos con dotación diferenciada, rúbricas transversales o Seguridad Social.",
+    "revision2": "Transportes y Movilidad Sostenible figura como Ministerio. La 17 no identifica a un órgano constitucional con sección propia, una sección no orgánica ni la Seguridad Social. El índice de la prórroga permite distinguir el nombre del que tenía el departamento en los PGE aprobados de 2023.",
+    "huella": "dd10f0a6304a0ea6ad6d15e544d70e8918bbdd844ce0d610698529529dc2194e"
+  },
+  {
+    "id": 1801,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el departamento por su denominación oficial y se distingue el sector laboral de un presupuesto de Seguridad Social.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 19, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 19, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "El código 19 pertenece al Ministerio de Trabajo y Economía Social. No es la sección de Seguridad Social ni un órgano con dotación diferenciada ni una rúbrica no orgánica.",
+    "revision2": "La sección 19 es Trabajo y Economía Social. Aunque el nombre y sus políticas pueden inducir a escoger la Seguridad Social, la sección identifica un departamento distinto del subsector. No es una sección no orgánica ni un órgano institucional.",
+    "huella": "e6dd6d8abb9a302f4a83bd2695b6cdfeb200945e20528d487e6a7b276aa7a364"
+  },
+  {
+    "id": 1803,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comprueba el departamento identificado y se elimina cualquier implicación de que el número sea universal.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 21, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 21, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "La sección 21 pertenece al Ministerio de Agricultura, Pesca y Alimentación. Su organización por departamento excluye los otros tres grupos del cuadro.",
+    "revision2": "En la prórroga, 21 identifica al Ministerio de Agricultura, Pesca y Alimentación. Las categorías órganos con dotación diferenciada, secciones no orgánicas y Seguridad Social no describen ese departamento.",
+    "huella": "05797a6cac4ac8a8a4f0a662782cd147a0dcac686f3b5739608368c8936b6e73"
+  },
+  {
+    "id": 1805,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplea el nombre oficial del departamento y su código en la documentación de la prórroga.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 23, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 23, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "El 23 identifica al Ministerio para la Transición Ecológica y el Reto Demográfico. No es ninguno de los otros tres tipos presupuestarios que ofrecen las alternativas.",
+    "revision2": "El Ministerio para la Transición Ecológica y el Reto Demográfico constituye una sección ministerial, sin encaje en Seguridad Social, órgano institucional o sección no orgánica. El alcance territorial de sus programas no determina la clasificación orgánica.",
+    "huella": "6ec966236e65723a3c94d93dfb4e980eaa2c37e56b63e4fd2f30c917f9ef38dc"
+  },
+  {
+    "id": 1807,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documenta la sección de Vivienda para el ejercicio indicado, sin mezclarla con presupuestos previos.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 25, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 25, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "El código 25 identifica al Ministerio de Vivienda y Agenda Urbana. No se trata de un órgano con dotación diferenciada, una rúbrica no orgánica ni la Seguridad Social.",
+    "revision2": "La sección 25 es Vivienda y Agenda Urbana en la prórroga de 2026. Es ministerial aunque gestione transferencias o políticas territoriales. No identifica a Seguridad Social ni a un órgano constitucional.",
+    "huella": "3c8f0be6a0d66b959f11c9bd6f72d8622481180c3e0232a022e7a1cf9b4d8f70"
+  },
+  {
+    "id": 1809,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se verifica la rúbrica Economía, Comercio y Empresa para el ejercicio de referencia.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 27, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 27, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "La sección 27 corresponde al Ministerio de Economía, Comercio y Empresa. No se confunde con una rúbrica financiera transversal y tampoco corresponde a Seguridad Social o a un órgano con dotación diferenciada.",
+    "revision2": "Economía, Comercio y Empresa es un ministerio. La 27 no es un órgano constitucional con sección propia, una sección no orgánica ni el subsector de Seguridad Social. El orden de opciones no revela la familia correcta.",
+    "huella": "cd252d0e1c99f01073785652bca87e2fa6512c974394cd9d233249a6f835610e"
+  },
+  {
+    "id": 1811,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza la denominación completa del departamento y se delimita el contexto presupuestario.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 29, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 29, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "El 29 corresponde a Derechos Sociales, Consumo y Agenda 2030 como ministerio. La materia social no lo convierte en el presupuesto de Seguridad Social ni en los otros grupos del cuadro.",
+    "revision2": "El código corresponde a Derechos Sociales, Consumo y Agenda 2030, no al subsector Seguridad Social pese a su ámbito social. Tampoco es sección no orgánica u órgano constitucional.",
+    "huella": "466bd6e277932111703df830726b50378cae66148ad4f5ae0a8fa334f2e12243"
+  },
+  {
+    "id": 1813,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se da la referencia oficial que distingue la dotación del Ministerio de Juventud e Infancia.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 31, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 31, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "El 31 identifica al Ministerio de Juventud e Infancia. No es dotación de un órgano diferenciado, sección no orgánica ni presupuesto de Seguridad Social.",
+    "revision2": "La 31 en la prórroga corresponde al Ministerio de Juventud e Infancia. No es órgano constitucional, categoría de Seguridad Social ni sección no orgánica. El mismo código puede haber tenido otra asignación en otra edición.",
+    "huella": "b17e2d412c0513bbd07f6d85b30d7e019bc448cccf0433213c165061f7b93206"
+  },
+  {
+    "id": 1815,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige y completa el nombre del departamento conforme al índice oficial.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 33, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, sección 33, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "El 33 identifica al Ministerio para la Transformación Digital y de la Función Pública. Su clasificación es ministerial, con exclusión de los otros tres grupos.",
+    "revision2": "La 33 pertenece al Ministerio para la Transformación Digital y de la Función Pública. Su cometido transversal no convierte a la sección en no orgánica. Quedan fuera órganos institucionales y subsector Seguridad Social.",
+    "huella": "71cb7e65d08d9b284a38790c729198a17f00b5a8784626231ac7311fa6517a23"
+  },
+  {
+    "id": 1817,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifican ambos órganos y se aclara que sus secciones separadas pertenecen al mismo grupo del cuadro.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 02 y 03, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 02 y 03, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "02 es Cortes Generales y 03 Tribunal de Cuentas. Son órganos con dotación diferenciada, no ministerios, secciones no orgánicas ni Seguridad Social.",
+    "revision2": "Las secciones 02 y 03 corresponden a Cortes Generales y Tribunal de Cuentas. Son órganos con dotación diferenciada según la estructura del gasto. La documentación de Hacienda los agrupa con los de relevancia constitucional. No son secciones ministeriales, no orgánicas ni del subsector Seguridad Social.",
+    "huella": "ae7ef5966c087cee6521bc338a6e3328a99cf7b046c8b522911b67c943551dbc"
+  },
+  {
+    "id": 1819,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica cada órgano por separado para justificar que ambas secciones pertenecen al mismo grupo.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 04 y 05, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 04 y 05, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "04 es Tribunal Constitucional y 05 Consejo de Estado. El cuadro los incluye entre órganos con dotación diferenciada. No son ministerios, secciones no orgánicas ni Seguridad Social.",
+    "revision2": "El Tribunal Constitucional y el Consejo de Estado figuran con secciones propias 04 y 05. No son departamentos ministeriales, secciones no orgánicas ni Seguridad Social. «Con relevancia constitucional» describe mejor al Consejo de Estado que restringir el grupo a órganos constitucionales en sentido estricto.",
+    "huella": "aa0df45ef0c908b8a2db31f6d5216d0899277570646f799a40160f6e9f659c19"
+  },
+  {
+    "id": 1821,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrastan los dos códigos en el índice y se explica el criterio de agrupación sin presentar un listado extrapolado.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 06 y 07, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 06 y 07, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "06 es Deuda Pública y 07 Clases Pasivas. Las dos rúbricas describen destinos de gasto y no identifican un ministerio, un órgano con dotación diferenciada ni el presupuesto de Seguridad Social.",
+    "revision2": "Deuda Pública y Clases Pasivas son 06 y 07 en la prórroga y Hacienda cita ambas como no orgánicas en su informe. Seguridad Social es un distractor cercano por las pensiones. Las secciones ministeriales y los órganos institucionales no describen estas agrupaciones.",
+    "huella": "b34ffec9ae3279e894178629710606bcdf02bf3eb21fe0f9dfb2f61532cebd3a"
+  },
+  {
+    "id": 1823,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La prórroga acredita 09, Aportaciones al Mutualismo Administrativo, y 10, Contratación Centralizada. El informe oficial de 2023 las clasifica por separado para su análisis. Propuesta: acreditar la agrupación conjunta en el cuadro citado o autorizar una pregunta que identifique ambas denominaciones.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 09 y 10, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 09 y 10, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59. Falta el cuadro original del Tema 2 de Cristina Corredoira o una fuente oficial que acredite su agrupación en el presupuesto prorrogado de 2026.",
+    "revision1": "09 es Aportaciones al Mutualismo Administrativo y 10 Contratación Centralizada. El cuadro considera ambas no orgánicas. Su materia no las convierte en un ministerio, órgano con dotación diferenciada o Seguridad Social.",
+    "revision2": "La 09 es Aportaciones al Mutualismo Administrativo y la 10 Contratación Centralizada. El informe de 2023 incluye la primera como no orgánica y analiza la segunda en otro grupo metodológico. No hay un ministerio ni un órgano constitucional de esos nombres, y el mutualismo no equivale al subsector Seguridad Social. Falta comprobar la categoría conjunta.",
+    "huella": "173248377f9ffa746114a037805239d74f79a17636f7d5380d5a621141628505"
+  },
+  {
+    "id": 1825,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La prórroga acredita 34, Relaciones Financieras con la Unión Europea, y 35, Fondo de Contingencia. El informe de 2023 las sitúa en grupos metodológicos distintos. Propuesta: recuperar la página exacta del cuadro para comprobar la agrupación de ambas en 2026.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 34 y 35, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 34 y 35, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59 y SEPG, Libro Azul del Proyecto PGE 2005, índice de tomos, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202005/PROYECTO%202005/LIBRO%20AZUL%202005%20v2.pdf#page=118. Falta el cuadro original del Tema 2 de Cristina Corredoira o una fuente oficial que acredite su agrupación en el presupuesto prorrogado de 2026.",
+    "revision1": "34 corresponde a Relaciones Financieras con la Unión Europea y 35 al Fondo de Contingencia. Son secciones no orgánicas y no corresponden a los otros tres grupos.",
+    "revision2": "Relaciones Financieras con la UE y Fondo de Contingencia identifican 34 y 35. El informe de 2023 menciona 35 entre las no orgánicas y 34 entre transferencias, y ninguna identifica un ministerio, un órgano institucional o la Seguridad Social. Falta la agrupación conjunta de 2026.",
+    "huella": "6896352387bd6b5ac052cfb0961807ba0f26da008d71c3167398edb06c1a0181"
+  },
+  {
+    "id": 1827,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio prorrogado y la rúbrica oficial. Los otros tres códigos se contrastan en el mismo índice.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 06, 10, 07, 09, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 06, 07, 09 y 10, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm",
+    "revision1": "06 es Deuda Pública. 10 es Contratación Centralizada, 07 Clases Pasivas y 09 Aportaciones al Mutualismo Administrativo.",
+    "revision2": "Deuda Pública es 06. El 10 es Contratación Centralizada, 07 Clases Pasivas y 09 Aportaciones al Mutualismo Administrativo. Son tres secciones contiguas plausibles.",
+    "huella": "6682994ea2517017dc15e60bf0ab31c18a3cb8d991a4c8f60746a56b597a06ac"
+  },
+  {
+    "id": 1829,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio prorrogado y la rúbrica oficial. Los otros tres códigos se contrastan en el mismo índice.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 07, 09, 06, 10, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 06, 07, 09 y 10, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm",
+    "revision1": "07 es Clases Pasivas. 09 recoge Aportaciones al Mutualismo Administrativo, 06 Deuda Pública y 10 Contratación Centralizada.",
+    "revision2": "Clases Pasivas figura bajo 07. El 09 corresponde a mutualismo, 06 a deuda y 10 a contratación centralizada. Mutualismo es el distractor temático más próximo.",
+    "huella": "3395c7f44da7cd97c5c8dc53d4c8775fe3f6be662c91d9507d97296d5d5ced59"
+  },
+  {
+    "id": 1831,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Las secciones 36 y 37 corresponden a Fondos de Compensación Interterritorial y Otras Relaciones Financieras con Entes Territoriales. El informe de 2023 las analiza como transferencias. Propuesta: acreditar la clasificación conjunta del cuadro citado para conservar la clave o autorizar una pregunta por las denominaciones oficiales.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 36 y 37, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 36 y 37, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59. Falta el cuadro original del Tema 2 de Cristina Corredoira o una fuente oficial que acredite su agrupación en el presupuesto prorrogado de 2026.",
+    "revision1": "36 son los Fondos de Compensación Interterritorial y 37 las Otras relaciones financieras con entes territoriales. Ninguna rúbrica corresponde a un ministerio, órgano con dotación diferenciada o Seguridad Social.",
+    "revision2": "La 36 corresponde a Fondos de Compensación Interterritorial y la 37 a Otras relaciones financieras con entes territoriales. El informe de Hacienda de 2023 agrupa ambas como transferencias para su metodología. El índice de la prórroga no les asigna como conjunto la etiqueta de la clave. Las demás opciones tampoco identifican lo descrito por esos títulos.",
+    "huella": "522a8e7766741da15f58b3b0168e9248179b1efedaf9f409dc30f12cecb73d46"
+  },
+  {
+    "id": 1833,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio prorrogado y la rúbrica oficial. Los otros tres códigos se contrastan en el mismo índice.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 10, 06, 09, 07, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 06, 07, 09 y 10, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm",
+    "revision1": "10 es Contratación Centralizada. 06 corresponde a Deuda Pública, 09 a Aportaciones al Mutualismo Administrativo y 07 a Clases Pasivas.",
+    "revision2": "Contratación Centralizada aparece como sección 10. Los códigos 06, 09 y 07 pertenecen a Deuda Pública, Aportaciones al Mutualismo Administrativo y Clases Pasivas. Ninguno compite con la clave en 2026.",
+    "huella": "4baaf0dff720195fd51163f7d82c2766f9523c165d441aa99a2419bdfff90a21"
+  },
+  {
+    "id": 1835,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifican ambos departamentos y se distingue la sección ministerial 13 de la sección 02 de las Cortes Generales.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 12 y 13, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 12 y 13, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "12 es Asuntos Exteriores, Unión Europea y Cooperación, y 13 Presidencia, Justicia y Relaciones con las Cortes. Ambas rúbricas son ministerios, frente a órganos con dotación diferenciada, secciones no orgánicas y Seguridad Social.",
+    "revision2": "La sección 12 corresponde al Ministerio de Asuntos Exteriores, Unión Europea y Cooperación y la 13 al de la Presidencia, Justicia y Relaciones con las Cortes. No son órganos constitucionales con dotación propia, secciones no orgánicas ni subsector Seguridad Social.",
+    "huella": "af586c8446f4ecaceb45957da8b57a9ccd588c8a8011fcf2c5c2f20011ccf967"
+  },
+  {
+    "id": 1837,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio prorrogado y la rúbrica oficial. Los otros tres códigos se contrastan en el mismo índice.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 35, 37, 34, 36, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 34 a 37, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm",
+    "revision1": "35 es Fondo de Contingencia. 37 es Otras relaciones financieras con entes territoriales, 34 Relaciones Financieras con la Unión Europea y 36 Fondos de Compensación Interterritorial.",
+    "revision2": "El índice denomina Fondo de Contingencia a la 35. La 37 es Otras relaciones financieras con entes territoriales, 34 Relaciones Financieras con la UE y 36 Fondos de Compensación Interterritorial. La pertenencia de diferentes gastos al capítulo 5 no afecta a esta identificación orgánica.",
+    "huella": "e4776bb2b7868155f133ee06ef185a17b0dfb34f25cc306fb022f2fb93cee1a1"
+  },
+  {
+    "id": 1839,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documentan las dos secciones por su denominación oficial y se identifica el criterio de agrupación.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 14 y 15, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 14 y 15, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y SEPG, La transición ecológica en los PGE para 2023, § 1.2, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf#page=59",
+    "revision1": "14 corresponde al Ministerio de Defensa y 15 al Ministerio de Hacienda. Ninguno corresponde a los órganos con dotación diferenciada, secciones no orgánicas o Seguridad Social.",
+    "revision2": "Las secciones de Defensa y Hacienda son 14 y 15. Ambas son ministeriales. El distractor de órganos con dotación diferenciada debe entenderse referido a órganos institucionales, no a cualquier departamento con dotaciones propias. Ni secciones no orgánicas ni Seguridad Social encajan.",
+    "huella": "b5c7297269c8fb7b6c7b3644f72ccdec28dd0c42169c7040e472035e214473c6"
+  },
+  {
+    "id": 1841,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documenta el nombre completo del segundo departamento para el ejercicio consultado.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 16 y 17, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Cuadro del Tema 2, reproducido en preparacion-financiera/mapas_fuente.txt, apartados «Secciones orgánicas y diferenciadas del PGE» y «Secciones no orgánicas de los PGE» | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 16 y 17, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm y BOE, Ley 47/2003, art. 40.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40",
+    "revision1": "16 corresponde al Ministerio del Interior y 17 al Ministerio de Transportes y Movilidad Sostenible. Las dos son ministerios, frente a los órganos con dotación diferenciada, secciones no orgánicas y Seguridad Social.",
+    "revision2": "La 16 corresponde a Interior y la 17 a Transportes y Movilidad Sostenible en 2026. Son departamentos ministeriales, no órganos constitucionales diferenciados, secciones no orgánicas ni subsector Seguridad Social.",
+    "huella": "a6982931597e7661913c32d0066fce25452107fed94c2ca2826de6ee9aa7dce5"
+  },
+  {
+    "id": 1843,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio prorrogado y la rúbrica oficial. Los otros tres códigos se contrastan en el mismo índice.",
+    "fuente": "Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, secciones 38, 35, 37, 36, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | Ministerio de Hacienda, acotación de la prórroga para 2026, https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx | SEPG, Presupuesto prorrogado para 2026, índice de la Serie Roja, secciones 35 a 38, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm",
+    "revision1": "38 corresponde a Sistemas de financiación de entes territoriales. 35 es Fondo de Contingencia, 37 Otras relaciones financieras con entes territoriales y 36 Fondos de Compensación Interterritorial.",
+    "revision2": "El presupuesto prorrogado confirma sección 38, Sistemas de Financiación de Entes Territoriales. La 35 es Fondo de Contingencia, la 37 otras relaciones territoriales y la 36 Fondos de Compensación Interterritorial. Las dos últimas son cercanas en contenido y funcionan como distractores.",
+    "huella": "160c247a7df5577a06c98884bce5294962521c12c558cefc49a780bcfbbe9714"
+  },
+  {
+    "id": 1845,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 1, 2, 3 y 4, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 1, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "1 es Gastos de personal, 2 Gastos corrientes en bienes y servicios, 3 Gastos financieros y 4 Transferencias corrientes.",
+    "revision2": "Las retribuciones, cotizaciones a cargo del empleador y determinados gastos sociales se encuadran en personal, capítulo 1. Los capítulos 4, 3 y 2 recogen transferencias corrientes, gastos financieros y bienes y servicios corrientes. El enunciado requiere concordancia.",
+    "huella": "2dd299dda0a3647e80da134b963e5495f95bf3f5472f258a194e940dc71aab4d"
+  },
+  {
+    "id": 1847,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 1, 2, 3 y 4, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 2, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "2 recoge Gastos corrientes en bienes y servicios. 1 es Gastos de personal, 3 Gastos financieros y 4 Transferencias corrientes.",
+    "revision2": "Bienes y servicios corrientes son capítulo 2. El 4 corresponde a transferencias, 3 a gastos financieros y 1 a personal. Los capítulos preestablecidos son homogéneos.",
+    "huella": "666b5f37c5e28c31ff3c124df70292bb34c32f14643d78574b94540c3a2e1f62"
+  },
+  {
+    "id": 1849,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 2, 3, 4 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, capítulo 9, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 3, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "3 es Gastos financieros. 2 corresponde a gastos corrientes en bienes y servicios, 4 a transferencias corrientes y 5 al Fondo de Contingencia y otros imprevistos.",
+    "revision2": "Gastos financieros son capítulo 3. Fondo de contingencia, funcionamiento y transferencias corrientes corresponden a 5, 2 y 4. La amortización del principal es capítulo 9, buen distractor cercano omitido en el original.",
+    "huella": "630836b83aade043aa8333e7d78bdf54448cc865a6ac9030b80388cdbe0d792e"
+  },
+  {
+    "id": 1851,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 3, 4, 5 y 6, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 4, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "4 son Transferencias corrientes. 3 es Gastos financieros, 5 Fondo de Contingencia y otros imprevistos, y 6 Inversiones reales.",
+    "revision2": "Las transferencias corrientes financian operaciones corrientes de los receptores sin contrapartida directa y se imputan al capítulo 4. El 6 es inversión de la propia Administración, el 5 contingencia y el 3 gasto financiero.",
+    "huella": "79662659f04d22e68d1a9104d7cbc82a1b91583f7adca9a2542b70f02296783e"
+  },
+  {
+    "id": 1853,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 4, 5, 6 y 7, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003 General Presupuestaria, art. 50, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | Secretaría de Estado de Presupuestos y Gastos, Presupuesto prorrogado para 2026, serie roja, estado de gastos por programas, sección 35, https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 5, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 y BOE, Ley 47/2003, art. 50, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50 y BOE, Orden HAC/557/2026, normas de elaboración PGE 2027, anexo II, capítulo 5, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037",
+    "revision1": "5 es Fondo de Contingencia y otros imprevistos. 4 y 7 corresponden a transferencias corrientes y de capital, respectivamente, y 6 a inversiones reales.",
+    "revision2": "La dotación al Fondo de Contingencia y otros imprevistos es capítulo 5. El 7 son transferencias de capital, el 6 inversiones reales y el 4 transferencias corrientes. Una sección de clasificación orgánica no debe mezclarse con los capítulos económicos.",
+    "huella": "4446d503035208d2a835b5ef2817b01a3bd7a3a26656089f62e6609e75fbaa59"
+  },
+  {
+    "id": 1855,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 5, 6, 7 y 8, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 6, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "6 es Inversiones reales. 5 corresponde al Fondo de Contingencia y otros imprevistos, 7 a transferencias de capital y 8 a activos financieros.",
+    "revision2": "La inversión directa en bienes de capital es capítulo 6. El 5 es contingencia, el 8 activos financieros y el 7 transferencias de capital. Este último es un distractor próximo cuando la inversión la ejecuta un tercero.",
+    "huella": "13f5bd5d7b238c4bc48a4319f6b09be1f320d886ebce3c12c13ea0e146a0eccf"
+  },
+  {
+    "id": 1857,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 6, 7, 8 y 9, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 7, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "7 corresponde a transferencias de capital. 6 recoge inversiones reales, 8 activos financieros y 9 pasivos financieros.",
+    "revision2": "La entrega sin contrapartida destinada a la inversión de otro agente es capítulo 7. El 9 corresponde a pasivos, el 6 a inversión directa y el 8 a activos financieros. Es importante distinguir quién realiza la inversión.",
+    "huella": "2fa07844e004d27f39c22c76210e7e3f72907c4735bff2e6d32e275cce3f47e0"
+  },
+  {
+    "id": 1859,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 6, 7, 8 y 9, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 8, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "8 recoge activos financieros. 9 recoge pasivos financieros, 6 inversiones reales y 7 transferencias de capital.",
+    "revision2": "Préstamos que la Administración concede, compra de valores y constitución de depósitos y fianzas son activos financieros de capítulo 8. El 9 agrupa pasivos, 6 inversiones reales y 7 transferencias de capital, tres distractores próximos según el tipo de desembolso.",
+    "huella": "982bc9898a3ab9f1b22d027123c97e6af5d0a0832a18139538c6689e60237375"
+  },
+  {
+    "id": 1861,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el capítulo de la clasificación económica del gasto y se contrastan los cuatro códigos con el anexo II.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo II, clasificación económica del gasto, capítulos 6, 7, 8 y 9, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003 General Presupuestaria, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, capítulo 9, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879",
+    "revision1": "9 es Pasivos financieros. 6 corresponde a inversiones reales, 7 a transferencias de capital y 8 a activos financieros.",
+    "revision2": "La amortización del principal de deuda emitida y préstamos recibidos se imputa al capítulo 9. El 6 corresponde a inversiones reales, el 8 activos financieros y el 7 transferencias de capital. La opción de gastos financieros sería un distractor especialmente cercano por los intereses.",
+    "huella": "fa148da92af3afed5f711cb878a785e2ec883828cb799a1dd0c78b2d703dc654"
+  },
+  {
+    "id": 1863,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que la clasificación se refiere a ingresos y se cotejan las rúbricas de los cuatro capítulos.",
+    "fuente": "BOE, Resolución de 20 de enero de 2014 de la Dirección General de Presupuestos, anexo I, clasificación económica de los ingresos, capítulos 1 a 4, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 | BOE, Ley 47/2003, art. 41.b, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41 y BOE, Resolución DGP de 20/01/2014, anexo II, código de ingresos, capítulo 1, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879 y BOE, Orden HAC/557/2026, normas de elaboración PGE 2027, anexo III, capítulo 1, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037",
+    "revision1": "En ingresos, 1 corresponde a Impuestos directos y cotizaciones sociales, 2 a impuestos indirectos, 3 a tasas, precios públicos y otros ingresos, y 4 a transferencias corrientes.",
+    "revision2": "El capítulo 1 de ingresos agrupa impuestos directos y cotizaciones sociales. El 4 comprende transferencias corrientes, el 3 tasas y otros ingresos y el 2 impuestos indirectos. El original requiere concordancia plural y una referencia distinta de la sola clasificación general de la LGP.",
+    "huella": "241e6cedddfd9891ce5de89c2626e23acd52f9aa2ba41090f6c3e09303931aa4"
+  }
+]
