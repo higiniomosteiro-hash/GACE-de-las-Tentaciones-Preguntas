@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3239 de 4104** preguntas activas. Se han aprobado **3095**, bloqueado **144** y reescrito **2807**. Quedan **865** sin doble revisión consolidada.
+Doble revisión consolidada de **3279 de 4104** preguntas activas. Se han aprobado **3134**, bloqueado **145** y reescrito **2846**. Quedan **825** sin doble revisión consolidada.
 
-El registro contiene **86 lotes consolidados**. El último según la cola es el **086**, hasta el ID **3647**.
+El registro contiene **87 lotes consolidados**. El último según la cola es el **087**, hasta el ID **3687**.
 
-El primer lote pendiente de consolidación es el **087** (Contratos del Sector Público, Tema 1 · Especial · Régimen jurídico y jurisdicción) y comienza en el ID **3648**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **088** (Contratos del Sector Público, Tema 1 · Especial · Régimen jurídico y jurisdicción) y comienza en el ID **3688**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -33,7 +33,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
-| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 38 | 2 | 75 | 38 |
+| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 77 | 3 | 35 | 77 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
 | Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
@@ -130,6 +130,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 - [084](resultados/084.json) · 23 aprobadas, 17 bloqueadas, 23 reescritas. IDs reescritos 3541, 3542, 3543, 3544, 3545, 3546, 3547, 3548, 3549, 3550, 3554, 3562, 3564, 3566, 3567, 3568, 3569, 3570, 3571, 3574, 3578, 3579, 3580.
 - [085](resultados/085.json) · 21 aprobadas, 6 bloqueadas, 21 reescritas. IDs reescritos 3581, 3586, 3588, 3589, 3590, 3591, 3592, 3593, 3594, 3595, 3596, 3597, 3599, 3600, 3601, 3602, 3603, 3604, 3605, 3606, 3607.
 - [086](resultados/086.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 3608, 3609, 3610, 3611, 3612, 3613, 3614, 3615, 3616, 3617, 3619, 3620, 3621, 3622, 3623, 3625, 3626, 3627, 3628, 3629, 3630, 3631, 3632, 3633, 3634, 3635, 3636, 3637, 3638, 3639, 3640, 3641, 3642, 3643, 3644, 3645, 3646, 3647.
+- [087](resultados/087.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 3648, 3649, 3650, 3651, 3652, 3653, 3654, 3655, 3656, 3657, 3658, 3659, 3660, 3661, 3662, 3663, 3664, 3665, 3666, 3667, 3668, 3669, 3670, 3671, 3672, 3673, 3674, 3675, 3676, 3677, 3678, 3679, 3680, 3681, 3682, 3683, 3685, 3686, 3687.
 
 ## Preguntas bloqueadas
 
@@ -277,6 +278,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 - ID 3598. Bloqueo. Ser contratista de una universidad pública y carecer de participación y control públicos no descarta que la entidad haya sido creada para necesidades de interés general no mercantiles y reciba mayoritariamente subvenciones de poderes adjudicadores o de otros sujetos del sector público. Tampoco se explicitan los nombramientos. Propongo concretar que es una sociedad de limpieza a precios de mercado, con socios y administradores privados, que recibe únicamente el precio de los servicios prestados y no subvenciones. La respuesta y su posición quedarían intactas. [Lote 085](resultados/085.json)
 - ID 3618. «Encarga» también puede referirse a un encargo a medio propio. Cumplidos los requisitos del art. 32.1, esa operación no se considera contrato, por lo que la opción de negocio o relación excluidos también es defendible. Propuesta conservando clave e índice: «Una comunidad autónoma adjudica a una empresa externa un contrato oneroso para desarrollar un programa informático a medida. ¿Qué naturaleza tiene el contrato?». Explicar que el desarrollo a medida es un servicio del art. 16.3.b. [Lote 086](resultados/086.json)
 - ID 3624. El enunciado acredita carácter administrativo por declaración legal. El fundamento 6 de la Resolución DGSJFP de 11/04/2022 incluye entre los especiales los declarados expresamente «así» por una ley. El Dictamen del Consejo de Estado 1116/2015 enumera por separado los declarados administrativos por ley y los que tienen naturaleza especial por el giro o la finalidad específica, sobre la misma fórmula después aprobada. La ley hipotética no declara el carácter especial y el enunciado no aporta otro criterio para afirmarlo con rigor. Propuesta conservando clave e índice: «Una Administración Pública celebra un contrato sujeto a la LCSP cuyo objeto no corresponde a los tipos del art. 25.1.a. Una ley sectorial lo declara administrativo y lo vincula al giro específico de la Administración contratante. ¿En qué categoría se encuadra?». Explicar la conexión con el giro específico y la aplicación preferente de las normas específicas. [Lote 086](resultados/086.json)
+- ID 3684. La frase «sin ejercicio de potestades públicas» solo descarta una parte de la excepción. Todavía puede discutirse una actuación de la concedente en ejercicio de una obligación administrativa derivada de la LCSP, supuesto contencioso. Por ejemplo, el artículo 274.2 prevé la audiencia del acreedor hipotecario antes de resolver por incumplimiento y el 276.a impone recabar certificación registral cuando haya cargas inscritas. Propuesta: «El concesionario de una obra y su banco litigan únicamente sobre las cuotas de un préstamo privado y no se impugna ninguna actuación de la Administración concedente». Mantener literal y posición de la clave. [Lote 087](resultados/087.json)
 
 ## Fuentes consultadas
 
@@ -448,7 +450,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:62022CJ0266](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0266>) · 4 preguntas.
 - [EUR-Lex, CELEX:62022CJ0652](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0652>) · 4 preguntas.
 - [EUR-Lex, CELEX:02013R0549-20250901](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901>) · 1 pregunta.
-- [EUR-Lex, CELEX:02014L0024-20240101](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02014L0024-20240101>) · 6 preguntas.
+- [EUR-Lex, CELEX:02014L0024-20240101](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02014L0024-20240101>) · 9 preguntas.
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32002R2195](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32002R2195>) · 3 preguntas.
@@ -458,6 +460,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:61998CJ0380](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61998CJ0380>) · 3 preguntas.
 - [EUR-Lex, CELEX:61999CJ0470](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470>) · 4 preguntas.
 - [EUR-Lex, ecli:ECLI:EU:C:2003:300](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300>) · 5 preguntas.
+- [EUR-Lex, OJ:L_202502152](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=OJ%3AL_202502152>) · 2 preguntas.
 - [EUR-Lex, OJ:C:2010:009E:0067:0068:ES:PDF](<https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2010%3A009E%3A0067%3A0068%3AES%3APDF>) · 1 pregunta.
 - [legissum:l33501](<https://eur-lex.europa.eu/summary/ES/legissum%3Al33501>) · 1 pregunta.
 - [eu-enlargement_es](<https://european-union.europa.eu/principles-countries-history/eu-enlargement_es>) · 10 preguntas.
@@ -570,7 +573,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 782 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 822 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
 - [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
@@ -631,7 +634,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 217 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 218 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
