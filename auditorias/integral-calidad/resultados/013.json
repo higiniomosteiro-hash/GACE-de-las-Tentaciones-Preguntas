@@ -1,0 +1,402 @@
+[
+  {
+    "id": 49,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro duraciones se expresan del mismo modo y cuatro años permite distinguir el mandato de una legislatura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo (LO 3/1981, art. 2.1)",
+    "revision1": "Las Cortes eligen al Defensor por cinco años. Cuatro, seis y siete años corresponden a otros esquemas de mandato, no al establecido por esta ley.",
+    "revision2": "La elección por las Cortes es para un período propio de cinco años. Cuatro puede confundirse con la duración ordinaria de la legislatura; seis y siete son alternativas de igual tipo y no figuran en la regla.",
+    "huella": "ba7e42eebc974ac2a7bc79d35da13247f82975a6b1d1ba1983ee65a73e23fc09"
+  },
+  {
+    "id": 51,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones representan clases de mayoría comparables. La mayoría simple y la absoluta comprueban si se distinguen los órganos y las etapas de la designación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo (LO 3/1981, art. 2.3-5)",
+    "revision1": "El Congreso necesita tres quintos de sus miembros y en la primera propuesta el Senado ratifica con la misma mayoría. Dos tercios exceden el umbral exigido, y mayoría simple y absoluta no bastan como requisitos de esta votación.",
+    "revision2": "El Pleno del Congreso necesita los votos favorables de tres quintos de sus miembros. La mayoría simple corresponde a acuerdos de la Comisión Mixta y la absoluta al Senado en propuestas sucesivas. Dos tercios excede el requisito sin ser la mayoría que la ley exige.",
+    "huella": "d2d6df853d266f3dd39796606b01392ec326c07fd26c7f55b6d077436ed92f91"
+  },
+  {
+    "id": 57,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta pide una mayoría suficiente. Los tres quintos y los dos tercios también superan la mayoría absoluta exigida y son respuestas válidas al enunciado actual. Propuesta de enunciado: «Una vez alcanzados los tres quintos en el Congreso en una propuesta sucesiva, ¿cuál es la mayoría mínima que exige la ley en el Senado para designar al Defensor del Pueblo?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo (LO 3/1981, art. 2.4-5); falta que el enunciado pregunte por el umbral mínimo.",
+    "revision1": "La designación sucesiva exige mayoría absoluta del Senado como umbral mínimo. Una votación favorable de tres quintos o de dos tercios también supera ese umbral; la mayoría simple por sí sola puede no alcanzarlo.",
+    "revision2": "En las sucesivas propuestas el umbral del Senado es la mayoría absoluta y se mantienen los tres quintos del Congreso. Tanto tres quintos como dos tercios del Senado superan la mayoría absoluta y bastan en el sentido literal de la pregunta. La mayoría simple puede quedar por debajo.",
+    "huella": "7ef9718628b599df8ad288b681143ebaeb1ca2ea604c5e5436fdb5440df9f410"
+  },
+  {
+    "id": 59,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son números de adjuntos sin pistas de formulación. La denominación de cada puesto fundamenta la cifra.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo (LO 3/1981, art. 8.1); https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto (art. 5.4 LO 3/1981)",
+    "revision1": "La ley crea un Adjunto Primero y un Adjunto Segundo. Uno no cubriría los dos puestos expresos y tres o cuatro añadirían adjuntos no previstos en ese apartado.",
+    "revision2": "Adjunto Primero y Adjunto Segundo agotan las plazas de adjuntos previstas. Una sola omitiría uno de los cargos, y tres o cuatro añadirían plazas que el artículo no contempla. La explicación distingue el orden de sustitución.",
+    "huella": "be97935ec04e133b8034f410630c509080ddce355b7584d549d9f61727721806"
+  },
+  {
+    "id": 61,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta se refiere al requisito legal y todos los distractores se presentan como umbrales de edad cumplida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atercero (art. 3 LO 3/1981); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12 (art. 12 CE)",
+    "revision1": "El requisito es ser español mayor de edad y estar en pleno disfrute de derechos civiles y políticos. La ley no fija edades mínimas específicas de veinticinco, treinta o treinta y cinco años.",
+    "revision2": "La condición de edad es haber alcanzado la mayoría a los dieciocho años, además de los requisitos de nacionalidad y ejercicio de derechos. Tener 25, 30 o 35 puede satisfacerla, pero ninguna de esas edades es la condición que exige la ley.",
+    "huella": "b29aab13446128dd18616e717adb7642e0b52eb395c045c7b81f1b5ea80c4004"
+  },
+  {
+    "id": 63,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro plazos tienen la misma unidad y el enunciado identifica correctamente el conocimiento de los hechos como momento inicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquince (LO 3/1981, art. 15.1)",
+    "revision1": "La queja firmada se presenta dentro de un año desde el conocimiento de los hechos. Dos, tres o cuatro años superan el máximo que fija la ley.",
+    "revision2": "El año comienza con el conocimiento de los hechos, no con la fecha de la actuación administrativa si es anterior o con el acuse de recibo. Dos, tres y cuatro años rebasan el tope exacto. Las cuatro cifras son comparables.",
+    "huella": "5241df0270927419ac2d0401c7f9d6e3483eab4a8493e53553a25186bc5b265d"
+  },
+  {
+    "id": 65,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas se expresan en días y el enunciado distingue el máximo inicial de una eventual ampliación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adieciocho (art. 18.1 LO 3/1981); https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveinte (art. 20.2 LO 3/1981)",
+    "revision1": "El jefe del organismo remite el informe escrito en un máximo inicial de quince días, ampliable a juicio del Defensor. Diez días es el mínimo de otro plazo que rige al investigar la conducta del personal; veinte y treinta no son el máximo de este informe.",
+    "revision2": "El informe inicial corresponde al jefe del organismo o dependencia y tiene tope de quince días, ampliable por el Defensor. Diez puede confundirse con el mínimo de plazo de respuesta cuando se investiga personalmente al afectado. Veinte y treinta no son el límite inicial.",
+    "huella": "77f96611de37edd55b001c68ae3b1129b6d5ad89cbefa3be48cc43bfae357cb9"
+  },
+  {
+    "id": 2277,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones conservan el formato de intervalo y alteran solo uno de los límites del título.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ti (CE Título I, arts. 10-55); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55 CE, cierre del título I)",
+    "revision1": "El Título I abre con el artículo 10 y termina con el 55. El 9 pertenece al Título Preliminar; empezar en el 11 o terminar en el 54 deja fuera un artículo del título.",
+    "revision2": "El artículo 9 cierra el título preliminar y el 10 abre el título I, aunque su primer capítulo empiece en el 11. El artículo 54 sobre el Defensor no es el último: después sigue el 55, aún en el título I.",
+    "huella": "ab63454487772f2ad28b2db0237f70231fad8ca354e3df673137ce135831e11f"
+  },
+  {
+    "id": 2278,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los tres intervalos incorrectos reflejan errores de frontera plausibles sin afectar al formato de memoria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s1 (CE Título I, capítulo II, sección 1.ª, arts. 15-29; art. 53.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.2 CE)",
+    "revision1": "La sección primera comienza en el 15 y acaba en el 29. El 14 precede a la sección aunque comparte la tutela reforzada, y el 30 abre la sección segunda.",
+    "revision2": "La sección primera comienza en el 15 y acaba con el derecho de petición en el 29. El 14 queda antes de la sección aunque comparte tutela reforzada, el 16 ya es su segundo artículo y el 30 inicia la sección segunda.",
+    "huella": "8d14fcf9f4015d0968daa1ba163ae3b1cc05ee9903c77b8dcca287b4de0d579f"
+  },
+  {
+    "id": 2279,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se mantienen las cuatro horquillas paralelas: incluyen indebida y alternativamente el 29, excluyen el 30 o incluyen el 39.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#s2 (CE Título I, capítulo II, sección 2.ª, arts. 30-38)",
+    "revision1": "La sección segunda abarca defensa de España en el 30 hasta libertad de empresa en el 38. El 29 cierra la sección anterior y el 39 abre los principios rectores.",
+    "revision2": "El deber de defensa abre la sección segunda en el 30 y la libertad de empresa la cierra en el 38. El 29 está en la sección primera, el 31 ya es el segundo artículo de esta sección y el 39 inicia los principios rectores.",
+    "huella": "86e0a7f856fabbb8ab97247bfec732c8f0713e4ed3563ffe91e0c6f2132a09a3"
+  },
+  {
+    "id": 2280,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro horquillas examinan los límites del capítulo y la explicación separa sus principios de su garantía.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ctercero (CE Título I, capítulo III, arts. 39-52; art. 53.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.3 CE)",
+    "revision1": "El capítulo comienza con la protección de la familia en el 39 y concluye con las organizaciones profesionales en el 52. El 38 está en el capítulo II y el 53.3 regula garantías en el capítulo IV.",
+    "revision2": "El capítulo III comienza con la protección de la familia en el 39 y termina en el 52 con las organizaciones profesionales. El 38 es de la sección segunda, el 40 ya cae dentro del capítulo y el 53 regula garantías en el capítulo siguiente.",
+    "huella": "5fa4d39a7f49610fd87bcdb5ad5d95149b6d1174c751105471ed01caf101f0c4"
+  },
+  {
+    "id": 2281,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se pregunta por el régimen general de garantías, para que el Defensor del Pueblo no se confunda con el contenido del precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE 52-55, especialmente 53.1-3)",
+    "revision1": "El 53 distingue reserva de ley y contenido esencial, tutela reforzada y régimen de los principios. El 52 regula organizaciones profesionales, el 54 al Defensor y el 55 la suspensión.",
+    "revision2": "El art. 53 contiene la reserva de ley y el respeto al contenido esencial, la tutela judicial reforzada y el régimen de los principios rectores. El 54 regula al Defensor como garantía institucional y no contiene ese régimen. El 52 regula organizaciones profesionales, y el 55, la suspensión.",
+    "huella": "5ba44c8eb58e95484dc0ed3f4dcbc6af622dbcbbc066cadb2b5ecba009c4dce4"
+  },
+  {
+    "id": 2283,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son artículos consecutivos que distinguen suspensión, garantías, Defensor y comienzo del título de la Corona.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE 53-56, especialmente 55.1-2)",
+    "revision1": "El 55 prevé suspensión general en excepción o sitio y una modalidad individual tasada. El 53 trata garantías, el 54 al Defensor del Pueblo y el 56 a la Corona.",
+    "revision2": "El art. 55 regula la suspensión de derechos enumerados y sus modalidades colectiva e individual. El 53 tutela, el 54 crea la garantía institucional del Defensor y el 56 abre el título de la Corona. Las opciones próximas hacen necesario conocer la estructura.",
+    "huella": "54b022059e7a546b752b0c3237139f510d06fb226105f3485fc85338cb8c2061"
+  },
+  {
+    "id": 2284,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La nueva pregunta identifica a los españoles como sujeto literal del art. 12 y conserva cuatro edades plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12 (CE 12)",
+    "revision1": "La CE fija la mayoría de edad de los españoles en dieciocho años. Dieciséis, veintiuno y veinticinco son edades distintas y no constituyen su umbral.",
+    "revision2": "El art. 12 fija en dieciocho años la mayoría de edad de los españoles. Dieciséis puede ser edad relevante para otras capacidades, y veintiuno o veinticinco no son la mayoría de edad constitucional.",
+    "huella": "6ff8d488dc04f9c888094150d536ec08c1f93c4f411808be7a0fc4c2b5d25410"
+  },
+  {
+    "id": 2285,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son preceptos contiguos y la explicación distingue la igualdad ante la ley del mandato de igualdad real y efectiva.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (art. 14 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (art. 9.2 CE)",
+    "revision1": "El 14 enuncia igualdad y prohibición de discriminación. El 13 trata derechos de extranjeros, el 15 la vida e integridad y el 16 las libertades ideológica y religiosa.",
+    "revision2": "El 14 enuncia igualdad ante la ley y no discriminación. El 13 trata las libertades de extranjeros, el 15 vida e integridad y el 16 libertades ideológica y religiosa. La igualdad real del art. 9.2 es un mandato diferente.",
+    "huella": "50c702e13b8dbb327bca3c0b450852cb65083e393eb3a54ac98e8ef802b7619e"
+  },
+  {
+    "id": 2286,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias son cercanas y exigen distinguir preceptos de derechos distintos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 (CE 14-17, especialmente 15)",
+    "revision1": "El 15 reúne vida e integridad física y moral y prohíbe tortura y tratos inhumanos. El 14 es igualdad, el 16 libertades ideológica y religiosa y el 17 libertad y seguridad.",
+    "revision2": "El 15 reúne vida e integridad física y moral y prohíbe la tortura. El 16 regula libertad ideológica y de culto, el 17 libertad y seguridad y el 14 igualdad; ninguna de las tres reproduce el binomio.",
+    "huella": "8f0031f0075a7343010e4d995c637e5d8ee36da038e26bb9e11efd1eab7ed869"
+  },
+  {
+    "id": 2287,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias se presentan igual. La explicación incluye libertad de culto y el carácter aconfesional del Estado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (CE 15-18, especialmente 16.1-3)",
+    "revision1": "La libertad ideológica y religiosa, junto a la de culto, se consagra en el 16. El 15 se refiere a vida e integridad, el 17 a libertad personal y el 18 a honor, intimidad e imagen.",
+    "revision2": "El 16 reconoce libertades ideológica, religiosa y de culto; el 15 protege integridad, el 17 libertad personal y el 18 honor e intimidad, aunque todas sean libertades o derechos cercanos en el texto. Ninguna confesión tiene carácter estatal.",
+    "huella": "81505efedbf2ac986b4d7f7ee7e891d3acf65daf2eb5848c74a63ef6169dbff8"
+  },
+  {
+    "id": 2288,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones mantienen la misma formulación y contraponen libertades próximas, incluidas circulación e intimidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (CE 16-19, especialmente 17.1-4)",
+    "revision1": "Libertad y seguridad personal corresponden al 17, junto con detención y habeas corpus. El 16 se refiere a religión, el 18 a intimidad y el 19 a circulación.",
+    "revision2": "Libertad y seguridad, en relación con privación de libertad y habeas corpus, corresponden al 17. Los arts. 16, 18 y 19 regulan respectivamente creencias, intimidad y desplazamiento, que no son intercambiables con la libertad personal.",
+    "huella": "70c8470b150faf5a6765f52ceb6c6f5dbf5de9edcc7c260ce05a00b1d2890389"
+  },
+  {
+    "id": 2289,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones obligan a distinguir el reconocimiento directo del honor de su mención como límite de otras libertades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 (CE 17-20, especialmente 18.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (art. 20.4 CE)",
+    "revision1": "El 18.1 es la garantía directa de honor, intimidad e imagen. El 20.4 los menciona como límites de expresión e información; el 17 protege libertad personal y el 19, residencia y circulación.",
+    "revision2": "El 18.1 es la garantía directa del honor, intimidad e imagen. El 20.4, distractor cercano, cita esos derechos como límite a otras libertades. El 17 y el 19 tratan libertad personal y circulación, respectivamente.",
+    "huella": "f531d37890a3c36e32935b93aa41bf4d77e75f808305c24f7eee52b746bb7db0"
+  },
+  {
+    "id": 2290,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se mantienen las cuatro referencias cercanas, sin que la forma o la longitud destaque la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a19 (CE 18-21, especialmente 19)",
+    "revision1": "El 19 enuncia elección de residencia y circulación, y trata la entrada y salida de España. El 18 recoge intimidad, el 20 expresión e información y el 21 reunión.",
+    "revision2": "El 19 protege elección de residencia y circulación nacional y regula entrada y salida. La inviolabilidad domiciliaria del art. 18 no es libertad de escoger domicilio o residencia. Los arts. 20 y 21 corresponden a expresión y reunión.",
+    "huella": "41ca5f0d57c887327a237e622ceb95ba63d0dac559332da701451326b78a6220"
+  },
+  {
+    "id": 2291,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones utilizan el mismo formato y distinguen libertades constitucionales próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (CE 19-22, especialmente 20.1.a y 20.1.d)",
+    "revision1": "El 20 protege expresión y comunicación o recepción de información veraz. Los artículos 19, 21 y 22 regulan respectivamente circulación, reunión y asociación.",
+    "revision2": "El art. 20 distingue difundir pensamientos y opiniones de comunicar o recibir información veraz. El 19 libera desplazamientos; el 21 y el 22 protegen reunión y asociación, incluso si se ejercen para expresarse.",
+    "huella": "eab8294acc4aad295c54bc3b606899638bdff56d76a2e65abba8556f81c71e8e"
+  },
+  {
+    "id": 2292,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son homogéneas y la explicación separa ausencia de autorización previa y comunicación de determinadas reuniones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21 (CE 20-23, especialmente 21.1-2)",
+    "revision1": "La reunión pacífica y sin armas se reconoce en el 21. El 20 regula expresión, el 22 asociación y el 23 participación en los asuntos públicos.",
+    "revision2": "El 21 reconoce reunión pacífica y sin armas. La comunicación previa solo se exige para tránsito público y manifestaciones, y no equivale a autorización. Los arts. 20, 22 y 23 tratan expresión, asociación y participación pública.",
+    "huella": "9c92d9f19bbc9837dd6cf3556412a26ad3d2d0ffb67612ce08b220bb83e53571"
+  },
+  {
+    "id": 2294,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias cercanas prueban memoria del contenido constitucional, con explicación de participación y acceso a cargos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23 (CE 22-25, especialmente 23.1-2)",
+    "revision1": "La participación directa o representativa y el acceso en igualdad a cargos y funciones públicas se regulan en el 23. El 22 es asociación, el 24 tutela judicial y el 25 legalidad sancionadora.",
+    "revision2": "El 23 permite participar directamente o mediante representantes y regula también el acceso a funciones y cargos. El 22 protege asociación, y el 24 y 25 garantizan tutela judicial y legalidad sancionadora, respectivamente.",
+    "huella": "8324dc33883cfb950e82dff92b24f5b40cbd5d59bc09f6aec795a34cb1a16be3"
+  },
+  {
+    "id": 2295,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas son artículos cercanos y se distinguen por el tipo de derecho que protegen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 (CE 23-26, especialmente 24.1-2)",
+    "revision1": "El 24 garantiza obtener tutela judicial efectiva sin indefensión y añade garantías procesales. El 23 es participación, el 25 legalidad penal y el 26 tribunales de honor.",
+    "revision2": "La tutela de jueces y tribunales sin indefensión está en el 24.1. El 23 es participación, el 25 limita el castigo y el 26 prohíbe tribunales de honor, de modo que la presencia de garantías próximas no altera la atribución.",
+    "huella": "fe807fb34b088f19a7ccec058277e6018d58610f39e55a3433737dbe23157f1a"
+  },
+  {
+    "id": 2296,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conservan cuatro referencias cercanas e igualmente presentadas, con tutela judicial como distractor próximo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25 (CE 24-27, especialmente 25.1)",
+    "revision1": "El 25.1 prohíbe condenar o sancionar conductas que no eran infracción cuando se produjeron. El 24 garantiza tutela judicial, el 26 prohíbe tribunales de honor y el 27 protege educación.",
+    "revision2": "El 25.1 exige norma vigente en el momento de la acción u omisión, tanto penal como administrativa. El 24 recoge garantías procesales, el 26 tribunales de honor y el 27 educación. El enunciado delimita la legalidad sancionadora, no la legalidad general del art. 9.3.",
+    "huella": "07060cf6b495e936688dfc2513915cfe5acc3c7e2656c10ded6b755ed466e339"
+  },
+  {
+    "id": 2297,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El ámbito civil identifica una prohibición expresa. Las tres referencias alternativas son artículos cercanos y comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a26 (CE 25-28, especialmente 26)",
+    "revision1": "La prohibición alcanza Administración civil y organizaciones profesionales en el 26. Los artículos 25, 27 y 28 regulan legalidad sancionadora, educación y libertad sindical.",
+    "revision2": "El 26 prohíbe tribunales de honor en la Administración civil y las organizaciones profesionales. El 25 regula sanciones, el 27 educación y el 28 sindicación y huelga. Ninguno de ellos contiene esta prohibición específica.",
+    "huella": "a1a012bf1f68f39dfec767aebe96236f82f66850c62ff29e74a828a079610ec7"
+  },
+  {
+    "id": 2298,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones poseen el mismo formato y presentan derechos próximos en la numeración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 (CE 26-29, especialmente 27.1 y 27.4)",
+    "revision1": "El 27 garantiza educación y libertad de enseñanza. El 26 regula tribunales de honor, el 28 libertad sindical y huelga y el 29 derecho de petición.",
+    "revision2": "El 27 reúne derecho a la educación y libertad de enseñanza. Además establece obligatoriedad y gratuidad de la enseñanza básica. Los arts. 26, 28 y 29 tratan tribunales de honor, sindicación y petición.",
+    "huella": "3b67b12bc9542af49c6a34558faca2c163f8e56436c34c7a75d2f493ab41a35e"
+  },
+  {
+    "id": 2300,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo las opciones y completo el alcance de la regla especial sobre el ejercicio individual por miembros de fuerzas, institutos armados y cuerpos disciplinados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 (CE 28-31, especialmente 29.1-2)",
+    "revision1": "El derecho se reconoce en el 29. El 28 corresponde a libertad sindical y huelga, el 30 a defensa de España y el 31 a contribución y gasto público.",
+    "revision2": "El 29 garantiza petición escrita individual y colectiva. El 28 protege sindicación y huelga, el 30 defensa y objeción, y el 31 sistema tributario. La restricción a petición individual corresponde a miembros de Fuerzas o Institutos armados y otros cuerpos sometidos a disciplina militar.",
+    "huella": "f02c6db6fac1677470f5eb290b06883204140eb0faad7f1bdbd103326b25a108"
+  },
+  {
+    "id": 2301,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso el vínculo de la objeción con las obligaciones militares. Mantengo otros tres artículos próximos de deberes y derechos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 (CE 29-32, especialmente 30.1-2, y 53.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.2 CE)",
+    "revision1": "El 30 recoge el derecho y deber de defensa y prevé la regulación de la objeción. El 29 regula petición, el 31 contribución y el 32 matrimonio. El 53.2 amplía a esta objeción la tutela por amparo.",
+    "revision2": "El 30 reúne derecho y deber de defensa y remite a la ley la objeción respecto de las obligaciones militares. El hecho de que sea amparable no altera su ubicación. El 29 es petición, el 31 contribución tributaria y el 32 matrimonio.",
+    "huella": "bd7ed27fdc1d49d131eac83a72baa371f0a122e506967222824dcce722e90017"
+  },
+  {
+    "id": 2302,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones son artículos contiguos. La explicación precisa el papel de la igualdad, la progresividad y el límite de no confiscatoriedad en el sistema tributario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 (CE 30-33, especialmente 31.1)",
+    "revision1": "El 31.1 vincula la contribución a la capacidad económica, la igualdad y la progresividad, sin alcance confiscatorio. El 30 trata defensa y el 32 y 33 matrimonio y propiedad.",
+    "revision2": "La contribución conforme a la capacidad económica se enuncia en el 31.1. El 30 contiene otros deberes, el 32 matrimonio y el 33 propiedad y herencia, sin enunciar esa regla tributaria.",
+    "huella": "0e63ff0eb5e0adae553471e508545234927ee308ab18c6cbbf6799f04cd217bd"
+  },
+  {
+    "id": 2303,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias se presentan sin variaciones de forma y la explicación distingue reconocimiento y remisión a la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a32 (CE 31-34, especialmente 32.1-2)",
+    "revision1": "El 32 reconoce el derecho a contraer matrimonio en plena igualdad jurídica. Los artículos 31, 33 y 34 regulan contribución tributaria, propiedad y fundación.",
+    "revision2": "El 32 vincula matrimonio e igualdad jurídica y remite a la regulación legal de sus condiciones. Los arts. 31, 33 y 34 tratan contribución, propiedad y fundación, respectivamente. El derecho consultado está determinado.",
+    "huella": "84963381f614b1399c3f04e6ad0ac1255225f4633231e7cfb0ceb7081c0fb419"
+  },
+  {
+    "id": 2304,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las referencias cercanas son homogéneas. Preciso las causas y la sujeción a la ley en la nota sobre privación de bienes y derechos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33 (CE 32-35, especialmente 33.1-3)",
+    "revision1": "Propiedad privada y herencia se reconocen en el 33, diferenciadas de matrimonio en el 32, fundación en el 34 y trabajo en el 35.",
+    "revision2": "La propiedad privada y la herencia se reconocen conjuntamente en el 33. El 32 es matrimonio, el 34 fundación y el 35 trabajo. La función social delimita el contenido de los dos derechos.",
+    "huella": "c29ffbc843ddddfafe670a82d662a73d6897325ecf123d997a987ca248db6e67"
+  },
+  {
+    "id": 2306,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado nombra por separado el deber de trabajar y el derecho al trabajo. Los artículos de materias laborales o profesionales próximas siguen siendo distractores adecuados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a35 (CE 34-37, especialmente 35.1)",
+    "revision1": "El 35 contiene ambos y la libre elección de profesión y remuneración suficiente. El 34 trata fundaciones; el 36 colegios profesionales y el 37 negociación colectiva.",
+    "revision2": "El 35 reconoce simultáneamente deber de trabajar y derecho al trabajo. El 36 trata profesiones tituladas y colegios y el 37 relaciones colectivas, cercanos en materia pero distintos. El 34 trata fundaciones.",
+    "huella": "94750668fe687deded9ed410a8a051251149b7eda6ba0db6cfafb9ea776a28da"
+  },
+  {
+    "id": 2307,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El precepto constitucional remite a la ley el régimen jurídico; la pregunta se centra en esa remisión y en la exigencia de funcionamiento democrático.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a36 (CE 35-38, especialmente 36)",
+    "revision1": "La remisión sobre colegios y profesiones tituladas está en el 36. Los artículos 35, 37 y 38 se ocupan de trabajo, negociación colectiva y libertad de empresa.",
+    "revision2": "El 36 remite a la ley el régimen de colegios y profesiones tituladas y exige estructura y funcionamiento democráticos. El 35 contiene la libre elección de profesión y constituye un distractor cercano. Los arts. 37 y 38 tratan negociación y empresa.",
+    "huella": "7fa23a6cab286beadfc79ad00f102e7a15192bf1a286737989055115f8a68ddf"
+  },
+  {
+    "id": 2308,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas son cuatro artículos vecinos y la explicación diferencia negociación y medidas de conflicto colectivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a37 (CE 36-39, especialmente 37.1-2)",
+    "revision1": "El 37.1 garantiza negociación colectiva y fuerza vinculante de convenios. El 36 trata colegios, el 38 libertad de empresa y el 39 protección de la familia.",
+    "revision2": "El 37.1 garantiza negociación laboral entre representantes y fuerza vinculante de convenios. El 36 regula colegios, el 38 libertad de empresa y el 39 protección de la familia. El apartado 2 regula conflicto colectivo.",
+    "huella": "11ec25dc5b1010f56a044d58ef4cfec9d8b54e124ce9799940b6e3389d0f85f9"
+  },
+  {
+    "id": 2309,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El artículo correcto se presenta igual que los otros tres y la explicación identifica el marco de economía de mercado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38 (CE 37-40, especialmente 38)",
+    "revision1": "El 38 reconoce libertad de empresa. El 37 recoge negociación colectiva, el 39 protección de la familia y el 40 política de progreso económico y empleo.",
+    "revision2": "La empresa se protege en el marco de la economía de mercado en el 38. El 37, relativo a relaciones laborales colectivas, y el 40, sobre política social y empleo, son alternativas próximas. El 39 regula protección familiar.",
+    "huella": "9348761617e6ace9e881ef2cbc1cd1edbf3cafd892d89969b58856f51703583c"
+  },
+  {
+    "id": 2310,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones homogéneas distinguen protección familiar de otros principios de política socioeconómica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 (CE 38-41, especialmente 39.1-2)",
+    "revision1": "El 39.1 encomienda a los poderes públicos la protección social, económica y jurídica de la familia. El 38 trata empresa, el 40 empleo y el 41 Seguridad Social.",
+    "revision2": "La protección simultáneamente social, económica y jurídica de la familia corresponde al 39. El 41 prevé Seguridad Social, el 40 progreso y empleo y el 38 empresa, ninguno con la misma función constitucional.",
+    "huella": "b4a3beaadb1ea68a4f9f17899e760caf6d1b4469c0c8147bcab8c64b2e7b0ce5"
+  },
+  {
+    "id": 2311,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas siguen el mismo formato y la explicación relaciona el pleno empleo con los demás objetivos del apartado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a40 (CE 39-42, especialmente 40.1)",
+    "revision1": "El 40.1 manda a los poderes públicos orientar su política al pleno empleo. El 39 regula familia, el 41 Seguridad Social, incluido desempleo, y el 42 protege trabajadores españoles en el extranjero.",
+    "revision2": "El 40.1 encomienda una política orientada al pleno empleo. El 41 cubre prestaciones en caso de desempleo, lo que no equivale a ese objetivo. El 39 protege a la familia y el 42 a trabajadores españoles en el extranjero.",
+    "huella": "806a7d1f834b544182c3f0772d817758369ac2183d1d10590c21c89c12557559"
+  },
+  {
+    "id": 2313,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El nuevo enunciado formula un mandato al Estado y añade el retorno como rasgo propio del precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a42 (CE 41-44, especialmente 42)",
+    "revision1": "El art. 42 ordena salvaguardar derechos económicos y sociales de trabajadores españoles en el extranjero y orientar la política al retorno. El 41 trata Seguridad Social, el 43 salud y el 44 cultura.",
+    "revision2": "El 42 encarga vigilar especialmente los derechos económicos y sociales de trabajadores españoles en el extranjero y favorecer su retorno. El 41 es Seguridad Social, el 43 salud y el 44 cultura. El verbo «garantiza» del enunciado simplifica un mandato al Estado.",
+    "huella": "8281eeda03224b022f8ed7c307a7c24a3f24ff95b39e29eaa5a2fffad0933002"
+  },
+  {
+    "id": 2314,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro artículos pertenecen al mismo capítulo y la formulación no revela el número del precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 (CE 42-45, especialmente 43.1-2)",
+    "revision1": "El 43 reconoce el derecho a la protección de la salud y encomienda a los poderes públicos organizarla y tutelarla. El 42 se refiere a trabajadores en el extranjero, el 44 a cultura y el 45 a medio ambiente.",
+    "revision2": "El 43 reconoce concretamente el derecho a la protección de la salud y encomienda a los poderes públicos la salud pública. Los arts. 42, 44 y 45 se refieren a trabajadores en el extranjero, cultura y medio ambiente.",
+    "huella": "f49969a7ab41b211134bec0d0c8086e86915d615ce98096bcbebb95ee6bac3cf"
+  }
+]
