@@ -1,0 +1,402 @@
+[
+  {
+    "id": 179,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta «se acordó revisar» puede referirse al acuerdo del Consejo Europeo de 16–17 de diciembre de 2010, año ausente de las opciones. La Decisión 2011/199/UE se adoptó el 25 de marzo de 2011 y entró en vigor el 1 de mayo de 2013. Propuesta: «¿En qué año adoptó formalmente el Consejo Europeo la decisión que modificó el artículo 136 TFUE por el procedimiento del artículo 48.6 TUE?»",
+    "fuente": "https://eur-lex.europa.eu/legal-content/es/TXT/?uri=oj%3AJOL_2011_091_R_0001_01 — Decisión 2011/199/UE, título, preámbulo y art. 1. https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 48.6. https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736 — Decisión del Consejo Europeo de 25 de marzo de 2011, art. 1. | https://data.consilium.europa.eu/doc/document/ST-30-2010-INIT/es/pdf#page=3 (Conclusiones del Consejo Europeo de 16–17.12.2010, punto 2 y anexo I). https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736 (Decisión 2011/199/UE, de 25.3.2011, art. 1 y 2). https://www.boe.es/eli/es/ai/2011/03/25/%281%29 (ficha de entrada en vigor). https://www.boe.es/buscar/doc.php?id=BOE-A-2013-5126 — BOE, nota de entrada en vigor de 1 de mayo de 2013.",
+    "revision1": "La Decisión del Consejo Europeo lleva fecha de 25 de marzo de 2011. Ninguna de las fechas 2009, 2013 o 2014 es la de adopción. El acto se ampara en el art. 48.6 TUE para añadir un apartado al art. 136 TFUE.",
+    "revision2": "El Consejo Europeo acordó el texto del proyecto de revisión y puso en marcha el procedimiento simplificado el 16–17 de diciembre de 2010. Adoptó la Decisión 2011/199/UE el 25 de marzo de 2011 y esta entró en vigor el 1 de mayo de 2013. Preguntar cuándo «se acordó revisar» puede exigir 2010, que no aparece. 2009 y 2014 tampoco responden a esos hitos.",
+    "huella": "0567768ced6497ae78f0437e04f7982c6140a8f4f2fc6f06e91dee93e48a76c9"
+  },
+  {
+    "id": 180,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro fechas mantienen la misma precisión y el nombre de la reunión no revela el año. Se incorpora el contenido histórico a la explicación.",
+    "fuente": "https://www.europarl.europa.eu/enlargement/ec/cop_es.htm — Conclusiones de la Presidencia, Consejo Europeo de Copenhague, 21 y 22 de junio de 1993, punto 7.A.iii, ampliación. | https://www.consilium.europa.eu/media/21225/72921.pdf#page=14 (Conclusiones del Consejo Europeo de Copenhague, 21–22.6.1993, apartado 7.A.iii). https://www.consilium.europa.eu/es/policies/how-enlargement-works/ (criterios de adhesión).",
+    "revision1": "Las conclusiones de Copenhague fijan los criterios en junio de 1993. Junio de 1992 es un año antes y mayo de 2004 y diciembre de 2007 no son la fecha de esa reunión.",
+    "revision2": "Las conclusiones de Copenhague del 21 y 22 de junio de 1993 fijan criterios políticos, económicos y de asunción de obligaciones. Mayo de 2004 fue una ampliación, diciembre de 2007 es fecha de firma de Lisboa y junio de 1992 no corresponde a la reunión. El comentario remite a un resumen sin exponer la fecha.",
+    "huella": "c11148e28ebb4ed3e2203930656038fb818b780cb55f3e01ab501144f92b584e"
+  },
+  {
+    "id": 181,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro cifras son recuentos próximos. La explicación identifica los Estados de las tres comunidades originarias.",
+    "fuente": "https://www.europarl.europa.eu/factsheets/es/sheet/1/euroopan-historia — Parlamento Europeo, «Los primeros Tratados», Tratado de París y Tratados de Roma. https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-rome — Tratado de Roma, enumeración de los seis participantes. | https://eur-lex.europa.eu/content/news/treaty_rome.html?locale=es (firma por seis Estados). https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-paris (firmantes del Tratado CECA).",
+    "revision1": "Fueron seis Estados en los proyectos iniciales de la CECA, la CEE y Euratom. Cinco omitiría uno y siete u ocho añadirían Estados que no fueron fundadores.",
+    "revision2": "Los mismos seis Estados firmaron los tratados fundacionales de CECA, CEE y Euratom. Cinco, siete y ocho son recuentos próximos en igual formato. La referencia a una página externa no identifica a los fundadores.",
+    "huella": "d85f723311d86ea225d8ff5ee2f34f875e26c2adeb37781c997ee93a29cef323"
+  },
+  {
+    "id": 182,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el tratado constitutivo y se evita que carbón y acero permitan reconstruir por sí solos la sigla. Los distractores representan entidades del proceso de integración y cooperación europeos.",
+    "fuente": "https://www.europarl.europa.eu/factsheets/es/sheet/1/euroopan-historia — Parlamento Europeo, «Los primeros Tratados», Tratado de París de 1951 y Tratados de Roma de 1957. | https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-paris (Tratado constitutivo de la CECA). https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es (Tratados fundacionales). https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11997D%2FTXT — Tratado de Ámsterdam, art. J.7, función de la UEO.",
+    "revision1": "París de 1951 instituyó la CECA. CEE y CEEA proceden de Roma, mientras la UEO pertenece al marco de cooperación europea en defensa.",
+    "revision2": "El Tratado de París constituyó la CECA para carbón y acero. La CEE trató la integración económica y Euratom la energía nuclear, mientras la OCDE no fue una Comunidad Europea. Las siglas tienen forma comparable, aunque OCDE se aleja del ámbito.",
+    "huella": "1dcaba2459935e03ce6b77423947c3698c124391b16c5acd896e8f01810b37b2"
+  },
+  {
+    "id": 183,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la pista semántica de energía nuclear por una atribución concreta del tratado constitutivo.",
+    "fuente": "https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-rome — Parlamento Europeo, Tratado de Roma. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11957A052 — Tratado Euratom, art. 52, régimen de abastecimiento. | https://eur-lex.europa.eu/ES/legal-content/summary/treaty-on-the-european-atomic-energy-community-euratom.html (Tratado de Roma, objetivos y creación de la CEEA).",
+    "revision1": "El art. 52 de Euratom crea una agencia para el abastecimiento con política común. La CEE también nació en Roma pero para el mercado común. La CECA procede de París y la UEO no fue una Comunidad de Roma.",
+    "revision2": "Uno de los tratados de Roma creó la Comunidad Europea de la Energía Atómica. Las otras dos comunidades tenían otros ámbitos y UEO fue una organización de cooperación y defensa. Las siglas permiten responder si se conoce el objeto de cada entidad.",
+    "huella": "d12327002b65b4efdf0eefa9ad09dd7a025a5a46f283b00b91b8d1d13920666f"
+  },
+  {
+    "id": 184,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones identifican países que formaron parte de las comunidades, pero solo uno se incorporó después. Se desarrolla la explicación histórica.",
+    "fuente": "https://www.europarl.europa.eu/factsheets/es/sheet/1/euroopan-historia — Parlamento Europeo, «Los primeros Tratados», socios de París y Roma. https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-rome — Tratado de Roma, seis participantes. https://op.europa.eu/webpub/com/abc-of-eu-law/es/ — Oficina de Publicaciones de la Unión Europea, «El ABC del Derecho de la Unión Europea», evolución de los Estados miembros. | https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_es (fundación). https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es (cronología de ampliaciones, 1973 y 1986).",
+    "revision1": "Italia, Francia y Bélgica participaron en la constitución. España se incorporó con Portugal en 1986 y por ello cumple la condición negativa.",
+    "revision2": "Italia, Francia y Bélgica firmaron los tratados originarios. España se incorporó el 1 de enero de 1986. Las cuatro alternativas son Estados europeos antiguos en las Comunidades y el énfasis en mayúsculas solo es tipográfico.",
+    "huella": "eedbeaf78fc9538b441881b8b2dd63b0b823ac4564922b24330ccfdf00fcd4dc"
+  },
+  {
+    "id": 185,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones son Estados que integraron las comunidades, por lo que reconocer la pertenencia actual no basta.",
+    "fuente": "https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-rome — Parlamento Europeo, Tratado de Roma, seis participantes. https://www.europarl.europa.eu/factsheets/es/sheet/1/euroopan-historia — Parlamento Europeo, «Los primeros Tratados». https://op.europa.eu/webpub/com/abc-of-eu-law/es/ — Oficina de Publicaciones de la Unión Europea, «El ABC del Derecho de la Unión Europea», evolución de los Estados miembros. | https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_es (fundación). https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es (cronología de ampliaciones, 1973 y 1986).",
+    "revision1": "Luxemburgo estuvo entre los seis. Dinamarca se incorporó en 1973 y Portugal y España en 1986, de modo que no forman parte del grupo fundador.",
+    "revision2": "Luxemburgo forma parte de los seis fundadores. Dinamarca se incorporó en 1973 y Portugal y España en 1986. Las cuatro opciones son nombres de Estados sin rasgos editoriales especiales.",
+    "huella": "bfd31e8cd6f9ef58b88da6c5f68d460e35137566bdf9e09b8259cddd862f70b0"
+  },
+  {
+    "id": 186,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro tratados de reforma y se incorpora la composición de los pilares a la explicación.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, título I, art. A y títulos II a VI. https://www.europarl.europa.eu/factsheets/es/sheet/3/los-tratados-de-maastricht-y-amsterdam — Parlamento Europeo, «Los Tratados de Maastricht y Ámsterdam», los tres pilares. | https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/maastricht-treaty (tres pilares). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11992M%2FTXT (art. A y títulos V y VI originales).",
+    "revision1": "Maastricht estableció una Unión basada en las Comunidades y dos ámbitos de cooperación. Ámsterdam y Niza reformaron ese sistema, mientras Lisboa lo suprimió.",
+    "revision2": "Maastricht configuró la Unión con las Comunidades, PESC y cooperación en justicia y asuntos de interior. Ámsterdam y Niza reformaron ese marco y Lisboa lo sustituyó, de modo que los cuatro tratados se relacionan de manera verosímil.",
+    "huella": "8954cccf9b66abcd887a3ad7a1617a715b919592de450c085cf7a7e613c4a076"
+  },
+  {
+    "id": 187,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La explicación permite distinguir la introducción del procedimiento de sus ampliaciones y de la cooperación.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, art. G, nueva redacción del art. 189 B del Tratado CE. https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures — Parlamento Europeo, evolución de codecisión. | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?from=ES&uri=CELEX%3A11992M%2FTXT#page=37 (Maastricht, art. 189 B del Tratado CE). https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/maastricht-treaty (introducción de la codecisión). https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, arts. 289.1 y 294.",
+    "revision1": "Maastricht introdujo la codecisión con el Consejo. El Acta Única creó la cooperación. Ámsterdam simplificó y amplió la codecisión, y Niza extendió su ámbito.",
+    "revision2": "Maastricht introdujo la codecisión mediante el 189 B del Tratado CE. El Acta Única había introducido el procedimiento de cooperación, Ámsterdam reformó la codecisión y Niza la amplió. Distinguir creación y ampliación resuelve todas las alternativas.",
+    "huella": "f4036be5783182dd1daab610d764e4c17aa0a6ac8a24191259f21d5d666d6be4"
+  },
+  {
+    "id": 188,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro tratados se presentan sin marcas y se explica el origen y carácter consultivo del organismo.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, art. G, art. 198 A del Tratado CE. https://www.europarl.europa.eu/factsheets/es/sheet/16/le-comite-des-regions — Parlamento Europeo, ficha del Comité Europeo de las Regiones. | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11992E198A (art. 198 A Tratado CE). https://www.europarl.europa.eu/factsheets/es/sheet/3/los-tratados-de-maastricht (Comité de las Regiones).",
+    "revision1": "El art. 198 A de Maastricht dispone la creación del Comité. Roma, Niza y Lisboa no fueron su acto constitutivo. Comenzó a actuar en 1994 tras entrar en vigor Maastricht.",
+    "revision2": "El 198 A del Tratado CE introducido por Maastricht crea un comité consultivo regional y local. Roma es anterior, Niza y Lisboa lo reformaron sin crearlo. En el comentario falta esa composición y el dato normativo.",
+    "huella": "86364daf408051bfc0c51e2d00b7fc029bc770b467400536de0632fea9e34bd6"
+  },
+  {
+    "id": 189,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los tratados se expresan del mismo modo y se identifica en la explicación la función que se introdujo.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, art. G, art. 138 E del Tratado CE. https://www.europarl.europa.eu/factsheets/es/sheet/18/the-court-of-justice-of-the-european-union — Parlamento Europeo, ficha «El Defensor del Pueblo Europeo», origen. | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?from=ES&uri=CELEX%3A11992M%2FTXT#page=31 (art. 138 E del Tratado CE).",
+    "revision1": "Maastricht estableció un defensor nombrado por el Parlamento para conocer reclamaciones por mala administración. Roma, Ámsterdam y Lisboa no introdujeron esa figura.",
+    "revision2": "Maastricht introdujo el Defensor del Pueblo elegido por el Parlamento para quejas de mala administración. Roma es anterior y Ámsterdam y Lisboa conservaron la figura. La fuente original 138 E desentraña la secuencia.",
+    "huella": "216d1b1e516ce060d7661427876f15c0dc74bdb417528a23dbbf6b94c05da506"
+  },
+  {
+    "id": 190,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son tratados reales del proceso de integración y se cita el artículo en que nace la ciudadanía.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, art. G, art. 8 del Tratado CE. | https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A11992E008 (art. 8 Tratado CE).",
+    "revision1": "Maastricht introdujo la ciudadanía mediante el art. 8 del Tratado CE. París constituyó la CECA, el Acta Única reformó el mercado interior y Niza es posterior a la introducción.",
+    "revision2": "El art. 8 del Tratado CE en su redacción de Maastricht crea la ciudadanía para nacionales de Estados miembros. Tratado de París, Acta Única y Niza no introducen ese estatuto. El comentario debe fundarlo en el propio artículo.",
+    "huella": "b325120ca1224e33ff1db98a3766b341b0ddc5836410e26c705393757de5c616"
+  },
+  {
+    "id": 191,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el marco formal de cooperación reforzada y se distingue de sus reformas posteriores.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11997D%2FTXT — Tratado de Ámsterdam, art. 1.12, nuevo título VI bis, arts. K.15 a K.17. | https://www.boe.es/buscar/doc.php?id=BOE-A-1999-10228 (art. 1 y nuevo título VI bis de cooperación más estrecha). https://eur-lex.europa.eu/ES/legal-content/summary/1_enhanced-cooperation.html (creación por Ámsterdam y cambios de Niza).",
+    "revision1": "Ámsterdam introdujo formalmente un título sobre cooperación reforzada. Maastricht es anterior y Niza y Lisboa reformaron el mecanismo una vez existente.",
+    "revision2": "Ámsterdam abrió formalmente la posibilidad de cooperación más estrecha entre algunos Estados por instituciones y procedimientos de la Unión. Niza reformó el régimen y empleó la denominación de cooperaciones reforzadas, pero no creó el mecanismo. Maastricht y Lisboa corresponden al marco anterior o posterior.",
+    "huella": "9354024611e4f3c907aadcd3741081ccd78931c9c572bb48619b7c332cf92f21"
+  },
+  {
+    "id": 192,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se escriben los nombres completos del diario y se cita la cláusula exacta que los sustituyó.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12001C002 — Tratado de Niza, art. 2.38, modificación del art. 254.1 y 254.2 del Tratado CE. https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A52003XG0131%2802%29 — información de entrada en vigor del Tratado de Niza. | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2001-70001 (Niza, art. 2.38, modificación del art. 254 TCE). https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=es (denominación actual).",
+    "revision1": "Niza sustituyó la denominación en el art. 254 del Tratado CE. Maastricht y Ámsterdam son anteriores al cambio y Lisboa posterior. La reforma de Niza entró en vigor el 1 de febrero de 2003.",
+    "revision2": "Niza sustituyó en el art. 254.1 y 254.2 TCE la denominación del Diario Oficial de las Comunidades Europeas por la de la Unión Europea. Lisboa la conservó y los tratados anteriores no ordenaron el cambio. La fecha de efectos coincide con la entrada en vigor de Niza en 2003.",
+    "huella": "66586d11b67a2d15c6fb1d40c53400db6aab06faba3f729ffea2da30fb77b34f"
+  },
+  {
+    "id": 193,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la introducción de una disposición expresa sobre la personalidad de la propia Unión, diferenciándola de la de las Comunidades.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898 — Tratado de Lisboa, art. 1.55, nuevo art. 46 A en la numeración de reforma. https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 47. | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005 (Lisboa, art. 1.55, inserción del art. 46 A). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (art. 47 consolidado).",
+    "revision1": "Lisboa incorporó la cláusula que hoy figura en el art. 47 TUE. Roma se refería a las comunidades que creó, Maastricht fundó la Unión y Ámsterdam no incorporó esa atribución expresa.",
+    "revision2": "Lisboa incorporó una cláusula expresa de personalidad jurídica de la Unión, hoy art. 47 TUE. Roma reconoce la personalidad de las Comunidades, no la personalidad general de la UE, y Ámsterdam y Maastricht no contienen esa cláusula.",
+    "huella": "98dda225eef4b4559b8345d9a25dcdf34846f228deb9efd5548bcbde67034ade"
+  },
+  {
+    "id": 194,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el efecto de sustitución de la Comunidad a la explicación sin dar a entender que dejaron de existir reglas específicas de política exterior.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898 — Tratado de Lisboa, art. 1.2.b, sucesión de la Comunidad. https://www.europarl.europa.eu/factsheets/es/sheet/24/el-consejo-de-la-union-europea — Parlamento Europeo, evolución institucional y supresión de los pilares. | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005 (Lisboa, art. 1, nuevo art. 1 TUE y reforma del marco). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (art. 1 y título V consolidados).",
+    "revision1": "Lisboa eliminó los tres pilares. El Acta Única es anterior al modelo, Maastricht lo estableció y Niza lo modificó sin suprimirlo.",
+    "revision2": "Lisboa reemplazó el esquema de pilares y la Unión sucedió a la Comunidad Europea. Maastricht lo había creado, Niza lo reformó y el Acta Única lo precede. Persisten reglas específicas de PESC, por lo que eliminar pilares no supone procedimientos uniformes.",
+    "huella": "0f242346e68c47b35a31bcb81fd095c60e06e21040c224760a1c9aec391ff2c9"
+  },
+  {
+    "id": 195,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la referencia a la introducción expresa del mecanismo y se explica su regla de notificación.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898 — Tratado de Lisboa, art. 1.58, nuevo art. 49 A en la numeración de reforma. https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 50. | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005 (Lisboa, art. 1.58, nuevo art. 49 A). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (art. 50 consolidado).",
+    "revision1": "Lisboa incorporó la retirada expresa en lo que hoy es el art. 50. Niza, Maastricht y Ámsterdam no introdujeron ese cauce.",
+    "revision2": "Lisboa incorporó el procedimiento de retirada que hoy figura en el art. 50. Los tres tratados alternativos reformaron la Unión sin cláusula equivalente. La notificación se dirige al Consejo Europeo y puede desembocar en un acuerdo de retirada.",
+    "huella": "c7ba8dc686bfd1edd70e67a249f1e601d1fcaef723f413374c3c683704df0f79"
+  },
+  {
+    "id": 196,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la proclamación de la Carta del reconocimiento de su valor jurídico en los tratados.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898 — Tratado de Lisboa, art. 1.8, nueva redacción del artículo 6 del TUE. https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 6.1. | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005 (Lisboa, art. 1, sustitución del art. 6, apartado 1 TUE). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (art. 6.1 consolidado).",
+    "revision1": "Lisboa le confirió el mismo valor jurídico que a los tratados. Niza está asociado a su proclamación, no a esa atribución. Maastricht y Ámsterdam no le dieron tal valor.",
+    "revision2": "Lisboa da a la Carta el mismo valor jurídico que los tratados mediante el art. 6.1 TUE. Se proclamó en Niza en 2000, dato que convierte en verosímil ese distractor, pero no le dio entonces ese valor. Los otros tratados son anteriores al efecto vinculante.",
+    "huella": "26cfd62651cad657c857949fd9cb80a515a98bc1d1f3f68de07eedfd5e1ff81f"
+  },
+  {
+    "id": 197,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado separa la cooperación política europea de la posterior política exterior y de seguridad común.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-15279&lang=es — Acta Única Europea, título III, art. 30. https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, título V. | https://www.boe.es/buscar/doc.php?id=BOE-A-1987-15279&lang=es (Acta Única Europea, título III, art. 30).",
+    "revision1": "El Acta Única formalizó la cooperación en política exterior en su título III. Maastricht estableció la PESC y las reformas de Niza y Lisboa son posteriores.",
+    "revision2": "El título III y su art. 30 formalizaron la cooperación política exterior en el Acta Única. Maastricht estableció posteriormente la PESC, y Niza y Lisboa reformaron ese ámbito posterior. El enunciado distingue el precedente de su sucesora.",
+    "huella": "921999f507142ab3bfa40c4f1d496a36929e19ca4f77c7468649edee205dfc05"
+  },
+  {
+    "id": 198,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara que se pregunta qué tratado se renombró y se contrasta con otros tratados europeos acordados históricamente.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898 — Tratado de Lisboa, art. 2.1, denominación del Tratado modificado. https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033 — Ley Orgánica 1/2008, preámbulo. | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12007L002 (Tratado de Lisboa, art. 2.1).",
+    "revision1": "Lisboa renombró como TFUE el Tratado constitutivo de la Comunidad Europea. Euratom conservó su tratado, el de Bruselas no era el Tratado CE y el tratado de la CECA era distinto.",
+    "revision2": "Lisboa cambió el título del Tratado constitutivo de la Comunidad Europea a TFUE. Euratom sigue siendo tratado distinto, la CECA se extinguió y Bruselas no era el título anterior. La opción válida abrevia la denominación y el comentario debe darla completa.",
+    "huella": "58e3d9eb8ebb241c11848265f35cc481a4920ce0653949c8ee0476c9f7bbd90a"
+  },
+  {
+    "id": 199,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige el nombre del Comité Económico y Social y se sustituye el Consejo de Europa por un órgano del marco comunitario.",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626 — Tratado de Maastricht, art. G, nueva redacción del art. 4 del Tratado CE. https://www.europarl.europa.eu/factsheets/es/sheet/3/los-tratados-de-maastricht-y-amsterdam — Parlamento Europeo, marco institucional de Maastricht. | https://www.europarl.europa.eu/factsheets/es/sheet/3/los-tratados-de-maastricht (marco institucional). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11992M%2FTXT (Maastricht, modificación del art. 4 TCE).",
+    "revision1": "Maastricht incluyó al Tribunal de Cuentas en el elenco institucional. El Comité Económico y Social y el Comité de las Regiones son consultivos, y el Banco Europeo de Inversiones no recibió ese rango.",
+    "revision2": "El Tribunal de Cuentas se creó antes de Maastricht y con este adquirió rango de institución. El Comité de las Regiones fue órgano consultivo, como el Comité Económico y Social, y el Consejo de Europa es una organización distinta. La referencia «Consejo Económico y Social» no es el nombre correcto del órgano consultivo de la Unión.",
+    "huella": "a94fbf022994e9673eeab67dafe2442a317aca2aed0d124a5a6ba4b764d12ff3"
+  },
+  {
+    "id": 200,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas se refieren a procedimientos legislativos y mecanismos de participación, sin distractores de adhesión o revisión.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, arts. 289.1 y 294. https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures — Parlamento Europeo, de la codecisión al procedimiento legislativo ordinario. | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E289 (TFUE art. 289.1). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E294 (TFUE art. 294). https://www.europarl.europa.eu/about-parliament/es/parliaments-powers/legislative-powers (evolución desde codecisión).",
+    "revision1": "La codecisión pasó a denominarse procedimiento legislativo ordinario en Lisboa. Consulta, aprobación y los procedimientos legislativos especiales no son su denominación sucesora.",
+    "revision2": "El procedimiento legislativo ordinario es la denominación pos-Lisboa de la codecisión. El dictamen conforme se relaciona con procedimientos de aprobación, mientras adhesión y revisión son cauces de tratados, no adopción legislativa ordinaria. La explicación debe citar 289.1 y 294.",
+    "huella": "dc9c76e0624b296d4d71f9b88e7cb44d380d45d1b7b8d52ad885205581a771d3"
+  },
+  {
+    "id": 201,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retira la mayúscula enfática y se explica la diferencia entre el Consejo de Europa y los dos Consejos de la Unión.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 13.1. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — elenco de instituciones del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa/pdf (TUE art. 13.1).",
+    "revision1": "El art. 13 incluye Parlamento, Consejo Europeo y Consejo, pero no al Consejo de Europa. Este último es una organización distinta.",
+    "revision2": "El Consejo, el Consejo Europeo y el Parlamento figuran en el catálogo del art. 13.1. El Consejo de Europa es externo a la Unión. Los tres nombres con Consejo son distractores o clave próximos por denominación.",
+    "huella": "afd58201018781703b5e36fc7e80e2366ab7cc4824cff872691ac3edd7cb7914"
+  },
+  {
+    "id": 202,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica respecto de qué sujeto debe ser diferenciada la personalidad y se comprueba la continuidad de Euratom.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?qid=1775374308208&uri=CELEX%3A02016A%2FTXT-20240901 — Tratado Euratom, art. 184. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898 — Tratado de Lisboa, art. 1.2.b y protocolo sobre el patrimonio CECA. | https://eur-lex.europa.eu/eli/treaty/euratom_2016/2024-09-01/spa/pdf#page=42 (Euratom, art. 184). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE art. 1). https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-paris (caducidad de CECA).",
+    "revision1": "El art. 184 reconoce personalidad a la CEEA. La UE sucedió a la Comunidad Europea, la estructura de pilares se suprimió y el Tratado CECA había expirado en 2002.",
+    "revision2": "Euratom conserva personalidad jurídica propia conforme a su art. 184. La Comunidad Europea fue sucedida por la Unión, la CECA había expirado y la estructura de tres pilares se reemplazó. Las cuatro alternativas distinguen continuidad, sucesión y extinción.",
+    "huella": "52d5ce0aebf8d1ac96903c6c9ba811fe69a61306ffa0dfe9038abac9bf2c4778"
+  },
+  {
+    "id": 203,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia al material estudiado por el texto consolidado y se identifica la disposición final.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, título VI, art. 55. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — final del articulado del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, índice y art. 1 a 55).",
+    "revision1": "El articulado termina en el 55, que trata de las lenguas del Tratado. 53 y 54 aparecen antes y no existe un art. 56 del TUE en esa versión.",
+    "revision2": "El 55 es el último artículo numerado del TUE, dentro de disposiciones finales. El 53 y 54 están antes y el 56 no integra ese texto. Los cuatro números contiguos son homogéneos.",
+    "huella": "44e3f3f2b8d3c52ba15ead679d94ba92c5aed65f8eaba3f3650d2151045388f1"
+  },
+  {
+    "id": 204,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones son cuatro recuentos próximos. La explicación distingue títulos del TUE y partes del TFUE.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, índice y títulos I a VI. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — índice del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, índice y art. 1 a 55).",
+    "revision1": "El índice del TUE contiene seis títulos. Cinco omite uno y siete u ocho solo pueden resultar de contar apartados de otra categoría como títulos.",
+    "revision2": "El índice enumera seis títulos del TUE, el último de disposiciones finales. Cinco, siete y ocho son cantidades próximas sin pista visual. El comentario solo remite a un resumen sin explicar la estructura.",
+    "huella": "6288cba91dfec5b44da45b6368dc2493f6948ab37cd69d0f6d397f0ac4b8532b"
+  },
+  {
+    "id": 205,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la versión consolidada como fuente y se evita la referencia a un material indeterminado.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, séptima parte, art. 358. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — final del articulado del TFUE. | https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12016E%2FTXT (TFUE, índice, partes I a VII). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E358 (último artículo).",
+    "revision1": "El TFUE termina en el 358, cuya remisión al TUE es la última disposición numerada. El 357 lo precede y 359 y 360 no forman parte del articulado.",
+    "revision2": "La numeración del TFUE termina en el 358, en la séptima parte. El 357 precede a esa disposición y 359 y 360 no forman parte del articulado. Evitar referirse a una versión del temario sin identificar.",
+    "huella": "052aa0104399c11f2b5182a8033c541bac9c548ede1532117afb1c5c857b6d20"
+  },
+  {
+    "id": 206,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La explicación permite comprobar el recuento en el propio índice. Los cuatro números tienen el mismo formato.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, índice, partes primera a séptima. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — índice del TFUE. | https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12016E%2FTXT (TFUE, índice, partes I a VII). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E358 (último artículo).",
+    "revision1": "El índice del TFUE contiene siete partes. Cinco y seis no alcanzan la parte de disposiciones generales y finales, y ocho añadiría una división inexistente.",
+    "revision2": "El índice del TFUE se organiza en siete partes, que terminan con las disposiciones generales y finales. Cinco, seis y ocho son cifras homogéneas y plausibles para quien no recuerde la estructura.",
+    "huella": "57aebbc1f6fdda53a60e1821195d6b5511dbf451ac522d7a9b55a96b30eeb0d6"
+  },
+  {
+    "id": 207,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los números son contiguos y se explica qué vías contiene el precepto.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 46 a 49, en especial art. 48. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — título VI del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, título VI, art. 48).",
+    "revision1": "El art. 48 regula revisión ordinaria y simplificada. El 46 trata cooperación estructurada permanente, el 47 personalidad y el 49 adhesión.",
+    "revision2": "La revisión ordinaria y las revisiones simplificadas corresponden al art. 48. El 46 trata cooperación estructurada permanente, el 47 personalidad y el 49 adhesión. Los cuatro artículos son próximos y hay que conocer el contenido.",
+    "huella": "90c61863f7702cc52a627336d9989557eefc72774fed04bccb6db5894c8fda07"
+  },
+  {
+    "id": 208,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son disposiciones finales próximas y se verifica quién puede presentar solicitud de adhesión.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 48 a 51, en especial art. 49. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — título VI del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, título VI, art. 49).",
+    "revision1": "El art. 49 define la solicitud y admisión de un Estado europeo. El 48 trata revisión, el 50 retirada y el 51 el valor de protocolos y anexos.",
+    "revision2": "El 49 regula la solicitud, decisión y condiciones de adhesión de Estados europeos. El 48 trata reforma, 50 retirada y 51 protocolos y anexos. Se mantiene la misma presentación numérica.",
+    "huella": "012d13bcac657cb2d288981ddc1b19e65e2e4f0d6813fcbaaeaf619deccde690"
+  },
+  {
+    "id": 209,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los números tienen igual extensión y la explicación separa retirada de la adhesión y de otras disposiciones finales.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 49 a 52, en especial art. 50. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — título VI del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, título VI, art. 50).",
+    "revision1": "El art. 50 regula salida, notificación y negociación del acuerdo. El 49 trata adhesión, el 51 protocolos y anexos y el 52 el ámbito territorial.",
+    "revision2": "La decisión de retirada, notificación al Consejo Europeo y demás reglas están en el art. 50. El 49 regula ingreso, el 51 anexos y el 52 alcance territorial. La proximidad discriminativa es buena.",
+    "huella": "dc37a990c13e02760485b0c9362ec0b2a15558b510617669c3964ad3cbf0af6b"
+  },
+  {
+    "id": 210,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan números contiguos y se incorpora la regla de personalidad a la explicación.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 45 a 48, en especial art. 47. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — título VI del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, título VI, art. 47).",
+    "revision1": "El art. 47 reconoce personalidad jurídica de la Unión. Los arts. 45 y 46 se refieren a la Agencia Europea de Defensa y a la cooperación estructurada permanente, y el 48 a revisión.",
+    "revision2": "El 47 reconoce la personalidad jurídica de la Unión. Los arts. 45 y 46 se ocupan de defensa y cooperación estructurada, y el 48 de revisión. Todas son referencias consecutivas y no hay una segunda cláusula en ellas.",
+    "huella": "220d776471965f7f17297e8e00420efe5207b747bb6075bc8801068da8aecfeb"
+  },
+  {
+    "id": 211,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta el procedimiento preguntado como reacción a una vulneración de valores o riesgo claro y no como sanciones en abstracto.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 5 a 8, en especial art. 7. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — riesgo, violación y efectos del art. 7 TUE. | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 (TUE art. 7).",
+    "revision1": "El 7 regula constatación de riesgo, constatación de violación grave y persistente y posible suspensión de derechos. El 5 trata competencias y principios de ejercicio, el 6 derechos fundamentales y el 8 relaciones de vecindad.",
+    "revision2": "El 7 prevé constatación de riesgo claro o violación grave y persistente de los valores del 2, con posible suspensión de ciertos derechos. El 5 trata principios de competencias, el 6 derechos fundamentales y el 8 vecindad. «Valores y sanciones» es menos preciso que la descripción jurídica.",
+    "huella": "73fa2bf28f34ee287d6795a48abe9a694b3e0b35b53f3a8876d1c51768e583a0"
+  },
+  {
+    "id": 212,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta se mantiene dentro del TUE y se distingue la regla general de cooperación reforzada de su desarrollo en el TFUE.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 18 a 21, en especial art. 20. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — título IV del TUE. https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, arts. 326 a 334. | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa (TUE art. 20).",
+    "revision1": "El art. 20 TUE permite cooperación reforzada en competencias no exclusivas. El 18 regula al alto representante, el 19 al Tribunal de Justicia y el 21 la acción exterior.",
+    "revision2": "El 20 establece la cooperación reforzada de Estados que emplea instituciones de la Unión en competencias no exclusivas. El 18 alto representante, el 19 Tribunal de Justicia y el 21 acción exterior no contienen esa cláusula. Los números son cercanos.",
+    "huella": "8c4a2f6427ecb0b741c29e85f78fdc906c92a0bf1176be56964d453313b82ff4"
+  },
+  {
+    "id": 213,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones identifican partes reales y se especifica el precepto de revisión al que se refiere la pregunta.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 48.6. https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, índice y tercera parte. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — revisión simplificada. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, título VI, art. 48).",
+    "revision1": "El art. 48.6 permite revisar la tercera parte, dedicada a políticas y acciones internas. Las partes I, V y VII tratan principios, acción exterior y disposiciones finales, respectivamente.",
+    "revision2": "La revisión del art. 48.6 abarca toda o parte de la Parte III del TFUE, relativa a políticas y acciones internas, sin poder ampliar competencias. Las partes I, V y VII son partes reales del mismo tratado pero de otras materias.",
+    "huella": "271a7ee9e82639d03431fe4dd945e119087bf6693d61cd5aa7cc5d79a3904d12"
+  },
+  {
+    "id": 214,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores coinciden con intervalos de otras partes del mismo tratado y no se pueden excluir por su formato.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, parte tercera, arts. 26 a 197, y límites de las partes segunda, cuarta y sexta. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — texto consolidado del TFUE. | https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12016E%2FTXT (TFUE, índice de partes). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E026 (inicio de Parte III). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E197 (último artículo Parte III). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E198 (inicio de Parte IV).",
+    "revision1": "La tercera parte comienza con el mercado interior en el 26 y termina con cooperación administrativa en el 197. 18 a 25 son la segunda parte, 198 a 204 la cuarta y 223 a 334 la sexta.",
+    "revision2": "La Parte III empieza en el mercado interior del art. 26 y termina en cooperación administrativa del 197. 18–25 es Parte II, 198–204 Parte IV y 223–334 Parte VI. Son rangos reales de interpretación homogénea.",
+    "huella": "abf4eff8b617ab2246c643e75849a3112b64ca65400cf7ff3b55c35b621b2f64"
+  },
+  {
+    "id": 215,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones contienen tríos contiguos de artículos. Se explicita el orden de las tres materias.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, arts. 48 a 50. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — disposiciones finales del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, índice y art. 1 a 55).",
+    "revision1": "El 48 rige la revisión, el 49 la adhesión y el 50 la retirada. Los tríos iniciales tratan disposiciones comunes y valores o principios democráticos, y 14 a 16 a las instituciones.",
+    "revision2": "Los artículos 48, 49 y 50 regulan respectivamente revisión, adhesión y retirada. Los tríos restantes se refieren a otros asuntos de principios o instituciones. Todos tienen tres números y presentación idéntica.",
+    "huella": "f2beada378268214c84396d576746f10e1838c3370a4d431580a4c8d0eb9e9f6"
+  },
+  {
+    "id": 216,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El artículo identifica un catálogo cerrado y todas las cifras son cercanas. La explicación enumera los integrantes.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 13.1. https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015&lang=es — enumeración de instituciones del TUE. | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa/pdf (TUE art. 13.1).",
+    "revision1": "Son siete instituciones. Cinco o seis omiten órganos enumerados, y ocho implicaría agregar como institución un órgano que el art. 13 no incluye.",
+    "revision2": "El art. 13.1 enumera Parlamento, Consejo Europeo, Consejo, Comisión, TJUE, BCE y Tribunal de Cuentas. Cinco, seis y ocho son recuentos alternativos homogéneos. Es útil explicar qué lista se está contando.",
+    "huella": "deebd52e5eeaa542ac7bb172608cc38bba3c0357fa7bbec6293ba16e0d10bca3"
+  },
+  {
+    "id": 217,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita el origen de la propuesta para distinguir el umbral ordinario del reforzado. Las cuatro cifras tienen igual formato.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 16.4. https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, art. 238.2. | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.4). https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12016E238 (TFUE art. 238.2).",
+    "revision1": "El umbral de miembros es el 55 %, con un mínimo de quince. El 65 % es poblacional y el 72 % se aplica cuando falta propuesta de la Comisión o del alto representante. El 50 % no es el umbral ordinario.",
+    "revision2": "Para la mayoría cualificada ordinaria se pide 55 % de miembros, un mínimo de quince y 65 % demográfico. El 65 % corresponde a otra dimensión, 72 % a ausencia de propuesta de Comisión o Alto Representante y 50 % no es el umbral. La explicación puede precisar que la excepción conserva 65 % demográfico.",
+    "huella": "1c816629fd53ea19b4b02f955137b05bf5a6caf3980295e5b39a1d76b1751bc2"
+  },
+  {
+    "id": 218,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue en el enunciado la población que representan los Estados de la fracción de miembros del Consejo.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es — TUE, art. 16.4. https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa — TFUE, art. 238.2. | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa (TUE art. 16.4). https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12016E238 (TFUE art. 238.2).",
+    "revision1": "Los votos favorables deben representar al menos el 65 % de la población. El 55 % mide miembros del Consejo, el 72 % mide esos miembros en otro supuesto y 35 % no es el mínimo demográfico favorable.",
+    "revision2": "El requisito demográfico del primer párrafo del 16.4 es 65 %. 55 % es umbral de miembros y 72 % el umbral reforzado de miembros, mientras 35 % es el complemento poblacional. El párrafo segundo da por alcanzada la mayoría si no se forma minoría de bloqueo de al menos cuatro, una salvedad que conviene separar.",
+    "huella": "8df07a432eb677f1ea42d8312e957faa7c403e226c40c3f3b20dd523043b59d4"
+  }
+]
