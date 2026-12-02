@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1981,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico la clasificación y ejercicio a partir del anexo oficial. El gasto de contingencia pertenece al capítulo 5, las operaciones corrientes a los capítulos 1 a 4 y las financieras a los capítulos 8 y 9.",
+    "fuente": "Orden HAC/557/2026, art. 6.1.3 y anexo II (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2) | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879, capítulos 6 y 7",
+    "revision1": "El capítulo 6 recoge inversiones reales y el 7 transferencias de capital. Las otras opciones describen bloques de capítulos distintos.",
+    "revision2": "Las inversiones reales y las transferencias de capital corresponden a gastos de capital. Las operaciones corrientes abarcan 1 a 4, el Fondo 5 y las financieras 8 y 9. El Fondo es categoría diferenciada, aunque su rótulo no es paralelo a los tres adjetivos.",
+    "huella": "0483ee88ea28982b82966e3cfafd8eb62a591e0b19d2f690be344b8ea9c411e6"
+  },
+  {
+    "id": 1983,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto la clasificación al gasto regulado y hago homogéneas las denominaciones de operaciones.",
+    "fuente": "Orden HAC/557/2026, art. 6.1.3 y anexo II (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2) | BOE, Ley 47/2003, art. 40.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 y BOE, Resolución DGP de 20/01/2014, anexo II, código de gastos, https://www.boe.es/buscar/act.php?id=BOE-A-2014-879, capítulos 8 y 9",
+    "revision1": "Los activos y pasivos financieros están en los capítulos 8 y 9. Capital corresponde a 6 y 7, contingencia a 5 y corrientes a 1 a 4.",
+    "revision2": "Activos y pasivos financieros integran los capítulos 8 y 9 de gastos. El Fondo es capítulo 5, corrientes son 1 a 4 y capital 6 y 7. La opción de capital es pertinente para quien confunda inversión con activo financiero.",
+    "huella": "4c73070b078d4038c3650c1784778e2e2b00a62c23781f430e54e96fd0d3d753"
+  },
+  {
+    "id": 2073,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Reequilibro tres alternativas para que comparen el efecto jurídico de ambos presupuestos sin confundir la integración en los PGE con el tipo presupuestario.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 33.1 y 33.2.a (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33) | BOE, Ley 47/2003, art. 33, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33",
+    "revision1": "El apartado 1 incluye presupuestos limitativos y estimativos en los PGE y el apartado 2.a identifica el máximo de obligaciones para los primeros. Las otras formulaciones invierten o extienden indebidamente ese efecto.",
+    "revision2": "El máximo legal corresponde a obligaciones de sujetos con presupuesto limitativo. El presupuesto estimativo forma parte de los PGE y recoge las operaciones previstas. No existe una separación limitativo/estimativo según se trate de gastos o ingresos. Los tres distractores acumulan candidatas falsas muy visibles.",
+    "huella": "493e2dcac8c15ee3ef5b5840763939ee0c38d9b5e47ea81351d619fa212bc1c7"
+  },
+  {
+    "id": 2074,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo distractores ajenos a la programación de ingresos por magnitudes tributarias próximas y acoto la pregunta al tratamiento específico de los beneficios fiscales.",
+    "fuente": "Constitución Española, art. 134.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134) y Ley 47/2003, General Presupuestaria, art. 33.2.e (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33) | BOE, Constitución Española, art. 134.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 y BOE, Ley 47/2003, art. 33.2.e, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33",
+    "revision1": "La Constitución ordena consignar su importe y la LGP precisa que se trata de la estimación. La liquidación de contribuyentes, la ejecución previa y la previsión de recaudación son magnitudes diferentes.",
+    "revision2": "La CE exige consignar el importe de los beneficios fiscales que afecten a los tributos del Estado y la LGP lo llama estimación. Liquidaciones individuales, recaudación efectiva trimestral y tarifas municipales quedan fuera del precepto. El último distractor cambia de nivel territorial sin necesidad de conocer la regla.",
+    "huella": "8bdc24f595acfc94bd36715abe5d21a9380110d4211626d80233206813311a6a"
+  },
+  {
+    "id": 2075,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la apelación al esquema estudiado por un supuesto de clasificación y corrijo la agrupación de los distractores. La clave aporta ejemplos y condiciona las agencias a su régimen presupuestario.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 2.1, 3.1 y 33.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33) y Orden HAC/557/2026, art. 2.2.a (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a2) | BOE, Ley 47/2003, art. 33.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33 y BOE, Ley 47/2003, art. 3, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3",
+    "revision1": "El grupo de la clave reúne categorías comprendidas en el régimen limitativo y acota expresamente las agencias. Las otras listas incorporan sujetos con presupuesto estimativo.",
+    "revision2": "La lista de la clave contiene entidades sujetas al régimen limitativo y formula correctamente la condición para agencias. Fundaciones, consorcios calificados ya de estimativos, ingresos comerciales y sociedades mercantiles/EPE no constituyen el grupo de la clave. En un ítem que pide «incluye», un distractor mixto con un sujeto limitativo podría volver válidas dos opciones.",
+    "huella": "39e6ff3678bc48da6292195925317b4230d7c1f486602f848c8500d8ef33d509"
+  },
+  {
+    "id": 2076,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo en un caso de ejecución el alcance legal del crédito frente a la recaudación, los pagos y la previsión de derechos.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 33.2.a y 46 (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33) | BOE, Ley 47/2003, art. 33.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33",
+    "revision1": "El límite se refiere al reconocimiento de obligaciones, que precede conceptualmente al pago. Las demás opciones se refieren a ingresos o pagos ya realizados.",
+    "revision2": "El máximo es de obligaciones reconocibles. Derechos liquidados integran la previsión de ingresos, la recaudación no constituye un techo fijado aquí y los préstamos recibidos son ingresos financieros. Las alternativas miden magnitudes heterogéneas que se descartan con la palabra gastos del enunciado.",
+    "huella": "f23cec7e79e96f0caf56ce581e35e24ad9a6a29ed2e2f80386df99b2c4ede0ca"
+  },
+  {
+    "id": 2077,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Elimino distractores que mezclaban trimestres y semestres, y comparo períodos de fijación homogéneos.",
+    "fuente": "Ley Orgánica 2/2012, art. 15.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15) | BOE, LO 2/2012, art. 15.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15",
+    "revision1": "La fijación corresponde al primer semestre de cada año, no al segundo ni a ciclos bienales o trienales.",
+    "revision2": "El plazo se refiere al primer semestre de cada año. El segundo semestre contradice el precepto. Primer trimestre del ejercicio posterior y último trimestre son plazos de distinta clase, con un distractor que ni siquiera responde a un semestre.",
+    "huella": "b098156256a551f44d22117ee569e8b57a475221ea4fc8637dd0b4c0c1e44771"
+  },
+  {
+    "id": 2078,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uniformo las alternativas de duración y distingo alcance temporal de la periodicidad anual de fijación.",
+    "fuente": "Ley Orgánica 2/2012, art. 15.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15) | BOE, LO 2/2012, art. 15.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15",
+    "revision1": "El horizonte se extiende a los tres ejercicios siguientes para el conjunto de las administraciones y para cada subsector. Las otras cifras no se ajustan al artículo.",
+    "revision2": "El acuerdo cubre los tres ejercicios siguientes. Uno, dos y cuatro describen horizontes vecinos y falsos. «Exclusivamente» destaca innecesariamente la primera alternativa.",
+    "huella": "aebe7c38325e5cd6e49d4a88394c1131ac3e3b2b7780b3faeb0ea54842aaf192"
+  },
+  {
+    "id": 2079,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclaro la diferencia entre proponer, informar y adoptar el acuerdo, recogiendo la denominación ministerial histórica del texto legal.",
+    "fuente": "Ley Orgánica 2/2012, art. 15.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15) | BOE, LO 2/2012, art. 15.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15 y BOE, Real Decreto 829/2023, Ministerio de Hacienda, https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537#a5",
+    "revision1": "La iniciativa corresponde al ministro de Hacienda. El Consejo de Ministros decide, los órganos de coordinación informan y la AIReF interviene en la propuesta individual autonómica.",
+    "revision2": "La propuesta sale de la persona titular de Hacienda. El tenor histórico dice Ministro de Hacienda y Administraciones Públicas. El CPFF informa en su ámbito, la AIReF tiene otras funciones de informe y la DGP no es el proponente legal directo.",
+    "huella": "5da66f7686f66790ff2ee2ae96517ca8553b900f5a4865162f99e29c7e89aad7"
+  },
+  {
+    "id": 2080,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Retiro la referencia a apuntes y construyo pares de órganos de supervisión o coordinación fiscal con una sola combinación correcta.",
+    "fuente": "Ley Orgánica 2/2012, art. 15.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15) | BOE, LO 2/2012, art. 15.1, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15",
+    "revision1": "Los informes para objetivos generales corresponden al CPFF y a la CNAL en sus ámbitos. AIReF informa la propuesta autonómica individual, y ni el Tribunal de Cuentas ni órganos de auditoría sustituyen a los dos informantes.",
+    "revision2": "La previsión exige informe del Consejo de Política Fiscal y Financiera de las Comunidades Autónomas y de la Comisión Nacional de Administración Local, cada uno en su ámbito. AIReF y Tribunal de Cuentas no constituyen la pareja exigida. Tampoco Consejo de Estado y CGPJ, ni Banco de España e IGAE.",
+    "huella": "cab3af59233646a7cb17f3e1ac47ee5a8a8c0c20051c31b34585029efedc4902"
+  },
+  {
+    "id": 2081,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Incluyo el presupuesto de aprobación previa en el Congreso y pregunto por la mayoría mínima del Pleno tras el rechazo senatorial.",
+    "fuente": "Ley Orgánica 2/2012, art. 15.6 (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15) | BOE, LO 2/2012, art. 15.6, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15",
+    "revision1": "Se exige mayoría simple del Pleno en nueva votación. Absoluta o cualificada no son el umbral y la nueva votación no corresponde al Senado.",
+    "revision2": "Con aprobación previa del Congreso y rechazo del Senado se celebra nueva votación del Pleno del Congreso por mayoría simple. Tres quintos, mayoría absoluta y dos tercios del Senado quedan fuera de ese supuesto. La pregunta omite la aprobación inicial del Congreso.",
+    "huella": "151760a3b965e27e73234eba99b5e0d1e2bc613cd78e4e4e54a0ecbbd6849f68"
+  },
+  {
+    "id": 2082,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Confronto los órganos del procedimiento distinguiendo entre propuesta individual, informe y fijación.",
+    "fuente": "Ley Orgánica 2/2012, art. 16, primer párrafo (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a16) | BOE, LO 2/2012, art. 16, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a16",
+    "revision1": "Hacienda propone tras informe de AIReF. La propia comunidad, la AIReF y el CPFF no son titulares de esa propuesta.",
+    "revision2": "El Ministerio elabora la propuesta individual tras informe de AIReF. Cada comunidad no se autopropone según esta norma. La AIReF informa y el Consejo de Política Fiscal y Financiera informa a continuación sobre la propuesta ya formulada.",
+    "huella": "f8abcfe381aa58b613fe7993440768a653bd77d80d2a5bcbffd0dcb1e0324971"
+  },
+  {
+    "id": 2083,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Separo la decisión final de la fase de propuesta con alternativas que intercambian órganos e informes posibles.",
+    "fuente": "Ley Orgánica 2/2012, art. 16, segundo párrafo (https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a16) | BOE, LO 2/2012, art. 16, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a16",
+    "revision1": "El Gobierno fija objetivos individuales previo informe del CPFF. Hacienda propone y AIReF informa esa propuesta. El CPFF no fija los objetivos.",
+    "revision2": "El Gobierno fija objetivos individuales después de recibir informe del CPFF; el Ministerio formula la propuesta con informe previo de AIReF. Ni la AIReF resuelve ni Congreso/Senado fijan cada objetivo mediante sus actos.",
+    "huella": "3e2a7135d335875a5c878b8cb926a433efe902a21874e9643f93e910a2ae90a1"
+  },
+  {
+    "id": 2084,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Alineo las alternativas con componentes financieros y acoto la división de los escenarios por ingresos y gastos.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 28.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a28) | BOE, Ley 47/2003, art. 28.4, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a28",
+    "revision1": "La ley exige ambos, ingresos y gastos. Deuda, tesorería o gastos de capital no constituyen una pareja sustitutiva de ambos componentes.",
+    "revision2": "La estructura integra dos escenarios, de ingresos y de gastos. Las combinaciones de deuda/tesorería, tres escenarios indeterminados y sólo gastos de capital no corresponden a los componentes definidos.",
+    "huella": "50ae13a79c9fdd0c34f25688e68c661bfb71e27abe26fae1d41778ff3604c09b"
+  },
+  {
+    "id": 2085,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cambio «qué centro» por la autoridad competente y evito confundir el programa ministerial con los de centros gestores que contiene.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 29.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a29) | BOE, Ley 47/2003, art. 29.3, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a29",
+    "revision1": "El ministro aprueba el programa de su ministerio. La IGAE, la Comisión del Senado y cada organismo por separado no sustituyen esa aprobación ministerial.",
+    "revision2": "El ministro del departamento aprueba su programa, que incorpora los centros gestores dependientes. Fiscalización IGAE, Comisión del Senado y aprobación aislada por organismo autónomo no sustituyen ese acto. «Centro» no concuerda bien con un cargo.",
+    "huella": "8e3130a461d954f3fb5459a0227ccd4b2ad5e0939184317d8a0dcfbeea1e6315"
+  },
+  {
+    "id": 2086,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso el trámite anual y diferencio la aprobación del proyecto gubernamental de las fases parlamentarias y de ejecución posterior.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 28.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a28) | BOE, Ley 47/2003, art. 28.3, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a28",
+    "revision1": "Hacienda da cuenta antes de que se apruebe el proyecto anual. La presentación, la aprobación legislativa y la liquidación son hitos diferentes y posteriores.",
+    "revision2": "Hacienda da cuenta al Consejo de Ministros con anterioridad a la aprobación del proyecto anual de ley de PGE. Los escenarios incorporarán, en su caso, la actualización de las previsiones del ejercicio anterior. La liquidación y ambas opciones posteriores no se ajustan a la secuencia.",
+    "huella": "87bcda4da89993d2567dc6f96ea1d40749b06db34d7f82562bee377f0b150e0e"
+  },
+  {
+    "id": 2087,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo el año correcto y uso como distractores responsables con intervención real en el proceso, evitando cargos ajenos a la Comisión.",
+    "fuente": "Orden HAC/557/2026, art. 4.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4) | BOE, Orden HAC/557/2026, art. 4.1, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4",
+    "revision1": "Hacienda ejerce la presidencia y Presupuestos y Gastos la suple. Los otros ministerios integran el órgano por medio de sus titulares o sus subsecretarías.",
+    "revision2": "Hacienda preside la Comisión de Políticas de Gasto. La DGP participa en el esquema de elaboración y suple en otras comisiones, pero no preside ordinariamente esta. Tampoco lo hacen IGAE ni la Subsecretaría del departamento afectado.",
+    "huella": "238fffbc6ea2e1cb8fc3c56f17d9c470e60459d881fa9f40583e7ba930908b19"
+  },
+  {
+    "id": 2088,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Relaciono los distractores con el reparto institucional vigente en la elaboración de los PGE para 2027.",
+    "fuente": "Orden HAC/557/2026, art. 4.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4) | BOE, Orden HAC/557/2026, art. 4.1, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4",
+    "revision1": "La Secretaría de Estado de Presupuestos y Gastos sustituye al titular de Hacienda. La Dirección General de Presupuestos suple en las Comisiones de Análisis de Programas y la Subdirección General de Política Presupuestaria ejerce la secretaría.",
+    "revision2": "La Secretaría de Estado de Presupuestos y Gastos suple la ausencia de la persona titular de Hacienda en esta Comisión. La DGP suple en las Comisiones de Análisis de Programas. Gabinete y AIReF no cumplen esa función aquí.",
+    "huella": "6f84557ac49c9383b891e2474fd1651a6d1db324374de7c4e56692da7b5b8715"
+  },
+  {
+    "id": 2089,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Bloqueo. La Orden establece la función de las Comisiones y obliga a la DGP a considerar en el anteproyecto tanto sus conclusiones, cuando proceda, como las propuestas de los centros gestores. El envío de documentación de las propuestas a la DGP y el análisis bilateral están acreditados por separado, sin una regla de secuencia que asegure que las Comisiones intervienen tras recibir la DGP las propuestas departamentales. Propongo preguntar «¿Qué examinan las Comisiones de Análisis de Programas al preparar los PGE para 2027?» con respuesta «La adecuación de los programas de gasto a sus objetivos y sus necesidades financieras dentro de las disponibilidades establecidas» en la posición original, lo que requiere autorizar un cambio del literal protegido.",
+    "fuente": "Orden HAC/557/2026, arts. 4.2, 5 y 7.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4) | BOE, Orden HAC/557/2026, arts. 4.2, 5 y 7.1, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037. La vista pública del Tema 2 de Cristina Corredoira, https://www.studocu.com/es/document/centro-de-estudios-financieros/gestion-financiera/ciclo-presupuestario-fases-de-elaboracion-y-ejecucion/149337129, no incluye la secuencia precisa. Falta una fuente que acredite la precedencia concreta exigida en la clave.",
+    "revision1": "La formulación actual atribuye a los apuntes una secuencia que no confirma la fuente oficial. Las tres alternativas restantes también quedan fuera de la fase de elaboración.",
+    "revision2": "La orden sitúa las Comisiones en la elaboración, prevé examen de necesidades y hace que la DGP considere por separado propuestas y conclusiones. No establece que las Comisiones sólo intervengan después de recibir la DGP las propuestas. Liquidación y aprobación parlamentaria son posteriores y la opción anterior a objetivos no se desprende de la orden.",
+    "huella": "3c39dda500e5220dbbed6cb226334584e364c7a94fd30090be55638568dfba48"
+  },
+  {
+    "id": 2090,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uso como distractores miembros reales de las comisiones para distinguir presidencia, suplencia y participación departamental.",
+    "fuente": "Orden HAC/557/2026, art. 4.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4) | BOE, Orden HAC/557/2026, art. 4.2, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4",
+    "revision1": "Presupuestos y Gastos preside. La Dirección General de Presupuestos solo suple la ausencia y la Subsecretaría y la Oficina Presupuestaria departamentales participan como miembros.",
+    "revision2": "Preside la Secretaría de Estado de Presupuestos y Gastos. La Oficina Presupuestaria del departamento participa pero no preside. El titular sectorial examinado no preside y Hacienda dirige ordinariamente la Comisión de Políticas de Gasto.",
+    "huella": "8300adfa8391f4e304d5781be4595c38f3c6b1e89dcf6cb579ba60be3c3e1921"
+  },
+  {
+    "id": 2091,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Alineo las alternativas con miembros o cargos de Hacienda y distingo la suplencia de la presidencia ordinaria.",
+    "fuente": "Orden HAC/557/2026, art. 4.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4) | BOE, Orden HAC/557/2026, art. 4.2, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a4",
+    "revision1": "La DGP sustituye a Presupuestos y Gastos. Ni representantes del departamento analizado ni la Subdirección General de Política Presupuestaria ejercen esa suplencia.",
+    "revision2": "La DGP sustituye a la persona titular de la Secretaría de Estado. La Subsecretaría del departamento correspondiente y el titular departamental no tienen asignada la suplencia, y la IGAE tampoco.",
+    "huella": "465372c9fb5293689aea13e93590449e3b8c2c4606aeed300d769ea905be329f"
+  },
+  {
+    "id": 2092,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo distractores parlamentarios y de otras fases por funciones de Hacienda y de los gestores que se pueden confundir al preparar el anteproyecto.",
+    "fuente": "Orden HAC/557/2026, arts. 4 y 5 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5) | BOE, Orden HAC/557/2026, art. 5, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5",
+    "revision1": "La DGP elabora los estados de gastos. La coordinación de previsiones de ingresos corresponde a Presupuestos y Gastos, las directrices a Hacienda y las prioridades a la Comisión de Políticas de Gasto.",
+    "revision2": "La DGP confecciona estados de gastos del anteproyecto atendiendo a orientaciones, límite no financiero, prioridades, conclusiones de las Comisiones en su caso y propuestas. Enmiendas, aprobación de objetivos de deuda y vetos pertenecen a actos distintos que no realiza la DGP.",
+    "huella": "91efa40ded3ed287793e55d2f6d040e0f44a894f0c636af86826cd8c9e1fc63e"
+  },
+  {
+    "id": 2093,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico el ejercicio de la orden, desarrollo INGESA y diferencio propuesta de elaboración e integración posteriores.",
+    "fuente": "Orden HAC/557/2026, arts. 5 y 7.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5) | BOE, Orden HAC/557/2026, art. 5, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5",
+    "revision1": "Sanidad remite la propuesta. Derechos Sociales remite la del IMSERSO, Inclusión integra los anteproyectos y la Tesorería no remite la propuesta de INGESA.",
+    "revision2": "El Ministerio de Sanidad remite la propuesta de INGESA. Inclusión agrega los anteproyectos, la TGSS aporta el suyo y Derechos Sociales remite la propuesta del IMSERSO. El acrónimo del organismo puede orientar semánticamente a Sanidad, pese a que las alternativas son institucionalmente cercanas.",
+    "huella": "4c417a60ef3df91f67010167d5d18920a926ab8ddc3ca859e2719c42ba566924"
+  },
+  {
+    "id": 2094,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico el ejercicio de la orden y desarrollo IMSERSO. Las cuatro alternativas son departamentos ministeriales.",
+    "fuente": "Orden HAC/557/2026, arts. 5 y 7.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5) | BOE, Orden HAC/557/2026, art. 5, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5",
+    "revision1": "Derechos Sociales remite la propuesta del IMSERSO, mientras que Sanidad remite la de INGESA. Hacienda recibe a través de DGP e Inclusión integra ambos anteproyectos.",
+    "revision2": "El Ministerio de Derechos Sociales, Consumo y Agenda 2030 remite la propuesta del IMSERSO. Sanidad remite INGESA, Inclusión integra el anteproyecto y la Secretaría de Estado no realiza este envío inicial.",
+    "huella": "ab40b0cc10be4604ad1528dc161d60724c820982c4a5bb7ea22c0af2a92271e9"
+  },
+  {
+    "id": 2095,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencio la confección de los dos anteproyectos y su posterior integración dentro de la Seguridad Social. Homogeneizo los órganos de las alternativas.",
+    "fuente": "Orden HAC/557/2026, art. 5 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5) | BOE, Orden HAC/557/2026, art. 5, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5",
+    "revision1": "Inclusión integra los anteproyectos. Hacienda interviene en la elaboración a través de DGP y en la elevación final. Los otros dos ministerios remiten propuestas, uno por cada entidad.",
+    "revision2": "Inclusión agrega los anteproyectos de INGESA e IMSERSO con los de las demás entidades. La DGP prepara y remite ambos. Intervención General de la Seguridad Social y Comisión de Políticas de Gasto carecen de esta competencia. La longitud y el cambio de ámbito del primer distractor introducen pistas.",
+    "huella": "d1a5477be7ec51847d1e5fb732a89f56f08dbab0bcf64c6c9e202aec5b2b67e5"
+  },
+  {
+    "id": 2096,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto la orden a 2027 y comparo cuatro elevaciones conjuntas con autoridades pertinentes, manteniendo el literal protegido.",
+    "fuente": "Orden HAC/557/2026, art. 5 (https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5) | BOE, Orden HAC/557/2026, art. 5, https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a5",
+    "revision1": "Los titulares de Inclusión y Hacienda elevan conjuntamente al Gobierno. Sanidad y Derechos Sociales remiten propuestas específicas y Economía no es cotitular de la elevación.",
+    "revision2": "El anteproyecto se remite a Hacienda para que las dos personas titulares, Inclusión y Hacienda, lo eleven juntas. Economía, intervención previa mediante informe y ratificación posterior no son la fórmula de elevación. La opción correcta lleva toda la denominación y es la única sin punto final.",
+    "huella": "62cb138a976d21d65eece4db4fc0ce5ad1e38dc0b4dc5d758f3628804b3e86ee"
+  },
+  {
+    "id": 2097,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Vinculo la antelación mínima a la expiración de los PGE previos y especifico el Congreso como Cámara receptora.",
+    "fuente": "Constitución Española, art. 134.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134) y Ley 47/2003, General Presupuestaria, art. 37.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37) | BOE, Constitución Española, art. 134.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 y BOE, Ley 47/2003, art. 37.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37",
+    "revision1": "La Constitución fija tres meses. Cuatro superaría el mínimo exigido, y uno y dos son insuficientes.",
+    "revision2": "La antelación mínima constitucional es de tres meses ante el Congreso en relación con la expiración de los PGE anteriores. Cuatro meses puede cumplir el plazo, pero no es el mínimo. Uno y dos no lo cumplen.",
+    "huella": "944c8432dc3612f71b314daf677077d646f64f26b72cd07cc19daba11baa115d"
+  },
+  {
+    "id": 2098,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hago explícito qué año sirve de referencia y utilizo fechas comparables del mismo año anterior.",
+    "fuente": "Ley 47/2003, General Presupuestaria, art. 37.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37) | BOE, Ley 47/2003, art. 37.1, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37",
+    "revision1": "La norma establece antes del 1 de octubre. Los días 15 de septiembre, 15 de octubre y 1 de noviembre son fechas distintas del plazo legal.",
+    "revision2": "La remisión se efectúa antes del 1 de octubre del año anterior al de referencia. El 30 de septiembre del ejercicio objeto del presupuesto es extemporáneo; 15 de octubre y 1 de noviembre del año anterior son más tarde del plazo legal. «Antes del 30 de septiembre» podría confundirse con un plazo distinto del último día hábil si se pierde el contraste de año.",
+    "huella": "5e3bcfd8e658923e6e584d0e4600c9cc7d56caa975e890ec14a183558875b410"
+  },
+  {
+    "id": 2099,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el rango de ley y el órgano que la aprueba. Las cuatro combinaciones son paralelas y el régimen presupuestario especial se explica aparte.",
+    "fuente": "Constitución Española, art. 75.2, 75.3, 81.1 y 134.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75) y Reglamento del Congreso, art. 133.1 y 134 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a133) | BOE, Constitución Española, art. 75.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 y BOE, Constitución Española, art. 134, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134",
+    "revision1": "La Ley de PGE es ordinaria y su aprobación no es delegable a Comisiones Legislativas Permanentes. Es incompatible con las tres combinaciones alternativas.",
+    "revision2": "La ley presupuestaria es ordinaria con particularidades de tramitación. El art. 75.3 impide delegar su aprobación en una Comisión Legislativa Permanente. Todas las opciones orgánicas contradicen su naturaleza y la alternativa ordinaria delegable contradice la reserva de Pleno.",
+    "huella": "8331eafc5b60567592406f913b77cae670dbc24cb44a09472c849de973582f49"
+  },
+  {
+    "id": 2100,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Planteo creación y modificación a la vez y confronto condiciones tributarias, presupuestarias y de mayoría para evaluar la habilitación correcta.",
+    "fuente": "Constitución Española, art. 134.7 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134) | BOE, Constitución Española, art. 134.7, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134",
+    "revision1": "La Constitución prohíbe crear tributos y autoriza la modificación cuando la ley tributaria sustantiva lo prevea. Ni el déficit ni una mayoría especial habilitan la creación.",
+    "revision2": "La Ley de PGE no puede crear tributos y sólo puede modificarlos con previsión de ley tributaria sustantiva. Ni el déficit ni una mayoría reforzada habilitan la creación. La prohibición de modificar en todo caso es falsa.",
+    "huella": "4e9dbef6e1860e17b82d12e74f2bb06f916f5de43d8501f99f3a841a19607a29"
+  },
+  {
+    "id": 2101,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto a la conexión material del contenido eventual y explico además la justificación de la inclusión. Sustituyo absolutos fáciles por criterios próximos.",
+    "fuente": "Tribunal Constitucional, STC 76/1992, FJ 4.a (https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/1963) | Tribunal Constitucional, STC 76/1992, FJ 4, https://hj.tribunalconstitucional.es/HJ/es-ES/Resolucion/Show/SENTENCIA/1992/76",
+    "revision1": "El Tribunal exige relación directa con ingresos, gastos o los criterios de política económica de los que el presupuesto es instrumento. Una repercusión remota, la anualidad o la materia administrativa no acreditan ese nexo.",
+    "revision2": "El FJ 4 exige una relación directa del contenido eventual con ingresos, gastos o los criterios de política económica que instrumenta el presupuesto. Además debe justificarse como complemento necesario. Ni la vigencia anual ni la ausencia de disposiciones legales son límites de ese tipo, y no cabe cualquier materia administrativa sin conexión.",
+    "huella": "31f2c372180fbc43a7c728a8d31a96662e7edd9176601beaecfb6666fbba2a77"
+  },
+  {
+    "id": 2102,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico el trámite presupuestario en el propio enunciado y uso alternativas de identificación institucional, con la regla de legitimación en la explicación.",
+    "fuente": "Reglamento del Congreso, art. 110.3 y 133.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a110) y Congreso de los Diputados, Tramitación parlamentaria de cuentas públicas (https://blog.congreso.es/tramitacion-pge/) | BOE, Reglamento del Congreso, art. 110.3, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art110 y BOE, Reglamento del Congreso, art. 134.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art134 y Congreso de los Diputados, Cómo se aprueban las leyes, apartado Enmiendas, https://blog.congreso.es/como-se-aprueban-las-leyes/",
+    "revision1": "La reserva corresponde a grupos parlamentarios. Los diputados a título individual pueden presentar enmiendas al articulado, y ni la Comisión ni el Gobierno son titulares de este trámite.",
+    "revision2": "Los grupos parlamentarios tienen la legitimación para presentar enmiendas a la totalidad. Diputados individuales pueden presentar enmiendas de otra clase. Comisión y Gobierno desempeñan actos distintos. La pregunta es verificable en el Reglamento sin recurrir a apuntes.",
+    "huella": "298863e0c7c7c2082c1106fa26616cd363435b309195557290fb881bd98eded5"
+  },
+  {
+    "id": 2103,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo las cuatro alternativas porque ya comparan dies a quo, días naturales y plazos hábiles. Añado la base reglamentaria precisa y expreso que se pregunta por el plazo ordinario.",
+    "fuente": "Reglamento del Congreso, art. 110.1 y 90.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a110) y Reglamento del Congreso, art. 133.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a133) | BOE, Reglamento del Congreso, art. 110.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art110 y BOE, Reglamento del Congreso, art. 90.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art90 y BOE, Reglamento del Congreso, art. 91, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art91 y BOE, Reglamento del Congreso, art. 133.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art133",
+    "revision1": "El artículo 110.1 fija quince días desde la publicación y el 90.1 los computa como hábiles. Diez o veinte días y el cómputo natural quedan descartados.",
+    "revision2": "La regla general aplicable a la tramitación de PGE es quince días tras la publicación. El cómputo usa hábiles. Quince naturales y diez o veinte hábiles son distractores homogéneos. Han de quedar fuera del cómputo los períodos sin sesiones en los términos del art. 90.2.",
+    "huella": "d08070591f1396f0b884b154efdefa83266702ff88e87dffbac5cd98af4c4997"
+  },
+  {
+    "id": 2104,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La guía institucional explica por qué se excluye la propuesta de un texto completo alternativo. Sustituyo descripciones del debate y del autor, que no eran formas de enmienda, por opciones de modificación del proyecto que sí pueden admitirse.",
+    "fuente": "Constitución Española, art. 134.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134), Reglamento del Congreso, art. 110.2, 110.3 y 133.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a110) y Congreso de los Diputados, Tramitación parlamentaria de cuentas públicas (https://blog.congreso.es/tramitacion-pge/) | BOE, Constitución Española, art. 134.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 y BOE, Reglamento del Congreso, art. 110.3, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art110 y Congreso de los Diputados, Cómo se aprueban las leyes, apartado Enmiendas, https://blog.congreso.es/como-se-aprueban-las-leyes/",
+    "revision1": "El Reglamento prevé en general devolución y texto completo alternativo, pero el Congreso confirma que en PGE solo cabe devolución dentro de las enmiendas a la totalidad por la iniciativa exclusiva del Gobierno. También se admiten las enmiendas al articulado con sujeción a reglas aplicables.",
+    "revision2": "El Congreso explica expresamente que la iniciativa presupuestaria reservada al Gobierno excluye la enmienda a la totalidad con texto alternativo. Grupo y debate en Pleno son condiciones o rasgos, no modalidades. La devolución es la modalidad admisible.",
+    "huella": "8c360a3a160b91e7e09a3671731eef187b89d6d421c29c256fcb90dab7cb2741"
+  },
+  {
+    "id": 2105,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enfoco el requisito compensatorio específico de gastos y comparo cuatro supuestos de baja sin confundirlo con las reglas de ingresos.",
+    "fuente": "Reglamento del Congreso, art. 133.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a133) | BOE, Reglamento del Congreso, art. 133.3, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art133",
+    "revision1": "Se exige baja de igual cuantía dentro de la misma sección. Baja parcial, cambio de sección o ausencia de baja no satisfacen esa compensación.",
+    "revision2": "El incremento de crédito exige una baja de igual cuantía en la misma sección, además de los requisitos generales. Un capítulo diferente no satisface por sí solo la regla de sección y podría estar dentro de ella. No sirve una sección cualquiera ni una autorización IGAE sin compensación.",
+    "huella": "379d7e74f0cf7404f24189090e990e3fed919d0ecce3fd15ec91cb406d5a4a15"
+  },
+  {
+    "id": 2106,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que la decisión es del Pleno y que el proyecto queda rechazado. Comparo efectos alternativos cercanos dentro del procedimiento legislativo.",
+    "fuente": "Reglamento del Congreso, art. 112.4, 133.2 y 134.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a112) y Congreso de los Diputados, Tramitación parlamentaria de cuentas públicas (https://blog.congreso.es/tramitacion-pge/) | BOE, Reglamento del Congreso, art. 112.4, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art112 y BOE, Reglamento del Congreso, art. 134.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art134",
+    "revision1": "El rechazo implica finalización y comunicación a la Presidencia del Gobierno. Ni se eleva al Senado ni continúa mediante dictamen o nueva tramitación del articulado.",
+    "revision2": "La devolución acordada por el Pleno supone rechazo y comunicación al Gobierno. El Senado no ratifica el proyecto devuelto. Las fases de Comisión y eventual aprobación sólo pertenecen al trámite que prosigue después de no prosperar la devolución.",
+    "huella": "66d5d929c4ad858f6eac3da471a907c14d55ee76c528ca1c88440637a4ffb9b5"
+  },
+  {
+    "id": 2107,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo los cuatro umbrales y explicito la fase y el órgano que decide.",
+    "fuente": "Constitución Española, art. 79.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79), Reglamento del Congreso, art. 79.1 y 112.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a79) y Congreso de los Diputados, Tramitación parlamentaria de cuentas públicas (https://blog.congreso.es/tramitacion-pge/) | BOE, Reglamento del Congreso, art. 79.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art79 y BOE, Reglamento del Congreso, art. 112.3, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art112 y BOE, Constitución Española, art. 79.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79",
+    "revision1": "Rige la mayoría simple de presentes, y absoluta, tres quintos y dos tercios no son el umbral necesario.",
+    "revision2": "No existe mayoría especial para devolver el proyecto. Rige la mayoría simple de miembros presentes conforme al Reglamento, con quórum exigible. Mayoría absoluta, tres quintos y dos tercios son distractores inequívocos.",
+    "huella": "00b58bcf9861955e4d5e87a6a06075a1f00c00abe2624805f3584d4bf168e64a"
+  },
+  {
+    "id": 2108,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencio la intervención de la Ponencia de la de la Comisión y sitúo el informe tras el examen del articulado y sus enmiendas.",
+    "fuente": "Reglamento del Congreso, art. 113.1, 114 y 133.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a113) | BOE, Reglamento del Congreso, art. 113.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art113 y BOE, Reglamento del Congreso, art. 134.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art134",
+    "revision1": "La Ponencia redacta un informe. La Comisión elabora un dictamen y la Ponencia no convalida ni emite un veto.",
+    "revision2": "La Ponencia redacta informe a la vista del texto y enmiendas al articulado. El dictamen corresponde a la Comisión. Decreto presupuestario y propuesta de veto pertenecen a formas o fases ajenas.",
+    "huella": "4e5acafba4a2a1687a7f6c0667c2858559b31d415ceaf13c742a6f99102d6679"
+  },
+  {
+    "id": 2109,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico la fase posterior al informe de la Ponencia y reemplazo enmiendas y resoluciones de otros trámites por productos parlamentarios próximos.",
+    "fuente": "Reglamento del Congreso, art. 114, 115.1, 116 y 118 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a114) y Reglamento del Congreso, art. 134.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a134) | BOE, Reglamento del Congreso, art. 116, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art116 y BOE, Reglamento del Congreso, art. 117, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art117 y BOE, Reglamento del Congreso, art. 134.4, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art134",
+    "revision1": "La Comisión emite el dictamen. El informe proviene de la Ponencia y los votos particulares y las enmiendas reservadas son iniciativas diferenciadas.",
+    "revision2": "El dictamen de la Comisión se remite a la Presidencia del Congreso para continuar la tramitación y el Reglamento prevé el debate final en Pleno. La Ponencia ya emitió informe. Convalidación y objetivos fiscales son actos distintos.",
+    "huella": "e6ab0e1b579c0da905311ead7ee87396bf3c5ba426915d8e784a50e8c006c627"
+  },
+  {
+    "id": 2110,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Elimino la referencia a los apuntes y explico que la regla de los días hábiles y la posible prórroga derivan de preceptos distintos.",
+    "fuente": "Reglamento del Congreso, art. 90.1, 113.1, 113.2 y 133.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a113) | BOE, Reglamento del Congreso, art. 113, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art113 y BOE, Reglamento del Congreso, art. 90.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art90 y BOE, Reglamento del Congreso, art. 133.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art133",
+    "revision1": "El plazo ordinario es de quince días hábiles. Diez, veinte o quince días naturales no reproducen la regla general.",
+    "revision2": "Se dispone de quince días para el informe. El art. 90.1 impone cómputo hábil, de modo que quince naturales es falso, igual que diez o veinte hábiles para el plazo ordinario. La Mesa de la Comisión puede prorrogarlo por complejidad o trascendencia.",
+    "huella": "777e74f76eb271e41c450ebf9223565e23c3cbbb227b6a0f3a85bccdb4215d50"
+  }
+]
