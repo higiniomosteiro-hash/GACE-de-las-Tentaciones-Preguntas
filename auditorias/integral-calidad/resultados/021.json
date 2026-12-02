@@ -1,0 +1,402 @@
+[
+  {
+    "id": 67,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el período de elección, que se distingue de la duración efectiva si hay disolución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.4. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.4 CE",
+    "revision1": "El Congreso se elige por cuatro años. Tres, cinco y seis no son períodos constitucionales de elección. La explicación recoge la terminación anticipada del mandato de los diputados al disolverse la Cámara.",
+    "revision2": "La duración ordinaria es de cuatro años desde la elección. La disolución puede acortar un mandato concreto pero no fija un plazo ordinario de tres años. Cinco y seis no son períodos constitucionales para el Congreso.",
+    "huella": "1172744e3dd1071d5d69e0501e795e7897bc061e1e3ab4ca2eb60181f7fb0bdd"
+  },
+  {
+    "id": 68,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen opciones breves que diferencian permiso general, prohibición y posibles requisitos de compatibilidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67 — Constitución, art. 67.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67 art. 67.1 CE",
+    "revision1": "La prohibición de ocupar simultáneamente escaños en ambas Cámaras es categórica. Ni la autorización de las Mesas ni la provisionalidad permiten simultaneidad. La explicación distingue el supuesto del acta autonómica.",
+    "revision2": "La incompatibilidad de ser miembro de las dos Cámaras es simultánea y categórica. Ni autorización de Mesas ni coincidencia de provincia son excepciones. El inciso siguiente sobre acta autonómica se refiere específicamente a su acumulación con el Congreso.",
+    "huella": "855088607646866ff308343615dc815c2ad7899fb0ebddc2eac4f3abf747d1a0"
+  },
+  {
+    "id": 69,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el período por el que se elige la Cámara y se conserva la referencia explicativa a la disolución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.6. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.6 CE",
+    "revision1": "La elección del Senado es por cuatro años. Los tres intervalos restantes no son el período constitucional. El mandato efectivo termina a los cuatro años o el día de la disolución.",
+    "revision2": "El Senado se elige por cuatro años y el mandato termina antes si se disuelve la Cámara. Tres años no es plazo ordinario, ni lo son cinco o seis. Las alternativas miden el mismo dato.",
+    "huella": "9549ea8b89612801e8b3a77be569add59430884499e305d3aae0ad6762e8c8ed"
+  },
+  {
+    "id": 70,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones presentan las cuatro combinaciones de aplicación a los miembros del Congreso y del Senado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67 — Constitución, art. 67.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67 art. 67.2 CE",
+    "revision1": "El art. 67.2 excluye que los miembros de las Cortes queden ligados por mandato imperativo. No distingue por partido, elección territorial o designación autonómica.",
+    "revision2": "La ausencia de mandato imperativo alcanza a todos los miembros de las Cortes, incluidos senadores designados autonómicamente. No equivale a afirmar que no tengan disciplina política, pero ni partido ni electores pueden imponer mandato jurídico.",
+    "huella": "36aa3d711ce6bb78e4aed6dd6e4c8ca0d6c8155e5cd29208dcd24cc260f037ec"
+  },
+  {
+    "id": 71,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta y la explicación separan el límite constitucional de la composición fijada por ley y las cantidades son comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.1. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162 — LOREG, art. 162.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.1 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162 art. 162.1 LOREG",
+    "revision1": "El mínimo es 300. El 350 es el total de la LOREG, 400 el máximo constitucional y 250 queda por debajo de lo que permite la Constitución.",
+    "revision2": "El mínimo constitucional son trescientos y el máximo, cuatrocientos. La cifra legal vigente de 350 no es un umbral constitucional, y 250 queda fuera del intervalo. La alusión a mínimo determina la respuesta.",
+    "huella": "f7fc751c2e2fc303a47be85877d1a1885f7473ef863089b67d5a146569fa6a69"
+  },
+  {
+    "id": 72,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pregunta por la circunscripción general para recoger la singularidad de Ceuta y Melilla.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.2. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a161 — LOREG, art. 161.1. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162 — art. 162.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a161 art. 161.1 LOREG",
+    "revision1": "La circunscripción general es provincial y Ceuta y Melilla tienen una propia con un diputado cada una. Comunidad, partido judicial y Estado único son ámbitos electorales diferentes.",
+    "revision2": "La provincia es la circunscripción general; Ceuta y Melilla constituyen cada una circunscripción con un diputado. La comunidad autónoma, el partido judicial y el Estado entero no son la regla electoral del Congreso.",
+    "huella": "1f5bb9b39b35abb1f81b5424b9090792630b5913d3b7b20fa7eab4158ac758a0"
+  },
+  {
+    "id": 73,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas se expresan como cuatro cantidades plausibles de escaños y se pide el máximo constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.1. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162 — LOREG, art. 162.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.1 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a162 art. 162.1 LOREG",
+    "revision1": "400 es el tope constitucional. 300 es el mínimo, 350 la composición fijada por la ley y 450 supera lo que permite el artículo.",
+    "revision2": "Cuatrocientos es el máximo permitido. Trescientos es mínimo; 350 es la composición por ley orgánica y 450 supera el intervalo. No hay motivo lingüístico para escoger una cifra sin el dato constitucional.",
+    "huella": "24db3e34328f8d3005098397aa942bda0f2c2c74ad8c287afa1941501ed92c1b"
+  },
+  {
+    "id": 74,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro opciones son métodos o criterios electorales reconocibles, eliminando la intervención manifiestamente ajena del Senado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.3. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a163 — LOREG, art. 163. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.3 CE",
+    "revision1": "El art. 68.3 establece representación proporcional. Mayoría simple uninominal, mayoría absoluta a doble vuelta y representación mayoritaria plurinominal no son ese criterio. La fórmula concreta se desarrolla en la ley electoral.",
+    "revision2": "El sufragio para el Congreso emplea criterios de representación proporcional, sin imponer una fórmula concreta en la Constitución. Designación por otro órgano y representación corporativa no son sistemas proporcionales por circunscripción.",
+    "huella": "0eca47f7ffe7af27c4fa4fafd635a723bf3ad3e3c41cccf97543f50d7d056f3d"
+  },
+  {
+    "id": 75,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se excluyen expresamente las circunscripciones insulares y los cuatro recuentos se presentan en la misma escala.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.2 y 69.3. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a165 — LOREG, art. 165.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.2–3 CE",
+    "revision1": "Cada provincia peninsular elige cuatro. Dos es el número de Ceuta o Melilla y tres el de cada isla mayor. Cinco no es la asignación general provincial.",
+    "revision2": "Cada provincia peninsular elige cuatro senadores. Tres es la cifra de islas mayores y dos la de cada ciudad autónoma. Cinco no está previsto en la regla provincial. Se cuenta elección directa, no designación autonómica.",
+    "huella": "69cc2f956ff7f816dcda792ac9fa6c2c0fa6080f8f4791fe531fc0415b8be83c"
+  },
+  {
+    "id": 76,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones combinan factores de ciudadanía, capacidad política o residencia sin restricciones institucionales manifiestamente ajenas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.5 CE",
+    "revision1": "La Constitución se refiere a españoles en pleno uso de derechos políticos y prevé facilitar el sufragio fuera del país. No exige residencia en España, no sustituye la ciudadanía por residencia y no fija veinticinco años en este apartado.",
+    "revision2": "El precepto atribuye ambos derechos a los españoles en pleno uso de derechos políticos. La residencia en España no es condición y se facilita el sufragio exterior. No se restringe a mayores de 25 ni a quienes ya ocupan un cargo.",
+    "huella": "3455858e539881fa3c326edafda80a7c89bdae7488325143026631ddc2a0338e"
+  },
+  {
+    "id": 77,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas son cifras próximas y el enunciado especifica que se refiere a las tres islas mayores del artículo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.3. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 — Reforma de 19 de mayo de 2026, artículo único. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a165 — LOREG, art. 165.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.3 CE; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 artículo único de la reforma de 19 de mayo de 2026",
+    "revision1": "Gran Canaria, Mallorca y Tenerife tienen tres escaños cada una. Uno corresponde al otro grupo de islas, dos a cada ciudad autónoma y cuatro a cada provincia de régimen general. La reforma no varió la cifra de las tres islas mayores.",
+    "revision2": "Cada isla mayor elige tres, no tres entre todas. Cuatro es la cifra provincial general, dos la de Ceuta y Melilla y uno la de otras islas enumeradas. La reforma conserva las tres islas mayores.",
+    "huella": "47a899f90eb76213f0ddfd2b4ff35766cd1db4d11728c59fb8334f91ebb5c7dd"
+  },
+  {
+    "id": 78,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se muestran las cuatro combinaciones posibles de atribución entre las dos Cámaras de las Cortes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.1. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 — art. 66.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.1 CE; #a66 art. 66.1",
+    "revision1": "La definición de representación territorial se da al Senado. El Congreso no la comparte y la representación del pueblo español se predica de las Cortes en conjunto.",
+    "revision2": "La definición de representación territorial es solo del Senado. Las Cortes representan conjuntamente al pueblo español y el Congreso no recibe esa definición. El Parlamento Europeo no es Cámara de las Cortes y se elimina sin conocer el precepto.",
+    "huella": "574e85a49f0ba01fe52d155223b131c2f5b0a3b8e135314e912370faa22a51cd"
+  },
+  {
+    "id": 79,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue enunciado sobre la regla reformada, entrada en vigor y eficacia electoral, manteniendo las cuatro cifras homogéneas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.3. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 — Reforma de 19 de mayo de 2026, artículo único y disposiciones transitoria y final únicas. https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329 — LO 2/2026, artículo único y disposición final única. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a165 — LOREG, art. 165.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.3 CE; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 artículo único, disposición transitoria y disposición final; https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329 artículo único.2 LO 2/2026",
+    "revision1": "El texto reformado da un senador a cada una de las ocho islas enumeradas. Dos, tres y cuatro se emplean en otras circunscripciones. La reforma entró en vigor con su publicación el 20 de mayo de 2026, pero la separación Ibiza-Formentera solo surte efecto desde la primera convocatoria posterior.",
+    "revision2": "El precepto reformado da un senador a cada una de ocho islas. Ibiza y Formentera pasan de circunscripción común a separadas al convocarse las primeras elecciones al Senado posteriores a la reforma. Dos, tres y cuatro se distinguen de la nueva cifra individual.",
+    "huella": "e9bff4eb3df3e85015ab20f671ced05bd87fe4ba34ea4b3056ad5fa3590561b4"
+  },
+  {
+    "id": 80,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los seis nombres insulares tienen la misma frecuencia entre las opciones para que su repetición no anticipe la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.3. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 — Reforma de 19 de mayo de 2026, artículo único. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a165 — LOREG, art. 165.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.3 CE; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881 artículo único de la reforma de 19 de mayo de 2026",
+    "revision1": "El artículo asigna tres senadores a Gran Canaria, Mallorca y Tenerife. Ibiza, Lanzarote y Menorca reciben uno cada una y no sustituyen a ninguna de las tres en este grupo.",
+    "revision2": "Gran Canaria, Mallorca y Tenerife mantienen tres escaños directos por isla. Las otras opciones reúnen islas de un escaño o mezclan Mallorca con otras dos de un escaño, por lo que todas son listas plausibles sin datos extrajurídicos destacados.",
+    "huella": "c58792dc4389fb4b7e3b089bf7fd82b60d2d7e53665bf8db1a54332f9f072cb1"
+  },
+  {
+    "id": 81,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro cifras son breves y próximas y la Cámara está identificada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.4. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — art. 68.2. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a165 — LOREG, art. 165.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.4 CE; #a68 art. 68.2",
+    "revision1": "Ceuta elige dos senadores. Uno es su asignación en el Congreso, tres corresponde a cada isla mayor y cuatro al régimen provincial general.",
+    "revision2": "Ceuta elige dos senadores. Uno puede confundirse con su diputado al Congreso, tres corresponde a cada isla mayor y cuatro a provincias peninsulares. La Cámara está identificada.",
+    "huella": "ef7d49addda37f1ab6e946f587d0141398a2f6720a7379b2825610847daecdcc"
+  },
+  {
+    "id": 82,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones formulan una designación ordinaria y una eventual suplencia u órgano proponente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.5 CE",
+    "revision1": "Designa la Asamblea legislativa y, en su defecto, el órgano colegiado superior autonómico conforme al Estatuto. La presidencia regional, la Diputación Permanente del Senado y el Congreso no son los suplentes previstos.",
+    "revision2": "La primera atribución es de la Asamblea legislativa y existe suplencia por el órgano colegiado superior autonómico. El Congreso no designa y ni la Asamblea ni el órgano superior actúan necesariamente en todos los casos. Se respeta el Estatuto y la representación proporcional.",
+    "huella": "395c0b8858ccda273db0d6794b7e79df5ab9adff33b0729e2cd6faf4519f5dce"
+  },
+  {
+    "id": 83,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se comparan cuatro cifras de la misma extensión para una ciudad y una cámara precisas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.4. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — art. 68.2. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a165 — LOREG, art. 165.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.4 CE; #a68 art. 68.2",
+    "revision1": "Melilla elige dos senadores, igual que Ceuta. Uno corresponde a su escaño en el Congreso. Tres y cuatro son números aplicables en otras circunscripciones senatoriales.",
+    "revision2": "Melilla tiene dos senadores elegidos directamente y un diputado al Congreso. Tres y cuatro son cifras de otras clases de circunscripción senatorial y no se aplican aquí.",
+    "huella": "967a119a60cc7e2ef7ffa756ddea9b044f21baa5d4195095a7e88bf4b232535d"
+  },
+  {
+    "id": 84,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la pregunta al mandato constitucional y se usan normas parlamentarias y legales como alternativas comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a70 — Constitución, art. 70.1. https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a154 — LOREG, arts. 154 y 155. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a70 art. 70.1 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a154 arts. 154–160 LOREG",
+    "revision1": "El art. 70.1 encomienda las causas a la ley electoral. Los reglamentos de Cámaras o de sesiones conjuntas no son el marco legislativo que identifica y la ley de altos cargos no sustituye la remisión.",
+    "revision2": "La ley electoral determina las causas y la Constitución establece un elenco mínimo. Una orden, acuerdo ministerial o reglamento de una sola Cámara no sustituye la cobertura de ley electoral.",
+    "huella": "eed94974a43f93f9aad45336180731cbd764df92407bc1bf4799ff6d75f158ab"
+  },
+  {
+    "id": 85,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la idea de un orden temporal e identifica la asignación fija independiente de población.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.5 CE",
+    "revision1": "La Constitución da un senador fijo a cada comunidad y uno adicional por cada millón. Dos, tres y cuatro pueden ser totales, pero no el componente fijo.",
+    "revision2": "La cuota fija de designación de cada comunidad es un senador con independencia de población. Dos, tres o cuatro pueden resultar del cómputo total para algunas comunidades, pero no son la base fija.",
+    "huella": "69932feae140f9d828f7e74c2a2adeaae7aa1db75da7324e5855704c08d50ae3"
+  },
+  {
+    "id": 86,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas son mecanismos parlamentarios o garantías vigentes y la conducta protegida está delimitada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71 — Constitución, art. 71.1 a 71.3. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67 — art. 67.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71 art. 71.1–3 CE; #a67 art. 67.2",
+    "revision1": "La inviolabilidad protege opiniones funcionales. Inmunidad se refiere a detención, inculpación o procesamiento y el fuero al tribunal competente. Prohibir mandato imperativo no es la prerrogativa de esta conducta.",
+    "revision2": "El contenido protegido es la opinión en ejercicio de funciones y corresponde a inviolabilidad. La inmunidad opera en detención o inculpación, el aforamiento designa tribunal y el mandato imperativo trata independencia de instrucciones. Distractores próximos y distintos.",
+    "huella": "c151b76196c852006b2654910d82bc7a15623777f0d8c0ca2e00fdf5171e192f"
+  },
+  {
+    "id": 87,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro magnitudes usan millones de habitantes, de modo que la notación no distinga la clave.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 — Constitución, art. 69.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 art. 69.5 CE",
+    "revision1": "Se añade un senador por cada millón. Medio millón y 250.000 son unidades inferiores y dos millones darían dos escaños adicionales, no uno. La explicación separa el escaño fijo.",
+    "revision2": "Por cada millón de habitantes se suma un senador a la cuota inicial. 250.000 y 500.000 quedan por debajo de ese paso; dos millones suponen dos incrementos y no el tramo de un escaño.",
+    "huella": "708b0a252a30303af26c3813568dd55e8117e6e9998098cfb10e8d653472dee4"
+  },
+  {
+    "id": 88,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan órganos parlamentarios y formas de actuación próximas para que no se descarte la mayoría por su carácter extraparlamentario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 — Constitución, art. 72.1 y 72.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 art. 72.1–2 CE",
+    "revision1": "Cada Cámara aprueba su reglamento por mayoría absoluta en votación final de conjunto. La Mesa, el Congreso por sí solo o las Cortes en sesión conjunta no aprueban los dos reglamentos internos. El reglamento de sesiones conjuntas es distinto.",
+    "revision2": "Cada Cámara establece y reforma su propio reglamento, con mayoría absoluta final de totalidad. No lo aprueba el Gobierno ni lo sustituye el TC. El reglamento de sesiones conjuntas es diferente del propio de cada Cámara.",
+    "huella": "9504a4e7a5c20c5072e69f8acaf90665ecdec76b3e67ee9a915feba95ff534a7"
+  },
+  {
+    "id": 89,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el límite máximo a partir de las elecciones y no por un día concreto de convocatoria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 — Constitución, art. 68.6. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 art. 68.6 CE",
+    "revision1": "El Congreso electo ha de ser convocado dentro de veinticinco días. Veinte puede ser un día válido pero no el límite. Treinta y sesenta corresponden a otra ventana, la celebración de elecciones tras la terminación del mandato.",
+    "revision2": "El Congreso electo debe convocarse dentro de 25 días desde la elección. Treinta y sesenta son límites de la celebración de elecciones respecto de la terminación del mandato. Veinte días puede ser fecha válida de reunión pero no es el máximo.",
+    "huella": "b67725b2df978ff1faadd8bc9f1df946df657f3ae64f3373d974d0ed373534bf"
+  },
+  {
+    "id": 90,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplazan autoridades ajenas por órganos parlamentarios plausibles para una renovación de Mesa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 — Constitución, art. 72.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78 — art. 78. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 art. 72.2 CE",
+    "revision1": "Cada Cámara elige su propia presidencia y los demás miembros de su Mesa. No corresponde a Mesas salientes o Diputaciones Permanentes ni se elige a ambas en sesión conjunta.",
+    "revision2": "Cada Cámara elige su propia Presidencia y los demás miembros de Mesa. Ni el Rey, el Gobierno o el CGPJ intervienen como electores. La presidencia de sesiones conjuntas no cambia las respectivas elecciones.",
+    "huella": "ba1d873253a5478d0ea265cd19bdbdd91492685d5ef16a6608be3a0b77446458"
+  },
+  {
+    "id": 91,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave identifica el umbral constitucional, pero el enunciado pregunta qué mayoría puede solicitar la sesión y tres quintos también reúnen ese umbral. Propuesta: «¿Qué mayoría mínima de los miembros de una Cámara se requiere para solicitar una sesión extraordinaria por iniciativa de sus miembros?»",
+    "fuente": "Constitución Española, art. 73.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73) | Reglamento del Congreso, art. 61.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art61)",
+    "revision1": "El art. 73.2 menciona mayoría absoluta, que equivale a más de la mitad del total. Tres quintos cumplen la condición y constituyen otra respuesta a «puede solicitar». Un quinto y un tercio quedan por debajo. La explicación apunta al umbral y también identifica otras iniciativas habilitadas.",
+    "revision2": "La mayoría absoluta es el umbral para solicitar como grupo de miembros, pero tres quintos supera la mayoría absoluta y por tanto también puede solicitar. Un tercio y un quinto no alcanzan la mayoría. El enunciado no pide el umbral mínimo.",
+    "huella": "df45488b7811ed76766bc59b28346b60d08acc910d71835215aa953689b424ed"
+  },
+  {
+    "id": 92,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones presentan dos períodos separados y de duración comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73 — Constitución, art. 73.1. https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a61 — Reglamento del Congreso, art. 61.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73 art. 73.1–2 CE",
+    "revision1": "Los períodos constitucionales son septiembre-diciembre y febrero-junio. Cambiar comienzo, fin o el mes entre ambos altera el calendario. La explicación identifica correctamente los meses fuera del período ordinario.",
+    "revision2": "Los dos períodos van de septiembre a diciembre y de febrero a junio. Enero y julio y agosto no son ordinarios, sin perjuicio de extraordinarias. La opción de octubre a mayo dibuja un solo período y destaca por la estructura.",
+    "huella": "c15fb756a511a08cc88a4efc4696341df8d57bcca8f195a948cd6e70f00b5bac"
+  },
+  {
+    "id": 93,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Se pide qué fracción puede solicitar el referéndum, por lo que todas las fracciones ofrecidas cumplen el mínimo. Propuesta: «¿Qué fracción mínima de los miembros de cualquiera de las Cámaras se requiere para solicitar el referéndum de una reforma constitucional ordinaria?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — Constitución, art. 167.3. https://constitucion.congreso.es/imprimir-articulo?numero=167 — Congreso de los Diputados, sinopsis del art. 167, solicitud de al menos una décima parte. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 art. 167.3 CE; https://constitucion.congreso.es/detalle-articulo?numero=135 Congreso de los Diputados, sinopsis del art. 135, tramitación de la reforma de 2011",
+    "revision1": "Una décima parte es el umbral que recoge el art. 167.3 y que la sinopsis parlamentaria identifica como mínimo. Un quinto, un tercio y un cuarto también lo superan. El plazo de quince días que indica la explicación es correcto.",
+    "revision2": "Una décima parte es el umbral mínimo, como confirma la sinopsis parlamentaria con «por lo menos». Un quinto, un cuarto y un tercio lo superan y basta cualquiera si son miembros de una misma Cámara y presentan la solicitud a tiempo.",
+    "huella": "83b390fc41e5e44e002a2ad205ffe41e8be7fa489468d26dece521f1dbd844a0"
+  },
+  {
+    "id": 94,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan la puntuación y la estructura y se pregunta por la lista completa de sujetos legitimados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73 — Constitución, art. 73.2. https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a61 — Reglamento del Congreso, art. 61.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73 art. 73.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art61 art. 61.2 del Reglamento del Congreso",
+    "revision1": "El Gobierno, la Diputación Permanente y la mayoría absoluta de miembros pueden solicitar la sesión. La Mesa y la presidencia no integran ese elenco constitucional, y un tercio o un quinto no alcanzan la mayoría exigida.",
+    "revision2": "Gobierno, Diputación Permanente y mayoría absoluta de miembros son las tres vías. Un tercio y un quinto quedan cortos. La Mesa o la Presidencia pueden intervenir en ordenar el trámite pero no sustituyen a los actores legitimados en el elenco constitucional.",
+    "huella": "7a336c38ec40e8c61456f7373c8968002b6e6b9aad85c71bbf9d07fe096c26f0"
+  },
+  {
+    "id": 95,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro plazos se expresan del mismo modo y el enunciado fija su origen en la aprobación de la reforma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — Constitución, art. 167.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 art. 167.3 CE",
+    "revision1": "Se puede solicitar dentro de los quince días siguientes a la aprobación. Diez no es el límite y veinte y treinta lo exceden. La explicación añade el umbral de una décima parte.",
+    "revision2": "El plazo de solicitud es de quince días desde la aprobación. Diez sería un momento dentro del plazo, no el plazo fijado. Veinte y treinta lo exceden. La legitimación corresponde a la décima parte de los miembros de una sola Cámara como mínimo.",
+    "huella": "ae920927e696765c663e616b31133e56a46f424d087389fde528ebb910bc1a3c"
+  },
+  {
+    "id": 96,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro cargos son titulares institucionales plausibles. La presidencia se verifica en el art. 72.2 que ya indica la explicación, mientras el art. 74.1 del campo de referencia regula cuándo se reúnen conjuntamente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 — Constitución, art. 72.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74 — art. 74.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 art. 72.2 CE; #a74 art. 74.1",
+    "revision1": "El presidente del Congreso preside las sesiones conjuntas. No el presidente del Senado, el Rey o el presidente del Gobierno. El mismo apartado exige mayoría absoluta de cada Cámara para aprobar el reglamento de esas sesiones.",
+    "revision2": "El Presidente del Congreso preside sesiones conjuntas, aunque el Senado elige su propia Presidencia. Ni la Corona ni el Presidente del Gobierno reciben esa atribución. Las reglas de protocolo no alteran la presidencia parlamentaria.",
+    "huella": "28f206ca0c523ba0d37d8477f8fc054929dc38b55fbfcdf8a4fdd7c4e19ec861"
+  },
+  {
+    "id": 97,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide por el umbral de la vía inicial y se expresan las cuatro opciones en fracciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — Constitución, art. 167.1 y 167.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 art. 167.1–2 CE",
+    "revision1": "El apartado 1 exige tres quintos de cada Cámara. Dos tercios es el umbral del Congreso en la vía alternativa y un medio o cuatro quintos no son la regla inicial.",
+    "revision2": "Tres quintos de cada Cámara es el procedimiento del apartado primero. Mayoría absoluta del Senado y dos tercios del Congreso son requisitos distintos del procedimiento subsidiario. Mayoría simple no es suficiente en ninguno.",
+    "huella": "3e8293799747674acd19cbe4521879dc0c1d3a2c5d04aa1d998d8f4f084d5897"
+  },
+  {
+    "id": 98,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las alternativas emparejan órganos parlamentarios reconocibles, eliminando el contraste entre varios absolutos y una opción compuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 — Constitución, art. 75.1 y 75.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 art. 75.1–2 CE",
+    "revision1": "Funcionan en Pleno y por comisiones. Mesa y Diputación Permanente desempeñan funciones distintas, pero el art. 75.1 no los incluye en esta fórmula. La explicación recoge la avocación de una iniciativa delegada.",
+    "revision2": "Las Cámaras actúan en Pleno y por comisiones. La Mesa y la Diputación Permanente tienen otras funciones y el Pleno no es la única formación. El Pleno puede reasumir debate y votación de una iniciativa delegada.",
+    "huella": "cdbf8931d6efa5c0dd7800bfe16a9bccb781f067bbe7653eb5598954596cf952"
+  },
+  {
+    "id": 99,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas se expresan como denominaciones comparables de mayorías, conservando el umbral que pregunta la vía alternativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — Constitución, art. 167.1 y 167.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 art. 167.2 CE",
+    "revision1": "La condición previa en el Senado es mayoría absoluta. Tres quintos es la vía inicial y dos tercios la mayoría posterior del Congreso. La mayoría simple no basta.",
+    "revision2": "En la vía subsidiaria es necesario que el texto haya recibido mayoría absoluta del Senado. Los tres quintos son la regla del apartado anterior y dos tercios son el umbral del Congreso en la vía subsidiaria, no una exigencia del Senado. Mayoría simple no basta.",
+    "huella": "69779d0f9d7d56c5b8fdea2964e3dff07095a6eb2e8ff1f318216e6ac4d481c6"
+  },
+  {
+    "id": 100,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la pregunta al listado constitucional y se usan sectores ordinarios de legislación como alternativas homogéneas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 — Constitución, art. 75.2 y 75.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 art. 75.2–3 CE",
+    "revision1": "La reforma está expresamente excluida, igual que cuestiones internacionales, leyes orgánicas, leyes de bases y presupuestos generales del Estado. Seguridad vial, patrimonio público y procedimiento administrativo común no figuran como materias excluidas.",
+    "revision2": "La reforma constitucional se excluye expresamente de la delegación legislativa. Tráfico, patrimonio y ferias no son por su materia excepciones, siempre que se trate de proyectos o proposiciones de ley ordinaria y no de otra categoría excluida.",
+    "huella": "ba79fdef2073b6330fb78b143de85d23dd053c216224a4c10b1bb8eccf345644"
+  },
+  {
+    "id": 101,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro umbrales se expresan en fracciones. La pregunta conserva la referencia a la vía alternativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — Constitución, art. 167.1 y 167.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 art. 167.2 CE",
+    "revision1": "La aprobación alternativa en el Congreso requiere dos tercios, si el Senado apoyó por mayoría absoluta y falló el procedimiento anterior. Ni un medio, tres quintos o cuatro quintos son la proporción marcada en ese apartado.",
+    "revision2": "El Congreso puede aprobar por dos tercios si falla la vía anterior y el Senado ha aprobado por mayoría absoluta. Tres quintos es el mecanismo general y mayoría absoluta y simple no cumplen el requisito congresual de esta vía.",
+    "huella": "3ac6462e85720d203ce82068a732818160fee76411eb6802a3f1434cb144d62d"
+  },
+  {
+    "id": 102,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen condiciones plausibles de formalización de las conclusiones, con opciones breves.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76 — Constitución, art. 76.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76 art. 76.1 CE",
+    "revision1": "Las conclusiones no vinculan a los tribunales ni afectan a sus resoluciones. Una ratificación del Pleno o la comunicación al Fiscal no vuelven vinculantes los resultados.",
+    "revision2": "Las conclusiones no vinculan a tribunales ni afectan resoluciones judiciales. Aprobación del Senado o firma de una presidencia no tienen ese efecto. La comunicación al Ministerio Fiscal sirve para valorar acciones, no transforma las conclusiones en sentencia.",
+    "huella": "d224061cf7764a07f95860899fc0f3d70fc171752fd5734f3813ff0c9948d1c1"
+  },
+  {
+    "id": 103,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado delimita la aprobación inicial del principio y se comparan cuatro umbrales en fracciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 — Constitución, art. 168.1. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — art. 167.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 art. 168.1 CE",
+    "revision1": "Cada Cámara debe aprobar el principio por dos tercios y después se disuelven las Cortes. Tres quintos pertenece al procedimiento ordinario. La mitad y cuatro quintos no son el umbral previsto.",
+    "revision2": "El principio de revisión exige dos tercios en cada Cámara antes de disolver las Cortes. Tres quintos corresponden al procedimiento ordinario. La mayoría absoluta o simple no aprueba este primer paso.",
+    "huella": "66b1792e36ced948e79247997a39e1f0bbfa6ec8e58ba16b4ba0e5ed83d4200c"
+  },
+  {
+    "id": 104,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones proponen modalidades de presentación y se incluye la prohibición de presentación directa en manifestaciones como alternativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a77 — Constitución, art. 77.1 y 77.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 — art. 29.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a77 art. 77.1–2 CE; #a29 art. 29.1",
+    "revision1": "Las peticiones individuales y colectivas ante las Cámaras son siempre escritas. No cabe sustituir el escrito por comparecencia ni presentar directamente mediante manifestación. La eventual remisión al Gobierno es posterior y no es una vía de presentación oral.",
+    "revision2": "Las Cámaras pueden recibir peticiones individuales y colectivas por escrito, sin presentación directa mediante manifestación. La vía no es oral, por referéndum o mediante remisión obligatoria del Ministerio del Interior.",
+    "huella": "13f90c903e1dfb8bfb17607f6848d0f5ea0e949dd547e8a54b67af4fa7d2e613"
+  },
+  {
+    "id": 105,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue aprobación del texto tras elegir nuevas Cámaras y se equiparan las opciones en notación fraccionaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 — Constitución, art. 168.2 y 168.3. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 — art. 167.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 art. 168.2–3 CE",
+    "revision1": "Las nuevas Cámaras ratifican la decisión y ambas aprueban el texto por dos tercios. Tres quintos, cuatro quintos y un medio son umbrales distintos. A continuación corresponde referéndum.",
+    "revision2": "El nuevo texto, tras ratificar la decisión las Cámaras elegidas, debe recibir dos tercios en ambas. Tres quintos corresponden al mecanismo ordinario, y absoluta o simple no dan aprobación. El referéndum es preceptivo en este procedimiento.",
+    "huella": "19a9f632d902bc6bf56d8d680c74249ab16bbb3cefb2ac8fac0c35918eda1b70"
+  },
+  {
+    "id": 106,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se circunscribe el caso al Congreso y se sustituyen opciones ajenas por posibles mecanismos de suplencia o autorización.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79 — Constitución, art. 79.3. https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a82 — Reglamento del Congreso, art. 82.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79 art. 79.3 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art82 art. 82 del Reglamento del Congreso",
+    "revision1": "El voto parlamentario es personal e indelegable. La autorización de voto a distancia no permite transferirlo, y una declaración escrita o designación por el grupo no altera la regla.",
+    "revision2": "Ningún instrumento de representación permite transferir el voto personal de un diputado. Ni un poder, ni otro miembro, ni un acuerdo del grupo lo habilitan. El voto telemático permitido sigue siendo del propio diputado.",
+    "huella": "eb3f5628a9d9e7f18a3bdfe5d2b48245604beaeace37a609580affe1c61cd235"
+  }
+]
