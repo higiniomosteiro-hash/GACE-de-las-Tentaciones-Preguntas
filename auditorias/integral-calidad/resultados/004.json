@@ -1,0 +1,402 @@
+[
+  {
+    "id": 927,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Precisa el efecto inicial y la intervención del presidente del Gobierno.",
+    "fuente": "CE 161.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 30 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreinta (LOTC art. 30; CE art. 161.2). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (CE).",
+    "revision1": "Gobierno es el titular de la impugnación con suspensión. Defensor y cincuenta diputados son recurrentes ordinarios y el Ministerio Fiscal tiene legitimación en amparo, no la facultad del 161.2. La explicación original omite la necesidad de ratificar o levantar la suspensión.",
+    "revision2": "La suspensión del art. 161.2 se produce por impugnación del Gobierno. Defensor del Pueblo y cincuenta diputados sí pueden recurrir en inconstitucionalidad, pero no provocar esa suspensión; el Fiscal interviene en otros procesos ante el TC.",
+    "huella": "5b7ec2765ac0df8586b92e1c67779bcc20f361bdae9ac742c2db35abeb271aba"
+  },
+  {
+    "id": 928,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro cargos son comparables y solo uno integra el listado.",
+    "fuente": "CE 162.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 32.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.1; CE art. 162.1.a). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (CE).",
+    "revision1": "El Defensor está legitimado por sí solo. La Presidencia del Senado no sustituye al grupo de cincuenta senadores y ni el presidente del CGPJ ni el fiscal general figuran en la lista.",
+    "revision2": "El Defensor está designado individualmente. El Presidente del Senado no equivale a cincuenta senadores y ninguno de los otros dos titulares figura entre los habilitados. El nombre de la institución cabe en un formato paralelo a los tres cargos.",
+    "huella": "772d3661a5560cd4ae3ace36327ff3d8da84f5b7bf763a4e36fceb2c9a5391a7"
+  },
+  {
+    "id": 929,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Centra los distractores en autorizaciones y condiciones previas plausibles.",
+    "fuente": "LOTC 32.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.2).",
+    "revision1": "La legitimación autonómica exige acuerdo y posible afectación del ámbito propio. La opción de prescindir de la afectación era ajena a la premisa y el «No» aislado rompía la simetría.",
+    "revision2": "El requisito de acuerdo previo se aplica a los colegiados ejecutivos cuando la ley estatal pueda afectar a su ámbito de autonomía. Dos opciones añaden condiciones incompatibles con la ley, pero el supuesto enunciado ya afirma afectación, lo que vuelve distractor débil la hipótesis ajena a la autonomía.",
+    "huella": "f76653b02b29ef6a69e6e5279cd85f85a3b1b45cb7ede2b55c22fa974798e50a"
+  },
+  {
+    "id": 930,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hace que las cuatro opciones compitan por el requisito de decisión.",
+    "fuente": "LOTC 32.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (LOTC art. 32.2).",
+    "revision1": "La Asamblea puede recurrir sin intervención del ejecutivo; debe mediar acuerdo de la propia Asamblea y posible afectación de su ámbito. La redacción anterior mezclaba requisitos y negación de legitimación.",
+    "revision2": "La legitimación de las asambleas existe si la ley estatal puede afectar a su ámbito y media acuerdo. La opción de ley ajena contradice la hipótesis y «solo sus ejecutivos» excluye sin base a la asamblea.",
+    "huella": "eb5b895d2f5200e9b71fa0409ec0b10b8aa7a70738986800c72ca637f1b65e13"
+  },
+  {
+    "id": 931,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituye opciones extremas por pares de titulares reales de legitimación.",
+    "fuente": "LOTC 33.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC art. 33.2 y 33.3).",
+    "revision1": "La ampliación corresponde al presidente del Gobierno y al ejecutivo autonómico colegiado. El Defensor, las minorías parlamentarias y las asambleas conservan el plazo ordinario.",
+    "revision2": "El plazo de nueve meses solo lo usan los dos ejecutivos identificados y bajo las condiciones bilaterales. El Ministerio Fiscal ni siquiera está legitimado para el recurso y el grupo correcto destaca por extensión frente a «Todos los legitimados».",
+    "huella": "eee3848254be4e17acefe2b1f91d54995af1e098605bee15b9f188a8fdfd9390"
+  },
+  {
+    "id": 932,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicita qué Administraciones deben estar representadas y evita sugerir que reunirse basta.",
+    "fuente": "LOTC 33.2.a–c (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC art. 33.2.a–c). https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566 (arts. 152 y 153); https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830 (art. 56); https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196 (art. 46).",
+    "revision1": "La ley nombra a la Comisión Bilateral, no a la Conferencia de Presidentes ni a las comisiones de las Cámaras. La mera reunión no activa la ampliación.",
+    "revision2": "La convocatoria de la comisión bilateral es requisito pero no basta sin acuerdo, comunicación y doble publicación. «Qué comisión» excluye formalmente la Conferencia de Presidentes y la comisión del Senado aparece con un nombre ajeno a su Reglamento.",
+    "huella": "ea037460747e49f322eaa77df49755d5f810e2590c712a174b386cc75bf40ead"
+  },
+  {
+    "id": 933,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El punto de partida y el objeto de la comunicación constan en el enunciado.",
+    "fuente": "LOTC 33.2.c (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC art. 33.2.c).",
+    "revision1": "Los tres meses se cuentan desde la publicación de la norma, no desde el acuerdo. Los plazos de dos, cuatro y cinco meses son equivalentes en estilo y jurídicamente incorrectos.",
+    "revision2": "Tres meses se cuentan desde la publicación de la norma, tanto si es ley como otra disposición o acto con fuerza de ley. Las cuatro cifras mensuales no delatan la respuesta; la explicación distingue interposición y comunicación.",
+    "huella": "5a4060df3b82860e353ce33ea8ad972310192e891f99968d3ff41289a7875697"
+  },
+  {
+    "id": 934,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Reformula el objeto y presenta cuatro parejas de publicaciones.",
+    "fuente": "LOTC 33.2.c (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC art. 33.2.c).",
+    "revision1": "El acuerdo se publica en el BOE y en el diario de la comunidad afectada. Era la única pareja plausible frente a dos opciones unitarias y una europea.",
+    "revision2": "La ley exige ambas publicaciones. Los dos «Solo» ponen de relieve la combinación entre los diarios que nombran y «recurso especial» sugiere un cauce distinto cuando solo cambia el plazo.",
+    "huella": "1b34514422bdfbcf6c3fb6a2d2d4fe95c8e64849c2ee1976f0ee9b716f952a18"
+  },
+  {
+    "id": 935,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones temporales tienen la misma estructura y preguntan por un único trámite.",
+    "fuente": "LOTC 34.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycuatro (LOTC art. 34.1 y 34.2).",
+    "revision1": "Los órganos emplazados comparten un plazo de quince días para personarse y alegar. Diez y treinta son plazos de sentencia, y veinte no corresponde aquí.",
+    "revision2": "Personación y alegaciones comparten quince días. Diez es el plazo ordinario de una fase posterior, treinta su límite y veinte conserva la misma unidad sin introducir otro trámite.",
+    "huella": "4d0a8a9d4f7a6a6834e89cf4044e24700fcb31a5da9d0bd4288be317db4119e3"
+  },
+  {
+    "id": 936,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Fija el momento inicial en el vencimiento del plazo, no en la presentación efectiva de alegaciones.",
+    "fuente": "LOTC 34.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycuatro (LOTC art. 34.2).",
+    "revision1": "El plazo ordinario de sentencia es diez días desde el fin del plazo de alegaciones. Quince se aplica a la personación o a la sentencia en una cuestión, no a esta sentencia.",
+    "revision2": "Diez días se cuentan tras concluir el plazo de alegaciones, aun si todas se presentaron antes. Quince se confunde con el plazo anterior, cinco y veinte son distractores homogéneos.",
+    "huella": "18611d42a49076747a2ce49d6220eb14c2b9fd7799d4c71d55dd258cfbb50e5e"
+  },
+  {
+    "id": 937,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclara que se pregunta por el plazo total para dictar sentencia.",
+    "fuente": "LOTC 34.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycuatro (LOTC art. 34.2).",
+    "revision1": "Treinta días es el tope total con resolución motivada. Quince confunde el trámite de alegaciones y veinte o cuarenta y cinco alteran el límite.",
+    "revision2": "El plazo ampliado total no puede superar treinta días. Quince es el tramo de alegaciones y veinte y cuarenta y cinco son alternativas de igual formato. Se amplía el plazo para sentenciar, no la sentencia.",
+    "huella": "d5707b64642ae272757cc14fa64ed352d93dde1cf294b924fa605baa72a54faa"
+  },
+  {
+    "id": 938,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acerca los distractores a sujetos con roles constitucionales o procesales.",
+    "fuente": "CE 163 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 35.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC art. 35.1; CE art. 163). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 (CE).",
+    "revision1": "La iniciativa formal corresponde al juez o tribunal. Una parte puede instarle, el fiscal interviene en la audiencia y el Defensor puede recurrir directamente por otra vía.",
+    "revision2": "El juez o tribunal plantea la cuestión; el ciudadano como parte solo puede instar el planteamiento. Gobierno y Mesa del Senado son órganos públicos, pero no realizan esta actuación judicial.",
+    "huella": "1f522fec0acdea317c0fef9d874000211d70142bb88d388e8571d4a09faf7b71"
+  },
+  {
+    "id": 939,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituye la autorización del TC por una falsa condición de audiencia confundible con el trámite real.",
+    "fuente": "LOTC 35.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC art. 35.1 y 35.2).",
+    "revision1": "El planteamiento de oficio es posible; la parte puede instarlo y el fiscal ha de ser oído, pero su petición o visto bueno no son requisitos.",
+    "revision2": "La iniciativa de oficio es expresa y siguen siendo necesarias audiencia y pertinencia; ninguna de las tres limitaciones es legal. La respuesta de una sola palabra destaca.",
+    "huella": "654972d4a9079427366583dbc4fe87efda81879a44d9af230e3243c9497430b4"
+  },
+  {
+    "id": 940,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La clave identifica la categoría y la explicación añade el juicio de relevancia.",
+    "fuente": "CE 163 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 35.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC art. 35.1; CE art. 163). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 (CE).",
+    "revision1": "El rango legal y la aplicabilidad son requisitos acumulativos. Un reglamento o acto administrativo no tiene rango de ley y una norma legal ajena al litigio tampoco es objeto idóneo.",
+    "revision2": "La reserva se limita a normas con rango de ley aplicables y determinantes del fallo. Reglamentos y actos no tienen rango suficiente y la ley inaplicable incumple la conexión con el caso. El inciso «aunque sea inaplicable» regala una eliminación.",
+    "huella": "d4aada31e3b40b280ae540458a79ab8e28cbbda9ef6cfbd90e121af0eba8be16"
+  },
+  {
+    "id": 941,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Homogeneiza las opciones como formulaciones del vínculo con el litigio.",
+    "fuente": "CE 163 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 35.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC art. 35.1; CE art. 163). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 (CE).",
+    "revision1": "La decisión del pleito debe depender de la validez de la norma. No basta con que la invoquen las partes o que pertenezca a la materia; el rango orgánico no da relevancia.",
+    "revision2": "Lo exigible es relevancia para el fallo. Actualidad, rango orgánico y mención en alegaciones no cumplen el juicio de relevancia. Solo la opción correcta repite «fallo» del enunciado.",
+    "huella": "09cff7cd36eb4b94fd65f8da6a1ee4a8649a14765818779eb98b9ad706138a33"
+  },
+  {
+    "id": 942,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cambia el acuerdo por otra clase de resolución procesal real y precisa qué decide el auto.",
+    "fuente": "LOTC 35.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC art. 35.2).",
+    "revision1": "El órgano judicial decide por auto. La providencia puede preceder a la audiencia, la sentencia resuelve el litigio y el decreto es una resolución del letrado de la Administración de Justicia.",
+    "revision2": "La decisión judicial definitiva se adopta por auto no recurrible. Providencia, sentencia y acuerdo son formas jurídicas conocidas de una sola palabra y se distinguen sin pistas de longitud.",
+    "huella": "aab746cc365a4ff8e5c96b8b5ab7b1ce790af72dbb80f908d35754698320f86f"
+  },
+  {
+    "id": 943,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece límites procesales cercanos a la regla y conserva la clave breve.",
+    "fuente": "LOTC 35.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (LOTC art. 35.2).",
+    "revision1": "Puede reiterarse en instancias o grados sucesivos hasta sentencia firme. Ni la aparición de una ley ni el cambio de Gobierno son condiciones.",
+    "revision2": "Se puede intentar nuevamente en cualquiera de las sucesivas instancias o grados hasta la firmeza. Cambiar de Gobierno o aprobar otra ley no son requisitos y «No, nunca» es una fórmula extrema fácilmente descartable.",
+    "huella": "2980a7d38317105d70cd36acb4314d020e5e9b044746358f2c095d68b1624f07"
+  },
+  {
+    "id": 944,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ancla el inicio en el vencimiento del plazo común de los órganos emplazados.",
+    "fuente": "LOTC 37.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.3).",
+    "revision1": "El plazo ordinario para fallar una cuestión es quince días tras cerrar el trámite legal. Diez pertenece al recurso, treinta al máximo y veinte a un plazo distinto.",
+    "revision2": "El plazo ordinario de la cuestión es quince días tras expirar el plazo común de alegaciones institucionales. Diez es el plazo del recurso, treinta el máximo motivado y veinte una cifra próxima. La palabra «sentencia» usada como verbo dificulta la lectura.",
+    "huella": "5e73723d97ba2be8046e95b1fb42a538d8ceff95d43d4555efbe8fb0a814279d"
+  },
+  {
+    "id": 945,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Evita la pista «órgano judicial» y aclara que se remite un testimonio.",
+    "fuente": "LOTC 36 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayseis (LOTC art. 36).",
+    "revision1": "Es el órgano que promueve la cuestión el que remite testimonio. El fiscal y las partes pueden alegar y el letrado documenta actuaciones, pero la elevación corresponde al titular judicial.",
+    "revision2": "El juez o tribunal que promueve eleva la cuestión con testimonio de autos y, si las hubo, de alegaciones. El enunciado dice que remite los autos, pero la regla distingue los autos de su testimonio. Tampoco todos los distractores son órganos judiciales, como ya pide el enunciado.",
+    "huella": "9f58a2ea0b4fb1b239701fb8c6db77e59da502dab94919b596d02f214c63cafe"
+  },
+  {
+    "id": 946,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa la denominación legal de la causa de rechazo y distingue la audiencia de la sustanciación.",
+    "fuente": "LOTC 37.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.1).",
+    "revision1": "La audiencia es al Fiscal General del Estado. El Gobierno y las Cámaras reciben traslado en el trámite posterior de alegaciones, y el Defensor no es oído en admisión.",
+    "revision2": "El único destinatario de la audiencia previa a la inadmisión inicial es el Fiscal General del Estado. Las otras opciones son cargos u órganos con participación en procesos constitucionales distintos y encajan formalmente.",
+    "huella": "6e1da028f72803bd93c7290d0a3dd7d8699021bfa935d5cfed250ef701fbadaa"
+  },
+  {
+    "id": 947,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cruza clase de resolución y motivación sin convertir la motivación en pista.",
+    "fuente": "LOTC 37.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.1).",
+    "revision1": "La inadmisión inicial se adopta por auto y debe motivarse. Ni una providencia ni una sentencia son el acto que exige el apartado 1.",
+    "revision2": "Debe ser un auto motivado. La motivación distingue las dos alternativas de auto, pero una providencia caracterizada por carecer de motivación resulta fácilmente eliminable.",
+    "huella": "804d87b5c1a75e5faccecdf6b696e4bba2d52725bfb0cd12774c0d0c629a68d3"
+  },
+  {
+    "id": 948,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica el diario que marca el inicio.",
+    "fuente": "LOTC 37.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.2).",
+    "revision1": "Para las partes del proceso judicial, el plazo de personación es quince días desde la publicación de la admisión en el BOE. Diez, veinte y treinta compiten en la misma unidad.",
+    "revision2": "Las partes del proceso judicial tienen quince días desde la publicación de la admisión en el BOE. Los otros plazos tienen la misma unidad y treinta no equivale a la personación aunque pueda confundirse con la suma de fases.",
+    "huella": "41f04548b151ba7c23f3275aefe1661e47271069095b7d726c6a7e54195bd99a"
+  },
+  {
+    "id": 949,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hace que el enunciado se entienda por sí solo y mantenga separados los dos plazos.",
+    "fuente": "LOTC 37.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.2).",
+    "revision1": "Las partes del proceso de origen disponen de otros quince días para alegar. Tres, diez y treinta pueden confundirse con plazos de otros trámites; la pregunta anterior no identificaba a las partes.",
+    "revision2": "El segundo plazo es de otros quince días y se refiere a quienes fueron parte en el juicio de origen. La pregunta depende del antecedente «esas partes» y puede mostrarse por separado.",
+    "huella": "bc1303c72356999463801c80b46e0ecd42a41ccc35de6433a4468b497717f12e"
+  },
+  {
+    "id": 950,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones siguen una escala razonable, diferenciada por fase en el enunciado.",
+    "fuente": "LOTC 37.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.3).",
+    "revision1": "Los órganos a los que el TC da traslado disponen de quince días para comparecer y alegar. El plazo de diez días de la audiencia ante el juez es previo, veinte y treinta no rigen este trámite.",
+    "revision2": "Los órganos a los que el TC da traslado cuentan con un plazo común improrrogable de quince días. Diez, veinte y treinta se presentan del mismo modo; treinta puede confundirse con el tope de resolución.",
+    "huella": "90a087de7dd17bbc39ac634168d020006ac266508f7cceb50dea52c5adc3c7eb"
+  },
+  {
+    "id": 951,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acota el efecto y usa categorías procesales comparables.",
+    "fuente": "CE 164.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 38.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayocho (LOTC art. 38.1; CE art. 164.1). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 (CE).",
+    "revision1": "La cosa juzgada es el efecto procesal pertinente. Eficacia general y alcance entre partes son planos distintos; mezcla de efectos y longitud delataban la clave.",
+    "revision2": "Cosa juzgada es el valor expresamente reconocido. Las sentencias también tienen efectos generales vinculatorios, de modo que el inciso negativo vuelve falsa la segunda opción. La clave de dos palabras destaca ante tres frases más largas.",
+    "huella": "f075947e35cb76d444848a374fbeef631832a24de9509d063a36d3ff31cba4ba"
+  },
+  {
+    "id": 952,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones distinguen hitos reales y el enunciado delimita expresamente la regla de la LOTC.",
+    "fuente": "LOTC 38.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709); CE 164.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayocho (LOTC art. 38.1; CE art. 164.1). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 (CE).",
+    "revision1": "El artículo 38.1 fija los efectos generales en la publicación. El día siguiente corresponde a la cosa juzgada constitucional; deliberación y notificación a partes no inician efectos generales.",
+    "revision2": "Los efectos generales se fechan en la publicación según el precepto preguntado; el momento inmediatamente posterior corresponde a la cosa juzgada constitucional. Deliberación y notificación son hitos verosímiles pero no el de efectos generales.",
+    "huella": "338a2d99ec7070ad9b5cd2a4700f46b3ec4b788b7ab433facce0fc15c265dcdd"
+  },
+  {
+    "id": 953,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituye exclusiones enfáticas por grupos institucionales comparables.",
+    "fuente": "LOTC 38.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayocho (LOTC art. 38.1).",
+    "revision1": "La vinculación abarca a todos los poderes públicos, no solo a cada actor. Las tres fórmulas originales con «Solo» hacían destacar la clave.",
+    "revision2": "La vinculación alcanza a todos los poderes públicos. Los jueces y el Parlamento están materialmente incluidos y las partes pueden verse vinculadas de otra forma, pero ninguna describe el alcance completo. El tres veces repetido «Solo» revela el patrón.",
+    "huella": "8d9a7be0f5031c48ed8a60f67ff6918c9b20fba284c4790d7f25caa47ecd53d1"
+  },
+  {
+    "id": 954,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Clave imprecisa para el supuesto general. Propuesta fuera de este procedimiento: usar «Al órgano judicial competente para decidir el proceso» como respuesta.",
+    "fuente": "LOTC 38.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayocho (LOTC art. 38.3).",
+    "revision1": "La ley señala al órgano judicial competente para resolver el proceso. Aunque habitualmente sea el promotor, el supuesto no garantiza identidad si se produce un cambio de competencia.",
+    "revision2": "El destinatario es el órgano judicial competente para resolver el proceso, como reconoce la explicación. Identificarlo con quien promovió la cuestión es un supuesto de hecho contingente y ninguna opción formula el requisito de competencia.",
+    "huella": "5437faa6a5538b04a2af00612108da5a1a8c84d98ea376d05199039fea1f8c16"
+  },
+  {
+    "id": 955,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Equilibra el sí y el no y conserva límites materiales plausibles.",
+    "fuente": "LOTC 39.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709); LOTC 84 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaynueve (LOTC art. 39.2).",
+    "revision1": "El tribunal puede acudir a cualquier precepto constitucional; el auto del juez y el título de la Constitución no limitan esa facultad. La audiencia por otros motivos tiene cauce propio.",
+    "revision2": "El fundamento puede ser cualquier precepto constitucional aun si no fue invocado. La modificación del auto y pertenecer al mismo título son restricciones inventadas. La única respuesta breve se elimina como pista si se equilibra.",
+    "huella": "2f593f8d48e8df45ebaf794b0775a31b9f39249ffb2e190c2c0d9a797b2223c9"
+  },
+  {
+    "id": 956,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue la regla legal de la modulación jurisprudencial y presenta consecuencias comparables.",
+    "fuente": "LOTC 39.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709); STC 45/1989 FJ 11 (https://www.boe.es/buscar/doc.php?id=BOE-T-1989-4943) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaynueve (LOTC art. 39.1). https://www.boe.es/buscar/doc.php?id=BOE-T-1989-4943 (STC 45/1989, FJ 11, alcance de los efectos).",
+    "revision1": "El artículo 39.1 establece nulidad como regla, con posibles extensiones por conexión. Suspensión e inaplicación particular no equivalen a ella, y la jurisprudencia admite modular el efecto.",
+    "revision2": "La nulidad es el efecto general declarado junto a la inconstitucionalidad y puede extenderse por conexión o consecuencia. Los otros efectos no corresponden a esta sentencia; la suspensión de cinco meses pertenece a un supuesto de impugnación gubernamental. Las opciones largas hacen destacar la fórmula breve.",
+    "huella": "731960efb404d0c83728c0568993339829c8fba24559290edd3402f2cc8a29c0"
+  },
+  {
+    "id": 957,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la regla y sus excepciones, con dos afirmativas y dos negativas.",
+    "fuente": "LOTC 40.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarenta (LOTC art. 40.1).",
+    "revision1": "La pregunta «en todos los casos» permite dos negaciones como respuestas superficiales. En su sentido completo solo es defendible la que reconoce excepciones penales y sancionadoras.",
+    "revision2": "La revisión excepcional no depende de la simple voluntad de parte ni es automática. El artículo admite revisar en materia penal o contencioso-administrativa sancionadora si la nulidad favorece a la persona sancionada. La expresión «en todos los casos» anticipa el no y «ni siquiera» señala la otra opción negativa.",
+    "huella": "2460be7fa4fa8dec12b1c2109fe28b51e0d60b72a43edce34a89c2281e08a6ef"
+  },
+  {
+    "id": 958,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta cuatro formulaciones con extensión parecida y recoge el límite de cosa juzgada.",
+    "fuente": "LOTC 40.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709); CE 161.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarenta (LOTC art. 40.2).",
+    "revision1": "La corrección jurisprudencial resulta de la doctrina de sentencias y autos constitucionales. La ratificación del Supremo y la reforma legislativa no son necesarias, y no se restringe al amparo.",
+    "revision2": "La jurisprudencia previa sobre las normas enjuiciadas se entiende corregida por la doctrina de las sentencias y autos constitucionales. No depende del Tribunal Supremo ni del legislador y alcanza a resoluciones distintas del amparo. «Modificar por doctrina» puede leerse como alterar directamente la norma.",
+    "huella": "f854d9057c8dc86c6027d8e3737776c03dfaaf1a65f2edae27c44bbd3f9e0960"
+  },
+  {
+    "id": 959,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores mantienen decisiones procesales próximas a la correcta.",
+    "fuente": "LOTC 37.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaysiete (LOTC art. 37.1).",
+    "revision1": "La falta de presupuestos procesales permite inadmitir por auto motivado, además del caso de falta notoria de fundamento. No es una decisión reservada a sentencia ni a providencia.",
+    "revision2": "La ausencia de condiciones procesales permite incoar un rechazo en admisión por auto motivado tras oír al Fiscal General. El distractor de notoria falta de fundamento alude al otro supuesto y las otras formas no son las legales.",
+    "huella": "a07b92a048100fcfb32e01d1cc498ccd05d52f66b51a6133bd43d933872b7bfd"
+  },
+  {
+    "id": 960,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Reemplaza la autorización parlamentaria y el plazo arbitrario por variantes sobre la infracción y la legitimación.",
+    "fuente": "LOTC 29.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709); LOTC 38.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintinueve (LOTC art. 29.2 y 38.2).",
+    "revision1": "La desestimación por forma no impide una cuestión en otro proceso. El requisito de otra aplicación de la norma evita confundir la regla con una impugnación abstracta reiterada.",
+    "revision2": "Desestimación por motivos formales no cierra una cuestión futura cuando la norma se aplique en otro proceso. Senado y plazo de tres años carecen de papel y «No» contrasta en longitud con todos los distractores.",
+    "huella": "a314a84f4239e4c166234044ff74413c31f11aac58b9e1f30b4b780cc2e0c874"
+  },
+  {
+    "id": 961,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclara que se pregunta por el tramo continuo, con distractores de otros tramos de derechos.",
+    "fuente": "CE 53.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 41.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno (LOTC art. 41.1; CE art. 53.2). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE).",
+    "revision1": "El tramo comprende igualdad y derechos de la sección primera; los intervalos 1–9, 31–38 y 140–158 no son ese núcleo. El artículo 30.2 es una adición puntual.",
+    "revision2": "La serie principal va de igualdad a petición, arts. 14–29. La objeción de conciencia está aparte en el 30.2. Los tramos 1–9, 31–38 y 140–158 son del mismo formato, aunque se pueden acercar para exigir recuerdo del límite exacto.",
+    "huella": "5a5318f3ee8231ef5450c8371d43ab2b07c39398236091ad9719c46f39cb73c6"
+  },
+  {
+    "id": 962,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Construye distractores con los otros contenidos reales del artículo 30.",
+    "fuente": "CE 30.2 y 53.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 41.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno (LOTC art. 41.1; CE arts. 30.2, 33, 35 y 53.2). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 (CE).",
+    "revision1": "La extensión del amparo solo alcanza la objeción de conciencia del 30.2. Las alternativas anteriores citaban materias ajenas al artículo 30 y se eliminaban por recuerdo del título.",
+    "revision2": "Solo la objeción de conciencia entre las opciones pertenece al art. 30. Quien conozca la ubicación puede contestar sin saber qué derecho fuera del tramo principal protege el amparo. Trabajo y propiedad son derechos distintos y contribuir es un deber.",
+    "huella": "20ad3ab0f0f83fcd414080770bb70777648265071c4f8d2b0f83ef93ae4aa058"
+  },
+  {
+    "id": 963,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara categorías amplias e introduce la distinción con actuaciones privadas.",
+    "fuente": "LOTC 41.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno (LOTC art. 41.2).",
+    "revision1": "La ley comprende Estado, comunidades y demás entes públicos, sus funcionarios y agentes. Las opciones originales reducían esta categoría a una sola institución o a particulares.",
+    "revision2": "La imputación abarca todo poder público y a sus funcionarios o agentes. Gobierno y Tribunal Supremo son subgrupos, los particulares en sí mismos quedan fuera y la única opción sin «Solo» anticipa la solución.",
+    "huella": "cf327a95b94ead99cbd0b2f32205f6fb86e3b8f9f60d61f5f5173df0b9751271"
+  },
+  {
+    "id": 964,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Expresa el derecho protegido como premisa y sustituye los foros ajenos por límites plausibles.",
+    "fuente": "LOTC 41.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709); LOTC 43.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno (LOTC art. 41.2). | Ley 29/1998, art. 30 (https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a30)",
+    "revision1": "La vía de hecho pública es origen posible de la vulneración. El Consejo de Estado no concede amparo, y escribir o formalizar la actuación no es un requisito de esa figura.",
+    "revision2": "Una vía de hecho pública es actuación susceptible de causar lesión protegible. La respuesta «Sí» es la única simple y el Consejo de Estado no tramita recursos de amparo. Tampoco una vía de hecho es una ley.",
+    "huella": "f67ca83243ef934da12b5d4ea55f4548f30feeffb3de6b3c359e1ed7f467b253"
+  },
+  {
+    "id": 965,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta un supuesto concreto de vulneración ajena al amparo y evita repetir la negación del enunciado.",
+    "fuente": "CE 53.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); LOTC 41.1 y 41.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno (LOTC art. 41.1 y 41.3; CE art. 53.2). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE).",
+    "revision1": "Los principios rectores no son autónomamente derechos protegidos mediante amparo. Agotar la vía judicial o acudir contra una actuación parlamentaria no altera el ámbito material.",
+    "revision2": "El amparo no cubre por sí solo vulneraciones ajenas al elenco constitucional. Los distractores presentan tres afirmaciones desiguales en ámbito y extensión y la clave es la única negación.",
+    "huella": "c5bfb59cc924730ff74abc82bd98a2579089ea1f237b4a4a06050b9963d91c10"
+  },
+  {
+    "id": 966,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Delimita el supuesto y enfrenta la clave a categorías legislativas con valor de ley.",
+    "fuente": "LOTC 42 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos (LOTC art. 42). | LOTC 27.2.d y f (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete)",
+    "revision1": "El artículo 42 exige actos o decisiones parlamentarios sin valor de ley y firmes según las normas internas. El Ejecutivo queda fuera de esta modalidad y determinados actos parlamentarios de trámite pueden generar ambigüedad.",
+    "revision2": "Son decisiones o actos parlamentarios firmes sin valor de ley que lesionen derechos susceptibles de amparo. Proyectos y leyes no cumplen el supuesto y el Ejecutivo ni siquiera es parlamentario, de modo que el último distractor se descarta sin aplicar la LOTC.",
+    "huella": "bda8dbc376cf806ab862c30680c254c67d2ac14e1a3d337037abad337a87cdc2"
+  }
+]
