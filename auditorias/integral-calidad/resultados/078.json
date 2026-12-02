@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2909,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Centro el enunciado en la primera votación de una reforma ordinaria y sustituyo opciones ajenas al procedimiento por combinaciones de mayorías constitucionales plausibles.",
+    "fuente": "Constitución Española, art. 167.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1)",
+    "revision1": "El artículo 167.1 exige tres quintos por separado. La vía con dos tercios del Congreso y mayoría absoluta del Senado pertenece al apartado 2. Dos tercios de cada una remite al artículo 168, y la mayoría absoluta de ambas es insuficiente.",
+    "revision2": "En la primera vía ordinaria votan ambas Cámaras con tres quintos cada una. Dos tercios de sólo el Congreso omiten al Senado; las diputaciones autonómicas no intervienen en esta aprobación y mayoría absoluta más simple es insuficiente.",
+    "huella": "f35391ed9f1a66fea1a0fc457dbf30837e992088d1d8d0a0d35e66b76c820698"
+  },
+  {
+    "id": 2910,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por la composición de la comisión en el supuesto de desacuerdo y sustituyo las opciones extremas por repartos plausibles entre las Cámaras.",
+    "fuente": "Constitución Española, art. 167.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1)",
+    "revision1": "Hay igual número de diputados y senadores. Una composición exclusiva o una representación desigual incumplen el artículo.",
+    "revision2": "La comisión conciliadora se integra paritariamente por diputados y senadores y presenta un texto a las dos Cámaras. No se integra por una sola Cámara ni por ministros y magistrados. La paridad y la procedencia parlamentaria deben figurar juntas.",
+    "huella": "e4cb4be4d17e8ee40524fbc7dd236af9863ae7272ccd2fdc0d6dc1d67fe39e80"
+  },
+  {
+    "id": 2911,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que la vía subsidiaria se abre cuando la reforma no se aprueba conforme al apartado 1. Comparo combinaciones que intercambian umbrales entre ambas Cámaras.",
+    "fuente": "Constitución Española, art. 167.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 2)",
+    "revision1": "El Senado ha de haber aprobado por mayoría absoluta y el Congreso puede aprobar por dos tercios. La inversión de umbrales, tres quintos de cada Cámara y una mayoría simple senatorial no corresponden a esta vía.",
+    "revision2": "Si la vía del 167.1 no permite aprobar, el art. 167.2 permite hacerlo al Congreso por dos tercios siempre que el texto haya obtenido mayoría absoluta del Senado. Las tres alternativas débiles usan un umbral del Congreso que no alcanza dos tercios.",
+    "huella": "c75c22b02c1cff26438d3016c6b4e85be13076abd8148d240b004a22a8bb2c78"
+  },
+  {
+    "id": 2912,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Construyo alternativas paralelas en sujetos y plazos. La consulta resulta obligatoria por solicitud parlamentaria suficiente dentro de los quince días posteriores a la aprobación.",
+    "fuente": "Constitución Española, art. 167.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3)",
+    "revision1": "Una décima parte de cualquiera de las Cámaras puede solicitar la consulta en plazo. La sola aprobación de la reforma no la hace preceptiva. Ni el Gobierno ni las comunidades activan este trámite.",
+    "revision2": "Tras la aprobación por las Cortes, una décima parte de los miembros de cualquiera de las Cámaras puede solicitar la ratificación dentro de quince días. No la activan por sí solas las comunidades autónomas, la mayoría del Congreso ni una petición del Gobierno tras la sanción. La respuesta extensa destaca.",
+    "huella": "b9c4f44adeb6a069cf38db7d6a05656e250b07e30fbc78365a23e8dae5167ed1"
+  },
+  {
+    "id": 2913,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el único supuesto impeditivo y comparo situaciones de funcionamiento constitucional de las Cortes, el Gobierno y el presupuesto.",
+    "fuente": "Constitución Española, art. 169 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169) y Constitución Española, art. 116 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (art. 169); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (estados de alarma, excepción y sitio)",
+    "revision1": "El artículo 169 remite a los estados de alarma, excepción y sitio y añade el tiempo de guerra. La minoría, la prórroga presupuestaria y una sesión extraordinaria quedan fuera de ese límite.",
+    "revision2": "El art. 169 impide iniciar la reforma durante cualquiera de los tres estados del 116, además de en tiempo de guerra. No enumera disolución del Parlamento Europeo, Gobierno en minoría o aprobación de los PGE.",
+    "huella": "29de9e90bf898bc2b4c5b55b9778fbf36265342ef3267fba6d605ee051d2092f"
+  },
+  {
+    "id": 2914,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo el supuesto temporal y equilibro alternativas afirmativas y negativas. Ninguna regla de mayoría ni de procedimiento levanta la prohibición.",
+    "fuente": "Constitución Española, art. 169 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (art. 169); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (referéndum consultivo)",
+    "revision1": "La Constitución prohíbe iniciar la reforma en tiempo de guerra. El supuesto no se supedita a conformidad de las Cámaras ni habilita una revisión parcial.",
+    "revision2": "El tiempo de guerra impide iniciar una reforma. Ni consulta previa, ni mayoría simple, ni el Título Preliminar crean excepciones. La opción negativa es visible frente a tres afirmativas.",
+    "huella": "125ff2bf71245d2cf09bbc1b66ea644ab983a5f01a1826779f3cdf646708ac92"
+  },
+  {
+    "id": 2915,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto a la redacción del límite del artículo 169 para evitar resolver en abstracto una cuestión doctrinal sobre el curso de un procedimiento previo. Mantengo distractores que compiten sobre el alcance temporal.",
+    "fuente": "Constitución Española, art. 169 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169) y Constitución Española, art. 116 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (tenor literal del art. 169); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (estado de alarma)",
+    "revision1": "El artículo se refiere expresamente a la iniciación y no contiene una regla literal sobre continuación. Tampoco prevé que el procedimiento cambie de vía, se suspenda por mandato expreso del artículo o que se anulen actos ya realizados.",
+    "revision2": "La norma se limita literalmente a impedir el inicio, por lo que la clave no afirma que exista un derecho automático a proseguir. No suprime el Senado, no convierte el procedimiento y no ordena anular trámites ya celebrados. Los distractores actuales no compiten con la lectura literal.",
+    "huella": "4cfb84dfd026b8a31c1fd89ee1211ed0137c97797879514c1218853c8d607e1f"
+  },
+  {
+    "id": 2916,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Utilizo cuatro modificaciones aisladas de artículos. Los artículos 1, 16 y 56 se integran respectivamente en el título preliminar, la sección 1.ª del capítulo II del título I y el título II.",
+    "fuente": "Constitución Española, art. 168.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168), Constitución Española, art. 167 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) y Constitución Española, art. 16 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (Título I, capítulo II, sección primera); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (Título VII)",
+    "revision1": "El artículo 135 pertenece al título VII. El artículo 16 se encuentra en la sección 1.ª del capítulo II del título I. El título preliminar y el título II también figuran en el artículo 168.1.",
+    "revision2": "El Título Preliminar, el Título II y la sección primera del capítulo II del Título I, donde se encuentra el art. 16, activan el procedimiento agravado. Una modificación aislada del art. 135 del Título VII no está incluida.",
+    "huella": "36277ad891ec407a81ca96c325fa14f690b78b4213348c9ad425e3f8b202570a"
+  },
+  {
+    "id": 2917,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo las cuatro reformas como alternativas homogéneas y preciso el cambio constitucional, sus condiciones y su alcance municipal.",
+    "fuente": "BOE, reforma del artículo 13.2 de 27 de agosto de 1992 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403) | https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403 (reforma de 27 de agosto de 1992, artículo único y preámbulo); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 (art. 13.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (historial de reformas)",
+    "revision1": "En 1992 se amplió la salvedad de sufragio municipal al pasivo. Las reformas de 2011, 2024 y 2026 regularon estabilidad presupuestaria, discapacidad y circunscripciones senatoriales, respectivamente.",
+    "revision2": "La reforma de 1992 añadió el sufragio pasivo a la excepción municipal sujeta a reciprocidad. La del 69.3 protege una circunscripción senatorial insular, la del 49 regula discapacidad y la del 135, estabilidad presupuestaria. Las cuatro citas son reformas reales.",
+    "huella": "94e7d2fbe8a6571d5d62929654d8d80ad5760ba688117edf41c0e5955edfe0f0"
+  },
+  {
+    "id": 2918,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo el objeto de la reforma y sustituyo alternativas de otras materias por otros posibles cambios de Hacienda y del presupuesto.",
+    "fuente": "BOE, reforma del artículo 135 de 27 de septiembre de 2011 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210 (reforma de 27 de septiembre de 2011, preámbulo y artículo único); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (art. 135)",
+    "revision1": "La reforma consagró la estabilidad presupuestaria y reguló déficit y deuda. El texto no reorganizó el Tribunal de Cuentas, cambió el tipo de ley presupuestaria ni amplió la potestad tributaria autonómica.",
+    "revision2": "El preámbulo describe el refuerzo de la estabilidad presupuestaria y el artículo incorpora reglas de déficit y deuda. No se modifica la composición del TC ni la unidad nacional; el sufragio pasivo corresponde al art. 13.2 y a la reforma de 1992.",
+    "huella": "b20c52caadc15221c80c621caf1b00ab485050cc2da9aa603c3323a6c21c0ef8"
+  },
+  {
+    "id": 2919,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo el tema material de la reforma y sustituyo opciones de otros títulos por materias del mismo capítulo constitucional.",
+    "fuente": "BOE, reforma del artículo 49 de 15 de febrero de 2024 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 (reforma de 15 de febrero de 2024, preámbulo y artículo único); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 (texto vigente)",
+    "revision1": "Se reformaron los derechos, la autonomía y la inclusión de personas con discapacidad. La protección a las personas mayores, la participación juvenil y los derechos de consumidores corresponden a otros preceptos.",
+    "revision2": "La reforma de 2024 actualizó el ejercicio efectivo de derechos, autonomía e inclusión de las personas con discapacidad. El art. 1.1 contiene los valores, el 57 regula la sucesión y el 69 la representación senatorial.",
+    "huella": "5d3ac07156a525e079e9b49c574b8e84a624ac74393c9ece3357940299ddffdd"
+  },
+  {
+    "id": 2920,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo la referencia específica a Maastricht y retiro «exclusivamente» de un distractor. La explicación identifica el obstáculo constitucional exacto.",
+    "fuente": "BOE, reforma del artículo 13.2 de 27 de agosto de 1992 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403) y Tribunal Constitucional, Declaración de 1 de julio de 1992, requerimiento 1236/1992, fundamentos jurídicos y declaración (https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448) | https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403 (preámbulo y artículo único, art. 13.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (historial de reformas y declaración de 1 de julio de 1992)",
+    "revision1": "La incompatibilidad afectaba al sufragio municipal pasivo de ciudadanos comunitarios. La reforma de 1992 modificó el artículo 13.2, mientras que las otras tres reformas versan sobre materias distintas.",
+    "revision2": "En 1992 se añadió el sufragio pasivo municipal para adaptar la Constitución al Tratado de Maastricht. La de 2011 trata estabilidad presupuestaria y tiene una dimensión europea distinta; la de 2024 va sobre discapacidad y la de 2026 sobre escaños insulares.",
+    "huella": "694fc1a870f130730d126edcba4733b1edf42e913e3dc010123e7b1b51964fc4"
+  },
+  {
+    "id": 2921,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hago paralelas las alternativas de reformas aisladas, pares y ninguna. La explicación indica el procedimiento seguido por cada reforma.",
+    "fuente": "Congreso de los Diputados, La Constitución y su reforma ordinaria, reformas de 1992, 2011 y 2024 (https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/) y BOCG XV, Congreso, serie B, núm. 6-8, tramitación de la reforma del artículo 69.3 (https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-8.PDF) | https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (apartado de reformas, cuatro por art. 167); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (procedimiento ordinario); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (procedimiento agravado)",
+    "revision1": "Los expedientes muestran que las cuatro siguieron el artículo 167. Ninguna afectó a las partes protegidas por el artículo 168.1.",
+    "revision2": "El Congreso documenta que las cuatro reformas de 1992, 2011, 2024 y 2026 siguieron el art. 167. Ninguna alternativa que atribuya al agravado 1992, 2011, ni las dos últimas es correcta.",
+    "huella": "2dd02ceb0aa6c0205117c27dd0d166ff0608cde1674a092a35d7dc677b253323"
+  },
+  {
+    "id": 2922,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Comparo la publicación oficial con otras formas de dar noticia de normas y proyectos. La explicación distingue el momento de publicación oficial y el de entrada en vigor.",
+    "fuente": "Constitución Española, art. 9.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9) y Código Civil, art. 2.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (art. 9.3); https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a2 (Código Civil, art. 2.1)",
+    "revision1": "La publicación oficial desarrolla la publicidad. Jerarquía, irretroactividad e interdicción de arbitrariedad son garantías distintas que también aparecen en el artículo.",
+    "revision2": "La publicación oficial da conocimiento y se vincula a la entrada en vigor. Las opciones de secreto general, eficacia automática sin publicación y supresión de boletines contradicen la garantía o impiden instrumentarla.",
+    "huella": "893d174649f1d9d4f6dd7b2bcc3cf2f4ba4e069d19bf5e249d50d6aa99ab557a"
+  },
+  {
+    "id": 2923,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uso cuatro formulaciones comparables de la relación entre igualdad formal y deberes de los poderes públicos.",
+    "fuente": "Constitución Española, art. 9.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9) y Constitución Española, art. 14 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (art. 9.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (art. 14)",
+    "revision1": "El artículo 9.2 impone promover igualdad efectiva, remover obstáculos y facilitar la participación. Ni limita el mandato a la legislación ni lo hace depender de una discriminación previa declarada.",
+    "revision2": "El mandato de promover igualdad real y efectiva y remover obstáculos complementa la igualdad formal y prohibición de discriminación. No restringe la garantía a cargos, no bloquea la actuación pública ni deroga el art. 14.",
+    "huella": "0b6386e606f651700c853418d4058d44a8bd0cde66902a5fbe36cfb8d8422472"
+  },
+  {
+    "id": 2924,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Alineo las alternativas en torno a quién es titular de soberanía y quién tiene derecho de autonomía, preservando la diferencia de categorías.",
+    "fuente": "Constitución Española, art. 1.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1), Constitución Española, art. 2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2) y Tribunal Constitucional, STC 4/1981, FJ 3 (https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (art. 2)",
+    "revision1": "El pueblo español es titular de la soberanía nacional. Las nacionalidades y regiones tienen derecho a la autonomía, sin que ello equivalga a soberanía. Ni las Cortes, ni los gobiernos ni las autonomías ostentan soberanía propia.",
+    "revision2": "La soberanía pertenece al pueblo español y la autonomía se reconoce a nacionalidades y regiones. Ni el Congreso es titular de soberanía ni la autonomía equivale a soberanía nacional propia o potestad constituyente territorial. La clave actual es la única alternativa larga que contrasta ambos conceptos de forma completa.",
+    "huella": "15318b9cee0e5fe72b306a34a2fdb632040be5af1ff8521e856925eb3c0a7791"
+  },
+  {
+    "id": 2925,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Planteo un caso sin repetir en el enunciado la expresión de la clave y confronto efectos jurídicos del resultado.",
+    "fuente": "Constitución Española, art. 167.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) y Constitución Española, art. 168.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.3)",
+    "revision1": "Un voto negativo no cumple el requisito de ratificación. La aprobación previa, la sanción y una repetición automática de la consulta no suplen ese resultado.",
+    "revision2": "El rechazo impide satisfacer el requisito de ratificación. La aprobación previa, la sanción y un real decreto no sustituyen esa condición. El original repite «ratificación» en la pregunta y la clave.",
+    "huella": "3df9d0d8bee335e2f57fca24abd68a7165acd3bc6b4300225b90bbd139e0fbc2"
+  },
+  {
+    "id": 2926,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico la clasificación como doctrinal y cito el apartado didáctico accesible que atribuye ese carácter a la Constitución de 1978 por sus antecedentes internos y externos. Distingo otras clasificaciones constitucionales en los distractores.",
+    "fuente": "Euroinnova, Tema 1 del temario de servicios generales de la Xunta de Galicia, p. 10, epígrafe de influencias (https://www.euroinnova.com/pdfs-oposiciones/muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf#page=10) | https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html (Sistema constitucional español, apartados de influencias históricas y del constitucionalismo europeo); https://tesiunamdocumentos.dgb.unam.mx/ptd2012/agosto/0683048/0683048.pdf#page=45 (UNAM, definición doctrinal y fuente Loewenstein)",
+    "revision1": "El apartado identifica influencias históricas españolas y europeas de posguerra en una Constitución derivada. La expresión no describe codificación, rigidez o procedimiento de ratificación.",
+    "revision2": "En la clasificación doctrinal, una constitución derivada adapta modelos ya existentes. Ni la ausencia de derechos, ni la copia íntegra, ni la forma de aprobación por decreto definen ese concepto. La fuente universitaria documenta las influencias de la CE, sin depender de un temario anónimo.",
+    "huella": "4bd8d1f8c7616566f155c8419cc07841795862c1c9c8bd2b14f80db16225a618"
+  },
+  {
+    "id": 2927,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Fundamento la influencia en un estudio publicado por el CEPC y describo los dos rasgos alemanes que la identifican. Uso cuatro textos europeos reales próximos a la posguerra.",
+    "fuente": "Alfonso Fernández-Miranda Campoamor, «El Estado social», Revista Española de Derecho Constitucional, núm. 69, p. 152 (https://www.cepc.gob.es/sites/default/files/2021-12/25689redc069137.pdf#page=14) y Constitución Española, art. 1.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) | https://www.bundestag.de/resource/blob/658022/160ce346b7f4d14f05fcbf8080a60fc0/flyer_ley_fundamental_pdf.pdf (Bundestag, Ley Fundamental de 1949, arts. 20.1 y 28.1); https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html (influencias europeas, Estado social y democrático); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.1)",
+    "revision1": "El estudio vincula la fórmula española con los artículos 20.1 y 28.1 de la Ley Fundamental alemana. Los otros textos no contienen esa combinación específica referida a la federación y sus Estados federados.",
+    "revision2": "La Ley Fundamental de Bonn es el antecedente comparado señalado, con un Estado democrático y social en su art. 20.1. Los textos estadounidense, soviético y japonés no son la fuente identificada de esa cláusula en esta comparación. Los tres «en exclusiva» entregan la clave visualmente.",
+    "huella": "33bb1a53c77211f70c9d00ca02736080433bccbe1f8ffe2e41ec92b0bf79c1d3"
+  },
+  {
+    "id": 2928,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto la influencia al modelo regional de estatutos ordinarios y especiales y sustituyo fechas ficticias y textos posteriores por alternativas europeas reales.",
+    "fuente": "CEPC, «Italia y España: influencias y dinámica constitucional», apartado territorial (https://www.cepc.gob.es/blog/italia-y-espa%C3%B1a-influencias-y-din%C3%A1mica-constitucional) y Euroinnova, Tema 1 del temario de servicios generales de la Xunta de Galicia, p. 10, epígrafe de influencias (https://www.euroinnova.com/pdfs-oposiciones/muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf#page=10) | https://www.cepc.gob.es/blog/italia-y-espa%C3%B1a-influencias-y-din%C3%A1mica-constitucional (CEPC, influencias en organización territorial); https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html (regionalismo italiano e influencia en España); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Título VIII)",
+    "revision1": "La Constitución italiana de 1947 configuró el antecedente regional identificado. Los otros textos no son el ejemplo de regiones ordinarias y especiales que contrasta el estudio.",
+    "revision2": "El regionalismo de la Constitución italiana, aprobada en 1947 y vigente desde 1948, figura entre los antecedentes de la fórmula autonómica. Una constitución británica codificada de 1978 no existe; EE. UU. tiene modelo federal y la fecha suiza de 1999 es posterior.",
+    "huella": "61986fafe4642f68bb1a017a3d9e8973f85e3b6fbdcdb56c3ed20100a0c83cc3"
+  },
+  {
+    "id": 2929,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Ambas lecturas confirman la influencia del Consiglio superiore della magistratura italiano, documentado por el CEPC y por el artículo 104 de la Constitución de Italia. El literal protegido dice «Consejo General de la Magistratura» y confunde el nombre con el del órgano español. Propuesta para resolver el bloqueo: «¿Qué órgano italiano sirvió de ejemplo para configurar el órgano de gobierno del Poder Judicial español?», con la opción «El Consejo Superior de la Magistratura italiano» en la posición original. El cambio del literal requiere autorización.",
+    "fuente": "CEPC, «Italia y España: influencias y dinámica constitucional», apartado sobre el Poder Judicial (https://www.cepc.gob.es/blog/italia-y-espa%C3%B1a-influencias-y-din%C3%A1mica-constitucional) | https://www.senato.it/sites/default/files/media-documents/Costituzione_novembre_2021.pdf (Senado italiano, art. 104, Consiglio superiore della magistratura); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a122 (art. 122.2, CGPJ); https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html (influencias europeas, antecedente italiano)",
+    "revision1": "La influencia italiana queda acreditada, pero el órgano de la clave utiliza una denominación errónea. El Consejo Constitucional francés, el Consejo de Estado portugués y el Tribunal Federal alemán tampoco son el órgano italiano ni el precedente identificado.",
+    "revision2": "La institución italiana es el Consiglio superiore della magistratura, en castellano Consejo Superior de la Magistratura. La clave le atribuye la denominación «Consejo General», que no es el nombre italiano. El Consejo Constitucional francés, el Consejo de Estado portugués y un tribunal federal alemán tampoco son ese antecedente.",
+    "huella": "b2f95bf2d3c0ff7e42fdf19e7403509ad9cbfc2e4b87f9c9261c413d2825e102"
+  },
+  {
+    "id": 2930,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto la referencia portuguesa a materias que su Constitución configuró como derechos sociales y que el texto español recoge como principios. Elimino opciones ficticias y expresiones de exclusividad.",
+    "fuente": "Universitat Oberta de Catalunya, Sistema constitucional español, sección sobre el proceso constituyente e influencias (https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html) y J. J. Gomes Canotilho, «Tomemos en serio los derechos económicos, sociales y culturales», Revista del Centro de Estudios Constitucionales, páginas 15–16 del PDF (https://www.cepc.gob.es/sites/default/files/2021-12/35267rcec01237.pdf#page=15) | https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html (influencia portuguesa de 1976 en derechos económicos, sociales y culturales); https://www.cepc.gob.es/sites/default/files/2023-04/40077redc12705fernandez-sanchez.html (comparación de derechos sociales); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Título I, capítulo III)",
+    "revision1": "El material universitario atribuye al texto portugués influencia en los derechos económicos, sociales y culturales. El estudio del CEPC distingue su formulación portuguesa como derechos y su tratamiento español en el capítulo III, con ejemplos como la Seguridad Social, protección de la familia y acceso a la cultura.",
+    "revision2": "El material docente universitario atribuye influencia a la Constitución portuguesa de 1976 en la ampliación de derechos económicos, sociales y culturales. El trabajo comparado distingue la técnica portuguesa de derechos de la redacción española en principios. Las opciones de Noruega, Reino Unido y Weimar no son la influencia portuguesa identificada. La británica citada no existe como texto de 1978 y «exclusivamente» devalúa dos distractores.",
+    "huella": "fe92abd57b5b81078010202fbd437e9da75bddf2c10feb3e410e210ff167ba56"
+  },
+  {
+    "id": 2931,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo «según el temario» por una pregunta histórica acotada al antecedente nórdico y comparo órganos de control plausibles.",
+    "fuente": "Defensor del Pueblo, El libro del Defensor del Pueblo, «El origen del Ombudsman» (https://www.defensordelpueblo.es/wp-content/uploads/2015/06/LDP_I_origen.pdf#page=28) y Constitución Española, art. 54 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54) | https://www.defensordelpueblo.es/wp-content/uploads/2015/06/LDP_I_origen.pdf#page=28 (Defensor del Pueblo, El libro del Defensor del Pueblo, origen histórico); https://constitucion.congreso.es/imprimir-articulo?numero=54 (sinopsis, Ombudsman); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (art. 54)",
+    "revision1": "El Ombudsman parlamentario sueco documenta el antecedente. La fiscalía y los órganos de fiscalización de cuentas o de asesoramiento ejecutivo no ejercen el papel del antecedente nórdico señalado.",
+    "revision2": "El antecedente nórdico es el Ombudsman, originado como comisionado parlamentario sueco en 1809. Fiscalía norteamericana, Tribunal de Cuentas italiano y Consejo Federal suizo representan instituciones de otra naturaleza.",
+    "huella": "53e8438b6841ab8577163ac2dd3a8a725d876f0b87132f545efaf319a7db54df"
+  },
+  {
+    "id": 2932,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por el ejemplo concreto del país que instauró su Ombudsman parlamentario en 1809 y renovó su marco de gobierno parlamentario en 1974. La explicación distingue influencia comparada y reproducción íntegra.",
+    "fuente": "Euroinnova, Tema 1 del temario de servicios generales de la Xunta de Galicia, p. 10, epígrafe de influencias (https://www.euroinnova.com/pdfs-oposiciones/muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf#page=10), Universitat Oberta de Catalunya, Sistema constitucional español, sección sobre el proceso constituyente e influencias (https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html), Defensor del Pueblo, El libro del Defensor del Pueblo, «El origen del Ombudsman» (https://www.defensordelpueblo.es/wp-content/uploads/2015/06/LDP_I_origen.pdf#page=28) y Parlamento de Suecia, «The Instrument of Government – 50 years» (https://www.riksdagen.se/en/how-the-riksdag-works/the-history-of-the-riksdag/the-instrument-of-government-50-years/) | https://www.defensordelpueblo.es/wp-content/uploads/2015/06/LDP_I_origen.pdf#page=28 (antecedente sueco, Constitución de 1809); https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html (influencia escandinava en monarquía y Ombudsman); https://www.derechoconstitucional.es/2012/10/influencia-monarquias-nordicas-en-la-constitucion-de-1978.html (influencia sueca en función regia, art. 62.g)",
+    "revision1": "El material identificado atribuye influencias suecas en Corona y Defensor del Pueblo. La historia del Defensor documenta el Ombudsman en 1809 y el parlamento sueco confirma el nuevo papel de la Corona con su instrumento de gobierno de 1974.",
+    "revision2": "La Constitución sueca de 1809 introdujo el Ombudsman y la tradición constitucional sueca es referente nórdico para aspectos de la Corona. No se debe presentar la misma norma de 1809 como fuente directa de todas las funciones regias españolas. EE. UU. y Alemania son repúblicas; Bélgica tiene Corona, pero no es el origen del Ombudsman. La opción de Alemania y la belga presentan «exclusivamente» como señal.",
+    "huella": "8cbc54a2f8ed1f6e0eb153200473ec5202bed1626622de224490900785557680"
+  },
+  {
+    "id": 2933,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la pregunta gramaticalmente confusa por un mecanismo concreto de estabilidad del Gobierno y comparo alternativas europeas parlamentarias con figuras de jefe de Gobierno.",
+    "fuente": "Universitat Oberta de Catalunya, Sistema constitucional español, sección sobre el proceso constituyente e influencias (https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html), Constitución Española, art. 113.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113) y Ministerio Federal de Justicia de Alemania, Ley Fundamental, art. 67 (https://www.gesetze-im-internet.de/gg/art_67.html) | https://www.cepc.gob.es/sites/default/files/2021-12/3822906mateos-y-de-cabo.html (trabajo académico CEPC, modelo español y comparación con el canciller); https://www.bundestag.de/resource/blob/658022/160ce346b7f4d14f05fcbf8080a60fc0/flyer_ley_fundamental_pdf.pdf (arts. 63 y 67, Canciller Federal y censura constructiva); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (investidura); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (moción de censura)",
+    "revision1": "El artículo 67 une censura y elección de sucesor del canciller. La doctrina consultada vincula esta figura al parlamentarismo español y el artículo 113 exige candidato alternativo. Ninguno de los otros textos es el antecedente alemán.",
+    "revision2": "El modelo alemán de elección parlamentaria del Canciller y censura constructiva es un referente español de estabilidad gubernamental. El sistema ruso, la presidencia rotatoria suiza y una organización militar imperial no describen esos mecanismos. El original identifica Alemania y comete una inversión sintáctica.",
+    "huella": "e59bf13302d9290465151d8bc065d00df7e99e01ae02b7fc9dcbdfdd07b8676b"
+  },
+  {
+    "id": 2934,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Vinculo titularidad popular y distribución funcional a artículos concretos y uso cuatro descripciones comparables del diseño institucional.",
+    "fuente": "Constitución Española, art. 1.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1), Constitución Española, art. 66.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66), Constitución Española, art. 97 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97) y Constitución Española, art. 117.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (art. 66.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (función ejecutiva); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (potestad jurisdiccional)",
+    "revision1": "La soberanía nacional corresponde al pueblo y la Constitución atribuye las funciones legislativa, ejecutiva y judicial a órganos distintos. Ni el Gobierno, ni las Cortes ni los entes territoriales concentran las funciones y la soberanía.",
+    "revision2": "La CE sitúa la soberanía en el pueblo español y diferencia funciones legislativa, ejecutiva y judicial. Ni las concentra en el Gobierno, ni convierte la judicatura en órgano ejecutivo, ni atribuye soberanía separada a los territorios. La clave sola contiene un par de rasgos razonables.",
+    "huella": "bf0febca77128efc7efaad12915100e571a1c7a51f3f98be5dacde8ebb3a397f"
+  },
+  {
+    "id": 2935,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que la pregunta se refiere a la potestad legislativa del Estado y uso dos órganos jurisdiccionales o de gobierno y una de las dos Cámaras como alternativas.",
+    "fuente": "Constitución Española, art. 66.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (art. 66.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (función ejecutiva); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a122 (gobierno judicial); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (competencias del TC)",
+    "revision1": "La Constitución se la atribuye a las Cortes Generales. El Senado forma parte de ellas, pero no ejerce en exclusiva esa potestad. Ni el Tribunal Constitucional ni el Consejo de Ministros son el titular del artículo 66.2.",
+    "revision2": "El art. 66.2 atribuye la potestad legislativa del Estado a las Cortes. TC ejerce jurisdicción constitucional, CGPJ gobierna el poder judicial y Consejo de Ministros es órgano de Gobierno. «Encarna» puede sustituirse por la competencia precisa.",
+    "huella": "684b04bbe10557e780dea75d9b3eff6fffbb343e8e91826a518bfb7b9eb0914a"
+  },
+  {
+    "id": 2936,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el vínculo entre función ejecutiva y dirección política y reemplazo órganos del control financiero o consultivo por instituciones cercanas al Gobierno.",
+    "fuente": "Constitución Española, art. 97 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (art. 97); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107 (Consejo de Estado); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136 (Tribunal de Cuentas); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 (Senado)",
+    "revision1": "El artículo 97 atribuye ambas funciones al Gobierno. El presidente dirige la acción del Gobierno y los ministros gestionan la suya, pero la atribución constitucional corresponde al Gobierno como órgano.",
+    "revision2": "La función ejecutiva y la dirección política interior y exterior se encomiendan al Gobierno. Tribunal de Cuentas fiscaliza, Consejo de Estado asesora y Senado es Cámara legislativa. «En exclusiva» rompe la simetría de las alternativas.",
+    "huella": "f885d7c6b1f6053df2c9103817cbf78d2b204141c256780f43da4da1906882b7"
+  },
+  {
+    "id": 2937,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Formulo un supuesto de instrucciones en el ejercicio jurisdiccional y uso garantías judiciales próximas, pero de diferente alcance.",
+    "fuente": "Constitución Española, art. 117.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (art. 117.1)",
+    "revision1": "La independencia impide someter la resolución judicial a instrucciones políticas. La inamovilidad protege el cargo, la responsabilidad se refiere a la actuación y la exclusividad atribuye el ejercicio de la potestad jurisdiccional.",
+    "revision2": "Jueces y magistrados son independientes y se someten al imperio de la ley. No responden políticamente ante el Congreso ni están subordinados al Gobierno o al Ministerio de Justicia en el ejercicio jurisdiccional. La respuesta es la única locución corta.",
+    "huella": "82430c6f197eab34338b2db6cf65be5aa2d3d9c876bc579864efea2c07500de1"
+  },
+  {
+    "id": 2938,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicito la referencia normativa y retiro la repetición de la palabra «símbolo» en el enunciado. Mantengo tres funciones institucionales distintas como distractores.",
+    "fuente": "Constitución Española, art. 56.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (art. 56.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (soberanía); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 (Presidencia de Cámaras); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (Gobierno)",
+    "revision1": "El artículo 56.1 define al Rey como símbolo de unidad y permanencia del Estado. No le otorga titularidad de soberanía, ni presidencia del Parlamento, ni dirección del Ejecutivo.",
+    "revision2": "La fórmula literal del 56.1 es símbolo de unidad y permanencia del Estado. La soberanía corresponde al pueblo, el Ejecutivo al Gobierno y las sesiones conjuntas a la Presidencia del Congreso. Las opciones son todas roles institucionales plausibles.",
+    "huella": "746eb23eebe0e504beab948c6c4a5f563bca3734d1c12754945f23d602eb6567"
+  },
+  {
+    "id": 2939,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Centro la cuestión en la relación del Rey con las instituciones internas y sustituyo opciones remotas por actuaciones constitucionales de otros órganos.",
+    "fuente": "Constitución Española, art. 56.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (art. 56.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (función de Gobierno); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (potestad jurisdiccional)",
+    "revision1": "El arbitraje y moderación del funcionamiento regular le corresponden al Rey. El Gobierno dirige la política, las Cortes controlan al Gobierno y el Tribunal Constitucional ejerce el control de constitucionalidad.",
+    "revision2": "El artículo 56.1 atribuye al Rey arbitrar y moderar el funcionamiento regular de instituciones. El presupuesto, la jurisdicción y los reglamentos autonómicos no son funciones personales del monarca. «Personalmente», «todas» y «por cuenta propia» delatan tres distractores.",
+    "huella": "1e6382a0aa840628991ba11f39294706be9703848536438cfb5c90cd86a761c8"
+  },
+  {
+    "id": 2940,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto quién presta el refrendo y quién asume la responsabilidad. Presento alternativas con las dos variables e incluyo cargos con intervención en casos concretos.",
+    "fuente": "Constitución Española, art. 56.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) y Constitución Española, art. 64 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 (art. 64.1 y 2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (art. 56.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65 (excepción art. 65.2)",
+    "revision1": "El presidente del Gobierno, los ministros competentes o el presidente del Congreso refrendan según el acto. Quien refrenda asume la responsabilidad.",
+    "revision2": "El refrendo corresponde al Presidente del Gobierno y, en su caso, a los ministros competentes, o a la Presidencia del Congreso en los supuestos tasados. Su titular asume responsabilidad. No refrendan presidentes autonómicos ni el Tribunal Supremo y para estos actos no basta la decisión del Rey. La pregunta actual repite el contenido de la clave.",
+    "huella": "3f98ef95a2248f63dac8720cb63a08df597a8d609a44554fe96c47568619d1f0"
+  },
+  {
+    "id": 2941,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Elimino del enunciado la palabra que repetía la clave y confronto estatutos de inviolabilidad, inmunidad y responsabilidad.",
+    "fuente": "Constitución Española, art. 56.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56), Constitución Española, art. 64.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64) y Constitución Española, art. 65.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (art. 56.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 (responsabilidad de los refrendantes); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65 (art. 65.2)",
+    "revision1": "La persona del Rey es inviolable y no responde por sus actos. No se le atribuye la inmunidad parlamentaria, no responde políticamente ante una Cámara y la Constitución no condiciona en esos términos su estatuto al refrendo.",
+    "revision2": "El art. 56.3 establece conjuntamente inviolabilidad e irresponsabilidad. No da al Rey potestad para dictar sentencias, aprobar leyes sin Cortes o incumplir la Constitución. La clave actual repite «inviolable» del enunciado y debe leerse como fórmula constitucional, sin inferir su alcance no preguntado.",
+    "huella": "ea0cb0fecb0f4a842734633acf925cf6be5d72b9e290136fc94a7bef07fff26b"
+  },
+  {
+    "id": 2942,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la pregunta histórica por el reparto constitucional de dirección y responsabilidad. Hago paralelas las alternativas para que todas indiquen quién dirige y ante quién responde.",
+    "fuente": "Constitución Española, art. 1.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1), Constitución Española, art. 56.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56), Constitución Española, art. 97 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97) y Constitución Española, art. 108 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (art. 1.3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (función del Rey); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (dirección política); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 (responsabilidad parlamentaria)",
+    "revision1": "La dirección corresponde al Gobierno y su responsabilidad política se exige ante el Congreso. Ni el Rey dirige la política ni el Senado es la Cámara ante la que el Gobierno responde solidariamente.",
+    "revision2": "El Gobierno dirige la política y responde solidariamente ante el Congreso en su gestión política. La jefatura no se elige por sufragio, el Rey no dispone de veto político general y el Senado no asume en exclusiva las funciones de Gobierno. «Histórico» es innecesario para la regla de funcionamiento.",
+    "huella": "76e2e876b3abf14b95fd5cf0866748e4e8fcc940219790bcf51eca48cae5ceba"
+  },
+  {
+    "id": 2943,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Formulo un criterio verificable de extensión por número de artículos. Comparo la posición del título I en el recuento en vez de mezclar estructura y reforma.",
+    "fuente": "Constitución Española, índice del texto consolidado y rúbricas (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (índice, Título I, arts. 10–55); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (estructura y número de artículos)",
+    "revision1": "El título I abarca los artículos 10 a 55, 46 en total. Los títulos III y VIII, por ejemplo, tienen 31 y 22 artículos. La comparación confirma que es el más extenso.",
+    "revision2": "El Título I contiene 46 artículos y es el más extenso. No es el más breve, se divide en capítulos y el procedimiento agravado no protege todo el Título I ni únicamente ese título. El criterio de extensión debe explicitarse.",
+    "huella": "c94ff16b776c373eb282af9d3e79f9a37b52842ed6711fa1e1335f2320e12924"
+  },
+  {
+    "id": 2944,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Relaciono las tres vías con los artículos 53.2 y 54 y sustituyo distractores remotos por combinaciones de órganos con funciones institucionales distintas.",
+    "fuente": "Constitución Española, art. 53.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) y Constitución Española, art. 54 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.2, tutela y amparo); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (art. 54, Defensor del Pueblo)",
+    "revision1": "La jurisdicción ordinaria tutela los derechos, el Tribunal Constitucional conoce del amparo en los supuestos previstos y el Defensor del Pueblo supervisa la Administración para defender los derechos del título I. Las otras opciones asignan al Tribunal Supremo el papel del Tribunal Constitucional, o a órganos de consulta o fiscalización un cometido que corresponde al Defensor.",
+    "revision2": "Los tribunales ordinarios tutelan los derechos en los supuestos del 53.2, en su caso puede haber amparo ante el TC y el Defensor del Pueblo supervisa la Administración para defender los derechos del título. Consejo de Ministros, Tribunal de Cuentas, Fuerzas Armadas, Senado y Consejo de Estado no forman el trío de tutelas del enunciado. Evitar atribuir a los tres el mismo alcance y a todos los derechos una misma vía.",
+    "huella": "2d29b3281329d42eeb90f5acda708078c9b580e6f57fe3b528dbcf2b4b24ae0f"
+  },
+  {
+    "id": 2945,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto las alternativas a ubicaciones dentro de la estructura del capítulo II y explico que su lugar fuera de las secciones no elimina la garantía reforzada.",
+    "fuente": "Constitución Española, índice del texto consolidado y rúbricas (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) y Constitución Española, art. 53.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (art. 14, entre rúbrica del capítulo II y sección 1.ª); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.2)",
+    "revision1": "El artículo 14 precede a la primera sección. No inicia ni cierra ninguna de ellas y tampoco queda después de la sección segunda.",
+    "revision2": "El art. 14 encabeza el capítulo II antes de la sección primera y por ello queda fuera de ambas secciones, aunque el art. 53.2 lo incluye expresamente en la tutela reforzada. No pertenece al capítulo III, no constituye el capítulo V y no integra la sección segunda. Si se pregunta por ubicación interna, las alternativas externas se descartan con la premisa.",
+    "huella": "c1b814e5005898d4df5e0de999876ad0e74a8e78506432114add3fafcb79ccd4"
+  },
+  {
+    "id": 2946,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado y las cuatro rúbricas constitucionales confrontan divisiones vecinas con el mismo formato. La explicación ya identifica los intervalos correspondientes.",
+    "fuente": "Constitución Española, índice del texto consolidado y rúbricas (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), capítulo II del título I, sección 1.ª | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Título I, capítulo II, rúbrica de la sección 1.ª y arts. 15–29)",
+    "revision1": "La sección 1.ª se titula «De los derechos fundamentales y de las libertades públicas». Las otras rúbricas corresponden a la sección 2.ª y a los capítulos IV y III del mismo título.",
+    "revision2": "La denominación se verifica en la rúbrica de la primera sección. Las otras tres pertenecen a la sección segunda y a los capítulos IV y III del mismo título. Todas son denominaciones constitucionales plausibles.",
+    "huella": "57e9c47fa516cae58d5a953532482314a91475d716c0ba1dcdd61dc8adc5f42f"
+  },
+  {
+    "id": 2947,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo enunciado y rúbricas de secciones y capítulos reales. Preciso en la explicación qué excepción admite el amparo en el ámbito de la segunda sección.",
+    "fuente": "Constitución Española, índice del texto consolidado y rúbricas (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), capítulo II del título I, sección 2.ª y Constitución Española, art. 53.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Título I, capítulo II, rúbrica de la sección 2.ª y arts. 30–38)",
+    "revision1": "La sección 2.ª comprende derechos y deberes de los ciudadanos. Los distractores corresponden al capítulo V, a la sección 1.ª y al capítulo I, respectivamente.",
+    "revision2": "La rúbrica de la sección segunda es «De los derechos y deberes de los ciudadanos». Suspensión corresponde al capítulo V, españoles y extranjeros al capítulo I y derechos fundamentales y libertades públicas a la sección primera. Las alternativas compiten en el mismo plano.",
+    "huella": "4d9412c9904e6e79a51a2b1303af55b25a3dddea94f62d1b5c92891727f7d20d"
+  },
+  {
+    "id": 2948,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por la enumeración completa y elimino la pista de incluir un título expreso entre las partes situadas fuera del articulado.",
+    "fuente": "Constitución Española, índice del texto consolidado y rúbricas (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), Preámbulo y disposiciones adicionales, transitorias, derogatoria y final | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (índice, Preámbulo y bloques finales); https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/ (estructura del texto constitucional)",
+    "revision1": "Fuera de los títulos y artículos se sitúan el preámbulo y las cuatro clases de disposiciones indicadas. Cada alternativa restante omite alguna de esas partes.",
+    "revision2": "El preámbulo y las cuatro categorías de disposiciones se encuentran fuera de los títulos y artículos. El Título Preliminar y el Título X sí forman parte de la ordenación, de modo que las otras tres alternativas no listan sólo elementos externos. Incluir títulos en todas las falsas crea una pauta.",
+    "huella": "57bf20af9344fa7c51e39ca1f329c9f9b1bf055645444e79b329e06235c07a6f"
+  }
+]

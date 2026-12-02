@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **2912 de 4104** preguntas activas. Se han aprobado **2802**, bloqueado **110** y reescrito **2518**. Quedan **1192** sin doble revisión consolidada.
+Doble revisión consolidada de **2952 de 4104** preguntas activas. Se han aprobado **2841**, bloqueado **111** y reescrito **2556**. Quedan **1152** sin doble revisión consolidada.
 
-El registro contiene **77 lotes consolidados**. El último según la cola es el **077**, hasta el ID **2908**.
+El registro contiene **78 lotes consolidados**. El último según la cola es el **078**, hasta el ID **2948**.
 
-El primer lote pendiente de consolidación es el **078** (Organización del Estado, Tema 1 · Constitución: estructura, contenido y reforma) y comienza en el ID **2909**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **079** (Organización del Estado, Tema 1 · Constitución: estructura, contenido y reforma) y comienza en el ID **2949**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -18,8 +18,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [078](en-curso/078-primera-lectura.json) | Primera | 10 de 40 | 2918 | ID 2919 |
-| [078](en-curso/078-segunda-lectura.json) | Segunda | 10 de 40 | 2918 | ID 2919 |
 | [079](en-curso/079-primera-lectura.json) | Primera | 20 de 40 | 2968 | ID 2969 |
 | [079](en-curso/079-segunda-lectura.json) | Segunda | 10 de 40 | 2958 | ID 2959 |
 
@@ -39,7 +37,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 135 | 8 | 0 | 132 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
-| Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 155 | 5 | 80 | 145 |
+| Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 194 | 6 | 40 | 183 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
@@ -130,6 +128,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [075](resultados/075.json) · 38 aprobadas, 2 bloqueadas, 30 reescritas. IDs reescritos 2465, 2466, 2467, 2468, 2470, 2471, 2472, 2473, 2474, 2475, 2476, 2478, 2481, 2485, 2486, 2487, 2490, 2493, 2494, 2495, 2637, 2638, 2639, 2821, 2822, 2823, 2824, 2825, 2826, 2827.
 - [076](resultados/076.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 2829, 2831, 2832, 2833, 2834, 2835, 2836, 2837, 2838, 2839, 2840, 2841, 2842, 2843, 2844, 2845, 2846, 2847, 2848, 2849, 2850, 2851, 2852, 2853, 2854, 2855, 2856, 2857, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2867, 2868.
 - [077](resultados/077.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2887, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2897, 2898, 2899, 2900, 2901, 2902, 2903, 2904, 2905, 2906, 2907, 2908.
+- [078](resultados/078.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 2909, 2910, 2911, 2912, 2913, 2914, 2915, 2916, 2917, 2918, 2919, 2920, 2921, 2922, 2923, 2924, 2925, 2926, 2927, 2928, 2930, 2931, 2932, 2933, 2934, 2935, 2936, 2937, 2938, 2939, 2940, 2941, 2942, 2943, 2944, 2945, 2947, 2948.
 
 ## Preguntas bloqueadas
 
@@ -243,6 +242,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 2491. El inciso «cuando llega a solicitarse» puede referir la pregunta a una solicitud válida ya presentada. En ese momento la celebración es obligatoria y ninguna opción combina ese carácter con la ratificación vinculante. Propuesta: «Según el artículo 167.3 CE, si se atiende a si es necesaria una solicitud parlamentaria y a los efectos del resultado, ¿qué carácter tiene el referéndum de la reforma ordinaria?». Explicar que lo facultativo es promover la consulta y que, si se solicita válidamente, debe celebrarse para la ratificación. Conservar «Facultativo y vinculante» y su posición. [Lote 075](resultados/075.json)
 - ID 2858. La expresión «hito electoral que siguió» no especifica el primer hito ni el carácter constituyente. Todas las opciones contienen acontecimientos posteriores a la Ley para la Reforma Política. Propuesta conservando clave e índice: preguntar «¿Qué comicios convocados para desarrollar la Ley para la Reforma Política eligieron a las Cortes que elaboraron la Constitución de 1978?» y explicar la convocatoria mediante el Real Decreto 679/1977. [Lote 076](resultados/076.json)
 - ID 2859. El Diario de Sesiones del Senado núm. 68 acredita que el Congreso ya había votado hacia las 12.30 mientras el Senado seguía deliberando antes de votar. La coincidencia del día y la concurrencia de los plenos separados no convierten los votos en simultáneos. Ninguna opción describe íntegramente lo sucedido. Propuesta fuera de este procedimiento: reformular la clave como «Mediante votaciones globales y separadas del Congreso y del Senado el 31 de octubre de 1978». [Lote 076](resultados/076.json)
+- ID 2929. Ambas lecturas confirman la influencia del Consiglio superiore della magistratura italiano, documentado por el CEPC y por el artículo 104 de la Constitución de Italia. El literal protegido dice «Consejo General de la Magistratura» y confunde el nombre con el del órgano español. Propuesta para resolver el bloqueo: «¿Qué órgano italiano sirvió de ejemplo para configurar el órgano de gobierno del Poder Judicial español?», con la opción «El Consejo Superior de la Magistratura italiano» en la posición original. El cambio del literal requiere autorización. [Lote 078](resultados/078.json)
 
 ## Fuentes consultadas
 
@@ -252,9 +252,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion](<https://blog.congreso.es/1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion/>) · 4 preguntas.
 - [6-de-diciembre-del-78](<https://blog.congreso.es/6-de-diciembre-del-78/>) · 1 pregunta.
 - [como-se-aprueban-las-leyes](<https://blog.congreso.es/como-se-aprueban-las-leyes/>) · 2 preguntas.
-- [constitucion-mas-longeva-fechas-datos](<https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/>) · 9 preguntas.
+- [constitucion-mas-longeva-fechas-datos](<https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/>) · 12 preguntas.
 - [es-el-turno-de-los-ciudadanos](<https://blog.congreso.es/es-el-turno-de-los-ciudadanos/>) · 3 preguntas.
-- [la-constitucion-y-su-reforma-ordinaria](<https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/>) · 2 preguntas.
+- [la-constitucion-y-su-reforma-ordinaria](<https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/>) · 3 preguntas.
 - [tenemos-proyecto-de-constitucion-2](<https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/>) · 9 preguntas.
 - [tramitacion-pge](<https://blog.congreso.es/tramitacion-pge/>) · 4 preguntas.
 - [PUB-DH-2020-184.pdf](<https://boe.es/biblioteca_juridica/pdf/PUB-DH-2020-184.pdf>) · 1 pregunta.
@@ -274,6 +274,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [detalle-articulo](<https://constitucion.congreso.es/detalle-articulo?numero=135>) · 1 pregunta.
 - [cons_1931.pdf](<https://constitucion.congreso.es/estaticos/pdf/historicas/cons_1931.pdf>) · 1 pregunta.
 - [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=167>) · 3 preguntas.
+- [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=54>) · 1 pregunta.
 - [plenos-congreso-senado](<https://constitucion.congreso.es/plenos-congreso-senado>) · 2 preguntas.
 - [GetDocumentByIdServlet](<https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=itSY260XTdpwdKFJbzX0qHbGTFRmxUUA5wIKCPPDJGlBfZ5CPcbQYAa%2BNl3UnYqvE8tgklG0EX7JvcEpFXvhUMid0SoCEtn4p%2BlHwJCETGxJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D>) · 1 pregunta.
 - [TFG__Garca_Daz_David.pdf](<https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf>) · 3 preguntas.
@@ -438,6 +439,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [Tribunal Constitucional, resolución 32080](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/32080>) · 1 pregunta.
 - [index.html](<https://infoelectoral.interior.gob.es/es/elecciones-celebradas/procesos-electorales/index.html?page=1&sort=date_asc>) · 1 pregunta.
 - [document.jsf](<https://juris.curia.europa.eu/juris/document/document.jsf?cid=509853&dir=&docid=310627&doclang=ES&mode=req&occ=first&pageIndex=0&part=1&text=>) · 1 pregunta.
+- [PID_00258345.html](<https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html>) · 7 preguntas.
 - [content](<https://oai.e-spacio.uned.es/server/api/core/bitstreams/35e3ae8f-7449-47b3-b930-6317ffb09e4e/content>) · 9 preguntas.
 - [pdf](<https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29>) · 2 preguntas.
 - [es](<https://op.europa.eu/webpub/com/abc-of-eu-law/es/>) · 2 preguntas.
@@ -447,6 +449,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [3110](<https://revistas.mjusticia.gob.es/index.php/ADC/article/download/3110/3110>) · 2 preguntas.
 - [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 8 preguntas.
 - [12170](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170>) · 2 preguntas.
+- [0683048.pdf](<https://tesiunamdocumentos.dgb.unam.mx/ptd2012/agosto/0683048/0683048.pdf>) · 1 pregunta.
 - [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
 - [showDetails.aspx](<https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164b5f>) · 1 pregunta.
 - [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
@@ -462,9 +465,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [R24628-24896.pdf](<https://www.boe.es/boe/dias/1989/08/01/pdfs/R24628-24896.pdf>) · 1 pregunta.
 - [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
-- [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
+- [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 25 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 828 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 866 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
@@ -534,7 +537,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1989-15618](<https://www.boe.es/buscar/doc.php?id=BOE-A-1989-15618>) · 2 preguntas.
 - [BOE-A-1990-18696](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696>) · 4 preguntas.
 - [BOE-A-1990-18696.](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696.>) · 1 pregunta.
-- [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 4 preguntas.
+- [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 6 preguntas.
 - [BOE-A-1994-28970](<https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970>) · 2 preguntas.
 - [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 18 preguntas.
 - [BOE-A-1995-8730](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8730>) · 10 preguntas.
@@ -613,7 +616,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2009-17492](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-17492>) · 1 pregunta.
 - [BOE-A-2009-18898](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898>) · 6 preguntas.
 - [BOE-A-2010-5208](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-5208>) · 1 pregunta.
-- [BOE-A-2011-15210](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210>) · 4 preguntas.
+- [BOE-A-2011-15210](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210>) · 5 preguntas.
 - [BOE-A-2012-2143](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-2143>) · 1 pregunta.
 - [BOE-A-2015-3439](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-3439>) · 1 pregunta.
 - [BOE-A-2018-9585](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585>) · 4 preguntas.
@@ -621,13 +624,15 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2022-17967](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17967>) · 1 pregunta.
 - [BOE-A-2023-14930](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14930>) · 2 preguntas.
 - [BOE-A-2023-6656](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656>) · 3 preguntas.
-- [BOE-A-2024-3099](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099>) · 10 preguntas.
+- [BOE-A-2024-3099](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099>) · 11 preguntas.
 - [BOE-A-2025-12404](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12404>) · 1 pregunta.
 - [BOE-A-2025-22784](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22784>) · 1 pregunta.
 - [BOE-A-2025-294](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-294>) · 1 pregunta.
 - [BOE-A-2025-7429](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429>) · 1 pregunta.
 - [BOE-A-2026-10881](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881>) · 13 preguntas.
 - [BOE-A-2026-11837](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11837>) · 1 pregunta.
+- [BOE-T-1981-4524](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524>) · 1 pregunta.
+- [BOE-T-1992-17448](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448>) · 1 pregunta.
 - [20260312](<https://www.boe.es/eli/es-an/l/2023/06/07/5/con/20260312>) · 2 preguntas.
 - [(1](<https://www.boe.es/eli/es/a/1982/07/14/(1>) · 1 pregunta.
 - [(1)](<https://www.boe.es/eli/es/ai/2011/03/25/%281%29>) · 1 pregunta.
@@ -648,11 +653,17 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [20240228](<https://www.boe.es/eli/es/rd/2001/04/04/349/con/20240228>) · 2 preguntas.
 - [(2)](<https://www.boe.es/eli/es/res/2018/07/20/%282%29>) · 9 preguntas.
 - [GMD-1918-251.pdf](<https://www.boe.es/gazeta/dias/1918/09/08/pdfs/GMD-1918-251.pdf>) · 1 pregunta.
+- [flyer_ley_fundamental_pdf.pdf](<https://www.bundestag.de/resource/blob/658022/160ce346b7f4d14f05fcbf8080a60fc0/flyer_ley_fundamental_pdf.pdf>) · 2 preguntas.
+- [italia-y-españa-influencias-y-dinámica-constitucional](<https://www.cepc.gob.es/blog/italia-y-espa%C3%B1a-influencias-y-din%C3%A1mica-constitucional>) · 2 preguntas.
 - [constituciones-flexibles-y-constituciones-rigidas-14](<https://www.cepc.gob.es/publicaciones/monografias/constituciones-flexibles-y-constituciones-rigidas-14>) · 2 preguntas.
 - [15777repne009073.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15777repne009073.pdf>) · 1 pregunta.
 - [15827repne013021.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf>) · 4 preguntas.
 - [25072redc035097.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25072redc035097.pdf>) · 2 preguntas.
 - [25382redc052015.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25382redc052015.pdf>) · 1 pregunta.
+- [25689redc069137.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25689redc069137.pdf>) · 1 pregunta.
+- [35267rcec01237.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/35267rcec01237.pdf>) · 1 pregunta.
+- [3822906mateos-y-de-cabo.html](<https://www.cepc.gob.es/sites/default/files/2021-12/3822906mateos-y-de-cabo.html>) · 1 pregunta.
+- [40077redc12705fernandez-sanchez.html](<https://www.cepc.gob.es/sites/default/files/2023-04/40077redc12705fernandez-sanchez.html>) · 1 pregunta.
 - [count-richard-n.-coudenhove-kalergi-and-the-council-of-europe](<https://www.coe.int/en/web/documents-records-archives-information/count-richard-n.-coudenhove-kalergi-and-the-council-of-europe>) · 1 pregunta.
 - [timeline-1948](<https://www.coe.int/en/web/documents-records-archives-information/timeline-1948>) · 2 preguntas.
 - [busqueda-de-iniciativas](<https://www.congreso.es/ca/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
@@ -672,7 +683,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [S_1978_067.PDF](<https://www.congreso.es/public_oficiales/L0/SEN/DS/S_1978_067.PDF>) · 1 pregunta.
 - [S_1978_068.PDF](<https://www.congreso.es/public_oficiales/L0/SEN/DS/S_1978_068.PDF>) · 1 pregunta.
 - [BOCG-15-B-6-5.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-5.PDF>) · 1 pregunta.
-- [BOCG-15-B-6-8.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-8.PDF>) · 2 preguntas.
+- [BOCG-15-B-6-8.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-8.PDF>) · 3 preguntas.
 - [DSCD-15-PL-175.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-175.PDF>) · 1 pregunta.
 - [IIIB024F.PDF](<https://www.congreso.es/public_oficiales/L4/SEN/BOCG/IIIB/IIIB024F.PDF>) · 1 pregunta.
 - [lasconstituyentes_Filmar.pdf](<https://www.congreso.es/webpublica/estudios/lasconstituyentes_Filmar.pdf>) · 3 preguntas.
@@ -709,9 +720,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [brussels-declaration-2026-es.pdf](<https://www.consilium.europa.eu/media/o3flrg4x/brussels-declaration-2026-es.pdf>) · 1 pregunta.
 - [como-te-podemos-ayudar](<https://www.defensordelpueblo.es/el-defensor/como-te-podemos-ayudar/>) · 1 pregunta.
 - [relaciones-institucionales-3](<https://www.defensordelpueblo.es/noticias/relaciones-institucionales-3/>) · 1 pregunta.
+- [LDP_I_origen.pdf](<https://www.defensordelpueblo.es/wp-content/uploads/2015/06/LDP_I_origen.pdf>) · 2 preguntas.
+- [influencia-monarquias-nordicas-en-la-constitucion-de-1978.html](<https://www.derechoconstitucional.es/2012/10/influencia-monarquias-nordicas-en-la-constitucion-de-1978.html>) · 1 pregunta.
 - [i-l-idee-europeenne](<https://www.diplomatie.gouv.fr/fr/archives-bibliotheque/archives-remarquables/naissance-de-l-europe-le-traite-instituant-la-communaute-europeenne-du-charbon-et-de-l-acier/i-l-idee-europeenne>) · 2 preguntas.
 - [PPROGRAMME FINAL_MOIS DE L'EUROPE_MAI 2025_0.pdf](<https://www.eeas.europa.eu/sites/default/files/documents/2025/PPROGRAMME%20FINAL_MOIS%20DE%20L%27EUROPE_MAI%202025_0.pdf>) · 1 pregunta.
 - [slikvirkereu15-16.pdf](<https://www.eeas.europa.eu/sites/default/files/slikvirkereu15-16.pdf>) · 1 pregunta.
+- [muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf](<https://www.euroinnova.com/pdfs-oposiciones/muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf>) · 3 preguntas.
 - [paneuropa-1922-1966](<https://www.europarl.europa.eu/100books/en/detail/18/paneuropa-1922-1966?info=en>) · 1 pregunta.
 - [14](<https://www.europarl.europa.eu/100books/en/downloadPDF?details=true&id=14>) · 1 pregunta.
 - [maastricht-treaty](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/maastricht-treaty>) · 2 preguntas.
@@ -733,6 +747,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [pad-81-27.pdf](<https://www.gao.gov/assets/pad-81-27.pdf>) · 4 preguntas.
 - [planning_programming_budgeting.pdf](<https://www.gao.gov/assets/planning_programming_budgeting.pdf>) · 3 preguntas.
 - [pad-79-45](<https://www.gao.gov/products/pad-79-45>) · 2 preguntas.
+- [art_67.html](<https://www.gesetze-im-internet.de/gg/art_67.html>) · 1 pregunta.
 - [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
 - [sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100](<https://www.iberley.es/jurisprudencia/sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100>) · 1 pregunta.
@@ -753,12 +768,14 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [20230907 CGPJ_Memoria 2023_04 Organos gobierno.pdf](<https://www.poderjudicial.es/stfls/CGPJ/SECRETAR%C3%8DA%20GENERAL/MEMORIA%20ANUAL/FICHERO/20230907%20CGPJ_Memoria%202023_04%20Organos%20gobierno.pdf>) · 1 pregunta.
 - [TS Sala Social 28 marzo 2017.pdf](<https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/TS%20Sala%20Social%2028%20marzo%202017.pdf>) · 1 pregunta.
 - [iura11239-386_fedhav.pdf](<https://www.revistaiuravasconiae.eus/sites/default/files/revista/iura11%5B239-386%5D_fedhav.pdf>) · 1 pregunta.
+- [the-instrument-of-government-50-years](<https://www.riksdagen.se/en/how-the-riksdag-works/the-history-of-the-riksdag/the-instrument-of-government-50-years/>) · 1 pregunta.
 - [T52-Tipo+de+Relación+Laboral.pdf](<https://www.seg-social.es/wps/wcm/connect/wss/23627250-475b-4516-811f-2781422efcdb/T52-Tipo%2Bde%2BRelaci%C3%B3n%2BLaboral.pdf?CVID=&MOD=AJPERES>) · 1 pregunta.
 - [2026_04_22_PLENO](<https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_04_22_PLENO>) · 1 pregunta.
 - [index.html](<https://www.senado.es/web/conocersenado/normas/constitucion/index.html>) · 3 preguntas.
 - [index.html](<https://www.senado.es/web/conocersenado/normas/reglamentootrasnormassenado/detallesreglamentosenado/index.html>) · 1 pregunta.
 - [18690607_constitucion](<https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/Constitucion1869/detalle/index.html?id=18690607_constitucion>) · 1 pregunta.
 - [18760630_constitucion](<https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/Constitucion1876/detalle/index.html?id=18760630_constitucion>) · 1 pregunta.
+- [Costituzione_novembre_2021.pdf](<https://www.senato.it/sites/default/files/media-documents/Costituzione_novembre_2021.pdf>) · 1 pregunta.
 - [N_23_E_R_2_101_1_2_198_1_2.HTM](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2023Ley/MaestroDocumentos/PGE-ROM/doc/HTM/N_23_E_R_2_101_1_2_198_1_2.HTM>) · 1 pregunta.
 - [N_25P_E_R_31_107_1_1_2_1_1.HTM](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/doc/HTM/N_25P_E_R_31_107_1_1_2_1_1.HTM>) · 1 pregunta.
 - [Indice.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm>) · 38 preguntas.
