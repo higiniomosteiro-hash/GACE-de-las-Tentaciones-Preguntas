@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1449,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el ámbito de la Orden y se equilibran las cuatro denominaciones de sistemas de selección.",
+    "fuente": "https://www.boe.es/eli/es/o/2002/06/06/apu1461/con (Orden APU/1461/2002, apartado tercero.1); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.2 TREBEP)",
+    "revision1": "El apartado tercero.1 establece el concurso con carácter general. El concurso-oposición es excepcional en la propia Orden y ni oposición ni libre designación son su regla general.",
+    "revision2": "La Orden dispone concurso con carácter general. El concurso-oposición es excepcional, no el método general. Libre designación y oposición como regla ordinaria son opciones ajenas al apartado tercero.",
+    "huella": "2a217a48df42c49e9bec3ca13ae2129f207ec04a8e846a622234fd0686ffbc07"
+  },
+  {
+    "id": 1450,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la disposición y se precisa cuándo el contenido práctico del puesto permite recurrir al sistema excepcional.",
+    "fuente": "https://www.boe.es/eli/es/o/2002/06/06/apu1461/con (Orden APU/1461/2002, apartado tercero.2)",
+    "revision1": "La prueba práctica o entrevista puede justificar concurso-oposición. La oposición pura, la libre designación y el concurso por sí solo no son el sistema excepcional del apartado.",
+    "revision2": "La Orden permite concurso-oposición excepcionalmente si las funciones y el contenido práctico exigen entrevista o prueba. Oposición exclusiva, libre designación y concurso sin prueba en todo caso no cubren la excepción.",
+    "huella": "c6fd84d5ca1edaa38587a2be5aaf2e427bbb161724404b82b626e03489b7ae6c"
+  },
+  {
+    "id": 1451,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la finalidad específica para la que la Orden prevé convocar procesos que generen relaciones de candidatos.",
+    "fuente": "https://www.boe.es/eli/es/o/2002/06/06/apu1461/con (Orden APU/1461/2002, apartado tercero.3)",
+    "revision1": "El apartado tercero.3 permite convocar procesos para elaborar relaciones de candidatos para sustituir a funcionarios de carrera. El traslado pertenece a provisión y ni el nombramiento libre ni la conversión automática son mecanismos de selección.",
+    "revision2": "La Orden permite seleccionar relaciones de candidatos para sustitución de personal de carrera. En los cuerpos encomendados a la CPS existen listas en orden de puntuación y llamamientos por prelación. Nombramiento libre, conversión y concurso de traslado no son ese procedimiento.",
+    "huella": "f87270b0542059f67d728e5bbd1d22c2db19a545c7bca4a96b79a35bc0d6f8e5"
+  },
+  {
+    "id": 1452,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la repetición de dos distractores de tres años por efectos atribuidos a distintos momentos de selección o provisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.2 TREBEP)",
+    "revision1": "Superar la selección origina, en su caso, nombramiento interino. Cumplir tres años, publicar la oferta o superar ese proceso no sustituye el acceso como funcionario de carrera.",
+    "revision2": "El nombramiento procedente de la selección interina no atribuye la condición de carrera. Tres años, permanencia tras trienio o dispensa del acceso de carrera no son efectos del procedimiento. Dos distractores expresan la misma duración en términos distintos.",
+    "huella": "fce2db2ea3129ec5a6e87e0fe03ed6241469004bd1d28efcef012b009c7289b7"
+  },
+  {
+    "id": 1453,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la causa de cese con la terminología del artículo y se individualiza la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.3.a TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#da (disposición adicional 17.ª, apartado 4, TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "La cobertura reglada por personal de carrera causa el cese de oficio. No procede esperar a un plazo ni convertir o trasladar automáticamente al interino.",
+    "revision2": "La cobertura reglada por personal de carrera lleva a que la Administración formalice de oficio el fin. Período de tres años, conversión en carrera y traslado automático no se deducen del nombramiento.",
+    "huella": "f0d96263834f2da6e501a30b76ff017e12314217eddea0e970b193a9d5ec6c25"
+  },
+  {
+    "id": 1454,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que la amortización afecta al puesto asignado y se precisan las consecuencias de esa causa de cese.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.3.b TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "El artículo 10.3.b contempla la supresión o amortización. La persona no tiene derecho a mantener el nombramiento hasta el plazo, convertirse en laboral fijo ni pasar a otra vacante.",
+    "revision2": "La amortización por razones organizativas es causa de cese formalizado de oficio. No prolonga el nombramiento, no cambia su régimen a laboral fijo y no da automáticamente otra vacante.",
+    "huella": "918b0376853af017d3628011acf145ffed8068f7ba43f7f54181a44bf26d327f"
+  },
+  {
+    "id": 1455,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el plazo autorizado expresamente y se sustituyen dos fórmulas condicionales por situaciones típicas en las demás alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.3.c TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "El vencimiento del plazo del nombramiento es causa de cese. Una prórroga automática, un cambio de vínculo o la espera de la siguiente oferta no son consecuencias del artículo 10.3.c.",
+    "revision2": "Vencido el plazo autorizado expresamente recogido en el nombramiento, finaliza la interinidad. Ni prórroga automática de doce meses, ni conversión a carrera, ni continuación hasta la OEP son efectos ordinarios.",
+    "huella": "d11e4564ceff9c92a7712aa4a60ddef9b23cfb4be429f742c90d4ddcb698039b"
+  },
+  {
+    "id": 1456,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la desaparición de la causa aun cuando quede tiempo de nombramiento, sin confundirla con otros supuestos de expiración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.3.d TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "El fin de la causa que dio lugar al nombramiento obliga al cese. El tiempo pendiente no mantiene vigente la interinidad ni permite trasladarla, convertirla o renovar el vínculo por sí solo.",
+    "revision2": "La desaparición de la causa ocasiona cese de oficio. No se agota por ello el máximo, ni se reasigna sin nuevo nombramiento ni se adquiere plaza de carrera.",
+    "huella": "0ccbc6f35cf5ebda6cb2173d1ed8d1f39d593adfa5eea1ec2b6c154ca3c5f7d5"
+  },
+  {
+    "id": 1457,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica desde cuándo se cuentan los tres años y se distingue la existencia de una oferta de la publicación de la convocatoria en plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.a y 10.4 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70 (art. 70.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "Debe publicarse dentro de los tres años desde el nombramiento. La convocatoria posterior, la mera OEP o una prórroga sin convocatoria no satisfacen ese requisito. También debe resolverse en los plazos del 70.",
+    "revision2": "La convocatoria debe publicarse dentro de tres años desde el nombramiento y resolverse conforme al art. 70. Publicar solo OEP, convocar fuera de plazo o prorrogar sin convocatoria no satisfacen ese requisito.",
+    "huella": "6675e380459b69b9b76da322744322848af0b94a0620834d3d5eff1f6d9ecf58"
+  },
+  {
+    "id": 1458,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la formulación y se precisa en la explicación qué nombramiento se computa y cuándo nace el derecho.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#da (disposición adicional 17.ª, apartado 4, TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "La compensación es veinte días de retribuciones fijas por año del nombramiento que excedió el plazo, con prorrateo mensual y tope de doce mensualidades. Doce no es el número de días y veinticinco o treinta no corresponden a esta compensación.",
+    "revision2": "La cuantía del régimen de la DA 17.4 es veinte días de retribuciones fijas por año, con prorrateo mensual y tope de doce mensualidades. Doce días confunde unidades y treinta o veinticinco no son esa cuantía.",
+    "huella": "61e53c801920e97abcee494b384ccc0eb190268effc478243a923204003aeb34"
+  },
+  {
+    "id": 1459,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se pregunta por la compensación del funcionario interino por incumplir el plazo máximo de permanencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#da (disposición adicional 17.ª, apartado 4, TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "El máximo es doce mensualidades. Los otros tres límites son próximos, de la misma unidad y no reproducen la disposición.",
+    "revision2": "La compensación tasada de la DA 17.4 tiene techo de doce mensualidades. Seis, dieciocho y veinticuatro no se ajustan; la regla de veinte días por año determina la cuantía antes del tope.",
+    "huella": "42d85715c5a81d7d168490058e04ba00e910716575dccb30bb026a4de7681919"
+  },
+  {
+    "id": 1460,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el hecho que causa el cese y se ofrecen efectos alternativos completos sin introducir otras indemnizaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#da (disposición adicional 17.ª, apartado 4, TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651 (Ley 20/2021, disposición transitoria segunda)",
+    "revision1": "Si la relación termina por renuncia voluntaria, no nace la compensación de la disposición adicional 17.ª. La ley tampoco la reduce, la devenga íntegra ni la deja sin tope en ese supuesto.",
+    "revision2": "La renuncia voluntaria excluye el derecho a esta compensación, igual que el cese disciplinario. No cabe abono íntegro, a la mitad o sin límite por esta causa.",
+    "huella": "61236b720b2441b38b077109a469934fc885f3a4b870637f50c59c3972aaeb3a"
+  },
+  {
+    "id": 1461,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los apuntes citados no se han localizado. La regla se comprueba directamente en el artículo 136.2.l TRLGSS y se formula con sus excepciones, corroborada por la documentación de afiliación. La referencia original del banco está protegida por el encargo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a136 (art. 136.2.l TRLGSS); https://www.boe.es/buscar/doc.php?id=BOE-A-1965-16228 (Decreto-ley 10/1965, arts. 1 y 2); https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140 (disp. adic. primera.1.a del Real Decreto Legislativo 4/2000, colectivo histórico); https://www.seg-social.es/wps/wcm/connect/wss/23627250-475b-4516-811f-2781422efcdb/T52-Tipo%2Bde%2BRelaci%C3%B3n%2BLaboral.pdf?CVID=&MOD=AJPERES#page=1 (TGSS, Sistema RED, Tabla T-52, entradas de funcionario interino del Régimen General). Apuntes originales no localizados.",
+    "revision1": "Los artículos 1 y 2 del Decreto-ley distinguen el colectivo anterior a enero de 1965 del encuadramiento general de los interinos posteriores. La tabla de afiliación actual identifica al funcionario interino en el Régimen General. Se acota la pregunta a un nuevo nombramiento en la Administración civil del Estado. Las Clases Pasivas y el mutualismo se vinculan al colectivo histórico en las fuentes consideradas, mientras que el régimen de autónomos responde a trabajo por cuenta propia. El artículo 136.2.l TRLGSS confirma la regla general para todo el personal funcionario y enumera las excepciones de Clases Pasivas y regímenes por ley especial.",
+    "revision2": "La regla del TRLGSS encuadra en el Régimen General al personal funcionario salvo Clases Pasivas u otro régimen establecido por ley especial. Nombrar a un interino no lo convierte en autónomo ni determina por sí Clases Pasivas o mutualismo. La norma permite verificar la clave de modo directo.",
+    "huella": "76bbe75a6c057ddeda05b959fc7d70074bf526033aa9572f5081eb0703299da0"
+  },
+  {
+    "id": 1462,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la formulación negativa protegida y se ofrecen alternativas que identifican tres posibles hitos distintos del acceso como funcionario de carrera.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.2 TREBEP)",
+    "revision1": "El nombramiento de interino no confiere por sí mismo la condición de carrera. El plazo de tres años, la OEP y la superación de una selección de interinos no son vías propias de acceso a esa condición.",
+    "revision2": "El artículo 10.2 excluye que de la selección y nombramiento interino nazca de por sí la condición de carrera. Tres años y publicación de OEP no alteran el efecto jurídico. La última alternativa invierte la regla.",
+    "huella": "6e0d1f105c717026b8f0d8147357b8949c4f6b7349af1355ff9a5c9303825bb2"
+  },
+  {
+    "id": 1463,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la confusión entre la forma del contrato y el modo de nombramiento de otras clases de empleados públicos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 TREBEP)",
+    "revision1": "El contrato laboral público se formaliza por escrito. Las opciones sobre contrato verbal, acuerdo tácito y nombramiento describen mecanismos distintos de la formalidad del artículo 11.1.",
+    "revision2": "El contrato debe formalizarse por escrito. Verbalidad general, acuerdo tácito y nombramiento estatutario no son la formalidad del 11.1. La clave es brevemente literal.",
+    "huella": "3af4d90d5035d559ca73dbd69c403d60c4243e1f04b366a3ecf5c5fa22df8267"
+  },
+  {
+    "id": 1464,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que el procedimiento convoca una plaza fija y se enuncia el efecto contractual en vez de repetir literalmente la condición de la respuesta en la pregunta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 y 11.3 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61 (art. 61.7 TREBEP)",
+    "revision1": "El vínculo fijo es distinto del indefinido sin plaza fija y del contrato temporal. El eventual es otra clase de personal cuyo nombramiento es libre y no permanente.",
+    "revision2": "Personal laboral fijo corresponde a quien accede lícitamente a un vínculo de esa clase. Distinto del indefinido sin plaza fija y del temporal. El eventual es otra categoría de empleo público. El enunciado contiene la palabra exacta que distingue la clave.",
+    "huella": "32479320bfd3f334da396cd6d658c7d282c5d3bb4b8c9c9862023357d4892032"
+  },
+  {
+    "id": 1465,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado presenta como actual una figura que la Sala de lo Social del Tribunal Supremo abandona al aplicar Obadal. Se consultó el fallo y el apartado 59 de la STJUE en EUR-Lex y los pasajes de la STS 578/2026 reproducidos por el Anuario del BOE. El enlace directo de CENDOJ devolvió HTTP 403. Propuesta: «¿Qué figura jurisprudencial utilizaba la Sala de lo Social, antes del cambio doctrinal de 2026 tras Obadal, frente a la contratación temporal abusiva en el empleo público?». Conservar clave y posición y explicar el abandono posterior de la figura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 TREBEP); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CJ0418 (STJUE de 14 de abril de 2026, C-418/24, Obadal, apartado 59 y fallo); https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540 (comentario con transcripción y referencia de la STS 578/2026, ECLI:ES:TS:2026:2924); https://www.poderjudicial.es/search/openDocument/e6f058cc1dac3558a0a8778d75e36f0d/20260709 (enlace oficial a la STS 578/2026; acceso directo denegado); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CA0418 (fallo publicado en DOUE C/2026/3139).",
+    "revision1": "El artículo 11.1 TREBEP no reconoce por sí solo esta figura específica. La STJUE Obadal, apartado 59 y fallo, declara que la relación indefinida no fija no sanciona debidamente el abuso. La STS 578/2026, verificada mediante los pasajes reproducidos por el Anuario del BOE, abandona expresamente esa categoría. Ninguna otra opción expresa las consecuencias actuales.",
+    "revision2": "La clave describe la categoría tradicional ante temporalidad laboral pública irregular. La Sala Social, tras Obadal, abandona su reconocimiento como respuesta actual al abuso, sin que eso otorgue fijeza automáticamente. Carrera, eventual y fijeza automática tampoco proceden del supuesto. La pregunta en presente no delimita la doctrina histórica.",
+    "huella": "35fc458b97a83b69c4c1ba34ac1373b209cdf7cb1626441f0993112ceaa1f4f4"
+  },
+  {
+    "id": 1466,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que el vínculo es un contrato de trabajo escrito y se individualizan las modalidades en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a8 (art. 8.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13 TREBEP)",
+    "revision1": "Un contrato de duración determinada se clasifica como laboral temporal. Se distingue de las modalidades fija e indefinida del artículo 11.1 y del vínculo por nombramiento del funcionario interino.",
+    "revision2": "Un contrato de duración determinada identifica personal laboral temporal en el art. 11.1. Interino tiene nombramiento administrativo, el eventual funciones de confianza y la dirección profesional otra regulación.",
+    "huella": "5d8057fe0306116b683321df59abec488f21bff604fb6157fc43facfe21b8bff"
+  },
+  {
+    "id": 1467,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibra la sintaxis de las alternativas y se distingue entre la publicidad del procedimiento y los tres principios mencionados en el precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.3 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a55 (art. 55.1 TREBEP)",
+    "revision1": "Igualdad, mérito y capacidad rigen en todo caso. La antigüedad puede ser un mérito baremado sin sustituir el principio, la confianza se asocia a otras figuras y la publicidad del procedimiento no sustituye esa tríada.",
+    "revision2": "Igualdad, mérito y capacidad es el conjunto expresamente exigido por 11.3. La publicidad del procedimiento también es obligatoria, pero no con antigüedad como únicas reglas; confianza y discrecionalidad no sustituyen esos principios.",
+    "huella": "295c6a1c0c42d54a1ada6a8805d127cfcdf5426108497c59ee48c13da8760c5c"
+  },
+  {
+    "id": 1468,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la finalidad de la selección temporal y se sustituyen opciones que no tienen forma de principio por alternativas comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.3 TREBEP)",
+    "revision1": "La celeridad se añade a los principios de todos los procedimientos. La inamovilidad es un derecho de carrera y otros criterios de selección no son el principio adicional del apartado.",
+    "revision2": "El 11.3 añade celeridad en selección de personal laboral temporal. No prescribe inamovilidad, confianza política ni libre designación. El procedimiento debe atender necesidad y urgencia expresamente justificadas.",
+    "huella": "62910b05de7d9ec108e4a74d2985dd8ea35cdb3dbf524f9800ab6eee6c58f317"
+  },
+  {
+    "id": 1469,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen regímenes normativos con la misma estructura y se aclara la concurrencia de los preceptos estatutarios aplicables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a7 (art. 7 TREBEP)",
+    "revision1": "El artículo 7 combina legislación laboral, normas convencionales y los preceptos del TREBEP que así lo dispongan. La normativa disciplinaria funcionarial, las reglas de contratación pública y el personal eventual no rigen la relación laboral como marco principal.",
+    "revision2": "Legislación laboral y convenios integran el marco general junto a los preceptos estatutarios aplicables. Régimen disciplinario funcionarial, LCSP y régimen eventual no son sistemas exclusivos de esta relación.",
+    "huella": "49663e244b899798befaf8505b0d3f462edd64e4f0ea15ccd61befb488f8b82c"
+  },
+  {
+    "id": 1470,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara que se pregunta por criterios normativos generales y se comparan fuentes que pueden intervenir en la organización del empleo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (art. 9.2 TREBEP)",
+    "revision1": "Las leyes de función pública de desarrollo fijan los criterios. Los convenios, instrumentos de ordenación e instrucciones no sustituyen esa asignación. Existe reserva funcionarial.",
+    "revision2": "Las leyes de función pública de desarrollo determinan los criterios para puestos laborales. Convenios, órganos de selección e instrucciones pueden tener otros cometidos, pero no ocupan el lugar que asigna el 11.2. Se debe respetar 9.2.",
+    "huella": "1df83cb1b1a44852d5cc20289286333d0605d366caa67b7d2c45118a5aa8fb50"
+  },
+  {
+    "id": 1471,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantean alternativas relacionadas con diferentes reglas de empleo público y se aclara el alcance material de la reserva.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (art. 9.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.2 TREBEP)",
+    "revision1": "El ejercicio de potestades públicas y la salvaguardia de intereses generales se reservan a funcionarios según las leyes de desarrollo. Ni se prohíbe contratar laboralmente, ni se impone prioridad laboral o reserva al personal eventual.",
+    "revision2": "La reserva protege funciones que impliquen ejercicio de potestades o salvaguardia de intereses generales. No hay preferencia absoluta de laborales, prohibición indiscriminada o reserva a eventuales. La clave cita el artículo y los distractores usan extremos poco plausibles.",
+    "huella": "292e232c1a6707fbb1e1ae4a90c97af0696f117d51448119a40e9a21f55f9bf3"
+  },
+  {
+    "id": 1472,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la repetición de falsas conversiones automáticas, se concreta la falta de un proceso para plaza fija y se separa la regla de acceso de los remedios judiciales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a55 (art. 55.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61 (art. 61.7 TREBEP); https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540 (comentario con transcripción y referencia de la STS 578/2026, ECLI:ES:TS:2026:2924); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CJ0418 (STJUE Obadal, fallo); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.3 TREBEP)",
+    "revision1": "La mera irregularidad no confiere fijeza. La doctrina posterior a Obadal permite examinar si se superó un proceso de acceso a empleo fijo y distingue esa cuestión de las consecuencias del abuso. Las opciones de adquisición automática por contrato, plazo o declaración no expresan la regla.",
+    "revision2": "La contratación temporal irregular no adjudica por sí sola plaza laboral fija. Fecha de contratación, tres años y omisión de principios de acceso no producen ese efecto. La doctrina posterior a Obadal rechaza la fijeza sin superar el proceso pertinente y reconoce medidas frente al abuso.",
+    "huella": "c0be5e83c3ddd6eed6bda750c6c5d967c2a9c0c4c3fbcdb88b919204e1c7b23f"
+  },
+  {
+    "id": 1473,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta permite distinguir las funciones expresamente reservadas a este personal de tres cometidos propios de otras figuras.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP)",
+    "revision1": "El nombramiento eventual sirve exclusivamente para las funciones expresamente calificadas como confianza o asesoramiento especial. La tramitación ordinaria, la sustitución funcionarial y la dirección profesional se rigen por otras reglas.",
+    "revision2": "Solo se autorizan funciones expresamente calificadas de confianza o asesoramiento especial. Tramitar expedientes ordinarios, sustituir funcionarios o dirigir profesionalmente no son por sí títulos de nombramiento eventual.",
+    "huella": "a2129ec66a1563ae2868f0a06b7f19421d358fbf07879dcfb3515b31f855e35f"
+  },
+  {
+    "id": 1474,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen cuatro duraciones o alcances del nombramiento y se elimina la confusión con la duración de un contrato laboral.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP)",
+    "revision1": "El 12.1 califica el nombramiento como no permanente. La norma no fija un período general de cuatro años ni un mínimo obligatorio ni garantiza su permanencia.",
+    "revision2": "La condición es no permanente y nace de nombramiento. Permanencia, vínculo laboral indefinido y vitalicidad contradicen el 12.1. Permanente y vitalicio son distractores casi equivalentes.",
+    "huella": "3b48b2fda73bcefee23ec63812ae979f3909ba282b0454663ae38f375922a26d"
+  },
+  {
+    "id": 1475,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se dan a las cuatro alternativas formas adjetivales para evitar que la clave destaque por su estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.3 TREBEP)",
+    "revision1": "El nombramiento es libre y el apartado 3 también dispone que el cese sea libre. Las otras tres opciones son formas de selección que no exige el artículo 12.3.",
+    "revision2": "El nombramiento es libre. Concurso de méritos, oposición y concurso-oposición son sistemas selectivos diferentes y no los exige el 12.3 para esta clase.",
+    "huella": "5440e46bc7affacb07c65a5e618df674787193c80cf002433c2f57892101e4d3"
+  },
+  {
+    "id": 1476,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equipara la forma de las alternativas y se distingue la regla general de cese de su causa necesaria cuando cesa la autoridad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.3 TREBEP)",
+    "revision1": "El cese es libre. No queda limitado a sanción, fin de un mandato o renuncia. El cese necesario junto con la autoridad es una regla adicional, no el único supuesto de cese.",
+    "revision2": "El cese es libre y, además, necesario cuando cesa la autoridad asesorada. No se limita a sanción, fin de legislatura o renuncia. La explicación ya recoge el supuesto obligatorio.",
+    "huella": "90b70d3a529b2f9d7923b739be069181c7f8a78e362aabf99a179f9da6676f1c"
+  },
+  {
+    "id": 1477,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se suprimen los distractores de longitud desigual y se contrastan distintos momentos de cese del personal eventual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.3 TREBEP)",
+    "revision1": "El cese de la autoridad produce necesariamente el del eventual. Una decisión posterior, el plazo del nombramiento o el siguiente acto de provisión no aplazan ese efecto.",
+    "revision2": "El cese es necesario al cesar la autoridad asesorada. No depende del sucesor, de una oferta de empleo público o de consumir un plazo del nombramiento.",
+    "huella": "45a316e68e0711d1d9ae5b6a126fda9cef5d089de59a7be8c49593ff6f1bab24"
+  },
+  {
+    "id": 1478,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el valor de la condición de personal eventual en sí misma, diferenciándolo de requisitos y méritos de un proceso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.4 TREBEP)",
+    "revision1": "La condición de eventual no es mérito para el acceso ni la promoción interna. No tiene valor preferente, obligatorio ni sustitutivo de requisitos.",
+    "revision2": "La condición de eventual no constituye mérito para acceso ni promoción interna. No es mérito obligatorio, preferente ni releva requisitos. Los dos tipos de mérito son distractores cercanos.",
+    "huella": "5a0c93ffac1a5f990c2ef435f9bbb0e26c42887786d5f3eeaa0f7fc40874ce9d"
+  },
+  {
+    "id": 1479,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se trata del máximo de personal eventual y se mantienen cuatro tipos de órganos con la misma estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.2 TREBEP)",
+    "revision1": "Los órganos de gobierno respectivos fijan el número máximo. La ley de función pública determina qué órganos pueden contar con personal eventual, mientras que los órganos de selección, negociación y control no fijan el máximo.",
+    "revision2": "El máximo se fija por el respectivo órgano de gobierno. Las leyes determinan qué órganos pueden contar con eventuales. Órgano de selección, mesa negociadora y control interno no fijan ese máximo.",
+    "huella": "d2a1cc9422b7f02f737edc7bc3300aa04e47abfbebaa3317d65f51f4316371b8"
+  },
+  {
+    "id": 1480,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formulan todos los distractores como pares de datos, con extensión similar a la respuesta protegida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.2 TREBEP)",
+    "revision1": "La disposición exige publicidad del número y de las condiciones retributivas. Ni las vacantes, ni la jornada, ni los horarios forman el par de datos que menciona este apartado.",
+    "revision2": "El número y las condiciones retributivas se publican ambos. Nombramientos anuales, horario o vacantes por sí solos no son la información que ordena el 12.2. La clave es la única opción que cita dos elementos.",
+    "huella": "e3ccc20cc62a750442751fce0dc5dbad8a02e3a886c8295081f0f6a3333b8a8b"
+  },
+  {
+    "id": 1481,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta directa de memoria y cuatro referencias próximas permiten localizar la figura sin pistas de formato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a8 (art. 8.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14 (art. 14 TREBEP)",
+    "revision1": "El artículo 13 regula el personal directivo profesional. El 11 se refiere al laboral, el 12 al eventual y el 14 a derechos individuales. La enumeración de clases del artículo 8.2 es distinta.",
+    "revision2": "El 13 regula el personal directivo. El 11 corresponde a laboral, el 12 a eventual y el 14 a derechos individuales. Formato y proximidad de alternativas adecuados.",
+    "huella": "7d0ce3a5a5c38d6dbefd78ae08edcc328666342117c6be26e292b2447ebe5dcf"
+  },
+  {
+    "id": 1482,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la pregunta a una norma con rango de ley. La Orden TDF/379/2024 desarrolla especialidades de provisión en el marco del Real Decreto-ley 6/2023.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758 (Real Decreto-ley 6/2023, libro segundo, título IV, arts. 123 a 127); https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609 (Orden TDF/379/2024, art. 1)",
+    "revision1": "El Real Decreto-ley 6/2023 contiene el título del régimen directivo estatal. El TREBEP proporciona el marco básico y la Ley 40/2015 regula, entre otras materias, la organización administrativa. El Real Decreto-ley 14/2021 trató la reducción de la temporalidad.",
+    "revision2": "El RDL 6/2023 desarrolla por norma legal el régimen directivo estatal. Los RD 364 y 365 regulan ingreso/provisión y situaciones y la Ley 53 incompatibilidades. La Orden TDF/379/2024 desarrolla especialidades de provisión, por lo que acotar a rango legal mejora precisión.",
+    "huella": "47173fc798f87ef75f538ec7e50a40b252554958d055672f553a95eac7a317f9"
+  },
+  {
+    "id": 1483,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se nombra el título del libro que sitúa las cuatro secuencias de artículos en la misma norma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758 (Real Decreto-ley 6/2023, libro segundo, título IV, arts. 123 a 127)",
+    "revision1": "El título IV del libro segundo abarca los artículos 123 a 127. Los tramos 106–111, 112–115 y 116–122 pertenecen a los títulos previos de ese libro.",
+    "revision2": "Los arts. 123–127 constituyen el título IV del libro segundo. Las franjas 106–111, 112–115 y 116–122 pertenecen a los títulos previos y no contienen ese régimen. Opciones del mismo formato.",
+    "huella": "fa6907827dd1aadd3c6a07472c9bd66f4bd7033dd68f70138427a29fcd7ffc39"
+  },
+  {
+    "id": 1484,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro ternas para que sea necesario distinguir criterios de designación de otros principios de empleo público.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13.2 TREBEP)",
+    "revision1": "La designación atiende a mérito, capacidad e idoneidad. La antigüedad, especialización, igualdad o rotación pueden pertenecer a otros procesos, pero no integran la tríada específica del artículo 13.2.",
+    "revision2": "Designación con mérito, capacidad e idoneidad. Antigüedad, confianza política o rotación no sustituyen la idoneidad. Publicidad y concurrencia son garantías del procedimiento, no los criterios preguntados.",
+    "huella": "fa8b97b2e05a67338c24c910683de337167c9f1a6b43dcd385a40c13ba8fdada"
+  },
+  {
+    "id": 1485,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen las fórmulas que delataban la respuesta por pares de garantías o requisitos comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13.2 TREBEP)",
+    "revision1": "La publicidad y la concurrencia deben garantizarse en el procedimiento. Mérito y capacidad son criterios de designación. Audiencia, contradicción, motivación e imparcialidad no son el par de garantías que enuncia el artículo.",
+    "revision2": "El 13.2 exige publicidad y concurrencia. Confidencialidad, falta de publicación y exclusión de concurrencia la contradicen. Solo la respuesta correcta ofrece dos garantías, con una pista de formato.",
+    "huella": "68ee5bbc68596d980a2a31192756611dd8211b941dd4fba54c83ebee1c63b408"
+  },
+  {
+    "id": 1486,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se adecua la pregunta al inicio «Por» de la clave y se precisa el vínculo entre resultados obtenidos y objetivos fijados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13.3 TREBEP)",
+    "revision1": "El artículo 13.3 vincula el control de resultados a los objetivos. Antigüedad, plantilla y nivel del puesto no son los parámetros del control descrito.",
+    "revision2": "El control de resultados se refiere al cumplimiento de objetivos; la evaluación incluye eficacia, eficiencia y responsabilidad de gestión. Antigüedad, tamaño del equipo o complemento de destino no son criterios suficientes. La pregunta repite «objetivos» y la pauta «qué» no encaja con respuestas «por».",
+    "huella": "854b0688dcf6f085d38a894cc91e1dffad8a7a5ee5d7a1337777d3d5f3877ddb"
+  },
+  {
+    "id": 1487,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen distractores absolutos por materias reconocibles de negociación colectiva y se identifica la exclusión que afecta al personal directivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13.4 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a37 (art. 37.1 TREBEP)",
+    "revision1": "Las condiciones de empleo del directivo quedan excluidas por el artículo 13.4. Calendario laboral, criterios de formación y criterios de oferta de empleo tienen tratamiento general distinto en el artículo 37.",
+    "revision2": "La determinación de condiciones de empleo del propio directivo queda fuera de negociación. La regla no abarca toda negociación de laborales o funcionarios ni consagra exclusión general del calendario de selección por ese motivo.",
+    "huella": "ff9c9c97dde8930cf66ca0b4a84038b51f3fd570601bc6a66af745f77b66b618"
+  },
+  {
+    "id": 1488,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que el personal directivo ya tiene condición de personal laboral y se comparan efectos de cuatro regímenes de vínculo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13.4 TREBEP)",
+    "revision1": "Cuando el directivo es laboral, se le aplica la relación especial de alta dirección. Una relación funcionarial, laboral común o mercantil no es la relación del artículo 13.4.",
+    "revision2": "Si el directivo reúne la condición de personal laboral, se aplica la relación especial de alta dirección. Carrera estatutaria, relación común necesariamente y contrato mercantil no son las vías que enuncia 13.4.",
+    "huella": "7568cdde4b9e21596c7dac572260d5fe81f6a9632585e480d75f3b70dcb1dbe2"
+  }
+]
