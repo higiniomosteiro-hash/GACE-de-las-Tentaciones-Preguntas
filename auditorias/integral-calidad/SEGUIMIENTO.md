@@ -2,11 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **2381 de 4104** preguntas activas. Se han aprobado **2298**, bloqueado **83** y reescrito **2028**. Quedan **1723** sin revisar.
+Avance parcial de **2421 de 4104** preguntas activas. Se han aprobado **2333**, bloqueado **88** y reescrito **2063**. Quedan **1683** sin revisar.
 
-El primer lote pendiente es el **064** (Gestión Financiera, Tema 1 · Presupuesto y principios presupuestarios), desde el ID **1949**. La [cola](cola.json) conserva el orden para reanudar.
-
-La [primera lectura parcial del lote 064](en-curso/064-primera-lectura.json) guarda 21 juicios y sus propuestas. Para terminar esa lectura, retomar desde el ID **1999**. La segunda lectura independiente abarca los 40 IDs del lote. Estas 21 fichas todavía forman parte del total pendiente.
+El primer lote pendiente es el **065** (Gestión Financiera, Tema 1 · Presupuesto y principios presupuestarios), desde el ID **2018**. La [cola](cola.json) conserva el orden para reanudar.
 
 En el lote 062 las 24 claves ocupan la primera posición en el banco de partida. Se conservó su posición según el encargo. En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` conserva la cita original.
 
@@ -23,7 +21,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 | Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 269 | 10 | 0 | 251 |
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 326 | 21 | 0 | 310 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
-| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 40 | 0 | 103 | 40 |
+| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 75 | 5 | 63 | 75 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 0 | 0 | 268 | 0 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 0 | 0 | 240 | 0 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
@@ -102,6 +100,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - [061](resultados/061.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 1612, 1613, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 2671, 2672, 2673, 2674, 2675, 2676, 2677, 2778, 2779, 2780, 2781, 2782, 2783, 2784, 2785, 2786, 2788, 2789, 2790, 2791, 2792, 2793, 2794, 2795.
 - [062](resultados/062.json) · 24 aprobadas, 0 bloqueadas, 24 reescritas. IDs reescritos 2796, 2797, 2798, 2799, 2800, 2801, 2802, 2803, 2804, 2805, 2806, 2807, 2808, 2809, 2810, 2811, 2812, 2813, 2814, 2815, 2816, 2817, 2818, 2819.
 - [063](resultados/063.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 1627, 1629, 1631, 1633, 1635, 1637, 1639, 1641, 1643, 1645, 1647, 1651, 1653, 1683, 1685, 1687, 1689, 1691, 1693, 1695, 1697, 1711, 1735, 1739, 1741, 1743, 1745, 1747, 1749, 1751, 1753, 1755, 1757, 1759, 1761, 1763, 1941, 1943, 1945, 1947.
+- [064](resultados/064.json) · 35 aprobadas, 5 bloqueadas, 35 reescritas. IDs reescritos 1949, 1951, 1953, 1955, 1957, 1959, 1961, 1963, 1965, 1969, 1971, 1973, 1975, 1985, 1987, 1989, 1991, 1993, 1995, 1997, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2013, 2016, 2017.
 
 ## Preguntas bloqueadas
 
@@ -188,6 +187,11 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - ID 1570. El enunciado describe que un aspirante pretende acceder por amistad con un examinador. No hay un acto del órgano ni una ventaja concedida, por lo que la mera intención no acredita que el procedimiento vulnere la igualdad. Propuesta: «Un órgano de selección exime a un aspirante, por amistad con uno de sus miembros, de un requisito que aplica a todos los demás. ¿Qué principio del acceso al empleo público vulnera ese trato?». Conservar «Igualdad en el acceso» en la posición original. [Lote 059](resultados/059.json)
 - ID 1601. El enunciado no distingue la irregularidad interna del abuso de temporalidad ni identifica la doctrina histórica. La clave acierta al negar la fijeza automática, pero la STJUE Obadal excluye la transformación en indefinido no fijo como sanción suficiente frente al abuso y las sentencias sociales de 2026 tratan ambos supuestos de forma distinta. El enlace oficial de CENDOJ a la STS 578/2026 devolvió HTTP 403. Se contrastaron la sentencia del TJUE en EUR-Lex, la ficha judicial de la STS 475/2026 en Curia, la reproducción íntegra de las sentencias y el comentario del BOE. Propuesta con la clave actual: «Según la doctrina del Tribunal Supremo anterior al giro de 2026 tras Obadal, ¿la contratación laboral temporal irregular por una Administración daba por sí sola plaza laboral fija a quien no había superado un proceso selectivo de acceso como personal fijo?». Mantener «No; puede plantearse indefinido no fijo» y señalar que la pregunta es histórica. Para examinar el régimen vigente, se requiere una redacción y una clave autorizadas que distingan la contratación temporal irregular del abuso de temporalidad y recojan la doctrina de 2026. [Lote 060](resultados/060.json)
 - ID 1614. «Convocar plazas» admite tanto convocar un proceso de ingreso como convocar un concurso de provisión de puestos. Los artículos 9 y 40.1 atribuyen esas competencias al departamento de adscripción del cuerpo y al de adscripción de los puestos, respectivamente. Propuesta: especificar que se convoca un proceso selectivo de ingreso tras aprobarse la oferta de empleo público y preguntar por el ministerio competente. [Lote 061](resultados/061.json)
+- ID 1967. La mención a identificar con precisión créditos y finalidad puede referirse a la presentación comprensible o a la adscripción del crédito a un destino específico. La última lectura hace defendible «Especialidad», que figura entre las alternativas. El enunciado no especifica la dimensión que quiere comprobar. Enunciado propuesto: «¿Qué principio exige que la estructura del documento presupuestario permita interpretar sus partidas y reconocer de forma comprensible de dónde proceden los recursos y para qué se prevén?». Mantener «Claridad» en su posición y explicar que la especialidad es el límite del destino y uso del crédito. [Lote 064](resultados/064.json)
+- ID 2002. La Cuenta General del Estado expone resultados y ejecución mediante la consolidación de cuentas. La clave la describe como «Un presupuesto elaborado a posteriori» sin enunciar claramente que se trata de una etiqueta doctrinal analógica. Ninguna opción describe su naturaleza jurídica de documento de rendición de cuentas. Propuesta con la clave actual: «En la clasificación temporal del material de Gestión Financiera, ¿qué etiqueta doctrinal se usa por analogía para la información de ejecución que presenta la Cuenta General del Estado?». Explicar que la Cuenta General es un documento de rendición de cuentas y que la denominación de la opción es una analogía. Si se prefiere preguntar por la naturaleza jurídica, someter a aprobación una clave nueva que diga «Documento de rendición de cuentas elaborado después del ejercicio». [Lote 064](resultados/064.json)
+- ID 2012. La fuente citada por la pregunta no está accesible. La tesis de la UNED aproxima el horizonte a ocho años con carácter histórico, pero no acredita el intervalo del Tema 1 citado. Propuesta: identificar la edición y página del material que fija el intervalo o, con revisión autorizada de la clave, preguntar por el equilibrio a lo largo del ciclo completo. [Lote 064](resultados/064.json)
+- ID 2014. La fuente institucional distingue la estabilización automática del criterio de superávit de pleno empleo. No se pudo contrastar la taxonomía exacta citada en los apuntes. Propuesta: identificar y acreditar esa taxonomía o preguntar por la situación que da nombre a la medida de superávit de pleno empleo, conservando la clave. [Lote 064](resultados/064.json)
+- ID 2015. No se localizó el esquema de los apuntes citados. La publicación del INAP documenta las fases del presupuesto por programas, pero no establece la jerarquía preguntada. Propuesta: identificar y consultar la edición y página del esquema de cuatro niveles o, con revisión de clave, preguntar por una fase documentada por el INAP. [Lote 064](resultados/064.json)
 
 ## Fuentes consultadas
 
@@ -207,11 +211,14 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [historia](<https://curia.europa.eu/site/jcms/d2_5100/es/historia>) · 1 pregunta.
 - [el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza](<https://curia.europa.eu/site/jcms/p1_1000085936/en/el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza>) · 1 pregunta.
 - [pdf](<https://data.consilium.europa.eu/doc/document/ST-30-2010-INIT/es/pdf>) · 1 pregunta.
+- [16614793.pdf](<https://digibug.ugr.es/bitstream/handle/10481/1450/16614793.pdf>) · 9 preguntas.
 - [registro-central-personal](<https://digital.gob.es/funcion-publica/dgfp/registro-central-personal>) · 4 preguntas.
 - [registro-central-personal.html](<https://digital.gob.es/funcion-publica/dgfp/registro-central-personal.html>) · 5 preguntas.
 - [kosovo_en](<https://enlargement.ec.europa.eu/countries/kosovo_en>) · 2 preguntas.
 - [720834fe-fac1-48a7-a266-67e7c0cbc695_en](<https://enlargement.ec.europa.eu/document/download/720834fe-fac1-48a7-a266-67e7c0cbc695_en?filename=EP2026_State_of_play.pdf>) · 2 preguntas.
 - [iceland_en](<https://enlargement.ec.europa.eu/enlargement-policy/negotiations-status/iceland_en>) · 1 pregunta.
+- [ADM-GF-GUIA-TEMA-1-1-Febrero-15-pdf](<https://es.scribd.com/document/389867595/ADM-GF-GUIA-TEMA-1-1-Febrero-15-pdf>) · 3 preguntas.
+- [Cef-El-Presupuesto](<https://es.scribd.com/document/668851310/Cef-El-Presupuesto>) · 9 preguntas.
 - [about-oj.html](<https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=es>) · 1 pregunta.
 - [treaty_rome.html](<https://eur-lex.europa.eu/content/news/treaty_rome.html?locale=es>) · 3 preguntas.
 - [EUR-Lex, dec 1973 101%281%29 oj](<https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf>) · 2 preguntas.
@@ -338,6 +345,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [1980-89_es](<https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es>) · 6 preguntas.
 - [2010-19_es](<https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_es>) · 1 pregunta.
 - [founding-agreements_es](<https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es>) · 5 preguntas.
+- [Unidad 3-Normativa_presupuestaria_y_gestión  _administrativa_y_económica.pdf](<https://formacion.intef.es/tutorizados_2013_2019/pluginfile.php/44065/mod_folder/content/0/Unidad%203-Normativa_presupuestaria_y_gesti%C3%B3n%20%20_administrativa_y_econ%C3%B3mica.pdf?forcedownload=1>) · 2 preguntas.
+- [T.-1.1-Tema-1.pdf](<https://gestiondeestado.com/wp-content/uploads/T.-1.1-Tema-1.pdf>) · 1 pregunta.
 - [fuentes-derecho-administrativo.md](<https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/blob/v7-auditoria-integral-calidad/hoy-estudiamos/fuentes-derecho-administrativo.md>) · 2 preguntas.
 - [Tribunal Constitucional, resolución 25221](<https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/25221>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 23437](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23437>) · 1 pregunta.
@@ -348,22 +357,25 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [Tribunal Constitucional, resolución 31455](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/31455>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 32080](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/32080>) · 1 pregunta.
 - [document.jsf](<https://juris.curia.europa.eu/juris/document/document.jsf?cid=509853&dir=&docid=310627&doclang=ES&mode=req&occ=first&pageIndex=0&part=1&text=>) · 1 pregunta.
+- [content](<https://oai.e-spacio.uned.es/server/api/core/bitstreams/35e3ae8f-7449-47b3-b930-6317ffb09e4e/content>) · 9 preguntas.
 - [pdf](<https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29>) · 2 preguntas.
 - [es](<https://op.europa.eu/webpub/com/abc-of-eu-law/es/>) · 2 preguntas.
+- [pdf.jsp](<https://portal.uned.es/Publicaciones/htdocs/pdf.jsp?articulo=6501203CP01A01>) · 1 pregunta.
 - [st11218.es07.pdf](<https://register.consilium.europa.eu/pdf/es/07/st11/st11218.es07.pdf>) · 1 pregunta.
-- [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 4 preguntas.
+- [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 7 preguntas.
 - [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
 - [showDetails.aspx](<https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164b5f>) · 1 pregunta.
 - [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
 - [007057.html](<https://verdragenbank.overheid.nl/en/Treaty/Details/007057.html>) · 1 pregunta.
 - [ANU-L-2026-00000003540](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540>) · 3 preguntas.
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
+- [A00329-00335.pdf](<https://www.boe.es/boe/dias/1971/01/09/pdfs/A00329-00335.pdf>) · 2 preguntas.
 - [BOE-S-1978-311](<https://www.boe.es/boe/dias/1978/12/29/pdfs/BOE-S-1978-311.pdf>) · 1 pregunta.
 - [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 676 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 683 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
@@ -392,11 +404,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 25 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 39 preguntas.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
-- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 16 preguntas.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 23 preguntas.
+- [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 1 pregunta.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 24 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 34 preguntas.
@@ -586,6 +599,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
 - [sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100](<https://www.iberley.es/jurisprudencia/sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100>) · 1 pregunta.
+- [2014_01.pdf](<https://www.ief.es/docs/destacados/publicaciones/documentos_trabajo/2014_01.pdf>) · 17 preguntas.
+- [fiscal-spa.pdf](<https://www.imf.org/-/media/files/publications/reo/whd/2020/oct/spanish/fiscal-spa.pdf>) · 1 pregunta.
 - [paneurope-the-parent-idea-of-a-united-europe](<https://www.international-paneuropean-union.eu/index.php/en/pan-european-union/paneurope-the-parent-idea-of-a-united-europe>) · 1 pregunta.
 - [the-organisation-for-european-economic-co-operation-oeec.html](<https://www.oecd.org/es/about/history/the-organisation-for-european-economic-co-operation-oeec.html>) · 1 pregunta.
 - [text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html](<https://www.oecd.org/es/about/legal/text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html>) · 1 pregunta.
@@ -595,6 +610,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [TS Sala Social 28 marzo 2017.pdf](<https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/TS%20Sala%20Social%2028%20marzo%202017.pdf>) · 1 pregunta.
 - [T52-Tipo+de+Relación+Laboral.pdf](<https://www.seg-social.es/wps/wcm/connect/wss/23627250-475b-4516-811f-2781422efcdb/T52-Tipo%2Bde%2BRelaci%C3%B3n%2BLaboral.pdf?CVID=&MOD=AJPERES>) · 1 pregunta.
 - [index.html](<https://www.senado.es/web/conocersenado/normas/reglamentootrasnormassenado/detallesreglamentosenado/index.html>) · 1 pregunta.
+- [LIBROAMARILLO2009_3.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202009/PROYECTO%202009/LIBROAMARILLO2009_3.pdf>) · 2 preguntas.
 - [117970012](<https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012>) · 2 preguntas.
 - [Tribunal Constitucional. Estructura y funcionamiento.pdf](<https://www.tribunalconstitucional.es/es/jurisprudencia/InformacionRelevante/Tribunal%20Constitucional.%20Estructura%20y%20funcionamiento.pdf>) · 1 pregunta.
 - [default.aspx](<https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/organizacion/Paginas/default.aspx>) · 1 pregunta.
