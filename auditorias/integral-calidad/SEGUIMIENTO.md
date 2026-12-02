@@ -14,6 +14,17 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 
 El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 3536–3565, 3566–3587 y 3588–3607. En esos 107 IDs la posición de la clave repite el ciclo 4, 3, 2, 1. El patrón permite anticipar respuestas al recorrer el banco en su orden original. El encargo exige conservar tanto el orden como el literal y la posición de las claves. Si se autoriza una actuación posterior, puede evaluarse un orden de presentación aleatorio que mantenga los identificadores y el progreso almacenado.
 
+## Lecturas guardadas para reanudar
+
+Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
+
+| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
+| --- | --- | ---: | ---: | --- |
+| [089](en-curso/089-segunda-lectura.json) | Segunda | 40 de 40 | 4138 | Lectura completa |
+| [090](en-curso/090-primera-lectura.json) | Primera | 30 de 30 | 4172 | Lectura completa |
+| [090](en-curso/090-segunda-lectura.json) | Segunda | 30 de 30 | 4172 | Lectura completa |
+| [091](en-curso/091-primera-lectura.json) | Primera | 10 de 40 | 4183 | ID 4184 |
+
 
 ## Cobertura por tema
 
