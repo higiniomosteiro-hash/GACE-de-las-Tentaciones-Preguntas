@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3783,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la referencia a la prensa y las fechas inverosímiles por plazos y comienzos de cómputo propios de distintos amparos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 42) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos art. 42 LOTC",
+    "revision1": "Para un acto parlamentario sin valor de ley, el plazo es de tres meses desde la firmeza conforme a las normas internas. Veinte y treinta días corresponden a otros orígenes de la lesión; la notificación de un acto aún recurrible no inicia la regla del art. 42.",
+    "revision2": "El plazo es de tres meses desde la firmeza según las normas parlamentarias internas. Ni la noticia en la prensa, ni el acto inicial no firme, ni la adopción sin comprobar firmeza proporcionan por sí mismos el punto de partida.",
+    "huella": "2b630a35e7c3041dcd941782c1161ee6ba1e04a738ebc0f219127cb267175d01"
+  },
+  {
+    "id": 3784,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto precisa que la lesión es administrativa y la explicación identifica el inicio del cómputo. Mantengo distractores de otros tipos de amparo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 43.1-2, 44.2 y 42) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres art. 43.1–2 LOTC; #acuarentaycuatro art. 44.2 LOTC",
+    "revision1": "Los veinte días empiezan con la notificación de la resolución del proceso judicial previo. Treinta días rigen para la lesión judicial inmediata y tres meses para determinados actos parlamentarios; quince días no es el plazo aquí.",
+    "revision2": "Los veinte días transcurren desde la notificación de la resolución en el proceso judicial previo. El plazo de treinta días corresponde al amparo por lesión judicial propia y los tres meses al parlamentario.",
+    "huella": "5484f044b157b8e08cb829fa75d00c573b6b3ac82ddc09c552ac6e13555a6e30"
+  },
+  {
+    "id": 3785,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado y la explicación identifican la notificación de la resolución judicial y la atribución directa de la lesión. Los plazos de otros amparos siguen siendo distractores plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 44.1-2, 43.2 y 42) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro art. 44.1–2 LOTC",
+    "revision1": "Treinta días desde la notificación de la resolución judicial es el plazo del art. 44.2. Veinte y tres meses se asocian a los arts. 43 y 42 respectivamente; quince días no procede.",
+    "revision2": "El plazo de treinta días corresponde a una lesión imputable directamente al órgano judicial. Se cuenta desde la notificación de la resolución recaída en el proceso, no desde el día en que la parte decide que agotó los recursos.",
+    "huella": "997f0f6c62e1fd7fcd4fa86bdbe3d33faf920742ee2eb1d6bbff889733a4592d"
+  },
+  {
+    "id": 3786,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Concreto el defecto formal para distinguirlo de los que no admiten subsanación y completo el fundamento con una resolución oficial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 49.2.a, 49.4 y 50.4 LOTC); https://hj.tribunalconstitucional.es/es/Resolucion/Show/25602 (ATC 17/2018, antecedente 2.b); https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/31455 (ATC 16/2025, diligencia sobre plazo de subsanación) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaynueve art. 49.4 LOTC; #acincuenta art. 50.4 LOTC; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17967 STC 111/2022, antecedente sobre subsanación | LOTC 80 (https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709) | STC 161/2025, antecedentes sobre la diligencia del artículo 49.4 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22784)",
+    "revision1": "La práctica del TC aplica diez días para subsanar los defectos formales advertidos conforme al art. 49.4. Tres días corresponde a otros trámites; quince y veinte días no son el plazo que gobierna este requerimiento.",
+    "revision2": "El plazo de diez días permite a la parte corregir un defecto susceptible de subsanación; no son los tres días de la súplica del Fiscal ni los veinte de alegaciones. Quince tampoco corresponde a este trámite.",
+    "huella": "9391dca57191fda36961e968805cca0807f0f17fdc0a3388d2bb8465dbe550c9"
+  },
+  {
+    "id": 3787,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo «en todo caso» y las fórmulas desiguales por cuatro respuestas sobre el cauce tras la votación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 50.1 y 50.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta art. 50.1–2 LOTC",
+    "revision1": "Dos votos favorables alcanzan mayoría, pero la Sección solo puede admitir por unanimidad. La decisión pasa a su Sala, sin turno entre Salas ni intervención del Pleno.",
+    "revision2": "Dos votos de tres son mayoría pero no unanimidad. La admisión pasa a la Sala respectiva; no a la otra Sala por reparto, ni al Pleno, ni queda acordada por la Sección con dos votos.",
+    "huella": "cf7b48c30fe38bdbbc2c1ef694a8b748d4bc195b572a6b918a75c12c5c323b2d"
+  },
+  {
+    "id": 3788,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo máximos de los plazos fijos, de modo que el primer «10 días» de la clave significa un máximo y las opciones comparan los mismos trámites.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 51.1-2 y 52.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentayuno art. 51.1–2 LOTC; #acincuentaydos art. 52.1 LOTC",
+    "revision1": "La remisión tiene un máximo de diez días, la comparecencia de las partes previas diez días y la vista común un máximo de veinte. Los demás tríos cambian al menos dos de esas reglas.",
+    "revision2": "El plazo fijado para remitir actuaciones podrá ser menor de diez días, mientras que los emplazados disponen de diez días. La vista tiene un plazo común máximo de veinte. Los distractores exceden el tope de remisión o alteran comparecencia y vista.",
+    "huella": "fc7522ea66cb235663889bda83f1474f88cf54e3545b3c309d578632749a7ef0"
+  },
+  {
+    "id": 3789,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones están expresadas en meses y la pregunta distingue formalización directa del requerimiento. Conservo el conjunto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 62) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaydos art. 62 LOTC",
+    "revision1": "El Gobierno tiene dos meses para formalizar directamente el conflicto positivo contra una disposición o resolución autonómica. Un mes se asocia a trámites del requerimiento; tres y nueve meses a otros procedimientos.",
+    "revision2": "El Gobierno dispone de dos meses para formalizar directamente el conflicto positivo contra la disposición autonómica y puede optar por el requerimiento. Los tres y nueve meses pertenecen al recurso de inconstitucionalidad y el mes es de otros trámites de conflicto.",
+    "huella": "877e761fe7de2d69d136583fb417e304623c4a687fdee1f959ddbd70fb7a1532"
+  },
+  {
+    "id": 3790,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El distractor sobre conflicto negativo se descartaba por contradecir el supuesto. Ahora las alternativas se refieren a distintas condiciones del requerimiento en el mismo conflicto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 62 y 63.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaydos art. 62 LOTC; #asesentaytres art. 63.1 LOTC",
+    "revision1": "El Gobierno puede acudir directamente o formular el requerimiento, aunque no invoque el art. 161.2 CE. La exigencia previa actúa para el ejecutivo autonómico en los términos del art. 63.",
+    "revision2": "El Gobierno puede escoger la formalización directa o el requerimiento previo. Que sea potestativo no significa que se prohíba. La exigencia que se suele confundir es la del ejecutivo autonómico que promueve el conflicto.",
+    "huella": "eea68a43fbea5657e47fa9410da92fb4952dfde88f66aeb47c4feb8a507a8bf4"
+  },
+  {
+    "id": 3791,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Concreto el caso de falta de respuesta y los tres momentos de cómputo. Las alternativas siguen siendo secuencias homogéneas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 63.1-5) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres art. 63.2, 4 y 5 LOTC",
+    "revision1": "El requerimiento inicial puede formularse en dos meses; el requerido tiene un mes desde la recepción. Si no lo atiende, empieza un nuevo mes para plantear el conflicto; los demás tríos confunden ese orden.",
+    "revision2": "Los dos meses se refieren a requerir, el primer mes se cuenta desde la recepción para atender o rechazar y el segundo desde el rechazo notificado o el final del plazo. Los demás tríos alteran al menos una etapa.",
+    "huella": "9497f2330d7a486adec0815e77dbd0ce18bed11dcb91cd24844a56e838e91f65"
+  },
+  {
+    "id": 3792,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas usan plazos de trámites cercanos y se comparan sin diferencias de detalle en la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 69.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaynueve art. 69.2 LOTC",
+    "revision1": "Tras declarar planteado el conflicto, el plazo común de alegaciones es un mes también para las administraciones implicadas. Diez días es el plazo para el auto de planteamiento; quince días o dos meses no corresponden a estas alegaciones.",
+    "revision2": "El auto se dicta en diez días, pero a continuación el Tribunal da a las Administraciones y al solicitante un mes común para alegar. Quince días y dos meses no corresponden a ese trámite.",
+    "huella": "eb9d41c8c3742072a9b838e1e9b1268208a11bca6e49b3fd291a1d3c42768330"
+  },
+  {
+    "id": 3793,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto el supuesto sin solicitudes complementarias y unifico la expresión de los plazos de sentencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 70.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetenta art. 70.1 LOTC",
+    "revision1": "La sentencia se dicta en el mes siguiente al vencimiento de las alegaciones o, si se fijó, del plazo complementario. Diez, quince días y tres meses no son el término del art. 70.1.",
+    "revision2": "La sentencia se dicta dentro del mes siguiente al fin de las alegaciones o al vencimiento del plazo para aclaraciones, ampliaciones o precisiones concedido después. Diez días es plazo del auto inicial, y quince corresponde al conflicto positivo.",
+    "huella": "337152ca81f8bc91d848a9f893960fe829de6b695b2990fdb2712f3a7d4fd460"
+  },
+  {
+    "id": 3794,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El requerimiento gubernamental es anterior al conflicto. El supuesto reformulado sitúa ahí el mínimo e identifica el efecto de la inactividad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 71.1-2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayuno art. 71.2 LOTC",
+    "revision1": "El Ejecutivo dispone de margen para fijar el plazo, con un mínimo legal de un mes. Tres meses podrían concederse, pero no son el mínimo; diez o quince días quedarían por debajo.",
+    "revision2": "Un mes es el mínimo. Quince días y diez días quedan por debajo. Tres meses podría ser un plazo concreto que se fijara, pero no es el mínimo legal porque el enunciado pide ese umbral.",
+    "huella": "2252980e95107f95d857db14d241715df63b9741e324f3bf11b5878ac283acdb"
+  },
+  {
+    "id": 3795,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El supuesto identifica el rechazo tácito y las cuatro opciones expresan un plazo desde el mismo momento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 71.2 y 72.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayuno art. 71.2 LOTC; #asetentaydos art. 72.1 LOTC",
+    "revision1": "El Gobierno puede plantear el conflicto en el mes siguiente al rechazo expreso o tácito. Diez días, cinco meses y tres meses son plazos de otros actos o procedimientos.",
+    "revision2": "La inactividad durante el plazo fijado equivale a rechazo por incompetencia. Se abre desde ese rechazo tácito un mes para plantear el conflicto, igual que con rechazo expreso. Diez días, tres y cinco meses no son ese plazo.",
+    "huella": "825d3893f399bf7b0b1b18874e48a7a845fd453f2e8144f704acc67dbcf84793"
+  },
+  {
+    "id": 3796,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se pregunta por las alegaciones del ejecutivo autonómico, con alternativas numéricas comparables y sin confundirlas en el enunciado con el traslado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 72.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaydos art. 72.2 LOTC",
+    "revision1": "El órgano ejecutivo superior autonómico dispone de un mes para alegar a partir del traslado. Dos meses, diez días y quince días no son el término de alegaciones en este conflicto.",
+    "revision2": "El destinatario del traslado es el órgano ejecutivo superior autonómico, que recibe un mes para alegar. Los diez, quince días y dos meses son valores homogéneos sin otra respuesta defendible.",
+    "huella": "9d1713534f10db433455dece2834a2778461134e6aef89649de1d10cac69f402"
+  },
+  {
+    "id": 3797,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el vencimiento del plazo de alegaciones de la eventual petición complementaria y se formulan los distractores con el mismo punto de partida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 72.2-3) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaydos art. 72.3 LOTC",
+    "revision1": "La sentencia se dicta dentro del mes siguiente al vencimiento del plazo pertinente. Diez o quince días y tres meses no son el plazo fijado por el art. 72.3.",
+    "revision2": "El mes para sentencia parte del fin de las alegaciones si no hay actuaciones posteriores. Si el Tribunal pide aclaración, ampliación o precisiones, parte del vencimiento concedido para atenderlas. Diez días, quince y tres meses no son plazos de sentencia aquí.",
+    "huella": "40c3a45994b22eb47b9f4f3fbb46531dd871564a89da7220299638d7e488bca9"
+  },
+  {
+    "id": 3798,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones usan el esquema positivo / negativo. Añadí la condición común de que no se solicite información complementaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 65.1 y 70.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycinco art. 65.1 LOTC; #asetenta art. 70.1 LOTC",
+    "revision1": "El conflicto positivo se resuelve en quince días y el negativo a instancia de particular en un mes. Las alternativas cruzan esos plazos o los sustituyen por términos de otros trámites.",
+    "revision2": "La pareja es quince días en conflicto positivo y el mes siguiente en el negativo instado por particular. Diez días es de otros actos, veinte es tope de alegaciones en el positivo y el último distractor invierte ambas cifras.",
+    "huella": "2d42a9380b1238080835321b6839d61f3d4e4e8fd6557a35bf17a35aef4ff03a"
+  },
+  {
+    "id": 3799,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los plazos numéricos son comparables y diez días permite comprobar si se distingue traslado de alegaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 74, párrafo primero) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycuatro art. 74 LOTC",
+    "revision1": "En el conflicto de atribuciones, el órgano requerido dispone de un mes para alegar. El TC traslada en diez días; dos meses y quince días no son el plazo de alegaciones.",
+    "revision2": "El órgano requerido tiene un mes para alegar. Los diez días son el término del Tribunal para trasladarle el escrito, no el plazo del órgano para responder. Dos meses y quince días no figuran para este trámite.",
+    "huella": "c987933642b62aabac6a1a7ec9bfe2fcf18613befc256e3cebcfbbe0ff638b5a"
+  },
+  {
+    "id": 3800,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La cláusula de ausencia de aclaraciones identifica el dies a quo ordinario. Las opciones siguen siendo cuatro plazos comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycinco art. 75.1 LOTC",
+    "revision1": "Se resuelve dentro del mes siguiente al fin del plazo de alegaciones. Si se piden precisiones, se cuenta desde la expiración del plazo que se conceda, que no puede superar otros treinta días.",
+    "revision2": "Un mes se distingue de los treinta días adicionales máximos de aclaraciones. Los diez días son del traslado y los quince días se usan en otros conflictos. Dos meses no es el plazo de resolución.",
+    "huella": "51e29b2bba6241e892f59a56ebd594281e64820ff6e0ba83e7ed9c453f2779ef"
+  },
+  {
+    "id": 3801,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta identifica los cuatro hitos y los momentos de inicio de cada plazo. El plazo de interposición figura por separado en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 73.1-2 y 74) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres art. 73.1–2 LOTC; #asetentaycuatro art. 74 LOTC",
+    "revision1": "Un mes desde conocer la decisión, un mes para rectificar desde la recepción, diez días desde el escrito y un mes para alegar son los plazos pedidos. Los demás cuartetos cambian el plazo de rectificación, traslado o alegaciones.",
+    "revision2": "La comunicación corre desde conocer la decisión y la rectificación desde recibirla, ambas por un mes. El TC traslada en diez días y el requerido alega en un mes. El mes para interponer, también citado en explicación, es una fase distinta que no se pide en la secuencia.",
+    "huella": "f77fe0f0e098cb989b754b7dfb29751fc45e11d6ed82896e57f57a5d944251a9"
+  },
+  {
+    "id": 3802,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro plazos en días son homogéneos. La explicación identifica los órganos que reciben el traslado tras la admisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 quinquies.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquinquies art. 75 quinquies.2 LOTC",
+    "revision1": "El Tribunal dispone de diez días desde la admisión para el traslado. Veinte días corresponden a la personación y a las alegaciones; quince días es un plazo de resolución.",
+    "revision2": "Tras admitir el conflicto, el traslado se produce en diez días. Veinte es el plazo que tienen los órganos emplazados para comparecer y alegar y quince es el plazo posterior para resolver, sin afectar a la clave.",
+    "huella": "34efc227a537d78a2ac3bfb037a133373953fcdd1c9c7a1043556d14be17ea34"
+  },
+  {
+    "id": 3803,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro duraciones mantienen la presentación de memoria y distinguen plazos de etapas cercanas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 quinquies.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquinquies art. 75 quinquies.2 LOTC",
+    "revision1": "El plazo para personación y alegaciones es de veinte días. Diez días rigen para el traslado por el TC y quince para resolver tras el trámite correspondiente; un mes no es el plazo preguntado.",
+    "revision2": "Los órganos emplazados cuentan con veinte días para ambos actos. Los diez días se atribuyen al Tribunal para trasladar y los quince días son del paso de resolución. El mes se emplea en otros conflictos.",
+    "huella": "48e91947eef4659db48ed4cf602937ff0953432b0459d57673dc91b42babdad9"
+  },
+  {
+    "id": 3804,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El plazo de resolución empieza al vencer uno de los dos plazos, según se hayan pedido aclaraciones. La pregunta original sugería que ambos debían producirse siempre.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 quinquies.4) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquinquies art. 75 quinquies.4 LOTC",
+    "revision1": "Quince días tras el vencimiento del plazo aplicable. Diez y veinte corresponden a traslado y alegaciones; un mes no es el plazo de resolución de este procedimiento.",
+    "revision2": "El plazo es de quince días desde que termina el período de alegaciones o, en caso de solicitarse, el complementario de aclaraciones. Las otras opciones recogen plazos distintos del traslado, las alegaciones u otros procedimientos.",
+    "huella": "63c1937c03d640e4b4aeab0fdf3b9da49daa8790b2c30009ca9e284b0dcd71ce"
+  },
+  {
+    "id": 3805,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro itinerarios usan la misma notación y cada plazo se ancla a un hito inequívoco. La explicación distingue solicitar de emitir el dictamen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 quater.1-2 y 75 quinquies.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquater art. 75 quater.1–2 LOTC; #asetentaycincoquinquies art. 75 quinquies.2 LOTC",
+    "revision1": "Son tres meses desde la publicación para solicitar el dictamen, un mes desde recibirlo para formalizar, diez días para traslado y veinte días para personarse y alegar. Las otras secuencias alteran los plazos iniciales o intercambian traslado y alegaciones.",
+    "revision2": "Se enlazan tres meses para pedir dictamen con un mes desde su recepción para el planteamiento. Tras admitir, los diez días son del Tribunal y los veinte de los interesados institucionales. Cada otra secuencia intercambia trámites o introduce un plazo ajeno.",
+    "huella": "f07bc6c44ec2a1039022b2e164ea48b02a700c34fdfaa696cbc82890e0c89309"
+  },
+  {
+    "id": 3806,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Elimino «otro sexto de la población», que confundía población representada con apoyo, y confronto requisitos de legitimación aplicables a varios municipios o provincias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 ter.1.a-c, 75 ter.2-3) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.a–c y 75 ter.2–3 LOTC",
+    "revision1": "El municipio destinatario único está legitimado individualmente. Los umbrales de municipios, provincias y población pertenecen a los supuestos de legitimación agrupada. Debe cumplir, además, los trámites comunes.",
+    "revision2": "Ser destinatario único habilita al municipio por sí solo conforme al apartado a. El séptimo y el sexto son requisitos de agrupación del apartado b; la mitad de provincias es del c. Los requisitos formales de acuerdo plenario y dictamen subsisten.",
+    "huella": "56e8d380ccebe34fbbcded60caeeee48887cc52660a49e36c85fc741bbce200a"
+  },
+  {
+    "id": 3807,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta anterior facilitaba la fracción y solo examinaba división. Ahora el número de municipios obliga a conocer el umbral legal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 ter.1.a-b) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.b LOTC",
+    "revision1": "En el ámbito de aplicación hay 140 municipios y no existe destinatario único. Un séptimo da 20 municipios, con el requisito separado de un sexto de población oficial; los demás números no son el mínimo legal.",
+    "revision2": "Veinte municipios resultan de aplicar a 140 el séptimo exigido. Catorce queda por debajo; 23 y 70 cumplen el número, pero no son el mínimo. El enunciado actual ya proporciona la fracción y permite acertar por aritmética.",
+    "huella": "c0351abd0b34da642741b395172e882d0189afb928348dcaff11549415a54a9e"
+  },
+  {
+    "id": 3808,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores rivalizan con la respuesta en longitud y distinguen población de número de municipios y requisitos acumulativos de alternativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 ter.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.b LOTC",
+    "revision1": "Doce de 84 son un séptimo, pero diez por ciento es menos de un sexto. Alcanzar el umbral municipal no suple el demográfico, y el umbral de la mitad se aplica a la regla de provincias.",
+    "revision2": "Doce de 84 es justo un séptimo. El diez por ciento está por debajo de un sexto, por lo que queda incumplida la condición poblacional aunque se cumpla la territorial. Cuarenta y dos confunde el umbral de provincias con el municipal.",
+    "huella": "b7cbd04135ad54aadb0b57cf9d98f35ddd609851f9a9b9b7258f813870558151"
+  },
+  {
+    "id": 3809,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado identifica la población oficial del ámbito y los distractores prueban umbrales alternativos sin una afirmación absurda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 75 ter.1.c) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.c LOTC",
+    "revision1": "Cuatro de ocho provincias alcanzan la mitad, pero el 45 % de población no alcanza el 50 %. La población y el número de provincias se exigen simultáneamente.",
+    "revision2": "Las cuatro provincias alcanzan la mitad de ocho, pero el 45 % no es el 50 % de población que se requiere. No basta el número ni superar un tercio de población, y no hacen falta seis provincias.",
+    "huella": "9756bf9750866f3f9a845345e358a186161d4bbf93569577de04d81bb2b3c7a0"
+  },
+  {
+    "id": 3810,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso publicación y ausencia de sentencia anterior, que dan significado a los plazos. Cada opción combina plazos homogéneos de dos actuaciones diferentes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 161.2); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 76 y 77) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 art. 161.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayseis arts. 76–77 LOTC",
+    "revision1": "El Gobierno dispone de dos meses para impugnar y el TC, salvo sentencia anterior, ratifica o levanta la suspensión en un máximo de cinco. Uno o tres meses y topes de tres, seis o nueve no proceden.",
+    "revision2": "La impugnación de resoluciones autonómicas sin rango legal corresponde al Gobierno en dos meses y la revisión de la suspensión vence como máximo a los cinco si no hay sentencia previa. Los otros pares cambian al menos uno de ambos límites.",
+    "huella": "59f47b6680e0a4b28572c5b253a3ad7ae048a4eb90ac8660a974ee96af103281"
+  },
+  {
+    "id": 3811,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Reemplazo los avisos explícitos de categorías omitidas por listas completas en apariencia y centro la pregunta en el conjunto constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 162.1.a); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 32.1-2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.a CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos art. 32 LOTC",
+    "revision1": "La CE incluye al Presidente del Gobierno, al Defensor del Pueblo, a cincuenta miembros de cada Cámara como grupos distintos y a los ejecutivos colegiados y asambleas autonómicas en los supuestos correspondientes. Los presidentes de asambleas, el Ministerio Fiscal y el Gobierno como órgano colegiado no reemplazan a los sujetos enumerados.",
+    "revision2": "La Constitución enumera al Presidente del Gobierno y Defensor del Pueblo, los grupos de diputados y senadores, los ejecutivos colegiados autonómicos y, en su caso, las asambleas. Sus presidentes no sustituyen a las asambleas. Excluir Comunidades o Defensor deja incompleta la lista.",
+    "huella": "95fa39dcd0cc79afe1d5652481d2a4b1b57268d143de98902ca63b1011eab9fb"
+  },
+  {
+    "id": 3812,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El umbral de cuarenta no respondía a la hipótesis de suma de firmas. Los distractores presentan diferentes condiciones para sumar o actuar por Cámara.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (art. 162.1.a CE); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos (art. 32.1.c-d LOTC); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656 (ATC 32/2023, FJ 2.b) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.a CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos art. 32.1.c–d LOTC; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656 ATC 32/2023, FJ 2",
+    "revision1": "La legitimación se atribuye a una agrupación de cincuenta o más diputados o de cincuenta o más senadores. Los 49 de cada Cámara no se agregan en un grupo mixto y tampoco se requieren dos grupos de cincuenta a la vez.",
+    "revision2": "Se constituyen dos agrupaciones alternativas por Cámara. Noventa y ocho firmas mixtas no bastan, cuarenta de una Cámara quedan por debajo y exigir cincuenta de ambas convertiría la alternativa en un requisito acumulativo.",
+    "huella": "3f295ade305c7062ae4cfa9dd2ff73805222001666d90ba87a2dd23f651fb1b0"
+  },
+  {
+    "id": 3813,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones contrastan acuerdo, ámbito de autonomía, clase de ley y acuerdos de cooperación. Añado la interpretación del requisito material.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 32.2); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14930 (STC 62/2023, FJ 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos art. 32.2 LOTC; https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788 STC 165/2025, FJ 2",
+    "revision1": "El órgano autonómico adopta acuerdo y debe haber conexión material entre la ley estatal y su ámbito de autonomía. Ni el carácter orgánico ni la autorización bilateral la sustituyen; el acuerdo por sí solo es insuficiente.",
+    "revision2": "La asamblea debe acordar el recurso y la ley estatal ha de poder afectar a su ámbito. No importa que sea orgánica y no se exige autorización de una Comisión Bilateral. La posible afectación exige conexión material, sin necesidad de lesión efectiva a una competencia autonómica.",
+    "huella": "37b23f09bfb0534f0370a011c904078abc7ae144c05234205f11539b3dff1b66"
+  },
+  {
+    "id": 3814,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones contrastan el efecto de un acuerdo interno con la conexión material exigida, sin el distractor extremo «indiscriminadamente».",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 32.2); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14930 (STC 62/2023, FJ 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos art. 32.2 LOTC; https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788 STC 165/2025, FJ 2",
+    "revision1": "La condición de ejecutivo autonómico no basta frente a una ley ajena a su ámbito de autonomía. El acuerdo interno no crea la conexión material exigida y la ley recurrida en este supuesto puede ser estatal.",
+    "revision2": "El ejecutivo autonómico no adquiere legitimación universal por serlo ni con un acuerdo de mayoría en ausencia de conexión material. El art. 32.2 sí se refiere a normas estatales potencialmente relacionadas con su ámbito, sin exigir que sean de otra comunidad.",
+    "huella": "2f5beab76c668db2c1218253dae7c02d3aa84ca80feac2aae11cb7d76d51e03e"
+  },
+  {
+    "id": 3815,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Homogeneizo las cuatro listas de sujetos y suprimo el distractor que remitía genéricamente a los legitimados para recurrir una ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 162.1.b); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 46.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.b CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayseis art. 46.1 LOTC",
+    "revision1": "La CE legitima a las personas naturales o jurídicas con interés legítimo, al Defensor del Pueblo y al Ministerio Fiscal. El Presidente del Gobierno y la exigencia de acreditar un interés directo en todos los casos alteran la lista.",
+    "revision2": "El interés legítimo de personas naturales y jurídicas se contempla junto al Defensor y el Fiscal. Ni el Presidente del Gobierno ni los demás legitimados para el recurso de inconstitucionalidad se incorporan sólo por esta última condición.",
+    "huella": "23691ee6338ff6213128daae74c48a0b5de426c112382b55aa50e33eb813dab1"
+  },
+  {
+    "id": 3816,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado identifica el régimen del acto parlamentario. Mantengo listas paralelas que permiten distinguir la afectación directa de la condición de parte previa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 42 y 46.1.a-b) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos art. 42 LOTC; #acuarentayseis art. 46.1.a–b LOTC",
+    "revision1": "El apartado 46.1.a enumera a la persona directamente afectada, al Defensor del Pueblo y al Ministerio Fiscal. Ser parte previa corresponde al apartado b, y ni cincuenta diputados ni el Presidente del Gobierno completan la lista de esta vía.",
+    "revision2": "La vía parlamentaria presupone acto firme sin valor de ley que vulnere un derecho amparable y legitima a la persona directamente afectada, defensor y fiscal. Haber sido parte es la fórmula de otras vías. Cincuenta diputados no tienen legitimación colectiva de amparo.",
+    "huella": "99c07d0a0e75147f2b28375fc706b43bca370ef39084a4fa8d55d683e842c5b4"
+  },
+  {
+    "id": 3817,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado pide la lista que emplea expresamente la LOTC, sin extender el requisito a interpretaciones jurisprudenciales. Equilibro las tres categorías de cada opción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 162.1.b); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 44 y 46.1.b); https://hj.tribunalconstitucional.es/es/Resolucion/Show/23437 (STC 108/2013, FJ 2, interpretación conforme al interés legítimo) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro art. 44 LOTC; #acuarentayseis art. 46.1.b LOTC; https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.b CE | STC 21/2020, FJ 3 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-3346)",
+    "revision1": "El art. 46.1.b menciona a quienes fueron parte en el proceso, al Defensor y al Fiscal. No enumera a todo interesado sin distinción, a parlamentarios ni a personas afectadas por un acto parlamentario en calidad de tales.",
+    "revision2": "La literalidad legal incluye a quienes fueron parte y al Fiscal y Defensor. Titularidad de interés constitucional y condición de parte son categorías diferentes. No cabe atribuir al art. 46.1.b una legitimación indiscriminada a quien no fue parte por el solo perjuicio.",
+    "huella": "e466a4636722b9804a319db032e8467dd25651244ce4dd4e337831e655cdc376"
+  },
+  {
+    "id": 3818,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado pregunta por facultades propias de la Presidencia, pero una alternativa atribuye genéricamente la impugnación del art. 161.2 CE, que corresponde al Gobierno. Propuesta: sustituir ese distractor por la facultad de proponer al Rey el nombramiento y separación de los demás miembros del Gobierno (art. 100 CE) y ceñir el enunciado a atribuciones propias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 100, 161.2 y 162.1.a-b); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 30, 32.1.a, 33.2 y 76); falta deslindar la facultad gubernamental y las atribuciones propias. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 arts. 161.2 y 162.1.a–b CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayseis art. 76 LOTC; #atreintaytres art. 33.2 LOTC; https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3258 ATC 24/2017, FJ 2",
+    "revision1": "La Presidencia tiene legitimación individual para el recurso de inconstitucionalidad y el art. 33.2 la menciona expresamente. No tiene legitimación institucional de amparo. La invocación del art. 161.2 corresponde al Gobierno, y el art. 30 delimita cuándo actúa por medio de su Presidente, por lo que la segunda alternativa también admite lectura negativa.",
+    "revision2": "No corresponde al Presidente una legitimación institucional de amparo, pero la opción de impugnar disposiciones autonómicas por el mero hecho de ser Presidente tampoco es correcta como atribución propia: se requiere acuerdo del Gobierno y actúa en su representación. En cambio su atribución para el recurso de inconstitucionalidad sí es propia.",
+    "huella": "149c9afd98387eb451536a537b233d2829bb6e861d5b79d4ad439f8ea0acc58d"
+  },
+  {
+    "id": 3819,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparan qué se publica y dónde. El voto depende de que se haya formulado, sin una votación adicional del Pleno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 164.1); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 90.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 art. 164.1 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventa art. 90.2 LOTC",
+    "revision1": "La sentencia completa se publica en el BOE con el voto particular. Publicar solo el fallo, separar el voto en otro medio o supeditarlo a autorización no cumple la regla.",
+    "revision2": "La regla exige publicar juntos en el BOE sentencia y voto particular. No basta difundir el voto en la web o en el diario autonómico, y publicarlo no se somete a acuerdo mayoritario del Pleno.",
+    "huella": "b57950551c65757d16f73cc80b8fe56eac28cf90163d11727d35a671b3de6cde"
+  },
+  {
+    "id": 3820,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado ya afirma que la magistrada sostuvo su posición en deliberación. Los distractores son condiciones distintas para el voto, evitando restricciones evidentes por tipo de proceso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 90.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventa art. 90.2 LOTC",
+    "revision1": "Puede formular voto sobre la fundamentación aunque comparta el fallo. Se incorpora a la resolución y se publica con ella si se trata de sentencia, auto o declaración. No requiere autorización ni cambio de fallo.",
+    "revision2": "La discrepancia motivada en la deliberación puede recaer tanto sobre las razones como sobre el fallo. No se restringe al amparo ni depende de que la mayoría autorice la discrepancia. En sentencias, autos y declaraciones el voto se publica con la resolución.",
+    "huella": "38b0f9348e5132d6decb9b15d3d1120faab61af8439cac6247ac3d1515be6d12"
+  },
+  {
+    "id": 3821,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Homogeneizo opciones sobre mandatos, evitando hacer de «mandato imperativo» un descarte por simple confusión terminológica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 159.4); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 19.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 art. 159.4 CE",
+    "revision1": "El mandato representativo es incompatible en todos los niveles y con independencia de la retribución. Ni el ámbito parlamentario ni la percepción de un sueldo limitan el precepto.",
+    "revision2": "La enumeración constitucional se refiere a todo mandato representativo. No distingue por ámbito territorial o remuneración. Mandato imperativo es una categoría distinta que no figura como tal en la enumeración.",
+    "huella": "7db62fdeafdc62faa96407a33f4f0f04f41c43c43aaebad3a6195f5931cf5a1a"
+  },
+  {
+    "id": 3822,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas tienen una precisión semejante y distinguen afiliación, dirección, empleo y afiliación sindical. La pregunta sigue ceñida al catálogo del art. 159.4.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (CE 159.4); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC 19.1.6.º); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-10539 (ATC 180/2013, FJ 4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 art. 159.4 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve art. 19.1.6 LOTC; https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/23557 ATC 180/2013, FFJJ 3–4",
+    "revision1": "La incompatibilidad enumerada afecta a dirección o empleo en partido o sindicato. La mera afiliación no está en ese catálogo; ni se exceptúa el empleo sin dirección ni se establece una regla distinta para militancia sindical.",
+    "revision2": "El precepto distingue pertenencia, dirección y empleo. La mera afiliación no produce cese y no se establece una prohibición distinta para afiliación sindical. El Tribunal confirma que la mera militancia sin actos adicionales no genera consecuencias automáticas.",
+    "huella": "559d006b2118e9c2f5d246aa60d431cb649f4434405293ca5cb1b1fe9a9e10e2"
+  }
+]
