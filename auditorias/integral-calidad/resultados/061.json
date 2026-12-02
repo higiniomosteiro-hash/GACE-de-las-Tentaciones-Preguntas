@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1612,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la titularidad de la subdirección general frente a otros puestos de la unidad y se iguala el formato de las categorías propuestas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-35 (art. 123.2 y 123.4 del Real Decreto-ley 6/2023) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-35 art. 123.3 y 123.5 Real Decreto-ley 6/2023 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a67 art. 67 Ley 40/2015",
+    "revision1": "La persona titular de una subdirección general es directivo público profesional. El precepto distingue los puestos de subdirección general adjunta, de carácter predirectivo. La titularidad tampoco determina ser laboral temporal o eventual.",
+    "revision2": "La persona titular de una subdirección general es directivo público profesional. Un puesto adjunto se califica como predirectivo. La titularidad no convierte automáticamente en laboral temporal ni en eventual.",
+    "huella": "912bcdb8c0a0900a3d5fd99212ec1028966b10ec9e3f9c886da6a1e16e5f3c4d"
+  },
+  {
+    "id": 1613,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la remisión a los apuntes por la regla general de destino para personal destinado en servicios centrales y se delimita el trámite a reconocer un trienio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864#a10 (art. 10 del Real Decreto 2169/1984); https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63 (art. 63.1.f de la Ley 40/2015) | https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864#a1-3 art. 11.6 Real Decreto 2169/1984 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63 art. 63.1.f Ley 40/2015",
+    "revision1": "El artículo 10 asigna a la subsecretaría el reconocimiento de trienios del personal destinado en sus servicios centrales. El departamento de adscripción del cuerpo, el coordinador general de función pública y el ministerio que aprobó la oferta no son el departamento competente por esa regla.",
+    "revision2": "Para el reconocimiento de trienios de funcionarios destinados en servicios centrales, el RD 2169/1984 señala al subsecretario del ministerio de destino. Adscripción del cuerpo no lo fija siempre; FEMP y Tribunal Constitucional no tienen esta competencia.",
+    "huella": "78ebc2d592058448385c69c516623a99e686888fb2a2fe6c8bfa6be968eb30da"
+  },
+  {
+    "id": 1614,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "«Convocar plazas» admite tanto convocar un proceso de ingreso como convocar un concurso de provisión de puestos. Los artículos 9 y 40.1 atribuyen esas competencias al departamento de adscripción del cuerpo y al de adscripción de los puestos, respectivamente. Propuesta: especificar que se convoca un proceso selectivo de ingreso tras aprobarse la oferta de empleo público y preguntar por el ministerio competente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9 (art. 9 del Reglamento aprobado por el Real Decreto 364/1995) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a9 art. 9 Real Decreto 364/1995 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a40 art. 40.1 Real Decreto 364/1995 | https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796#a8 art. 8.1.i Real Decreto 210/2024",
+    "revision1": "La adscripción del cuerpo determina el departamento convocante, previo informe favorable de la Dirección General de la Función Pública. El destino individual, el pago de nóminas y la unidad del puesto no fijan esa competencia.",
+    "revision2": "El departamento de adscripción del cuerpo es competente para convocar procedimientos de acceso conforme al art. 9. El enunciado solo dice que se convocan plazas y puede referirse a concursos de provisión de puestos, que convoca el departamento de adscripción de los puestos. Abono de nóminas y unidad del puesto no fijan por sí solos el órgano convocante.",
+    "huella": "8b7912d109a8c5746f0ba5c20551701592f195802ba4e204a598d980d769c45b"
+  },
+  {
+    "id": 1615,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplean cargos ministeriales próximos como distractores y se identifica la dirección de servicios comunes y de personal como la combinación preguntada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63 (art. 63.1 y 63.1.f de la Ley 40/2015) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a58 art. 58.2 Ley 40/2015 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63 art. 63.1 y 63.1.f Ley 40/2015",
+    "revision1": "El subsecretario ejerce la representación ordinaria, dirige los servicios comunes y ostenta jefatura superior del personal. Secretarios generales técnicos, directores generales y secretarios de Estado tienen cometidos distintos del reparto general.",
+    "revision2": "Al subsecretario le corresponden la dirección de servicios comunes y la jefatura superior del personal. Delegado del Gobierno actúa en la organización territorial; no corresponde al director del INE ni al presidente del Senado.",
+    "huella": "45fb53973b11f4dcf3f75b240b2e8e5da4a316ff59c84b5c5b2723f11f6b310f"
+  },
+  {
+    "id": 1616,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sitúa el supuesto en servicios periféricos de ámbito autonómico y se pregunta por la autoridad cuyo ámbito comprende competencias de personal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a72 (art. 72 de la Ley 40/2015); https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a73 (art. 73.1 de la Ley 40/2015); https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864#a10 (art. 10 del Real Decreto 2169/1984) | https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864#a1-3 art. 11 Real Decreto 2169/1984 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a71 art. 71.3 y 71.4 Ley 40/2015 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a73 art. 73 Ley 40/2015",
+    "revision1": "El delegado del Gobierno ejerce competencias sobre su organización y las que le atribuyan o deleguen respecto de otros servicios. Subdelegación, secretaría y área funcional no son la autoridad autonómica a la que remite la regla examinada.",
+    "revision2": "El delegado del Gobierno es de las opciones el órgano pertinente para funciones de personal de servicios periféricos cuando están dentro de su ámbito, por ejemplo trienios de servicios periféricos regionales. Rector, presidente del Congreso y alcalde no corresponden a esa gestión estatal.",
+    "huella": "275fa9b8c7f03f3147f01bde1ca2fa7ea4c4106a3f60bde6f3d721e282d862fb"
+  },
+  {
+    "id": 1617,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia genérica a los apuntes por el Reglamento y se sitúa el caso tras comunicar el nombramiento formalizado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a10 (art. 10.1 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a12 (art. 12.1 y 12.2 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a10 art. 10.1.a Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a12 art. 12.1 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "La inscripción registra el nombramiento que establece una relación. Una anotación ordinaria registra actos posteriores, la marginal complementa otros asientos y la cancelación los deja sin efecto cuando procede.",
+    "revision2": "El nombramiento de funcionario de carrera se inscribe. Una anotación marginal amplía o aclara otro asiento, cancelación deja constancia de su pérdida de efectos y la nómina no es asiento registral.",
+    "huella": "fe4378b7abc2f84676a30a22d0d520c917089d9a895f19c7600767dbaac3dcfb"
+  },
+  {
+    "id": 1618,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el asiento de un acto posterior de la misma relación y se plantean otros asientos o efectos registrales plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a10 (art. 10.1 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a13 (art. 13 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/doc.php?id=BOE-A-2002-18328 (modelos e instrucciones de anotación de actos de personal) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a10 art. 10.1.b Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a13 art. 13.1.a.10 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "El reconocimiento de un trienio en una relación ya inscrita se anota. No genera una nueva relación, no cancela la inscripción ni corrige por sí otro asiento.",
+    "revision2": "El reconocimiento de trienios a un funcionario inscrito da lugar a una anotación ordinaria. No afecta al NIP, no crea relación con otro cuerpo y no requiere otra inscripción.",
+    "huella": "052bcee7b4d62f1ca8943d92c41a23a061708bea4f97f4d94d79ecfb95d88cb6"
+  },
+  {
+    "id": 1619,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la identidad persistente de los identificadores de cada relación y se usa un caso de cambio de cuerpo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a8 (art. 8.2 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a9 (art. 9.1 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a8 art. 8 Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a9 art. 9 Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101#art3 art. 3 Real Decreto 1405/1986",
+    "revision1": "El NIP identifica a la persona durante su vida administrativa. El NRP identifica una relación de servicios, no necesariamente todas. Los números de nómina y de puesto no son el identificador de persona de este Reglamento.",
+    "revision2": "El NIP se conserva durante toda la vida administrativa salvo corrección de error material. Un NRP identifica una relación distinta y puede cambiar si hay nuevo nombramiento. Inventario y NIP de otra persona no proceden.",
+    "huella": "5d90b1bdee3f2add9f9a90755e8b5f54b14a67c19e97e19f86b00c71f27e9758"
+  },
+  {
+    "id": 1620,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centra el caso en la coexistencia de varias relaciones sucesivas en el Registro y se equilibran los fundamentos de las alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a8 (art. 8.2 y 8.3 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a9 (art. 9.1 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a8 art. 8.2 y 8.3 Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a9 art. 9 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "El artículo 8 vincula un NRP a cada relación de servicios. El NIP sigue identificando a una sola persona y no hay cambio de DNI ni limitación a un único NRP.",
+    "revision2": "Una persona tiene un NRP por cada nombramiento o contrato de los previstos. Un nuevo nombramiento por cambio de cuerpo puede coexistir en su historial con otro NRP. Conserva su NIP y el cambio no requiere modificar su DNI.",
+    "huella": "b6d1b813b7a50a92f14e99c74f8b29710e140246e651df5b14f5d145e625abe5"
+  },
+  {
+    "id": 1621,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla, se identifica el punto de partida y se ofrecen plazos próximos en la misma unidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a11 (art. 11.2 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a11 art. 11.2 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "El órgano tiene tres días desde que dicta el acto o tiene conocimiento de él. Ninguno de los plazos de cinco, diez o quince días es el de comunicación del Reglamento.",
+    "revision2": "El órgano de personal tiene un máximo de tres días desde que dicta o conoce el acto. Quince días hábiles, noventa días y dos años no son plazos de comunicación al RCP.",
+    "huella": "c1b37ade42714862ecd0a30219807145ef06def16a0907fdf74433990bfd46a4"
+  },
+  {
+    "id": 1622,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la recepción como hito inicial de la actuación registral y se formula un supuesto distinto del plazo para comunicar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a11 (art. 11.2 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a11 art. 11.2 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "Desde que recibe la comunicación, el Registro tiene un máximo de tres días para practicar el asiento. Cinco, diez y quince días no son ese plazo.",
+    "revision2": "El RCP dispone de tres días desde recibir la comunicación. Cinco, diez y quince no se corresponden con la regla. El plazo del órgano para comunicar es otro plazo igual con inicio distinto.",
+    "huella": "08f86ee0a83d510b90740baa399ed6cba0b4e9f583ce5d21467f6f5807fd4e1c"
+  },
+  {
+    "id": 1623,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el límite inicial de vigencia de una anotación provisional, en unidades y formatos homogéneos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 (art. 14.4 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 art. 14.1 y 14.4 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "La vigencia inicial es de noventa días naturales. Los otros plazos son cercanos, pero no corresponden al límite del apartado 4.",
+    "revision2": "La anotación provisional se mantiene como máximo noventa días naturales inicialmente. Quince, cinco años y tres días no son aplicables. Puede sustituirse antes por ordinaria cuando se confirme el acto.",
+    "huella": "9d32a333d777d838786789cee6a79cc97c185ca6b1b1b2a88fc15b04ef3fa248"
+  },
+  {
+    "id": 1624,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que el Registro requiere la comunicación formal tras agotar el primer plazo y se ofrecen duraciones paralelas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 (art. 14.4 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 art. 14.4 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "El Registro puede añadir otros noventa días naturales. Si no se recibe la comunicación formal al vencer la prórroga, cancela la anotación provisional. Los demás plazos no coinciden con la regla.",
+    "revision2": "Si no llega la comunicación formal al vencer el plazo inicial, el RCP la requiere y prorroga por otros noventa días naturales. Cinco años, treinta meses y diez días hábiles son ajenos al precepto.",
+    "huella": "6e0d5f88c02fe77ead9054696ad1097c9c4171af4857606e017dfaed5fe9d48e"
+  },
+  {
+    "id": 1625,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el acto con efectos económicos de su anotación y se ofrece un supuesto plausible de inclusión posterior en nómina.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 (art. 14 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a10 art. 10.3 Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 art. 14.1 y 14.2 Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#dfcuaa disposición final cuarta, apartado 2 TREBEP",
+    "revision1": "El acto provisionalmente anotado no se incluye en nómina a partir de ese asiento. La validación no es automática por el transcurso del plazo, la existencia de crédito ni la solicitud de la persona interesada.",
+    "revision2": "Una anotación provisional por sí sola no acredita la comunicación exigida para incluir nuevas retribuciones en la nómina. No sustituye el acto, no reconoce por sí sola trienios y no genera automáticamente nómina.",
+    "huella": "5addd8e49aeb68d06c5194eae691b8e23a753a0b27c3bc94748e404216e84929"
+  },
+  {
+    "id": 1626,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica que el asiento buscado aclara otro asiento y se presentan cuatro mecanismos registrales con la misma función sintáctica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a13 (art. 13 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a14 (art. 14 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a15 (art. 15.1 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999); https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a16 (art. 16 del Reglamento del Registro Central de Personal, en la redacción del Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a15 art. 15.1 Reglamento RCP (Real Decreto 2073/1999) | https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007#a16 art. 16.5 Reglamento RCP (Real Decreto 2073/1999)",
+    "revision1": "La anotación marginal completa, aclara o corrige información registral. La ordinaria registra actos, la provisional anticipa un asiento sin comunicación formal y la cancelación retira un asiento en los casos reglamentarios.",
+    "revision2": "Para describir la rectificación del error material, el RCP añade una anotación marginal. No se repite la inscripción, ni se impone una anotación provisional, ni se dicta nuevo nombramiento. El asiento original sí puede modificarse para corregir el error.",
+    "huella": "3fa0d3d44a21d16d48de5b0f8cd737fa7b687cce71ee8dbd1067c3f632521873"
+  },
+  {
+    "id": 2671,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ajusta el supuesto a una clasificación interna y se equilibran las alternativas mediante referencias uniformes a las categorías legales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a8 (art. 8.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a8 art. 8.2 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a13 art. 13 TREBEP",
+    "revision1": "El artículo 8.2 enumera de carrera, interinos, laborales y eventuales. La regulación directiva está separada en el artículo 13. No modifica la clasificación del 8.2 ni define una especialidad de eventual o interino.",
+    "revision2": "El art. 8.2 enumera cuatro clases y la figura directiva tiene regulación en el art. 13. No la añade como quinta clase, ni define un subtipo eventual o interino.",
+    "huella": "2ebd589468ab26bf3a9a5a95ac18ec6ca13b242e5bc3640aa2495bf9b149822c"
+  },
+  {
+    "id": 2672,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea un cambio de autoridad y se formulan opciones que combinan el régimen de nombramiento y el de cese.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 y 12.3 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 y 12.3 TREBEP",
+    "revision1": "Nombramiento y cese son libres. Si cesa la autoridad asesorada, cesa necesariamente el eventual. La evaluación, el concurso y un mandato fijo no rigen el nombramiento y cese descritos.",
+    "revision2": "El nombramiento y cese del eventual son libres, con cese obligado cuando cesa la autoridad asesorada. No dependen de evaluación periódica, concurso y sanción, ni de un plazo fijo ligado al cargo.",
+    "huella": "2c7f6f6c130c99c97999a15aabaa3704287ac7a658f5ca4934ffaf2746f2e7f7"
+  },
+  {
+    "id": 2673,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de baremación en que solo se invoca el propio nombramiento eventual y se contrasta la doctrina sobre esos servicios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.4 TREBEP); https://cemical.diba.cat/sites/cemical.diba.cat/files/public/adjunts/publicacions/butlleti/rel/STS_3017_2021.pdf (copia institucional de STS 1212/2023, de 2 de octubre, ECLI:ES:TS:2023:3970, FFJJ 4.º y 5.º) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.4 TREBEP",
+    "revision1": "El artículo 12.4 excluye valorar la condición de personal eventual en acceso y promoción. La Sala Tercera distingue esa regla de otros efectos de servicios prestados, como trienios. Ni la duración ni el turno convierten por sí ese tiempo en mérito de acceso.",
+    "revision2": "El TREBEP impide que la condición de personal eventual genere por sí sola mérito de acceso o de promoción interna. No distingue por ingreso frente a promoción ni fija umbral de tres años.",
+    "huella": "7d4f1e97a34930238dc0544b598b930cd3129a98b45f3eeea3bfcc845ee86a2f"
+  },
+  {
+    "id": 2674,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enmarca la vacante sin cobertura por personal de carrera y se ofrecen plazos con condiciones comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.a y 10.4 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.a y 10.4 TREBEP",
+    "revision1": "La regla general fija tres años, con supuestos específicos de nuevo nombramiento si el proceso queda desierto o continuación si se publicó en plazo y se resuelve conforme al artículo 70. Dos y cuatro años y la prórroga automática de un año son reglas distintas.",
+    "revision2": "El límite ordinario para nombramiento interino por vacante es tres años. Dos y cuatro son erróneos. Puede haber continuidad excepcional hasta resolver una convocatoria publicada en plazo y no una prórroga fija de un año.",
+    "huella": "b447feb4aea5dace5adbb9b51ff30816aed2fae2b6c35e7f2c2bcfee561af007"
+  },
+  {
+    "id": 2675,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora un caso de programa con duración definida y se equiparan los distractores indicando plazo, ampliación e instrumento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.c TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.c TREBEP",
+    "revision1": "El programa admite tres años con ampliación máxima de doce meses por leyes de función pública de desarrollo. Ni el máximo de dos años, ni la ampliación por órgano gestor, ni una prohibición absoluta coinciden con la norma.",
+    "revision2": "La ejecución de programas admite hasta tres años y ampliación máxima de doce meses por ley de función pública de desarrollo. Ni el máximo básico de dos años ni un acuerdo del gestor sustituyen la ley; la exclusión total de prórroga es incorrecta.",
+    "huella": "07532e30458fc4283b5ceeb4c3cdcf950ae7db951ef5da73e488db455046a54d"
+  },
+  {
+    "id": 2676,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de aprobación de bases y se construyen cuatro series de cinco principios de longitud parecida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.2 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.2 TREBEP",
+    "revision1": "El artículo 10.2 exige igualdad, mérito, capacidad, publicidad y celeridad. La especialización, estabilidad y antigüedad no sustituyen ninguno de los cinco principios de la lista.",
+    "revision2": "Se exigen igualdad, mérito, capacidad, publicidad y celeridad. La b excluye celeridad, la c omite varios principios e introduce libre designación, la d excluye publicidad y omite mérito.",
+    "huella": "d6e641664e3ec8a7ef59061c266e521680214e4a62096d9cd7fce9902197b980"
+  },
+  {
+    "id": 2677,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea el encuadramiento de funciones y se ofrecen alternativas de dirección o asesoramiento con distintos criterios de identificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13.1 a 13.3 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a13 art. 13.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 TREBEP",
+    "revision1": "Las funciones son directivas profesionales y deben estar definidas como tales en las normas específicas de cada Administración. La mera actividad de asesoramiento, la jefatura técnica o una relación de confianza no bastan.",
+    "revision2": "Las funciones directivas profesionales definidas en las normas específicas de cada Administración caracterizan a la figura. Asesoramiento especial y confianza describen eventualidad; la ejecución técnica ordinaria sin dirección no encaja.",
+    "huella": "181a6d85225a165ad4eadd9a3f1ecc9ea37b082d67514aa3375fe04b75198a70"
+  },
+  {
+    "id": 2778,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide identificar la figura a partir de sus rasgos de designación y evaluación en un supuesto que contrasta las cuatro clases legales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a8 (art. 8.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a13 (art. 13 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a8 art. 8.2 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a13 art. 13 TREBEP",
+    "revision1": "El artículo 13 regula el personal directivo profesional por separado. El artículo 8.2 sí enumera a eventual, laboral e interino, sin hacer del laboral indefinido una clase adicional.",
+    "revision2": "El directivo profesional tiene regulación separada en el 13. Eventual, laboral indefinido dentro de la clase laboral e interino se incluyen en el 8.2.",
+    "huella": "f5c9d078348683db734868b527d15d8906165dd6ebb3633cbdb71d173f5aa187"
+  },
+  {
+    "id": 2779,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que existe nombramiento no permanente para funciones expresamente calificadas y se mantienen cuatro clases de empleo como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (art. 9.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.c TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.c TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a11 art. 11.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a9 art. 9.1 TREBEP",
+    "revision1": "El nombramiento para asesoramiento especial corresponde al personal eventual. El contrato laboral temporal y el nombramiento interino por programa responden a causas distintas. El nombramiento de carrera origina una relación permanente.",
+    "revision2": "El eventual es nombrado sin carácter permanente para funciones expresamente calificadas de asesoramiento especial o confianza. Interino por programa exige ejecución de programa temporal, laboral temporal requiere contrato y carrera implica servicios permanentes.",
+    "huella": "44bd59f21a6ef4b7216f1a316f0e5b96502dd65b239c4d269537ce9d35caa63e"
+  },
+  {
+    "id": 2780,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se lleva la distinción a una ficha sobre títulos de incorporación. Todas las alternativas enumeran tres grupos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (art. 9.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a8 art. 8.2 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a9 art. 9.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a11 art. 11.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 TREBEP",
+    "revision1": "Carrera, interinidad y eventual nacen de nombramiento. El personal laboral se incorpora por contrato de trabajo escrito, incluso en la modalidad fija o indefinida.",
+    "revision2": "Carrera, interinidad y eventual surgen de nombramiento; el personal laboral fijo, indefinido o temporal se vincula por contrato escrito. Las tres alternativas restantes incluyen al menos una modalidad laboral y excluyen una clase de nombramiento.",
+    "huella": "d21f094a686f13ceb385bc22323aedde73e9243724dcc3919146950d470e765b"
+  },
+  {
+    "id": 2781,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de clasificación de un catálogo y se comparan cuatro posibles elementos definitorios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a8 (art. 8.1 y 8.2 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a8 art. 8.1 y 8.2 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a9 art. 9.2 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.3 TREBEP",
+    "revision1": "La definición exige funciones retribuidas en las Administraciones al servicio de intereses generales. Un nombramiento permanente, participar exclusivamente en potestades o superar oposición no son requisitos comunes a todas las clases.",
+    "revision2": "La definición incluye funciones retribuidas en las Administraciones al servicio de intereses generales. No exige relación estatutaria permanente, potestades públicas exclusivas ni superar siempre una oposición libre, como muestra personal eventual de libre nombramiento.",
+    "huella": "1d8281b40d246758249b70e7b2db74d07d272af59ff57a52b84c5d425dc6cea5"
+  },
+  {
+    "id": 2782,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se hace explícito el nombramiento de carrera y se pide clasificar el vínculo en lugar de valorar la mera duración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (art. 9.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a9 art. 9.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a11 art. 11.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 TREBEP",
+    "revision1": "El nombramiento legal da lugar a una relación estatutaria de Derecho Administrativo. Un vínculo laboral indefinido, uno de confianza o una relación mercantil tienen otra naturaleza.",
+    "revision2": "El funcionario de carrera tiene vínculo estatutario de Derecho administrativo por nombramiento legal. El indefinido es contrato laboral, la confianza no permanente identifica al eventual y la prestación mercantil no genera la condición.",
+    "huella": "83bc3da404b3d2506366828b4dea5bbb008a440424a0e3656e67366aa629fa5f"
+  },
+  {
+    "id": 2783,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contextualiza la reserva en una revisión de puestos y se proponen cometidos diferenciados, con extensión y estructura similares.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (art. 9.2 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11 (art. 11.2 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a9 art. 9.2 TREBEP",
+    "revision1": "La reserva alcanza la participación directa o indirecta en potestades públicas o en la salvaguardia de intereses generales en los términos de la ley de desarrollo. Ni el contacto con el público, ni la administración de recursos internos, ni el lugar de trabajo identifican esa reserva por sí solos.",
+    "revision2": "La reserva alcanza funciones de participación directa o indirecta en potestades públicas o salvaguardia de intereses generales. No se reduce a firma de sanciones, no comprende automáticamente todas las tareas de limpieza y no equivale a representación política.",
+    "huella": "06ef8fc4016263cc3adef79a35f8c6c5bcffcaeb187ad61ff6dc661a11475cb1"
+  },
+  {
+    "id": 2784,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula una reorganización de cuerpos y escalas y se comparan instrumentos normativos de distintos niveles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a75 (art. 75.2 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a75 art. 75.2 TREBEP",
+    "revision1": "La creación, modificación y supresión exige ley de las Cortes o de la asamblea autonómica. Una orden, resolución o decreto no satisfacen esa reserva de ley.",
+    "revision2": "Los cuerpos y escalas se crean, modifican y suprimen por ley de Cortes Generales o de las asambleas autonómicas. Orden, resolución y acuerdo negociador no bastan.",
+    "huella": "b5662e7c172544d7fcce7acf86e332a39fa52dd264752b14c102a2c4df63cdc5"
+  },
+  {
+    "id": 2785,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la titulación común de Grado de la clasificación de cada cuerpo en un subgrupo y se construyen cuatro pares de factores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76 (art. 76 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a76 art. 76 TREBEP",
+    "revision1": "La Ley atiende al nivel de responsabilidad de las funciones y a las características de las pruebas de acceso. Antigüedad, jornada y territorio no constituyen ese par de factores.",
+    "revision2": "A1 y A2 se distinguen por nivel de responsabilidad funcional y características de pruebas. Edad y antigüedad, duración de jornada o territorio no son criterios de clasificación.",
+    "huella": "af932a301431c110264d4a57c9223a6486a842c804130a5fd826aa9407421a8c"
+  },
+  {
+    "id": 2786,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto de acreditación de una titulación distinta y se equilibran los posibles requisitos académicos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76 (art. 76 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a76 art. 76 TREBEP",
+    "revision1": "Un título universitario distinto del Grado puede ser exigido por ley para el grupo A. Las opciones de aceptar cualquier grado, usar un título no universitario o admitir con experiencia no reflejan esa regla.",
+    "revision2": "Si la ley exige otro título universitario para un cuerpo del grupo A, ese es el aplicable. Bachiller y Técnico Superior corresponden a otros grupos y subsiste la exigencia de titulación.",
+    "huella": "dc5fb52283ed01b32a1d7d1503d0ebe762d0ed678f0f52ad4a4f2c6783cbd736"
+  },
+  {
+    "id": 2787,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El supuesto identifica el título específico de acceso y las cuatro categorías tienen formato breve y equivalente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76 (art. 76 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a76 art. 76 TREBEP",
+    "revision1": "El grupo B requiere Técnico Superior. A2 pertenece al grupo A de titulación universitaria, C1 exige Bachiller o Técnico y C2 el título de Graduado en ESO.",
+    "revision2": "El grupo B exige Técnico Superior. En A2 rige Grado u otro título universitario según ley; en C1, Bachiller o Técnico, y en C2, Graduado en ESO.",
+    "huella": "55b0907c004fdbb2e00c7ff2e21cc90230b7dad90867008eff29dd94401474f3"
+  },
+  {
+    "id": 2788,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza una revisión de convocatorias y se mantienen cuatro combinaciones completas de titulaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76 (art. 76 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a76 art. 76 TREBEP",
+    "revision1": "C1 requiere Bachiller o Técnico. C2 exige Graduado en ESO. Técnico Superior caracteriza al grupo B. Grado corresponde al grupo A y la última alternativa invierte la estructura.",
+    "revision2": "C1 exige Bachiller o Técnico, C2 Graduado en ESO. Las otras combinaciones atribuyen títulos de B o A a C1 o ponen Bachiller/Técnico Superior en C2.",
+    "huella": "2f7f8125d9fd8084b733f236e3d800821f04877f6318d7c83b5d34406663ad9b"
+  },
+  {
+    "id": 2789,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la justificación del nombramiento en un expediente y se formulan cuatro pares de requisitos equiparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 TREBEP",
+    "revision1": "La necesidad y la urgencia deben justificarse expresamente. Confianza, reorganización presupuestaria, disponibilidad o movilidad pueden formar parte de otros supuestos, pero no son las dos exigencias del artículo 10.1.",
+    "revision2": "La necesidad y urgencia son exigencias comunes y han de justificarse expresamente. Confianza y libre designación remiten a otras figuras; ahorro presupuestario, antigüedad y movilidad voluntaria no justifican legalmente el nombramiento interino por sí solos.",
+    "huella": "536ba827161805701360bd5f9685ee9e8dcad358e5a04e14d3b35db508a08283"
+  },
+  {
+    "id": 2790,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sitúa el supuesto en una vacante sin cobertura de carrera y se mantiene el formato homogéneo de los límites temporales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.a y 10.4 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.a y 10.4 TREBEP",
+    "revision1": "El máximo general de la vacante es tres años. Nueve meses pertenece al exceso de tareas. Dos y cuatro años no son el máximo de la letra a), sin perjuicio de las reglas específicas del 10.4.",
+    "revision2": "Tres años es la regla general para vacante cuando no puede cubrirse por carrera. Dos y cuatro son incorrectos, y nueve meses pertenece al exceso o acumulación de tareas.",
+    "huella": "d55b499d1097dbc268ba8b89a31e8c8ccb8dee74ee825abd6a2ea8a364b0a13e"
+  },
+  {
+    "id": 2791,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la sustitución transitoria y se ofrecen plazos de supuestos próximos sin marcadores que los delaten.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.b a 10.1.d TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.b-d TREBEP",
+    "revision1": "La sustitución transitoria del titular dura solo lo estrictamente necesario. Los nueve meses en dieciocho son de exceso de tareas y los tres años prorrogables pertenecen al programa temporal.",
+    "revision2": "La sustitución transitoria dura el tiempo estrictamente necesario. Nueve dentro de dieciocho es exceso de tareas, tres años ampliables corresponde a programas con condiciones, y el presupuesto siguiente no es el término de la sustitución.",
+    "huella": "32ece337740c14e741e632eefaac7f7460ba0be3bd6e37b1883f1a2e4e5df8ca"
+  },
+  {
+    "id": 2792,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la prórroga en un caso y se comparan instrumentos generales de distinta jerarquía sin opciones impropias del ámbito.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.c TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.c TREBEP",
+    "revision1": "La ampliación solo puede establecerse en leyes de función pública dictadas en desarrollo del Estatuto. Un acuerdo de personal, una resolución administrativa o un convenio colectivo no satisfacen el requisito.",
+    "revision2": "Las leyes de función pública de desarrollo pueden ampliar hasta doce meses el plazo general del programa. Instrucción del jefe, contrato del interino y mesa electoral no tienen ese efecto.",
+    "huella": "923fd3fa6ea7e82e77c3a9d6388f42b60974ad26113b2d1dac58cf8bbaee5883"
+  },
+  {
+    "id": 2793,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presenta un supuesto de carga extraordinaria y se expresan duración y período de referencia en cada alternativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1.d TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.c y 10.1.d TREBEP",
+    "revision1": "El máximo por exceso de tareas es nueve meses en dieciocho. Las otras opciones varían duración, período o ambos.",
+    "revision2": "Exceso o acumulación permite hasta nueve meses en dieciocho. Doce en veinticuatro y seis sin periodo no están previstos; tres años ampliables corresponden a programas.",
+    "huella": "ee0dd6c47f3a89b6b7af5362a710c520bb994e4757f4522cd1069641f8644d2a"
+  },
+  {
+    "id": 2794,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la negación destacada por una pregunta sobre la propuesta fuera de los supuestos tasados y se mantienen tres causas próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.1 TREBEP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12 (art. 12.1 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.1.a-d TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a12 art. 12.1 TREBEP",
+    "revision1": "La cobertura indefinida de un puesto directivo de confianza no figura en el artículo 10.1. Vacante no cubierta por carrera, sustitución transitoria y acumulación de tareas son supuestos expresos.",
+    "revision2": "Cubrir indefinidamente un puesto directivo de confianza no es causa de interinidad. Vacante no susceptible de cobertura por carrera, sustitución y exceso/acumulación sí corresponden a la lista.",
+    "huella": "7436058b9a2b559cab9197de70e6789416fad59c446802ec18c5441e6c9bd229"
+  },
+  {
+    "id": 2795,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide la lista completa en un supuesto de elaboración de bases y se equilibran las cuatro series con cinco elementos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10 (art. 10.2 TREBEP) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a10 art. 10.2 TREBEP | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=0#a55 art. 55.1 y 55.2 TREBEP",
+    "revision1": "Los cinco principios son igualdad, mérito, capacidad, publicidad y celeridad. Transparencia, experiencia y estabilidad no sustituyen ningún término de la enumeración.",
+    "revision2": "El art. 10.2 incluye igualdad, mérito, capacidad, publicidad y celeridad. Estabilidad no sustituye publicidad y celeridad; discrecionalidad y antigüedad no forman esa lista; libre nombramiento y confianza tampoco.",
+    "huella": "ffc8b3784514bcfc2a32bf8639995078170996b2c010845e7727dc5bee35dc60"
+  }
+]
