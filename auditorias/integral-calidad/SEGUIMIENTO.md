@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **1371 de 4104** preguntas activas. Se han aprobado **1335**, bloqueado **36** y reescrito **1112**. Quedan **2733** sin revisar.
+Avance parcial de **1491 de 4104** preguntas activas. Se han aprobado **1453**, bloqueado **38** y reescrito **1225**. Quedan **2613** sin revisar.
 
-El primer lote pendiente es el **038** (Contratos del Sector Público, Tema 1 · Título preliminar), desde el ID **1001**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **041** (Contratos del Sector Público, Tema 1 · Título preliminar), desde el ID **1121**. La [cola](cola.json) conserva el orden para reanudar.
 
 ## Cobertura por tema
 
@@ -16,7 +16,7 @@ El primer lote pendiente es el **038** (Contratos del Sector Público, Tema 1 ·
 | Unión Europea · Tema 1 · Unión Europea: integración, tratados y procedimientos | 231 | 223 | 8 | 0 | 203 |
 | Derecho Administrativo · Tema 1 · Fuentes del Derecho | 38 | 36 | 2 | 0 | 31 |
 | Derecho Administrativo · Tema 2 · La ley | 58 | 54 | 4 | 0 | 51 |
-| Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 0 | 0 | 279 | 0 |
+| Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 118 | 2 | 159 | 113 |
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 0 | 0 | 347 | 0 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 0 | 0 | 344 | 0 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 0 | 0 | 143 | 0 |
@@ -72,6 +72,9 @@ El primer lote pendiente es el **038** (Contratos del Sector Público, Tema 1 ·
 - [035](resultados/035.json) · 36 aprobadas, 2 bloqueadas, 31 reescritas. IDs reescritos 705, 709, 710, 711, 712, 714, 715, 716, 717, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 731, 732, 733, 734, 735, 736, 737, 2650, 2651, 2652, 2653, 2654.
 - [036](resultados/036.json) · 36 aprobadas, 4 bloqueadas, 34 reescritas. IDs reescritos 738, 741, 742, 743, 744, 745, 747, 749, 750, 751, 752, 753, 754, 755, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 769, 770, 771, 772, 773, 775, 776, 777, 778.
 - [037](resultados/037.json) · 18 aprobadas, 0 bloqueadas, 17 reescritas. IDs reescritos 779, 780, 781, 782, 783, 784, 785, 786, 787, 789, 790, 2655, 2656, 2657, 2658, 2659, 2660.
+- [038](resultados/038.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040.
+- [039](resultados/039.json) · 40 aprobadas, 0 bloqueadas, 39 reescritas. IDs reescritos 1041, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080.
+- [040](resultados/040.json) · 39 aprobadas, 1 bloqueadas, 35 reescritas. IDs reescritos 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1094, 1097, 1098, 1099, 1101, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120.
 
 ## Preguntas bloqueadas
 
@@ -111,11 +114,15 @@ El primer lote pendiente es el **038** (Contratos del Sector Público, Tema 1 ·
 - ID 746. La pregunta usa «puede pedir» y ofrece cuatro fracciones suficientes para solicitar el referéndum. Propuesta: «¿Qué fracción mínima de los miembros de cualquiera de las Cámaras debe solicitar el referéndum para que se celebre en una reforma del artículo 167 CE?». La clave literal y su posición se mantienen. [Lote 036](resultados/036.json)
 - ID 756. El 87.2 permite que una asamblea autonómica solicite al Gobierno que adopte un proyecto, por lo que un proyecto promovido por la asamblea puede estar incluido en la categoría de proyecto del Gobierno. Propuesta: preguntar cómo se denomina, según el artículo 88 CE, la iniciativa aprobada en Consejo de Ministros y remitida al Congreso y sustituir la opción solapada por «Proposición de ley de una asamblea autonómica». [Lote 036](resultados/036.json)
 - ID 774. La pregunta pide identificar un órgano, pero la clave designa un orden jurisdiccional compuesto por varios órganos. Las otras opciones son un tribunal, una sala y un órgano consultivo. Propuesta: «¿Qué orden jurisdiccional conoce, conforme a la Ley 29/1998, de la impugnación de un decreto legislativo por exceso de delegación?». Ofrecer como distractores las jurisdicciones civil, penal y social. [Lote 036](resultados/036.json)
+- ID 1030. El enunciado original no permite distinguir la concesión de obras del artículo 14 de la concesión de servicios del artículo 15 con obras instrumentales. El artículo 285.2 prevé expresamente que la concesión de servicios puede comprender la ejecución de obras. Se documenta una propuesta que preserva la clave. Enunciado propuesto: «Un ayuntamiento encarga la construcción de un puente y concede a la empresa, como contraprestación, el derecho a explotar la propia obra mediante peaje. La empresa soporta el riesgo de que la demanda no permita recuperar la inversión ni cubrir los costes, y el contrato no le encomienda gestionar un servicio distinto de la explotación del puente. ¿En qué artículo se define este contrato?». Mantener «Artículo 14» y las otras tres opciones en su orden. La explicación identificaría la ejecución de la obra, el derecho de explotación y la transferencia del riesgo de demanda. [Lote 038](resultados/038.json)
+- ID 1095. La pregunta genérica admite el artículo 24, que enuncia la distinción de regímenes, y los artículos 25 y 26, que definen respectivamente contratos administrativos y privados. Propuesta: preguntar qué artículo enumera los contratos administrativos típicos de las Administraciones Públicas y sus excepciones. [Lote 040](resultados/040.json)
 
 ## Fuentes consultadas
 
 Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicable. La lista agrupa las referencias por documento.
 
+- [BOE-A-2019-18748](<https://boe.es/buscar/act.php?id=BOE-A-2019-18748>) · 1 pregunta.
+- [BOE-A-2020-1651](<https://boe.es/buscar/doc.php?id=BOE-A-2020-1651>) · 3 preguntas.
 - [BOE-A-2018-282](<https://boe.es/diario_boe/txt.php?id=BOE-A-2018-282>) · 1 pregunta.
 - [detalle-articulo](<https://constitucion.congreso.es/detalle-articulo?numero=135>) · 1 pregunta.
 - [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=167>) · 3 preguntas.
@@ -129,6 +136,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, dec 1973 101%281%29 oj](<https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf>) · 2 preguntas.
 - [EUR-Lex, dec 1988 591 oj](<https://eur-lex.europa.eu/eli/dec/1988/591/oj/spa/pdf>) · 1 pregunta.
 - [EUR-Lex, dec 2011 167 oj](<https://eur-lex.europa.eu/eli/dec/2011/167/oj/spa>) · 1 pregunta.
+- [EUR-Lex, reg 2002 2195 2022-07-10](<https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es>) · 2 preguntas.
 - [EUR-Lex, reg 2017 1939 oj](<https://eur-lex.europa.eu/eli/reg/2017/1939/oj?locale=es>) · 2 preguntas.
 - [EUR-Lex, treaty acc_1972 act_1 exl_1](<https://eur-lex.europa.eu/eli/treaty/acc_1972/act_1/exl_1/sign/eng>) · 2 preguntas.
 - [EUR-Lex, treaty acc_1972 art_2 sign](<https://eur-lex.europa.eu/eli/treaty/acc_1972/art_2/sign/eng>) · 2 preguntas.
@@ -169,6 +177,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:52002XC0626(02)](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A52002XC0626%2802%29>) · 1 pregunta.
 - [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/HTML/?uri=CELEX%3A31995D0001>) · 3 preguntas.
 - [EUR-Lex, CELEX:01958R0001-20130701](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A01958R0001-20130701>) · 1 pregunta.
+- [EUR-Lex, CELEX:02002R2195-20220710](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02002R2195-20220710>) · 2 preguntas.
 - [EUR-Lex, CELEX:02010D0405-20100712](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02010D0405-20100712>) · 2 preguntas.
 - [EUR-Lex, CELEX:02016A/TXT-20240901](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016A%2FTXT-20240901>) · 1 pregunta.
 - [EUR-Lex, CELEX:02020W/TXT-20240517](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02020W%2FTXT-20240517>) · 1 pregunta.
@@ -256,6 +265,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
 - [007057.html](<https://verdragenbank.overheid.nl/en/Treaty/Details/007057.html>) · 1 pregunta.
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
+- [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 2 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 660 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
@@ -286,6 +296,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 5 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 1 pregunta.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 120 preguntas.
+- [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
 - [BOE-A-1987-15279](<https://www.boe.es/buscar/doc.php?id=BOE-A-1987-15279>) · 3 preguntas.
 - [BOE-A-1989-15618](<https://www.boe.es/buscar/doc.php?id=BOE-A-1989-15618>) · 2 preguntas.
@@ -308,6 +320,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2021-13032](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-13032>) · 1 pregunta.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
 - [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
+- [BOE-A-2025-26605](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605>) · 20 preguntas.
 - [BOE-A-2026-14329](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329>) · 1 pregunta.
 - [BOE-T-1981-4525](<https://www.boe.es/buscar/doc.php?id=BOE-T-1981-4525>) · 1 pregunta.
 - [BOE-T-1982-16307](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-16307>) · 1 pregunta.
@@ -316,8 +329,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-T-1996-24338](<https://www.boe.es/buscar/doc.php?id=BOE-T-1996-24338>) · 1 pregunta.
 - [BOE-T-1997-1181](<https://www.boe.es/buscar/doc.php?id=BOE-T-1997-1181>) · 3 preguntas.
 - [BOE-T-2005-111](<https://www.boe.es/buscar/doc.php?id=BOE-T-2005-111>) · 1 pregunta.
+- [CE-D-2015-1116](<https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116>) · 2 preguntas.
 - [DOUE-L-1988-81332](<https://www.boe.es/buscar/doc.php?id=DOUE-L-1988-81332>) · 1 pregunta.
 - [DOUE-L-2011-80736](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736>) · 1 pregunta.
+- [DOUE-L-2014-80922](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80922>) · 1 pregunta.
 - [DOUE-L-2017-82123](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82123>) · 1 pregunta.
 - [DOUE-L-2020-80111](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80111>) · 3 preguntas.
 - [DOUE-Z-2001-70001](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2001-70001>) · 2 preguntas.
