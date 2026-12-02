@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2152,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la comparación a servicios y actividades en Derecho público y se aclara que debe existir también prestación por el sector privado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a6 art. 6 Ley 8/1989 | https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a24 art. 24 Ley 8/1989",
+    "revision1": "Solo la segunda alternativa reúne la voluntariedad y la concurrencia privada que exige el art. 24. Las tasas son tributos. Los servicios sujetos a tasa no se prestan en régimen privado y pueden no ser voluntarios.",
+    "revision2": "El precio público por servicio o actividad en Derecho público exige solicitud voluntaria y que también se preste en el sector privado. En tasa por servicio basta falta de voluntariedad o de prestación privada y hay además tasas por dominio público. Los distractores invierten la naturaleza tributaria y las condiciones.",
+    "huella": "f8e84f857d956e13845327aa9efbe8a4a860650f3b38e38e7e0594bb110c4dbe"
+  },
+  {
+    "id": 2153,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el sentido de la diferencia y se cita el documento oficial que describe el indicador sin atribuirlo a un esquema impreciso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 Resolución DGP de 20 de enero de 2014, anexo III, C) Operaciones financieras",
+    "revision1": "El indicador resta obligaciones de capítulo 9 de sus derechos. La operación inversa cambia el signo, la del 3 usa intereses del estado de gastos y la del 8 corresponde a operaciones con activos.",
+    "revision2": "La fórmula es ingresos del capítulo 9 menos gastos del capítulo 9, equivalente a nueva financiación menos amortizaciones. El orden contrario invierte signo, el capítulo 3 no recoge principal y 8 corresponde a activos.",
+    "huella": "5f0a7b5e6da736a835d947f0ce7b83e20a43f7c1bb2c1f60c9401d102ff3954c"
+  },
+  {
+    "id": 2154,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enuncia el cálculo en la liquidación, se evita una atribución vaga y se comparan dos capítulos financieros con ambos sentidos posibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 Resolución DGP de 20 de enero de 2014, anexo III, C) Operaciones financieras",
+    "revision1": "La diferencia es obligaciones menos derechos del capítulo 8. Su inversa representa el signo opuesto. El capítulo 6 de gastos son inversiones reales y las rúbricas del 9 recogen pasivos financieros.",
+    "revision2": "Para el criterio expreso de la DGP se restan los ingresos del capítulo 8 a sus gastos. La opción a invierte signo, el capítulo 6 recoge operaciones reales y el 9 pasivos.",
+    "huella": "ef07cfe8435796edc30e9836a559729718f91edd06ae1603d4cafdca806590d7"
+  },
+  {
+    "id": 2155,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro combinaciones de niveles y se explican el alcance de la regla y sus excepciones concretas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43 art. 43.1 y 43.2 LGP",
+    "revision1": "El nivel general es concepto. Personal y corrientes van a artículo e inversiones reales a capítulo. No rige capítulo, subconcepto o artículo para todos los créditos.",
+    "revision2": "Rige especificación por concepto en el Estado, con artículo para gastos de personal y corrientes en bienes y servicios, y capítulo para inversiones reales. También se aplican reglas especiales del apartado 2. Ninguno de los otros tres niveles rige universalmente.",
+    "huella": "660e77f0f174de5ab0b7642150735efd10f039c0c215d408da29b52808518b52"
+  },
+  {
+    "id": 2156,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se nombran las dos categorías de gasto para que la pregunta sea comprensible con independencia de la numeración de los capítulos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43 art. 43.1 y 43.2 LGP",
+    "revision1": "Artículo es el nivel estatal de personal y corrientes en bienes y servicios. Concepto es la regla residual, capítulo se usa en inversiones reales y subconcepto puede aparecer según la clasificación concreta.",
+    "revision2": "Capítulos 1 y 2 del Estado se especifican a nivel de artículo por la regla del apartado 1. Concepto es regla residual, capítulo corresponde a inversiones reales, y subconcepto solo a vinculaciones concretas.",
+    "huella": "47c9578b55011e181232438d314bbdc7e1845f869dc4672f9798b89a76527246"
+  },
+  {
+    "id": 2157,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica como inversión real el capítulo 6 y se formula la regla general directamente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43 art. 43.1 y 43.2 LGP",
+    "revision1": "La inversión real se especifica por capítulo. Artículo se aplica normalmente a personal y corrientes, concepto al resto y subconcepto no es regla general del 6.",
+    "revision2": "Inversiones reales del presupuesto del Estado se especifican por capítulo. Artículo rige para personal y bienes y servicios, concepto es regla residual y subconcepto no es el nivel general para el capítulo 6.",
+    "huella": "05c17ea38e763ab8da2c902013d17a11de596f35efa34826491d04cbef29ff33"
+  },
+  {
+    "id": 2158,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conservan cuatro niveles homogéneos y se explica el contraste entre la regla especial de los tres capítulos y la residual de los organismos autónomos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a44 art. 44.1 y 44.2 LGP",
+    "revision1": "Los tres capítulos se especifican por capítulo en organismos autónomos. Artículo correspondería a personal y corrientes del Estado, concepto al resto como regla y subconcepto no es nivel general.",
+    "revision2": "Los créditos de personal, gastos corrientes en bienes y servicios e inversiones reales de OOAA se especifican por capítulo. El concepto es regla residual y artículo y subconcepto no son la regla de estos capítulos.",
+    "huella": "9cd147b96bcc12f115dc7c62b253761d4f13d3455e62f5a08c3fbca33e101f91"
+  },
+  {
+    "id": 2159,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el tipo de actos al que se refiere la nulidad y se usan distractores con consecuencias jurídicas del mismo plano.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a46 art. 46 LGP",
+    "revision1": "El art. 46 declara nulos los actos administrativos y las disposiciones generales de rango inferior a ley que superen el crédito autorizado. La ley no establece mera anulabilidad, convalidación por reconocimiento o eficacia aplazada.",
+    "revision2": "Son nulos de pleno derecho los actos administrativos y disposiciones generales de rango inferior a ley que superen créditos autorizados, sin perjuicio de responsabilidades. No hay imputación futura, ampliación de oficio ni convalidación automática por liquidación.",
+    "huella": "f7c4050e8cbb15ce38edd0cd28a8bd32f9c940eb520fb472670f930706bd3edd"
+  },
+  {
+    "id": 2160,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave 226.01 se especifica por materia conforme a la letra a), pero el enunciado exige un crédito identificado nominalmente, que corresponde a la letra d). Ninguna opción reúne ambas condiciones. Propuesta conservando clave e índice: preguntar «¿Qué crédito debe especificarse según su clasificación económica concreta tanto en el Estado como en sus organismos autónomos?». Usar como distractores gastos de personal sin especialidades, reparaciones ordinarias y el total de inversiones reales, sin beneficiario identificado ni otra regla especial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43 art. 43.2.a y 43.2.d LGP | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a44 art. 44.2.a y 44.2.d LGP | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, anexo II, conceptos y subconceptos 225 a 227",
+    "revision1": "El crédito protocolario 226.01 no identifica por sí mismo a un perceptor o beneficiario. Una aplicación sin beneficiario y los totales de capítulos 1 y 2 tampoco satisfacen la identificación nominal.",
+    "revision2": "Atenciones protocolarias se vincula en su clasificación concreta por su destino expreso, no por identificar un perceptor o beneficiario. La única opción jurídicamente vinculada a nivel específico no satisface la descripción usual de crédito nominativo. Créditos indiferenciados y totales de capítulos tampoco.",
+    "huella": "9fa7307f4609e5262182dcb2eaca87d93e292143ad70366c814996730a16ac79"
+  },
+  {
+    "id": 2161,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrapone la mención expresa en ambos artículos y se aclara que la pregunta compara listados legales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43 art. 43.2.a-c LGP | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a44 art. 44.2.a-c LGP | https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf#page=39 Orden HAC/974/2025, anexo II, conceptos y subconceptos 225 a 227",
+    "revision1": "Los gastos reservados aparecen en 43.2.a y no en 44.2.a. Atenciones protocolarias, arrendamientos y créditos ampliables figuran en ambos.",
+    "revision2": "Los gastos reservados aparecen expresamente en 43.2.a, pero no en la enumeración del 44.2.a. Ampliables, arrendamientos y atenciones protocolarias están en ambas listas.",
+    "huella": "9741c327f8b068133d02864afbee685c5e3659ce658fd1d4b0a4cca6251db2cc"
+  },
+  {
+    "id": 2162,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se documenta el ejercicio exacto y se comparan las cuatro secciones adyacentes del mismo índice.",
+    "fuente": "https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/doc/HTM/N_25P_E_R_31_107_1_1_2_1_1.HTM Serie Roja, presupuesto prorrogado para 2026, estado de gastos, sección 07 y programa 211B",
+    "revision1": "El código 07 identifica Clases Pasivas. 06 corresponde a Deuda Pública, 08 al Consejo General del Poder Judicial y 09 a Aportaciones al Mutualismo Administrativo.",
+    "revision2": "Los PGE aprobados de 2023 sitúan el programa 211B Pensiones de Clases Pasivas en la sección 07. 06, 08 y 09 no son la sección de dicho programa.",
+    "huella": "2f164d2cfc116f8af4ad2237616e875172357431d7def8398324427de215a234"
+  },
+  {
+    "id": 2163,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la publicación del informe de la facultad de Hacienda de formular recomendaciones adicionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a17 art. 17.1 y 17.4 LO 2/2012",
+    "revision1": "La AIReF hace público el informe. Hacienda puede formular recomendaciones adicionales. Ni Tribunal de Cuentas ni IGAE tienen atribuida esa publicación.",
+    "revision2": "La AIReF hace público antes de 15 de octubre el informe sobre el proyecto de PGE. Hacienda puede emitir recomendaciones y eleva otro informe sobre el ejercicio anterior en fecha similar. Tribunal de Cuentas e IGAE no son emisores de este.",
+    "huella": "87b1da4720fda536a04d14062009b6bcc3926927056a8c0f349ad933f39932be"
+  },
+  {
+    "id": 2164,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el destinatario, los presupuestos cubiertos y el ámbito del análisis de la regla de gasto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a17 art. 17.2 LO 2/2012",
+    "revision1": "La AIReF eleva el informe al Gobierno. Hacienda puede recomendar y ni su Dirección General de Presupuestos ni el Tribunal de Cuentas lo elevan conforme a ese apartado.",
+    "revision2": "La AIReF eleva al Gobierno antes del 1 de abril el informe sobre grado de cumplimiento de estabilidad y deuda en presupuestos iniciales de las AAPP, que cubre regla de gasto para Administración central y CCAA. Hacienda puede recomendar, DGP y Tribunal de Cuentas no lo elevan.",
+    "huella": "e51ebdf132f2330380a80a0d7d0d9283842b642f5e3e7c5bebbf6b186cfcb987"
+  },
+  {
+    "id": 2165,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el informe, su destinatario y la diferencia entre el cierre del ejercicio previo y los presupuestos iniciales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a17 art. 17.2 y 17.3 LO 2/2012",
+    "revision1": "El titular de Hacienda lo eleva al Gobierno antes del 15 de abril. IGAE y Banco de España no tienen esa atribución. AIReF eleva antes del 1 de abril otro informe sobre presupuestos iniciales.",
+    "revision2": "El titular de Hacienda eleva al Gobierno antes del 15 de abril el primer informe de cumplimiento del ejercicio inmediato anterior. AIReF tiene su informe de presupuestos iniciales antes de 1 de abril. IGAE y Banco de España no son responsables del primer informe.",
+    "huella": "b1465c5f0c7430f36f1a6f8f060bce6a3f647b5c23313c9b14c1427ecb11b21c"
+  },
+  {
+    "id": 2166,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el segundo informe se eleva al Gobierno e informa del ejercicio anterior.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a17 art. 17.1 y 17.4 LO 2/2012",
+    "revision1": "El titular de Hacienda lo eleva al Gobierno. AIReF publica por esas fechas el informe del proyecto PGE. Tribunal de Cuentas y CNAL no elevan el segundo informe anual.",
+    "revision2": "El ministro de Hacienda eleva al Gobierno el segundo informe sobre el ejercicio anterior antes del 15 de octubre. AIReF publica el del proyecto de PGE; Tribunal de Cuentas y CNAL no elevan el de cumplimiento.",
+    "huella": "f9cfa9803f003629d013c61aad91aa5a0604046dd1eedb38181c7dd4fe1ca922"
+  },
+  {
+    "id": 2167,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reemplazan distractores ajenos al contenido de un informe fiscal por previsiones o evaluaciones de horizontes alternativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a17 art. 17.4 LO 2/2012",
+    "revision1": "La previsión adicional corresponde al ejercicio corriente. La ley no exige un pronóstico del próximo, una revisión trienal ni una liquidación provisional del ejercicio corriente.",
+    "revision2": "El segundo informe añade previsión de cumplimiento del ejercicio corriente, coherente con la información que se remite a la Comisión Europea. No otorga autorizaciones individuales, no propone una reforma constitucional y no exige liquidaciones trienales.",
+    "huella": "50f405da57a4d8a7155337913bec18617a4955adb530e467f3c0532f2029cad4"
+  },
+  {
+    "id": 2168,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el umbral exacto y se evita que se confunda superar el límite preventivo con alcanzar el límite máximo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a18 art. 18.2 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a13 art. 13.1 LO 2/2012",
+    "revision1": "Se restringe al superar el 95 % del límite de deuda de cada Administración. Superar el 97 % o llegar al 100 % también cae dentro, pero no marca el inicio. Superar el 90 % no activa la medida en general.",
+    "revision2": "La limitación opera desde que la deuda supera el 95 % del límite aplicable a esa Administración. El 90 % es insuficiente y el 97 % o el 100 % son umbrales tardíos.",
+    "huella": "c297119b478c164562a4b5cdfeddc77f6c8339c50f3afcb70e3fb7b5e36b879b"
+  },
+  {
+    "id": 2169,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se prueban distribuciones plausibles de iniciativa y decisión y se identifica la audiencia previa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a19 art. 19.1 LO 2/2012",
+    "revision1": "El Gobierno decide previa propuesta del titular de Hacienda. No decide el afectado, AIReF ni Hacienda por sí sola. El CPFF o la CNAL reciben comunicación según la Administración advertida.",
+    "revision2": "El Gobierno formula advertencia motivada a propuesta del titular de Hacienda, previa audiencia. Hacienda no decide unilateralmente, la AIReF no formula esa advertencia vinculante y el pleno del ente es ajeno al acto estatal.",
+    "huella": "813271a927f9b1cdc287808f8d8d0735a59990779356e86a3d32b6ec17b47d0c"
+  },
+  {
+    "id": 2170,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan el destinatario de las medidas y las consecuencias de la inacción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a19 art. 19.2 LO 2/2012",
+    "revision1": "El apartado fija un mes para adoptar las medidas preventivas. No fija quince días, dos ni tres meses.",
+    "revision2": "La administración advertida tiene un mes para adoptar y comunicar medidas. Dos meses, quince días y tres meses no son el plazo del art. 19.2.",
+    "huella": "f243f158be7173237cce9ad1055ff8d84329cbc7ebd129dc59bc3a04da0c270c"
+  },
+  {
+    "id": 2171,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen el horizonte de cumplimiento y el plazo para tramitar el plan.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a21 art. 21.1 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848#a4 art. 4 Real Decreto-ley 13/2026",
+    "revision1": "El plan permite volver al cumplimiento durante el año en curso y el siguiente. No se retrotrae al anterior ni se proyecta exclusivamente al siguiente o a tres ejercicios futuros.",
+    "revision2": "El plan debe permitir recuperar los objetivos o la regla de gasto en el año en curso y el siguiente. El artículo no establece solo el siguiente, tres ejercicios ni un tramo anterior y actual. El RDL 13/2026 contempla una excepción local temporal a la exigencia del plan.",
+    "huella": "11ac3e8d4582fb1e2b2dc753d9d4859c82f523751e35b5f912d70a61cd5e011a"
+  },
+  {
+    "id": 2172,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la repetición del artículo en la pregunta y la clave. Los supuestos alternativos se relacionan con estabilidad y endeudamiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a11 art. 11.3 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a13 art. 13.3 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a22 art. 22.1 y 22.2 LO 2/2012",
+    "revision1": "El déficit estructural excepcional del art. 11.3 exige plan de reequilibrio. Deuda comercial, cualquier desviación de la regla de gasto o ausencia de inversión en prórroga no lo activan por sí solas. El art. 22.2 contiene otro supuesto distinto.",
+    "revision2": "Los supuestos excepcionales del art. 11.3 determinan plan de reequilibrio. Deuda comercial pendiente, cualquier desvío de gasto o presupuesto prorrogado sin inversiones no desencadenan ese plan por sí solos. El 22.2 contempla su supuesto adicional de deuda.",
+    "huella": "769c8635cfd228f100080e4c0cfcf6081090b95017564a6f4dbe4c4f9f0d9b50"
+  },
+  {
+    "id": 2173,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el plazo máximo y se identifica el punto inicial y la exclusión del intervalo del informe cuando proceda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a23 art. 23.1 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848#a4 art. 4 Real Decreto-ley 13/2026",
+    "revision1": "Un mes desde la constatación. Dos meses es el límite de aprobación, tres el de puesta en marcha y quince días no es el plazo de presentación.",
+    "revision2": "El plazo de presentación de un PEF exigible es de un mes desde la constatación. Dos meses corresponden a aprobación y tres a puesta en marcha con distintos hitos. Quince días no es el plazo. No se computa el tiempo entre solicitud y emisión de informe AIReF.",
+    "huella": "83e0098b5fedc610379df1787c139ff350a9c7845caa014bcb8e3eae2cd2109a"
+  },
+  {
+    "id": 2174,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la pregunta sobre aprobación y se distingue el inicio del cómputo del de las demás fases.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a23 art. 23.1 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848#a4 art. 4 Real Decreto-ley 13/2026",
+    "revision1": "Son dos meses desde la presentación. Un mes se refiere a presentación, tres a puesta en marcha y quince días no es el plazo legal de aprobación.",
+    "revision2": "La aprobación del PEF tiene máximo de dos meses desde su presentación. Un mes se refiere a presentación, tres a puesta en marcha y quince días a otros trámites.",
+    "huella": "e187bf13a0126bc15204ab64304f3b997bfe39fe95dcf9d3a5b842b978a97cb7"
+  },
+  {
+    "id": 2175,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado original inicia el plazo en la fecha del incumplimiento material. El art. 23.1 de la Ley Orgánica 2/2012 lo inicia en la constatación del incumplimiento, que puede ser posterior, y por tanto ninguna opción fija el plazo legal desde el momento preguntado. Propuesta conservando clave e índice: preguntar «¿En qué plazo máximo debe ponerse en marcha un plan económico-financiero desde que se constata el incumplimiento?» y explicar que la aprobación tampoco inicia el cómputo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a23 art. 23.1 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848#a4 art. 4 Real Decreto-ley 13/2026",
+    "revision1": "Tres meses desde la constatación, frente a un mes para presentar, dos para aprobar desde la presentación y la alternativa de cuatro meses sin respaldo.",
+    "revision2": "El plazo de tres meses empieza con la constatación del incumplimiento, no necesariamente en la fecha del incumplimiento material. Tal como se pregunta, ese intervalo puede ser superior a tres meses y ninguno de los cuatro plazos es universal.",
+    "huella": "d707030d5e1fee205c40ec584cdb161f8d29402d3c538b05e181275612b25df8"
+  },
+  {
+    "id": 2176,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan órganos de la entidad y se distingue la aprobación plenaria de la aprobación definitiva en los supuestos tasados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a23 art. 23.4 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848#a4 art. 4 Real Decreto-ley 13/2026",
+    "revision1": "Aprueba el Pleno. Gobierno, CNAL y CPFF no son órganos de la corporación. La CNAL recibe el plan para su conocimiento y la aprobación definitiva puede corresponder al ministerio o a la comunidad autónoma tutelante.",
+    "revision2": "La aprobación interna corresponde al Pleno local. CNAL recibe para conocimiento, no aprueba. Gobierno y CPFF cumplen funciones en ámbitos central y autonómico. Para los casos definidos en TRLRHL hay aprobación definitiva y seguimiento por Hacienda o comunidad con tutela.",
+    "huella": "306651397bf3825d3df0cb362a2b8c6e6efa9c062e51e5ad34e46b5d2e01fed2"
+  },
+  {
+    "id": 2177,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el alcance de la intervención del Consejo y se mantiene la distinción con el informe previo de AIReF.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a23 art. 23.3 LO 2/2012",
+    "revision1": "El CPFF comprueba idoneidad y previsiones del plan autonómico. CNAL interviene respecto de planes locales, el Congreso por sí solo no hace esta comprobación y el eventual informe de AIReF es previo.",
+    "revision2": "El CPFF recibe y evalúa idoneidad y previsiones del PEF autonómico. Puede exigir otro plan. CNAL se refiere al ámbito local, las Cortes al central y AIReF puede informar pero no sustituye al CPFF.",
+    "huella": "e09ed19b1526724206448bbe3f9cd7eac3a2a09c86e70484ddda1ca9db4f426e"
+  },
+  {
+    "id": 2178,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El art. 24.1 fija el informe general trimestral de Hacienda y el art. 24.4 fija el semestral para los planes de determinadas corporaciones locales, también a cargo de Hacienda cuando no corresponda a la comunidad autónoma tutelante. Falta precisar qué informe pregunta. Propuesta conservando clave e índice: «¿Con qué periodicidad elabora Hacienda el informe de seguimiento previsto en el art. 24.1 de la Ley Orgánica 2/2012?». Explicar la periodicidad semestral del apartado 4.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a24 art. 24.1 y 24.4 LO 2/2012",
+    "revision1": "Trimestralmente y Semestralmente constan legalmente para informes de seguimiento que puede elaborar Hacienda. Mensual y anual carecen de apoyo en ambos apartados.",
+    "revision2": "El Ministerio elabora informes trimestrales con arreglo al art. 24.1, pero también puede elaborar informes semestrales de ciertos planes locales conforme al art. 24.4. Las dos opciones temporales resultan defendibles sin precisar el apartado o ámbito.",
+    "huella": "458067517afbe2f79128329c30678cff5d9de2e2068275c818b529913c0051c2"
+  },
+  {
+    "id": 2179,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija expresamente el inicio del plazo y se identifica la retención de créditos como parte de la medida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a25 art. 25.1.a LO 2/2012",
+    "revision1": "Tras producirse el incumplimiento, son quince días para aprobar la no disponibilidad. Los otros tres plazos no figuran en el precepto.",
+    "revision2": "Son quince días desde que se produce el incumplimiento para aprobar no disponibilidad. Veinte días, diez días y un mes no corresponden a la medida. Se efectúa además retención de créditos.",
+    "huella": "ee4ccefa00da20319b59c4d8e5f7682f407b69d0ca580d5bd30cd016ac161acd"
+  },
+  {
+    "id": 2180,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la cuantía a la norma legal y a la solicitud de Hacienda, sin depender de unos apuntes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a25 art. 25.1.b LO 2/2012",
+    "revision1": "El depósito equivale al 0,2 % del PIB nominal de la Administración responsable. El presupuesto autonómico es otra base y ni 0,3 % ni 0,1 % coinciden con la cuantía.",
+    "revision2": "Cuando Hacienda lo solicita, el depósito en Banco de España equivale al 0,2 % del PIB nominal de la Administración responsable. El presupuesto autonómico no es la base y 0,3 o 0,1 % no son el porcentaje.",
+    "huella": "2836875364ad48adef6f367396c1b114ca9ec8ca86b7fb69cc1c9c3dd6d007f7"
+  },
+  {
+    "id": 2181,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el plazo comienza al constituir el depósito y se distinguen los supuestos que impiden el devengo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a25 art. 25.1.b LO 2/2012",
+    "revision1": "El primer plazo es de tres meses desde la constitución. Seis meses incluye el plazo adicional para posible multa; uno y dos carecen de respaldo.",
+    "revision2": "A los tres meses desde constitución deja de devengar si el plan no se presentó o aprobó, o no se aplicaron medidas. Uno, dos o seis meses no definen este primer efecto.",
+    "huella": "d6ba4e95918907cd007c30722e6cea4792c3748cea8903817b5ec6a0b9a30994"
+  },
+  {
+    "id": 2182,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen referencias temporales plausibles y se especifica que hace falta una decisión para convertirlo en multa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a25 art. 25.1.b LO 2/2012",
+    "revision1": "Son otros tres meses tras el primer plazo, si continúa el incumplimiento. Ni quince días ni la constitución ni el cierre de un ejercicio determinan la conversión.",
+    "revision2": "Si persiste el incumplimiento durante otros tres meses tras perder intereses, puede acordarse conversión. Quince días, constitución inmediata y final del ejercicio no son el segundo hito.",
+    "huella": "69ca62807fc36f3d4c15b02ae0c481789051b070e03b49abd301c26408d9749a"
+  },
+  {
+    "id": 2183,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores proponen efectos jurídicos distintos de la obligatoriedad, con destinatario y longitud comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a25 art. 25.2 LO 2/2012",
+    "revision1": "La Administración incumplidora está obligada a aplicar las medidas propuestas por la comisión. Ni aprobación de AIReF, recomendación a Cortes ni nueva advertencia de riesgo condicionan su eficacia.",
+    "revision2": "Las medidas de la comisión de expertos son obligatorias para la Administración incumplidora. No requieren ratificación de AIReF, no son recomendaciones meramente parlamentarias y no se suspenden por nueva advertencia.",
+    "huella": "7dd1ad25599062aed70eae068ead1e3b43d134c905adbd8edf3e058b0547d13d"
+  },
+  {
+    "id": 2184,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el Gobierno requiere al presidente autonómico y que el Senado aprueba por mayoría absoluta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a26 art. 26.1 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a155 art. 155.1 CE",
+    "revision1": "Senado por mayoría absoluta si no se atiende el requerimiento al presidente de la comunidad; mayoría simple, tres quintos y dos tercios no son las exigidas.",
+    "revision2": "Tras desatenderse el requerimiento al presidente autonómico, las medidas requieren aprobación de Senado por mayoría absoluta. Dos tercios, mayoría simple y tres quintos son umbrales distintos.",
+    "huella": "498a6f0d82e34ff57b1a56cacff212e8586a3bd6be598d509c2fe17034156bb2"
+  },
+  {
+    "id": 2185,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro combinaciones de plazo y financiación exterior y se formula el efecto jurídico de la excepción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a20 art. 20.1 LO 2/2012",
+    "revision1": "El CPFF puede considerar idóneo el plan. Entonces queda exceptuado de autorización estatal el crédito a corto plazo no considerado financiación exterior. Las exenciones generales y las operaciones a largo plazo no caben.",
+    "revision2": "La excepción de autorización estatal se limita a crédito a corto plazo que no sea financiación exterior, si CPFF considera idóneo el PEF. No se extiende a deuda sin límite, largo plazo ni cualquier operación.",
+    "huella": "82959acc99e9f8363727ec1bfdd7cb43375bd93a0843b690cbcde179f32edb14"
+  },
+  {
+    "id": 2186,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifican los incumplimientos concretos de la norma y se pregunta por la autorización de las operaciones a largo plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a20 art. 20.2 LO 2/2012",
+    "revision1": "La autorización corresponde al Estado o a la comunidad autónoma con tutela financiera. AIReF, Senado y corporaciones vecinas carecen de esa competencia. El apartado 2 no menciona el incumplimiento aislado de la regla de gasto.",
+    "revision2": "Las corporaciones comprendidas en el ámbito legal que incumplan objetivos de estabilidad o deuda necesitan autorización estatal o, en su caso, del órgano autonómico con tutela para endeudamiento a largo plazo. Vecino, AIReF y Senado no son autorizantes.",
+    "huella": "2289e547cc56845f1d3879527ae7432cc88a6c4e3c33726ed8f2d77505ff6929"
+  },
+  {
+    "id": 2585,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan el exceso y el posible efecto de la senda o de los cambios normativos de recaudación. Se sustituyen criterios ajenos al cálculo por errores plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a12 art. 12.1 y 12.4 LO 2/2012 | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a30 art. 30.1 LO 2/2012",
+    "revision1": "4 % supera 3 % en un punto. El techo y el objetivo de estabilidad no sustituyen la regla, y la ley no exige una tasa inferior al 2 % para apreciar exceso.",
+    "revision2": "Un aumento del 4 % supera una referencia de 3 % en un punto porcentual, salvo ajustes aplicables. Cumplir techo o estabilidad no acredita cumplir también la regla, y la desviación no depende de que la referencia sea inferior al 2 %.",
+    "huella": "c0263ea174f607b8e71db7e7ade2a66b6abcb7b5d82b1026374eb2a41254e0e8"
+  },
+  {
+    "id": 2586,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la economía de referencia y se distinguen los indicadores alternativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a12 art. 12.1 y 12.3 LO 2/2012",
+    "revision1": "Rige la tasa de crecimiento del PIB español de medio plazo. La cifra anual nominal, la tasa de PIB real del último ejercicio y el incremento de ingresos no financieros son referencias diferentes.",
+    "revision2": "Se utiliza la tasa de referencia de crecimiento del PIB de medio plazo de España. No es el crecimiento nominal anual, la tasa real del último año ni la media de ingresos.",
+    "huella": "883c51a71d5e5e9a70d5bb586eea4efb019a6c9d9d15c31a008b22c0cf7d54f0"
+  },
+  {
+    "id": 2587,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el cálculo de la regla de gasto de la clasificación económica presupuestaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a12 art. 12.2 LO 2/2012",
+    "revision1": "El apartado 2 excluye todos los intereses de la deuda. Ni la pertenencia a empleos no financieros, la financiación mediante deuda estatal ni el devengo en el ejercicio cambian la exclusión.",
+    "revision2": "Los intereses de deuda son exclusión expresa. Su devengo en el ejercicio, inclusión previa entre empleos no financieros o financiación estatal no cambian esa exclusión.",
+    "huella": "f987b2c3b8f53e950c6029f8e67dbe1e5ccf50e9de2a5099cb353a81e1784904"
+  },
+  {
+    "id": 2588,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica qué parte se excluye y se equiparan los diversos orígenes públicos de fondos finalistas a efectos del cálculo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a12 art. 12.2 LO 2/2012",
+    "revision1": "Solo se excluye la parte financiada por la subvención finalista. No se computa íntegra la actuación ni se excluye la parte propia, y el origen de otra Administración también sirve.",
+    "revision2": "Se deduce la parte del gasto financiada por la subvención finalista de otra Administración. No se incluye esa parte, no se excluye por ello la contrapartida propia ni se limita el origen a la UE.",
+    "huella": "f934ee4a630652185a8fbe10a4329ab57aa02deb76090087cb00ee40ca7ab7de"
+  },
+  {
+    "id": 2589,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas permiten distinguir el alcance material de la exclusión y su requisito de ausencia de discrecionalidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=1#a12 art. 12.2 LO 2/2012",
+    "revision1": "Se excluye el gasto no discrecional en desempleo. No se excluyen todas las prestaciones por desempleo, los programas extraordinarios discrecionales ni cualquier prestación social no discrecional.",
+    "revision2": "El gasto no discrecional en prestaciones por desempleo es la exclusión expresa. No cubre todo desempleo, programas discrecionales de empleo o cualquier prestación social.",
+    "huella": "44ebfcb26de47ed88fee152e8db365b18860a74d5eb8c5e5f48a1b8e972ab112"
+  }
+]
