@@ -1,0 +1,402 @@
+[
+  {
+    "id": 900360,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se igualan sintaxis y capitalización de los órganos y se mantiene el supuesto de renuncias.",
+    "fuente": "TREBEP art. 61.8, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61",
+    "revision1": "El órgano convocante puede requerir la relación al órgano de selección. Ni la iniciativa del tribunal ni el nombramiento ni la competencia general en función pública atribuyen ese requerimiento por sí solos.",
+    "revision2": "La tercera identifica al órgano convocante, que puede requerir la relación al órgano de selección. Este recibe el requerimiento, la autoridad que nombra no es titular en cuanto tal y ninguna Dirección General lo es necesariamente. La capitalización revela una pista.",
+    "huella": "71ee6a0020bf2fc5302c6cf8dbf891b8ce3668cee4d66e7ca6aac5379ee9163c"
+  },
+  {
+    "id": 900361,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta exige indicar la conclusión y su fundamento. Las dos respuestas negativas se distinguen por el requisito incumplido.",
+    "fuente": "RDL 6/2023 art. 114.10, párrafos primero y segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26 | TREBEP art. 61.8 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61",
+    "revision1": "La renuncia previa a tomar posesión aporta una condición, pero faltó proponer tantas personas como plazas. La falta de una segunda renuncia y la posible cobertura de una única plaza no son las razones que establece el artículo.",
+    "revision2": "La segunda es la consecuencia cuando 38 son menos que 40. Una renuncia no basta, el órgano de selección no lo requiere después de la toma de posesión y vacantes sin suficiente nota no habilitan esta relación.",
+    "huella": "f7599e85546a9c8946b9862c5c05a4e640eedaea35f065dce02c8b0464959c40"
+  },
+  {
+    "id": 900362,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se uniforma la forma de las opciones y se concreta que la relación se refiere a posibles nombramientos de carrera.",
+    "fuente": "RDL 6/2023 art. 114.10, párrafo primero | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "Las personas que siguen por orden deben haber obtenido la puntuación mínima de la convocatoria. El primer ejercicio, la nota del último propuesto y la media de quienes aprobaron no constituyen el umbral.",
+    "revision2": "La cuarta conserva el suelo fijado por la convocatoria. El primer ejercicio no prueba esa puntuación por sí solo, y ni la nota del último propuesto ni la media constituyen el umbral. La clave es única pero la única inicial minúscula.",
+    "huella": "9c5f31ddcd7e5dd1251054d6419f8c287bf16673fcbf324e458a95db3fac7e38"
+  },
+  {
+    "id": 900363,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un supuesto en el que concurren la propuesta completa y la renuncia anterior a la posesión.",
+    "fuente": "RDL 6/2023 art. 114.10 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "Los aspirantes adicionales siguen en orden de prelación y deben alcanzar la nota mínima. Ni estar admitido ni participar en el primer ejercicio son suficientes y no se exige empatar con el último propuesto.",
+    "revision2": "La cuarta exige alcanzar la mínima de convocatoria. Participación en una prueba o simple admisión no cumplen ese estándar, y no se exige empatar con el último propuesto. La igualdad inicial de plazas y propuestas y la renuncia preposesión son correctas en el caso.",
+    "huella": "e3ef6ee5688050c896d0612df6198f0c12edf19aa70117c46a5902fb08dc8bc2"
+  },
+  {
+    "id": 900364,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el tenor literal del reglamento y se contrasta con una aplicación oficial posterior que explica el distractor de los días hábiles.",
+    "fuente": "RD 364/1995 art. 23.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | Resolución AEAT de 8 de septiembre de 2026, apartado Cuarto, ejemplo de cómputo hábil | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19135 | Ley 39/2015 art. 30.2–3 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+    "revision1": "El reglamento dice veinte días naturales. Veinte días hábiles figura en convocatorias concretas, pero no es el tenor literal del art. 23.1, y los diez o quince días tampoco son su plazo.",
+    "revision2": "La cuarta reproduce el tenor literal de veinte días naturales. Quince naturales y diez hábiles tienen distinta duración, y veinte hábiles no es el cómputo que dice ese artículo. El acotamiento a «literal» resuelve la diferencia con plazos de bases concretas.",
+    "huella": "d03ec4a91330ac0f88786fc617cc00a260db126fff3ce3c2cf4b60858d3a30c2"
+  },
+  {
+    "id": 900365,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa un supuesto de publicación, se mantiene el alcance literal y se distingue el cómputo entre alternativas homogéneas.",
+    "fuente": "RD 364/1995 art. 23.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23",
+    "revision1": "El plazo literal son veinte días naturales a partir de la publicación de la relación definitiva en el BOE. Los demás cambian la unidad, duración o hecho que inicia el cómputo.",
+    "revision2": "La segunda recoge veinte días naturales desde publicación en BOE de relaciones definitivas de aprobados. Las otras opciones cambian tanto plazo como hito: nombramiento, último ejercicio o lista provisional. No hay doble clave conforme al tenor literal.",
+    "huella": "af5ae008ccffe33dd12059d8405f998075566b56258065f515f97ac055bd43b7"
+  },
+  {
+    "id": 900366,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro combinaciones sobre nombramiento y actuaciones del aspirante.",
+    "fuente": "RD 364/1995 art. 23.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "Sin fuerza mayor, queda impedido el nombramiento y se anulan las actuaciones del aspirante. El nombramiento provisional, la ampliación automática y una plaza interina no son consecuencias previstas.",
+    "revision2": "La segunda refleja ambas consecuencias. No existe nombramiento provisional, ampliación automática ni conversión a plaza interina y la cláusula de fuerza mayor se mantiene. Anulación afecta a las actuaciones de esa persona.",
+    "huella": "631f744cc91070102b70cd2f394aed0b65d5685b0c758b687c9bde06471ee8c9"
+  },
+  {
+    "id": 900367,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un supuesto aplicado y se delimita la posible responsabilidad por falsedad a los casos en que proceda.",
+    "fuente": "RD 364/1995 art. 23.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "La falta de documentos sin fuerza mayor impide el nombramiento y anula las actuaciones. Ni la condición en prácticas ni el nombramiento provisional ni una mera suspensión de posesión proceden.",
+    "revision2": "La cuarta es el resultado de falta de documentos sin fuerza mayor. Ni prácticas ni nombramiento provisional proceden, y no hay derecho conservado con posesión suspendida. Posible responsabilidad por falsedad es distinta de la consecuencia administrativa.",
+    "huella": "4a2560dce65ddade5a78ad9ba7a3c049441d92c368d6723c0c118d190a57a6cf"
+  },
+  {
+    "id": 900368,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica a la Administración como competente para apreciar la fuerza mayor y se armoniza el formato.",
+    "fuente": "RD 364/1995 art. 24.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a24",
+    "revision1": "La causa apreciada permite completar el curso después conforme al lugar que corresponde a la puntuación obtenida. No se pierde esa puntuación, no se dispensa el curso ni se repite el proceso entero.",
+    "revision2": "La segunda se ajusta a efectuar después el curso e intercalarse en el lugar por puntuación. La primera pierde esa ubicación y las dos restantes prevén exención o repetición total, inexistentes. La fuerza mayor debe apreciarla la Administración.",
+    "huella": "b298a7a0172d919dfe384f799d0220a0bdc6f49cfbcd6802abedf24abd251e7d"
+  },
+  {
+    "id": 900369,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones proponen una autoridad que resuelve y, en su caso, una instancia proponente.",
+    "fuente": "RD 364/1995 art. 24.1, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a24",
+    "revision1": "Resuelve motivadamente la autoridad convocante a propuesta del órgano que evalúa el curso. Ni el Registro, ni el tribunal por sí mismo, ni una Secretaría de Estado al margen del órgano evaluador realizan la combinación exigida.",
+    "revision2": "La segunda identifica resolución motivada de la autoridad que convocó, a propuesta del órgano que evaluó el curso. No declara Registro Central, el tribunal no sustituye a la autoridad sin motivación y una Secretaría de Estado no prescinde del evaluador por su mero rango.",
+    "huella": "8de0086380b5a5296ff92d7a1f20f104704cf5bfcd6982b322d4ca9ac06bc573"
+  },
+  {
+    "id": 900370,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las alternativas dan una secuencia y permiten detectar cuál sustituye u omite requisitos.",
+    "fuente": "TREBEP art. 62.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "La secuencia es superar el proceso, nombramiento competente publicado, acatamiento y posesión en plazo. La publicación de notas, la elección de destino y el alta en nómina no sustituyen esos requisitos.",
+    "revision2": "La primera contiene los cuatro requisitos en el orden legal. Las notas no sustituyen al nombramiento, la elección de destino y la toma de posesión son actos distintos y el alta en nómina no integra la secuencia. Solo la clave enumera cuatro elementos y no usa un marcador restrictivo.",
+    "huella": "012470759b499a65d7f8b6116b412c5b999c2782382d01ce850b436f224cf221"
+  },
+  {
+    "id": 900371,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la falta del último requisito tras cumplir los anteriores y se mejoran los distractores de momento de adquisición.",
+    "fuente": "TREBEP art. 62.1.a–d | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62 | RDL 6/2023 art. 114.12 | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "La toma de posesión dentro del plazo completa la condición. Superar la oposición, publicar el nombramiento o acatar el ordenamiento por sí solos no la confieren.",
+    "revision2": "La cuarta aplica que, sin posesión en plazo, faltaría el último requisito constitutivo. Ni acatamiento ni superación de oposición ni publicación de aprobados equivalen a su cumplimiento.",
+    "huella": "9720c46827e91be6cdf1a9166c0f27babec84a0fbbbc2996fc3a76288d1029f6"
+  },
+  {
+    "id": 900372,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas abarcan distintos órdenes normativos y se expresan del mismo modo.",
+    "fuente": "TREBEP art. 62.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "Debe acatarse la Constitución, el Estatuto correspondiente cuando proceda y el resto del ordenamiento. Restringirlo a normas de ingreso, a un estatuto en todos los casos o a normas de organización ministerial altera su alcance.",
+    "revision2": "La cuarta combina Constitución, Estatuto solo en su caso y resto del ordenamiento. Reglamento de ingreso o normas del departamento no agotan el ordenamiento, y Estatuto no es siempre exigible.",
+    "huella": "62954baefd896295ae275d79005e832c4d303c7f522433b156ef38719a314eee"
+  },
+  {
+    "id": 900373,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se traslada la regla a un nombramiento autonómico y se comparan cuatro fórmulas de acatamiento.",
+    "fuente": "TREBEP art. 62.1.c–d | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "Incluye la Constitución, el Estatuto cuando proceda y el resto del Derecho aplicable. La obligación no se restringe al TREBEP o al cuerpo y no excluye la Constitución.",
+    "revision2": "La primera recoge el alcance completo. El TREBEP o las normas del cuerpo no sustituyen la mención al resto del ordenamiento, y el Estatuto no se exige incondicionalmente ni sustituye Constitución. La clave es la única que no usa términos absolutos.",
+    "huella": "accd045ec530d1f180542a697e26101a9c6ed7fcac5389d9561129860b177eb7"
+  },
+  {
+    "id": 900374,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan efectos sobre la condición de funcionario y las actuaciones de nombramiento, con el supuesto anclado al artículo.",
+    "fuente": "TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "Sin acreditar los requisitos después de superar la selección no se adquiere la condición y el nombramiento queda sin efecto. No lo subsanan un nombramiento condicionado o provisional ni la ratificación del tribunal.",
+    "revision2": "La tercera conserva ambas consecuencias. No hay nombramiento condicionado al deseo del aspirante ni condición provisional ni ratificación por tribunal. El apartado opera al comprobar acreditación tras aprobar, antes del nombramiento.",
+    "huella": "95ca3c2280d05a3ea834f93e3d31ae44b2367ffd53a062f6a11180de5914297d"
+  },
+  {
+    "id": 900375,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se relaciona la falta efectiva del requisito con la obligación de acreditarlo antes de adquirir la condición.",
+    "fuente": "TREBEP art. 62.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62",
+    "revision1": "El aspirante no puede ser funcionario y las actuaciones relativas a su nombramiento quedan sin efecto. No cabe nombrarlo de forma provisional, someter el requisito a evaluación posterior o aplazarlo hasta el periodo de prueba.",
+    "revision2": "La primera aplica la falta comprobada del requisito. Un periodo de prueba no habilita a adquirirlo extemporáneamente y no existe nombramiento de carrera provisional o eficaz con evaluación posterior.",
+    "huella": "0bf5be94023140d61e076e7a0c40f371755a639815820db04796205728f88bb6"
+  },
+  {
+    "id": 900376,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado especifica que el nombramiento de carrera no causa cambio de localidad y la explicación separa duración, publicación e inicio del cómputo.",
+    "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26 | Ley 39/2015 art. 30.3 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+    "revision1": "Son quince días naturales a partir de la publicación. Un mes se reserva al cambio de localidad. Quince hábiles y veinte naturales no son los plazos del supuesto.",
+    "revision2": "La cuarta es el plazo para personal de carrera a partir de publicación del nombramiento. Un mes corresponde al cambio de localidad, quince hábiles confunde cómputo y veinte naturales es el plazo literal de documentación del RD 364/1995.",
+    "huella": "c969986c1d69c8ed2d66ac2c304684133df71e22dced21e7934b5de1b0ee050f"
+  },
+  {
+    "id": 900377,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el nombramiento es de carrera y se distingue el hecho de referencia del inicio del cómputo.",
+    "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26 | Ley 39/2015 art. 30.3 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30",
+    "revision1": "Sin cambio de localidad corresponden quince días naturales y se cuentan desde el día siguiente a publicar el nombramiento. Quince hábiles, veinte naturales y un mes no son el plazo del caso.",
+    "revision2": "La tercera reproduce duración, tipo de día y momento de la publicación para el funcionario de carrera. La primera cambia el cómputo, la segunda la duración y la cuarta usa el supuesto de traslado. El enunciado abrevia «funcionario de nuevo ingreso» y no identifica expresamente «de carrera».",
+    "huella": "a970d7dee2cf6a71f5e57cfc6ef7893caca433ce5386221199e3ea4b561fea0a"
+  },
+  {
+    "id": 900378,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el cambio de localidad de residencia deriva del nombramiento de carrera.",
+    "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "Con el cambio de localidad el plazo es de un mes. Quince días naturales son la regla sin cambio. No se aplica el plazo de dos meses ni veinte días hábiles.",
+    "revision2": "La tercera es el plazo cuando el nombramiento conlleva cambio de localidad. Dos meses y veinte hábiles no están previstos y quince naturales es la regla general de carrera sin cambio.",
+    "huella": "1a64d755d7f34f27bd4fde6d62ef5aada1386a4b76e27baaa7b43b9849c01607"
+  },
+  {
+    "id": 900379,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto aplica la regla de cambio de localidad por nombramiento y fija la publicación como referencia del plazo.",
+    "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "Si el nombramiento implica cambio de localidad, se toma posesión en un mes a partir de la publicación. Los otros plazos no cumplen el supuesto, incluido el ordinario de quince días naturales.",
+    "revision2": "La segunda es el plazo especial. Quince naturales corresponde al supuesto que no exige traslado, veinte hábiles y dos meses no son los del artículo. El enunciado distingue correctamente causa y tipo de personal.",
+    "huella": "0f1202c3e68a62906320a00973efc65f54355c710d3c55455ea64402642e9703"
+  },
+  {
+    "id": 900380,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva una pregunta de memoria centrada en el personal interino.",
+    "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "La posesión se produce al día siguiente del nombramiento. Quince días naturales y un mes corresponden a carrera, según el caso, y veinte días hábiles no es el plazo de posesión.",
+    "revision2": "La primera es la regla expresa del día siguiente al nombramiento, también para eventual. Quince naturales y un mes son las reglas de carrera; veinte hábiles no es este plazo.",
+    "huella": "e24f831a5db0635c8c430c93d4af61e81c354173b059a000ea6eb8488ec30670"
+  },
+  {
+    "id": 900381,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las combinaciones especifican el plazo ordinario de carrera, el cambio de localidad y el de interinos y eventuales.",
+    "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+    "revision1": "Carrera tiene quince días naturales o un mes si hay cambio de localidad. Interinos y eventuales toman posesión al día siguiente del nombramiento. Las demás opciones cambian alguno de esos términos.",
+    "revision2": "La tercera conserva ambas reglas de carrera y el día siguiente para interinos y eventuales. La primera convierte días en hábiles y asigna quince a interinos; segunda y cuarta ajustan mal categorías y plazos, y omiten cambio de localidad.",
+    "huella": "07d25901b40100ab2eb67696dbb11f9f5d64723ff87d628ef1a04c6dba8a1e1d"
+  },
+  {
+    "id": 900382,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el primer destino al que se adjudica por el procedimiento del artículo 26.1.",
+    "fuente": "RD 364/1995 art. 26.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a26",
+    "revision1": "Es definitivo y equivale al obtenido por concurso. La comisión de servicios, la asignación eventual y la provisionalidad durante dos años no son el carácter previsto.",
+    "revision2": "La segunda es el carácter definitivo equivalente al concurso. No es comisión de servicios, cobertura eventual ni situación provisional de dos años. El plazo de permanencia para concursar en otros supuestos no cambia naturaleza del destino.",
+    "huella": "4d2516f29f1fc09f1423378cea936e3f967bc86f5cac0fff10fe6cdc9675917b"
+  },
+  {
+    "id": 900383,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso vincula la adjudicación por orden de puntuación con la naturaleza del destino y distingue el requisito posterior de permanencia para concursar.",
+    "fuente": "RD 364/1995 arts. 26.1 y 41.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a26 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a41",
+    "revision1": "Los destinos son definitivos como los obtenidos por concurso. Ni la libre designación ni la provisionalidad hasta el primer concurso o durante dos años se ajustan al artículo.",
+    "revision2": "La segunda reproduce equivalencia a todos los efectos con concurso. No se convierte en provisional hasta el primer concurso ni en libre designación. Dos años se confunden con requisito de permanencia en destino definitivo para participar en concursos, con excepciones.",
+    "huella": "660b1a65017e96707d2bdec4963c0d480bf475ded64c71d78ecb7399b8144fb0"
+  },
+  {
+    "id": 900384,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la pregunta de recuento y se enumeran las cinco causas como explicación.",
+    "fuente": "TREBEP art. 63, letras a–e | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63",
+    "revision1": "El artículo 63 contiene cinco letras. Jubilación total, renuncia, pérdida de nacionalidad, separación firme e inhabilitación penal firme suman cinco, frente a los demás recuentos.",
+    "revision2": "La tercera cuenta correctamente las cinco causas. Ni cuatro, seis ni siete coinciden con la relación del artículo. Las referencias a inhabilitación absoluta o especial pertenecen a la misma letra.",
+    "huella": "4051b6af352bae21ec36ae637c7af365582ab25a2f251ff5027bfce532b3428c"
+  },
+  {
+    "id": 900385,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el cotejo de conjuntos y se detalla el alcance de la inhabilitación penal firme.",
+    "fuente": "TREBEP arts. 63, 65–66, 89–90 y 96.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a65 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a66 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96",
+    "revision1": "La tercera relación contiene las cinco causas. La jubilación parcial y la suspensión invalidan la primera. La excedencia y suspensión invalidan la segunda. El traslado y la suspensión invalidan la cuarta.",
+    "revision2": "La tercera identifica las cinco clases. La primera incluye jubilación parcial y suspensión firme, la segunda excedencia y suspensión, y la cuarta traslado y suspensión. Pérdida de nacionalidad se aplica bajo el art. 65 e inhabilitación puede ser principal o accesoria, absoluta o especial y firme.",
+    "huella": "3ce2c4f5cbfaf5bc2e16b29ea7e9dd3e3ecc2ee37a634ee448ae51253ddee697"
+  },
+  {
+    "id": 900386,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la cuestión sobre el alcance de la jubilación en vez de pedir una modalidad ajena al objeto.",
+    "fuente": "TREBEP arts. 63.c y 67 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67",
+    "revision1": "Tiene que ser total. La jubilación parcial, una reducción de jornada o solicitar prolongación del servicio no producen la pérdida por esta causa.",
+    "revision2": "La cuarta recupera la jubilación total del 63.c. Jubilación parcial, reducción de jornada y solicitud de prolongación no producen la pérdida por sí. Tres distractores con mayúscula y el cuarto único término en minúscula delatan la clave, dos ni son modalidades.",
+    "huella": "b9772913b444b78b27c13ffce0be830b640ef9340ae013969a59ddc75cbec6e0"
+  },
+  {
+    "id": 900387,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por situaciones vinculadas a la jubilación, ya que las alternativas no son todas modalidades.",
+    "fuente": "TREBEP arts. 63.c y 67.1–3 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67",
+    "revision1": "El artículo 63.c incluye solo la jubilación total. Ni la parcial ni la mera reducción de jornada ni una solicitud de prolongación del servicio activo equivalen a ella.",
+    "revision2": "La primera es la jubilación total. La parcial no figura en art. 63 y una reducción de jornada o solicitud de prolongación no son modalidades de jubilación ni causan pérdida. El enunciado filtra dos distractores por forma.",
+    "huella": "0f6e347b221d8035f01a0d5b420ae26cd3806128d16c1b7d115497ec22a69e4d"
+  },
+  {
+    "id": 900388,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un conjunto homogéneo de sanciones disciplinarias con una única causa de pérdida.",
+    "fuente": "TREBEP arts. 63.d y 96.1.a y c–e | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96 | TREBEP art. 90.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a90",
+    "revision1": "La separación del servicio, una vez firme, causa la pérdida. Demérito, suspensión firme y traslado forzoso son sanciones distintas y no tienen ese efecto.",
+    "revision2": "La tercera es la sanción firme de separación. Demérito, suspensión y traslado son sanciones distintas y no extinguen la condición. La suspensión firme puede causar pérdida del puesto bajo el art. 90.1, cuestión distinta.",
+    "huella": "7346407587494186d754ee49d6aa83ac9a231e5b2c607457195d3e6846fdbd20"
+  },
+  {
+    "id": 900389,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso separa la pérdida de la condición funcionarial de la pérdida de puesto que puede resultar de la suspensión firme.",
+    "fuente": "TREBEP arts. 63.d, 90.1 y 96.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a90 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96",
+    "revision1": "Solo la separación firme es causa de pérdida de la condición. La suspensión firme, el traslado forzoso y el demérito no producen esa pérdida.",
+    "revision2": "La segunda corresponde a extinción de la condición. Suspensión firme, traslado con cambio de localidad y demérito son sanciones que no causan pérdida de la condición. El puesto, a diferencia de la condición, sí puede perderse tras suspensión de más de seis meses.",
+    "huella": "ed1b2dbd04fff8a86f1a57eefd15283d51fef1a5b2e874388f400b27a4c84a87"
+  },
+  {
+    "id": 900390,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las respuestas combinan el modo de formalizar la renuncia y el requisito de aceptación.",
+    "fuente": "TREBEP art. 64.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "El TREBEP exige escrito y aceptación expresa. La forma verbal, omitir la aceptación o limitarse a un acuerdo de tribunal no cumplen el artículo.",
+    "revision2": "La cuarta conserva forma escrita y aceptación expresa. La primera elimina aceptación, la segunda sustituye ambos elementos por oralidad y aceptación tácita y la tercera atribuye efecto a órgano ajeno. Las excepciones del 64.2 impiden aceptar.",
+    "huella": "b75253de5cda487b9c394942bce90b5f071c7556bf4d683206fb884498052fe5"
+  },
+  {
+    "id": 900391,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un supuesto de manifestación verbal que permite comparar los dos requisitos.",
+    "fuente": "TREBEP art. 64.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "La mera comunicación verbal no satisface la forma escrita. El escrito por sí solo no cumple la aceptación expresa y la intervención del superior inmediato no sustituye los requisitos.",
+    "revision2": "La segunda es la exigencia. Constancia registral de expresión verbal, escrito sin aceptación y aceptación del superior sin escrito omiten por lo menos uno de los requisitos.",
+    "huella": "ed331f0ebfb1ca34203106d37b3e784bed32c7de2469abc0c6e66c0d25ef9b3f"
+  },
+  {
+    "id": 900392,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la pista que identificaba el único expediente disciplinario y se pregunta por procedimientos administrativos en general.",
+    "fuente": "TREBEP art. 64.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "Estar sujeto a expediente disciplinario impide aceptar. Evaluación del desempeño, provisión y movilidad no son impedimentos del apartado.",
+    "revision2": "La segunda es el expediente disciplinario dirigido contra el funcionario. Evaluación, provisión y movilidad no se citan entre impedimentos. El enunciado ya dice «procedimiento disciplinario» y solo la clave tiene esa naturaleza; también destaca su inicial minúscula.",
+    "huella": "0fc858780e4b4a0500c44ca9997eecd50d1e73c7cd4eae590ea7debaefc10d35"
+  },
+  {
+    "id": 900393,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva un supuesto en el que el escrito cumple la forma, pero concurre impedimento de aceptación.",
+    "fuente": "TREBEP arts. 63.a y 64.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "El expediente disciplinario en curso impide aceptar. La escritura no causa pérdida inmediata, la renuncia y la separación no equivalen y no se exige sentencia penal para que opere este impedimento.",
+    "revision2": "La cuarta aplica prohibición de aceptar mientras está sujeto a expediente. La forma escrita sola no extingue, la renuncia no equivale por ello a separación y no hace falta sentencia penal firme para que opere el impedimento disciplinario.",
+    "huella": "b71b2499c439b18cd2c949e92325c0727405271931f018f26d0fc89183e8d968"
+  },
+  {
+    "id": 900394,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro resoluciones judiciales posibles en materia penal y se conserva la exigencia de los dos autos previstos por el TREBEP.",
+    "fuente": "TREBEP art. 64.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "Impiden aceptar el auto de procesamiento o el de apertura del juicio oral. Denuncia y diligencias previas sin esos autos no bastan. Una sentencia firme no es requisito de este impedimento.",
+    "revision2": "La segunda recoge auto de procesamiento o apertura de juicio oral por algún delito. Denuncia y diligencias previas sin esos autos no bastan. Una inhabilitación firme puede producir pérdida por otra causa, sin ser este impedimento específico. Capitalización da pista.",
+    "huella": "73887267a9066e8ba47cda93386f9e1865a1bcdfd62911907d463b2a4e9bcc92"
+  },
+  {
+    "id": 900395,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la mera denuncia, la citación, el auto dictado y la solicitud de la acusación.",
+    "fuente": "TREBEP art. 64.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "Solo un auto de procesamiento o de apertura de juicio oral activa el impedimento penal indicado. Una denuncia, diligencias preliminares y la mera solicitud de apertura no equivalen al auto.",
+    "revision2": "La tercera coincide con los autos exigidos. Denuncia e investigación preliminar, sin auto de procesamiento o de apertura, no bastan. Un recurso contencioso no es actuación penal, de modo que se descarta sin conocer el precepto.",
+    "huella": "a46eec3007044fae19f339d0ac5b5c7264a39dbbcb6bd29c7039751ee72a751a"
+  },
+  {
+    "id": 900396,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene un contraste de efectos sobre el nuevo ingreso y se precisa el procedimiento para acceder otra vez.",
+    "fuente": "TREBEP arts. 64.3 y 68 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68",
+    "revision1": "La renuncia no inhabilita para participar en la selección. No crea una prohibición permanente ni temporal ni obliga a rehabilitación por inhabilitación penal.",
+    "revision2": "La cuarta refleja que la renuncia no inhabilita para participar en la selección establecida. No hay inhabilitación perpetua o quinquenal ni rehabilitación por condena aplicable por esa sola circunstancia.",
+    "huella": "c457e8b9191289ada48fcb92b2314d2ed531bd4f61d4096cc0d35430c22c6801"
+  },
+  {
+    "id": 900397,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva un supuesto que distingue un nuevo ingreso de la recuperación automática de la condición.",
+    "fuente": "TREBEP arts. 64.3 y 68 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 | Resolución de 9 de mayo de 2022, apartado quinto | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#qu",
+    "revision1": "La renuncia no impide el nuevo ingreso tras el procedimiento de selección. No exige rehabilitación, no prohíbe el acceso al mismo cuerpo y no permite retornar por una simple solicitud.",
+    "revision2": "La primera corresponde a entrar de nuevo mediante procedimiento selectivo. Rehabilitación no constituye requisito por renuncia, no hay veto al mismo cuerpo y no existe recuperación por mera solicitud.",
+    "huella": "8ecdeebf2690b31b790088cd3f90faf17250cfae208a35dd57f659af95e5d4be"
+  },
+  {
+    "id": 900398,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que es una antelación mínima referida a la fecha de efectos solicitada.",
+    "fuente": "Resolución de 9 de mayo de 2022, SEFP, apartados primero y segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#se",
+    "revision1": "El plazo ordinario de antelación es al menos tres meses. Dos, seis y uno no son ese mínimo. La excepción exige razones extraordinarias relacionadas con el ejercicio de derechos contemplados en la legislación laboral.",
+    "revision2": "La primera recoge el mínimo ordinario de tres meses antes de la fecha de efectos solicitada. Dos meses es el plazo resolutorio, seis supera el mínimo sin ser el mínimo y uno queda por debajo. La excepción exige razones extraordinarias relacionadas con derechos contemplados en la legislación laboral cuyo ejercicio pueda verse limitado.",
+    "huella": "3ec002daa2c097536c8bc176b6c7c2c05e968b50909ea1b6023cedbe95391d61"
+  },
+  {
+    "id": 900399,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan los dos hitos temporales, la excepción a la antelación mínima y el sentido del silencio.",
+    "fuente": "Resolución de 9 de mayo de 2022, SEFP, apartados segundo y cuarto | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#se | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#cu | TREBEP art. 64 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+    "revision1": "La antelación ordinaria es al menos de tres meses, la resolución debe dictarse en dos meses y el silencio es estimatorio. Las opciones de uno o dos meses de antelación, de tres para resolver o de silencio desestimatorio no coinciden con la resolución.",
+    "revision2": "La tercera reúne antelación mínima ordinaria de tres meses, decisión en dos y estimación si no se dicta resolución expresa. La primera permuta los plazos, la segunda falla en ambos y en silencio, y la cuarta solo en silencio. El cómputo resolutorio se inicia al día siguiente de la entrada de la solicitud en el órgano competente para resolver.",
+    "huella": "ab9f10eeeb54f267cd1239a616984b7bd98d7f8d47fecd0c7344fb7e92db9661"
+  }
+]
