@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3433,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que la composición de una unión temporal ya contratada cambia por una decisión sujeta a autorización. Se comparan cuatro mínimos distintos con unidades homogéneas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 69.9.a y 69.9.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 69.9.a",
+    "revision1": "La incorporación o salida requiere al menos el 20 % del importe ejecutado. «Más del 20» excluye indebidamente el 20 exacto, 10 es insuficiente y 50 no es el umbral. La concesión utiliza un criterio de tiempo.",
+    "revision2": "El 20 % del importe es inclusivo. Más del 20 % excluiría la igualdad, mientras el 10 % es insuficiente y el 50 % excede el mínimo. Además, tras la formalización se requiere autorización previa y expresa.",
+    "huella": "e0d842aa90efc7b30ae0593cd7e026db3026775f3f25bf22118525f1520b837c"
+  },
+  {
+    "id": 3434,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta una sustitución posterior a la formalización de un contrato de obras. Las opciones permiten comparar mínimos sobre el mismo importe.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 69.9.a y 69.9.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 69.9.a",
+    "revision1": "La sustitución está incluida en 69.9.a. El 20 % exacto es suficiente para el requisito de avance, a diferencia de lo que implican «más del 20», 10 o 50 como supuestos mínimos.",
+    "revision2": "La sustitución posterior a la formalización requiere al menos el 20 % del importe. Queda cumplida con un 20 % exacto. Los otros porcentajes no expresan el mínimo y la regla no se mide por tiempo.",
+    "huella": "18b34175f08365d680773aa89414f1f4ce72b858a1bb6d8acb4dae3200defb45"
+  },
+  {
+    "id": 3435,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye «el quinto» por una pregunta completa sobre la fracción mínima de explotación y se distingue el criterio temporal de tres bases económicas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 69.9.a y 69.9.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 69.9.a",
+    "revision1": "La ley exige explotar durante una quinta parte del plazo de la concesión. El valor estimado, el precio final ofertado y el presupuesto base sin IVA son magnitudes económicas y no expresan esa fracción temporal.",
+    "revision2": "La condición de un quinto en concesiones se mide por plazo de explotación, sin tomar valor estimado, precio ofertado ni presupuesto sin IVA. La pregunta presupone que se aplica esa condición.",
+    "huella": "78e17823a03f455184a876f3419816cf23baa2cde5c709f8af9964ff8230709c"
+  },
+  {
+    "id": 3436,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica el requisito a la salida de una empresa de una unión temporal concesionaria. Se evita repetir la expresión «quinto» en el enunciado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 69.9.a y 69.9.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 69.9.a a c",
+    "revision1": "En una concesión ya formalizada importa la duración de la explotación, no el valor estimado, el precio ofertado ni el presupuesto base. El mínimo es una quinta parte del plazo.",
+    "revision2": "La sustitución ordinaria solicitada por la UTE después de firmar exige explotación durante, al menos, una quinta parte de la duración. El presupuesto, valor estimado y precio ofertado son bases económicas ajenas a esta regla.",
+    "huella": "6611852c79d5ca1b6ae9bd270aedbfb7329872f8d9c8e5ecd01668d50b0de63b"
+  },
+  {
+    "id": 3437,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen los distractores ajenos al objeto del contrato por decisiones permitidas en el mismo artículo 99.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 99.1 a 99.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 99.2 y 99.3",
+    "revision1": "El 99.2 prohíbe el fraccionamiento dirigido a eludir publicidad o requisitos de adjudicación. La división legítima en lotes sí se permite. Clasificación y prórrogas no son el objeto de esa prohibición.",
+    "revision2": "La prohibición protege las exigencias de publicidad y adjudicación frente a la reducción artificial de la cuantía. Clasificación, prórroga y lotes lícitos no encajan en el propósito de elusión.",
+    "huella": "d77f61a2bf21399d0ffa65c04dc6e07f9dda07311a97e1ca6da2a77817f2f0c7"
+  },
+  {
+    "id": 3438,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea una compra previsible dividida para eludir publicidad y se utilizan cuatro calificaciones relativas a la organización del objeto.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 99.1 a 99.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 99.2 y 99.3",
+    "revision1": "Separar artificialmente una adquisición con la finalidad de evitar publicidad es el fraccionamiento del 99.2. No es división lícita en lotes, aplicación de clasificación ni prórroga.",
+    "revision2": "Dividir con finalidad expresa de evitar el anuncio constituye fraccionamiento prohibido. Los lotes legítimos no se idean para reducir la cuantía y ni clasificación ni prórroga describen lo ocurrido.",
+    "huella": "7cd737643783871e61066a1e83e4b43dc77968a5bfacfcb03e7d841efee34e0c"
+  },
+  {
+    "id": 3439,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la regla literal de la clave y se comparan tres criterios alternativos sobre la división.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 99.1 a 99.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 99.3",
+    "revision1": "La división se prevé si lo permiten la naturaleza o el objeto. No se exige si resulta inviable, no depende solo de regulación armonizada y la mera preferencia administrativa no sustituye la motivación del expediente.",
+    "revision2": "La prestación separable debe licitarse en lotes cuando la naturaleza u objeto lo permitan. No rige solo para contratos armonizados y no se puede omitir por preferencia sin motivación. Si la naturaleza no lo permite, no se exige dividir.",
+    "huella": "5b800e3be9bc1056287fce6d0f1bc8dbb2cdfa41baea7c75ce35afe092919ceb"
+  },
+  {
+    "id": 3440,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe un suministro que admite prestaciones independientes sin motivos de excepción y se evitan distractores identificables por absolutos aislados.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 99.1 a 99.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 99.3",
+    "revision1": "La compra permite lotes y no hay motivo válido para omitirlos. La división no depende de la regulación armonizada ni de una preferencia del órgano, y tampoco se impone si la naturaleza del contrato la impide.",
+    "revision2": "Con prestaciones separables y sin motivo válido para empaquetarlas, se debe prever ejecución independiente mediante lotes. La regulación armonizada no es la condición y el caso no suprime la regla ligada a la naturaleza.",
+    "huella": "75cdac89d00f53b7369b31c05144f8166e6aae9c9b08c2c08a65d6437be2695b"
+  },
+  {
+    "id": 3441,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la regla de obras, suministros y servicios del cálculo específico de concesiones. Las alternativas usan otras magnitudes contractuales comparables.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 100.1, 101.1 y 101.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a, 101.1.b y 101.2",
+    "revision1": "Se calcula el importe total estimado sin IVA incluyendo opciones y demás elementos aplicables. El límite con IVA es presupuesto base, el precio final es otro concepto y la garantía definitiva es accesoria.",
+    "revision2": "Para obras, suministro y servicios se estima el importe pagadero sin IVA con los conceptos pertinentes. En una concesión cambia la base a cifra neta estimada de negocios. El precio definitivo, el límite de gasto con IVA y la garantía tienen otra función.",
+    "huella": "e4c3c686cf0bee6924503198d00ec13c0670308abbf7612328a55c6d7d210248"
+  },
+  {
+    "id": 3442,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta y las cuatro alternativas contrastan magnitud, IVA y prórrogas para identificar el criterio de umbral. Se añade el fundamento de la comparación.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 19.1, 22.1, 100.1 y 101.1.a y 101.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 19.1, 22.1, 100.1 y 101.1.a/2.a",
+    "revision1": "El umbral aplicable se compara con el valor estimado sin IVA y con prórrogas. Ni el presupuesto base, ni el precio de adjudicación, ni un valor estimado con IVA y sin prórrogas representan el criterio legal.",
+    "revision2": "La comprobación del umbral utiliza el valor estimado, calculado sin IVA e incluyendo prórrogas. Ni el presupuesto ni el precio final sustituyen la estimación. Incluir IVA y excluir las prórrogas invierte ambas reglas.",
+    "huella": "3f7b7bb805d91791e9d3fcb5142d6a898690507ebd6182a34c8cf447f67d1f8c"
+  },
+  {
+    "id": 3443,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se proponen magnitudes contractuales alternativas plausibles y se conserva la definición del presupuesto base con su salvedad de IVA.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 100.1, 101.1 y 101.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.1",
+    "revision1": "El presupuesto base limita el gasto que puede comprometer el órgano de contratación e incluye IVA salvo disposición contraria. El valor de prórrogas sin IVA es elemento del valor estimado, y ni el patrimonio del contratista ni la garantía son el presupuesto base.",
+    "revision2": "Es la cuantía máxima de gasto comprometible e incluye IVA salvo norma contraria. La cifra de prórrogas sin IVA es un componente del valor estimado, una tasación inmobiliaria es ajena y la garantía provisional asegura la oferta.",
+    "huella": "1a8b352e8ccd5806c689f9b1aeefafdc11d2aa820d60a727db79a2f559534751"
+  },
+  {
+    "id": 3444,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La clave y las alternativas son cuatro magnitudes de la contratación. La pregunta recoge la característica legal y la explicación distingue el valor estimado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 100.1, 101.1 y 101.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1, 101.1/2 y 102.1",
+    "revision1": "El límite máximo de gasto con IVA corresponde al PBL. El valor estimado excluye IVA, el precio final ofertado es posterior y las modificaciones previstas pueden integrar el valor estimado, pero no definen el límite.",
+    "revision2": "El límite máximo caracteriza el presupuesto base. Valor estimado, precio final de la oferta y posibles modificaciones posteriores son magnitudes diferentes, aunque puedan coincidir en casos concretos.",
+    "huella": "39d1b03b7cf8961fe15720f8145791202763b4ec10fce5317a48ff3342c3843a"
+  },
+  {
+    "id": 3445,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el literal de la clave y se ajustan las longitudes de las alternativas para que no se identifique por extensión.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.4, 102.6 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.1, en relación con 100.1 y 101.1",
+    "revision1": "El precio cierto se abona por lo efectivamente ejecutado y según pacto. No coincide necesariamente con el valor estimado o el presupuesto base y el contratista no lo fija unilateralmente.",
+    "revision2": "El precio es cierto y se satisface por prestación efectivamente realizada conforme al contrato. La estimación, el presupuesto máximo y el cálculo unilateral del contratista no determinan por sí mismos lo exigible.",
+    "huella": "c4664deafb86579548ed0ea384bfea6c334fe77e7a362cafaa0ec16c500c48cd"
+  },
+  {
+    "id": 3446,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita repetir la palabra «cierta» y se convierten las otras alternativas en magnitudes de preparación o garantía.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.4, 102.6 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.1 y 102.4",
+    "revision1": "El abono pactado por lo realmente ejecutado corresponde al precio contractual, no a valor estimado, presupuesto de prórrogas ni garantía complementaria.",
+    "revision2": "La contraprestación devengada por trabajo realmente realizado es el precio del contrato y puede articularse por unidades o a tanto alzado. Prórrogas presupuestadas, valor estimado y garantía no remuneran la prestación.",
+    "huella": "edb7da4b2117f97ba146afd03c8366fc19f1ece06413edd74ca25d87153c3701"
+  },
+  {
+    "id": 3447,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro posibles bases del precio. La explicación distingue precio por unidad de precio global.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.4, 102.6 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.4",
+    "revision1": "Los precios unitarios pueden corresponder a componentes o unidades ejecutadas o entregadas. No se refieren exclusivamente al total ni a la parte no ejecutada, y la garantía definitiva es otra magnitud.",
+    "revision2": "Las unidades ejecutadas o entregadas y los componentes de la prestación son bases lícitas de precio unitario. Un importe global describe tanto alzado. Ni lo no ejecutado ni la garantía son unidades.",
+    "huella": "ba976259deb7aa217200f414445ccf7448b1c17b8dc85d7f52ab09a03aec336a"
+  },
+  {
+    "id": 3448,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un ejemplo por unidad efectivamente entregada. Los distractores también son formas de configurar un precio.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.4, 102.6 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.4 y 102.7",
+    "revision1": "Dos euros por carpeta es un precio unitario. No hay importe global a tanto alzado ni se difiere un precio provisional, y la percepción de tarifas no está descrita.",
+    "revision2": "Cobrar un importe por carpeta efectivamente entregada es precio por unidad. No hay un total fijo por el conjunto, ni fijación provisional excepcional, ni un régimen tarifario concesional.",
+    "huella": "fb911d538c3fed49acdef3b919d7f64cf71255e8fa5e8f8c03763579bcf45166"
+  },
+  {
+    "id": 3449,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores se refieren a fórmulas alternativas de precio, evitando la garantía como opción ajena al cálculo de la contraprestación.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.4, 102.6 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.4, 102.5 y 107.1",
+    "revision1": "El tanto alzado asigna un importe a toda o parte de la prestación. La unidad entregada es precio unitario, la actualización por índice es revisión y el porcentaje de garantía no constituye precio.",
+    "revision2": "El tanto alzado puede referirse a todo o parte del objeto. Los precios por cada unidad describen la otra modalidad. Indexación y garantía no son formas de fijar la contraprestación a tanto alzado.",
+    "huella": "9dca7f9730b0a5c6553ba29dcbfa7d0d01f563516f019eaafecd4bd4c65a0c1f"
+  },
+  {
+    "id": 3450,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia un importe global por la prestación completa de otras formas de fijar precio.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.4, 102.6 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.4 y 102.5",
+    "revision1": "La suma global para limpiar todo el recinto es tanto alzado. No se paga por unidades de tiempo, ni hay un régimen de revisión o constitución de garantía como contraprestación.",
+    "revision2": "Una suma global por limpiar todo el recinto representa tanto alzado. No se remunera el tiempo por hora ni se trata de alterar precios durante la ejecución o garantizar cumplimiento.",
+    "huella": "4a73ebc8c2c34e787c5a8f624d2d5ef88e83c330814ef010b76974629502f64a"
+  },
+  {
+    "id": 3451,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conservan cuatro reglas plausibles que distinguen autorización legal, previsión de pliegos y permiso del órgano. Se explicita el ámbito de Administraciones Públicas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.8, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.8",
+    "revision1": "El pago aplazado se prohíbe salvo arrendamiento financiero, arrendamiento con opción de compra u otro supuesto legal. No bastan el pliego, el carácter no armonizado ni una resolución del órgano.",
+    "revision2": "Para Administraciones Públicas se prohíbe el pago aplazado salvo arrendamiento financiero, con opción de compra o habilitación legal. No bastan el pliego, una resolución ni la no sujeción a regulación armonizada.",
+    "huella": "38d9d3a20e6f6e02bfb0f93ae94f5a6336fad8938117528498b5a6a876ff90c2"
+  },
+  {
+    "id": 3452,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que es una compraventa con cuotas aplazadas después de la recepción y que no existe habilitación legal.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.8, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 102.8",
+    "revision1": "La Administración no puede pactar pago en cuotas en esa compraventa ordinaria. Ni la previsión en pliego, ni estar fuera de regulación armonizada, ni una resolución motivada crean una excepción del artículo 102.8.",
+    "revision2": "El suministro ordinario sin habilitación legal no puede aplazar el precio por pacto. Añadir crédito, motivación en el expediente o aprobación de su responsable no crea una excepción legal.",
+    "huella": "48c0235ccc18cfe8189cd807b7fbb020f3b7e49fa4ae727139504ae44372020d"
+  },
+  {
+    "id": 3453,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen distractores inverosímiles por otras modalidades de revisión definidas por periodicidad y predeterminación.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 19.2 y 103.1, 103.3 y 103.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.1 y 19.2",
+    "revision1": "La revisión periódica y predeterminada es la regla cuando procede. Ni actualizar unilateralmente ni revisar de palabra o sin fórmula y límites es esa modalidad.",
+    "revision2": "La regla exige revisión periódica y predeterminada en los términos del capítulo. Libre actualización, acuerdo verbal o ausencia de método no son la regla. La salvedad solo remite a los contratos del artículo 19.2.",
+    "huella": "0840c2087bba6f1cc06cee064e1c46910abd917d931dd04bd6cb467900a986b1"
+  },
+  {
+    "id": 3454,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incluye la aplicación en fechas prefijadas y una fórmula invariable, que acreditan la periodicidad y predeterminación del supuesto.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 19.2 y 103.1, 103.3 y 103.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.1, 103.3 y 103.4",
+    "revision1": "La fórmula incluida en el pliego refleja predeterminación y su aplicación en períodos fijados refleja periodicidad. No equivale a actualización libre, verbal o sin límites.",
+    "revision2": "La fórmula fijada en el pliego y mantenida durante la vigencia determina una revisión periódica y predeterminada. Se diferencia de la actualización por decisión de una parte y de cualquier ajuste sin fórmula.",
+    "huella": "49f1539017fc31ce541621eafd55e9c51357c74cac2c90dd9349a0b79e0da4a4"
+  },
+  {
+    "id": 3455,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la modalidad de revisión y se usan distractores relativos al mismo cómputo temporal. Se conserva la referencia a la formalización.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.5",
+    "revision1": "La regla exige un año desde la formalización. No se computa desde adjudicación, publicidad o inicio de explotación, y las duraciones propuestas no coinciden con la regla.",
+    "revision2": "El año se cuenta desde la formalización y no desde la adjudicación ni desde la publicación. La regla se aplica cuando procede revisión y preserva la salvedad de suministro de energía.",
+    "huella": "af6a0cbffbbff7470fb1ef3aca376903c16083fc21c79fb1ad2252a86137edb0"
+  },
+  {
+    "id": 3456,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que el 25 % se refiere al importe y que se pregunta por el requisito temporal, con cuatro períodos comparables.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.5",
+    "revision1": "El 25 % supera el mínimo del 20 %. Han transcurrido ocho meses y debe completarse un año desde formalización. Ni desde adjudicación ni los otros plazos propuestos son el requisito.",
+    "revision2": "El 25 % de ejecución cumple el requisito cuantitativo, pero ocho meses desde formalización no completan un año. Obra no se beneficia de la excepción energética ni de la concesional de servicios.",
+    "huella": "8770311c7a7d627444cca0338c9c2a127e2cc7f5d0bc081b884ef4e4bd69a67c"
+  },
+  {
+    "id": 3457,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica el tipo de revisión y la base económica. Los cuatro porcentajes usan la misma unidad y estructura.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.5",
+    "revision1": "Debe haberse ejecutado al menos el 20 % del importe. Cinco es insuficiente, 50 supera el mínimo y no se exige ejecución íntegra. Requiere también un año desde formalización en la regla general.",
+    "revision2": "El mínimo ordinario es 20 % del importe. Cinco es insuficiente, y ni 50 ni la ejecución íntegra constituyen el umbral. El año desde formalización concurre como requisito distinto.",
+    "huella": "5a8ca83305a0a13e27cf7cb3d10ee0e3719077973ec2938c923fb39d580f2b2e"
+  },
+  {
+    "id": 3458,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta «qué porcentaje ordinario falta» puede pedir la proporción que resta por ejecutar. Con un 15 % ya ejecutado, restan 5 puntos porcentuales y la alternativa del 5 % resulta defendible. La clave expresa en cambio el umbral acumulado del 20 %. La redacción no permite decidir qué magnitud se pide. Enunciado propuesto: «En un contrato de obras susceptible de revisión periódica y predeterminada han transcurrido dos años desde la formalización y se ha ejecutado el 15 % del importe. ¿Qué porcentaje mínimo total del importe debe haberse ejecutado para que proceda la revisión?». Mantener «Al menos 20 por ciento ejecutado» en su índice. Explicar que el umbral total es el 20 % y que, en el caso, faltan 5 puntos.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.5",
+    "revision1": "El artículo 103.5 requiere el 20 % del importe ejecutado y un año desde la formalización. Tras dos años se cumple el plazo, pero del 15 al 20 faltan 5 puntos. Ni 50 ni la ejecución íntegra son el umbral legal. Las opciones del 5 y del 20 responden a lecturas distintas del enunciado.",
+    "revision2": "La fecha supera el año, pero el 15 % de ejecución no alcanza el 20 % del importe necesario. Cinco por ciento ya se superó y ni 50 ni 100 son exigencias legales.",
+    "huella": "cb0ac56174d146f7ef2240ec7e3d8bcf3443a7c5978c948adc4c89e2707a8c95"
+  },
+  {
+    "id": 3459,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara el requisito con consecuencias plausibles entre contratos de concesión y se elimina una opción indeterminada.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.5, último párrafo",
+    "revision1": "La concesión de servicios queda exenta del porcentaje. No se aplica el 20 % ni se sustituye por 50 u 80 %. El año general sigue siendo necesario cuando procede revisar.",
+    "revision2": "En concesiones de servicios se dispensa el requisito de porcentaje ejecutado. Ni 50 ni 80 ni la figura de contrato menor introducen un porcentaje sustitutivo. Se debe cumplir el tiempo general si procede revisar.",
+    "huella": "c39c300af8b6d44d3268476cd7f453bc40f4ca4692dcb204d98dd35dbc67c497"
+  },
+  {
+    "id": 3460,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto distingue el requisito temporal ya acreditado del porcentaje de ejecución y evita distractores con cifras arbitrarias.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 103.5",
+    "revision1": "Cumplido el tiempo, no se exige ejecutar el 20 % en la concesión de servicios. El artículo no establece los mínimos del 50 o 80 % ni otro requisito de porcentaje.",
+    "revision2": "Cumplido el plazo de un año, no se exige mínimo de ejecución en la concesión de servicios. El 20 % ordinario no se transforma en 50 u 80 %, ni depende de calificar como menor.",
+    "huella": "c4099aaeabb91cadb0eb5151a0d56d703f223adaf6e71d141369edc5667f466c"
+  },
+  {
+    "id": 3461,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se adapta el enunciado a cuatro afirmaciones sobre la garantía. Se desarrolla la motivación por interés público que exige el precepto.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 106.1",
+    "revision1": "Exigir garantía provisional es excepcional y requiere motivarse por interés público. No nace automáticamente de la regulación armonizada, un importe de 500.000 euros ni petición de la mesa.",
+    "revision2": "Es posible solo como excepción por interés público motivado en expediente. No la activa automáticamente ser armonizado, un presupuesto de 500.000 € ni la petición de la mesa.",
+    "huella": "31873af68a89d49f43c9d11604183324bcee59d29e324682bbf48927b0bce3cc"
+  },
+  {
+    "id": 3462,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se introduce un contrato sujeto a regulación armonizada y se equilibran dos respuestas afirmativas y dos negativas. La excepción depende de interés público y motivación.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 106.1",
+    "revision1": "La garantía no puede imponerse automáticamente sin motivar. La regulación armonizada, el importe propio de un contrato menor y la falta de garantía complementaria no son habilitaciones del 106.1.",
+    "revision2": "No cabe exigirla de forma automática. La clasificación como armonizado, el umbral del menor y la ausencia de garantía complementaria no hacen innecesaria la motivación de interés público.",
+    "huella": "d186b5e3d647f48acd38726f3eea038e11e1bb0c5e62b87c745d422d2db00f2b"
+  },
+  {
+    "id": 3463,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el régimen ordinario de una licitación sin lotes y se diferencian porcentaje y base de los distractores.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 106.1 y 106.2",
+    "revision1": "El máximo es el 3 % del presupuesto base sin IVA. Cinco y diez evocan otras garantías y veinte no es el máximo. El valor estimado es la base máxima en acuerdos marco y sistemas dinámicos.",
+    "revision2": "El máximo ordinario es 3 % del presupuesto base sin IVA. Cinco es la cifra de definitiva ordinaria sobre otra base, diez puede ser el máximo total con complementaria y veinte no se aplica a la garantía provisional.",
+    "huella": "0c59e1f975ddd4c71af7368e9722774fd203b50e57301be3c8c79933dfd29511"
+  },
+  {
+    "id": 3464,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas representan porcentajes plausibles sobre la misma base y el caso identifica una licitación ordinaria sin lotes.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 106.2",
+    "revision1": "El 3 % de 100.000 euros equivale a 3.000. Las cifras de 2.000, 5.000 y 10.000 corresponden al 2, 5 y 10 %, que no son el límite.",
+    "revision2": "Tres por ciento de 100.000 € da 3.000 €. Los demás importes representan 5 %, 2 % y 10 %. Si hay lotes debe aplicarse al importe de los ofertados.",
+    "huella": "af052b7f283e83f53a8cb198855ee00e52005a36543294417f3e1b0e5dc0c2ed"
+  },
+  {
+    "id": 3465,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta acota el procedimiento ordinario y la explicación separa la prohibición de provisional del régimen de la definitiva.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 106.1 y 159.4.b y 159.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 106.1 y 159.4.b",
+    "revision1": "El artículo 159.4.b excluye la garantía provisional en el procedimiento abierto simplificado. No cabe la excepción general por interés público, el 3 % ni el 5 % de la garantía definitiva general.",
+    "revision2": "La regla especial de abierto simplificado excluye la garantía provisional. No cabe invocar el régimen excepcional motivado general ni exigir un tres o un cinco por ciento.",
+    "huella": "1e18301ae1b7fb9755ebb255fb2dcf86e150a981a84416e341bd89a52d603bc4"
+  },
+  {
+    "id": 3466,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea que una Administración invoque la excepción general en un procedimiento sometido a la exclusión específica.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 106.1 y 159.4.b y 159.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 106.1 y 159.4.b/6",
+    "revision1": "No procede la provisional con un abierto simplificado. No la habilitan la motivación de interés público, ser un contrato de obras ni el tope de 3 % en el pliego.",
+    "revision2": "La modalidad del artículo 159 no requiere garantía provisional. Ni obra, ni previsión del pliego, ni resolución motivada hacen aplicable en ese procedimiento el régimen general de la provisional.",
+    "huella": "e5dc430b1b9c32eddfb36bb1ebdfa5cfc7f6cba3d7018db2c90e3dc2ad9093a6"
+  },
+  {
+    "id": 3467,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la garantía ordinaria a licitaciones de las Administraciones Públicas y se convierte al mejor clasificado, menor precio y solvencia en criterios distintos.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 107.1 y 107.3 a 107.5, 145 y 150.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 107.1 y 145.1",
+    "revision1": "La mejor oferta conforme a los criterios del artículo 145 identifica al licitador obligado. Ni todos los licitadores ni el de menor precio o mayor clasificación se eligen por esos datos aislados.",
+    "revision2": "En el régimen ordinario de una Administración Pública constituye la garantía quien presentó la mejor oferta según los criterios, incluso si otra tiene menor precio. No todos los licitadores, ni la clasificación empresarial, determinan esa obligación.",
+    "huella": "a9549150851bcbc29766978c2aa96f275f40e5bc2de1681a1c1a888f594b7dc3"
+  },
+  {
+    "id": 3468,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica el requisito a una licitación en la que el menor precio difiere de la oferta mejor clasificada, evitando que el caso sea una mera repetición de la regla.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 107.1 y 107.3 a 107.5, 145 y 150.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 107.1, 145.1 y 150.2",
+    "revision1": "Constituye garantía el licitador de la mejor oferta. Los demás, incluido el menor precio si no resulta primero, no están obligados por el mero hecho de haber licitado o acreditar mayor clasificación.",
+    "revision2": "La garantía se pide al licitador cuya oferta ha quedado primera. La calificación empresarial es distinta del orden de las proposiciones y la garantía se constituye después de valorar, sin requerirla a todos.",
+    "huella": "13a7c671d8f342ef02aa58d7e6c16ba0d28f7aa840aa10adcfe44fb7e1de6130"
+  },
+  {
+    "id": 3469,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el régimen ordinario de una Administración Pública y se desarrollan las siglas de las opciones para comparar porcentaje y base.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 107.1 y 107.3 a 107.5, 145 y 150.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 a 107.4",
+    "revision1": "La garantía general es el 5 % del precio final ofertado sin IVA. El 3 % es el límite ordinario de la provisional sobre otra base, el 10 % puede ser total con complementaria y el 20 % del presupuesto base no es el tipo.",
+    "revision2": "Cinco por ciento sobre el precio final sin IVA es el régimen ordinario. La provisional usa otro porcentaje y base, el 10 % solo puede ser total con complementaria y no existe garantía del 20 % del presupuesto.",
+    "huella": "91c1347657b8497baf2abafee4673eff68ab18b47286e3eae62a1c649c9e4ae3"
+  },
+  {
+    "id": 3470,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el precio es a tanto alzado y que no hay exención. El caso pide la regla de cálculo y la explicación aplica el porcentaje.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 107.1 y 107.3 a 107.5, 145 y 150.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 y 107.3",
+    "revision1": "En este suministro, es el 5 % del precio final de 80.000 euros sin IVA, es decir, 4.000. Los porcentajes de 3, 10 y 20 sobre otras bases no responden a la regla ordinaria.",
+    "revision2": "Si la mejor oferta se formula a precio global, el 5 % de 80.000 € sin IVA son 4.000 €. Un suministro a precios unitarios tomaría el presupuesto sin IVA. Ni 3 %, ni 10 % del valor estimado ni 20 % son el tipo ordinario.",
+    "huella": "db303862f47001476251c28e6a6add26b3d417d4e5ae7fb6163fa3b568a44070"
+  },
+  {
+    "id": 3472,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe un suministro cuyo precio se formula por unidad y se explica el significado de la sigla de la clave.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 107.1 y 107.3 a 107.5, 145 y 150.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 y 107.3",
+    "revision1": "En precios unitarios la base es el presupuesto base de licitación sin IVA. El valor estimado, el precio final ofertado y el presupuesto con IVA no son la base específica.",
+    "revision2": "Con precio formulado por unidades, la base para la garantía es el presupuesto base sin IVA. Se distingue del valor estimado y del precio final sin IVA, que rige con precio global.",
+    "huella": "955cf78a0a7d36f8df6f51953932ec56bb211d2557765aece44494c830b55f56"
+  },
+  {
+    "id": 3473,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen absolutos que hacían reconocible la clave y se comparan tres fórmulas alternativas con la regla especial de concesiones.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 107.1 y 107.3 a 107.5, 145 y 150.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.4, en relación con 107.1 y 106.2",
+    "revision1": "El órgano fija la garantía en el PCAP atendiendo a naturaleza, importancia y duración. No se exige la regla ordinaria del 5 % del precio final, el 3 % provisional ni un 5 % del valor estimado.",
+    "revision2": "El órgano la fija en cada concesión al preparar el pliego, según naturaleza, importancia y duración. Ninguno de los tres porcentajes constantes corresponde a esta regla específica.",
+    "huella": "eb0ce9871df7be1043d09db3ee26ff64f7a008793197c8a57f7c3352fc1e55e6"
+  }
+]
