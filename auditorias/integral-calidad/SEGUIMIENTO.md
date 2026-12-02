@@ -12,6 +12,17 @@ En el lote 062 las 24 claves están en la primera posición del banco de partida
 
 En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` mantiene la cita original.
 
+## Lecturas guardadas para reanudar
+
+Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
+
+| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
+| --- | --- | ---: | ---: | --- |
+| [078](en-curso/078-primera-lectura.json) | Primera | 10 de 40 | 2918 | ID 2919 |
+| [078](en-curso/078-segunda-lectura.json) | Segunda | 10 de 40 | 2918 | ID 2919 |
+| [079](en-curso/079-primera-lectura.json) | Primera | 20 de 40 | 2968 | ID 2969 |
+| [079](en-curso/079-segunda-lectura.json) | Segunda | 10 de 40 | 2958 | ID 2959 |
+
 
 ## Cobertura por tema
 

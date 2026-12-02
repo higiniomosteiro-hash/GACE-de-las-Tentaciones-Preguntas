@@ -1,0 +1,110 @@
+{
+  "lote": "078",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": 2919,
+  "pendientes": [
+    2919,
+    2920,
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2929,
+    2930,
+    2931,
+    2932,
+    2933,
+    2934,
+    2935,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2944,
+    2945,
+    2946,
+    2947,
+    2948
+  ],
+  "registros": [
+    {
+      "id": 2909,
+      "revision2": "En la primera vía ordinaria votan ambas Cámaras con tres quintos cada una. Dos tercios de sólo el Congreso omiten al Senado; las diputaciones autonómicas no intervienen en esta aprobación y mayoría absoluta más simple es insuficiente.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1)",
+      "propuesta": "Usar cuatro alternativas que combinen mayorías de las Cámaras sin introducir órganos ajenos al trámite. Ejemplos «Dos tercios de cada Cámara», «Mayoría absoluta de cada Cámara» y «Tres quintos del Congreso y mayoría absoluta del Senado»."
+    },
+    {
+      "id": 2910,
+      "revision2": "La comisión conciliadora se integra paritariamente por diputados y senadores y presenta un texto a las dos Cámaras. No se integra por una sola Cámara ni por ministros y magistrados. La paridad y la procedencia parlamentaria deben figurar juntas.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1)",
+      "propuesta": "Sustituir la pareja ministros y magistrados por una comisión de diputados y senadores con mayoría del Congreso. Puede conservarse alguna alternativa de una sola Cámara."
+    },
+    {
+      "id": 2911,
+      "revision2": "Si la vía del 167.1 no permite aprobar, el art. 167.2 permite hacerlo al Congreso por dos tercios siempre que el texto haya obtenido mayoría absoluta del Senado. Las tres alternativas débiles usan un umbral del Congreso que no alcanza dos tercios.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.1 y 2)",
+      "propuesta": "Equilibrar las mayorías con «Mayoría simple del Senado y dos tercios del Congreso», «Mayoría absoluta del Senado y tres quintos del Congreso» y «Dos tercios del Senado y mayoría absoluta del Congreso»."
+    },
+    {
+      "id": 2912,
+      "revision2": "Tras la aprobación por las Cortes, una décima parte de los miembros de cualquiera de las Cámaras puede solicitar la ratificación dentro de quince días. No la activan por sí solas las comunidades autónomas, la mayoría del Congreso ni una petición del Gobierno tras la sanción. La respuesta extensa destaca.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (art. 167.3)",
+      "propuesta": "Pedir la condición suficiente de solicitud y ofrecer sujetos y plazos paralelos. Por ejemplo una solicitud conjunta de diputados y senadores, una petición antes de la aprobación y una solicitud gubernamental dentro de quince días."
+    },
+    {
+      "id": 2913,
+      "revision2": "El art. 169 impide iniciar la reforma durante cualquiera de los tres estados del 116, además de en tiempo de guerra. No enumera disolución del Parlamento Europeo, Gobierno en minoría o aprobación de los PGE.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (art. 169); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (estados de alarma, excepción y sitio)",
+      "propuesta": "Puede mantenerse. Una alternativa de crisis parlamentaria española resulta más plausible que la disolución del Parlamento Europeo."
+    },
+    {
+      "id": 2914,
+      "revision2": "El tiempo de guerra impide iniciar una reforma. Ni consulta previa, ni mayoría simple, ni el Título Preliminar crean excepciones. La opción negativa es visible frente a tres afirmativas.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (art. 169); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (referéndum consultivo)",
+      "propuesta": "Equilibrar respuestas afirmativas y negativas, con falsas excepciones precisas. Por ejemplo «No, salvo si se propone una revisión total» y «No, salvo si ambas Cámaras autorizan el inicio»."
+    },
+    {
+      "id": 2915,
+      "revision2": "La norma se limita literalmente a impedir el inicio, por lo que la clave no afirma que exista un derecho automático a proseguir. No suprime el Senado, no convierte el procedimiento y no ordena anular trámites ya celebrados. Los distractores actuales no compiten con la lectura literal.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (tenor literal del art. 169); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (estado de alarma)",
+      "propuesta": "Preguntar por la disposición expresa del artículo y proponer opciones que planteen suspensión, cierre o continuación de expedientes iniciados conservando la precisión literal de la clave."
+    },
+    {
+      "id": 2916,
+      "revision2": "El Título Preliminar, el Título II y la sección primera del capítulo II del Título I, donde se encuentra el art. 16, activan el procedimiento agravado. Una modificación aislada del art. 135 del Título VII no está incluida.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (art. 168.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (Título I, capítulo II, sección primera); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (Título VII)",
+      "propuesta": "Puede mantenerse. Homogeneizar las alternativas como «Una reforma aislada del artículo 16», «Una reforma aislada del artículo 56» y «Una reforma aislada del artículo 1» si se quiere evitar identificar la clave por forma."
+    },
+    {
+      "id": 2917,
+      "revision2": "La reforma de 1992 añadió el sufragio pasivo a la excepción municipal sujeta a reciprocidad. La del 69.3 protege una circunscripción senatorial insular, la del 49 regula discapacidad y la del 135, estabilidad presupuestaria. Las cuatro citas son reformas reales.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403 (reforma de 27 de agosto de 1992, artículo único y preámbulo); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 (art. 13.2); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (historial de reformas)",
+      "propuesta": "Puede mantenerse."
+    },
+    {
+      "id": 2918,
+      "revision2": "El preámbulo describe el refuerzo de la estabilidad presupuestaria y el artículo incorpora reglas de déficit y deuda. No se modifica la composición del TC ni la unidad nacional; el sufragio pasivo corresponde al art. 13.2 y a la reforma de 1992.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210 (reforma de 27 de septiembre de 2011, preámbulo y artículo único); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (art. 135)",
+      "propuesta": "Usar finalidades presupuestarias plausibles para los distractores, por ejemplo cambiar el plazo de presentación anual, asignar al Congreso la elaboración o regular el destino de las enmiendas PGE."
+    }
+  ]
+}
