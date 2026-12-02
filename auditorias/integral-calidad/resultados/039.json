@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1041,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro riesgos tienen formulaciones paralelas y se distingue la demanda real del desajuste de la prestación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-6 (Ley 9/2017, art. 14.4) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 14.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a14 y art. 15.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a15",
+    "revision1": "La demanda efectiva de obras o servicios genera el riesgo de demanda. Adaptar la prestación es otra vertiente del riesgo operacional. Financiación y modificación contractual son factores distintos.",
+    "revision2": "El riesgo de demanda deriva de la demanda efectiva de la obra o del servicio. El desajuste entre prestación y demanda pertenece al riesgo de suministro. La financiación y la modificación del contrato representan circunstancias distintas de la definición.",
+    "huella": "cb3789e5ae16b89ac5a83646f13c017e639adec44e86739a0551d79a0f3b77bd"
+  },
+  {
+    "id": 1042,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas son tipos de riesgo de formulación homogénea y el supuesto se refiere al uso efectivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-6 (Ley 9/2017, art. 14.4) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-7 (Ley 9/2017, art. 15.2) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 14.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a14 y art. 15.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a15",
+    "revision1": "El menor uso del aparcamiento refleja una menor demanda. El caso no informa de desajuste de la prestación, problemas constructivos ni cambios financieros.",
+    "revision2": "Que acudan menos usuarios a un aparcamiento concesionado materializa el riesgo asociado al uso real. No se describe un desajuste de la prestación, una incidencia constructiva ni una variación del coste financiero.",
+    "huella": "f3b18acc1b7910ca3f8efee68a61d1c4e53dfef708d7d12f3562dbf14bd795d6"
+  },
+  {
+    "id": 1043,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el absoluto de la alternativa de suministro y se explicita la excepción legal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8 (Ley 9/2017, art. 16.3.b) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 16.3.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16",
+    "revision1": "La adquisición del programa creado a medida se califica como servicio. El programa estándar puede ser suministro, y ni la obra ni la explotación concesional son el objeto descrito.",
+    "revision2": "La letra b considera servicios los contratos de adquisición de programas a medida. La regla general de suministro abarca determinadas adquisiciones y derechos de uso de programas, sin convertir la excepción en suministro incondicionado. No hay obra ni explotación concesional.",
+    "huella": "4de547746c24979b0c17645fc9d771d1a55e7c87a804f76b9c5b38722eee5881"
+  },
+  {
+    "id": 1044,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto describe el encargo de desarrollo y ofrece cuatro categorías sin absolutos que delaten el distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8 (Ley 9/2017, art. 16.3.b) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 16.3.b, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16",
+    "revision1": "Hay un resultado de desarrollo definido para un ministerio. La categoría de suministro corresponde en general a la adquisición o cesión de programas estándar, y el supuesto carece de construcción o explotación con riesgo operacional.",
+    "revision2": "Un desarrollo original a medida encargado por el ministerio encaja en servicios. Suministro es el distractor cercano si se confunde con un programa estándar. Concesión y obras requerirían objetos distintos.",
+    "huella": "1e427ef51b1e6012518b7b648ea0f77962b5d7822c4bc7d78e77f97cfde722a8"
+  },
+  {
+    "id": 1045,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el absoluto de la opción inicial y se incorpora servicios como categoría plausible frente a la adquisición de energía.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8 (Ley 9/2017, art. 16.3.d) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 16.3.d, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16",
+    "revision1": "La electricidad adquirida se encuadra en energía primaria o transformada como suministro. No se adquiere una obra ni se encomienda la explotación de un servicio o un objeto administrativo especial.",
+    "revision2": "La energía eléctrica queda comprendida en la adquisición de energía del artículo 16.3.d. La compra no supone ejecución de obras ni gestión concesional y el contrato tiene una calificación típica.",
+    "huella": "e35caccb35060c46b11e8d2e60336c29a54718b1a31cf96f05b85ef52e644339"
+  },
+  {
+    "id": 1046,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso explicita que solo se adquiere energía y utiliza cuatro rótulos comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8 (Ley 9/2017, art. 16.3.d) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 16.3.d, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16",
+    "revision1": "El uso de la electricidad para edificios públicos no modifica el objeto de suministro. La mera adquisición de energía no es obras, concesión ni contrato administrativo especial.",
+    "revision2": "El objeto es adquirir electricidad para edificios, por lo que corresponde suministro. Las obras serían actuaciones sobre infraestructura, la concesión implicaría explotación y el tipo administrativo especial no desplaza al tipo expresamente previsto.",
+    "huella": "141108ece8456b8d99b242fbd9b07de12143e477c97a07778cd1e390e7e399dc"
+  },
+  {
+    "id": 1047,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones describen el tratamiento de la prestación y se incluye una prohibición con una salvedad inexistente como distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9 (Ley 9/2017, art. 17) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a17",
+    "revision1": "Las funciones de autoridad no pueden ser objeto de contrato de servicios. El carácter armonizado, la solvencia y la autorización previa no modifican la prohibición legal.",
+    "revision2": "El artículo 17 excluye la prestación que implica ejercicio de autoridad. El procedimiento abierto, la regulación armonizada y la solvencia son reglas de contratación que no levantan la exclusión. La respuesta singular desentona con el enunciado plural.",
+    "huella": "9928ca4f4126edeac0e73a3ae15ca75c397e8a1dbfd442cca4f9f7d60f8ee52b"
+  },
+  {
+    "id": 1048,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se convierte la definición en un supuesto claro de autoridad y se equilibran los dos sentidos de las respuestas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9 (Ley 9/2017, art. 17) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 17, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a17",
+    "revision1": "La imposición de sanciones implica autoridad. El procedimiento, el plazo o una previsión en el pliego no permiten encargarla mediante un contrato de servicios.",
+    "revision2": "En una actuación que entraña ejercicio de autoridad, las condiciones de regulación armonizada, autorización o previsión en pliego no habilitan un contrato de servicios. El caso puede concretarse con una decisión pública, frente a una mera tarea material de apoyo.",
+    "huella": "5a9b77b495cb5a0269b1c97263f4f1e9239b1dad623a08603c62deec3eb61597"
+  },
+  {
+    "id": 1049,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la formulación telegráfica y se comparan cuatro criterios de adjudicación o ejecución plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-10 (Ley 9/2017, art. 18.1.a) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 18.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a18",
+    "revision1": "La LCSP identifica el objeto principal comparando el valor estimado de los dos tipos de prestaciones. Recursos humanos, plazo y orden de ejecución no sustituyen esa comparación.",
+    "revision2": "El criterio se basa en los valores estimados respectivos y se aplica a la determinación del objeto principal. Clasificar siempre por un tipo o por el personal adscrito no corresponde a la regla. «Por» en la clave pide una pregunta de modo.",
+    "huella": "25ab72785f1f2d2c1f3b219dde0ffa5dc725a846298da5925724edc36663676c"
+  },
+  {
+    "id": 1050,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diversifica el supuesto y se presentan cuatro magnitudes comparables en lugar de preferencias incondicionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-10 (Ley 9/2017, art. 18.1.a) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 18.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a18",
+    "revision1": "Un contrato mixto de equipos y de un servicio se rige para preparar y adjudicar por el criterio del mayor valor estimado de prestaciones, no por el personal, las fases de ejecución o la periodicidad.",
+    "revision2": "La comparación pertinente es entre los valores estimados de servicios y suministros del mixto. No domina ninguno por su categoría y el personal adscrito no figura como medida decisiva.",
+    "huella": "ca1228ddea2a63850422cd37458fc2c0fd6a2580b20e6bf51470e06dedeed5de"
+  },
+  {
+    "id": 1051,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presentan alternativas de igual nivel centradas en finalidad, procedimiento y ejecución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-6 (Ley 9/2017, art. 34.2) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 34.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a34 y art. 18.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a18",
+    "revision1": "La relación directa y de complementariedad debe requerir una unidad funcional para satisfacer una necesidad o fin institucional propio. Mercado común, simultaneidad y un expediente único no bastan.",
+    "revision2": "Las prestaciones deben estar vinculadas directamente y ser complementarias de modo que exijan unidad funcional. La mera coincidencia de plazos, el órgano común o el alcance de umbrales SARA no acreditan ese nexo. Los dos «aunque» facilitan el descarte.",
+    "huella": "a02ac0ea0dbf9818a0333d042ddaa097ece21ef96d694fac305bbf8db01ff989"
+  },
+  {
+    "id": 1052,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan opciones concretas del suministro y mantenimiento y se evitan distractores que anuncian que falta la condición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-6 (Ley 9/2017, art. 34.2) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 34.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a34 y art. 18.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a18",
+    "revision1": "Que se trate de los mismos equipos permite una conexión, pero la exigencia legal es vinculación complementaria que demande unidad funcional. Plazo, valor similar y catálogo común no la acreditan.",
+    "revision2": "El mantenimiento y el suministro deben ser complementarios y exigir tratamiento unitario para una necesidad o fin de la entidad. La identidad del órgano, la coincidencia temporal y la sujeción a umbrales no sustituyen esa condición.",
+    "huella": "2839f099986f3e0cc3fba82b1da8afd8430b861ebcd48012c555d2f0633c569e"
+  },
+  {
+    "id": 1053,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el encargo mejora capacidad y se usan denominaciones de clases de obra.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-44 (Ley 9/2017, art. 232.1 a 3, 5 y 8) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 232.1 a 232.5 y 232.8, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a232",
+    "revision1": "La reforma comprende mejoras de un inmueble existente. El primer establecimiento crea un inmueble, la conservación remedia el desgaste ordinario y la demolición lo destruye.",
+    "revision2": "La modificación y mejora de un inmueble existente se encuadra en la reforma. La demolición destruye, el primer establecimiento crea un inmueble y el mantenimiento corrige deterioro por uso.",
+    "huella": "a41ab0eede061b36cf478bc2bfc3c8129afd74075fe4cbd69459801d9a42874f"
+  },
+  {
+    "id": 1054,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe una ampliación y modernización sin indicar de antemano qué categorías deben excluirse.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-44 (Ley 9/2017, art. 232.1 a 3, 5 y 8) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 232.1 a 232.5 y 232.8, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a232",
+    "revision1": "Ampliar y modernizar la edificación son fines de reforma. El caso no consiste en derribar, crear un inmueble ni corregir el desgaste producido por el uso.",
+    "revision2": "Ampliar y modernizar un inmueble ya existente son supuestos expresos de reforma. Las otras clases ofrecidas se refieren a crear un inmueble, corregir el desgaste por uso o derribarlo.",
+    "huella": "2e1982ff81b35dd4b4b150986554a98d62e5685928c8a8d71c06c8e4d2a0d3d1"
+  },
+  {
+    "id": 1055,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan las clases que podrían confundirse por el tipo de menoscabo o intervención.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-44 (Ley 9/2017, art. 232.3 a 5) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 232.1 y 232.4–5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a232",
+    "revision1": "El uso ordinario a lo largo del tiempo lleva a conservación o mantenimiento. Las reparaciones simple y grande son por causas fortuitas o accidentales, y el refuerzo o mejora de la reforma no se desprende del enunciado.",
+    "revision2": "El desgaste por el uso natural se corrige mediante obras de conservación o mantenimiento. Reponer un menoscabo accidental puede ser reparación simple o gran reparación según afecte a la estructura. Crear o demoler un inmueble corresponde a otros grupos.",
+    "huella": "285222cdcd554311a7c32b91c63bc7b0e0cca09235a5e7025df3b127862929de"
+  },
+  {
+    "id": 1056,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores comparten el carácter de intervención sobre un bien existente y no anticipan su causa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-44 (Ley 9/2017, art. 232.3 a 5) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 232.1 y 232.4–5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a232",
+    "revision1": "Se corrige el desgaste habitual del pavimento, frente a la reparación de un daño fortuito que puede o no afectar a la estructura resistente y a la intervención de mejora propia de la reforma.",
+    "revision2": "El pavimento deteriorado por uso normal presenta el supuesto de conservación. No constan accidente, creación de inmueble ni demolición. El añadido «para conservar su estado» repite la categoría correcta.",
+    "huella": "5206a25c803be77a668162c92bc81b32d2182b86219207caf39d7489ba6bf2bb"
+  },
+  {
+    "id": 1057,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan los elementos legales de la rehabilitación y el nombre del distractor no anticipa su resultado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-44 (Ley 9/2017, art. 232.2 y 6 a 8) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 232.6 y 232.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a232",
+    "revision1": "La reparación preserva estética y valor histórico y proporciona una nueva función compatible. La restauración mantiene la función existente. Demoler o crear un inmueble son objetos distintos.",
+    "revision2": "La nueva funcionalidad compatible, unida a la conservación estética y al respeto del valor histórico, diferencia rehabilitación de restauración. El primer establecimiento y la demolición carecen de esos rasgos. «Sin cambio de función» anticipa por su contraste cuál alternativa no puede encajar.",
+    "huella": "3d08fbb55eac0d3dcbd30922fcbce985292e0c75362737a810dc3e1be6f2121e"
+  },
+  {
+    "id": 1058,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso contiene reparación, preservación y nuevo uso y compara categorías en igualdad de condiciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-44 (Ley 9/2017, art. 232.2 y 6 a 8) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 232.6 y 232.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a232",
+    "revision1": "La reparación compatible con el nuevo uso corresponde al apartado 7. El apartado 6 mantiene funcionalidad y las otras alternativas requieren un derribo o la creación de otra construcción.",
+    "revision2": "La adaptación a una nueva función compatible identifica la rehabilitación si la obra repara preservando la estética y los valores originales. Restaurar conserva la función original y las otras opciones crean o destruyen inmuebles.",
+    "huella": "838aa4be2bf5cb580398cb6619cdb2c180ed255d022c53e3b2abdd1be850dabb"
+  },
+  {
+    "id": 1059,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se trata de la duración total y se explican el alcance general y las excepciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, párrafos primero a cuarto) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, párrafos primero a cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "Cinco años es la regla de duración total, incluidas las prórrogas. Cuatro, seis y siete no son el límite general, sin perjuicio de reglas especiales.",
+    "revision2": "El máximo general es cinco años con las prórrogas ordinarias incluidas. Cuatro, seis y siete no son el límite general aunque un caso excepcional puede superar los cinco.",
+    "huella": "edfc38fff670a2f86dc87a87faab3134a1ff62bea58991e922402382a3ec475a"
+  },
+  {
+    "id": 1060,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro plazos son cercanos y se explicitan prestación sucesiva y cómputo conjunto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, párrafo primero) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, párrafos primero a cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "La limpieza recurrente es una prestación sucesiva. En ausencia de excepción, el límite se aplica a la duración inicial y a las prórrogas en conjunto.",
+    "revision2": "La limpieza recurrente se plantea como servicio de prestación sucesiva. Su duración junto con las prórrogas no excede ordinariamente de cinco años. Las restantes cifras no coinciden con el máximo aplicable en ese supuesto.",
+    "huella": "4b39b191930a5d4487807c133da6d71b7bc0161c7bd36c794f2a3dcab4ab1cac"
+  },
+  {
+    "id": 1061,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el techo legal, incluidas prórrogas, y se evita confundirlo con una duración típica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.6, párrafos segundo y tercero, letra a)) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "El límite es 40 años. El plazo concreto puede ser inferior según la recuperación razonable de inversiones y rendimiento. Ni 25, ni 30 ni 50 años son el techo del apartado a).",
+    "revision2": "La letra a del artículo 29.6 establece cuarenta años, con prórrogas incluidas. Veinticinco corresponde a otra clase de concesión. Treinta y cincuenta no son el máximo de la letra a. «Típica» no identifica el alcance de la pregunta.",
+    "huella": "f2e8dfe9d4293f44c6bffa6fa476c99bbeec63a5bc7a34fbfad76b0594e3a7c3"
+  },
+  {
+    "id": 1062,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se añade un caso de explotación de obra y se conserva la comparación entre máximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.6, párrafos segundo y tercero, letra a)) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "Una concesión de obras con recuperación de la inversión tiene el techo de cuarenta años, con prórrogas. Los veinticinco años corresponden a otro tipo de concesión y 30 y 50 no son este límite.",
+    "revision2": "El tiempo razonable de recuperación acota la duración de concesiones de más de cinco años. La concesión de obras tiene además un tope ordinario de cuarenta años incluyendo prórrogas. Las otras opciones no expresan ese tope.",
+    "huella": "52881f930568262f8a877012765bf31065c9fbdf3fbc5b8a8d66571971eaf02d"
+  },
+  {
+    "id": 1063,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta el límite total y se aparta la concesión que integra ejecución de obras y explotación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.6, letras a) y b)) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "El máximo es 25 años en la explotación de servicios no sanitarios fuera del supuesto de obras y explotación. Cuarenta es el de la letra a), y 20 y 30 no corresponden a la letra b).",
+    "revision2": "La concesión no sanitaria sin ejecución de obras encaja en la letra b, cuyo máximo general es veinticinco años con prórrogas. Cuarenta corresponde a las concesiones de la letra a y los demás son distractores numéricos.",
+    "huella": "72e9b3d169ac889385b3efc14519fc7983ca0c459b6190d15b11fa8cc12a88ce"
+  },
+  {
+    "id": 1064,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se transforma el duplicado en un supuesto de explotación de un servicio concreto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.6, letras a) y b)) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "El servicio deportivo no es sanitario y en el caso no hay ejecución de obras. El techo aplicable es 25 años, incluidas prórrogas, y no el previsto para ejecución y explotación.",
+    "revision2": "El servicio no sanitario sin ejecución de obras queda sujeto al tope ordinario de veinticinco años. Veinte y treinta no aparecen como límites de la categoría, y cuarenta pertenece a otra categoría que sí comprende obras.",
+    "huella": "ff2cc645a6e4245f1a6abc52f4c79a0e08fe1c9857e98d987098dfd5aa67a929"
+  },
+  {
+    "id": 1065,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el alcance del techo respecto de las prórrogas y se conserva una escala de plazos homogénea.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.6, letras a) y c)) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "La concesión exclusivamente sanitaria y sin obras se rige por el límite de diez años. Cinco años opera para el cálculo de recuperación, 25 corresponde a servicios no sanitarios y 15 no es la cifra legal para este tipo.",
+    "revision2": "La letra c fija diez años para la concesión de servicios sanitarios no incluida en la letra a. Cinco marca otro punto del cálculo concesional, veinticinco pertenece a la letra b y quince no es un techo legal de esta categoría.",
+    "huella": "f84671385be6bc22b6dea0ea549cf4b3d40c2b10742a93c306934281155982b9"
+  },
+  {
+    "id": 1066,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto concreto y se explica de forma explícita el encaje en la letra c).",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.6, letras a) y c)) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "Solo se explota un servicio sanitario. Diez años limita la duración total, cinco activa la regla de recuperación al superarse, 25 corresponde a servicios no sanitarios y 15 es ajeno al apartado c).",
+    "revision2": "El supuesto sanitario expresamente ajeno a la letra a queda en la c. El tope de diez años comprende prórrogas. Los cinco años activan el criterio de recuperación en concesiones más largas y veinticinco es el tope para servicios no sanitarios.",
+    "huella": "ed76664fc1ea71a220ac317a29700c57090a3114ee64667899284bdee043fc7c"
+  },
+  {
+    "id": 1067,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado pide duración y régimen de prórroga, y la explicación concreta la excepción de duración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.7 y 8) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.7 y 29.8, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "La regla general combina hasta un año con prohibición de prórroga. El distractor de completar el año confunde el límite total con una facultad de prorrogar. Dos y cinco años no son el límite general.",
+    "revision2": "La regla general fija simultáneamente un año como máximo y exclusión de toda prórroga. La primera alternativa acierta en duración y yerra en prórroga. Dos y cinco años no son plazos de la regla general. La excepción de servicios complementarios no habilita prórroga ordinaria.",
+    "huella": "2f4094cdfe14ba6e648f1b2befa33efa10264913f098a4090630d42f718176f8"
+  },
+  {
+    "id": 1068,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto explica qué intenta el ayuntamiento y remite la redacción al régimen ordinario del suministro menor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.7 y 8) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.7 y 29.8, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "La duración de seis meses no habilita a completar el año con una prórroga. Tampoco se pueden aplicar los máximos de dos o cinco años. La excepción de servicios complementarios de obras no describe un suministro.",
+    "revision2": "Un contrato menor ordinario de suministro no puede prorrogarse aunque dure inicialmente seis meses. El plazo anual es un techo y no una autorización para extenderlo. Dos y cinco años tampoco se ajustan al régimen de los contratos menores.",
+    "huella": "f0293e118ca44de1d3fc9fa3edabfa2c0bbe4e059ae11229b43bab57822d4ffd"
+  },
+  {
+    "id": 1069,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones son plazos homogéneos y la explicación identifica el término inicial y las salvedades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.2) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29 y art. 198.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a198",
+    "revision1": "Dos meses es el mínimo general previo a la finalización. Cuatro y tres solo podrían ser exigibles por el pliego. Un mes queda por debajo de la regla. La ley exime del preaviso en contratos de menos de dos meses y recoge un caso de prórroga no obligatoria por demora grave de pago.",
+    "revision2": "El empresario queda obligado por la prórroga ordinaria acordada con al menos dos meses de preaviso, si no rige plazo superior del pliego o una excepción. Un mes queda corto y tres o cuatro son períodos posibles pero no el mínimo legal.",
+    "huella": "da470af3af3cc538326ca09ee629642df20c4c418abf5e2bf14834988efa4217"
+  },
+  {
+    "id": 1070,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el acto preavisado y se concreta la condición para que la prórroga ordinaria obligue al contratista.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.2) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29 y art. 198.6, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a198",
+    "revision1": "Se exige avisar con dos meses antes del final. Uno no alcanza el mínimo y tres o cuatro son mayores; en los contratos de menos de dos meses se exceptúa el deber de preavisar.",
+    "revision2": "El artículo 29.2 fija, con carácter general, dos meses antes de finalizar el contrato. Los restantes valores no corresponden al mínimo. El enunciado puede identificar el preaviso como requisito de obligatoriedad para el empresario.",
+    "huella": "b8f0a52306178e313c335f722babebdc9984f6bdfb0481bbeddea9b1429fca75"
+  },
+  {
+    "id": 1071,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la medida de continuidad y la explicación incorpora el tope, el hecho desencadenante y sus condiciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, último párrafo) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "Es posible mantener el contrato hasta el inicio de la nueva ejecución, con tope de nueve meses. Seis es menor pero no el tope. Doce y dieciocho lo exceden.",
+    "revision2": "El último párrafo del artículo 29.4 fija nueve meses como límite absoluto del mecanismo, que termina antes si empieza la ejecución del nuevo contrato. Seis, doce y dieciocho alteran el límite. El enunciado debe distinguirlo de reglas de continuidad concesional.",
+    "huella": "5d64b1ed5e57e9acac6d033a05b4989b4d142e7ac5106b1599a5884f660d320e"
+  },
+  {
+    "id": 1072,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso distingue formalización, ejecución y vencimiento, y se explica el límite concreto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, último párrafo) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "Las incidencias resultantes de acontecimientos imprevisibles en la adjudicación pueden retrasar la formalización. Con interés público y los demás requisitos, nueve meses limitan la prórroga. Los otros plazos no son el techo legal.",
+    "revision2": "Las incidencias resultantes de acontecimientos imprevisibles deben producirse durante la adjudicación. Nueve meses es el límite de la continuidad y las otras opciones no son sus topes. La explicación actual no expresa la solución ni el requisito de interés público.",
+    "huella": "2c4078e20b8d9067c451f62bca1b68207d0d2cfb66a25046ee5ccece23d773a6"
+  },
+  {
+    "id": 1073,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula una pregunta autónoma y se distingue la regla general de anuncios de la de invitaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, último párrafo) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "La publicación del anuncio de la nueva licitación debe preceder al fin del contrato originario por al menos tres meses. Dos no alcanza el mínimo y cuatro y cinco lo superan sin serlo.",
+    "revision2": "Tres meses es el mínimo de publicación del anuncio respecto del vencimiento original, cuando el nuevo contrato se anuncia. Dos meses se confunde con el preaviso ordinario. Cuatro y cinco superarían el mínimo. «Esa prórroga» depende de otra pregunta.",
+    "huella": "bea961ad4221b544eac2a5ac88e2c0e0c5813523a7d51595d45c3317be4abe78"
+  },
+  {
+    "id": 1074,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pide desde el vencimiento del contrato anterior y en un procedimiento sujeto a anuncio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, último párrafo) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "El antecedente relevante es la publicación del anuncio del nuevo contrato. El mínimo general es tres meses. Para una invitación en acuerdo marco o sistema dinámico hay otra regla.",
+    "revision2": "En la vía de anuncio de licitación, deben mediar al menos tres meses antes del fin del contrato original. Dos es el preaviso de otro trámite. Cuatro y cinco satisfarían el plazo, pero no son la antelación mínima.",
+    "huella": "b3b35d377f05b3e09bff21c51cb71e3780706c108c7f893eae3476033aca1beb"
+  },
+  {
+    "id": 1075,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrollan las siglas y se expresan los cuatro distractores en días con el mismo punto de referencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, último párrafo) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "El nuevo contrato basado o específico exige invitación enviada al menos quince días antes del fin del original. Siete y diez no cumplen y treinta no es el mínimo legal.",
+    "revision2": "Quince días es el aviso mínimo de las invitaciones para ofertar en el nuevo contrato basado o específico y se cuenta antes de que finalice el originario. Tres meses pertenecen a la vía de anuncio, dos días son insuficientes y cuarenta y cinco superan el mínimo.",
+    "huella": "612d10355d09fc91f2b23762bb610626bd01b9ba2018c7f6b437de9719af7acb"
+  },
+  {
+    "id": 1076,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un supuesto de sistema dinámico y se homogeneizan los cuatro plazos como días antes del fin del contrato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.4, último párrafo) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 29.4, último párrafo, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a29",
+    "revision1": "Lo exigido es el envío a los licitadores, con quince días de antelación respecto de la finalización. Los distractores menores no alcanzan el mínimo y 30 no es el plazo legal mínimo.",
+    "revision2": "La invitación del nuevo contrato basado o específico debe haberse enviado como mínimo quince días antes de finalizar el contrato originario. Las otras opciones no identifican el mínimo legal para invitaciones y la clave «antes» exige un punto de referencia en el enunciado.",
+    "huella": "c3047c38af1c6f95ec2257cb81b640b8f4bb44a75eabcafcd55024700b11dd6d"
+  },
+  {
+    "id": 1077,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta pide el impuesto expresamente excluido y la explicación distingue las dos magnitudes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (Ley 9/2017, art. 101.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-12 (Ley 9/2017, art. 100.1) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 101.1 y 101.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a101 y art. 100.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a100",
+    "revision1": "La LCSP excluye el IVA al estimar obras, suministros, servicios y concesiones. Los otros impuestos no son el elemento de exclusión que recoge el artículo 101.1.",
+    "revision2": "El artículo 101.1 ordena excluir el IVA del valor estimado. Los tributos sobre sociedades, actividades económicas y obras no son el impuesto expresamente excluido por ese precepto. El presupuesto base incluye por regla general el IVA.",
+    "huella": "3bbd78e07b954488b855f5c230127025e5845510850cd530734a824f31dbbf2b"
+  },
+  {
+    "id": 1078,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el contraste con el presupuesto y se evita sugerir que el valor estimado se calcula solo dividiendo por el IVA.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (Ley 9/2017, art. 101.1 y 2.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-12 (Ley 9/2017, art. 100.1) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 101.1 y 101.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a101 y art. 100.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a100",
+    "revision1": "El IVA siempre se excluye del valor estimado aunque haya prórrogas o no sea un contrato menor. El presupuesto lo incluye con carácter general. El valor estimado puede incluir opciones, prórrogas y otros conceptos.",
+    "revision2": "El valor estimado no integra el IVA. Las prórrogas se valoran al calcularlo sin cambiar el tratamiento fiscal y la regla no se limita a menores. Del presupuesto base dado puede aislarse la base sin IVA, pero no obtenerse sin más un valor estimado contractual completo.",
+    "huella": "c882fe45c30c803713857f48cdc2304560f54fa791da736cbc34252d09019f8c"
+  },
+  {
+    "id": 1079,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el valor estimado y el año de aplicación, y se conservan cifras de magnitud próxima.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.1) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.a) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 20.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a20 y art. 19.1 y 19.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a19 y BOE, Orden HAC/1517/2025, art. único.1.a, https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 y BOE, Orden HAC/1272/2019, art. único.1.a, https://boe.es/buscar/act.php?id=BOE-A-2019-18748 y Orden HFP/1499/2021, art. único.1.a, https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885",
+    "revision1": "La orden cambió la cuantía de 5.538.000 euros por 5.404.000 desde el 1 de enero de 2026. 5.350.000 y 5.382.000 tampoco coinciden con el texto vigente. El umbral es inclusivo.",
+    "revision2": "Desde enero de 2026 el umbral general es 5.404.000 euros en valor estimado. 5.538.000 fue el inmediatamente anterior, 5.350.000 rigió desde 2020 y 5.382.000 desde 2022. El artículo 19 establece otras condiciones y exclusiones.",
+    "huella": "e64469148cb682ed2b924cd6b634e9645257f88c944740e68d19943fd8025565"
+  },
+  {
+    "id": 1080,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto acota el año, el poder adjudicador, el tipo de contrato y la ausencia de exclusión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.1) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.a) | BOE, Ley 9/2017 de Contratos del Sector Público, texto consolidado publicado el 21/11/2026, art. 20.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a20 y art. 19.1 y 19.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a19 y BOE, Orden HAC/1517/2025, art. único.1.a, https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605",
+    "revision1": "Se cumple el umbral inclusivo. No hay que superar esa cifra, la anterior era 5.538.000 y la calificación no depende de que el futuro adjudicatario sea una entidad pública.",
+    "revision2": "El importe coincide exactamente con el umbral de igual o superior y la entidad es poder adjudicador. No se exige rebasarlo, el importe anterior ya no rige y la naturaleza pública o privada del concesionario no es el requisito del artículo 19.1.",
+    "huella": "88a833319bb04370db21510620f3029b13ec2c68080e75183fe15eb48da128f5"
+  }
+]
