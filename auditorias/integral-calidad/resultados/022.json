@@ -1,0 +1,402 @@
+[
+  {
+    "id": 107,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado distingue el plazo ordinario desde la recepción. Los distractores incluyen el plazo urgente y duraciones plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (CE, art. 90.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (CE, arts. 90.2 y 90.3).",
+    "revision1": "El Senado dispone de dos meses para oponer veto o introducir enmiendas en la tramitación ordinaria. Veinte días naturales corresponden a la declaración de urgencia, mientras que uno y tres meses no son el plazo del artículo.",
+    "revision2": "Dos meses se cuentan desde la recepción del texto por el Senado. Veinte días naturales corresponden a urgencia; un mes y tres meses son intervalos próximos pero no el ordinario. Las opciones permiten comprobar si se distingue el procedimiento común del urgente.",
+    "huella": "1c1fae9918d61b4d1abc73bc61cf40d750e9f410d5336c55d214148fc35f5c68"
+  },
+  {
+    "id": 108,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro combinaciones de publicidad y excepciones de alcance semejante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a80 (CE, art. 80) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a80 (CE, arts. 80).",
+    "revision1": "La sesión plenaria se presume pública. La excepción exige un acuerdo de la Cámara, por mayoría absoluta o con arreglo al Reglamento. El artículo no atribuye la decisión a la Mesa por sí sola ni habilita un acuerdo por mayoría simple al margen del Reglamento.",
+    "revision2": "Es regla pública para ambos plenos. La Cámara puede acordar lo contrario por mayoría absoluta o con arreglo a su Reglamento. Ni el Senado ni las sesiones presupuestarias monopolizan la publicidad, y el secreto no es el punto de partida. La clave general debe leerse conforme al mecanismo que explicita el comentario.",
+    "huella": "e686430200afac20a6ee04e8fc553b9a9668dc83487ed72845036ad4ce1ade54"
+  },
+  {
+    "id": 109,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones cruzan dos duraciones y dos unidades de cómputo en una estructura uniforme.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (CE, art. 90.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (CE, arts. 90.3).",
+    "revision1": "La declaración de urgencia por el Gobierno o por el Congreso reduce el plazo del Senado a veinte días naturales. No se computa en días hábiles ni se reduce a quince días.",
+    "revision2": "El plazo de urgencia es veinte días naturales, si así declara el Gobierno o el Congreso. Diez y treinta días naturales son magnitudes próximas y quince hábiles confunde tanto unidad como cifra.",
+    "huella": "070c7236c908e04646c6ac3044fb680fd6f9ce8f07e3b9f0a3f5d4d37729a5a1"
+  },
+  {
+    "id": 110,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro mayorías son propias de decisiones parlamentarias y la votación final de conjunto identifica la exigencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (CE, art. 81.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (CE, arts. 81.2).",
+    "revision1": "El Congreso necesita mayoría absoluta en la votación final sobre el proyecto en su conjunto. Mayoría simple es insuficiente y el precepto no requiere tres quintos o dos tercios.",
+    "revision2": "En la votación final sobre el proyecto completo el Congreso necesita mayoría absoluta para aprobar, modificar o derogar la ley orgánica. Simple, tres quintos y dos tercios son otros umbrales parlamentarios reales y ninguno coincide.",
+    "huella": "a09d2b778bc83c75566151b26e2ba47a03818225356a9aeb4a6c78a45c34c9f2"
+  },
+  {
+    "id": 111,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se expresan las cuatro mayorías con palabras para evitar una pista de formato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (CE, art. 90.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (CE, arts. 90.2).",
+    "revision1": "El veto del Senado requiere mayoría absoluta. La posterior ratificación del Congreso tiene reglas propias, entre ellas la mayoría simple transcurridos dos meses, que no se aplica a la aprobación del veto.",
+    "revision2": "El requisito de veto es mayoría absoluta del Senado. Las otras mayorías son plausibles por su uso constitucional, pero sus dos fracciones escritas como cifras rompen el formato. El Congreso puede levantar el veto con absoluta o, transcurridos dos meses, simple.",
+    "huella": "1f438530446008c18b154511d36b3ff9b78d4b71f49010a7e73ee6361f143b25"
+  },
+  {
+    "id": 112,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa qué autoridades quedan fuera de la delegación y se equilibran las dos respuestas breves.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (CE, art. 82.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (CE, arts. 82.3).",
+    "revision1": "Se excluye la subdelegación legislativa a autoridades distintas del Gobierno. La habilitación expresa de las Cortes no puede levantar esa prohibición y el ministro a título individual es una autoridad distinta del Gobierno.",
+    "revision2": "La delegación legislativa no puede autorizar subdelegación a autoridades distintas del Gobierno. Un ministro no equivale al órgano que la recibe y tampoco órganos autonómicos ni el Consejo de Estado. Las tres frases afirmativas más largas señalan el «No».",
+    "huella": "b7510a665cd46c4c869db51322fb5696b953915762aaa2b13325bb319f77d3d4"
+  },
+  {
+    "id": 113,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro plazos se expresan del mismo modo y se pregunta únicamente por la sanción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91 (CE, art. 91) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91 (CE, arts. 91).",
+    "revision1": "El Rey sanciona las leyes en quince días. El mismo precepto le atribuye la promulgación y la orden de publicación inmediata, sin fijar diez, veinte o treinta días para sancionar.",
+    "revision2": "El plazo para sancionar es de quince días. Diez, veinte y treinta comparten unidad y son próximos. Debe distinguirse la sanción de la promulgación y del mandato de publicación inmediata.",
+    "huella": "83b34b6df4ecf85a291ed2756cc37fc34e4ba1647f04c2f8b3ab64fe08687116"
+  },
+  {
+    "id": 114,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrece una respuesta afirmativa igual de breve y se distinguen dos condiciones que podrían confundirse con excepciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83 (CE, art. 83.b) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83 (CE, arts. 83.b).",
+    "revision1": "El art. 83 prohíbe a la ley de bases facultar para dictar normas retroactivas. Una cláusula expresa o el carácter favorable de las normas no modifica esta prohibición.",
+    "revision2": "La ley de bases no puede conferir facultad de dictar normas retroactivas. Ni el acuerdo del Gobierno ni una orden ministerial salvan esa limitación. La única alternativa de una palabra y negativa destaca.",
+    "huella": "414b3fc15e2e620cf4ad9cac292ba6aa92c80e91684f4b322bd44aeef9259b52"
+  },
+  {
+    "id": 115,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el acto inicial del cómputo y se identifica la vía de disolución preguntada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115 (CE, art. 115.1 y 3) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, art. 99.5) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115 (CE, arts. 115.3 y 99.5). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE art. 99.5).",
+    "revision1": "Debe transcurrir un año desde la disolución anterior para que proceda otra por la vía del artículo 115. La disolución por investidura fallida del art. 99.5 es la salvedad expresa y ninguna de las otras duraciones es el mínimo.",
+    "revision2": "Un año desde la disolución anterior es el intervalo de la regla general, con la salvedad de la investidura fallida. Dos, tres y cuatro años no son el mínimo. La regla no exige calificar la disolución anterior como propuesta del presidente.",
+    "huella": "8292aaaa2eca6b3f7806eab4ae0d1ae23ef9119f5e62beff5eebac6c6de2ecac"
+  },
+  {
+    "id": 116,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara el plazo y el acto inicial del cómputo con opciones de la misma estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (CE, art. 86.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (CE, arts. 86.2).",
+    "revision1": "El Congreso debe debatir y pronunciarse en treinta días desde la promulgación. La aprobación gubernamental, la publicación y la entrada en vigor son otros actos del procedimiento y no el inicio del cómputo del art. 86.2.",
+    "revision2": "El Congreso debate, vota y se pronuncia dentro de los treinta días siguientes a la promulgación. Quince desde aprobación, dos meses desde publicación y noventa desde entrada en vigor no son ese plazo. Todas las opciones contienen duración y punto de partida, aunque cambian también unidad.",
+    "huella": "752c77dc576a8cb08071a1b4ef304f3ec971dc4ed8e68ffe5af9ccdc5efdcf8d"
+  },
+  {
+    "id": 117,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro duraciones son próximas y el enunciado señala la primera votación como inicio del cómputo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, art. 99.5) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, arts. 99.5).",
+    "revision1": "Son dos meses desde la primera votación de investidura. Agotado el plazo sin que ningún candidato obtenga la confianza, el Rey disuelve ambas Cámaras y convoca elecciones con el refrendo del Presidente del Congreso.",
+    "revision2": "El reloj constitucional comienza en la primera votación de investidura y se agota a los dos meses si nadie conquista la confianza. Uno, tres y cuatro meses conservan la misma unidad. El Rey disuelve ambas Cámaras y procede a nuevas elecciones con refrendo del presidente del Congreso.",
+    "huella": "131e83013dacb69d93b6af4b5db2cbc75b45c4d4bceef0c9a056b4e25a7b052b"
+  },
+  {
+    "id": 118,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro cifras son umbrales plausibles y se especifica que se trata de firmas acreditadas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (CE, art. 87.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 (CE, arts. 87.3).",
+    "revision1": "La iniciativa popular exige al menos 500.000 firmas. Cien mil y doscientas cincuenta mil no alcanzan la cifra y un millón supera el mínimo sin constituir la exigencia constitucional.",
+    "revision2": "Se exigen no menos de quinientas mil firmas acreditadas para presentar una proposición de ley por iniciativa popular. Cien mil y doscientas cincuenta mil son inferiores y un millón supera el mínimo. Los cuatro números usan el mismo estilo.",
+    "huella": "070e73cd55ba0a8f1c5de27c375ad8baae0310636db235c939772dfb5be9a5e5"
+  },
+  {
+    "id": 119,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro mayorías siguen la misma notación y permiten distinguir las dos votaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, art. 99.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, arts. 99.3).",
+    "revision1": "La primera investidura exige el voto de la mayoría absoluta de los miembros del Congreso. La mayoría simple solo basta en la segunda, y tres quintos y dos tercios no son umbrales de este procedimiento.",
+    "revision2": "La primera votación exige mayoría absoluta de quienes integran el Congreso. Simple corresponde a la segunda si se necesita; tres quintos y dos tercios no son umbrales de esa investidura. Las fracciones en cifras y los nombres en minúsculas rompen el paralelismo.",
+    "huella": "58479ab09dfab3fed6514aa434ef0de59f448c280ed3753df6522a6e8b4515bf"
+  },
+  {
+    "id": 120,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las tres intervenciones que completan cada opción y se unifican formato y puntuación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (CE, art. 92.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (CE, arts. 92.2).",
+    "revision1": "El Rey convoca el referéndum consultivo mediante propuesta del presidente del Gobierno, previamente autorizada por el Congreso. Las opciones incorrectas trasladan la propuesta al Consejo de Ministros o al Congreso, la autorización al Senado o la convocatoria al presidente del Gobierno.",
+    "revision2": "Convoca el Rey, propone el presidente del Gobierno y autoriza previamente el Congreso. Consejo de Ministros y Senado no cumplen los papeles cambiados y el Congreso tampoco propone. Solo la clave carece de punto final y una opción pregunta solo por convocante cuando las otras complementan el procedimiento.",
+    "huella": "8faa34185dad52ec15c52d7dc0c228653db26be9e27e859aa746ea2d4a2f3a22"
+  },
+  {
+    "id": 121,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro intervalos son duraciones expresadas en horas. Se explicita que la segunda votación se realiza si falla la primera.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, art. 99.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, arts. 99.3).",
+    "revision1": "La misma propuesta se somete a una segunda votación cuarenta y ocho horas después si no se obtiene mayoría absoluta. Los intervalos de uno, tres o cuatro días no coinciden con la regla.",
+    "revision2": "La misma propuesta va a segunda votación cuarenta y ocho horas después de la anterior si no obtuvo mayoría absoluta. Veinticuatro, setenta y dos y noventa y seis son intervalos homogéneos.",
+    "huella": "95662116765e23aa2912f40b29049af85bcf06b45ef62dd8ac1535d406d53bf1"
+  },
+  {
+    "id": 122,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la autorización parlamentaria del consentimiento del Estado y se usan instituciones que intervienen en otros actos constitucionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94 (CE, art. 94.1.a) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74 (CE, art. 74.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94 (CE, arts. 94.1.a y 93). https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93 (CE art. 93).",
+    "revision1": "El art. 94.1.a exige autorización previa de las Cortes Generales para prestar el consentimiento del Estado en tratados políticos. El Senado por sí solo, el Gobierno y el Rey no tienen esa competencia. El artículo 74.2 regula cómo se adopta la decisión de las Cortes.",
+    "revision2": "La autorización previa para prestar el consentimiento estatal en tratados políticos corresponde a las Cortes. TC puede pronunciarse en caso de duda de constitucionalidad, pero no autoriza este consentimiento. CGPJ y Defensor no tienen ese papel. «En todo caso» añade una pista al distractor.",
+    "huella": "86d34a5df212761c7e25ce054eec9220590af9937d235bd4c02242706066efce"
+  },
+  {
+    "id": 123,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se completa la notación en palabras y se distingue el umbral de la votación anterior.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, art. 99.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, arts. 99.3).",
+    "revision1": "En segunda votación la confianza se otorga por mayoría simple. La absoluta es el umbral de la primera, sin que se exijan tres quintos o dos tercios.",
+    "revision2": "En la segunda votación la confianza se obtiene por mayoría simple. La absoluta es la exigida inicialmente y tres quintos o dos tercios no se aplican. El formato fracción/sintagma permite agrupar opciones visualmente.",
+    "huella": "f29f221d1f433bd1a9ed228ba6875fa9b285ec30585ef6363db0b8ca20da7336"
+  },
+  {
+    "id": 124,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se solicitan la autoridad proponente y el cauce de la propuesta, que distinguen dos opciones atribuidas al Rey.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, art. 99.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (CE, arts. 99.1).",
+    "revision1": "El Rey propone un candidato a través del presidente del Congreso tras consultar a los representantes exigidos. El presidente del Congreso no lo propone por iniciativa propia y no intervienen como cauce la presidencia del Senado ni la Presidencia del Gobierno.",
+    "revision2": "El Rey propone por conducto del presidente del Congreso después de consultar a los representantes designados por los grupos con representación. Ni el presidente de una Cámara inicia por sí ni su par del Senado actúa de cauce ni lo hace el presidente del Gobierno en funciones. Hay alternativas próximas y diferenciadas.",
+    "huella": "378629bfa7bbfe9762c46e1e65f941c7008a3a08248d26b36dfa508ebff5bfa8"
+  },
+  {
+    "id": 125,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones se expresan como fracciones y se distingue el mínimo de iniciativa de la mayoría para aprobar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, art. 113.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, arts. 113.2).",
+    "revision1": "Para proponer la moción se exige al menos una décima parte de los diputados y se debe incluir una candidatura a la Presidencia. Un quinto, un cuarto y un tercio superarían el mínimo.",
+    "revision2": "Una décima parte es la fracción mínima de los diputados y debe incluirse un candidato a la Presidencia. Un quinto o un tercio podrían reunir firmas de sobra pero no son mínimos, y «mayoría absoluta» mezcla aprobación con iniciativa y tiene distinto formato.",
+    "huella": "432ae22651f21bb4c490e551baa3fadcda1c94d557e4e0878755c89ae87214a9"
+  },
+  {
+    "id": 126,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las propuestas se atribuyen a órganos gubernamentales o parlamentarios plausibles y se retiran altos cargos de la Justicia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a100 (CE, art. 100) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a100 (CE, arts. 100).",
+    "revision1": "El Rey nombra y separa a los demás miembros del Gobierno a propuesta de su presidente, sin acuerdo de propuesta del Consejo de Ministros ni de la presidencia de alguna Cámara.",
+    "revision2": "La propuesta para nombrar o separar a los ministros corresponde al presidente del Gobierno y ejecuta el Rey. El presidente del Congreso cumple otros papeles constitucionales, y las jefaturas fiscal y judicial no realizan esta propuesta. Todos son titulares de órganos reales.",
+    "huella": "cfec4737118d2639c92fa6d540817f6d9c30403bdf1c0792af14d13a5899e6f2"
+  },
+  {
+    "id": 127,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pide el tiempo mínimo anterior a la votación, sin confundirlo con la ventana de alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, art. 113.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, arts. 113.3).",
+    "revision1": "La moción no puede votarse hasta que pasen cinco días desde su presentación. Dos días es el plazo de alternativas. Tres es inferior a la espera y siete no es el mínimo.",
+    "revision2": "Han de transcurrir cinco días desde la presentación. Dos son los primeros días para mociones alternativas, no para el voto, y tres o siete no cumplen la regla. El enunciado pregunta por el intervalo previo, no por una fecha fija.",
+    "huella": "96c0334f9f8d5db92f4596542b18fd6404cf69a001beaaace268a487e68ab05d"
+  },
+  {
+    "id": 128,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen trámites ajenos al relevo del Ejecutivo por hitos que pueden confundirse con causas de cese.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101 (CE, art. 101.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101 (CE, arts. 101.1 y 101.2).",
+    "revision1": "El Gobierno cesa tras las elecciones generales, no desde la disolución que las precede. Tampoco cesa por la dimisión de un ministro ni por el rechazo de los Presupuestos. El cese y la gestión en funciones son compatibles.",
+    "revision2": "Tras las elecciones generales cesa el Gobierno, que queda en funciones hasta la toma de posesión del siguiente. Presupuestos, renovación del Tribunal Constitucional e inicio del período de sesiones no producen el cese. Son hechos institucionales comparables.",
+    "huella": "a1b77c8d2dc813f047fa7efbd4448a53e55fccd3276edbad7c82e212d82a592f"
+  },
+  {
+    "id": 129,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la presentación de la moción inicial como hito de cómputo y se distingue el plazo para alternativas del plazo previo a la votación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, art. 113.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, arts. 113.3).",
+    "revision1": "Solo en los dos primeros días del plazo de cinco pueden presentarse mociones alternativas. Un día acorta indebidamente el intervalo y tres o cinco lo amplían.",
+    "revision2": "Las alternativas solo pueden presentarse en los dos primeros días del plazo de cinco tras la presentación de la moción inicial. Uno y tres son magnitudes próximas; cinco es el intervalo previo a votar.",
+    "huella": "1d1787c3f2b3b6a2e2d03cec1945de7944ed2d6645c144933b3c1be255f45ae8"
+  },
+  {
+    "id": 130,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan cuatro órganos de jurisdicción penal en lugar de instituciones carentes de ella.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102 (CE, art. 102.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102 (CE, arts. 102.1).",
+    "revision1": "La responsabilidad criminal del presidente del Gobierno se exige ante la Sala de lo Penal del Tribunal Supremo. Audiencia Nacional, tribunal superior y audiencia provincial no reciben ese aforamiento.",
+    "revision2": "El enjuiciamiento criminal del presidente del Gobierno corresponde a la Sala de lo Penal del Tribunal Supremo. Audiencia Provincial es un tribunal penal plausible, mientras que Constitucional y Cuentas no tienen jurisdicción penal. El único nombre de sala penal completo sobresale.",
+    "huella": "4267204d1ae5f84c4290deefe5530ae098a0401640bc344e8dc1557821f72a5f"
+  },
+  {
+    "id": 131,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se uniforma la forma de expresar las cuatro mayorías.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, art. 113.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (CE, arts. 113.1).",
+    "revision1": "El Congreso adopta la moción de censura por mayoría absoluta. La décima parte del apartado siguiente es el umbral de iniciativa, y la mayoría simple, tres quintos y dos tercios no son la mayoría de aprobación.",
+    "revision2": "El Congreso adopta la censura por mayoría absoluta. El mismo Congreso emplea mayoría simple en la cuestión de confianza y los dos umbrales fraccionarios son constitucionales en otras decisiones. Las dos fracciones en cifras introducen un cambio visible.",
+    "huella": "b855307176f682ed39a6ed1ce5f4b6a52e6c97abeec7600ff62c715e1766ba35"
+  },
+  {
+    "id": 132,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye el contraste con intereses partidistas por ámbitos de interés público plausibles y se pregunta por la formulación constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103 (CE, art. 103.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103 (CE, arts. 103.1).",
+    "revision1": "El artículo establece que la Administración sirve objetivamente los intereses generales. No reduce este deber a usuarios de servicios, a órganos constitucionales ni a intereses comunes de las entidades territoriales.",
+    "revision2": "La Administración sirve objetivamente intereses generales y queda sometida a ley y Derecho. Los intereses partidarios, personales y corporativos no son ese fin, y los tres se pueden descartar con una expectativa básica de imparcialidad sin conocer el precepto.",
+    "huella": "3f28c90948c1b1e513d99598db656d3b4e8292ce7acfe930dca674449f237852"
+  },
+  {
+    "id": 133,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado pregunta por una duración inicial posible, de modo que tanto los 15 como los 30 días son compatibles con el artículo 116.3 CE y el art. 13.2.c LO 4/1981. Propuesta: «¿Cuál es la duración máxima inicial del estado de excepción conforme al artículo 116.3 de la Constitución?». Solo con ese alcance resulta inequívoca la clave de 30 días.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, art. 116.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, arts. 116.3; LO 4/1981 art. 13.2.c). https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#atrece (LO 4/1981, art. 13.2.c).",
+    "revision1": "La duración concreta ha de figurar en la autorización y proclamación, con un límite inicial de treinta días. Tanto quince como treinta días pueden autorizarse con esa redacción. Cuarenta y cinco y sesenta días superan el límite de la declaración inicial.",
+    "revision2": "La Constitución fija un máximo, pero el enunciado solicita una duración posible. Quince y treinta días pueden autorizarse inicialmente; cuarenta y cinco y sesenta exceden el tope. La explicación sí identifica treinta como límite, sin que eso elimine la doble respuesta bajo la pregunta actual.",
+    "huella": "6df41c32e69644866abe777606e879fc01de9fa4d66936958382a478301ac74d"
+  },
+  {
+    "id": 134,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro atribuciones consultivas, eliminando funciones manifiestamente ajenas al tipo de órgano.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107 (CE, art. 107) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107 (CE, arts. 107; 122.2; 136.1).",
+    "revision1": "La Constitución califica al Consejo de Estado como supremo órgano consultivo del Gobierno y remite a ley orgánica su composición y competencia. No lo configura con esa condición respecto de las Cortes, los tribunales o la Administración autonómica.",
+    "revision2": "La Constitución lo define como supremo órgano consultivo del Gobierno. Fiscalización de cuentas y gobierno de jueces corresponden a otras instituciones, y las Cortes no son las destinatarias de esa calificación. La existencia de un distractor consultivo aproxima categorías.",
+    "huella": "892ceac627ddaed8ce260af502a611ec9b3390d9c2edb38fe6e14f2054358c6e"
+  },
+  {
+    "id": 135,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se pregunta por la mayor duración posible de una prórroga, con cuatro alternativas temporales comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, art. 116.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, arts. 116.3; LO 4/1981 art. 15.3). https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#aquince (LO 4/1981, art. 15.3).",
+    "revision1": "La prórroga puede concederse por otro plazo igual, con los mismos requisitos. Como la declaración inicial no supera treinta días, ese es también el límite posible de una prórroga. Quince puede ser una duración inferior, pero no es el máximo general.",
+    "revision2": "El límite de la prórroga es treinta días, con los mismos requisitos. Quince podría corresponder a una extensión admisible en el caso concreto, mientras cuarenta y cinco y sesenta exceden el máximo. El enunciado pregunta expresamente por el tope.",
+    "huella": "d686eff05a080311d040de8e6442ce8cd1debfdd4b5aae857dee1166cba3cd6f"
+  },
+  {
+    "id": 136,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro combinaciones de órgano, procedimiento y mayoría, evitando que la clave sea la única con esos elementos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, art. 116.2 a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, arts. 116.4 y 116.3).",
+    "revision1": "La declaración de sitio corresponde al Congreso por mayoría absoluta y a propuesta exclusiva del Gobierno. La declaración gubernamental mediante decreto previa autorización corresponde a la excepción y la propuesta no se aprueba por mayoría simple ni por el Senado.",
+    "revision2": "Declara el sitio el Congreso por mayoría absoluta a propuesta exclusiva del Gobierno. El Gobierno sí declara excepción previa autorización, mientras que ni Rey ni Senado ni presidente solo declaran sitio. La clave contiene tres datos y los distractores uno o dos.",
+    "huella": "1cc7372d8d1c7bbbc922da041ca25d708dc8e3ae626bb7bcc390ed591be0f785"
+  },
+  {
+    "id": 137,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el límite constitucional expreso y se distingue de posibles plazos legales más cortos o del cese de la necesidad en el caso concreto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (CE, art. 17.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (CE, arts. 17.2).",
+    "revision1": "La detención preventiva ordinaria solo dura el tiempo indispensable y nunca supera setenta y dos horas antes de la libertad o puesta a disposición judicial. Veinticuatro y cuarenta y ocho son inferiores al tope y noventa y seis lo excede.",
+    "revision2": "El máximo constitucional de la detención preventiva ordinaria es setenta y dos horas, sin perjuicio de terminar antes si cesa la necesidad. Veinticuatro y cuarenta y ocho son límites próximos en otros supuestos y noventa y seis supera el tope.",
+    "huella": "e00938ccae37326d8181e76d7053ed9ff6fca626d0d5bcc8f44e0556a39a0420"
+  },
+  {
+    "id": 138,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se identifica el estado de alarma y se pregunta por el máximo inicial, con cuatro plazos comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, art. 116.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, arts. 116.2).",
+    "revision1": "El decreto inicial de alarma tiene una duración máxima de quince días. Una prórroga requiere autorización del Congreso y los plazos de treinta o sesenta días no son el límite inicial.",
+    "revision2": "La alarma se declara inicialmente por plazo máximo de quince días. La prórroga requiere autorización del Congreso y treinta o sesenta recuerdan el régimen de excepción. Siete días podría estar dentro del tope, pero no es el máximo preguntado.",
+    "huella": "9b88b61fd080353182071d9915d8e76b55e36ade8e33208735f9166d614660d2"
+  },
+  {
+    "id": 367,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye el único número de dos cifras por un artículo del mismo título para equilibrar la presentación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (CE, art. 1.2 y 3), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (CE, art. 2), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6 (CE, art. 6) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (CE, arts. 1.2 y 1.3; 2, 6 y 66).",
+    "revision1": "El artículo 1 sitúa la soberanía nacional en el pueblo español y define la monarquía parlamentaria. El 2 trata la unidad y autonomía, el 6 los partidos y el 9 el sometimiento al ordenamiento y las garantías constitucionales.",
+    "revision2": "El artículo 1 reúne soberanía nacional en el pueblo y forma de Monarquía parlamentaria. El 2 trata la unidad y autonomía, el 6 los partidos y el 66 la representación por las Cortes. Los cuatro son artículos reales con temas cercanos o institucionalmente plausibles.",
+    "huella": "97f4892aaa20b631f2eeae01bee48bb314d8df1a7a5a9a0aa6234404bb93e4d5"
+  },
+  {
+    "id": 369,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas corresponden a artículos contiguos del título preliminar y tienen la misma estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (CE, art. 2), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (CE, art. 1), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (CE, art. 3) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (CE, art. 4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (CE, arts. 2; 1, 3 y 4).",
+    "revision1": "El artículo 2 recoge unidad, autonomía y solidaridad. El 1 regula la forma política, el 3 las lenguas y el 4 las banderas.",
+    "revision2": "El artículo 2 garantiza unidad, autonomía y solidaridad. El 1 regula forma política y soberanía; lenguas y banderas aparecen en 3 y 4. Las cuatro referencias se presentan igual y dentro del título preliminar.",
+    "huella": "11d3a27c69eead0ec34e8cafa7ccaecdf7ac567d1f116ca770f9d43fbec139a6"
+  },
+  {
+    "id": 371,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro artículos pertenecen al mismo título y hacen necesario recordar dónde se regula la oficialidad lingüística.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (CE, art. 3), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (CE, art. 2), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (CE, art. 4) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5 (CE, art. 5) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (CE, arts. 3; 2, 4 y 5).",
+    "revision1": "El castellano se declara oficial del Estado en el artículo 3 y las demás lenguas son también oficiales según los Estatutos. El 2 se refiere a unidad y autonomía, el 4 a enseñas y el 5 a la capital.",
+    "revision2": "La oficialidad del castellano, la de otras lenguas españolas según sus Estatutos y la protección de modalidades lingüísticas corresponden al 3. Unidad, banderas y capital tienen artículos contiguos distintos.",
+    "huella": "d143e12f3bec1c43eb7b3cbe1e17fb2d83aa0f7e1db6b04b2d4d3c7c806b9704"
+  },
+  {
+    "id": 373,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que el uso conjunto tiene lugar en los edificios y actos oficiales de las comunidades autónomas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (CE, art. 4), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 (CE, art. 2), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3 (CE, art. 3) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5 (CE, art. 5) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (CE, arts. 4; 2, 3 y 5).",
+    "revision1": "El artículo 4 describe la bandera estatal y permite el reconocimiento estatutario de enseñas propias. Unidad, lenguas y capital se regulan en otros artículos.",
+    "revision2": "El 4 describe la bandera de España y permite reconocer enseñas autonómicas en los Estatutos, usadas con la estatal en edificios y actos. El 2 regula autonomía, el 3 lenguas y el 5 capital. La cercanía temática de los primeros evita una pista visual.",
+    "huella": "7fd71ff6043aac9908e5dba2d7653452a7105671961aecf2c1108aee09e4fcd6"
+  },
+  {
+    "id": 375,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son artículos próximos de estructura equivalente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5 (CE, art. 5), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4 (CE, art. 4), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6 (CE, art. 6) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7 (CE, art. 7) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5 (CE, arts. 5; 4, 6 y 7).",
+    "revision1": "El artículo 5 establece que Madrid es la capital. Las enseñas, los partidos y las organizaciones sindicales y empresariales tienen sus preceptos propios en el mismo título.",
+    "revision2": "La villa de Madrid como capital está en el 5. Banderas, partidos y sindicatos corresponden, respectivamente, a 4, 6 y 7. Las alternativas comparten escala y forma.",
+    "huella": "e18253b9f3b11b720391adf8e794fcc95aa362cb699038f30d53df717ff9d09d"
+  },
+  {
+    "id": 377,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son números cercanos en el título preliminar, sin marcas externas al contenido.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6 (CE, art. 6), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5 (CE, art. 5), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7 (CE, art. 7) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8 (CE, art. 8) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6 (CE, arts. 6; 5, 7 y 8).",
+    "revision1": "Los partidos y su función en el pluralismo y la voluntad popular figuran en el artículo 6. El 7 regula sindicatos y asociaciones empresariales, y el 5 y el 8 cubren capital y Fuerzas Armadas.",
+    "revision2": "Pluralismo, voluntad popular y democracia interna de partidos se regulan en el 6. El 7 es cercano porque exige también democracia interna, pero a sindicatos y patronales; 5 y 8 son preceptos próximos reales.",
+    "huella": "cca35412ee6b2ec619a2e55cb7ed1b49ecc8e275cc15ac31a38b19e794636745"
+  },
+  {
+    "id": 379,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La selección requiere distinguir artículos próximos con funciones institucionales distintas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7 (CE, art. 7), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5 (CE, art. 5), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6 (CE, art. 6) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8 (CE, art. 8) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7 (CE, arts. 7; 5, 6 y 8).",
+    "revision1": "El artículo 7 se refiere a sindicatos y asociaciones empresariales y a la defensa de intereses económicos y sociales. El 6 regula partidos, el 8 las Fuerzas Armadas y el 5 la capital.",
+    "revision2": "La defensa y promoción de intereses económicos y sociales de sindicatos y asociaciones empresariales está en el 7. Democracia interna aparece también en el 6 para partidos, no en los artículos de capital y Fuerzas Armadas.",
+    "huella": "cebe9deca0e20672288eb0b803541cdc75f6655ead8f1ccd8217f797d7aad22c"
+  },
+  {
+    "id": 381,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas están dentro del título preliminar y se formulan del mismo modo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8 (CE, art. 8), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6 (CE, art. 6), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7 (CE, art. 7) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8 (CE, arts. 8; 6, 7 y 9).",
+    "revision1": "El artículo 8 regula la misión de las Fuerzas Armadas y reserva a ley orgánica las bases de la organización militar. Los artículos 6, 7 y 9 se refieren a partidos, organizaciones sindicales y empresariales y sujeción al ordenamiento.",
+    "revision2": "El 8 describe composición y misión de las Fuerzas Armadas y remite la organización militar a una ley orgánica. Los arts. 6 y 7 regulan otras instituciones y el 9 principios de sujeción y garantía normativa. Opciones homogéneas.",
+    "huella": "7fc94a9c9b531f3276567127339b6cef1e155d08e603b84a16f1a5d25f738d20"
+  }
+]
