@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2187,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se pregunta por la aprobación final en ambas Cámaras. Mantengo fechas de hitos reales y los identifico en la explicación.",
+    "fuente": "Congreso de los Diputados, aprobación en las Cortes y referéndum constitucional (https://blog.congreso.es/es-el-turno-de-los-ciudadanos/) y BOE núm. 311 de 29/12/1978, Constitución Española (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-31229) | Congreso de los Diputados, sesiones plenarias del 31/10/1978, https://constitucion.congreso.es/plenos-congreso-senado",
+    "revision1": "La votación final se celebró el 31 de octubre. Las otras opciones corresponden al referéndum, la sanción y la publicación.",
+    "revision2": "El Congreso y el Senado votaron el dictamen de la Comisión Mixta el 31 de octubre. Las otras opciones son referéndum, publicación y sanción respectivamente. Son hitos reales y suficientemente próximos.",
+    "huella": "af6873aac45bdc5866b8c0d1b347115d82b10ebf7a5894f687b8c864ad586b4a"
+  },
+  {
+    "id": 2188,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicito que se pregunta por el referéndum de ratificación de la Constitución de 1978 y ordeno los hitos en la explicación.",
+    "fuente": "Congreso de los Diputados, aprobación en las Cortes y referéndum constitucional (https://blog.congreso.es/es-el-turno-de-los-ciudadanos/) y Congreso de los Diputados, «Constitución de 1978» (https://www.congreso.es/es/cem/const1978) | BOE, Real Decreto 2560/1978, art. 2, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-27525 y Acuerdo JEC de resultados, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-30906",
+    "revision1": "La ratificación popular fue el 6 de diciembre. Las demás fechas corresponden a aprobación parlamentaria, sanción real y publicación.",
+    "revision2": "El 6 de diciembre fue el día de la consulta. El 29 fue publicación e inicio de vigor, el 27 sanción y el 31 de octubre aprobación en las Cortes. Todos los distractores son hitos del mismo procedimiento.",
+    "huella": "fd38869743bc5967625f0d3a98af12f4de2c918dc9be624f1b359994d610e79e"
+  },
+  {
+    "id": 2189,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico a Juan Carlos I como autor de la sanción y distingo la fecha de publicación de ese acto.",
+    "fuente": "BOE núm. 311 de 29/12/1978, Constitución Española (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-31229) y Congreso de los Diputados, aprobación en las Cortes y referéndum constitucional (https://blog.congreso.es/es-el-turno-de-los-ciudadanos/) | BOE, texto original de la Constitución, fórmula final de sanción, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-31229",
+    "revision1": "El texto oficial está fechado el 27 de diciembre. Los otros días identifican aprobación parlamentaria, referéndum y publicación.",
+    "revision2": "La fórmula final fecha la sanción el 27 de diciembre de 1978. En las otras fechas se publicó, se celebró el referéndum o se aprobó en las Cortes. El conjunto mantiene el mismo nivel de dificultad.",
+    "huella": "ebab8bfefbd287eb45c7df736579485344fce5d511887a12f10861ab992006e1"
+  },
+  {
+    "id": 2190,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo enunciado y alternativas: ambos hechos coincidieron y las cuatro fechas son contiguas. Completo la justificación con el número del BOE.",
+    "fuente": "BOE núm. 311 de 29/12/1978, Constitución Española (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-31229) | BOE, Constitución Española, disposición final y publicación original, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-31229",
+    "revision1": "El BOE núm. 311 es del 29 de diciembre y la disposición final fija la entrada en vigor ese mismo día. El 27 fue la sanción y el 28 y 30 no corresponden a ninguno de los dos hechos preguntados.",
+    "revision2": "La publicación en el BOE nº 311 y la entrada en vigor fueron el 29 de diciembre. El 27 corresponde a la sanción. Los días 28 y 30 rodean la fecha y son verosímiles.",
+    "huella": "d8c4c6b61712e7e5c799ceba17df5a351ab5beb9937b7b6a7bb26ff6ec18a72e"
+  },
+  {
+    "id": 2191,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico a las Cortes elegidas y sustituyo dos distractores remotos por hitos próximos de la reforma y de las nuevas Cámaras.",
+    "fuente": "Congreso de los Diputados, «Constitución de 1978» (https://www.congreso.es/es/cem/const1978) y Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/) | BOE, Real Decreto 679/1977, arts. 1–2, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-9545 y Ministerio del Interior, relación de procesos celebrados, https://infoelectoral.interior.gob.es/es/elecciones-celebradas/procesos-electorales/index.html?page=1&sort=date_asc",
+    "revision1": "Las elecciones se celebraron el 15 de junio de 1977. El 4 de enero corresponde a la Ley para la Reforma Política, el 15 de diciembre de 1976 a su referéndum y el 13 de julio de 1977 a la sesión constitutiva del Congreso.",
+    "revision2": "Las primeras elecciones a las Cortes de la Transición se celebraron el 15 de junio de 1977. Las restantes fechas corresponden a Ley para la Reforma Política, aprobación de la Constitución y fallecimiento de Franco. La de 1978 se aleja del momento de constitución de las Cámaras.",
+    "huella": "e84e711e3876b9375038805f867f65fc9d8b841bffb94c1e760831dfe12a4234"
+  },
+  {
+    "id": 2192,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por la composición inicial con la denominación de la sesión constitutiva y explico cuándo cambió el nombre de la Comisión.",
+    "fuente": "Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/) y Congreso de los Diputados, Las Cortes Constituyentes, cronología documental (https://www.congreso.es/webpublica/estudios/lasconstituyentes_Filmar.pdf#page=541) | Congreso de los Diputados, acta de constitución de la Comisión Constitucional y designación de la Ponencia, 01/08/1977, https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=4 y BOE, Reglamento provisional del Congreso de 1977, disposición transitoria primera.1, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-25701 y estudio Iura Vasconiae, La disposición adicional primera, nota 99, https://www.revistaiuravasconiae.eus/sites/default/files/revista/iura11%5B239-386%5D_fedhav.pdf#page=46",
+    "revision1": "La Comisión se integró inicialmente por 36 diputados. El desglose oficial de miembros también suma 36, lo que excluye las otras tres cifras.",
+    "revision2": "El acta documenta 36 sufragios en cada elección interna de la sesión constitutiva, y el estudio identifica expresamente 36 diputados. 35, 37 y 39 son cifras vecinas sin respaldo. El nombre del enunciado es la denominación posterior de la Comisión.",
+    "huella": "e288764be118f7059b39bf6cd02e850a6dc97efe18500b8be7b2193ddce99110"
+  },
+  {
+    "id": 2193,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto el recuento a la Ponencia encargada del anteproyecto y mantengo cuatro cifras próximas.",
+    "fuente": "Congreso, acta de la Ponencia de 1 de agosto de 1977 (https://www.congreso.es/constitucion/ficheros/actas/actas.pdf) y Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/) | Congreso de los Diputados, acta de constitución de la Comisión Constitucional y designación de la Ponencia, 01/08/1977, https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=4 y Congreso de los Diputados, composición de la Ponencia de 01/08/1977, https://blog.congreso.es/1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion/",
+    "revision1": "El acta enumera siete ponentes. Seis, ocho y nueve no coinciden con la relación de integrantes.",
+    "revision2": "El acta enumera siete miembros elegidos para la Ponencia. Seis, ocho y nueve son alternativas comparables. Los cambios de asistencia durante el trabajo no cambian la composición inicialmente designada.",
+    "huella": "6d540ac03e807112b6ba339f75470d652ccdfacea7a8f797d887c9dbb6769e96"
+  },
+  {
+    "id": 2194,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Desarrollo la sigla de la fuerza política y doy nombres que permiten comprobar el número sin equivocar a los demás ponentes con miembros de la Comisión.",
+    "fuente": "Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/) y Congreso, acta de la Ponencia de 1 de agosto de 1977 (https://www.congreso.es/constitucion/ficheros/actas/actas.pdf) | Congreso de los Diputados, composición de la Ponencia de 01/08/1977, https://blog.congreso.es/1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion/ y Congreso de los Diputados, acta de constitución de la Comisión Constitucional y designación de la Ponencia, 01/08/1977, https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=4",
+    "revision1": "La UCD aportó exactamente tres integrantes. Los restantes cuatro se repartieron entre las otras cuatro representaciones, uno en cada caso.",
+    "revision2": "El Congreso identifica tres miembros por UCD, Herrero Rodríguez de Miñón, Pérez-Llorca y Cisneros. Los otros cuatro fueron Peces-Barba, Solé Tura, Roca y Fraga. Dos, cuatro y uno son distractores numéricos próximos.",
+    "huella": "9c04ff53f10ac09c908501d3b1f2360efed4918488f918b1e570916a2024a546"
+  },
+  {
+    "id": 2195,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el órgano redactor de la comisión que lo designó, y uso como distractores órganos asociados a distintas fases de tramitación.",
+    "fuente": "Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/) y Congreso, acta de la Ponencia de 1 de agosto de 1977 (https://www.congreso.es/constitucion/ficheros/actas/actas.pdf) | Congreso de los Diputados, acta de constitución de la Comisión Constitucional y designación de la Ponencia, 01/08/1977, https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=4 y Congreso de los Diputados, Boletín Oficial de las Cortes núm. 44, 05/01/1978, Anteproyecto de Constitución, https://www.congreso.es/public_oficiales/L0/CONG/BOCG/BOC_044.PDF#page=1",
+    "revision1": "La Ponencia redactó el anteproyecto. La Comisión lo tramitó y la Comisión Mixta intervino posteriormente para conciliar discrepancias, mientras que la Diputación Permanente no lo redactó.",
+    "revision2": "La Ponencia constitucional se designó para preparar el anteproyecto. La Comisión lo estudió y la Mixta concilió después los textos. Diputación Permanente y Consejo de Estado no actuaron como redactores. «Comisión Permanente del Congreso» es un rótulo inespecífico.",
+    "huella": "55a39a2aef088ea773394b7fdfda0f305198bc2637b76a2160f0f2fd89029bab"
+  },
+  {
+    "id": 2196,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El recuento y las cuatro alternativas próximas son adecuados. La explicación ya distingue los artículos de las disposiciones.",
+    "fuente": "Constitución Española, índice del texto consolidado y art. 169 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169) | BOE, Constitución Española, índice y art. 169, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169",
+    "revision1": "El texto tiene una numeración consecutiva del 1 al 169. Las reformas han sustituido redacciones sin añadir ni suprimir artículos numerados.",
+    "revision2": "El último artículo numerado es el 169. El 167 y 168 integran igualmente el título X, y no existe artículo 170. Las disposiciones finales y transitorias no alteran el recuento.",
+    "huella": "f0d57bb14fbbf7627e3e28a66d1719f141920ea044af0da0c7a3b5027ab6efdc"
+  },
+  {
+    "id": 2198,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el corte de noviembre de 2026 y preciso que se cuentan las reformas publicadas en el BOE. La explicación identifica año y artículo de cada una.",
+    "fuente": "BOE, análisis de la Constitución Española (https://www.boe.es/buscar/doc.php?id=BOE-A-1978-31229) y BOE, reforma de 1992 del art. 13.2 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403), BOE, reforma de 2011 del art. 135 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210), BOE, reforma de 2024 del art. 49 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099) y BOE, reforma de 2026 del art. 69.3 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881) | BOE, Constitución Española, análisis de modificaciones, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20260520&tn=6",
+    "revision1": "El análisis del BOE y las disposiciones oficiales acreditan cuatro reformas a la fecha. Dos o tres omitirían reformas publicadas y cinco contaría una reforma adicional sin publicación.",
+    "revision2": "El BOE enumera cuatro reformas en 1992, 2011, 2024 y 2026. Dos y tres son recuentos anteriores. Cinco no se desprende de las modificaciones y puede resultar de confundir reforma con una iniciativa parlamentaria.",
+    "huella": "b34745fb73bf0a431923a83779ae68be850b7fb46ab6720cd3fe28ab21429655"
+  },
+  {
+    "id": 2199,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uso como distractores preceptos cercanos sobre extranjería y participación política para evitar la pista de un artículo reformado décadas después.",
+    "fuente": "BOE, reforma de 1992 del art. 13.2 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403) | BOE, Reforma 27/08/1992, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403, artículo único",
+    "revision1": "Se reformó el apartado 2 del artículo 13. El apartado 1 y los apartados del artículo 23 no fueron objeto de esa reforma.",
+    "revision2": "El apartado 2 del artículo 13 incorporó el sufragio pasivo mediante la condición de reciprocidad y previsión por tratado o ley en elecciones municipales. El art. 13.1 es otro apartado, 23.2 guarda relación con el acceso a funciones y cargos, y 69.3 es una reforma posterior.",
+    "huella": "997b21536c615300f672a52fbf1f796b5b62c398e13a13bd77ac15927c77d654"
+  },
+  {
+    "id": 2200,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo las cuatro opciones próximas del título VII y preciso que el objeto es la reforma de 2011. La explicación identifica sus materias principales.",
+    "fuente": "BOE, reforma de 2011 del art. 135 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210) | BOE, Reforma 27/09/2011, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210, artículo único",
+    "revision1": "La reforma sustituyó el artículo 135. Los artículos 133, 134 y 136 corresponden a potestad tributaria, presupuestos y Tribunal de Cuentas, pero no se reformaron.",
+    "revision2": "La reforma de 2011 modifica 135. Los artículos 133, 134 y 136 corresponden a otros aspectos de Hacienda y son distractores cercanos. El texto introdujo una formulación constitucional amplia de estabilidad presupuestaria.",
+    "huella": "f4a6e9b5bbf334906d355b263456184a447f3c97db1b0506abd84b8b9d9b786b"
+  },
+  {
+    "id": 2201,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo opciones de artículos próximos y concreto el cambio en el ejercicio de derechos en libertad e igualdad reales y efectivas.",
+    "fuente": "BOE, reforma de 2024 del art. 49 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099) | BOE, Reforma 15/02/2024, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099, artículo único y disposición final",
+    "revision1": "El BOE señala el artículo 49. Los artículos 48, 50 y 51 regulan juventud, personas mayores y consumidores, respectivamente.",
+    "revision2": "El 49 se reformó en febrero de 2024. El 48 trata participación de la juventud, el 50 tercera edad y el 51 consumidores y usuarios. Los tres están en el mismo capítulo y ninguno se modificó por esa reforma.",
+    "huella": "d0083645ddeb42298077c572de808f15518f6d177ed813afb338c097a86c31f0"
+  },
+  {
+    "id": 2202,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico que se pregunta por el precepto, incluido su apartado, y explico el cambio de representación sin adelantar su eficacia.",
+    "fuente": "BOE, reforma de 2026 del art. 69.3 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881) | BOE, Reforma 19/05/2026, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881, artículo único",
+    "revision1": "Se reformó el apartado 3 del artículo 69. El apartado 3 del artículo 68 regula circunscripciones del Congreso y los apartados 2 y 4 del 69 recogen otras circunscripciones del Senado.",
+    "revision2": "La reforma modificó sólo el apartado 3 del artículo 69. El 68.3 regula elección al Congreso, el 69.2 elige senadores provinciales y el 69.4 corresponde a Ceuta y Melilla. Son distractores temáticos cercanos.",
+    "huella": "0be0d51e9dc904ee51c9223584b71685ea2afbaafe11749950fa8cc421d6a012"
+  },
+  {
+    "id": 2203,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Formulo la pregunta en términos de previsión y aclaro en la explicación la diferencia entre vigencia y eficacia. Mantengo cuatro islas candidatas.",
+    "fuente": "BOE, reforma de 2026 del art. 69.3 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881) | BOE, Reforma 19/05/2026, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881, artículo único y disposición transitoria única, y BOE, art. 69.3 original, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-31229",
+    "revision1": "Formentera es la isla que hasta entonces compartía circunscripción con Ibiza. Mallorca, Menorca y Lanzarote ya tenían circunscripciones propias y su régimen no fue el objeto del cambio.",
+    "revision2": "Formentera compartía circunscripción con Ibiza y pasa a tener prevista una propia. Menorca y Lanzarote ya elegían un senador por su circunscripción, y Mallorca elige tres. Todas las alternativas son islas con representación en el Senado.",
+    "huella": "cb485b07299b389223eb95c1ba42f2c2656f566715bf4bc055397051f3436c27"
+  },
+  {
+    "id": 2204,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo fechas reales de hitos distintos y explico la secuencia parlamentaria, la sanción y la publicación.",
+    "fuente": "BOE, reforma de 2026 del art. 69.3 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881) y BOCG XV, Congreso, serie B, núm. 6-8 (https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-8.PDF) | BOE, Reforma 19/05/2026, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881, fórmula de sanción",
+    "revision1": "Las Cámaras aprobaron la reforma el 26 de marzo y el 22 de abril, la sanción fue el 19 de mayo y la publicación el 20.",
+    "revision2": "La sanción se fecha el 19 de mayo de 2026. Congreso aprobó el 26 de marzo, Senado el 22 de abril y el BOE publicó el 20 de mayo. Fechas del mismo expediente y distractores precisos.",
+    "huella": "81bc323ebe583e2b706556326ad8df0905bfcd6c442368285f68ee9f32f86370"
+  },
+  {
+    "id": 2205,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico el precepto para evitar confundir la entrada en vigor de la reforma con la aplicación de las circunscripciones separadas o con adaptaciones legales posteriores.",
+    "fuente": "BOE, reforma de 2026 del art. 69.3 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881) y BOCG XV, Congreso, serie B, núm. 6-8 (https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-8.PDF) | BOE, Reforma 19/05/2026, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881, disposición final única y encabezado del BOE",
+    "revision1": "La disposición final fija el 20 de mayo, fecha de publicación. El 19 fue la sanción, el 22 de abril la aprobación en el Senado y el 21 de mayo es posterior a la entrada en vigor.",
+    "revision2": "La norma entró en vigor el 20 de mayo, fecha de publicación. El 19 fue sanción, el 22 de abril aprobación del Senado y el 21 de mayo es posterior a la publicación. La eficacia territorial no empezó en esa fecha.",
+    "huella": "07696ac0c2139d5bdb0e64fa1f958b6ec0ec3dc1da0bf3cdacded3e3093d863d"
+  },
+  {
+    "id": 2206,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo las fechas de votaciones, sanción y publicación, precisando que se pregunta por el acto de sanción del Rey.",
+    "fuente": "BOE, reforma de 2024 del art. 49 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099) y BOCG XV, Senado, núm. 860, de 26 de enero de 2024 (https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28BOCG_D_15_55_860.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) | BOE, Reforma 15/02/2024, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099, fórmula de sanción y encabezado del BOE",
+    "revision1": "La fecha que consta al pie de la publicación de la reforma es el 15 de febrero. La publicación se realizó el día 17, y las fechas de enero pertenecen a la tramitación parlamentaria.",
+    "revision2": "La sanción fue el 15 de febrero y la publicación el 17. El 18 y el 25 de enero corresponden a las aprobaciones de Congreso y Senado, respectivamente. Distingue cuatro hitos del mismo expediente.",
+    "huella": "a500dbe2c8775777185867436d3fc63ea4e0b629fb542c6a8e3e3c8cacbb8cd3"
+  },
+  {
+    "id": 2207,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se pregunta por la sanción real. La explicación señala la coincidencia entre sanción, publicación y entrada en vigor.",
+    "fuente": "BOE, reforma de 2011 del art. 135 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210) y Congreso de los Diputados, expediente 100/000001 (https://www.congreso.es/ca/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) | BOE, Reforma 27/09/2011, https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210, fórmula de sanción y encabezado del BOE, y Congreso de los Diputados, expediente 100/000001 de la IX Legislatura, https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+    "revision1": "La sanción fue el 27 de septiembre. Las fechas restantes son anteriores y se asocian a fases de la tramitación parlamentaria.",
+    "revision2": "El 27 de septiembre de 2011 se sancionó y publicó. El 26 de agosto se presentó la iniciativa, y los días 2 y 7 de septiembre votaron Congreso y Senado respectivamente. Todos los distractores son hitos acreditados.",
+    "huella": "723eab804c7fcc1d5b8a867cb0bad97619bf362c86b5585c4612efa09f9317fc"
+  },
+  {
+    "id": 2208,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Reformulo para que 1978 identifique la Constitución y no el año de la primera reforma. Distingo sanción, publicación y cambio material.",
+    "fuente": "BOE, reforma de 1992 del art. 13.2 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403) y BOCG Senado, serie III B, núm. 24(f) (https://www.congreso.es/public_oficiales/L4/SEN/BOCG/IIIB/IIIB024F.PDF) | BOE, Reforma 27/08/1992, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1992-20403, encabezado, fórmula de sanción y disposición final",
+    "revision1": "El Rey sancionó la reforma el 27 de agosto y se publicó el 28. Las fechas de julio no corresponden al acto final de sanción.",
+    "revision2": "Sanción el 27 de agosto y publicación el 28 de agosto. Congreso aprobó el 22 de julio y Senado el 30 de julio. Se distingue cada hito real y se corrobora que fue la primera reforma del texto de 1978.",
+    "huella": "62fcec6772b3b5c7ff5df7cc2a3f1eac65b31db205445be2cc6fc319c3d1e09c"
+  },
+  {
+    "id": 2209,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Separo la votación ordinaria de la vía subsidiaria y doy el umbral mínimo en cada Cámara. Mantengo distractores que reflejan otras mayorías del título X.",
+    "fuente": "Constitución Española, art. 167.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | BOE, Constitución Española, art. 167.1–2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "Se requieren tres quintos en cada Cámara. Dos tercios corresponden al artículo 168 y la mayoría absoluta del Senado pertenece a la vía subsidiaria, junto con dos tercios del Congreso.",
+    "revision2": "La regla general exige tres quintos por separado en ambas Cámaras. La combinación tres quintos del Congreso con mayoría absoluta del Senado no es la alternativa subsidiaria, que exige dos tercios del Congreso. Dos tercios de cada Cámara remite al procedimiento agravado y la mayoría absoluta de ambas es insuficiente.",
+    "huella": "2202d83712fe06d5a0a2433fd6225584b4abd7b7509836309e075cf3ceb9f09d"
+  },
+  {
+    "id": 2210,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico la función de elaborar un texto de acuerdo y confronto composiciones parlamentarias plausibles, sin implicar que la comisión apruebe la reforma.",
+    "fuente": "Constitución Española, art. 167.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | BOE, Constitución Española, art. 167.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "La comisión incluye el mismo número de diputados y senadores; el texto lo votan ambas Cámaras. No interviene por esta vía una comisión de una sola Cámara ni el Tribunal Constitucional.",
+    "revision2": "La comisión de composición paritaria de diputados y senadores propone un texto para votación de ambas Cámaras. Diputación Permanente, comisión exclusiva del Senado y Tribunal Constitucional son órganos distintos y no asumen esa conciliación.",
+    "huella": "abc6e64c8212c39e73f387ab8461233d5c0e6e0bcb5982c1c4c9fbe5971edb5d"
+  },
+  {
+    "id": 2211,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por el umbral mínimo del Senado después del intento ordinario y vinculo en la explicación la posterior votación del Congreso.",
+    "fuente": "Constitución Española, art. 167.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | BOE, Constitución Española, art. 167.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "La mayoría absoluta en el Senado habilita la vía subsidiaria. La mayoría simple es insuficiente y las mayorías cualificadas restantes no constituyen el umbral.",
+    "revision2": "Si la aprobación no se logra por la vía del apartado anterior, el Senado debe haber dado mayoría absoluta para que el Congreso pueda aprobar por dos tercios. Tres quintos es el umbral general y dos tercios el del Congreso en la vía subsidiaria. Mayoría simple es insuficiente.",
+    "huella": "f828edd2d074570d3d80ba99106189107607dcc0fa00cfc60771a3e52a35ec1f"
+  },
+  {
+    "id": 2212,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Convierto el enunciado abstracto en un supuesto con el presupuesto de mayoría absoluta del Senado y el fracaso de la vía inicial.",
+    "fuente": "Constitución Española, art. 167.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | BOE, Constitución Española, art. 167.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "El Congreso necesita dos tercios. Tres quintos pertenecen a la regla general, y la mayoría absoluta o simple no basta en la vía subsidiaria.",
+    "revision2": "Los dos tercios son el umbral del Congreso en caso de subsistir la falta de aprobación del apartado anterior y contar con la mayoría absoluta del Senado. Tres quintos corresponde al apartado 1. Mayorías simple y absoluta no bastan en esta vía.",
+    "huella": "2e324dcc4ddd5fe38b834cf692909e4c61f43be39c234e2a2ae93df90423b564"
+  },
+  {
+    "id": 2213,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El artículo 167.3 de la Constitución establece una décima parte de los miembros de cualquiera de las Cámaras como umbral. El enunciado original pregunta qué fracción puede solicitar el referéndum sin pedir el umbral mínimo. Una quinta parte, un tercio y una cuarta parte también pueden solicitarlo porque superan ese mínimo, por lo que las cuatro opciones son válidas. De acuerdo con el ENCARGO queda bloqueada y se conserva la pregunta original. Propuesta para cuando se autorice resolver el bloqueo: «Una vez aprobada una reforma por el artículo 167 de la Constitución, ¿qué fracción mínima de los miembros de cualquiera de las Cámaras basta para solicitar el referéndum de ratificación?». La clave literal «Una décima parte» conserva su posición y la explicación debe indicar el plazo de quince días desde la aprobación.",
+    "fuente": "Constitución Española, art. 167.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | BOE, Constitución Española, art. 167.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "Basta con una décima parte de cualquiera de las Cámaras. Los restantes umbrales son superiores al que prescribe el artículo 167.3.",
+    "revision2": "Una décima parte es el umbral constitucional de miembros de cualquiera de las Cámaras. Una quinta parte, un cuarto y un tercio también pueden solicitar la consulta porque superan ese mínimo. El enunciado no pide el umbral mínimo y admite más de una respuesta.",
+    "huella": "54254ec8fe2b91aa21e70f1e8a34754e490b747d500452edb890aa1815dbfef9"
+  },
+  {
+    "id": 2214,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicito la aprobación como inicio del cómputo y acerco los plazos distractores para comprobar el plazo exacto.",
+    "fuente": "Constitución Española, art. 167.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) | BOE, Constitución Española, art. 167.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "El artículo fija quince días siguientes a la aprobación, frente a diez, veinte o treinta.",
+    "revision2": "El plazo previsto son quince días siguientes a la aprobación por las Cortes. Treinta, veinte y sesenta son plazos de duración distinta e inequívocamente incorrectos.",
+    "huella": "56fbee6920778a8c7f805e5d139b768020de4e77a7626d2c868e0ff1da4148a9"
+  },
+  {
+    "id": 2216,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Planteo la revisión total y el acuerdo de dos tercios de cada Cámara. Distingo disolución, ratificación por las nuevas Cámaras y referéndum final.",
+    "fuente": "Constitución Española, art. 168.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) | BOE, Constitución Española, art. 168.1–3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "La primera aprobación va seguida de la disolución inmediata. La confirmación del nuevo texto y el referéndum son posteriores y no se remite el texto al Senado para un veto.",
+    "revision2": "Después de que ambas Cámaras aprueben el principio se disuelven inmediatamente las Cortes. Todavía no hay texto definitivo que entre en vigor, veto del Senado ni referéndum anterior a la elección y actuación de las nuevas Cámaras.",
+    "huella": "e0130f4a43c6b04830e77bfe0995a505027aa349001815abaaabc2eeff3f4032"
+  },
+  {
+    "id": 2217,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Concentro las opciones en los dos procedimientos constitucionales y en sus combinaciones. La explicación distingue el referéndum obligatorio del condicional.",
+    "fuente": "Constitución Española, art. 167.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) y Constitución Española, art. 168.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) | BOE, Constitución Española, art. 168.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 y BOE, Constitución Española, art. 167.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 y BOE, Constitución Española, art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166",
+    "revision1": "El artículo 168 impone siempre referéndum; el 167 lo condiciona a solicitud y el 166 regula la iniciativa, no un procedimiento con referéndum propio.",
+    "revision2": "La consulta es preceptiva en la vía del 168. El 167 sí admite referéndum, pero requiere una solicitud suficiente dentro de plazo. El 166 regula iniciativa y no es una vía de reforma. «Todos» resulta demasiado fácil de descartar.",
+    "huella": "495c7695d986a03fc257736257afbada419a4e4fa4a2206b1f330bb57d0aabd5"
+  },
+  {
+    "id": 2218,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Retiro la idea de que debe reformarse un título entero. La afectación parcial de un componente protegido basta.",
+    "fuente": "Constitución Española, art. 168.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "Entre los cuatro títulos numerados se protege el II, relativo a la Corona. Los títulos III, VIII y IX no activan por sí solos el procedimiento agravado.",
+    "revision2": "Toda reforma parcial que afecte al Título II activa el procedimiento de rigidez reforzada. Los títulos III, VIII y IX no figuran en la lista. El enunciado debería dejar claro que se elige entre los títulos propuestos porque también está protegido el Título Preliminar.",
+    "huella": "c49f5d5fc729dbdb23d4538f15a42400c339cf544014478f2d4df61fec149b47"
+  },
+  {
+    "id": 2219,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aíslo el supuesto de afectación parcial del título I. Identifico la denominación de la sección y explico que su sola afectación activa el procedimiento agravado.",
+    "fuente": "Constitución Española, art. 168.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "Solo la sección 1.ª del capítulo II figura entre los ámbitos protegidos. No ocurre lo mismo con su sección 2.ª ni con los capítulos III y IV.",
+    "revision2": "Dentro del título I se protege la sección primera de su capítulo II. Sección segunda del mismo capítulo, capítulo III y capítulo IV son divisiones reales aunque ajenas a esa regla.",
+    "huella": "5ff3470940e4ec7843ce920cf0f62f71c318ede66a2e375ef31e1ed30c1c704f"
+  },
+  {
+    "id": 2220,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo un único supuesto prohibido y concreto que el impedimento recae en la iniciación de la reforma. Los otros supuestos son situaciones institucionales próximas.",
+    "fuente": "Constitución Española, art. 169 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169) y Constitución Española, art. 116 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | BOE, Constitución Española, art. 169, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 y BOE, Constitución Española, art. 116.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116",
+    "revision1": "El estado de alarma es uno de los tres del artículo 116. Una prórroga de los presupuestos, un período ordinario de sesiones o una cuestión de confianza no figuran en el artículo 169.",
+    "revision2": "El estado de alarma es uno de los supuestos del art. 116 incorporados mediante remisión al art. 169. Prórroga presupuestaria, período ordinario de sesiones y cuestión de confianza no impiden iniciar una reforma. La prohibición se refiere a la iniciación.",
+    "huella": "25892d01dbdd9794f99a07a7d8d04a6abc86a68a92e1ca9d302631fdc0389b25"
+  },
+  {
+    "id": 2221,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico la rúbrica del título X para acotar la pregunta a los artículos que regulan directamente la reforma.",
+    "fuente": "Constitución Española, título X, arts. 166 a 169 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166) | BOE, Constitución Española, art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y BOE, Constitución Española, art. 169, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169",
+    "revision1": "El título X comienza en el artículo 166 y termina en el 169. Los demás intervalos incorporan preceptos del Tribunal Constitucional u omiten parte del título.",
+    "revision2": "El título X cubre exactamente los arts. 166 a 169. 159 a 165 regulan Tribunal Constitucional, y los otros intervalos agregan preceptos de ese título anterior o pierden el 169. Todas las alternativas comparten formato.",
+    "huella": "c68171a9bc38c98aac279015ce42d06f2fceb1209657e70f167b600153fba582"
+  },
+  {
+    "id": 2224,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo enunciado y alternativas y distingo la titularidad de la soberanía de la representación parlamentaria.",
+    "fuente": "Constitución Española, art. 1.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) | BOE, Constitución Española, art. 1.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 | Constitución Española, art. 66.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66)",
+    "revision1": "La atribución es al pueblo español. Ni el Rey, ni las comunidades autónomas ni las Cortes Generales son titulares de la soberanía nacional.",
+    "revision2": "El pueblo español es el titular de la soberanía nacional. Las Cortes representan al pueblo, el Rey es jefe del Estado y las comunidades tienen autonomía, que son funciones próximas pero distintas de ser titular de la soberanía.",
+    "huella": "cfcc3cc4298c21ec30511e9d75710e77fefe651d8b867283ea10cb986a582cb7"
+  },
+  {
+    "id": 2459,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la fecha de las elecciones de 1977 por un día próximo y documento el fallecimiento a través del decreto de luto.",
+    "fuente": "BOE, Decreto 2939/1975 de 20 de noviembre, preámbulo (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1975-23879) | BOE, Decreto 2939/1975, preámbulo y fecha, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1975-23879",
+    "revision1": "El decreto se fecha el 20 de noviembre de 1975 y su preámbulo señala el fallecimiento ese mismo día. El 22 de noviembre fue la proclamación de Juan Carlos I, no el fallecimiento.",
+    "revision2": "El decreto declara que el fallecimiento ocurrió el mismo día de la disposición, 20 de noviembre de 1975. El 22 de noviembre corresponde a la proclamación de Juan Carlos I y el 15 de junio de 1977 a las elecciones. El 20 de noviembre de 1976 es un año posterior.",
+    "huella": "9eeac6ac1ad1f2b5395f53a04c1c2798db5dfa7b6425d7a424f40d6c5218ef74"
+  },
+  {
+    "id": 2460,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo enunciado y alternativas mensuales y fundamento el nombramiento con el real decreto, distinguiendo su fecha y su publicación.",
+    "fuente": "BOE, Real Decreto 1561/1976, de 3 de julio (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1976-12872) y Congreso de los Diputados, Elecciones a Cortes constituyentes, tabla de votos y escaños al Congreso (https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes) | BOE, Real Decreto 1561/1976, designación y fecha, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1976-12872",
+    "revision1": "El nombramiento fue el 3 de julio de 1976 y se publicó el 5 de julio. Junio, agosto y septiembre no corresponden al nombramiento.",
+    "revision2": "El decreto de nombramiento se fecha el 3 de julio de 1976. Junio, agosto y septiembre son distractores homogéneos del mismo año. La referencia a la reforma política de enero de 1977 es ajena a la pregunta.",
+    "huella": "586995d9ce55d2ad80a7ff6297d2d208321de458f7fe125b8d2779ac25021b1b"
+  },
+  {
+    "id": 2461,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la formulación «abrió formalmente el camino» por el contenido verificable de la disposición transitoria. Mantengo distractores de número y fecha para un reconocimiento exacto.",
+    "fuente": "BOE, Ley 1/1977, de 4 de enero, art. 2 y disposición transitoria primera (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-165) y Congreso de los Diputados, Elecciones a Cortes constituyentes, tabla de votos y escaños al Congreso (https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes) | BOE, Ley 1/1977, disposición transitoria primera, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-165 y Real Decreto 679/1977, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-9545",
+    "revision1": "La ley es la 1/1977, de 4 de enero. El año 1976 corresponde a la tramitación y el referéndum, y las otras numeración y fecha no son su denominación oficial.",
+    "revision2": "La Ley 1/1977 es de 4 de enero y encomendó regular las primeras elecciones. Las otras opciones alteran año, número o día. La ley se publicó el 5 de enero y precede al decreto de convocatoria.",
+    "huella": "4c666c9d98a6ff28618bb5ee5008d358696b40a4a5847c67976b4bdf20912095"
+  },
+  {
+    "id": 2462,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Delimito la comparación a los votos al Congreso y sustituyo «partido» por «candidatura», ya que UCD concurrió como coalición.",
+    "fuente": "Congreso de los Diputados, Elecciones a Cortes constituyentes, tabla de votos y escaños al Congreso (https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes) | Congreso de los Diputados, Las Constituyentes, resultados electorales de 15/06/1977, https://www.congreso.es/webpublica/estudios/lasconstituyentes_Filmar.pdf#page=51 y proclamación de candidaturas de UCD, BOE núm. 120, https://www.boe.es/boe/dias/1977/05/20/pdfs/A11098-11166.pdf#page=14",
+    "revision1": "La tabla del Congreso da a UCD la mayor votación al Congreso. PSOE, AP y PCE tienen cifras inferiores aun contando conjuntamente las candidaturas vinculadas al PSOE.",
+    "revision2": "La candidatura UCD fue la más votada al Congreso, seguida por el PSOE. PCE y AP quedaron por detrás. El BOE la identifica entonces como coalición electoral, por lo que partido político es una descripción imprecisa de la entidad en la fecha de las elecciones.",
+    "huella": "cdaa3c8090a727a1f89ea1a1f231078fb83d70fef004223da0beab5b545cef6b"
+  },
+  {
+    "id": 2463,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico el órgano a través de su denominación asentada y explico que en agosto figuraba como Comisión Constitucional. Homogeneizo los distractores como órganos del Congreso.",
+    "fuente": "Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/), Congreso de los Diputados, Actas de la Ponencia constitucional (https://www.congreso.es/constitucion/ficheros/actas/actas.pdf) y Congreso de los Diputados, Las Cortes Constituyentes, cronología documental (https://www.congreso.es/webpublica/estudios/lasconstituyentes_Filmar.pdf#page=541) | Congreso de los Diputados, acta de constitución de la Comisión Constitucional y designación de la Ponencia, 01/08/1977, https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=4 y BOE, Reglamento provisional del Congreso de 1977, disposición transitoria primera.1, https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-25701",
+    "revision1": "La Comisión Constitucional designó la Ponencia el 1 de agosto y adquirió la denominación de la clave en octubre. Ninguna de las comisiones de Reglamento, Justicia o Peticiones realizó esa designación.",
+    "revision2": "El acta atribuye la designación a la entonces Comisión Constitucional del Congreso. El Reglamento de 1977 dispone que el mismo órgano, con composición y trabajos continuados, asumió la denominación de la clave. La Comisión Mixta intervino después, y ni la Comisión de Justicia ni la Mesa del Senado nombraron la Ponencia.",
+    "huella": "fee9be6a8260025565e1c36d914f70140786a01bebe5bc750310db6226e49728"
+  },
+  {
+    "id": 2464,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se pregunta por la representación en la Ponencia y doy el nombre del ponente socialista. Mantengo las cifras de alternativas.",
+    "fuente": "Congreso de los Diputados, «Tenemos proyecto de Constitución» (https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/) y Congreso de los Diputados, Actas de la Ponencia constitucional (https://www.congreso.es/constitucion/ficheros/actas/actas.pdf) | Congreso de los Diputados, acta de constitución de la Comisión Constitucional y designación de la Ponencia, 01/08/1977, https://www.congreso.es/constitucion/ficheros/actas/actas.pdf#page=4 y Congreso de los Diputados, composición de la Ponencia de 01/08/1977, https://blog.congreso.es/1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion/",
+    "revision1": "La única representación socialista correspondió a Gregorio Peces-Barba. Entre los seis ponentes restantes había tres de UCD y uno de cada una de las otras tres representaciones.",
+    "revision2": "Gregorio Peces-Barba fue el único miembro por el PSOE en la designación inicial. Tres corresponde a UCD, cuatro al conjunto de los miembros ajenos a UCD y dos carece de respaldo. Las alternativas son homogéneas.",
+    "huella": "ae32c6f884e5b62f519d4bb739773d4e3920360e723ad9bd85f3329a43267d30"
+  }
+]
