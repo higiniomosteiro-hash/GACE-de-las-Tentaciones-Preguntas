@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3598 de 4104** preguntas activas. Se han aprobado **3445**, bloqueado **153** y reescrito **3156**. Quedan **506** sin doble revisión consolidada.
+Doble revisión consolidada de **3638 de 4104** preguntas activas. Se han aprobado **3485**, bloqueado **153** y reescrito **3194**. Quedan **466** sin doble revisión consolidada.
 
-El registro contiene **96 lotes consolidados**. El último según la cola es el **096**, hasta el ID **4585**.
+El registro contiene **97 lotes consolidados**. El último según la cola es el **097**, hasta el ID **4625**.
 
-El primer lote pendiente de consolidación es el **097** (Unión Europea, Tema 2 · La organización de la Unión Europea (I)) y comienza en el ID **4586**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **098** (Unión Europea, Tema 2 · La organización de la Unión Europea (I)) y comienza en el ID **4626**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -24,7 +24,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [097](en-curso/097-primera-lectura.json) | Primera | 15 de 40 | 4600 | ID 4601 |
 | [098](en-curso/098-primera-lectura.json) | Primera | 10 de 40 | 4635 | ID 4636 |
 
 
@@ -51,7 +50,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Gestión financiera | 62 | 62 | 0 | 0 | 62 |
 | Identifica el artículo · Recursos humanos | 39 | 36 | 3 | 0 | 36 |
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
-| Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 78 | 2 | 120 | 78 |
+| Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 118 | 2 | 80 | 116 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 0 | 0 | 86 | 0 |
 | RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 0 | 0 | 300 | 0 |
 
@@ -153,6 +152,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [094](resultados/094.json) · 33 aprobadas, 0 bloqueadas, 33 reescritas. IDs reescritos 4457, 4458, 4460, 4461, 4463, 4467, 4468, 4469, 4470, 4471, 4472, 4474, 4476, 4477, 4478, 4483, 4484, 4485, 4486, 4487, 4489, 4490, 4491, 4495, 4496, 4497, 4498, 4499, 4500, 4501, 4502, 4503, 4504.
 - [095](resultados/095.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4506, 4507, 4508, 4509, 4510, 4511, 4512, 4513, 4514, 4515, 4516, 4517, 4518, 4519, 4520, 4521, 4522, 4523, 4524, 4525, 4526, 4527, 4528, 4529, 4530, 4531, 4532, 4533, 4534, 4535, 4536, 4537, 4538, 4539, 4540, 4541, 4542, 4543, 4544, 4545.
 - [096](resultados/096.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 4546, 4547, 4548, 4549, 4550, 4551, 4552, 4553, 4554, 4555, 4556, 4557, 4558, 4559, 4560, 4561, 4562, 4563, 4564, 4565, 4566, 4567, 4568, 4569, 4570, 4571, 4572, 4573, 4574, 4575, 4577, 4578, 4579, 4580, 4581, 4582, 4583, 4585.
+- [097](resultados/097.json) · 40 aprobadas, 0 bloqueadas, 38 reescritas. IDs reescritos 4586, 4587, 4588, 4589, 4590, 4591, 4592, 4593, 4594, 4595, 4596, 4597, 4598, 4599, 4600, 4601, 4603, 4604, 4605, 4606, 4607, 4608, 4609, 4610, 4611, 4612, 4613, 4614, 4615, 4616, 4617, 4618, 4620, 4621, 4622, 4623, 4624, 4625.
 
 ## Preguntas bloqueadas
 
@@ -351,6 +351,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [20-presupuesto-base-cero.html](<https://cuadrodemando.unizar.es/TemasCG/Presupuestos_TIPO/20-presupuesto-base-cero.html>) · 1 pregunta.
 - [historia](<https://curia.europa.eu/site/jcms/d2_5100/es/historia>) · 1 pregunta.
 - [el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza](<https://curia.europa.eu/site/jcms/p1_1000085936/en/el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza>) · 1 pregunta.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf>) · 5 preguntas.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-17271-2008-INIT/es/pdf>) · 1 pregunta.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-17271-2008-REV-1/es/pdf>) · 1 pregunta.
 - [pdf](<https://data.consilium.europa.eu/doc/document/ST-30-2010-INIT/es/pdf>) · 1 pregunta.
 - [16614793.pdf](<https://digibug.ugr.es/bitstream/handle/10481/1450/16614793.pdf>) · 9 preguntas.
 - [registro-central-personal](<https://digital.gob.es/funcion-publica/dgfp/registro-central-personal>) · 4 preguntas.
@@ -367,8 +370,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, dec 1973 101%281%29 oj](<https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf>) · 2 preguntas.
 - [EUR-Lex, dec 1988 591 oj](<https://eur-lex.europa.eu/eli/dec/1988/591/oj/spa/pdf>) · 1 pregunta.
 - [EUR-Lex, dec 2009 882 oj](<https://eur-lex.europa.eu/eli/dec/2009/882/oj/spa>) · 17 preguntas.
+- [EUR-Lex, dec 2009 937 2022-07-18](<https://eur-lex.europa.eu/eli/dec/2009/937/2022-07-18/spa>) · 2 preguntas.
 - [EUR-Lex, dec 2009 937 2025-01-01](<https://eur-lex.europa.eu/eli/dec/2009/937/2025-01-01/spa/pdf>) · 11 preguntas.
 - [EUR-Lex, dec 2011 167 oj](<https://eur-lex.europa.eu/eli/dec/2011/167/oj/spa>) · 1 pregunta.
+- [EUR-Lex, dec 2013 272 oj](<https://eur-lex.europa.eu/eli/dec/2013/272/oj/spa/pdf>) · 4 preguntas.
 - [EUR-Lex, reg_del 2025 2152 oj](<https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa>) · 2 preguntas.
 - [EUR-Lex, reg 2002 2195 2022-07-10](<https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es>) · 2 preguntas.
 - [EUR-Lex, reg 2013 549 2024-09-01](<https://eur-lex.europa.eu/eli/reg/2013/549/2024-09-01/spa/pdf>) · 1 pregunta.
@@ -423,6 +428,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, celex:12016E/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12016E%2FTXT>) · 3 preguntas.
 - [EUR-Lex, CELEX:12016E238](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12016E238>) · 2 preguntas.
 - [EUR-Lex, celex:32006R1085](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32006R1085>) · 1 pregunta.
+- [EUR-Lex, CELEX:32013D0272](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A32013D0272>) · 3 preguntas.
 - [EUR-Lex, CELEX:41976X1008(01)](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A41976X1008%2801%29>) · 1 pregunta.
 - [EUR-Lex, CELEX:52002XC0626(02)](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A52002XC0626%2802%29>) · 1 pregunta.
 - [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/HTML/?uri=CELEX%3A31995D0001>) · 3 preguntas.
@@ -450,6 +456,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:12016E198](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E198>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016E227](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E227>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016E238](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E238>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E245](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E245>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E246](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E246>) · 5 preguntas.
+- [EUR-Lex, CELEX:12016E248](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E248>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016E289](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E289>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016E294](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E294>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016E329](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329>) · 6 preguntas.
@@ -460,8 +469,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:12016M010](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M010>) · 2 preguntas.
 - [EUR-Lex, CELEX:12016M011](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M011>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016M013](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M013>) · 1 pregunta.
-- [EUR-Lex, CELEX:12016M015](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M015>) · 3 preguntas.
-- [EUR-Lex, CELEX:12016M018](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M018>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016M015](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M015>) · 4 preguntas.
+- [EUR-Lex, CELEX:12016M017](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M017>) · 21 preguntas.
+- [EUR-Lex, CELEX:12016M018](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M018>) · 2 preguntas.
 - [EUR-Lex, CELEX:12016M048](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048>) · 24 preguntas.
 - [EUR-Lex, CELEX:12016M049](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049>) · 9 preguntas.
 - [EUR-Lex, CELEX:12016M050](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050>) · 8 preguntas.
@@ -562,6 +572,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [4949](<https://revistasonline.inap.es/index.php/DA/article/download/4895/4949>) · 3 preguntas.
 - [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 8 preguntas.
 - [12170](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170>) · 2 preguntas.
+- [political-security-committee](<https://skribi.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/political-security-committee/>) · 2 preguntas.
 - [0683048.pdf](<https://tesiunamdocumentos.dgb.unam.mx/ptd2012/agosto/0683048/0683048.pdf>) · 1 pregunta.
 - [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
 - [showDetails.aspx](<https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164b5f>) · 1 pregunta.
@@ -570,7 +581,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [ANU-L-2026-00000003540](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540>) · 3 preguntas.
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
 - [ANU-M-2004-10036900576.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/M/2004/ANU-M-2004-10036900576.pdf>) · 1 pregunta.
-- [341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf](<https://www.boe.es/biblioteca_juridica/codigos/pdf/341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf>) · 6 preguntas.
+- [341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf](<https://www.boe.es/biblioteca_juridica/codigos/pdf/341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf>) · 30 preguntas.
 - [PUB-PB-2022-259.pdf](<https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf>) · 3 preguntas.
 - [A00329-00335.pdf](<https://www.boe.es/boe/dias/1971/01/09/pdfs/A00329-00335.pdf>) · 2 preguntas.
 - [A11098-11166.pdf](<https://www.boe.es/boe/dias/1977/05/20/pdfs/A11098-11166.pdf>) · 1 pregunta.
@@ -735,7 +746,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [DOUE-L-1988-81332](<https://www.boe.es/buscar/doc.php?id=DOUE-L-1988-81332>) · 1 pregunta.
 - [DOUE-L-2008-80475](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2008-80475>) · 1 pregunta.
 - [DOUE-L-2009-82343](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82343>) · 6 preguntas.
+- [DOUE-L-2009-82406](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82406>) · 2 preguntas.
 - [DOUE-L-2011-80736](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736>) · 1 pregunta.
+- [DOUE-L-2013-81189](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-81189>) · 4 preguntas.
 - [DOUE-L-2014-80598](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80598>) · 3 preguntas.
 - [DOUE-L-2014-80922](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80922>) · 1 pregunta.
 - [DOUE-L-2017-82123](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82123>) · 1 pregunta.
@@ -743,7 +756,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [DOUE-L-2022-80766](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-80766>) · 1 pregunta.
 - [DOUE-Z-2001-70001](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2001-70001>) · 2 preguntas.
 - [DOUE-Z-2007-70005](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005>) · 5 preguntas.
-- [DOUE-Z-2016-70015](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015>) · 46 preguntas.
+- [DOUE-Z-2016-70015](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015>) · 70 preguntas.
 - [BOE-A-2018-10655](<https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf>) · 6 preguntas.
 - [BOE-A-2025-17504](<https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf>) · 34 preguntas.
 - [BOE-A-1975-23879](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1975-23879>) · 1 pregunta.
@@ -842,12 +855,17 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [language-policy](<https://www.consilium.europa.eu/es/about-site/language-policy/>) · 1 pregunta.
 - [ecofin](<https://www.consilium.europa.eu/es/council-eu/configurations/ecofin/>) · 1 pregunta.
 - [council-meetings-explained](<https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/>) · 3 preguntas.
+- [agrifish](<https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/agrifish/>) · 1 pregunta.
 - [european-council-and-council-of-the-eu-what-s-the-difference](<https://www.consilium.europa.eu/es/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/>) · 1 pregunta.
 - [qualified-majority](<https://www.consilium.europa.eu/es/council-eu/how-does-the-council-vote/qualified-majority/>) · 4 preguntas.
-- [what-is-coreper](<https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/>) · 3 preguntas.
+- [what-is-coreper](<https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/>) · 16 preguntas.
 - [presidency-council-eu](<https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/>) · 2 preguntas.
 - [list-of-presidencies-of-the-council-of-the-european-union](<https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/>) · 3 preguntas.
+- [coreper-i](<https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-i/>) · 14 preguntas.
+- [coreper-ii](<https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/>) · 14 preguntas.
+- [working-party-on-fisheries-policy](<https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/working-party-on-fisheries-policy/>) · 1 pregunta.
 - [1985005](<https://www.consilium.europa.eu/es/documents/treaties-agreements/agreement/?docLanguage=en&id=1985005>) · 1 pregunta.
+- [how-the-eurogroup-works](<https://www.consilium.europa.eu/es/eurogroup/how-the-eurogroup-works/>) · 2 preguntas.
 - [history](<https://www.consilium.europa.eu/es/history/>) · 6 preguntas.
 - [history](<https://www.consilium.europa.eu/es/history/?taxonomyId=6b7901c5-1094-4713-add8-3364400eee98>) · 1 pregunta.
 - [16](<https://www.consilium.europa.eu/es/meetings/gac/2026/06/16/>) · 4 preguntas.
@@ -874,8 +892,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [eu-enlargement](<https://www.consilium.europa.eu/es/topics/eu-enlargement/>) · 2 preguntas.
 - [1985_june_-_milan__eng_.pdf](<https://www.consilium.europa.eu/media/20646/1985_june_-_milan__eng_.pdf>) · 1 pregunta.
 - [72921.pdf](<https://www.consilium.europa.eu/media/21225/72921.pdf>) · 1 pregunta.
+- [qc3112311esc.pdf](<https://www.consilium.europa.eu/media/30542/qc3112311esc.pdf>) · 1 pregunta.
 - [qc0418220esn.pdf](<https://www.consilium.europa.eu/media/33262/qc0418220esn.pdf>) · 1 pregunta.
 - [2022-06-2324-euco-conclusions-es.pdf](<https://www.consilium.europa.eu/media/57473/2022-06-2324-euco-conclusions-es.pdf>) · 1 pregunta.
+- [20213371_pdf_qc0221838esn_002.pdf](<https://www.consilium.europa.eu/media/63470/20213371_pdf_qc0221838esn_002.pdf>) · 2 preguntas.
 - [brussels-declaration-2026-es.pdf](<https://www.consilium.europa.eu/media/o3flrg4x/brussels-declaration-2026-es.pdf>) · 1 pregunta.
 - [50-years-of-working-together](<https://www.consilium.europa.eu/mt/50-years-of-working-together/>) · 2 preguntas.
 - [como-te-podemos-ayudar](<https://www.defensordelpueblo.es/el-defensor/como-te-podemos-ayudar/>) · 1 pregunta.
@@ -907,6 +927,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [supranational-decision-making-procedures](<https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures>) · 2 preguntas.
 - [the-institutions-of-economic-and-monetary-](<https://www.europarl.europa.eu/factsheets/es/sheet/85/the-institutions-of-economic-and-monetary->) · 1 pregunta.
 - [08-historical_overview_20160309_en.pdf](<https://www.europarl.europa.eu/meetdocs/2014_2019/documents/deea/dv/08-historical_overview_20160309_/08-historical_overview_20160309_en.pdf>) · 1 pregunta.
+- [EPRS_BRI(2025)767207_EN.pdf](<https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/767207/EPRS_BRI%282025%29767207_EN.pdf>) · 1 pregunta.
 - [EPRS_BRI(2015)563513](<https://www.europarl.europa.eu/thinktank/es/document/EPRS_BRI%282015%29563513>) · 1 pregunta.
 - [a233977.html](<https://www.gao.gov/assets/a233977.html>) · 1 pregunta.
 - [pad-81-27.pdf](<https://www.gao.gov/assets/pad-81-27.pdf>) · 4 preguntas.
