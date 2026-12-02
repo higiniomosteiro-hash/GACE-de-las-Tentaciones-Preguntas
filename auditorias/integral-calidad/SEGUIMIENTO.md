@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **1650 de 4104** preguntas activas. Se han aprobado **1604**, bloqueado **46** y reescrito **1363**. Quedan **2454** sin revisar.
+Avance parcial de **1850 de 4104** preguntas activas. Se han aprobado **1791**, bloqueado **59** y reescrito **1538**. Quedan **2254** sin revisar.
 
-El primer lote pendiente es el **045** (Contratos del Sector Público, Tema 2 · Libros I y IV), desde el ID **1127**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **050** (Contratos del Sector Público, Tema 2 · Libros I y IV), desde el ID **2669**. La [cola](cola.json) conserva el orden para reanudar.
 
 ## Cobertura por tema
 
@@ -17,7 +17,7 @@ El primer lote pendiente es el **045** (Contratos del Sector Público, Tema 2 ·
 | Derecho Administrativo · Tema 1 · Fuentes del Derecho | 38 | 36 | 2 | 0 | 31 |
 | Derecho Administrativo · Tema 2 · La ley | 58 | 54 | 4 | 0 | 51 |
 | Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 269 | 10 | 0 | 251 |
-| Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 0 | 0 | 347 | 0 |
+| Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 187 | 13 | 147 | 175 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 0 | 0 | 344 | 0 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 0 | 0 | 143 | 0 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 0 | 0 | 268 | 0 |
@@ -79,6 +79,11 @@ El primer lote pendiente es el **045** (Contratos del Sector Público, Tema 2 ·
 - [042](resultados/042.json) · 39 aprobadas, 1 bloqueadas, 35 reescritas. IDs reescritos 3230, 3231, 3232, 3233, 3234, 3236, 3238, 3239, 3240, 3241, 3242, 3243, 3245, 3246, 3247, 3248, 3249, 3250, 3252, 3253, 3254, 3255, 3256, 3257, 3258, 3259, 3260, 3261, 3262, 3263, 3264, 3265, 3266, 3268, 3269.
 - [043](resultados/043.json) · 36 aprobadas, 4 bloqueadas, 28 reescritas. IDs reescritos 3270, 3271, 3272, 3273, 3274, 3276, 3277, 3278, 3279, 3281, 3282, 3283, 3284, 3287, 3288, 3293, 3295, 3296, 3297, 3299, 3300, 3301, 3302, 3303, 3305, 3306, 3307, 3309.
 - [044](resultados/044.json) · 37 aprobadas, 2 bloqueadas, 36 reescritas. IDs reescritos 3310, 3311, 3312, 3313, 3314, 3315, 3316, 3317, 3318, 3319, 3320, 3321, 3323, 3324, 3325, 3326, 3327, 3328, 3329, 3330, 3331, 3332, 3333, 3334, 3335, 3336, 3339, 3340, 3341, 3342, 3344, 3346, 3347, 3348, 3349, 3350.
+- [045](resultados/045.json) · 38 aprobadas, 2 bloqueadas, 36 reescritas. IDs reescritos 1127, 1128, 1129, 1130, 1131, 1132, 1134, 1135, 1136, 1137, 1138, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1148, 1149, 1150, 1151, 1152, 1155, 1156, 1157, 1158, 1159, 1160, 1161, 1162, 1163, 1164, 1165, 1166.
+- [046](resultados/046.json) · 39 aprobadas, 1 bloqueadas, 37 reescritas. IDs reescritos 1167, 1168, 1169, 1170, 1172, 1173, 1174, 1175, 1176, 1177, 1178, 1179, 1180, 1181, 1182, 1183, 1184, 1185, 1186, 1187, 1188, 1189, 1190, 1191, 1192, 1193, 1194, 1196, 1197, 1199, 1200, 1201, 1202, 1203, 1204, 1205, 1206.
+- [047](resultados/047.json) · 37 aprobadas, 3 bloqueadas, 32 reescritas. IDs reescritos 1208, 1210, 1211, 1212, 1216, 1217, 1218, 1219, 1220, 1221, 1222, 1223, 1224, 1225, 1226, 1227, 1228, 1229, 1230, 1232, 1233, 1234, 1235, 1236, 1237, 1238, 1240, 1241, 1242, 1243, 1245, 1246.
+- [048](resultados/048.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 1247, 1248, 1249, 1250, 1251, 1252, 1253, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267, 1268, 1269, 1270, 1272, 1273, 1275, 1276, 1277, 1278, 1279, 1280, 1281, 1282, 1283, 1285, 1286.
+- [049](resultados/049.json) · 35 aprobadas, 5 bloqueadas, 33 reescritas. IDs reescritos 1287, 1288, 1289, 1290, 1291, 1292, 1293, 1295, 1297, 1298, 1299, 1300, 1301, 1302, 1303, 1305, 1306, 1309, 1310, 1311, 1312, 1313, 1314, 1315, 1316, 1321, 1323, 1324, 1325, 1326, 2666, 2667, 2668.
 
 ## Preguntas bloqueadas
 
@@ -128,6 +133,19 @@ El primer lote pendiente es el **045** (Contratos del Sector Público, Tema 2 ·
 - ID 3308. El importe anual se presenta como estimación y no queda claro si hay un precio total especificado. Propuesta: fijar 180.000 € sin IVA de precio total para el plazo inicial y 60.000 € para cada prórroga prevista. [Lote 043](resultados/043.json)
 - ID 3338. «Servicios financieros» abarca contratos privados sujetos al artículo 25.1.a.1.º y operaciones excluidas de la LCSP por el artículo 10. Sin identificar la prestación, el artículo 27.1.b no determina por sí solo el orden jurisdiccional. Propuesta: «Un licitador impugna la adjudicación por un ministerio de un contrato privado de seguro de sus edificios sujeto a la LCSP. ¿Qué orden jurisdiccional conoce de la impugnación?». Mantener «Contencioso-administrativo» en su posición original. [Lote 044](resultados/044.json)
 - ID 3345. El original indica un importe anual estimado, pero no especifica un precio total. Si se interpreta que el servicio no tiene precio total y se toma la duración prevista de cinco años, el artículo 101.11.d remite a 48 mensualidades (240.000 euros), cifra ausente de las opciones, en vez de las cinco anualidades de la clave. Propuesta: fijar expresamente un precio total de 180.000 euros sin IVA para los tres años iniciales y dos posibles prórrogas de 60.000 euros sin IVA cada una. Conservar «300.000 euros» en la posición original. [Lote 044](resultados/044.json)
+- ID 1153. «Interviene» abarca funciones distintas de contratar. Las instrucciones de la Oficina Independiente vinculan a todos los órganos de contratación estatales, incluido el sistema centralizado, y la Junta Consultiva tiene funciones de regulación y consulta. Propuesta: «¿A través de qué junta ejerce el Ministerio de Hacienda las funciones de órgano de contratación del sistema estatal centralizado de acuerdo con el artículo 323.3 LCSP?». Conservar clave y posición. [Lote 045](resultados/045.json)
+- ID 1154. «Órgano específico» e «interviene» no especifican una función. Los artículos 328.1 y 332.7 permiten otras intervenciones, incluida la emisión por la Oficina de instrucciones obligatorias para los órganos de contratación estatales. Propuesta: «Un ministerio tramita la adquisición de un suministro declarado de contratación centralizada. ¿Qué órgano ejerce las funciones de órgano de contratación del sistema estatal según los artículos 229.5 y 323.3 LCSP?». Conservar clave y posición. [Lote 045](resultados/045.json)
+- ID 1198. La ley fija tres meses como plazo máximo. La remisión a los dos meses también sería válida, y el enunciado no pide el máximo. Propuesta de enunciado: «Un organismo estatal formaliza un suministro adjudicado por 500.000 €. ¿Cuál es el plazo máximo desde la formalización para remitir la copia certificada y el extracto al Tribunal de Cuentas?» [Lote 046](resultados/046.json)
+- ID 1213. La clave presenta reciprocidad como requisito operativo general con excepciones. El artículo 84.3 conserva el informe diplomático o consular de capacidad. La JCCPE, en aplicación de Kolin y Qingdao, indica que el informe del artículo 68 no procede ni con cobertura de un acuerdo de la UE ni fuera de ella. Propuesta: «¿Con qué documento acredita su capacidad de obrar, conforme al artículo 84.3, una empresa de un Estado ajeno a la UE y al EEE que ha sido admitida a licitar?». Someter la clave a revisión para que se refiera solo al informe de misión diplomática permanente u oficina consular española. [Lote 047](resultados/047.json)
+- ID 1214. La pregunta atribuye la reciprocidad a las reglas de capacidad y la clave exigiría presentar como aplicable con excepciones un informe separado que la JCCPE considera improcedente tras Kolin y Qingdao. Propuesta: «Una empresa de un Estado ajeno a la UE y al EEE ha sido admitida a licitar y tiene su domicilio en ese Estado. ¿Qué autoridad puede emitir el informe que acredita su capacidad conforme al artículo 84.3 de la LCSP?». Someter la clave a revisión para identificar la misión diplomática permanente española o la oficina consular competente. [Lote 047](resultados/047.json)
+- ID 1244. El original pregunta por cualquier cambio de integrantes tras la formalización. El artículo 69.9.a exige al menos un 20 % del importe para aumento, disminución o sustitución ordinaria. En cambio, su letra b prevé la continuidad por fusión, escisión o transmisión de rama y la c por concurso, con condiciones propias y sin ese mínimo de ejecución. Propuesta: «Una UTE adjudicataria, después de formalizar un contrato que no es de concesión, solicita sustituir voluntariamente a un miembro por una empresa ajena, sin sucesión societaria ni concurso. Conforme al artículo 69.9.a, ¿qué porcentaje mínimo del importe del contrato debe haberse ejecutado?». Conservar «Al menos 20 %» en su posición original. [Lote 047](resultados/047.json)
+- ID 1274. El enunciado afirma sin acotar que «se modifica el precio del contrato». La variación por revisión de precios está excluida del reajuste y otras variaciones pueden producirse sin un acuerdo de modificación. El enunciado no asegura que proceda plazo alguno en esa rama del supuesto. Enunciado propuesto: «Se notificó al contratista un acuerdo de modificación del contrato que aumenta su precio. ¿Qué plazo tiene para reajustar la garantía definitiva?». Mantener «15 días» en el mismo índice. La explicación debe indicar que el plazo se cuenta desde la notificación y distinguirlo de una revisión de precios. [Lote 048](resultados/048.json)
+- ID 1284. El enunciado afirma que las especificaciones técnicas de una clase de contratos se contienen en uno de los artículos. El artículo 123 regula la aprobación de los pliegos donde se consignan esas especificaciones. Ninguno de los cuatro artículos ofrecidos contiene esas especificaciones, por lo que la clave no responde literalmente a la pregunta. Enunciado propuesto: «¿Qué artículo de la LCSP regula la aprobación de los pliegos de prescripciones técnicas generales para la Administración General del Estado?». Mantener «Artículo 123» en su índice original y conservar las otras alternativas. La explicación debe indicar que el Consejo de Ministros puede establecer esos pliegos a propuesta del ministro correspondiente y previo informe de la Junta Consultiva de Contratación Pública del Estado. [Lote 048](resultados/048.json)
+- ID 1294. El enunciado proporciona un importe anual, sin aclarar si el contrato especifica un precio total. Propuesta: indicar precio total de 240.000 € sin IVA para la fase inicial y 60.000 € sin IVA por la prórroga. [Lote 049](resultados/049.json)
+- ID 1296. La duración posible supera 48 meses y únicamente se indica un importe anual. Propuesta: precisar precio total de 225.000 € sin IVA para tres años y dos prórrogas anuales de 75.000 € sin IVA cada una. [Lote 049](resultados/049.json)
+- ID 1304. La mención a un contrato ordinario no identifica de forma inequívoca que se pide la garantía ordinaria. Un 5 % complementario permitiría alcanzar también la alternativa de 24.000 €. Propuesta: especificar un contrato administrativo de obras a precio global y preguntar por el importe de la garantía definitiva ordinaria. [Lote 049](resultados/049.json)
+- ID 1307. «Su importe total» puede referirse a la complementaria, de 5.000 €, o a ambas garantías, de 10.000 €. Propuesta: indicar precio global y pedir expresamente el importe conjunto de la garantía definitiva ordinaria y la complementaria máxima. [Lote 049](resultados/049.json)
+- ID 1318. España también pertenece a la Unión Europea. La exención se aplica a empresarios no españoles de la UE o el EEE. Propuesta: identificar a la licitadora como empresa francesa y formular los distractores con el umbral, la clasificación y la obligación de solvencia. [Lote 049](resultados/049.json)
 
 ## Fuentes consultadas
 
@@ -253,6 +271,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:11992E008](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A11992E008>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016M006](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A12016M006>) · 1 pregunta.
 - [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001>) · 6 preguntas.
+- [EUR-Lex, CELEX:62022CJ0266](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0266>) · 2 preguntas.
+- [EUR-Lex, CELEX:62022CJ0652](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0652>) · 2 preguntas.
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
@@ -284,6 +304,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
 - [007057.html](<https://verdragenbank.overheid.nl/en/Treaty/Details/007057.html>) · 1 pregunta.
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
+- [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 2 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 660 preguntas.
@@ -292,6 +313,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
 - [BOE-A-1981-12774](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774>) · 6 preguntas.
 - [BOE-A-1982-11584](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584>) · 1 pregunta.
+- [BOE-A-1982-13818](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-13818>) · 2 preguntas.
 - [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 10 preguntas.
 - [BOE-A-1983-10613](<https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613>) · 7 preguntas.
 - [BOE-A-1985-11672](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672>) · 11 preguntas.
@@ -306,6 +328,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 2 preguntas.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
+- [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 2 preguntas.
 - [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
@@ -314,10 +337,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 1 pregunta.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 5 preguntas.
-- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 1 pregunta.
+- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 5 preguntas.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 1 pregunta.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 279 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 479 preguntas.
 - [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
 - [BOE-A-1987-15279](<https://www.boe.es/buscar/doc.php?id=BOE-A-1987-15279>) · 3 preguntas.
@@ -339,6 +362,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2017-3258](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3258>) · 1 pregunta.
 - [BOE-A-2019-8644](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-8644>) · 1 pregunta.
 - [BOE-A-2021-13032](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-13032>) · 1 pregunta.
+- [BOE-A-2021-6614](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-6614>) · 6 preguntas.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
 - [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
 - [BOE-A-2025-26605](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605>) · 33 preguntas.
@@ -384,6 +408,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [3](<https://www.boe.es/eli/es/lo/1981/04/06/3>) · 1 pregunta.
 - [con](<https://www.boe.es/eli/es/lo/1985/01/18/1/con>) · 1 pregunta.
 - [6](<https://www.boe.es/eli/es/lo/1985/07/01/6>) · 1 pregunta.
+- [(2)](<https://www.boe.es/eli/es/res/2018/07/20/%282%29>) · 9 preguntas.
 - [count-richard-n.-coudenhove-kalergi-and-the-council-of-europe](<https://www.coe.int/en/web/documents-records-archives-information/count-richard-n.-coudenhove-kalergi-and-the-council-of-europe>) · 1 pregunta.
 - [timeline-1948](<https://www.coe.int/en/web/documents-records-archives-information/timeline-1948>) · 2 preguntas.
 - [1972004](<https://www.consilium.europa.eu/cs/documents/treaties-agreements/agreement/?id=1972004>) · 2 preguntas.
@@ -439,6 +464,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [supranational-decision-making-procedures](<https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures>) · 2 preguntas.
 - [08-historical_overview_20160309_en.pdf](<https://www.europarl.europa.eu/meetdocs/2014_2019/documents/deea/dv/08-historical_overview_20160309_/08-historical_overview_20160309_en.pdf>) · 1 pregunta.
 - [EPRS_BRI(2015)563513](<https://www.europarl.europa.eu/thinktank/es/document/EPRS_BRI%282015%29563513>) · 1 pregunta.
+- [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 2 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
 - [paneurope-the-parent-idea-of-a-united-europe](<https://www.international-paneuropean-union.eu/index.php/en/pan-european-union/paneurope-the-parent-idea-of-a-united-europe>) · 1 pregunta.
 - [the-organisation-for-european-economic-co-operation-oeec.html](<https://www.oecd.org/es/about/history/the-organisation-for-european-economic-co-operation-oeec.html>) · 1 pregunta.
