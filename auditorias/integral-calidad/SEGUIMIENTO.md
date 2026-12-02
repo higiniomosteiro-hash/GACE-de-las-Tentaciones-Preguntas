@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3558 de 4104** preguntas activas. Se han aprobado **3407**, bloqueado **151** y reescrito **3118**. Quedan **546** sin doble revisión consolidada.
+Doble revisión consolidada de **3598 de 4104** preguntas activas. Se han aprobado **3445**, bloqueado **153** y reescrito **3156**. Quedan **506** sin doble revisión consolidada.
 
-El registro contiene **95 lotes consolidados**. El último según la cola es el **095**, hasta el ID **4545**.
+El registro contiene **96 lotes consolidados**. El último según la cola es el **096**, hasta el ID **4585**.
 
-El primer lote pendiente de consolidación es el **096** (Unión Europea, Tema 2 · La organización de la Unión Europea (I)) y comienza en el ID **4546**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **097** (Unión Europea, Tema 2 · La organización de la Unión Europea (I)) y comienza en el ID **4586**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -24,8 +24,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [096](en-curso/096-primera-lectura.json) | Primera | 30 de 40 | 4575 | ID 4576 |
-| [096](en-curso/096-segunda-lectura.json) | Segunda | 30 de 40 | 4575 | ID 4576 |
 | [097](en-curso/097-primera-lectura.json) | Primera | 15 de 40 | 4600 | ID 4601 |
 | [098](en-curso/098-primera-lectura.json) | Primera | 10 de 40 | 4635 | ID 4636 |
 
@@ -53,7 +51,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Gestión financiera | 62 | 62 | 0 | 0 | 62 |
 | Identifica el artículo · Recursos humanos | 39 | 36 | 3 | 0 | 36 |
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
-| Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 40 | 0 | 160 | 40 |
+| Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 78 | 2 | 120 | 78 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 0 | 0 | 86 | 0 |
 | RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 0 | 0 | 300 | 0 |
 
@@ -154,6 +152,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [093](resultados/093.json) · 36 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 4236, 4237, 4238, 4239, 4240, 4241, 4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249, 4250, 4251, 4252, 4255, 4256, 4257, 4258, 4259, 4260, 4261, 4262, 4263, 4264, 4266, 4267, 4268, 4269, 4270, 4271, 4272, 4273, 4274.
 - [094](resultados/094.json) · 33 aprobadas, 0 bloqueadas, 33 reescritas. IDs reescritos 4457, 4458, 4460, 4461, 4463, 4467, 4468, 4469, 4470, 4471, 4472, 4474, 4476, 4477, 4478, 4483, 4484, 4485, 4486, 4487, 4489, 4490, 4491, 4495, 4496, 4497, 4498, 4499, 4500, 4501, 4502, 4503, 4504.
 - [095](resultados/095.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4506, 4507, 4508, 4509, 4510, 4511, 4512, 4513, 4514, 4515, 4516, 4517, 4518, 4519, 4520, 4521, 4522, 4523, 4524, 4525, 4526, 4527, 4528, 4529, 4530, 4531, 4532, 4533, 4534, 4535, 4536, 4537, 4538, 4539, 4540, 4541, 4542, 4543, 4544, 4545.
+- [096](resultados/096.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 4546, 4547, 4548, 4549, 4550, 4551, 4552, 4553, 4554, 4555, 4556, 4557, 4558, 4559, 4560, 4561, 4562, 4563, 4564, 4565, 4566, 4567, 4568, 4569, 4570, 4571, 4572, 4573, 4574, 4575, 4577, 4578, 4579, 4580, 4581, 4582, 4583, 4585.
 
 ## Preguntas bloqueadas
 
@@ -308,6 +307,8 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 4253. El artículo 16.3.a también regula la carrera horizontal y es el que define de forma expresa la progresión sin cambio de puesto que invoca la explicación original. El artículo 17 concreta sus reglas de desarrollo. El enunciado genérico permite ambas respuestas. Propuesta: «¿Qué artículo del TREBEP prevé, al regular la carrera horizontal, un sistema de grados, categorías o escalones de ascenso generalmente consecutivo y la valoración de la trayectoria profesional?» Conservar la clave original y su posición. [Lote 093](resultados/093.json)
 - ID 4254. El artículo 16.3.c y d enumera y define las dos modalidades de promoción interna y el artículo 18 regula sus requisitos y selección. La pregunta original no distingue ambos aspectos, por lo que ambos artículos resultan defendibles. Propuesta: «¿Qué artículo del TREBEP exige, para la promoción interna, al menos dos años de servicio activo en el subgrupo inferior o en el grupo si no tiene subgrupos?» Conservar la clave original y su posición. [Lote 093](resultados/093.json)
 - ID 4265. El artículo 76 también regula los cuerpos y escalas al distribuirlos por grupos según titulación. El artículo 75 regula su agrupación, creación, modificación y supresión. La pregunta original no delimita cuál de esos elementos debe identificarse. Propuesta: «¿Qué artículo del TREBEP exige que los cuerpos y escalas de funcionarios se creen, modifiquen y supriman por ley de las Cortes Generales o de las asambleas autonómicas?» Conservar la clave original y su posición. [Lote 093](resultados/093.json)
+- ID 4576. El 35 % es el umbral que debe superarse para bloquear por población cuando se alcanza el mínimo numérico favorable. El enunciado lo presenta como requisito general del bloqueo, pero una propuesta también fracasa por faltar 15 votos favorables. Con las cifras de 2026, los 13 Estados menos poblados representan 43.310.369 de 452.162.974 habitantes (9,58 %). Si votan en contra quedan 14 votos a favor y no se alcanza la mayoría. Propuesta conservando clave e índice: «En la mayoría cualificada ordinaria, si todos los miembros participan, se alcanza el mínimo numérico de votos a favor y al menos cuatro Estados votan en contra, ¿qué porcentaje de población debe superar el bloque contrario para impedir la aprobación por el criterio de población?». [Lote 096](resultados/096.json)
+- ID 4584. El desacuerdo en el Coreper permite elevar un punto al Consejo, pero la práctica oficial también prevé seguir negociando o devolverlo al grupo de trabajo. El original no indica si ya se elevó y la clave da por necesario un paso que es solo una posibilidad. Propuesta conservando clave e índice: «¿Qué tratamiento reciben los asuntos que, tras examinarse en el Coreper, se inscriben como puntos B del orden del día del Consejo?». Explicar que esos puntos requieren debate en el Consejo, que decide sobre el fondo. [Lote 096](resultados/096.json)
 
 ## Fuentes consultadas
 
@@ -366,6 +367,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, dec 1973 101%281%29 oj](<https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf>) · 2 preguntas.
 - [EUR-Lex, dec 1988 591 oj](<https://eur-lex.europa.eu/eli/dec/1988/591/oj/spa/pdf>) · 1 pregunta.
 - [EUR-Lex, dec 2009 882 oj](<https://eur-lex.europa.eu/eli/dec/2009/882/oj/spa>) · 17 preguntas.
+- [EUR-Lex, dec 2009 937 2025-01-01](<https://eur-lex.europa.eu/eli/dec/2009/937/2025-01-01/spa/pdf>) · 11 preguntas.
 - [EUR-Lex, dec 2011 167 oj](<https://eur-lex.europa.eu/eli/dec/2011/167/oj/spa>) · 1 pregunta.
 - [EUR-Lex, reg_del 2025 2152 oj](<https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa>) · 2 preguntas.
 - [EUR-Lex, reg 2002 2195 2022-07-10](<https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es>) · 2 preguntas.
@@ -381,6 +383,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, treaty fusion art_9 sign](<https://eur-lex.europa.eu/eli/treaty/fusion/art_9/sign/eng>) · 1 pregunta.
 - [EUR-Lex, treaty nice sign mlt](<https://eur-lex.europa.eu/eli/treaty/nice/sign/mlt>) · 1 pregunta.
 - [EUR-Lex, treaty sea art_2 sign](<https://eur-lex.europa.eu/eli/treaty/sea/art_2/sign>) · 1 pregunta.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/2015-12-25/spa/pdf>) · 22 preguntas.
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa>) · 5 preguntas.
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa/pdf>) · 2 preguntas.
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_14/oj/spa>) · 1 pregunta.
@@ -390,6 +393,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es>) · 81 preguntas.
 - [EUR-Lex, treaty tfeu_2012 pro_36 oj](<https://eur-lex.europa.eu/eli/treaty/tfeu_2012/pro_36/oj/spa>) · 2 preguntas.
 - [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2015-12-25/spa/pdf>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2020-02-01/spa/pdf>) · 15 preguntas.
 - [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_235/oj/spa>) · 7 preguntas.
 - [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_236/oj/spa>) · 2 preguntas.
 - [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_283/oj/spa>) · 1 pregunta.
@@ -501,6 +505,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32002R2195](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32002R2195>) · 3 preguntas.
+- [EUR-Lex, CELEX:32009D0878](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32009D0878>) · 4 preguntas.
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
 - [EUR-Lex, CELEX:32021D0856](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32021D0856>) · 1 pregunta.
 - [EUR-Lex, CELEX:61996CJ0360_SUM](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM>) · 20 preguntas.
@@ -511,6 +516,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, OJ:L_202601665](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=OJ%3AL_202601665>) · 1 pregunta.
 - [EUR-Lex, CELEX:11957E004](<https://eur-lex.europa.eu/legal-content/ET/TXT/?uri=CELEX%3A11957E004>) · 1 pregunta.
 - [EUR-Lex, OJ:C:2010:009E:0067:0068:ES:PDF](<https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2010%3A009E%3A0067%3A0068%3AES%3APDF>) · 1 pregunta.
+- [EUR-Lex, cellar:9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01/DOC_4](<https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4>) · 6 preguntas.
 - [4301863](<https://eur-lex.europa.eu/summary/ES/4301863>) · 1 pregunta.
 - [legissum:l33501](<https://eur-lex.europa.eu/summary/ES/legissum%3Al33501>) · 1 pregunta.
 - [european-council_es](<https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-council_es>) · 1 pregunta.
@@ -770,6 +776,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-B-2026-29314](<https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29314>) · 1 pregunta.
 - [BOE-T-1981-4524](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524>) · 2 preguntas.
 - [BOE-T-1992-17448](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448>) · 1 pregunta.
+- [L00001-00002.pdf](<https://www.boe.es/doue/2025/2427/L00001-00002.pdf>) · 1 pregunta.
 - [20260312](<https://www.boe.es/eli/es-an/l/2023/06/07/5/con/20260312>) · 2 preguntas.
 - [(1](<https://www.boe.es/eli/es/a/1982/07/14/(1>) · 1 pregunta.
 - [(1)](<https://www.boe.es/eli/es/ai/2011/03/25/%281%29>) · 1 pregunta.
@@ -833,9 +840,17 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [euro-summit](<https://www.consilium.europa.eu/en/european-council/euro-summit/>) · 1 pregunta.
 - [how-the-european-council-works](<https://www.consilium.europa.eu/en/european-council/how-the-european-council-works/>) · 1 pregunta.
 - [language-policy](<https://www.consilium.europa.eu/es/about-site/language-policy/>) · 1 pregunta.
+- [ecofin](<https://www.consilium.europa.eu/es/council-eu/configurations/ecofin/>) · 1 pregunta.
+- [council-meetings-explained](<https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/>) · 3 preguntas.
 - [european-council-and-council-of-the-eu-what-s-the-difference](<https://www.consilium.europa.eu/es/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/>) · 1 pregunta.
+- [qualified-majority](<https://www.consilium.europa.eu/es/council-eu/how-does-the-council-vote/qualified-majority/>) · 4 preguntas.
+- [what-is-coreper](<https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/>) · 3 preguntas.
+- [presidency-council-eu](<https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/>) · 2 preguntas.
+- [list-of-presidencies-of-the-council-of-the-european-union](<https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/>) · 3 preguntas.
 - [1985005](<https://www.consilium.europa.eu/es/documents/treaties-agreements/agreement/?docLanguage=en&id=1985005>) · 1 pregunta.
 - [history](<https://www.consilium.europa.eu/es/history/>) · 6 preguntas.
+- [history](<https://www.consilium.europa.eu/es/history/?taxonomyId=6b7901c5-1094-4713-add8-3364400eee98>) · 1 pregunta.
+- [16](<https://www.consilium.europa.eu/es/meetings/gac/2026/06/16/>) · 4 preguntas.
 - [moldova](<https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/moldova/>) · 1 pregunta.
 - [ukraine](<https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/ukraine/>) · 1 pregunta.
 - [albania](<https://www.consilium.europa.eu/es/policies/albania/>) · 2 preguntas.
