@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3081,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones exponen un ámbito completo de prohibición y comparan clases parecidas.",
+    "fuente": "CE 26 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 26, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a26",
+    "revision1": "El precepto prohíbe los Tribunales de Honor en la Administración civil y las organizaciones profesionales. Ni la suplencia judicial ni la vía de recurso administrativo son criterios del artículo.",
+    "revision2": "El precepto identifica una clase de órgano y dos ámbitos de prohibición. Los tribunales militares, los órganos de revisión administrativa y la suplencia judicial son figuras diferentes y se descartan por categoría.",
+    "huella": "d59b6a69f40f931846ec45c6645030529837cf5ffd5f9c64975989181199390a"
+  },
+  {
+    "id": 3082,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acota la pregunta al instrumento económico y mantiene cuatro fórmulas de pensiones.",
+    "fuente": "CE 50 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 50, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a50",
+    "revision1": "La suficiencia económica se garantiza mediante pensiones adecuadas y periódicamente actualizadas. La Constitución no fija cuantía invariable, pensión idéntica por cotización ni supresión de servicios.",
+    "revision2": "Las pensiones aseguran la suficiencia durante la tercera edad. Una cuantía fija niega la actualización, la equiparación por cotizaciones no está allí y suprimir servicios sociales contradice el mandato paralelo de promover el bienestar.",
+    "huella": "47e51ce54fcd7cbb034c475bbd1f3b6044dc1e3b35457549e8fbe1f2ebfbda5b"
+  },
+  {
+    "id": 3083,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue la medida forzosa del acuerdo voluntario y cruza autoridad y motivación.",
+    "fuente": "CE 22.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | LO 1/2002, arts. 17 y 38 (https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852) | BOE, CE art. 22.4, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22 y BOE, LO 1/2002 art. 38.1, https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a38",
+    "revision1": "La disolución o suspensión impuesta precisa resolución judicial motivada. La disolución voluntaria se rige por la propia ley de asociación. Alcaldía, otras asociaciones y órdenes administrativas no sustituyen al juez.",
+    "revision2": "La imposición de una disolución o suspensión requiere resolución judicial motivada. La disolución voluntaria por los propios socios es un supuesto diferente. El alcalde, otra asociación y una autoridad administrativa carecen de la potestad judicial preguntada.",
+    "huella": "c3fe5ead350c486059b6c72405c1530bf84c4461cb14a194dd864aef36af034f"
+  },
+  {
+    "id": 3084,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Incluye diferencias relativas a cuándo y a quién alcanza la igualdad.",
+    "fuente": "CE 32.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 32.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a32 y BOE, CE art. 32.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a32",
+    "revision1": "La igualdad jurídica de ambos es plena; no depende del consentimiento de un juez ni de la edad comparada, y la ley regula las condiciones del matrimonio.",
+    "revision2": "La igualdad jurídica plena es la condición del reconocimiento constitucional. La edad puede regularse legalmente pero no crea primacía entre cónyuges. La autorización judicial y la exclusión de la ley tampoco constituyen la regla del primer apartado.",
+    "huella": "e6560df2b964f22e0eed783c13eda2cdfcfadef301e6535cb0c8ac86d681952f"
+  },
+  {
+    "id": 3085,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece combinaciones de estructura y funcionamiento con la misma redacción.",
+    "fuente": "CE 36 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 36, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a36",
+    "revision1": "El precepto exige democracia tanto en la estructura interna como en su funcionamiento. Reserva legal y tutela administrativa no reemplazan ese mandato.",
+    "revision2": "La exigencia democrática alcanza estructura y funcionamiento. La reserva de ley para sus peculiaridades no habilita al Gobierno, al Parlamento mediante autorización ni a una Administración tutelante a sustituir esa exigencia.",
+    "huella": "a60146de468875a7506fdbc3bb6170d5fa98792bc30403bef738e04606ae7992"
+  },
+  {
+    "id": 3086,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara fórmulas de protección próximas y evita que solo la clave hable de proteger.",
+    "fuente": "CE 39.1–4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 39.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 y BOE, CE art. 39.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39",
+    "revision1": "El mandato familiar reúne protección social, económica y jurídica. La protección de menores y los deberes de los padres se tratan en otros apartados y no sustituyen el encargo general.",
+    "revision2": "La disposición impone la protección de la familia en tres planos. El tercero del mismo artículo mantiene deberes parentales de asistencia. Prohibir la protección del menor o definir un modelo residencial único contradice el objeto de la norma y se descarta fácilmente.",
+    "huella": "6149d5f34b5425207762533eb7b97eee07aae6303672ff3133177078bbc4ed00"
+  },
+  {
+    "id": 3087,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cruza carácter potestativo, motivación y autorización de modo paralelo.",
+    "fuente": "LO 3/1981, arts. 17.1 y 17.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 17.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete y BOE, LO 3/1981 art. 17.3, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete",
+    "revision1": "Mala fe y falta de fundamento son causas potestativas de rechazo, sin sentencia ni acuerdo parlamentario. La decisión de rechazo debe constar motivadamente por escrito.",
+    "revision2": "Rechazar por mala fe o falta de fundamento es una facultad. El escrito motivado pertenece a la regla general de rechazo del apartado primero. No se precisa condena penal ni conformidad parlamentaria y no toda queja inicia investigación.",
+    "huella": "9c4950b73052712ef8f7bcca0ca9cc123e5c3ef9dca1894e9ee39c07c325693a"
+  },
+  {
+    "id": 3088,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica las libertades sin antecedente externo y presenta listas de extensión semejante.",
+    "fuente": "CE 20.1 y 20.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 20.4, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 y BOE, CE art. 18.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18",
+    "revision1": "Honor, intimidad, imagen y protección de juventud e infancia son los límites especialmente nombrados, además del respeto a los derechos y leyes del título. Intereses económicos o propiedad no componen la enumeración especial.",
+    "revision2": "La enumeración destacada reúne los derechos de la personalidad y la protección de juventud e infancia. Las demás opciones no pertenecen a esa lista. El enunciado alude a unas libertades sin antecedente y las opciones falsa ideológica, patrimonial y económica contrastan demasiado con la clave.",
+    "huella": "72919e9d7638f829328d498cd9b5f6e057bd5449477b38cf19e245dd49c8cb3a"
+  },
+  {
+    "id": 3089,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclara que puede faltar una medida adecuada o una explicación, sin hacer de ambas carencias un requisito acumulativo.",
+    "fuente": "LO 3/1981, art. 30.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 30.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta y BOE, LO 3/1981 art. 30.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta",
+    "revision1": "La elevación de antecedentes y recomendaciones corresponde al ministro o autoridad administrativa máxima si la autoridad no adopta la medida o no justifica su negativa. Ni dictamen consultivo ni ejecución judicial son trámites de esa regla.",
+    "revision2": "La segunda fase consiste en elevar al ministro del departamento o a la máxima autoridad administrativa antecedentes y recomendación. Falta de medida adecuada y falta de motivos son supuestos alternativos. El informe parlamentario es posterior si persiste la falta de justificación y no hace vinculante la recomendación.",
+    "huella": "1bae7782217f7009b5ff153678cba90411e4a733a94611cc7855ab60cae4cf70"
+  },
+  {
+    "id": 3090,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones describen combinaciones de fundación, afiliación y autonomía sindical.",
+    "fuente": "CE 28.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 28.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28",
+    "revision1": "Se protege fundar sindicatos y elegir a cuál afiliarse. El artículo admite confederaciones, impide afiliación obligatoria y no condiciona la fundación a aprobación gubernamental.",
+    "revision2": "La facultad de fundación y la elección de sindicato son el contenido recogido por la clave. La afiliación forzada lo contradice y las organizaciones pueden constituir confederaciones. La norma no exige aprobación gubernativa general.",
+    "huella": "3fd9febacf15919e1683a4750c9dea762bd0d097296757db97714d81656c9b82"
+  },
+  {
+    "id": 3091,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara instrumento normativo y límite material sin usar tres distractores de una misma clase.",
+    "fuente": "CE 53.1 y 81.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 53.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "revision1": "La regulación del ejercicio se reserva a ley respetuosa del contenido esencial. El reglamento sin ley, una decisión singular o una orden interna no satisfacen esa reserva.",
+    "revision2": "La ley es la fuente de regulación y está obligada a respetar el contenido esencial. Disposición interna, decisión singular y reglamento autónomo eluden la reserva. La clave es la única opción que enuncia una garantía sustantiva y sobresale por extensión.",
+    "huella": "a9ddacafee98e5c2dee64cefa4825749268286b6a58e30111931d65714fa132f"
+  },
+  {
+    "id": 3092,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide el alcance completo de la encomienda y distingue prevención y provisión de servicios.",
+    "fuente": "CE 43.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 43.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
+    "revision1": "La tarea incluye organizar y tutelar la salud pública con prevención y prestaciones y servicios. Las otras opciones quitan prevención o la reservan a privados.",
+    "revision2": "El mandato combina la dimensión preventiva con prestaciones y servicios. Las tres alternativas falsean el mismo extremo al excluir la prevención pública y se pueden equiparar por descarte. La ley queda encargada de fijar los derechos y deberes.",
+    "huella": "f1b8f78148f0cdfbff53b4dc86993d472288104ede90c9a2ea7665aae0b3c0e7"
+  },
+  {
+    "id": 3093,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa cuatro objetivos juveniles institucionalmente posibles y de alcance comparable.",
+    "fuente": "CE 48 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 48, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a48",
+    "revision1": "Deben promover condiciones para la participación libre y eficaz de la juventud en los cuatro ámbitos de desarrollo. Ni el poder legislativo exclusivo ni la exclusión por edad derivan del precepto.",
+    "revision2": "El objetivo es una participación activa y libre de la juventud en cuatro planos. La exclusión de jóvenes o el monopolio legislativo son extremos incompatibles con la regla y dejan aislada la respuesta por longitud y orientación.",
+    "huella": "1bbca6b9ac37acf5c23fdfbf6c5c323818f390dc5a7b7aebcad1f485cade5f13"
+  },
+  {
+    "id": 3094,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta cuatro formas de defensa institucional de derechos y sus facultades.",
+    "fuente": "CE 54 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | LO 3/1981, art. 1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, CE art. 54, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 y BOE, LO 3/1981 art. 1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aprimero",
+    "revision1": "El Defensor se designa para defender derechos del título I y puede supervisar la Administración. El impulso penal y la sustitución judicial son funciones ajenas.",
+    "revision2": "La designación persigue defender derechos del título I. La supervisión administrativa es un medio para ese cometido. Dirección penal, potestad reglamentaria y sustitución de jueces corresponden a funciones distintas o inexistentes.",
+    "huella": "94ed2813789bd81e07262954d90bf14e8e18c914ddf6cde919aed06e225614fc"
+  },
+  {
+    "id": 3095,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Plantea cuatro criterios para delimitar la igualdad jurídica de los hijos.",
+    "fuente": "CE 39.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 39.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 y BOE, CE art. 39.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39",
+    "revision1": "La protección de los hijos incluye igualdad con independencia de filiación. El estado civil de las madres es otra regla, y la igualdad no se limita a enseñanza pública o a nacer en España.",
+    "revision2": "La filiación no distingue el trato legal de los hijos. El estado civil se menciona como independiente de la protección de las madres. Centros docentes y territorio de nacimiento son limitaciones que el precepto no contiene.",
+    "huella": "98213c7d583b15ae09c8d0de7a550579566f5497e86fbf1f29a502bf32f6c2e1"
+  },
+  {
+    "id": 3096,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Varia la enumeración por materias próximas y menciona expresamente las causas en la explicación.",
+    "fuente": "CE 32.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 32.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a32",
+    "revision1": "El artículo incluye formas, edad, capacidad, derechos y deberes, y las causas de separación o disolución y efectos. La ley no se limita a ceremonia o sanciones.",
+    "revision2": "La remisión incluye formas, edad y capacidad, posición de los cónyuges y causas y efectos de separación y disolución. Ceremonia, denominación y sanciones no ofrecen inventarios comparables y se excluyen al pedir el elenco completo.",
+    "huella": "46ee2ae8ae332ee7e1a22840b5a6c6cc25683aaf96a44193c423692dd981350e"
+  },
+  {
+    "id": 3097,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara pares de principios constitucionales reales distinguiéndolos por su ubicación.",
+    "fuente": "CE 10.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 10.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10",
+    "revision1": "Dignidad y derechos inviolables inherentes son dos fundamentos, junto a libre desarrollo, respeto a la ley y a derechos ajenos. El precepto no enumera potestades judiciales, supremacía de reglamentos o igualdad económica absoluta.",
+    "revision2": "El art. 10.1 enuncia más fundamentos además de dignidad y derechos inviolables. No atribuye primacía reglamentaria ni legislación a los jueces, y la igualdad económica absoluta no es su fórmula. La clave se distingue también por identificar un listado abierto.",
+    "huella": "9fabcea9bf3fddbfb468727e0d3d36799e4bdbf40e7909be90789568d3b28ad7"
+  },
+  {
+    "id": 3098,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acota la materia y contrapone instrumentos jurídicos comparables.",
+    "fuente": "CE 10.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 10.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10",
+    "revision1": "La interpretación recurre a la Declaración Universal y tratados y acuerdos de la materia ratificados por España. Reglamentos UE, costumbres y jurisprudencia anterior no identifican esa cláusula.",
+    "revision2": "La Declaración Universal y los tratados y acuerdos ratificados sobre la materia cumplen un papel interpretativo. La antigüedad de una sentencia, la territorialidad de una ordenanza y la naturaleza de reglamento europeo no son el criterio de este apartado. La explicación incorpora la pertinencia material omitida en la opción breve.",
+    "huella": "fbecb30fdc1733c3bfb44f91189d337830b73563697842ca74c073a61e39bcf8"
+  },
+  {
+    "id": 3099,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta cuatro criterios de países elegibles para concertar un tratado.",
+    "fuente": "CE 11.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 11.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11",
+    "revision1": "La habilitación de tratados alcanza a países iberoamericanos y a los vinculados particularmente con España. No es regla de reconocimiento automático ni se acota a la UE.",
+    "revision2": "Se permite concertar tratados con países iberoamericanos y con aquellos que hayan tenido o tengan particular vinculación con España. No hay reconocimiento automático general ni una reserva a miembros de la Unión. La Constitución contempla además la conservación de la nacionalidad de origen en ciertos casos.",
+    "huella": "54177fcb3c8b7235130d2449342bb9f490f3efe2199d9480a169daffa7ac9805"
+  },
+  {
+    "id": 3100,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene formato equivalente y contrapone criterios normativos al orden público.",
+    "fuente": "CE 16.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 16.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 y BOE, CE art. 16.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16",
+    "revision1": "El límite recae en las manifestaciones y exige necesidad para mantener el orden público protegido por ley. No cabe obligar a declarar creencias ni derivar el límite de opinión mayoritaria.",
+    "revision2": "El orden público protegido por ley funciona como límite necesario de las manifestaciones. El apartado segundo preserva frente a la obligación de declarar convicciones, y registro y creencias mayoritarias no son criterios constitucionales.",
+    "huella": "3e4ab9922cc2609f87f05f1dcc9afb6158f67f81c58811d243acc54b1c4acaf5"
+  },
+  {
+    "id": 3101,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta ley, reglamento y garantías constitucionales como combinaciones del mismo supuesto.",
+    "fuente": "CE 17.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, CE art. 17.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17",
+    "revision1": "La privación exige simultáneamente garantías del propio artículo y supuestos y forma legales. Forma verbal, servicio privado y resolución administrativa genérica no satisfacen esos requisitos acumulados.",
+    "revision2": "La privación de libertad exige las garantías del propio artículo y la previsión legal tanto del caso como de la forma. Una decisión verbal, una orden administrativa genérica o un acuerdo empresarial no satisfacen ese doble control.",
+    "huella": "dec2e8530a5288c2597b2aaee292ca2a75eba443cfd426960ad5d77897504f03"
+  },
+  {
+    "id": 900001,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Identifica la convocatoria y pregunta por el mínimo, con cuatro plazos comparables.",
+    "fuente": "LO 3/1981, art. 2.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 2.4, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo",
+    "revision1": "La convocatoria del Pleno tras propuesta tiene al menos diez días. Cinco no alcanza el mínimo, quince lo supera y veinte es también el máximo de ratificación senatorial.",
+    "revision2": "El plazo inferior vedado después de la propuesta es de diez días para la convocatoria del Pleno del Congreso. Quince y veinte pueden quedar dentro del margen, pero no son su umbral. Veinte días es la cifra del máximo de la ratificación en el Senado.",
+    "huella": "9da29498f020c856e26ab96ba3959e1c4c6fe51e98cfd598585fd3ed5d445263"
+  },
+  {
+    "id": 900002,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La etapa inicial de la elección queda claramente diferenciada.",
+    "fuente": "LO 3/1981, art. 2.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 2.4, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo y BOE, LO 3/1981 art. 2.5, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo",
+    "revision1": "El Senado dispone de hasta veinte días para ratificar por tres quintos tras la votación del Congreso. Diez es el mínimo de la fase de propuesta al Congreso; quince y treinta no son máximos de ratificación.",
+    "revision2": "La ratificación inicial ha de producirse en veinte días tras la elección del Congreso. Diez es el mínimo relativo a un paso previo. Quince y treinta carecen de apoyo como límite máximo de esta ratificación.",
+    "huella": "99a7cccbaac352b36dcc74322f87cb6562f503ca781fe9915ab33d3a2abf4687"
+  },
+  {
+    "id": 900003,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Define la falta de las mayorías de designación como presupuesto del plazo.",
+    "fuente": "LO 3/1981, art. 2.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 2.5, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo",
+    "revision1": "La Comisión Mixta formula propuestas sucesivas en un máximo de un mes si no se alcanzan las mayorías. Quince días puede bastar en la práctica sin ser el máximo y dos o tres meses lo superan.",
+    "revision2": "Tras no alcanzarse las mayorías, la Comisión formula propuestas sucesivas en un mes como máximo. Las otras opciones ofrecen lapsos próximos. La ley prevé otro umbral de ratificación senatorial solo para las nuevas propuestas.",
+    "huella": "724d1ee2475d987853511a77f0b888df7780c6b967e6a4504b55a8c16b671c5e"
+  },
+  {
+    "id": 900004,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Crea un supuesto de propuesta de adjuntos y compara instancias parlamentarias plausibles.",
+    "fuente": "LO 3/1981, arts. 2.6 y 8.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 2.6, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo y BOE, LO 3/1981 art. 8.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo",
+    "revision1": "La Comisión Mixta vuelve a reunirse y presta conformidad previa. Los adjuntos son nombrados por el Defensor, sin conformidad del Gobierno ni de órganos jurisdiccionales.",
+    "revision2": "El Defensor propone los adjuntos y los nombra tras conformidad previa parlamentaria. La Comisión Mixta es el órgano que se vuelve a reunir. Consejo de Ministros y órganos judiciales quedan fuera y se descartan con la sola identificación parlamentaria del titular.",
+    "huella": "236bc35b666f7bf6ed2482ad43ad3762f2a67d24db1cf47f76612e3584b5c3c1"
+  },
+  {
+    "id": 900005,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa órganos parlamentarios de extensión comparable.",
+    "fuente": "LO 3/1981, art. 4.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 4.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#acuao y BOE, LO 3/1981 art. 4.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#acuao",
+    "revision1": "El juramento o promesa se presta ante las Mesas de las dos Cámaras reunidas conjuntamente. No basta el Congreso ni intervienen Rey o presidencia del Gobierno.",
+    "revision2": "La toma de posesión se realiza con juramento o promesa ante las Mesas de las dos Cámaras reunidas. Las presidencias acreditan el nombramiento, pero esa función no identifica la reunión de toma de posesión. El Rey y el Gobierno no intervienen en ella.",
+    "huella": "11f9580fc6bc230e87bebee6ddf5aaedaab02b7225ed5f48969b6d71878c341d"
+  },
+  {
+    "id": 900006,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Mantiene las respuestas como parejas de titulares de órganos públicos.",
+    "fuente": "LO 3/1981, art. 4.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 4.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#acuao y BOE, LO 3/1981 art. 4.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#acuao",
+    "revision1": "El nombramiento se acredita con las firmas de quienes presiden Congreso y Senado y se publica en el BOE. Los otros pares no reúnen a ambas presidencias parlamentarias.",
+    "revision2": "La acreditación por firmas pertenece a ambas presidencias parlamentarias. El nombramiento no se acredita por firmas del Gobierno, de la Corona o de órganos judiciales. Comparecer ante las Mesas es el requisito de posesión y no el de acreditación.",
+    "huella": "e336e24180496ef412f9e7c6338e1431d02660ee78c372bc37f3db15a1a932a7"
+  },
+  {
+    "id": 900007,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enfrenta categorías por culpabilidad y gravedad, aclarando el criterio de cese.",
+    "fuente": "LO 3/1981, arts. 5.1.5.º y 5.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 5.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto y BOE, LO 3/1981 art. 5.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto",
+    "revision1": "La condena firme debe ser por delito doloso. No se restringe a delitos contra la Administración, ni alcanza cualquier delito leve o solo imprudentes.",
+    "revision2": "La causa requiere una sentencia firme y carácter doloso, no un delito imprudente, un tipo concreto contra la Administración o la mera levedad del delito. En ese caso deciden las Cámaras por la mayoría y el cauce del apartado segundo.",
+    "huella": "01e72224bf63abdc944501cb22fc4f7ba8bf7ef8f936508c9fdd7faa81ed62aa"
+  },
+  {
+    "id": 900008,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Convierte el requisito en una votación hipotética sin anunciar el resultado.",
+    "fuente": "LO 3/1981, arts. 5.1.4.º y 5.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 5.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto y BOE, LO 3/1981 art. 5.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto",
+    "revision1": "Se exigen tres quintos de los componentes de cada Cámara tras debate y audiencia previa. Simple, absoluta y dos tercios son umbrales distintos.",
+    "revision2": "La notoria negligencia está entre las causas que exigen votación de tres quintos de los componentes de cada Cámara. Dos tercios, simple y absoluta alteran el apoyo. El Presidente del Congreso por sí solo cubre otras vacantes.",
+    "huella": "e59dce95ffd4dd884fc1fc9b81c5a7da6a65a6401f0af456028997ebadcf5c5e"
+  },
+  {
+    "id": 900009,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta se refiere al inicio del procedimiento, no a su terminación.",
+    "fuente": "LO 3/1981, arts. 5.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 5.3, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto",
+    "revision1": "Desde la vacante debe iniciarse el nombramiento en un máximo de un mes. Diez días puede ser suficiente sin ser el máximo y dos o seis meses lo exceden.",
+    "revision2": "El mes corre para iniciar el procedimiento desde la vacante. Diez días podría confundirse con la convocatoria tras propuesta, pero esta es una fase posterior. Dos y seis meses exceden la norma.",
+    "huella": "6b640566ad30d0803b2bd311340dfb620f0ec5136377889cda1036c2ee0c10de"
+  },
+  {
+    "id": 900010,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica el supuesto legal de sustitución y aproxima los roles institucionales.",
+    "fuente": "LO 3/1981, art. 5.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 5.4, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquinto y BOE, LO 3/1981 art. 8.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aoctavo",
+    "revision1": "La suplencia interina por muerte, cese o incapacidad corresponde a los adjuntos en su orden. Presidencia del Congreso, Secretaría del Senado y Comisión Mixta no ejercen esas funciones.",
+    "revision2": "La sustitución recae en quienes ocupan las adjuntías siguiendo su orden. Parlamento y Comisión intervienen en otros hitos administrativos y no ejercen esas funciones. La pregunta debe dejar claro qué desencadena la interinidad.",
+    "huella": "51a683ce6fc0e2776150a7501ac6af2b9106f02aef1f6b01ac3e01d1893c8a07"
+  },
+  {
+    "id": 900011,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide la regla y su fundamento, con límites institucionales cercanos.",
+    "fuente": "LO 3/1981, art. 6.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | CE 54 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) | BOE, LO 3/1981 art. 6.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto y BOE, LO 3/1981 art. 1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aprimero",
+    "revision1": "El Defensor actúa con autonomía, criterio propio y sin instrucciones, aunque rinda cuentas a las Cortes. Gobierno, Congreso y Comisión Mixta no pueden impartir mandato.",
+    "revision2": "La obligación de dar cuenta a las Cortes no crea sujeción a su mandato. La autonomía excluye instrucciones del Congreso, de su Comisión Mixta y del Gobierno. La clave expresa un régimen funcional y conserva el deber de rendir cuentas.",
+    "huella": "29eaf245aa8c73a879b29102d8d439acf5fc8a06fd62383e72295da409088126"
+  },
+  {
+    "id": 900012,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta el caso de investigación penal y distintos presupuestos de detención.",
+    "fuente": "LO 3/1981, art. 6.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 6.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto y BOE, LO 3/1981 art. 6.3, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto",
+    "revision1": "Mientras ejerce, la detención o retención fuera de la inviolabilidad solo procede en flagrante delito. Ni solicitud parlamentaria ni orden judicial genérica son las excepciones legales.",
+    "revision2": "Fuera de la inviolabilidad, la flagrancia es el único supuesto de detención o retención mientras se desenvuelve el cargo. Una orden genérica, la solicitud gubernamental y el parecer de la Comisión no son sustitutivos. El aforamiento penal es una garantía distinta.",
+    "huella": "9e3e24601bfb5810b2d2b0f20925f4f5c3e78c846b7d9a1ef39972543236dc53"
+  },
+  {
+    "id": 900013,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Da cuatro órganos jurisdiccionales de campo penal y de formato equivalente.",
+    "fuente": "LO 3/1981, art. 6.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 6.3, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asexto",
+    "revision1": "El enjuiciamiento corresponde a la Sala de lo Penal del Tribunal Supremo. Audiencia Nacional, Tribunal Constitucional y tribunal superior autonómico no ejercen ese aforamiento.",
+    "revision2": "La competencia exclusiva se sitúa en la Sala de lo Penal del Tribunal Supremo. Audiencia Nacional y TSJ pueden ser distractores de competencia penal, pero el TC carece de ella y se descarta sin aplicar la ley del Defensor.",
+    "huella": "4c6944c0b861c56e010f39e9a1b50055bdb022648ba58ecfb473be64c9f8fd5b"
+  },
+  {
+    "id": 900014,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Separa el plazo máximo desde el nombramiento de la prohibición de tomar posesión sin cesar.",
+    "fuente": "LO 3/1981, art. 7.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 7.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aseptimo y BOE, LO 3/1981 art. 7.3, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aseptimo",
+    "revision1": "Hay dos condiciones: diez días siguientes al nombramiento y antes de posesión. Cinco puede resultar oportuno, quince y veinte rebasan el plazo, y ninguno cambia el deber de cese previo.",
+    "revision2": "Los diez días se cuentan desde el nombramiento. Cesación y cumplimiento antes de posesión son condiciones acumulativas. Cinco, quince y veinte días son cantidades comparables y no pertenecen a este régimen.",
+    "huella": "65ca24b83293dcaf1d42f627638a2bddab9e0ff260533f4c01072c056b5e9f3d"
+  },
+  {
+    "id": 900015,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece afirmativa y negativa breves y dos condiciones administrativas plausibles.",
+    "fuente": "LO 3/1981, art. 10.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 10.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez y BOE, LO 3/1981 art. 10.3, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez",
+    "revision1": "Una autoridad no puede formular quejas sobre materias de su propia competencia. Autorización del Gobierno o ser funcionario de carrera no dispensan la restricción.",
+    "revision2": "La restricción concierne a la autoridad que actúa como tal y a materias de su propia competencia, pese a la amplia regla de acceso por interés legítimo. No cambia por ser personal de carrera ni por obtener permiso gubernamental.",
+    "huella": "aefbdbfc9ea52a5eae4718ffba3bbd50d3516d98f230fb0af5d628fb3a38fc08"
+  },
+  {
+    "id": 900016,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso de asociación exige aplicar el concepto de persona jurídica e interés legítimo.",
+    "fuente": "LO 3/1981, art. 10.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 10.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez",
+    "revision1": "Pueden dirigirse personas naturales y jurídicas que invoquen interés legítimo; no es necesario revestir una forma mercantil o ser Administración. El apartado 3 excluye autoridades en su propia competencia.",
+    "revision2": "El interés legítimo permite acudir tanto a personas físicas como jurídicas. La naturaleza pública o la cotización bursátil no son requisitos. La nacionalidad y la edad figuran como circunstancias no impeditivas y no definen la personalidad jurídica.",
+    "huella": "dc21f875e801adf8aae01de3ab7eb2bf88c6993e9ffa4020b0bb4f36a1bc23f1"
+  },
+  {
+    "id": 900017,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrapone continuidad con dos interrupciones limitadas y el sí y no de la misma longitud.",
+    "fuente": "LO 3/1981, art. 11.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 11.1, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aonce y BOE, LO 3/1981 art. 11.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aonce",
+    "revision1": "Disolución, falta de reunión o expiración del mandato no suspenden su actividad. En esas situaciones se dirige a las Diputaciones Permanentes sin autorización gubernamental.",
+    "revision2": "La expiración del mandato no afecta a la continuidad, incluidos los nuevos escritos. La relación temporal con las Cámaras se ejerce a través de las Diputaciones Permanentes. Ni el Gobierno ni la constitución de las nuevas Cámaras son condiciones.",
+    "huella": "9bdb2767c62930ef11a5a0b94d7c18e87e847583c9fa026e0b6fc6094121d397"
+  },
+  {
+    "id": 900018,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Expresa los cuatro modelos con relación orgánica y capacidad de colaboración.",
+    "fuente": "LO 3/1981, art. 12.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 12.2, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adoce y BOE, Ley 36/1985 art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210#a2",
+    "revision1": "Los órganos autonómicos similares coordinan funciones con el Defensor, que puede pedir su cooperación. Ni jerarquía ni competencia excluyente figuran en la regla.",
+    "revision2": "Coordinar funciones no equivale a dependencia orgánica ni a exclusión competencial. La ley permite solicitar cooperación y concretarla mediante acuerdos. No establece una incomunicación entre instituciones.",
+    "huella": "9e4092a0bf446e66c4654d72370a263800a1fbfcb0c578741c821c116e9e0649"
+  },
+  {
+    "id": 900019,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Presenta parejas de autoridades plausibles del ámbito de Justicia.",
+    "fuente": "LO 3/1981, art. 13 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325) | BOE, LO 3/1981 art. 13, https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atrece",
+    "revision1": "La queja sobre funcionamiento de la Justicia se dirige al Ministerio Fiscal o se traslada al CGPJ según tipo. Ni Hacienda, Abogacía estatal ni Tribunal de Cuentas ejercen esa investigación.",
+    "revision2": "El Ministerio Fiscal puede investigar y el CGPJ recibe los asuntos que corresponden por su clase. Abogacía del Estado, Hacienda y Tribunal de Cuentas no son esos destinatarios. El control de una sentencia no forma parte de este mecanismo.",
+    "huella": "a0b968d1597449d13c03e78db5b311e5f5edf97368f1eac2f0299560da88c25b"
+  }
+]
