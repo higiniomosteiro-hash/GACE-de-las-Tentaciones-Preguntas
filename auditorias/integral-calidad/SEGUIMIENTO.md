@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3132 de 4104** preguntas activas. Se han aprobado **3013**, bloqueado **119** y reescrito **2725**. Quedan **972** sin doble revisión consolidada.
+Doble revisión consolidada de **3172 de 4104** preguntas activas. Se han aprobado **3036**, bloqueado **136** y reescrito **2748**. Quedan **932** sin doble revisión consolidada.
 
-El registro contiene **83 lotes consolidados**. El último según la cola es el **083**, hasta el ID **3540**.
+El registro contiene **84 lotes consolidados**. El último según la cola es el **084**, hasta el ID **3580**.
 
-El primer lote pendiente de consolidación es el **084** (Contratos del Sector Público, Tema 1 · Especial · ¿Quién es quién en el sector público?) y comienza en el ID **3541**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **085** (Contratos del Sector Público, Tema 1 · Especial · ¿Quién es quién en el sector público?) y comienza en el ID **3581**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -20,8 +20,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [084](en-curso/084-primera-lectura.json) | Primera | 12 de 40 | 3552 | ID 3553 |
-| [084](en-curso/084-segunda-lectura.json) | Segunda | 10 de 40 | 3550 | ID 3551 |
 | [085](en-curso/085-primera-lectura.json) | Primera | 10 de 27 | 3590 | ID 3591 |
 
 
@@ -42,7 +40,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
-| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 37 | 3 | 67 | 37 |
+| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 60 | 20 | 27 | 60 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
@@ -137,6 +135,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [081](resultados/081.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 2718, 2719, 2720, 2721, 2722, 2723, 2724, 2725, 2726, 2727, 2728, 2729, 2730, 2731, 2732, 2733, 2734, 2735, 2736, 2737, 2738, 2739, 2741, 2742, 2743, 2744, 2745, 2746, 2747, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756, 2757.
 - [082](resultados/082.json) · 19 aprobadas, 1 bloqueadas, 19 reescritas. IDs reescritos 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2767, 2768, 2769, 2770, 2771, 2772, 2773, 2774, 2775, 2776, 2777.
 - [083](resultados/083.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 3501, 3502, 3503, 3504, 3505, 3506, 3507, 3508, 3509, 3510, 3511, 3512, 3513, 3514, 3515, 3516, 3517, 3518, 3519, 3520, 3521, 3522, 3523, 3524, 3525, 3526, 3527, 3528, 3529, 3530, 3531, 3534, 3536, 3537, 3538, 3539, 3540.
+- [084](resultados/084.json) · 23 aprobadas, 17 bloqueadas, 23 reescritas. IDs reescritos 3541, 3542, 3543, 3544, 3545, 3546, 3547, 3548, 3549, 3550, 3554, 3562, 3564, 3566, 3567, 3568, 3569, 3570, 3571, 3574, 3578, 3579, 3580.
 
 ## Preguntas bloqueadas
 
@@ -259,6 +258,23 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 3532. El enunciado afirma fines no mercantiles y que el consorcio está «controlado», sin precisar que los fines tampoco son industriales ni que el control se ejerce sobre la gestión. Sin cumplir 3.3.d también cabe la opción de sector público sin poder adjudicador. Propuesta: especificar personalidad propia, vinculación administrativa, creación para necesidades de interés general sin carácter industrial ni mercantil, control de la gestión por un poder adjudicador y que el Sistema Europeo de Cuentas no lo considera productor de mercado. Conservar la clave y su índice. [Lote 083](resultados/083.json)
 - ID 3533. El supuesto excluye fines comerciales, pero aún admite fines industriales. La expresión «dirección designada» tampoco especifica la mayoría de nombramientos en un órgano de administración, dirección o vigilancia ni establece que se controle su gestión. Propuesta: precisar que el consorcio tiene personalidad propia y se creó para atender necesidades de interés general sin carácter industrial ni mercantil, que la diputación nombra a más de la mitad del órgano de dirección y que el SEC no lo considera productor de mercado. Mantener el literal y el índice de la clave. [Lote 083](resultados/083.json)
 - ID 3535. «Fines generales no mercantiles» no excluye que la entidad se haya creado para necesidades de carácter industrial y «controlado» no identifica control de su gestión. El distractor de sector público sin poder adjudicador sigue siendo posible. Propuesta: especificar personalidad propia, necesidades de interés general carentes de carácter industrial y mercantil, control efectivo de la gestión por las dos Administraciones y clasificación como productor no de mercado por el SEC. Conservar clave literal y posición. [Lote 083](resultados/083.json)
+- ID 3551. Una fundación pública y una mutua son dos personas jurídicas. No bastan por sí solas para constituir una asociación bajo el régimen general, y el supuesto no indica otro régimen ni que se trate de composición sobrevenida. Propuesta: «Dos fundaciones públicas y una mutua colaboradora con la Seguridad Social constituyen válidamente una asociación de derecho privado bajo el régimen general asociativo. ¿Qué categoría tiene según la LCSP?». Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3552. El régimen general exige un acuerdo de al menos tres personas. La personalidad propia de una entidad creada por dos universidades no subsana la falta de una constitución asociativa válida y también es compatible con un consorcio sujeto a otro juicio. Propuesta: «Tres universidades públicas constituyen una asociación de derecho privado con personalidad propia bajo el régimen general asociativo. ¿Cómo se clasifica la asociación conforme al artículo 3 de la LCSP?». Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3553. Las necesidades no industriales todavía pueden ser de carácter mercantil. El carácter de productor de mercado excluye la categoría de Administración Pública, pero no resuelve si el consorcio cumple el fin material del artículo 3.3.d). Propuesta: «Un consorcio con personalidad propia, vinculado a una Administración Pública que controla su gestión, se creó específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil. Tiene la consideración de productor de mercado según el Sistema Europeo de Cuentas. ¿Qué categoría le corresponde en la LCSP?». Conservar la clave y su posición. [Lote 084](resultados/084.json)
+- ID 3555. Satisfacer necesidades no industriales no excluye que sean mercantiles, y la descripción no identifica una misión específica de interés general creada o asumida por la entidad. La calificación de productor de mercado solo resuelve la categoría de Administración Pública. Propuesta: «Una entidad de derecho público con personalidad propia, vinculada a una Administración Pública que controla su gestión, se creó específicamente para atender necesidades de interés general sin carácter industrial ni mercantil. Es productora de mercado según el Sistema Europeo de Cuentas. ¿Cómo se clasifica según la LCSP?». Mantener la clave en su posición. Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3556. La financiación mayoritaria pública y la personalidad se especifican, pero «no mercantiles» deja sin precisar el carácter industrial de las necesidades. Si estas fueran industriales, no habría poder adjudicador por el artículo 3.3.d), ni adscripción al sector público por 3.1.j). Propuesta: añadir «creada específicamente para satisfacer necesidades de interés general que no tienen carácter industrial ni mercantil» y conservar la clave y su posición. Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3557. El enunciado no explicita la personalidad jurídica propia ni excluye el carácter industrial de las necesidades. El nombramiento mayoritario no suple esos requisitos. Propuesta: «Una entidad de derecho privado con personalidad jurídica propia se creó específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil. Un organismo autónomo nombra a más de la mitad de los miembros de su consejo de administración. ¿Qué categoría le corresponde en la LCSP?». Conservar la clave y su posición. [Lote 084](resultados/084.json)
+- ID 3558. El capital público mayoritario integra la sociedad en el sector público, pero el supuesto solo excluye necesidades industriales y deja posible el carácter mercantil. Propuesta: sustituir el objeto por «creada específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil, con gestión controlada por la Administración titular de la mayoría del capital». Mantener la clave en su posición. Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3559. El control de la gestión y la creación con una finalidad general constan. Falta excluir el carácter industrial, y «capital 80 % público» no identifica al partícipe para el artículo 3.1.h). Propuesta: «Una Administración Pública posee directamente el 80 % del capital de una sociedad mercantil y controla su gestión. La sociedad se creó específicamente para atender necesidades de interés general sin carácter industrial ni mercantil. ¿Qué categoría tiene conforme a la LCSP?». Conservar la clave y su índice. [Lote 084](resultados/084.json)
+- ID 3560. Constan la personalidad y la financiación mayoritaria por una fundación pública. La finalidad no mercantil no excluye el carácter industrial de las necesidades. Propuesta: describir a la entidad como «creada específicamente para atender necesidades de interés general sin carácter industrial ni mercantil» y mantener el resto de datos, la clave literal y su posición. Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3561. La entidad se describe como no administrativa, pero falta la personalidad jurídica propia y la falta de carácter mercantil. También debe indicarse que se nombran miembros de un órgano concreto. Propuesta: «Una entidad de derecho privado con personalidad jurídica propia se creó específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil. Una mutua colaboradora con la Seguridad Social nombra a más de la mitad de los miembros de su órgano de dirección. ¿Cómo se clasifica según la LCSP?». Conservar clave y posición. [Lote 084](resultados/084.json)
+- ID 3563. La finalidad no mercantil no descarta el carácter industrial. La alusión a ingresos de mercado tampoco afirma que la entidad sea productora de mercado según el Sistema Europeo de Cuentas, que es el criterio de la explicación. Propuesta: «Una entidad de derecho público con personalidad jurídica propia, vinculada a una autoridad administrativa independiente que controla su gestión, se creó específicamente para atender necesidades de interés general sin carácter industrial ni mercantil. La entidad es productora de mercado según el Sistema Europeo de Cuentas. ¿Qué categoría tiene en la LCSP?». Mantener la clave y su posición. Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3565. El artículo 3.1.e).2.º mide los bienes y derechos de cesión permanente sobre el patrimonio total. El 60 % del «patrimonio permanente» del enunciado puede aludir a una subparte y no acredita la permanencia de la cesión. Propuesta: «El 60 % del patrimonio total de una fundación se compone de derechos que varias entidades públicas empresariales le cedieron con carácter permanente. ¿Qué categoría tiene la fundación según la LCSP?». Conservar la clave literal y su posición. [Lote 084](resultados/084.json)
+- ID 3572. Competir con una actividad industrial no impide que la sociedad tenga también una misión cualificada de interés general. Si además nació o asumió objetivamente esa misión y la universidad controla la gestión, también sería defendible la opción de poder adjudicador. Propuesta: «Una universidad pública posee el 90 % del capital de una sociedad mercantil que se dedica exclusivamente a fabricar y vender productos industriales en el mercado y no tiene encomendada ninguna misión de interés general ajena a esa actividad. ¿Qué categoría tiene la sociedad según la LCSP?». Conservar clave y posición. [Lote 084](resultados/084.json)
+- ID 3573. La actividad mercantil ordinaria puede coexistir con una misión específica de interés general sin carácter industrial ni mercantil. La explicación original presenta la actividad de mercado como exclusión automática. Propuesta: «Una fundación pública posee el 70 % del capital de una sociedad cuyo objeto único es vender productos en el mercado y que no tiene encomendada otra finalidad. ¿Cómo se clasifica la sociedad según la LCSP?». Conservar clave y posición. [Lote 084](resultados/084.json)
+- ID 3575. La forma de fondo estatal sin personalidad solo asegura la inclusión en el sector público. El TACRC ha clasificado al Fondo de Restauración Ecológica y Resiliencia como Administración Pública por el artículo 3.2.b) pese a carecer de personalidad. El enunciado no aporta los datos que permiten excluir ese encuadre. Propuesta: «Una ley estatal crea un fondo sin personalidad jurídica, cuya única función es financiar en condiciones de mercado operaciones industriales y mercantiles. El fondo no tiene encomendada otra misión de interés general. ¿Qué categoría tiene el fondo conforme al artículo 3 de la LCSP?». Conservar «Sector público que no es poder adjudicador» en su posición original. [Lote 084](resultados/084.json)
+- ID 3576. La adscripción autonómica no resuelve la naturaleza, la finalidad, la dependencia ni la financiación del fondo. La interpretación que el TACRC aplicó al FRER se basa en el artículo 3.2.b), que no se limita al sector estatal. El enunciado no permite descartar que el fondo sea Administración Pública. Propuesta: «Una comunidad autónoma constituye un fondo sin personalidad jurídica que se dedica exclusivamente a respaldar operaciones mercantiles a precios de mercado. No tiene encomendada una misión de interés general ajena a esa actividad. ¿Qué categoría tiene el fondo según la LCSP?». Conservar «Sector público que no es poder adjudicador» en su posición original. [Lote 084](resultados/084.json)
+- ID 3577. La naturaleza de fondo y la financiación pública no excluyen la condición de Administración Pública. El TACRC aplicó el artículo 3.2.b) al FRER tras examinar su finalidad, vinculación y financiación, pese a su falta de personalidad. El enunciado no aporta esos datos para elegir una sola opción. Propuesta: «Un fondo público de financiación carece de personalidad jurídica y se destina exclusivamente a financiar ventas industriales en condiciones de mercado, sin otra misión encomendada. ¿En qué categoría de la LCSP se encuadra el fondo?». Conservar «Sector público que no es poder adjudicador» en su posición original. [Lote 084](resultados/084.json)
 
 ## Fuentes consultadas
 
@@ -317,6 +333,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, dec 2011 167 oj](<https://eur-lex.europa.eu/eli/dec/2011/167/oj/spa>) · 1 pregunta.
 - [EUR-Lex, reg_del 2025 2152 oj](<https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa>) · 2 preguntas.
 - [EUR-Lex, reg 2002 2195 2022-07-10](<https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es>) · 2 preguntas.
+- [EUR-Lex, reg 2013 549 2024-09-01](<https://eur-lex.europa.eu/eli/reg/2013/549/2024-09-01/spa/pdf>) · 1 pregunta.
 - [EUR-Lex, reg 2017 1939 oj](<https://eur-lex.europa.eu/eli/reg/2017/1939/oj?locale=es>) · 2 preguntas.
 - [EUR-Lex, reg 2024 1263 oj](<https://eur-lex.europa.eu/eli/reg/2024/1263/oj>) · 1 pregunta.
 - [EUR-Lex, treaty acc_1972 act_1 exl_1](<https://eur-lex.europa.eu/eli/treaty/acc_1972/act_1/exl_1/sign/eng>) · 2 preguntas.
@@ -431,6 +448,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
 - [EUR-Lex, CELEX:32021D0856](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32021D0856>) · 1 pregunta.
+- [EUR-Lex, CELEX:61996CJ0360_SUM](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM>) · 20 preguntas.
+- [EUR-Lex, CELEX:61999CJ0470](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470>) · 4 preguntas.
 - [EUR-Lex, OJ:C:2010:009E:0067:0068:ES:PDF](<https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2010%3A009E%3A0067%3A0068%3AES%3APDF>) · 1 pregunta.
 - [legissum:l33501](<https://eur-lex.europa.eu/summary/ES/legissum%3Al33501>) · 1 pregunta.
 - [eu-enlargement_es](<https://european-union.europa.eu/principles-countries-history/eu-enlargement_es>) · 10 preguntas.
@@ -479,6 +498,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [ANU-L-2026-00000003540](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540>) · 3 preguntas.
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
 - [ANU-M-2004-10036900576.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/M/2004/ANU-M-2004-10036900576.pdf>) · 1 pregunta.
+- [PUB-PB-2022-259.pdf](<https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf>) · 3 preguntas.
 - [A00329-00335.pdf](<https://www.boe.es/boe/dias/1971/01/09/pdfs/A00329-00335.pdf>) · 2 preguntas.
 - [A11098-11166.pdf](<https://www.boe.es/boe/dias/1977/05/20/pdfs/A11098-11166.pdf>) · 1 pregunta.
 - [A28934-28934.pdf](<https://www.boe.es/boe/dias/1978/12/22/pdfs/A28934-28934.pdf>) · 1 pregunta.
@@ -521,7 +541,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2001-24963](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-24963>) · 1 pregunta.
-- [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
+- [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 11 preguntas.
 - [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 186 preguntas.
 - [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
@@ -536,11 +556,11 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2014-3372](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-3372>) · 1 pregunta.
 - [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 26 preguntas.
-- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 43 preguntas.
+- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 51 preguntas.
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
-- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 9 preguntas.
+- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 13 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 675 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 715 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
 - [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
@@ -796,6 +816,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [art_67.html](<https://www.gesetze-im-internet.de/gg/art_67.html>) · 1 pregunta.
 - [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
+- [recurso 0880-2024 (res 1192) 03-10-2024.pdf](<https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%91o%202024/recurso%200880-2024%20%28res%201192%29%2003-10-2024.pdf>) · 3 preguntas.
+- [Recurso 1802-2024 (Res 165) 07-02-2025.pdf](<https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202025/Recurso%201802-2024%20%28Res%20165%29%2007-02-2025.pdf>) · 3 preguntas.
 - [sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100](<https://www.iberley.es/jurisprudencia/sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100>) · 1 pregunta.
 - [2014_01.pdf](<https://www.ief.es/docs/destacados/publicaciones/documentos_trabajo/2014_01.pdf>) · 17 preguntas.
 - [2013_10.pdf](<https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf>) · 4 preguntas.

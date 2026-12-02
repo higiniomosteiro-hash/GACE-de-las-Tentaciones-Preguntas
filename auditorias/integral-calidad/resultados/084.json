@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3541,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que la mayoría corresponde a los derechos de voto de representantes del sector público, con independencia del origen de las donaciones corrientes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.e).3.º, 3.2 y 3.3.b))",
+    "revision1": "La mayoría de votos públicos es criterio autónomo de fundación pública. Las fundaciones públicas integran el sector público y son poderes adjudicadores. En esa condición no son Administraciones Públicas.",
+    "revision2": "La mayoría de votos de representantes del sector público basta para que la fundación integre el sector público y sea poder adjudicador. La financiación corriente privada no la excluye ni la convierte en entidad no adjudicadora. No encaja en las Administraciones públicas del apartado 2. El enunciado ya la califica de pública.",
+    "huella": "00b9d6c528f1e8e4f9593db43c9682d54ddd3e65c5cedc88788e8c81973c1138"
+  },
+  {
+    "id": 3542,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el porcentaje se refiere a bienes y derechos cedidos permanentemente, no a los ingresos anuales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c), 3.1.e).2.º, 3.2 y 3.3.b))",
+    "revision1": "Una universidad pública es entidad del sector público. Su cesión permanente representa más del 50 % del patrimonio y determina la condición de fundación pública. Esta integra el sector público como poder adjudicador, sin asumir la condición de Administración Pública de la universidad.",
+    "revision2": "La universidad pública está en la letra c), y la aportación permanente cubre más de la mitad del patrimonio total. Funda poder adjudicador por la letra b), sin convertir a la fundación en Administración. Quedan descartadas las dos opciones sin condición de adjudicador.",
+    "huella": "0a5aa4ee6610167471ecf9b5c4e9696a4fd9bd50b0cc1fd9c0cbf8ecf989101e"
+  },
+  {
+    "id": 3543,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el hecho que determina el carácter público de la fundación municipal y se distingue la categoría jurídica de la fundación de la del ayuntamiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.a), 3.1.e).1.º, 3.2 y 3.3.b))",
+    "revision1": "Una fundación pública municipal está en el sector público y es poder adjudicador por la letra b). El carácter municipal de sus fines no le atribuye la condición de Administración Pública del ayuntamiento.",
+    "revision2": "Una fundación pública municipal queda en el sector público y es poder adjudicador por atribución expresa. La dependencia del municipio no hace que sea el ayuntamiento. La finalidad cultural no le retira ninguna de las dos primeras condiciones.",
+    "huella": "71100883c0418c4084d0a975c84255b6ea2a1a5f180bace33ae687d47b3a500d"
+  },
+  {
+    "id": 3544,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la regla de aportación pública mayoritaria posterior a la constitución, en una fundación destinada a la investigación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.a), 3.1.e).1.º, 3.2 y 3.3.b))",
+    "revision1": "La LCSP incluye expresamente las fundaciones públicas en el sector público y entre los poderes adjudicadores. El alcance autonómico y la actividad de investigación no las convierten en Administración Pública.",
+    "revision2": "El derecho clasifica la fundación pública como poder adjudicador, con independencia de que investigue. No es Administración por su adscripción autonómica, no queda fuera y tampoco es un ente sin condición adjudicadora.",
+    "huella": "f9112be19e9a11f02d70e47a7a832cc5ae8b84165da560163ac6dda2d4143b0e"
+  },
+  {
+    "id": 3545,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acredita en el supuesto el hecho aludido en la explicación mediante un porcentaje de dotación inicial aportada por organismos autónomos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c), 3.1.e).1.º, 3.2 y 3.3.b))",
+    "revision1": "La dotación mayoritaria conjunta de organismos autónomos cumple el criterio de la letra e).1.º. La fundación es del sector público y es poder adjudicador, pero quienes la constituyen y la fundación no tienen la misma categoría.",
+    "revision2": "El enunciado ya informa que la fundación es pública, lo que basta para la clave. La mera promoción por organismos autónomos no acredita la aportación mayoritaria que afirma la explicación. Tampoco transmite a la fundación la condición administrativa de los promotores.",
+    "huella": "8cfacd7647bbe445ec3111c59c7c101f97faeefd5ac7bc5ac7b304098db02153"
+  },
+  {
+    "id": 3546,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la introducción dirigida al opositor y se delimita la clasificación para la LCSP.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.f), 3.2 y 3.3.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a80 (Real Decreto Legislativo 8/2015, art. 80.4, naturaleza privada de las mutuas)",
+    "revision1": "Una mutua colaboradora es sector público por 3.1.f) y poder adjudicador por 3.3.c). Su naturaleza privada excluye la Administración Pública del art. 3.2.",
+    "revision2": "La mutua colaboradora es una asociación privada que la LCSP incluye en el sector público y como poder adjudicador. Su colaboración en la gestión no la transforma en entidad gestora o servicio común, por lo que las tres categorías alternativas se descartan.",
+    "huella": "2abc3e488eab30b22aaa3bf9fe4a5576c8f526c2160896d69da2abfb166379d8"
+  },
+  {
+    "id": 3547,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia a la mutua que presta asistencia sanitaria de una entidad gestora o un servicio común de la Seguridad Social.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.b), 3.1.f), 3.2 y 3.3.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a80 (Real Decreto Legislativo 8/2015, art. 80.2.a) y 80.4, asistencia y naturaleza privada de las mutuas)",
+    "revision1": "La prestación sanitaria por la mutua no modifica su naturaleza privada. La inclusión expresa de las mutuas descarta las dos categorías sin poder adjudicador.",
+    "revision2": "Prestar asistencia sanitaria en su función colaboradora es una actividad prevista en el art. 80.2.a. La mutua mantiene tanto su inclusión en el sector público como su carácter de adjudicador. Esa prestación no hace que pase a Administración pública.",
+    "huella": "9bb21ed775f206b72a2b027072dafd67e62c243b6345227967ac2667e69a2e05"
+  },
+  {
+    "id": 3548,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incluye la adquisición de equipamiento y se especifica que se pregunta por la categoría subjetiva de la mutua.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.f), 3.2 y 3.3.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a80 (Real Decreto Legislativo 8/2015, art. 80.4, naturaleza privada de las mutuas)",
+    "revision1": "La compra es el contexto y la mutua se clasifica por el art. 3.3.c), con independencia del equipamiento. Es sector público y poder adjudicador. La naturaleza privada de la entidad excluye la categoría de Administración Pública.",
+    "revision2": "La adquisición de equipamiento no cambia la categoría subjetiva. El art. 3.3.c atribuye directamente el carácter adjudicador y el 3.1.f lo integra en el sector público sin convertir a la mutua en Administración.",
+    "huella": "42715b25a3e52b363ac0de572f6d7e9adedf6a5ef763897e339f299eb1b662d7"
+  },
+  {
+    "id": 3549,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica expresamente la estructura asociativa y su carácter privado para distinguirla de una entidad pública con personalidad propia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.e), 3.1.k), 3.2 y 3.3.b) y e)) | https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf#page=114 (BOE, Aclaraciones a la Ley 9/2017, comentario de las asociaciones del art. 3.3.e) | https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a5 (Ley Orgánica 1/2002, art. 5.1 y 5.2)",
+    "revision1": "La asociación se integra en el sector público por 3.1.k) y en los poderes adjudicadores por 3.3.e), puesto que las fundaciones públicas constituyentes son poderes adjudicadores. Ninguna regla del apartado 2 convierte a la asociación en Administración Pública.",
+    "revision2": "Una asociación ordinaria formada por fundaciones públicas integra el sector público y es poder adjudicador como asociación de esas entidades. No figura como Administración. Tener miembros privados en forma fundacional no la excluye, pues todos son fundaciones públicas.",
+    "huella": "0b15f28ff9d336cbcd1eebdc52ab22530fe066ce8d12e53a5a35442fcc5797ee"
+  },
+  {
+    "id": 3550,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la personalidad y composición de la asociación y se diferencia la categoría de sus integrantes y de la nueva entidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.f), 3.1.k), 3.2 y 3.3.c) y e)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a80 (Real Decreto Legislativo 8/2015, art. 80.4, naturaleza privada de las mutuas) | https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a5 (Ley Orgánica 1/2002, art. 5.1 y 5.2)",
+    "revision1": "Las mutuas colaboradoras figuran individualmente en 3.3.c). Si constituyen una asociación, esta es poder adjudicador por 3.3.e) y pertenece al sector público por 3.1.k). Es de derecho privado y no Administración Pública.",
+    "revision2": "El art. 3.3.e atribuye la condición a la asociación de mutuas, al estar éstas en la letra c). La pertenencia de las mutuas al sector público permite aplicar también la letra k). La asociación no se identifica con un servicio común ni con una entidad gestora.",
+    "huella": "cbc3c62b0a1c67a60d11189f92500d4925be3bf13681e5c9f07b29d82f125419"
+  },
+  {
+    "id": 3551,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Una fundación pública y una mutua son dos personas jurídicas. No bastan por sí solas para constituir una asociación bajo el régimen general, y el supuesto no indica otro régimen ni que se trate de composición sobrevenida. Propuesta: «Dos fundaciones públicas y una mutua colaboradora con la Seguridad Social constituyen válidamente una asociación de derecho privado bajo el régimen general asociativo. ¿Qué categoría tiene según la LCSP?». Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.e), f) y k), 3.2 y 3.3.b), c) y e)) | https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a5 (Ley Orgánica 1/2002, art. 5.1 y 5.2)",
+    "revision1": "Una fundación pública y una mutua son poderes adjudicadores por letras diferentes del apartado 3. Su asociación se clasifica por letra e), se integra en el sector público y no entra en el apartado 2.",
+    "revision2": "Una asociación válidamente constituida sólo por fundaciones públicas y mutuas sería poder adjudicador del sector público, sin ser automáticamente Administración. Pero dos personas jurídicas no bastan para constituir la asociación del régimen general. El enunciado no identifica un régimen especial ni aclara si esa es sólo su composición actual. «Ambas PA» también adelanta el dato que debe inferirse.",
+    "huella": "fc93cfbd917e963f25dccfa251094009a62c2682c07f2b3e43b2bd2a226405dc"
+  },
+  {
+    "id": 3552,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El régimen general exige un acuerdo de al menos tres personas. La personalidad propia de una entidad creada por dos universidades no subsana la falta de una constitución asociativa válida y también es compatible con un consorcio sujeto a otro juicio. Propuesta: «Tres universidades públicas constituyen una asociación de derecho privado con personalidad propia bajo el régimen general asociativo. ¿Cómo se clasifica la asociación conforme al artículo 3 de la LCSP?». Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c) y k), 3.2.a) y b), y 3.3.a) y e)) | https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a2 (Ley Orgánica 1/2002, art. 2.6, ejercicio del derecho de asociación por entidades públicas) | https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf#page=114 (BOE, Aclaraciones a la Ley 9/2017, comentario de las asociaciones del art. 3.3.e) | https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a5 (Ley Orgánica 1/2002, art. 5.1 y 5.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a118 (Ley 40/2015, art. 118.1)",
+    "revision1": "Las universidades públicas son Administraciones Públicas a estos efectos y, en consecuencia, poderes adjudicadores. La asociación constituida por ellas es poder adjudicador por 3.3.e); su personalidad privada propia impide atribuirle automáticamente la condición de Administración Pública de sus integrantes.",
+    "revision2": "El enunciado fija dos universidades como únicas creadoras. En el régimen general se necesitan al menos tres personas. La sola personalidad separada de dos fundadoras públicas también puede caracterizar un consorcio, cuya condición de Administración dependería del 3.2.b. Sin precisar la forma válida, la explicación descarta demasiado pronto el distractor de Administración.",
+    "huella": "e5df146cd2287ab2ee42945ca222cabab51cee273c6f200dce3e184a08c4239d"
+  },
+  {
+    "id": 3553,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Las necesidades no industriales todavía pueden ser de carácter mercantil. El carácter de productor de mercado excluye la categoría de Administración Pública, pero no resuelve si el consorcio cumple el fin material del artículo 3.3.d). Propuesta: «Un consorcio con personalidad propia, vinculado a una Administración Pública que controla su gestión, se creó específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil. Tiene la consideración de productor de mercado según el Sistema Europeo de Cuentas. ¿Qué categoría le corresponde en la LCSP?». Conservar la clave y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.d), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a118 (Ley 40/2015, art. 118.1) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La personalidad, la gestión controlada y la condición de productor de mercado constan. Falta excluir el fin mercantil. Si las necesidades son mercantiles, la opción sector público sin poder adjudicador también es defendible. La forma consorcial excluye estar fuera del sector público.",
+    "revision2": "El consorcio está incluido en el sector. El control es vínculo suficiente y ser productor de mercado excluye Administración por 3.2.b. Pero una necesidad de interés general no industrial puede ser mercantil, por ejemplo un servicio, y entonces puede faltar la condición adjudicadora. Con los datos actuales no se descarta la opción de sector sin carácter adjudicador.",
+    "huella": "33ff9fac578ee036590020c1eb8b667286152fc2bd6ead8265a28fedce021637"
+  },
+  {
+    "id": 3554,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia que anticipaba el requisito por los datos que permiten aplicar el artículo y se explicita el criterio del Sistema Europeo de Cuentas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.d), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a118 (Ley 40/2015, art. 118.1) | https://eur-lex.europa.eu/eli/reg/2013/549/2024-09-01/spa/pdf#page=104 (Reglamento UE 549/2013, anexo A, capítulo 3, producción de mercado)",
+    "revision1": "Con personalidad propia, objeto de interés general sin carácter industrial ni mercantil y control de la gestión por la Administración, el consorcio es poder adjudicador por 3.3.d). Como productor de mercado no es Administración Pública por 3.2.b). Sigue en el sector público como consorcio.",
+    "revision2": "El enunciado da por cumplido el art. 3.3.d y el vínculo administrativo. La financiación mayoritaria de mercado excluye Administración y no descarta adjudicador, por lo que las otras dos categorías tampoco proceden. Citar el artículo que atribuye la condición funciona como pista.",
+    "huella": "a67a7cb352412963b6844fbd842f0fe165a68d405f2e014290654bde1904753d"
+  },
+  {
+    "id": 3555,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Satisfacer necesidades no industriales no excluye que sean mercantiles, y la descripción no identifica una misión específica de interés general creada o asumida por la entidad. La calificación de productor de mercado solo resuelve la categoría de Administración Pública. Propuesta: «Una entidad de derecho público con personalidad propia, vinculada a una Administración Pública que controla su gestión, se creó específicamente para atender necesidades de interés general sin carácter industrial ni mercantil. Es productora de mercado según el Sistema Europeo de Cuentas. ¿Cómo se clasifica según la LCSP?». Mantener la clave en su posición. Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.g), 3.2.b) y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470#page=27 (TJUE, Universale-Bau, C-470/99, apartados 54 a 63)",
+    "revision1": "Una entidad pública controlada permanece en el sector público. La financiación de mercado excluye la categoría de Administración Pública en este supuesto. El carácter mercantil de las necesidades sigue abierto y, si concurre, excluye el poder adjudicador, por lo que también es posible la categoría residual.",
+    "revision2": "La entidad de derecho público controlada integra el sector, y ser productora de mercado impide clasificarla por 3.2.b. El supuesto no descarta carácter mercantil de las necesidades ni precisa si las asumió específicamente. Sólo si concurren esos requisitos puede excluirse la alternativa sector público sin poder adjudicador.",
+    "huella": "7a03cf1aaf0ded7cd97b7e61244d8557eafc3e8a0c3d57f0df74d9179220a652"
+  },
+  {
+    "id": 3556,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La financiación mayoritaria pública y la personalidad se especifican, pero «no mercantiles» deja sin precisar el carácter industrial de las necesidades. Si estas fueran industriales, no habría poder adjudicador por el artículo 3.3.d), ni adscripción al sector público por 3.1.j). Propuesta: añadir «creada específicamente para satisfacer necesidades de interés general que no tienen carácter industrial ni mercantil» y conservar la clave y su posición. Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.j), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La Administración es poder adjudicador y aporta la financiación mayoritaria. La entidad privada no es Administración Pública. La finalidad no mercantil no acredita por sí sola el requisito material completo. Según la finalidad industrial y otros vínculos de inclusión, puede no quedar en el sector público o quedar sin la condición de poder adjudicador.",
+    "revision2": "La personalidad y financiación por una Administración cumplen dos elementos. Falta excluir el carácter industrial de las necesidades. La forma privada excluye Administración, pero si la finalidad fuese industrial y no concurriera otra vía de inclusión, sería posible quedar fuera del artículo 3.1.",
+    "huella": "12650364dceeca005856a4e89c4f326284dd933621b9418fd11d8ce331b45be0"
+  },
+  {
+    "id": 3557,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado no explicita la personalidad jurídica propia ni excluye el carácter industrial de las necesidades. El nombramiento mayoritario no suple esos requisitos. Propuesta: «Una entidad de derecho privado con personalidad jurídica propia se creó específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil. Un organismo autónomo nombra a más de la mitad de los miembros de su consejo de administración. ¿Qué categoría le corresponde en la LCSP?». Conservar la clave y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c), 3.1.j), 3.2.a) y 3.3.a) y d))",
+    "revision1": "El organismo autónomo es Administración Pública y poder adjudicador. Nombrar a más de la mitad del consejo cumple el vínculo, pero los datos no acreditan todas las condiciones de la categoría de la clave. En ausencia de personalidad propia o del objeto requerido no se cumple tampoco la vía general del art. 3.1.j).",
+    "revision2": "Nombrar a más de la mitad del consejo por un organismo autónomo acredita un vínculo con un adjudicador. El caso no deja inequívocas la personalidad propia y la naturaleza no industrial de los fines. La forma privada descarta Administración. Quedar dentro o fuera del sector depende de los elementos omitidos.",
+    "huella": "37cfe1eab4c90e7d836d7afd43165fa346faddcabed248a07c2e415046b0de84"
+  },
+  {
+    "id": 3558,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El capital público mayoritario integra la sociedad en el sector público, pero el supuesto solo excluye necesidades industriales y deja posible el carácter mercantil. Propuesta: sustituir el objeto por «creada específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil, con gestión controlada por la Administración titular de la mayoría del capital». Mantener la clave en su posición. Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.h), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La sociedad mercantil no es Administración Pública. Si sus necesidades de interés general son mercantiles, es sector público sin poder adjudicador pese a su control público. Si tampoco son mercantiles, la gestión controlada permite la calificación indicada por la clave.",
+    "revision2": "La sociedad de capital mayoritariamente público integra el sector por la letra h) y no es Administración. Puede prestar una actividad general de carácter mercantil aunque no sea industrial. En ese caso cabría sector público sin poder adjudicador, como distingue una de las opciones.",
+    "huella": "433cf5b1d7b8760f2d88572e86b1e1edc8333fb8c06d69bd9b141e2eaae2aa65"
+  },
+  {
+    "id": 3559,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El control de la gestión y la creación con una finalidad general constan. Falta excluir el carácter industrial, y «capital 80 % público» no identifica al partícipe para el artículo 3.1.h). Propuesta: «Una Administración Pública posee directamente el 80 % del capital de una sociedad mercantil y controla su gestión. La sociedad se creó específicamente para atender necesidades de interés general sin carácter industrial ni mercantil. ¿Qué categoría tiene conforme a la LCSP?». Conservar la clave y su índice.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.h), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La sociedad no es Administración Pública. Con participación cualificada entra en el sector público. El poder adjudicador depende además del carácter de las necesidades. Podría ser solo sector público aunque esté controlada por la Administración.",
+    "revision2": "La participación del 80 % y el control son datos relevantes, pero «público» no determina expresamente quién aporta la participación según la letra h). El carácter no mercantil no excluye por sí solo el industrial. La sociedad podría estar en el sector público sin carácter adjudicador si le falta la finalidad legal.",
+    "huella": "262df2b8593f7d5b72268e3cb9c801ec665ba4c7bbbf38de5c16b865990cf891"
+  },
+  {
+    "id": 3560,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Constan la personalidad y la financiación mayoritaria por una fundación pública. La finalidad no mercantil no excluye el carácter industrial de las necesidades. Propuesta: describir a la entidad como «creada específicamente para atender necesidades de interés general sin carácter industrial ni mercantil» y mantener el resto de datos, la clave literal y su posición. Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.e), 3.1.j), 3.2 y 3.3.b) y d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "Una fundación pública es poder adjudicador y su financiación mayoritaria de la actividad cumple uno de los vínculos del art. 3.3.d). La creación y el objeto material también deben precisarse. No se puede deducir de la financiación por sí sola la categoría de la clave ni la integración por 3.1.j).",
+    "revision2": "Una fundación pública puede aportar el vínculo financiero porque es poder adjudicador y miembro del sector público. La forma privada descarta Administración. Sin excluir el carácter industrial del fin, la descripción no determina la inclusión por 3.1.j ni la condición del 3.3.d.",
+    "huella": "63b41190382f3ca1dd119ebf7dfaa3ef85fc9dec242079040b47e413bcd978cb"
+  },
+  {
+    "id": 3561,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La entidad se describe como no administrativa, pero falta la personalidad jurídica propia y la falta de carácter mercantil. También debe indicarse que se nombran miembros de un órgano concreto. Propuesta: «Una entidad de derecho privado con personalidad jurídica propia se creó específicamente para satisfacer necesidades de interés general sin carácter industrial ni mercantil. Una mutua colaboradora con la Seguridad Social nombra a más de la mitad de los miembros de su órgano de dirección. ¿Cómo se clasifica según la LCSP?». Conservar clave y posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.f), 3.1.j), 3.2 y 3.3.c) y d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La mutua es poder adjudicador. Para aplicar el art. 3.3.d) deben acreditarse personalidad propia, fin específico completo y vínculo mediante la composición del órgano. Designar la dirección y mencionar solo lo no industrial no acreditan por sí solos todos los requisitos.",
+    "revision2": "Una mutua puede proporcionar el vínculo por nombramientos y no es necesario que quien designe sea Administración. El supuesto no asegura personalidad propia, que el fin se asumiera específicamente ni que no sea mercantil. La alternativa de quedar fuera del artículo 3.1 puede sostenerse según lo que falte. «Mutua colaboradora PA» además da el carácter del controlador.",
+    "huella": "cec80846901ebf02ee9f24b7964f51d444390ee48e4cfc1ca701feab9837610f"
+  },
+  {
+    "id": 3562,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la personalidad y el carácter privado de la asociación y se distingue la categoría jurídica de los miembros de la de la asociación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.k), 3.2 y 3.3.a), b) y e)) | https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852#a2 (Ley Orgánica 1/2002, art. 2.6, ejercicio del derecho de asociación por entidades públicas) | https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf#page=114 (BOE, Aclaraciones a la Ley 9/2017, comentario de las asociaciones del art. 3.3.e)",
+    "revision1": "La asociación constituida por Administraciones y una fundación pública pertenece al sector público por 3.1.k) y es poder adjudicador por composición. La categoría de Administración Pública de ciertos socios no se traslada a la asociación privada.",
+    "revision2": "Una asociación ordinaria de Administraciones y fundación pública es asociación de integrantes del sector y de adjudicadores. No se convierte en Administración por el carácter de parte de sus miembros. No procede sector sin adjudicador ni exclusión.",
+    "huella": "c85b52ef182f3a441d0a66ae936c8e8929103552cf02627f6fe40d88960315e6"
+  },
+  {
+    "id": 3563,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La finalidad no mercantil no descarta el carácter industrial. La alusión a ingresos de mercado tampoco afirma que la entidad sea productora de mercado según el Sistema Europeo de Cuentas, que es el criterio de la explicación. Propuesta: «Una entidad de derecho público con personalidad jurídica propia, vinculada a una autoridad administrativa independiente que controla su gestión, se creó específicamente para atender necesidades de interés general sin carácter industrial ni mercantil. La entidad es productora de mercado según el Sistema Europeo de Cuentas. ¿Qué categoría tiene en la LCSP?». Mantener la clave y su posición. Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c), 3.1.g), 3.2.a) y b), y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470#page=27 (TJUE, Universale-Bau, C-470/99, apartados 54 a 63)",
+    "revision1": "La autoridad administrativa independiente es Administración Pública y poder adjudicador. El vínculo permite plantear la condición de poder adjudicador, pero el propósito podría ser industrial. Ingresar fondos de mercado no acredita por sí solo el umbral que invoca la explicación original.",
+    "revision2": "La autoridad independiente es Administración y su control proporciona el vínculo. El sujeto controlado pertenece al sector, y el enunciado ya afirma que no es Administración. Puede encajar como sector no adjudicador porque el supuesto no descarta que su fin tenga carácter industrial o que no haya sido específicamente encomendado.",
+    "huella": "0beb90c9e29df69014d0e94786f724dc63dbe58b24b73eadd3b9ac9073bc041b"
+  },
+  {
+    "id": 3564,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que los votos corresponden a representantes del sector público y que las dos entidades los reúnen conjuntamente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.a), 3.1.e).3.º, 3.2 y 3.3.b))",
+    "revision1": "La suma de los votos de representantes de la diputación y el ayuntamiento supera la mitad. Es un criterio autónomo de fundación pública. La fundación pertenece al sector público y es poder adjudicador, sin adquirir la condición de Administración Pública de sus patronos.",
+    "revision2": "La mayoría de votos de representantes de entidades locales permite aplicar el art. 3.1.e.3.º. Debe contarse conjuntamente. La fundación es adjudicadora, pertenece al sector y no pasa a ser Administración por la naturaleza de sus fundadores.",
+    "huella": "3ee0599aa09505ecbd9025e3452a03516eae86d4cc8c0361af4fd40ab49e95ac"
+  },
+  {
+    "id": 3565,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El artículo 3.1.e).2.º mide los bienes y derechos de cesión permanente sobre el patrimonio total. El 60 % del «patrimonio permanente» del enunciado puede aludir a una subparte y no acredita la permanencia de la cesión. Propuesta: «El 60 % del patrimonio total de una fundación se compone de derechos que varias entidades públicas empresariales le cedieron con carácter permanente. ¿Qué categoría tiene la fundación según la LCSP?». Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.e).2.º, 3.1.g), 3.2 y 3.3.b))",
+    "revision1": "Las entidades públicas empresariales forman parte del sector público. Si los derechos cedidos con carácter permanente representan el 60 % del patrimonio, se cumple el umbral de fundación pública. No se exige que las entidades cedentes sean Administraciones Públicas.",
+    "revision2": "El precepto mide qué parte del patrimonio total son bienes o derechos aportados o cedidos con carácter permanente por entidades del sector público. La frase «60 % del patrimonio permanente» puede referirse a sólo una parte del patrimonio, y no aclara el carácter permanente de las aportaciones. Por ello no garantiza que la fundación se incluya en el sector.",
+    "huella": "b4ddd2b57926700956a72dd7ee481401340bba6d770ebc34180252cc4514f1eb"
+  },
+  {
+    "id": 3566,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la afirmación que adelantaba la aplicación de la ley por el objeto industrial y la forma de financiación de la entidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.g), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a103 (Ley 40/2015, art. 103.1) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La entidad pública empresarial integra el sector público. La actividad es solo industrial de mercado y no atiende necesidades de interés general ajenas a ese carácter. Falta el requisito de poder adjudicador y, por ello, tampoco cumple 3.2.b).",
+    "revision2": "Las EPE están expresamente incluidas. Al faltar la condición del 3.3.d, el sujeto no es adjudicador ni puede ser Administración por 3.2.b. El dato de clientes no es el motivo decisivo por sí solo. La frase que niega el encaje adelanta la conclusión.",
+    "huella": "8d9a2e1e9d9ca462d8a798449fc8e67128df5cc67df086e427c6cb5932b2ea38"
+  },
+  {
+    "id": 3567,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla y se concreta que la entidad pública empresarial cumple únicamente un objeto comercial de mercado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.g), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a103 (Ley 40/2015, art. 103.1) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "El art. 3.1.g) incluye la entidad en el sector público por su forma jurídica. No hay misión de interés general ajena al carácter industrial o mercantil, por lo que fallan la condición de poder adjudicador y la derivada de Administración Pública.",
+    "revision2": "La entidad pública empresarial entra en el sector. El supuesto excluye fines de interés general no mercantiles y describe actividad industrial comercial en competencia. Así no concurren los requisitos de poder adjudicador ni los de Administración por 3.2.b.",
+    "huella": "bb559e11b4cf9bb9747f917a8d325c325a479eb94f512257c7f4b82a2b25900f"
+  },
+  {
+    "id": 3568,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige la denominación de la entidad pública empresarial y se sustituyen las siglas que revelaban la respuesta por hechos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.g), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a103 (Ley 40/2015, art. 103.1) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La entidad pública empresarial es un sujeto del sector público. Si la única actividad es prestar servicios comerciales en competencia bajo su propio riesgo, falta el objeto cualificado. No es poder adjudicador ni Administración Pública.",
+    "revision2": "El supuesto pretende una entidad pública empresarial de derecho público. Sus actividades exclusivamente comerciales y ausencia expresa de requisitos descartan ambas opciones de poder adjudicador. «Empresa pública empresarial» no es la denominación de la Ley 40/2015, y el supuesto enuncia la falta del carácter que se pregunta.",
+    "huella": "335726c253818f958b18337accbff904eb2fa9c65f11dc8d208e9a6bcb755180"
+  },
+  {
+    "id": 3569,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el objeto único de la sociedad y se evita adelantar en el supuesto si satisface el artículo 3.3.d).",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.h), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "Una comunidad autónoma es un sujeto de la letra a) y su participación íntegra cumple 3.1.h). El objeto exclusivamente mercantil impide aplicar 3.3.d). La sociedad no es Administración Pública.",
+    "revision2": "El capital íntegramente autonómico coloca la sociedad en el sector público. El enunciado excluye la condición por 3.3.d, de modo que no es adjudicadora ni Administración. La venta en el mercado por sí sola no demuestra el segundo resultado.",
+    "huella": "2c9d3b3c5d8afda236ce5132b7fe432a450cf7f34d17b11f218f770fb8f12c11"
+  },
+  {
+    "id": 3570,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva el 51 % como aplicación del umbral legal y se describe el objeto exclusivo de la sociedad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c), 3.1.h), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "Un organismo autónomo es uno de los sujetos de la letra c), incluida por la letra h). El 51 % supera el umbral. El objeto exclusivamente industrial impide ser poder adjudicador y la forma societaria excluye Administración Pública.",
+    "revision2": "Un organismo autónomo de la letra c) posee más del 50 % y hace aplicable h). Se descarta la condición de adjudicador por la ausencia expresa de sus requisitos. El porcentaje de capital de una Administración no se transmite como categoría de Administración al sujeto.",
+    "huella": "9f9011a9f06c9ad08df926b46d09dabdb0ae2e78089b94409ba83ae3ad5aaca5"
+  },
+  {
+    "id": 3571,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la participación municipal del objeto mercantil y se concreta la actividad sin adelantar la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.a), 3.1.h), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "El ayuntamiento es un sujeto del apartado 1.a) y el 75 % supera el umbral del apartado h). El objeto puramente comercial excluye 3.3.d). No corresponde la categoría de Administración Pública por la forma societaria.",
+    "revision2": "El 75 % municipal integra al sujeto en el sector. El supuesto excluye los requisitos de poder adjudicador, y la forma societaria no es Administración. La actividad comercial pura respalda la exclusión si agota su cometido.",
+    "huella": "45940985500d809c0ed2b9aca9e353d904c451997bb61399f2bfbc716d89b402"
+  },
+  {
+    "id": 3572,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Competir con una actividad industrial no impide que la sociedad tenga también una misión cualificada de interés general. Si además nació o asumió objetivamente esa misión y la universidad controla la gestión, también sería defendible la opción de poder adjudicador. Propuesta: «Una universidad pública posee el 90 % del capital de una sociedad mercantil que se dedica exclusivamente a fabricar y vender productos industriales en el mercado y no tiene encomendada ninguna misión de interés general ajena a esa actividad. ¿Qué categoría tiene la sociedad según la LCSP?». Conservar clave y posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.c), 3.1.h), 3.2 y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470#page=27 (TJUE, Universale-Bau, C-470/99, apartados 54 a 63)",
+    "revision1": "La participación del 90 % de una universidad pública asegura su pertenencia al sector público. La competencia es un indicio sobre la finalidad y no prueba por sí sola la ausencia de otras misiones. El criterio material del poder adjudicador no queda cerrado con los datos ofrecidos.",
+    "revision2": "La universidad pública cubre el umbral societario y la forma mercantil excluye Administración. Competir con fines industriales no excluye que la entidad cumpla otra misión no mercantil específicamente encomendada. Sector sin poder adjudicador y poder adjudicador no Administración siguen siendo posibles.",
+    "huella": "01ebbb2d456891bd45f5b2035c6db97fd1b806219ff5bf255af5dbf1c69e833a"
+  },
+  {
+    "id": 3573,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La actividad mercantil ordinaria puede coexistir con una misión específica de interés general sin carácter industrial ni mercantil. La explicación original presenta la actividad de mercado como exclusión automática. Propuesta: «Una fundación pública posee el 70 % del capital de una sociedad cuyo objeto único es vender productos en el mercado y que no tiene encomendada otra finalidad. ¿Cómo se clasifica la sociedad según la LCSP?». Conservar clave y posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.e), 3.1.h), 3.2 y 3.3.b) y d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470#page=27 (TJUE, Universale-Bau, C-470/99, apartados 54 a 63)",
+    "revision1": "La fundación pública figura entre los sujetos cuya participación cuenta para 3.1.h). La sociedad es del sector público. Si además cumple una misión cualificada de interés general y el vínculo del apartado 3, podría ser poder adjudicador pese a desarrollar actividades comerciales.",
+    "revision2": "La participación del 70 % de la fundación pública sí basta para integrar el sector. Dedicarse a actividades mercantiles ordinarias no excluye desempeñar además una misión de interés general no industrial ni mercantil. Con esa misión, el control de la fundación adjudicadora puede determinar otra de las opciones.",
+    "huella": "24a4576723a782f17e0945d3ee6fa54638c0994e40b1a4f3c0b7b2b657105f83"
+  },
+  {
+    "id": 3574,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la combinación de tres socios y se expresa la finalidad mercantil sin anticipar si se aplica el artículo 3.3.d).",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.a), f) y h), 3.2 y 3.3.c) y d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "El 55 % municipal basta para el sector público. Las mutuas no figuran en la lista de sujetos cuyo capital se computa para 3.1.h). El objeto exclusivamente mercantil excluye 3.3.d) y la forma societaria no es Administración Pública.",
+    "revision2": "La participación municipal por sí sola supera el umbral de h). La participación de la mutua de la letra f) no se suma en ese criterio de capital, aunque la mutua sea adjudicadora. Excluir el 3.3.d descarta adjudicador y la sociedad no es Administración.",
+    "huella": "e5701f912adace7775fe5448832456c8e8f637095305d96dfa55b75f82d3f5fe"
+  },
+  {
+    "id": 3575,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La forma de fondo estatal sin personalidad solo asegura la inclusión en el sector público. El TACRC ha clasificado al Fondo de Restauración Ecológica y Resiliencia como Administración Pública por el artículo 3.2.b) pese a carecer de personalidad. El enunciado no aporta los datos que permiten excluir ese encuadre. Propuesta: «Una ley estatal crea un fondo sin personalidad jurídica, cuya única función es financiar en condiciones de mercado operaciones industriales y mercantiles. El fondo no tiene encomendada otra misión de interés general. ¿Qué categoría tiene el fondo conforme al artículo 3 de la LCSP?». Conservar «Sector público que no es poder adjudicador» en su posición original.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.i), 3.2.b) y 3.3) | https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%91o%202024/recurso%200880-2024%20%28res%201192%29%2003-10-2024.pdf#page=15 (TACRC, Resolución 1192/2024, pp. 15–18, encuadre del FRER) | https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202025/Recurso%201802-2024%20%28Res%20165%29%2007-02-2025.pdf#page=6 (TACRC, Resolución 165/2025, p. 6, confirmación)",
+    "revision1": "El Fondo Nacional de Eficiencia Energética es un fondo sin personalidad jurídica. El artículo 3.1.i) lo incluye en el sector público. El propio fondo no reúne la personalidad exigida para la vía general de poder adjudicador y no figura como Administración Pública.",
+    "revision2": "La ley integra los fondos sin personalidad en el sector. El TACRC ha encuadrado un fondo estatal sin personalidad como Administración pública por sus fines, dependencia y financiación. Los datos del enunciado no permiten descartar esa opción, y la falta de personalidad no basta por sí sola.",
+    "huella": "f7474f2ed8af78d51d335bfde6e242188bed3007f3c18d95ca70fb1ec37aaa0f"
+  },
+  {
+    "id": 3576,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La adscripción autonómica no resuelve la naturaleza, la finalidad, la dependencia ni la financiación del fondo. La interpretación que el TACRC aplicó al FRER se basa en el artículo 3.2.b), que no se limita al sector estatal. El enunciado no permite descartar que el fondo sea Administración Pública. Propuesta: «Una comunidad autónoma constituye un fondo sin personalidad jurídica que se dedica exclusivamente a respaldar operaciones mercantiles a precios de mercado. No tiene encomendada una misión de interés general ajena a esa actividad. ¿Qué categoría tiene el fondo según la LCSP?». Conservar «Sector público que no es poder adjudicador» en su posición original.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.i), 3.2.b) y 3.3) | https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%91o%202024/recurso%200880-2024%20%28res%201192%29%2003-10-2024.pdf#page=15 (TACRC, Resolución 1192/2024, pp. 15–18, encuadre del FRER) | https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202025/Recurso%201802-2024%20%28Res%20165%29%2007-02-2025.pdf#page=6 (TACRC, Resolución 165/2025, p. 6, confirmación)",
+    "revision1": "La letra i) incluye a los fondos sin personalidad jurídica y no limita la inclusión a los estatales. El fondo no es Administración Pública ni reúne personalidad jurídica para el artículo 3.3.d).",
+    "revision2": "La adscripción autonómica no cambia la inclusión de la letra i). La resolución estatal identifica una interpretación de un precepto de la LCSP que tampoco limita 3.2.b al nivel estatal. Naturaleza, finalidad, dependencia y financiación no se describen lo suficiente para descartar clasificación administrativa.",
+    "huella": "3c957759f8d568f5281c6d83321bc114aaac57770e3df33bd8141c9d03de0c42"
+  },
+  {
+    "id": 3577,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La naturaleza de fondo y la financiación pública no excluyen la condición de Administración Pública. El TACRC aplicó el artículo 3.2.b) al FRER tras examinar su finalidad, vinculación y financiación, pese a su falta de personalidad. El enunciado no aporta esos datos para elegir una sola opción. Propuesta: «Un fondo público de financiación carece de personalidad jurídica y se destina exclusivamente a financiar ventas industriales en condiciones de mercado, sin otra misión encomendada. ¿En qué categoría de la LCSP se encuadra el fondo?». Conservar «Sector público que no es poder adjudicador» en su posición original.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.i), 3.2.b) y 3.3) | https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%91o%202024/recurso%200880-2024%20%28res%201192%29%2003-10-2024.pdf#page=15 (TACRC, Resolución 1192/2024, pp. 15–18, encuadre del FRER) | https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202025/Recurso%201802-2024%20%28Res%20165%29%2007-02-2025.pdf#page=6 (TACRC, Resolución 165/2025, p. 6, confirmación)",
+    "revision1": "La ley crea FEDES como fondo carente de personalidad jurídica propia. La letra i) lo incluye en el sector público. El fondo no es Administración Pública y no reúne la personalidad que exige la vía general de poder adjudicador.",
+    "revision2": "Que el fondo esté integrado en el sector y tenga financiación pública no permite concluir que carezca de carácter adjudicador. La financiación no de mercado puede, con el resto de requisitos, contribuir al encaje de una entidad de derecho público en 3.2.b conforme al TACRC.",
+    "huella": "ec5f0eef7d3aaa8d1951a3eba770d931f6bab1a8fdc4214c2306e1371a109939"
+  },
+  {
+    "id": 3578,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el consorcio como uno de los contemplados por la Ley 40/2015 y se convierte la afirmación de incumplimiento del precepto en datos materiales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.d), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a118 (Ley 40/2015, art. 118.1) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La inclusión procede por el art. 3.1.d). Si su único objeto es actividad industrial de mercado, no cumple la finalidad de 3.3.d), de la que también depende la categoría de Administración Pública del 3.2.b).",
+    "revision2": "Como consorcio público con personalidad integra el sector. El supuesto excluye el requisito de finalidad y añade carácter industrial de mercado. Si falla 3.3.d, también falla la vía administrativa del 3.2.b. Los demás tipos quedan descartados bajo esa lectura de consorcio.",
+    "huella": "4d203eba4d5379eea15fcc3dfbc92b37b32df995a3dfebfb58b48aa701c064cf"
+  },
+  {
+    "id": 3579,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica la figura local que incluye el precepto y se enuncia su única actividad comercial para permitir el razonamiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.d), 3.2.b) y 3.3.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a118 (Ley 40/2015, art. 118.1) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "El consorcio local con personalidad se integra en el sector público. Una actividad exclusivamente comercial no cumple el requisito material del artículo 3.3.d), de modo que tampoco entra en la categoría de Administración Pública por el artículo 3.2.b).",
+    "revision2": "El consorcio de derecho público entra en 3.1.d. Explotación exclusivamente comercial y ausencia expresa de requisitos adjudicadores llevan a la clave y descartan 3.2.b. «No reúne los criterios para PA» adelanta justo la categoría a decidir.",
+    "huella": "75f6c15af826aa366f7499465a3e7e17bcabc9924a8b47cc0f9cc08eceb02ced"
+  },
+  {
+    "id": 3580,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica de forma explícita la personalidad propia exigida por el artículo 3.1.g) y se sustituye la conclusión del enunciado por el objeto industrial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3.1.g), 3.2.b) y 3.3.d)) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM#page=3 (TJUE, BFI Holding, C-360/96, criterio objetivo sobre las necesidades y competencia en el mercado)",
+    "revision1": "La entidad de derecho público con personalidad propia vinculada a la AGE pertenece al sector público. La finalidad exclusivamente industrial excluye el requisito de 3.3.d) y, por tanto, el supuesto acumulativo de 3.2.b).",
+    "revision2": "La entidad de derecho público vinculada a AGE se incluye por 3.1.g si tiene personalidad propia. La ausencia expresa de requisitos de poder adjudicador impide también la clasificación administrativa del 3.2.b, salvo una categoría legal específica que el caso no sugiere.",
+    "huella": "1ae453e7c8a7a803c5727da40b96a3bbad390a862a043f1140bd7e7279074ff8"
+  }
+]
