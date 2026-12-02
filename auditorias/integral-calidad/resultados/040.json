@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1081,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Delimita el supuesto civil de compra de la AGE y la base de valor estimado.",
+    "fuente": "Ley 9/2017, arts. 21.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a21) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 21.1 y 22.1.c de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "El umbral central ordinario de suministros en 2026 es 140.000 euros. 216.000 corresponde a otros poderes adjudicadores o suministros de defensa fuera del anexo II, 750.000 a servicios del anexo IV y 100.000 no es el umbral aplicable.",
+    "revision2": "140.000 € es el umbral ordinario del suministro AGE desde 2026. 216.000 € sirve como umbral general de otros poderes adjudicadores y para determinados suministros de defensa; 750.000 € corresponde a servicios del anexo IV y 100.000 € no es el umbral de armonización consultado.",
+    "huella": "085a98a8b4ef0a1eafd2fd587b4a8060ec91d78c5a0fd1591e3ca8e2ca56838c"
+  },
+  {
+    "id": 1082,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene el supuesto INAP y fija la fecha y el carácter inclusivo.",
+    "fuente": "Ley 9/2017, arts. 21.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a21) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 21.1 y 22.1.c de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Un organismo autónomo estatal está comprendido en el umbral de 140.000 euros. Doscientos dieciséis mil y setecientos cincuenta mil corresponden a supuestos distintos y 100.000 no es cifra legal.",
+    "revision2": "El organismo autónomo estatal encaja en 21.1.a y con 140.000 € ya se alcanza el umbral. 216.000 € es la regla de 21.1.b, 750.000 € es de servicios específicos y 100.000 € no marca la sujeción de este suministro.",
+    "huella": "b090896c47b308b83262159657ac1ba01864f8466fdc7decd648b20f9d861118"
+  },
+  {
+    "id": 1083,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acota la pregunta a servicios ajenos al anexo IV.",
+    "fuente": "Ley 9/2017, arts. 22.1.b–c (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a22) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 22.1 de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Los servicios ordinarios locales tienen umbral 216.000 euros. 140.000 corresponde al grupo central y 750.000 al anexo IV. 100.000 no se aplica.",
+    "revision2": "216.000 € es el umbral general de servicios ordinarios para una entidad local. 140.000 € corresponde al supuesto estatal de 22.1.a, 750.000 € al anexo IV y 100.000 € no es la cuantía de 22.1.b.",
+    "huella": "edf9cc58ee319d007556846a4a8e6e4929e1c07d46506876d2c826d40676dd7b"
+  },
+  {
+    "id": 1084,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ancla el año y plantea una prestación concreta.",
+    "fuente": "Ley 9/2017, arts. 22.1.b–c (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a22) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 22.1 de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "El ayuntamiento usa el umbral general de servicios de 216.000 euros. No se aplica el umbral de la AGE ni el especial del anexo IV. 100.000 es otra cifra distractora.",
+    "revision2": "Para el ayuntamiento y los servicios ordinarios fuera del anexo IV rige el umbral de 216.000 €. 140.000 € y 750.000 € corresponden a otros ámbitos de 22.1; 100.000 € no es el límite aplicable. La igualdad basta.",
+    "huella": "a0857d02414fb23f424f66a4c7e446c3e881b2eaa4afe892b0e32249180a4976"
+  },
+  {
+    "id": 1085,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conserva distractores monetarios plausibles y precisa que la igualdad alcanza el umbral.",
+    "fuente": "Ley 9/2017, arts. 22.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a22) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 20.1 y 22.1.c, y anexo IV de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "El umbral específico del anexo IV es 750.000 euros. Las otras opciones son cuantías de obras y de servicios ordinarios, sin aplicación a este grupo.",
+    "revision2": "750.000 € de valor estimado es el umbral para servicios del anexo IV. 216.000 € y 140.000 € corresponden a servicios ordinarios según el adjudicador y 5.404.000 € a obras o concesiones. Las cuatro cifras son comparables.",
+    "huella": "f3d7e720dae0d4d99245d06197cb97e75e6e3a3299037f924971379208163d38"
+  },
+  {
+    "id": 1086,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el umbral en un supuesto concreto de licitación social.",
+    "fuente": "Ley 9/2017, arts. 22.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a22) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 20.1 y 22.1.c, y anexo IV de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "La inclusión en el anexo IV determina 750.000 euros. Las cuantías de obras, de servicios de la AGE y de servicios de otros poderes son reglas distintas.",
+    "revision2": "El umbral especial sigue siendo 750.000 € con independencia del tipo de poder adjudicador. 5.404.000 € pertenece a obras y concesiones y 140.000 € y 216.000 € a la regla general de servicios. Repite el hecho de 1085.",
+    "huella": "514751bf77ac38be3bb072129842283968ee6e990db553fbcf8d61fcf7049279"
+  },
+  {
+    "id": 1087,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la condición legal exacta y hace competir desigualdades próximas.",
+    "fuente": "Ley 9/2017, arts. 23.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a23) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 23.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Debe financiarse directamente más del 50 % por un poder adjudicador, además de objeto y valor. Una subvención de 75 % cumple, pero no es el umbral exigido, y exactamente 50 % queda fuera.",
+    "revision2": "Debe superarse el 50 % del importe. El 50 % exacto no es suficiente; el 75 % no constituye el mínimo y con el 25 % no basta. La financiación directa es un elemento distinto de la cuantía.",
+    "huella": "29f84e9daf8a7375a1712206faf4bd090b449edef9585c337162315b193d0737"
+  },
+  {
+    "id": 1088,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Alinea los requisitos de todas las opciones para que la clave no destaque por longitud.",
+    "fuente": "Ley 9/2017, arts. 23.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a23) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 23.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Son acumulativos origen en poder adjudicador, carácter directo y porcentaje superior al 50 %. La financiación indirecta, el empate o cualquier entidad no ejercen el papel del precepto.",
+    "revision2": "La financiación directa debe proceder de poderes adjudicadores y superar la mitad del importe. Los distractores alteran respectivamente la inclusión de la igualdad, la admisión de ayudas indirectas o la cualidad del otorgante.",
+    "huella": "b9d42b80ced9dcd47cb91e508324f5afb586e83fb89197931183fbae31363bce"
+  },
+  {
+    "id": 1089,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue límite individual de umbral conjunto.",
+    "fuente": "Ley 9/2017, arts. 20.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a20) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 20.1–2, 21.2 y 22.2 de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "La excepción individual para obra es estrictamente inferior al millón. Igualdad y umbral ordinario no sirven, y 80.000 es el límite individual de suministros y servicios.",
+    "revision2": "Cada lote de obras exceptuable debe quedar por debajo de un millón. Igualar el millón incumple la regla; 5.404.000 € es el umbral general del contrato y 80.000 € corresponde a la excepción en suministros y servicios.",
+    "huella": "36b60c7e9ec89af444c2ec4ef3987d5c0b60bf7bc9e53e08450b5313ef1b7a30"
+  },
+  {
+    "id": 1090,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Plantea un conjunto cuyo valor supera el umbral y pregunta por el límite estricto.",
+    "fuente": "Ley 9/2017, arts. 20.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a20) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 20.2, 21.2 y 22.2 de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "En obras por lotes, la excepción individual exige menos de un millón. Ochenta mil es de otros tipos y el umbral de obras no es el límite de lotes pequeños.",
+    "revision2": "El límite individual es estrictamente inferior a 1.000.000 €. Admitir la igualdad o llegar a 5.404.000 € altera la regla; los 80.000 € pertenecen a los pequeños lotes de suministros y servicios. La autorización es potestativa y depende además del acumulado.",
+    "huella": "241c387993ad102962850f26577920ce83a3108b606653592d50b8e6f0b5743e"
+  },
+  {
+    "id": 1091,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la condición legal y no por un máximo alcanzable.",
+    "fuente": "Ley 9/2017, arts. 21.2 y 22.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a21) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 21.1.a, 21.2 y 22.2 de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Lotes de suministros y servicios estrictamente inferiores a 80.000 euros y suma no superior al 20 %. La igualdad o cuantías superiores no reflejan el límite exacto.",
+    "revision2": "Los lotes de suministros o de servicios deben quedar por debajo de 80.000 €. Igualar el valor no basta. 100.000 € no es el límite de lotes y 140.000 € pertenece a otra regla. El importe acumulado debe respetar el 20 %.",
+    "huella": "b1c1a149ebc8d12edbc86862a62eb848595b2e239ffb4add99bc54e467c17e46"
+  },
+  {
+    "id": 1092,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Introduce una situación de licitación por lotes y aclara que solo se pide el corte individual.",
+    "fuente": "Ley 9/2017, arts. 21.2 y 22.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a21) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 21.2 y 22.2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Lote individual inferior a 80.000 y suma de los exceptuados no mayor del 20 %. Ochenta mil exactos no entra y 100.000 y 140.000 son superiores.",
+    "revision2": "El límite individual de 80.000 € es estricto. 100.000 € y 140.000 € permitirían importes que la norma excluye. La igualdad tampoco habilita la excepción, aunque se cumpla el límite agregado.",
+    "huella": "669caee99b589fa06cc0ce7b3f4fa4cb7418cd22eb5ca08483442098078af8f1"
+  },
+  {
+    "id": 1093,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta identifica numerador y denominador y las cuatro cifras son comparables.",
+    "fuente": "Ley 9/2017, arts. 20.2, 21.2 y 22.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a20) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 20.2, 21.2 y 22.2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La suma de los lotes exceptuados puede representar hasta 20 % del conjunto. Diez y quince son porcentajes posibles pero no el tope, y veinticinco lo supera.",
+    "revision2": "El acumulado de lotes exceptuados puede representar como máximo el 20 % del valor conjunto. 10 % y 15 % podrían quedar dentro, pero no son el máximo. El 25 % lo rebasa.",
+    "huella": "e2dc2937d5a874e4fdb2ce92e190358261defb1aafc58d648722f42b2257685b"
+  },
+  {
+    "id": 1094,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Formula un caso de lotes individuales por debajo del umbral sin facilitar el porcentaje agregado.",
+    "fuente": "Ley 9/2017, arts. 20.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a20) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 20.2, 21.2 y 22.2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El máximo acumulado es veinte por ciento del valor de todos los lotes, incluso aunque cada pequeño lote cumpla el suyo. El límite no es diez, quince ni veinticinco.",
+    "revision2": "El 20 % se calcula sobre la totalidad de los lotes. 10 % y 15 % son inferiores y 25 % supera el límite. Las cuatro alternativas y el hecho evaluado son idénticos a 1093.",
+    "huella": "4d919a2febe649f6fc9c6d5bab85dbba3b009432e3fefde90f6bf4a82f705d7a"
+  },
+  {
+    "id": 1095,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta genérica admite el artículo 24, que enuncia la distinción de regímenes, y los artículos 25 y 26, que definen respectivamente contratos administrativos y privados. Propuesta: preguntar qué artículo enumera los contratos administrativos típicos de las Administraciones Públicas y sus excepciones.",
+    "fuente": "Ley 9/2017, arts. 24, 25.1 y 26.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a24) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 23, 24, 25.1 y 26.1.a de la Ley 9/2017, texto consolidado).",
+    "revision1": "Los artículos 25 y 26 distinguen ambos tipos mediante definiciones complementarias. El 25 clasifica administrativos típicos con excepciones y el 26 define privados y también remite al 25.1.a.",
+    "revision2": "El art. 25 enumera los contratos administrativos y excepciones privadas de las AAPP. Sin embargo, el 24 enuncia la distinción entre ambos regímenes y el 26.1.a también identifica a los privados de las AAPP por exclusión del 25.1.a–b. «Distingue» admite las tres referencias. El 23 aborda contratos subvencionados.",
+    "huella": "f68f808f942f1004bcfac8bac18260104ec10c77d51d1c043ef80d1c7e152be3"
+  },
+  {
+    "id": 1096,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El caso nombra con precisión la naturaleza que se pregunta sin dar la numeración.",
+    "fuente": "Ley 9/2017, arts. 24, 25.1.a y 26.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a24) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 23–26 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El artículo 25.1.a clasifica como administrativo el suministro ordinario de una Administración. El 24 enuncia los dos regímenes, el 26 define privados y el 23 trata subvencionados.",
+    "revision2": "El art. 25.1.a enumera el suministro entre los contratos administrativos celebrados por AAPP. El 24 enuncia dos regímenes, el 26 enumera privados y el 23 regula subvencionados. A diferencia del otro ítem, la pregunta identifica una regla de carácter administrativo concreta.",
+    "huella": "b27586534cd0152accf631c494dd393a5da82e5894e69d51fd92337bc8b51610"
+  },
+  {
+    "id": 1097,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones describen naturaleza normativa sin cruzarla con la clasificación por objeto.",
+    "fuente": "Ley 9/2017, arts. 25.1 y 26.1.b (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a25) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 25.1 y 26.1.b de la Ley 9/2017, texto consolidado).",
+    "revision1": "Los contratos de poder adjudicador que no es Administración son privados. El régimen armonizado se decide por separado y ninguna categoría administrativa se deriva de la condición de poder adjudicador.",
+    "revision2": "Los contratos celebrados por un poder adjudicador que no es AP son privados. El régimen SARA no los convierte en administrativos y las categorías típica y especial requieren la condición de AP en el art. 25.",
+    "huella": "015dc693c8fcd0a05b32824b1da948cfee0a247a2bae0e51fddda0cf169c879c"
+  },
+  {
+    "id": 1098,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa cuatro naturalezas plausibles en un supuesto incluido en LCSP.",
+    "fuente": "Ley 9/2017, arts. 3.3.b, 25.1 y 26.1.b (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.3.b, 25.1 y 26.1.b de la Ley 9/2017, texto consolidado).",
+    "revision1": "Una fundación pública, como poder adjudicador no Administración, celebra un contrato privado. La fundación no cambia a Administración por contratar ni el objeto lo convierte en especial.",
+    "revision2": "La fundación pública, como PA no AP, celebra un contrato privado. No puede ser administrativo típico, especial ni por el solo hecho de la condición de PA. Además, las fundaciones públicas están expresamente incluidas entre los poderes adjudicadores.",
+    "huella": "2ddda203df59a6791b74516d812ca56a0c2751c7f6ddd0e50c48ae25b73f0f47"
+  },
+  {
+    "id": 1099,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta órdenes y divisiones que podrían confundirse con fases posteriores.",
+    "fuente": "Ley 9/2017, arts. 27.1.b y 27.2.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a27) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 27.1.b y 27.2.a de la Ley 9/2017, texto consolidado).",
+    "revision1": "La preparación y adjudicación de privados de la Administración son contenciosas, aunque los efectos y extinción sean generalmente civiles. Umbral y objeto no trasladan aquella fase a civil o social.",
+    "revision2": "El orden contencioso-administrativo conoce de preparación y adjudicación, también en contratos privados de AAPP fuera de SARA. Civil corresponde en general a efectos y extinción; el orden social no es competente. La última alternativa expresa una condición y es de formato distinto.",
+    "huella": "78e07562dc67e896cda2515fa8a3646a2db03e874ee790b21de7b78cd7e7f7bb"
+  },
+  {
+    "id": 1100,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La fase impugnada diferencia los distractores de las reglas de ejecución.",
+    "fuente": "Ley 9/2017, arts. 27.1.b y 27.2.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a27) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 27.1.b y 27.2.a de la Ley 9/2017, texto consolidado).",
+    "revision1": "Impugnar adjudicación de privado de Administración va a lo contencioso. A diferencia de la fase de efectos, no pasa a civil si es no armonizado ni a social si el objeto son servicios.",
+    "revision2": "La impugnación de la adjudicación de un contrato privado de AP corresponde al contencioso. Civil tampoco se aplica por quedar fuera de SARA ni con carácter general a esa fase, y que sea un servicio no deriva el litigio al orden social.",
+    "huella": "65720f254bc4ac00a7e8949143f1c3377cf371bdb006d33e9c914631b218a3a1"
+  },
+  {
+    "id": 1101,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Evita la única opción breve al convertir alternativas en jurisdicciones o reglas de atribución.",
+    "fuente": "Ley 9/2017, arts. 27.1.b–c y 27.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a27) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 27.1.b–c y 27.2.a–b de la Ley 9/2017, texto consolidado).",
+    "revision1": "Los efectos y extinción de contratos privados son civiles, salvo impugnaciones de modificaciones que debieron licitarse en los supuestos legales. La condición de poder adjudicador no desplaza toda ejecución a lo contencioso.",
+    "revision2": "Civil es la regla general para efectos y extinción de contratos privados. La condición de PA no traslada todas esas controversias al contencioso; tampoco lo hace su objeto de servicios al social. Las modificaciones que debieron originar nueva adjudicación son excepción legal.",
+    "huella": "73ae63af56e22f181bbf2ebe17d973063ae1d8df657f7f3e47cab13945737d71"
+  },
+  {
+    "id": 1102,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Pide orden por la fase exacta y mantiene las salvedades en la premisa.",
+    "fuente": "Ley 9/2017, arts. 27.2.a y 27.1.b–c (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a27) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 27.1.b–c y 27.2.a de la Ley 9/2017, texto consolidado).",
+    "revision1": "Ejecución ordinaria sin modificación impugnada corresponde a civil. SARA y condición de poder adjudicador no alteran esa regla, y la prestación de servicios no es una relación laboral.",
+    "revision2": "La controversia entre partes sobre obligaciones de un contrato privado corresponde al orden civil. La condición de PA y los umbrales SARA no alteran esa regla por sí solos. Una prestación de servicios no convierte el litigio de ejecución en laboral.",
+    "huella": "21fa7b36a243f0502dc07548ad216a5c4640f608aa3c3d265f73a18bcb6e8a13"
+  },
+  {
+    "id": 1103,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contextualiza año y pide conjuntamente naturaleza y régimen.",
+    "fuente": "Ley 9/2017, arts. 3.2.a, 17, 19.1, 22.1.b y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.a, 3.2.a, 15, 17, 22.1.b, 25.1.a y 101.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Ayuntamiento es Administración, limpieza prestación de servicios, y 216.000 sin IVA iguala el umbral 2026. No hay concesión sin traspaso de riesgo ni naturaleza privada por objeto.",
+    "revision2": "La limpieza ordinaria es prestación de servicios, y la entidad local es AP. Con 216.000 € de VE se alcanza el umbral SARA. Las opciones de concesión y de carácter privado cambian la naturaleza, y la de no SARA omite que el umbral incluye igualdad.",
+    "huella": "fbee2c03a86d448f83f798297bc23081c5b79754756c3fa7631706228742a9ec"
+  },
+  {
+    "id": 1104,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enunciado de compra civil del ministerio bajo el umbral del año indicado.",
+    "fuente": "Ley 9/2017, arts. 16.3.b, 21.1.a y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.a, 3.2.a, 16.3.b, 21.1 y 25.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Comprar equipos informáticos es suministro administrativo. Valor 139.999 euros no alcanza 140.000. Las otras opciones confunden tipo, carácter o umbral.",
+    "revision2": "Es suministro administrativo de equipos. 139.999 € no alcanza 140.000 € y tampoco los 216.000 € del eventual régimen especial de determinados suministros de defensa. Concesión y servicio privado no se ajustan; la opción de suministro SARA redondea indebidamente.",
+    "huella": "0942de08d8c2b95756e6bd08a5d562898d1383b1d9159d234c7d05ec3c473e49"
+  },
+  {
+    "id": 1105,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Añade fecha y pide aplicar la igualdad al umbral.",
+    "fuente": "Ley 9/2017, arts. 3.2.a, 16, 21.1.a y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.c, 3.2.a, 16.1, 21.1.a y 25.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Adquirir mobiliario por organismo autónomo es suministro administrativo. 140.000 euros alcanza el umbral, por lo que las opciones de obra, privado y no SARA fallan.",
+    "revision2": "La compra de mobiliario es suministro administrativo de un organismo autónomo estatal. Con 140.000 € entra en SARA. Obras altera el objeto, privado altera la naturaleza y no SARA prescinde de la igualdad.",
+    "huella": "2db054837675cf523e1d5580803838ed0845ef35fa08c28297468b23d10476a3"
+  },
+  {
+    "id": 1106,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa un suministro de uso interno para que el supuesto no pueda confundirse con los umbrales de contratación en redes de transporte.",
+    "fuente": "Ley 9/2017, arts. 3.2.a, 16.1, 21.1.b y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.a, 3.2.a, 16.1, 21.1.b, 25.1.a y disp. adic. octava.1 de la Ley 9/2017, texto consolidado). https://www.boe.es/buscar/act.php?id=BOE-A-2020-1651 (Real Decreto-ley 3/2020, arts. 1.1.b y 11). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Adquirir autobuses es suministro administrativo con municipio como Administración. Faltan 1 euro para el umbral general. Servicio y privado clasifican mal la operación.",
+    "revision2": "Los autobuses son suministro y el ayuntamiento es AP. 215.999 € es inferior tanto a 216.000 € de la regla general como a 432.000 € si la adquisición está destinada a una red pública sectorial del autobús. El caso no dice el destino: el resultado no SARA se sostiene pero la explicación no puede atribuir necesariamente el primer umbral.",
+    "huella": "5c29e438f0c568e47be39ff6c18b0bb3833520ef932b02a26394e11ec0792363"
+  },
+  {
+    "id": 1107,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Añade año y sustituye una alternativa con error doble por otra comparable.",
+    "fuente": "Ley 9/2017, arts. 3.2.a, 16.1, 21.1.b y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.a, 3.2.a, 16.1, 21.1.b y 25.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Comprar maquinaria por diputación es suministro administrativo. 216.000 alcanza umbral. Obra y privado alteran condiciones del sujeto u objeto y no SARA ignora la igualdad.",
+    "revision2": "La diputación integra la Administración local y adquiere un bien mueble. El suministro es administrativo y 216.000 € alcanza el umbral ordinario. Las otras opciones cambian el objeto, la naturaleza o niegan que baste la igualdad.",
+    "huella": "a5793186cd0a31694bb3edafd80e098285a03fb40dc580412f63e95488956e22"
+  },
+  {
+    "id": 1108,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Fecha y objeto delimitan la aplicación al umbral vigente.",
+    "fuente": "Ley 9/2017, arts. 13, 14, 20.1 y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a13) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.a, 3.2.a, 13, 14, 20.1 y 25.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Rehabilitar edificio es obra y no se cede explotación. Valor 5.403.999 no llega a 5.404.000, de modo que no es SARA. Ministerio es Administración.",
+    "revision2": "Obras de rehabilitación por un ministerio son administrativas. El VE de 5.403.999 € se queda un euro por debajo del umbral. Servicio altera la prestación y concesión requeriría derecho de explotación con transferencia de riesgo. Obras SARA no respeta la cifra.",
+    "huella": "18e8cb445f07e2f24cff506ff05aaab2088831b0ada1cacee90fba5caaa5132c"
+  },
+  {
+    "id": 1109,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclara que se licita a terceros y no se trata de ejecución directa.",
+    "fuente": "Ley 9/2017, arts. 3.2.a, 13, 20.1 y 25.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.1.c, 3.2.a, 13.1.a, 20.1 y 25.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Universidad pública es Administración. La construcción externalizada del aulario es obra administrativa, y 5.404.000 iguala umbral 2026.",
+    "revision2": "La universidad pública está en 3.1.c y se considera AP por remisión de 3.2.a. La construcción es una obra administrativa y alcanza exactamente 5.404.000 €. Las combinaciones de privado y no SARA fallan en esos ejes. «Construirá» no dice de manera expresa que licite la obra.",
+    "huella": "ffc77fa3d86e3235e62c202cbcc559e9b7a68303810883ae3118338ecbe979a2"
+  },
+  {
+    "id": 1110,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide fundamento junto a la respuesta para que las dos negaciones se distingan.",
+    "fuente": "Ley 9/2017, arts. 22.1.b–c y 101.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a22) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 22.1.c y 101.1.a, y anexo IV de la Ley 9/2017, texto consolidado).",
+    "revision1": "El umbral es 750.000 de valor estimado sin IVA, y 749.999 queda por debajo. No se usa 216.000 ni se excluye por objeto un servicio del anexo IV.",
+    "revision2": "749.999 € queda por debajo de 750.000 € de valor estimado. El umbral general local no desplaza al especial, el cálculo excluye el IVA y los servicios del anexo IV no están excluidos por definición de SARA.",
+    "huella": "1c104b32764a77c41177b2725c08f48e62d1d6538428cb8c8e4a2ebc14df7c63"
+  },
+  {
+    "id": 1111,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el supuesto en 2026 y enfrenta combinaciones comparables de naturaleza y régimen.",
+    "fuente": "Ley 9/2017, arts. 3.3.b, 17, 22.1.b y 26.1.b (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 3.3.b, 15, 22.1.b y 26.1.b de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "Fundación pública es poder adjudicador no Administración, con contrato privado. Servicio ordinario de 220.000 excede 216.000, sin explotación que justifique concesión.",
+    "revision2": "Como PA no AP, la fundación celebra contratos privados. Para servicios ordinarios 220.000 € supera 216.000 €. El carácter SARA no altera la naturaleza privada ni fuerza una concesión; la opción privada no SARA usa un umbral ajeno o anterior.",
+    "huella": "4db1597d2f3b75f6c7b03599c62050c32b29032686fda184488a774890ca92e3"
+  },
+  {
+    "id": 1112,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Muestra cómo se remunera el servicio para que el lector deba inferir quién soporta el riesgo.",
+    "fuente": "Ley 9/2017, arts. 14.4, 15 y 17 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a14) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 14.4, 15, 17, 25.1 y 312 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La Administración abona todo el coste sin traslación de exposición a demanda o suministro. El objeto es una actividad de gestión, no construcción ni concesión con riesgo. No es administrativo especial por materia educativa.",
+    "revision2": "La gestión de una guardería remunerada sin transferencia real de riesgo es un servicio. Las concesiones de servicios requieren ese riesgo y en obras se añade una prestación de esa naturaleza. Una guardería no convierte automáticamente en administrativo especial un contrato que encaja en el tipo de servicios.",
+    "huella": "0c72a32572a8e9dc31f3f55d9af4a33c43a1588ce7d49bd8d51ccb873665c88b"
+  },
+  {
+    "id": 1113,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Describe la recuperación mediante explotación, con distractores de modalidades contractuales próximas.",
+    "fuente": "Ley 9/2017, arts. 13, 14.1 y 14.4, y 15 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a13) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 13.1, 14.1 y 14.4, 16.1 y 17 de la Ley 9/2017, texto consolidado). | LCSP, arts. 15.1 y 285.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a285)",
+    "revision1": "Se combinan obras y derecho de explotación con riesgo real de demanda. Esa combinación es concesión de obras, no un servicio puro ni suministro ni contrato de obras sin derecho de explotación.",
+    "revision2": "Si el poder adjudicador retribuye la construcción dando derecho a explotar el aparcamiento con riesgo de demanda efectivo, es concesión de obras. Obras simples no incorporan ese derecho como contraprestación, y suministros o servicios puros no describen la construcción y explotación. El caso no identifica adjudicador ni contraprestación de manera expresa.",
+    "huella": "8c0dfe7c07285fb9e1c3fefe0b9eaf52050f0b8550969f27656d20b32b03c03c"
+  },
+  {
+    "id": 1114,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta a partir de las condiciones de explotación y equilibra tipos.",
+    "fuente": "Ley 9/2017, arts. 14.4, 15 y 17 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a14) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 9.2, 14.4, 15 y 17 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Una garantía de cobertura de inversión y costes en funcionamiento normal y ausencia de riesgo real alejan la concesión. La gestión es servicio, no negocio patrimonial ni construcción.",
+    "revision2": "La gestión de piscina con costes e inversión garantizados y falta de riesgo transferido es un servicio. No hay concesión de servicios u obras y el objeto de gestión remunerada no encaja en el negocio patrimonial excluido.",
+    "huella": "18f43c1f32c7d42662381bd9684d274d322d8a91cdeaa1073801ab55ff0dc8c5"
+  },
+  {
+    "id": 1115,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa la exposición a demanda en tarifas y falta de garantía de recuperación.",
+    "fuente": "Ley 9/2017, arts. 14.4, 15 y 17 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a14) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 13, 14.4, 15, 16 y 17 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Gestión de servicio de titularidad o competencia pública y traspaso de riesgo definen concesión de servicios. No hay obra ni adquisición de bienes, y la explotación sin riesgo sería un servicio.",
+    "revision2": "Explotar un servicio municipal en instalaciones existentes asumiendo riesgo de demanda real corresponde a concesión de servicios cuando la explotación es contraprestación. No hay suministro ni ejecución de obra en los hechos. El cuarto distractor repite literalmente la negación del dato decisivo y facilita el descarte.",
+    "huella": "9226393f25c90921e45f3e0818fe9c621b8be49faf60a5ac24355f8d610b266d"
+  },
+  {
+    "id": 1116,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por el objeto sin añadir una cuantía que podría desviar a umbrales.",
+    "fuente": "Ley 9/2017, arts. 16.3.b y 17 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 13, 15 y 16.3.b de la Ley 9/2017, texto consolidado).",
+    "revision1": "Las licencias de uso de programas estándar son suministro. Los servicios corresponden a programas a medida. Obras o concesión no se acuerdan al ceder licencias.",
+    "revision2": "La cesión de uso de software estándar es suministro aun cuando se formalicen licencias. No hay desarrollo a medida, servicio explotado con riesgo ni una obra. Número de licencias y VE son irrelevantes para la tipificación.",
+    "huella": "0c25f4a474fb94a509a05d03cb0ec6aa2676b0aeaa72b87dcab52db4b883d066"
+  },
+  {
+    "id": 1117,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compite con otros tipos contractuales sin agregar razones ajenas a la ley.",
+    "fuente": "Ley 9/2017, arts. 16.3.b y 17 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a16) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 13, 15, 16.3.b y 17 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El contrato para obtener un programa desarrollado a medida es de servicios. No hay cesión estándar, obra, concesión con riesgo ni otra prestación de suministro.",
+    "revision2": "La adquisición de un programa desarrollado a medida es servicio por excepción expresa a la regla de suministro de software. Ni el resultado digital constituye una obra ni se dan elementos de concesión.",
+    "huella": "ff928768e7582e818dd2f85a6bfc7c4e5612768c021e1d525dd5d34a0b8d71e8"
+  },
+  {
+    "id": 1118,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto mantiene la función del valor en la identificación de la prestación principal.",
+    "fuente": "Ley 9/2017, arts. 18.1.a y 34.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a18) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 18.1.a y 34.2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Se admite la combinación de prestaciones y se comparan valores estimados: 90.000 frente a 30.000 hace principal al suministro. No rigen ambos por igual ni aparece una obra.",
+    "revision2": "En preparación y adjudicación el suministro de 90.000 € prevalece sobre servicios de 30.000 € por mayor VE. No corresponde régimen igual ni hay obras. La validez de la fusión se da como premisa.",
+    "huella": "c33fc5dff0ed4b32ea6271f672c227052a2ff4a15be2b88ab8c1cf84ea2b5b6b"
+  },
+  {
+    "id": 1119,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica en la explicación el criterio aplicable a ese mixto concreto.",
+    "fuente": "Ley 9/2017, arts. 18.1.a y 34.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a18) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 18.1.a y 34.2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Comparar 75.000 de servicios con 40.000 de suministro determina que el servicio es principal. Ni concesión ni obra forman parte de la combinación, y el suministro es de menor valor.",
+    "revision2": "Servicios con 75.000 € superan los suministros con 40.000 € y determinan el objeto principal. Concesión y obras no forman parte del contrato mixto. La inseparabilidad funcional encaja como caso de fusión, pero la pregunta debería identificar esa licitación como contrato mixto válido.",
+    "huella": "75993db0eb48497f622d8176d142991a5af25da5e551e304d6c2b52bfd9adf69"
+  },
+  {
+    "id": 1120,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide conclusión y razón, con dos respuestas de cada polaridad.",
+    "fuente": "Ley 9/2017, arts. 23.1.a (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a23) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 23.1.a de la Ley 9/2017, texto consolidado). https://boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único y nuevos umbrales desde 1.1.2026).",
+    "revision1": "A pesar de tratarse de construir hospital y de alcanzar el umbral de obra, una subvención directa exacta de 50 % no supera el mínimo. La financiación directa es condición necesaria, no suficiente.",
+    "revision2": "Construir un hospital está en 23.1.a y 7 millones supera el umbral de obras. La financiación directa del 50 % exacto incumple el requisito estricto; ninguna de las tres justificaciones afirmativas sustituye a la exigencia de superar la mitad.",
+    "huella": "c0c3a0954b72451f0d5ccc0601ce278b67407e116003900d7f092bc840d91745"
+  }
+]
