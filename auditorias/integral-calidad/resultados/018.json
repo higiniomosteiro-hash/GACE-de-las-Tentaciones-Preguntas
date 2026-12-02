@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3041,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado no identifica la norma y admite otros criterios presupuestarios que prevé la legislación. Propuesta: «¿Qué dos criterios menciona expresamente el artículo 31.2 de la Constitución respecto de la programación y ejecución del gasto público?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 — Constitución, art. 31.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 art. 31.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a26 art. 26.1 Ley 47/2003; https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a7 arts. 4.1, 6 y 7.1–3 LO 2/2012",
+    "revision1": "El par constitucional de programación y ejecución es eficiencia y economía. La equidad se predica de la asignación. Sostenibilidad, transparencia y eficacia no sustituyen ninguno de los criterios de ese inciso.",
+    "revision2": "El par constitucional es eficiencia y economía. Sin especificar la fuente, la eficacia también orienta la gestión en la LO 2/2012 y la sostenibilidad obliga al programar y ejecutar actuaciones de gasto. Eficiencia y transparencia también se recogen conjuntamente para la programación estatal en el art. 26.1 de la Ley General Presupuestaria.",
+    "huella": "9f728f0c64da4163bedb9e29f1a22c26f622ad4b3313a55e387022904fb5d48f"
+  },
+  {
+    "id": 3042,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen los colegios profesionales por la libertad de creación de centros docentes, de formulación constitucional comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a34 — Constitución, art. 34.1 y 34.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22 — art. 22.2 y 22.4. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a36 — art. 36. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a34 art. 34.1–2 CE; #a22 art. 22.2 y 4; #a36 art. 36 https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 — Constitución, art. 27.6.",
+    "revision1": "El art. 34 reconoce fundar para fines de interés general conforme a la ley y remite al art. 22.2 y 22.4. Fundar exclusivamente para fines particulares no es la garantía. Asociación y creación de centros docentes se reconocen en otros artículos.",
+    "revision2": "El derecho de fundación se reconoce para fines de interés general. Una fundación de interés exclusivamente particular no es la garantía del precepto. Asociación y colegios profesionales se regulan en otros artículos.",
+    "huella": "882c498bb17995805eb686683a48f5c0f115acb052688a5c118a032711cd0b4f"
+  },
+  {
+    "id": 3043,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen garantías temporales de extensión semejante, sin identificar la respuesta por absolutos como un plazo de veinticuatro horas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 — Constitución, art. 24.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 art. 24.2 CE",
+    "revision1": "El art. 24.2 garantiza un proceso sin dilaciones indebidas. El texto no exige idéntica duración en todos los procesos, no excluye prórrogas legales ni vincula por sí solo la conclusión a la primera vista.",
+    "revision2": "Se proscriben retrasos indebidos, no todas las suspensiones procesales. No se asigna a la parte el control unilateral del plazo para sentenciar ni se fija una duración uniforme de un día.",
+    "huella": "3b0c74b45e42fc88ab5f572564897b14bf58544641e0711525fd0bb515a54bbc"
+  },
+  {
+    "id": 3044,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la autonomía como materia común de las opciones y se sustituyen afirmaciones absolutas por diferentes condiciones de ejercicio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 — Constitución, art. 27.10. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 art. 27.10 CE",
+    "revision1": "La autonomía se reconoce en los términos que fije la ley. El precepto no la restringe a presupuesto o docencia ni exige autorización singular del Gobierno. La explicación recoge la configuración legal.",
+    "revision2": "La autonomía amparada es universitaria y se ejerce en los términos de la ley. No se agota en el presupuesto y no equivale a independencia del ordenamiento o libertad absoluta para expedir títulos oficiales.",
+    "huella": "ef82cbf06edaf6bc44a1771457e835dd45e1d7b7c100541161c7aabde0ff6a90"
+  },
+  {
+    "id": 3045,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas mantienen la misma estructura y varían el modo de presentación y quién puede ejercer el derecho.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 — Constitución, art. 29.1 y 29.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 art. 29.1–2 CE",
+    "revision1": "El art. 29.1 permite petición individual o colectiva por escrito. Presentarla solo en grupo, solo individualmente o de forma oral no expresa la regla. La explicación distingue el régimen militar, individual y bajo legislación específica.",
+    "revision2": "La petición es individual o colectiva y escrita, con forma y efectos legales. No exige referéndum, no se limita al Congreso y no se ejerce oralmente como regla. El art. 29.2 limita a ejercicio individual a los miembros de fuerzas, institutos armados o cuerpos sometidos a disciplina militar.",
+    "huella": "c7756b02ff4f021667d2be972a7ae167b4f0746e69857b5a918b63fb0569cf88"
+  },
+  {
+    "id": 3046,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las medidas de garantía del descanso y se ofrecen tres componentes plausibles en cada respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a40 — Constitución, art. 40.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a40 art. 40.2 CE; #a53 art. 53.3",
+    "revision1": "El artículo combina limitar jornada, vacaciones periódicas pagadas y centros adecuados. La formación profesional es una política del mismo apartado, pero no un componente de esta garantía. Descanso semanal, licencias y compensación de horas no sustituyen el trío previsto.",
+    "revision2": "Los medios enumerados para garantizar el descanso son límite de jornada, vacaciones retribuidas periódicas y promoción de centros adecuados. Las vacaciones no retribuidas, la supresión o la renuncia impuesta no reproducen la garantía.",
+    "huella": "7fa41e175dc70b9e6d7ee54a1a74e3743acca94428844e28a36f0485328844ae"
+  },
+  {
+    "id": 3047,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la denominación genérica «libertad académica» y se comparan figuras cercanas de enseñanza, creación y autonomía.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 — Constitución, art. 20.1.b y 20.1.c. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 — art. 27.1 y 27.10. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 art. 20.1.c CE; #a27 art. 27.1, 6 y 10",
+    "revision1": "La libertad de cátedra figura en el art. 20.1.c. La creación científica corresponde al 20.1.b. Enseñanza y autonomía universitaria son garantías del art. 27.",
+    "revision2": "La cátedra figura en el art. 20.1.c. Enseñanza, creación de centros y autonomía universitaria se reconocen en distintos apartados del 27. Las cuatro nociones guardan verdadera relación académica.",
+    "huella": "d9bdb7992d647106d2adf31f3bd5d5c79743957fa52ef26650c7d18ca63ecdbd"
+  },
+  {
+    "id": 3048,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utilizan fórmulas alternativas de designación judicial de extensión comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 — Constitución, art. 24.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 — art. 117.6. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 art. 24.2 CE",
+    "revision1": "La ley predetermina al juez ordinario. La selección por partes o por reglamento y el nombramiento de un juez especial para el litigio no reproducen la garantía del precepto. La explicación identifica la prohibición de designaciones arbitrarias.",
+    "revision2": "Se garantiza juez ordinario predeterminado por ley para impedir la elección ex post o ad hoc. No lo designan libremente Gobierno o litigantes. La opción de nombramiento tras conocer el resultado es inverosímil incluso sin Derecho.",
+    "huella": "c4ef6ceab99e8f8b8a2582611be14962467fbe936d2f379a0c8bb4fbf5d21f96"
+  },
+  {
+    "id": 3049,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas varían el sujeto o el carácter facultativo de la defensa con una estructura similar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 — Constitución, art. 30.1 y 30.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 art. 30.1–2 CE",
+    "revision1": "La defensa de España es a la vez derecho y deber de los españoles. El art. 30.1 no los atribuye a todos los residentes ni los reserva a militares, y tampoco formula un derecho sin deber correspondiente.",
+    "revision2": "La Constitución reúne derecho y deber de los españoles. El titular no se limita al Gobierno, militares de carrera o comunidades autónomas, y las condiciones legales de obligaciones militares pertenecen a otro apartado.",
+    "huella": "42d85623a9b9497a6c2085aad6d73cc7e0219cee00121f0e92a5b75d2e59c3e7"
+  },
+  {
+    "id": 3050,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se construyen alternativas que comparan conjuntamente la exclusión de los delitos políticos y la posición del terrorismo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 — Constitución, art. 13.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 art. 13.3 CE",
+    "revision1": "Los delitos políticos están excluidos de extradición y los actos de terrorismo quedan fuera de esa categoría a estos efectos. Ni la inclusión general ni extender la exclusión al terrorismo reflejan el precepto.",
+    "revision2": "El artículo excluye el delito político de la extradición pero no considera políticos los actos terroristas para este efecto. La reciprocidad sigue siendo un principio aplicable. La exclusión de esa calificación no implica que la extradición se conceda sin más condiciones.",
+    "huella": "dd8ddb2b176a2a0656ffce07b65d5ed36705096f81b49a72c038c5b6884ae064"
+  },
+  {
+    "id": 3051,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones combinan la formación de confederaciones y la actuación internacional, con condiciones comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 — Constitución, art. 28.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 art. 28.1 CE",
+    "revision1": "Los sindicatos pueden confederarse y fundar organizaciones sindicales internacionales o afiliarse a ellas. El precepto no impone autorización estatal ni limita el acceso a la afiliación o a la creación sin afiliación.",
+    "revision2": "La libertad sindical ampara constituir confederaciones y fundar entidades sindicales internacionales o afiliarse a ellas. No existe subordinación necesaria al Gobierno ni prohibición de organización o relación internacional.",
+    "huella": "f50e877a1a2bc336da3a5f7c6273d4398bd6df442632f8b9eb5932dfd65edf77"
+  },
+  {
+    "id": 3052,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones designan modelos de funcionamiento económico con la misma estructura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38 — Constitución, art. 38. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38 art. 38 CE",
+    "revision1": "La libertad de empresa se reconoce en la economía de mercado. La planificación que puede existir no convierte el sistema en uno de planificación central ni en un sistema de actividad reservada al sector público. La protección constitucional tampoco excluye la regulación.",
+    "revision2": "La garantía se sitúa expresamente en la economía de mercado. La referencia constitucional a las exigencias de la economía general y eventual planificación no transforma el marco en una economía de planificación exclusiva ni reserva la empresa al Estado.",
+    "huella": "97339bcdb2dfc3988d09bdcc7b0e5f88f1295ca71e912435b866167bbb3a47b5"
+  },
+  {
+    "id": 3053,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan ternas de materias cercanas a salud, educación y bienestar, sin opciones evidentemente ajenas al artículo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 — Constitución, art. 43.2 y 43.3. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a44 — art. 44.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 art. 43.2–3 CE",
+    "revision1": "El art. 43.3 menciona educación sanitaria, educación física y deporte, y en otro inciso el ocio. La asistencia primaria, la seguridad alimentaria y el acceso a la cultura no integran la enumeración que se pregunta.",
+    "revision2": "El apartado tercero enumera educación sanitaria, educación física y deporte y manda facilitar el ocio adecuado. No restringe el deporte al profesional ni se refiere a investigación militar, educación fiscal o disciplina sancionadora.",
+    "huella": "8f7ae0766b237187f177d0186fe95385f507e8f7de353354a28142629d2f1d89"
+  },
+  {
+    "id": 3054,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores combinan apartados contiguos y se evita contraponer el listado exacto a opciones extremas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 — Constitución, art. 55.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 — art. 17.2 y 17.3. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 — art. 18.1 a 18.4. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 art. 55.1–2 CE; #a17 art. 17.2; #a18 art. 18.2–3",
+    "revision1": "Son el máximo de detención preventiva, la inviolabilidad del domicilio y el secreto de comunicaciones. Sustituirlos por las garantías del detenido, honor e intimidad, libertad general o límites informáticos cambia el listado cerrado.",
+    "revision2": "Para la suspensión individual se enumeran el art. 17.2 y los apartados 2 y 3 del 18. Libertad ideológica, tutela judicial y propiedad no figuran en esa enumeración. La suspensión general tiene un catálogo distinto.",
+    "huella": "42e5a785b59a01383fe8c3dce6b35175d43c050b7246b12853d788f60223f821"
+  },
+  {
+    "id": 3055,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta conjuntamente por el control y el acceso, y cada opción propone una combinación plausible de ambos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 — Constitución, art. 20.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 art. 20.3 CE",
+    "revision1": "La ley regula la organización y el control parlamentario y garantiza acceso de grupos significativos con respeto al pluralismo social y lingüístico. No lo limita a grupos de gobierno o con escaños, ni sustituye el control de las Cámaras por uno gubernativo o solo judicial.",
+    "revision2": "La ley regula la organización y el control parlamentario y garantiza acceso plural a grupos significativos. La dirección del Fiscal, ausencia de control parlamentario y reserva de acceso al Gobierno no son el régimen constitucional.",
+    "huella": "dd08066201de01e0fd5539e95c353f16201d1effce7345973823cb4d5f2011c9"
+  },
+  {
+    "id": 3056,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todos los enunciados comienzan con prestar asistencia y varían su alcance, duración o condición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 — Constitución, art. 39.2 y 39.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 art. 39.2–3 CE",
+    "revision1": "El deber de asistencia es integral para los hijos matrimoniales y no matrimoniales durante la minoría y en los demás casos legales. No se restringe a alimentos, a hijos del matrimonio o a un fin invariable a los dieciocho años.",
+    "revision2": "La asistencia parental es de todo orden, para hijos dentro o fuera del matrimonio y durante minoría y demás supuestos legales. No se reduce al dinero ni se delega íntegramente en la Administración. El matrimonio no es condición.",
+    "huella": "3085623d08071a15f63618308c85b9f0182504ea1bc5d80940c1910e4926c0c1"
+  },
+  {
+    "id": 3057,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas usan cláusulas generales comparables y evitan introducir un razonamiento ajeno a la literalidad del precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 — Constitución, art. 14. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 art. 14 CE",
+    "revision1": "El art. 14 cierra con cualquier otra condición o circunstancia personal o social. La cláusula no se restringe a lo económico, a lo enumerado por ley ni a una condición cultural.",
+    "revision2": "El catálogo no es cerrado y su cláusula final reúne condiciones o circunstancias de carácter personal o social. No remite su cierre a una ley orgánica ni se limita a economía. Tampoco declara discriminatoria cualquier diferencia por sí sola.",
+    "huella": "b039d552ce1fbfb50ad1804560b6f40094027d0d7a38ae73683e1cfd4de29b42"
+  },
+  {
+    "id": 3058,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores proponen límites diferentes a una incompatibilidad y ninguno desentona por tema o forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aseptimo — LO 3/1981, art. 7.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aseptimo art. 7.1–3 LO 3/1981",
+    "revision1": "La mera afiliación a un partido político es incompatible. Ni carecer de funciones directivas, ni una autorización parlamentaria, ni la falta de representación del partido eximen. La explicación distingue afiliación y cargo.",
+    "revision2": "La afiliación partidaria es, por sí misma, incompatible. No se salva con ausencia de cargo directivo, autorización parlamentaria o falta de representación del partido. Es una regla diferente de la que se aplica a los magistrados del TC.",
+    "huella": "bd7a58a882b6cdc27afd3a038472c3f49a85ad03c01825b9cac0dbf189a2b1f2"
+  },
+  {
+    "id": 3059,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cada opción propone una regla de asignación y un par de criterios de programación y ejecución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 — Constitución, art. 31.1 y 31.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 art. 31.2 CE",
+    "revision1": "La asignación es equitativa y programación y ejecución se rigen por eficiencia y economía. No se exige una distribución territorial idéntica o progresiva. Eficacia, sostenibilidad y proporcionalidad no sustituyen el par constitucional.",
+    "revision2": "El criterio de asignación es equidad; los de programación y ejecución son eficiencia y economía. Identidad territorial, proporcionalidad a ingresos y progresividad no son el mandato de asignación. Ninguno de los dos últimos criterios sustituye al otro.",
+    "huella": "8ec9225931ed3b2f977a472a043da97b0dc046e1bc5ebb5e426eba7ff46837d0"
+  },
+  {
+    "id": 3060,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las dos garantías exigidas simultáneamente y todas las opciones combinan formas de intervención y control.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 — Constitución, art. 55.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 art. 55.2 CE",
+    "revision1": "El art. 55.2 requiere tanto intervención judicial como control parlamentario. La autorización administrativa, el control fiscal y la revisión solo a petición del afectado no reproducen la combinación constitucional.",
+    "revision2": "La ley orgánica habilitante ha de prever intervención judicial necesaria y adecuado control parlamentario. No basta control administrativo o por defensor autonómico ni el carácter automático. La pregunta emplea el singular para dos garantías.",
+    "huella": "44290cf22661ebcfa6211a52f3935e9c629913c8e354bcaf47ea6bae15c42fe5"
+  },
+  {
+    "id": 3061,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan consecuencias jurídicas del uso abusivo en lugar de opciones cuya formulación excluía toda responsabilidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 — Constitución, art. 55.2, último inciso. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 art. 55.2, último inciso, CE",
+    "revision1": "La Constitución dispone responsabilidad penal por lesión de derechos y libertades. No la sustituye por responsabilidad patrimonial, disciplinaria o política. La pregunta se refiere a la consecuencia constitucional expresa.",
+    "revision2": "El uso injustificado o abusivo genera responsabilidad penal por vulneración de derechos y libertades. No es una facultad inmune ni se agota en advertencia o responsabilidad política.",
+    "huella": "0831293bee53b86ba3dfc22f15a43380b99aed4bd9c186ae2d231705b7f199ac"
+  },
+  {
+    "id": 3062,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores proponen fuentes y condiciones de protección próximas a los derechos de la infancia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 — Constitución, art. 39.1 a 39.4, en especial art. 39.4. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 art. 39.4 CE",
+    "revision1": "La remisión del art. 39.4 es a los acuerdos internacionales que velan por los derechos de los niños. Los acuerdos familiares, los planes administrativos y las resoluciones judiciales no ocupan esa posición en el precepto.",
+    "revision2": "La Constitución reconoce a los niños la protección reconocida en acuerdos internacionales sobre sus derechos. No la supedita a autorización judicial en toda medida, a un corte etario de cinco años ni a falta de legislación autonómica.",
+    "huella": "bb99e294c855facc2d349aed271a0c4d464f221c3aedf96c91c0681a34a25e8d"
+  },
+  {
+    "id": 3063,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el régimen de ejercicio de libertades y todos los distractores formulan reglas normativas de detalle parecido.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 — Constitución, art. 13.1. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ti — título I. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 art. 13.1–2 CE",
+    "revision1": "Las libertades públicas del título I se disfrutan en los términos establecidos por tratados y ley. Ni una norma exclusivamente reglamentaria, ni la sola residencia, ni la exclusión de la ley estatal reflejan el precepto.",
+    "revision2": "Las libertades públicas del título se disfrutan en términos de tratados y ley. No hace a los extranjeros electores generales ni atribuye a municipios definir ese marco. Tampoco prescinde de esas fuentes.",
+    "huella": "425284ca8686e5c533a13d1fd8ca43f16520d7ecd057338de51211bee5a6d550"
+  },
+  {
+    "id": 3064,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia lo que el artículo manda fomentar de lo que ordena facilitar y se acercan los distractores a actividades de salud y ocio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 — Constitución, art. 43.2 y 43.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43 art. 43.3 CE",
+    "revision1": "El art. 43.3 encarga facilitar el uso adecuado del ocio. La práctica federada, la asistencia en centros docentes y la participación en programas de salud no son el complemento expreso en ese apartado.",
+    "revision2": "Además de los tres ámbitos de fomento, el artículo encarga facilitar el uso adecuado del ocio. No prohíbe actividad cultural u ocio ni impone el deporte federado.",
+    "huella": "a6360b9c01cd69b4d2a5d4d988d4d5f71ff86d69e6392e6011388ebfebb881b7"
+  },
+  {
+    "id": 3065,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cita el fundamento reglamentario directo y se comparan situaciones procedimentales relacionadas con la queja.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#a27 — Reglamento de Organización y Funcionamiento del Defensor del Pueblo, art. 27.2. https://www.defensordelpueblo.es/el-defensor/como-te-podemos-ayudar/ — Defensor del Pueblo, «¿Cómo te podemos ayudar?». https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete — LO 3/1981, art. 17.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613#art27 art. 27.2 del Reglamento; https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete art. 17.2 LO 3/1981",
+    "revision1": "El art. 27.2 excluye suspensión por presentación o admisión, tanto de los plazos administrativos y judiciales como de la ejecución. Distingue este efecto del examen por el Defensor cuando hay un recurso judicial pendiente.",
+    "revision2": "Presentar o admitir una queja no altera plazos de recurso ni ejecución. Ni firma letrada ni queja municipal cambian esa regla. La suspensión de la investigación individual por recurso judicial pendiente es un efecto diferente.",
+    "huella": "5da1393458523e7a2289e7bf8df1de69d0c8f2b34ca53754dad5b88601bedbb6"
+  },
+  {
+    "id": 3066,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas enumeran finalidades en formatos equiparables y se eliminan absolutos que hacían evidente el descarte.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 — Constitución, art. 18.4. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 art. 18.4 CE",
+    "revision1": "El art. 18.4 ordena limitar la informática para proteger honor, intimidad y ejercicio de derechos. Propiedad intelectual, seguridad personal y publicidad administrativa no constituyen su mandato específico.",
+    "revision2": "El límite legal a la informática salvaguarda honor, intimidad personal y familiar y pleno ejercicio de derechos. No equivale a prohibición total de tratamiento, vigilancia ilimitada ni protección exclusiva de propiedad industrial.",
+    "huella": "4f0f9481b2e3fd2b8c758b0bf34f7a79fba387ceb083eef22f02a943e96d8382"
+  },
+  {
+    "id": 3067,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave expresa una facultad, pero el artículo impone las garantías como requisito de la ley reguladora. Propuesta de clave: «La ley incluirá las garantías precisas para asegurar el funcionamiento de los servicios esenciales de la comunidad». Reescribir la explicación para distinguir el mandato de garantías de las limitaciones que la ley pueda establecer.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a37 — Constitución, art. 37.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 — art. 28.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a37 art. 37.2 CE",
+    "revision1": "El art. 37.2 emplea «incluirá» para las garantías y únicamente contempla como posibles otras limitaciones. Los otros distractores niegan toda garantía, confunden el conflicto con la huelga o excluyen a los trabajadores. No hay una opción que reproduzca correctamente el carácter obligatorio.",
+    "revision2": "El 37.2 obliga a la ley reguladora a incluir garantías para que funcionen los servicios esenciales. La cláusula sobre posibles limitaciones no convierte las garantías en potestativas. La clave dice «podrá», mientras que las otras tampoco expresan la regla constitucional.",
+    "huella": "670b8673377793642c1d87b672c9c3414d6d4d09aaef5793f215552d18972fd0"
+  },
+  {
+    "id": 3068,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones dicen cómo se regulará el uso del suelo y varían el interés y el fin de la regulación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47 — Constitución, art. 47. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47 art. 47 CE",
+    "revision1": "La Constitución ordena regular el suelo según el interés general para impedir la especulación. No supedita la regulación al interés fiscal, a decisiones privadas ni a otros objetivos que desplacen esa finalidad.",
+    "revision2": "El fin de la regulación del suelo en interés general es impedir la especulación. No se protege esta como un derecho ni se ordena fomentarla. La premisa de regulación ajena al interés público contradice el mecanismo constitucional.",
+    "huella": "4d29222259fc89b75a75dbe15e3cfc61c3676cc9f3bffce25f751023204ddca5"
+  },
+  {
+    "id": 3069,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las alternativas indican el ámbito de igualdad y una regla sobre los motivos de trato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 — Constitución, art. 14. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 art. 14 CE",
+    "revision1": "La igualdad es ante la ley y se prohíbe la discriminación por los motivos enumerados y otras circunstancias personales o sociales. No circunscribe la regla a Administración o tribunales ni autoriza diferencias por aquellos motivos sin justificación.",
+    "revision2": "La igualdad se predica ante la ley y se prohíbe discriminación por los motivos del artículo. Nacimiento y sexo son motivos expresamente enumerados, no salvedades. Los reglamentos administrativos no fijan excepciones a ese precepto.",
+    "huella": "9677242e155342b4a36a036b5e1a56442e5110fb9237a909147816fa1b282358"
+  },
+  {
+    "id": 3070,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equiparan las opciones con combinaciones de instrumentos de política educativa y se acota el artículo aplicable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 — Constitución, art. 27.4 a 27.6. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 art. 27.5–6 CE",
+    "revision1": "El art. 27.5 garantiza educación mediante programación general con participación de sectores y creación de centros. Supervisar exclusivamente centros privados, usar solo centros públicos o delegar programación en particulares no reproduce ese deber.",
+    "revision2": "La garantía pública del derecho se instrumenta con programación general, participación efectiva de los sectores y creación de centros. No se imponen centros exclusivamente estatales ni se elimina la iniciativa social protegida en el mismo artículo.",
+    "huella": "88acec170df5af0b1552616a461fa76cd7fe4a8132cb19e9115637aba2900476"
+  },
+  {
+    "id": 3071,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones formulan una garantía y varían su alcance o el órgano que autoriza la excepción ordinaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 — Constitución, art. 18.3. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 — art. 55. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 art. 18.3 CE; #a55 art. 55.1–2",
+    "revision1": "El secreto alcanza también comunicaciones telefónicas y telegráficas, y el art. 18.3 prevé resolución judicial. Una orden administrativa, una autorización fiscal o un alcance exclusivamente postal son distintos de la regla. La explicación separa suspensión constitucional.",
+    "revision2": "El art. 18.3 garantiza el secreto y prevé resolución judicial como excepción en su régimen ordinario. Postales y telefónicas se mencionan como ejemplos, no como exclusión recíproca. Una orden funcionarial no equivale a resolución judicial.",
+    "huella": "dd8b04ebca980fca7bf66cdabe282cd1fa1062520359edcda8b316715d03f334"
+  },
+  {
+    "id": 3072,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son motivos o condiciones de restricción comparables, sin invocar la prohibición de regular fronteras en general.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a19 — Constitución, art. 19, segundo párrafo. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a19 art. 19 CE",
+    "revision1": "El artículo prohíbe expresamente restringir por motivos políticos o ideológicos el derecho a entrar o salir de España. No enuncia esa prohibición para restricciones basadas en requisitos documentales, razones sanitarias o falta de reciprocidad.",
+    "revision2": "Los motivos políticos o ideológicos son la limitación expresamente prohibida. El texto reconoce entrada y salida en los términos legales, no inmunidad general frente a documentos, controles fronterizos o normas sanitarias.",
+    "huella": "59e977f8b2a2a4b905c005d4252731bf7481ba2a0c28c57e742248a1f7d81f24"
+  },
+  {
+    "id": 3073,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrastan objetivos atribuidos a la pena en formulaciones de extensión comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25 — Constitución, art. 25.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25 art. 25.2 CE",
+    "revision1": "La orientación expresamente exigida es reeducación y reinserción social. Prevención y disuasión, reparación económica y retribución no son la fórmula constitucional del art. 25.2. También prohíbe trabajos forzados.",
+    "revision2": "Reeducar y reinsertar es la orientación que ordena el 25.2. No es reparación patrimonial exclusiva ni privación automática de todo derecho. La prohibición de trabajos forzados es una garantía adicional del mismo apartado.",
+    "huella": "8d5e2fd5d1b146310c9a1abb47b97bf9cbadf9ea60dc3e57f03756207121b640"
+  },
+  {
+    "id": 3074,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan objetos de protección distintos y no se depende de opciones extremas sobre autorización previa o sustitución de huelguistas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 — Constitución, art. 28.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a37 — art. 37.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 art. 28.2 CE",
+    "revision1": "La ley debe asegurar los servicios esenciales de la comunidad. La continuidad de servicios ordinarios, la actividad previa en los centros y la productividad de las empresas no son la garantía que refiere el artículo.",
+    "revision2": "La ley establecerá las garantías precisas para mantener servicios esenciales cuando se ejerza la huelga. No debe mantener todos los servicios ni autorizar individualmente o sustituir de forma automática a huelguistas.",
+    "huella": "68b31f4ce6fff83cac5a655e1042dad745de57303c1d4db77d101d1b9881626a"
+  },
+  {
+    "id": 3075,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todos los distractores describen políticas de cultura, innovación o formación próximas al precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a44 — Constitución, art. 44.1 y 44.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a44 art. 44.2 CE",
+    "revision1": "El art. 44.2 manda promover ciencia e investigación científica y técnica en beneficio del interés general. La cultura aparece en el apartado anterior. Formación profesional e innovación industrial tampoco son la lista expresa.",
+    "revision2": "La ciencia y la investigación científica y técnica se promueven en beneficio del interés general. El precepto no enumera actividad industrial, comercio exterior o deporte y este último aparece en el art. 43.3.",
+    "huella": "95370965d9a14c780d4e8aa6ae3c5bdd95faf3acd93f338dd315a6c53e86837a"
+  },
+  {
+    "id": 3076,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por los grupos identificados expresamente y se explicita cuándo entró en vigor la redacción que los menciona.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 — Constitución, art. 49.2. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 — Reforma de 15 de febrero de 2024, artículo único y disposición final única. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 art. 49.2 CE, redacción de la reforma de 15 de febrero de 2024",
+    "revision1": "La redacción vigente, efectiva desde el 17 de febrero de 2024, identifica mujeres y menores. No enumera para atención particular los grupos sensorial y mayor, físico e intelectual, o los grupos laborales de las opciones.",
+    "revision2": "La referencia a necesidades específicas abarca a mujeres y menores con discapacidad. No selecciona por tipo de discapacidad, empleo público o edad superior a sesenta y cinco años.",
+    "huella": "04a89f7c10ab0006e165c018038bad5c73910689615d4972521fc928c6e7ee36"
+  },
+  {
+    "id": 3077,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones identifican sujetos vinculados, sin mezclar reserva de ley y control judicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 — Constitución, art. 53.1 y 53.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 art. 53.1 CE",
+    "revision1": "La vinculación se predica de todos los poderes públicos. No se restringe a jueces y legisladores, al Estado o a particulares. El mismo apartado prevé una reserva de ley con respeto al contenido esencial.",
+    "revision2": "Todos los poderes públicos están vinculados. También rige reserva de ley con respeto al contenido esencial y tutela de constitucionalidad. No habilita una circular, no excluye control y no limita la obligación a particulares.",
+    "huella": "3a44e1b7f36119bbcc65d03974b836e5749f8a6615df37746a5217dfdf17d04b"
+  },
+  {
+    "id": 3078,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las categorías mencionadas en la Constitución y todas las opciones incluyen un par de grupos sometido a la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 — Constitución, art. 13.4. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 art. 13.4 CE; https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242#a2 art. 2 Ley 12/2009",
+    "revision1": "El apartado menciona ciudadanos de otros países y apátridas. No distingue por pertenencia a la UE ni exige residencia permanente o nacionalidad española para definir los grupos en esa previsión.",
+    "revision2": "El art. 13.4 encomienda a la ley los términos para que personas de otros países y apátridas gocen de asilo. No da el derecho de manera irrestricta, no lo reserva a nacionales de la Unión ni lo configura para españoles que regresan.",
+    "huella": "fb42af9e6541b8a89cc93514bcd51bc225667c8bbac5c8f1521c81a3921c7fb5"
+  },
+  {
+    "id": 3079,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se construyen enunciados comparables sobre momento y ámbito de legalidad y se explica el término histórico de la Constitución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25 — Constitución, art. 25.1. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-3439 — LO 1/2015, preámbulo I y disposición final octava. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25 art. 25.1 CE",
+    "revision1": "El precepto exige que el hecho constituya infracción conforme a la legislación vigente cuando se produce, para delitos y sanciones administrativas. Aplicar la norma del enjuiciamiento, excluir el ámbito administrativo o sustituir la ley por analogía cambia el principio.",
+    "revision2": "La acción u omisión debe constituir infracción con arreglo a la legislación vigente al realizarse. No basta reproche sobrevenido y el principio alcanza condenas penales y sanciones administrativas. La mención de «falta» reproduce el tenor constitucional.",
+    "huella": "e052811df35a40c7d5f212481720420265a0fba9e092deb717dc9c6d150d8f26"
+  },
+  {
+    "id": 3080,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas distinguen duración máxima, mínima, prórroga y duración concreta, evitando que la clave destaque por ser la única respuesta breve.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 — Constitución, art. 17.2 y 17.4. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 art. 17.2 y 4 CE",
+    "revision1": "La ley determina el máximo de la prisión provisional. No fija la duración de cada caso ni un mínimo obligatorio en ese precepto. El plazo ordinario de 72 horas corresponde a detención preventiva, como aclara la explicación.",
+    "revision2": "El máximo de prisión provisional se determina por ley. El juez acuerda y controla la medida concreta, pero no puede fijar por sí el máximo normativo. No se prescribe plazo mínimo ni se prohíbe toda prórroga judicial. Las setenta y dos horas son de detención preventiva.",
+    "huella": "1a541ea2ec5cde9d91320f3c1efcbe2b44979611165578b96a122816c52807fa"
+  }
+]
