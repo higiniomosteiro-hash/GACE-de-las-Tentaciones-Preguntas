@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3391,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la sigla oficial sin anticipar la función en el enunciado y se comparan cuatro competencias institucionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-44 (LCSP, art. 332.1 y 7) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 45–46, 122.7, 229.5, 323.3 y 332.1 y 332.6 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La OIReScon supervisa la aplicación de la legislación contractual, promueve la concurrencia y combate ilegalidades. No actúa como órgano resolutor de recursos, central de contratación ni órgano de dictamen previo general.",
+    "revision2": "El 332 atribuye a OIReScon la supervisión de la aplicación de la legislación contractual. El recurso especial corresponde a tribunales administrativos competentes, la adjudicación centralizada a su órgano de contratación y el informe jurídico de pliegos se articula por otra vía.",
+    "huella": "44f6e1caa13c19ad971ec97c0942c88656898aa6d41315d92cf9f5080646e4fa"
+  },
+  {
+    "id": 3392,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita que la clave sea la única sigla y se formula un criterio institucional identificable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-44 (LCSP, art. 332.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-40 (LCSP, art. 328.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 45, 328.1, 329.1 y 332.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La OIReScon vela por la aplicación de la legislación con independencia orgánica y funcional. La Junta ejerce consulta y regulación, el Tribunal resuelve recursos especiales y la Oficina Nacional de Evaluación analiza la sostenibilidad de concesiones.",
+    "revision2": "La OIReScon tiene independencia orgánica y funcional en su tarea de supervisión. Junta y Comité ejercen consulta y cooperación; el Tribunal Administrativo Central resuelve los recursos de su competencia.",
+    "huella": "befb74ec7b23c724e5b53646eae1b69b377b0dc9ed1c3759f2cd33c34fd147f5"
+  },
+  {
+    "id": 3393,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el órgano y se distinguen cuatro funciones reales de la organización contractual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-45 (LCSP, art. 333.1 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 45, 80, 332.7.a, 333.1 y 334.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La ONE analiza la sostenibilidad de concesiones de obras y servicios. Elaboración de estrategia, revisión de adjudicaciones y clasificación de empresas corresponden a funciones distintas.",
+    "revision2": "La ONE analiza la sostenibilidad financiera de concesiones de obras y de servicios. La Estrategia la aprueba OIReScon, los recursos van al tribunal administrativo competente y la clasificación se acuerda mediante órganos de clasificación.",
+    "huella": "888530651764fe2b3c7224ee6e71c8d84bc632e46ee5943298eea4212c5fd675"
+  },
+  {
+    "id": 3394,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta es autosuficiente y las cuatro alternativas son órganos reales próximos al tema.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-45 (LCSP, art. 333.1 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 45, 328.1, 329.1 y 333.1–3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La finalidad del art. 333 es el análisis de sostenibilidad en la Oficina Nacional de Evaluación. Cooperación, consulta y recurso no son la evaluación financiera del precepto.",
+    "revision2": "La Oficina Nacional de Evaluación tiene la función sectorial consultada y está integrada en OIReScon. El Comité elabora propuestas de cooperación, la Junta regula y consulta y el Tribunal de Recursos decide impugnaciones.",
+    "huella": "dde1c5998032fe401293598c5e79de1c71efb959d12c6b34a119ae0d7905d11e"
+  },
+  {
+    "id": 3395,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la función oficial del registro sin repetir en el enunciado la categoría de información que debe elegir el estudiante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-58 (LCSP, art. 346.1 a 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-49 (LCSP, art. 337) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 73.2, 337.1 y 346.1–3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Se registran datos básicos de contratos adjudicados. Aptitud, clasificación y prohibiciones pertenecen al registro de licitadores, y expedientes pendientes de licitar no son los datos del registro de contratos.",
+    "revision2": "El registro inscribe datos básicos de contratos adjudicados. La aptitud y clasificación son del registro de licitadores, los expedientes pendientes no constituyen su contenido exclusivo y las prohibiciones tampoco. La clave reproduce casi literalmente el nombre del registro.",
+    "huella": "6c11f42b4e34a92b18f98ca3f9a690079332efe0edbc659a362d20c224eb4941"
+  },
+  {
+    "id": 3396,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utilizan denominaciones oficiales de registros e inventarios con funciones distintas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-58 (LCSP, art. 346.1 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-49 (LCSP, art. 337) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 337.1 y 346.1–3 de la Ley 9/2017, texto consolidado). https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a82 (art. 82, Inventario de Entidades del Sector Público Estatal, Autonómico y Local). | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a82 (Ley 40/2015, art. 82)",
+    "revision1": "Identidad del adjudicatario e importe son datos de contratos adjudicados. ROLECSP acredita aptitud empresarial y los registros de apoderamientos o entidades no centralizan datos básicos de contratos.",
+    "revision2": "El Registro de Contratos recibe datos de adjudicación. El ROLECSP acredita aptitud; los apoderamientos y el inventario de entidades tienen objetos diferentes. «Registro de Entidades del Sector Público» es una denominación menos precisa que la del inventario de la Ley 40/2015.",
+    "huella": "c8121fa9fb69d17341d334c43c61fcf54f23812ccc6681925f69a747f3b3dbfd"
+  },
+  {
+    "id": 3397,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las dos condiciones acumulativas con opciones paralelas de cuantía y medio de pago.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-58 (LCSP, art. 346.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 118.1 y 346.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Precio inferior a 5.000 con IVA y anticipo de caja fija o sistema similar son condiciones concurrentes. La inclusión de 5.000 exactos, el uso del valor estimado y la transferencia ordinaria no las reproducen.",
+    "revision2": "La excepción por pequeña cuantía requiere precio estrictamente inferior a 5.000 € incluido IVA y sistema de anticipo de caja fija o equivalente. El umbral 15.000, la categoría de servicios y el carácter SARA no son condiciones de esta excepción. El enunciado ya da parte de la clave.",
+    "huella": "3b05bb04a906e5865a09418acffcec5dffc72bfccd96e0e7946735b869c4aec3"
+  },
+  {
+    "id": 3398,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso reúne las dos condiciones acumulativas. Las alternativas diferencian comunicaciones completa y abreviada y una exención general inexistente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-58 (LCSP, art. 346.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 346.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La compra pagada por caja fija y de 3.500 euros con IVA queda exenta. Los datos reducidos se envían en los restantes contratos inferiores a 5.000. Ser menor no obliga en este supuesto y el umbral no es 3.000.",
+    "revision2": "3.500 € incluido IVA y caja fija cumplen la excepción completa. Ser menor no obliga a enviar todos los datos. Los datos abreviados corresponden a otros contratos inferiores a 5.000 € y el corte de 3.000 € no figura.",
+    "huella": "88092a4666d40c41b05eca0d103774c79ad862deaf2c0b711db8ae5fb71a4521"
+  },
+  {
+    "id": 3399,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen magnitudes de contratación de forma comparable y se concreta qué documentación se remite.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-47 (LCSP, art. 335.1) | https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf#page=5 (Instrucción de remisión telemática del Tribunal de Cuentas para el Estado y las comunidades autónomas, apartado V) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 102.1 y 335.1 de la Ley 9/2017, texto consolidado). https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585 (Instrucción de remisión telemática del Tribunal de Cuentas para el sector público local, concepto de precio de adjudicación).",
+    "revision1": "La copia certificada y el extracto se remiten en obras y concesiones de obras o servicios cuando el precio de adjudicación excede 600.000. Ni VE, ni PBL, ni garantía fijan ese umbral.",
+    "revision2": "El límite es precio de adjudicación superior a 600.000 € para obras y concesiones de obras o servicios. Ni el valor estimado de 140.000 €, ni el PBL, ni la garantía son esta regla. Para acuerdos marco se usa valor estimado.",
+    "huella": "0652d0734fd7a179e101ea27a538f0a6c2717d873bf5d82a13371f671b8932d4"
+  },
+  {
+    "id": 3400,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la regla a una obra estatal sin escribir el importe de la clave en el enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-47 (LCSP, art. 335.1) | https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf#page=5 (Instrucción de remisión telemática del Tribunal de Cuentas para el Estado y las comunidades autónomas, apartado V) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 102.1 y 335.1 de la Ley 9/2017, texto consolidado). https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585 (Instrucción de remisión telemática del Tribunal de Cuentas para el sector público local, concepto de precio de adjudicación).",
+    "revision1": "En obras de la Administración estatal se compara precio de adjudicación con IVA con el umbral de 600.000. Igualar la cifra no basta; el VE y el umbral de suministros tampoco son el criterio.",
+    "revision2": "600.001 € supera el límite estricto de 600.000 € de precio de adjudicación de una obra. No se comprueba VE, PBL o garantía. La fiscalización puede corresponder al Tribunal de Cuentas o al órgano autonómico de control externo.",
+    "huella": "270b29e36ea99a75b695c8e879de1641ccac8b7d095d4cf53f4082db4ce802fd"
+  },
+  {
+    "id": 3401,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue copia y extracto de otras comunicaciones y se comparan tres umbrales legales de remisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-47 (LCSP, art. 335.1) | https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf#page=5 (Instrucción de remisión telemática del Tribunal de Cuentas para el Estado y las comunidades autónomas, apartado V) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 102.1 y 335.1 de la Ley 9/2017, texto consolidado). https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585 (Instrucción de remisión telemática del Tribunal de Cuentas para el sector público local, concepto de precio de adjudicación).",
+    "revision1": "En suministros se aplica precio de adjudicación superior a 450.000. Los 600.000 se refieren a obras y concesiones, 150.000 a servicios ordinarios y administrativos especiales, y el VE no decide en suministros.",
+    "revision2": "Suministros tienen umbral superior a 450.000 € de precio de adjudicación. VE de 140.000 € pertenece a otro cálculo y 80.000 € de PBL no se aplica. 150.000 € es la cifra de servicios y administrativos especiales, con superioridad estricta.",
+    "huella": "85c6193958d8bc32c8f20615b273ea115fcd4c9906b4abd3646828d62335c6f8"
+  },
+  {
+    "id": 3402,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica el umbral a un suministro concreto sin anticiparlo y se contrasta igualdad y magnitudes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-47 (LCSP, art. 335.1) | https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf#page=5 (Instrucción de remisión telemática del Tribunal de Cuentas para el Estado y las comunidades autónomas, apartado V) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 102.1 y 335.1 de la Ley 9/2017, texto consolidado). https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585 (Instrucción de remisión telemática del Tribunal de Cuentas para el sector público local, concepto de precio de adjudicación).",
+    "revision1": "Para el suministro debe superarse 450.000 de precio de adjudicación. Alcanzar ese importe no basta y el valor estimado ni el umbral de obras son aplicables.",
+    "revision2": "Con precio de adjudicación de 450.001 € se supera el límite de suministros. Los distractores aplican otra magnitud o el umbral de servicios. La pregunta debe distinguir remisión de copia/extracto y mera inclusión en relación anual.",
+    "huella": "ae93ad93d2db6581e2b4fad938c539fb63d25147c598515e4160297756dd7db7"
+  },
+  {
+    "id": 3403,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por magnitud y cuantía del acuerdo marco y se sustituye el distractor sin valor monetario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-47 (LCSP, art. 335.1) | https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf#page=5 (Instrucción de remisión telemática del Tribunal de Cuentas para el Estado y las comunidades autónomas, apartado V) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (LCSP, art. 101.13) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 101.13 y 335.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "En acuerdos marco se contrasta el valor estimado con 600.000 y se exige superarlo. Precio de adjudicación, PBL y umbral de suministros son figuras distintas.",
+    "revision2": "Para el acuerdo marco se compara el valor estimado con 600.000 € y se exige superarlo. 150.000 € y 450.000 € remiten a otras reglas, la segunda además invoca presupuesto con IVA. La última ignora el criterio monetario.",
+    "huella": "553992f6584239f7834c9aacfa9a909fc0592d8a3c4285b65242a2f06258ed91"
+  },
+  {
+    "id": 3404,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto distingue el acuerdo marco de los contratos que se basen en él, con distractores de magnitud y umbral.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-47 (LCSP, art. 335.1) | https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf#page=5 (Instrucción de remisión telemática del Tribunal de Cuentas para el Estado y las comunidades autónomas, apartado V) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (LCSP, art. 101.13) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 101.13 y 335.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El acuerdo marco se mide por el valor estimado del conjunto de contratos previstos. No cambia por ser de suministro, ni se usa precio de adjudicación o un límite inclusivo.",
+    "revision2": "El acuerdo marco se remite por superar su VE los 600.000 €. No se determina por adjudicación de servicios, presupuesto con IVA o criterio no monetario. El enunciado da ya la magnitud correcta y reproduce el supuesto de 3403.",
+    "huella": "d0191c181d75e3791f20d1e6b4c7ba0386a3a86adfbea61900b213eaa2b91035"
+  },
+  {
+    "id": 3405,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el juicio de capacidad y se pregunta por la vinculación a fines, objeto o ámbito propios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-8 (LCSP, art. 66.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 65.1 y 66.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Solo se puede adjudicar a personas jurídicas si la prestación pertenece a sus fines, objeto o ámbito según sus estatutos o reglas fundacionales. No acredita este vínculo la actividad de sus socios, el alta fiscal ni la solvencia.",
+    "revision2": "Las prestaciones deben estar comprendidas en fines, objeto o ámbito de actividad según estatutos o reglas fundacionales de la persona jurídica adjudicataria. No basta el objeto de un socio, su actividad fiscal o la solvencia si falta encaje estatutario.",
+    "huella": "a918e4341389bb21fc1f78a6ba92bc59a2d1f1034e15f0fe64755b2efa86df3a"
+  },
+  {
+    "id": 3406,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica que la prestación es ajena al ámbito estatutario de la sociedad y se conserva la comparación con otros criterios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-8 (LCSP, art. 66.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 65.1 y 66.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "No basta que un socio pueda prestar el servicio, haya alta fiscal o se acredite solvencia. El objeto de la licitación tiene que quedar comprendido en los fines o ámbito de actividad estatutario.",
+    "revision2": "El requisito atiende a fines, objeto o ámbito de actividad de la propia sociedad. Objeto de socios, actividad fiscal o solvencia no sustituyen esa condición. Estar fuera de unos fines no basta para decidir si encaja en otro apartado estatutario.",
+    "huella": "bfb0a351dc091703887462f0daa307b7206df41dfecdab4369323511ad5cff3b"
+  },
+  {
+    "id": 3407,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla el ámbito subjetivo y se indica el Estado de establecimiento para precisar «registro de origen».",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-9 (LCSP, art. 67.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-6 (LCSP, art. 84.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 67, 78.1 y 84.2–3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La inscripción es en el registro procedente de su Estado de establecimiento, o se presenta certificado o declaración jurada admitida. No es el informe diplomático de terceros países ni una inscripción o clasificación españolas.",
+    "revision2": "Para empresarios no españoles nacionales UE/EEE, cabe inscripción en el registro que corresponda del Estado de establecimiento o certificado o declaración jurada admitidos. Informe diplomático, Registro Mercantil español y clasificación española exclusiva no son esa vía.",
+    "huella": "35f72922ffa1059da973021b3b388292d5080ffc75e773b96bd64b2d7a3c36f3"
+  },
+  {
+    "id": 3408,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la capacidad de obrar, el Estado de establecimiento y se acortan los distractores manteniendo categorías próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-9 (LCSP, art. 67.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-6 (LCSP, art. 84.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 67, 78.1 y 84.2–3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Una empresa francesa establecida en Francia acredita con inscripción allí o las alternativas regladas. El informe consular, el registro mercantil español y la clasificación española no constituyen su vía específica.",
+    "revision2": "La empresa francesa se rige por 84.2: registro competente, declaración jurada o certificación admisible. Informe diplomático se refiere a otros extranjeros. No son obligatorios Registro Mercantil español ni clasificación como medio único. «Personalidad» hace menos precisa la pregunta.",
+    "huella": "61852b6460604ef15efbaddffa6c8d519162396a32690684c4b60e82e6308a1d"
+  },
+  {
+    "id": 3409,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave presenta como aplicable el informe de reciprocidad del artículo 68. La JCCPE, a la luz de Kolin y Qingdao, considera improcedente exigirlo tanto a operadores cubiertos por acuerdo aplicable como a los demás. Propuesta: preguntar expresamente, según el apartado III de la Recomendación de 17/07/2025, si el órgano puede condicionar la admisión a ese informe y someter la clave a revisión por separado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-10 (LCSP, art. 68.1) | https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf#page=16 (JCCPE, Recomendación 17/07/2025, apartado III) | https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:62022CJ0266 (STJUE de 13/03/2025, Qingdao, C-266/22, apdos. 60 a 67) | https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:62022CJ0652 (STJUE de 22/10/2024, Kolin, C-652/22, apdos. 41 a 47 y 65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 68.1, 77.1.b y 84.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Aunque el texto del art. 68.1 contiene el informe, la interpretación operativa tras la jurisprudencia del TJUE no permite exigirlo. No corresponde tampoco imponerlo incondicionalmente en el ACP, exigir clasificación obligatoria en servicios, ni eximir genéricamente de acreditar capacidad.",
+    "revision2": "El art. 68 contiene el informe de reciprocidad, con sujeción a acuerdos internacionales y la salvedad ACP en contratos SARA. Clasificación en todos los servicios y exención general de capacidad son falsas. El primer distractor elimina precisamente la dispensa.",
+    "huella": "dcf7332b40079f8df9bc2bfc5ae1b273e77f3c3e2acad7048885a4665de38fa0"
+  },
+  {
+    "id": 3410,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Para un tercer Estado sin acuerdo con la UE, la JCCPE indica que el poder adjudicador decide acerca de la admisión atendiendo a las disposiciones europeas, sin solicitar el informe del artículo 68. La clave no responde válidamente al caso. Propuesta: preguntar quién decide la admisión y qué ocurre con el informe cuando no exista acuerdo aplicable, conforme al apartado III.2 de la Recomendación, con revisión separada de la clave.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-10 (LCSP, art. 68.1) | https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf#page=16 (JCCPE, Recomendación 17/07/2025, apartado III) | https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:62022CJ0266 (STJUE de 13/03/2025, Qingdao, C-266/22, apdos. 60 a 67) | https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:62022CJ0652 (STJUE de 22/10/2024, Kolin, C-652/22, apdos. 41 a 47 y 65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 67, 68.1, 77.1.b y 84.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La falta de convenio no habilita a exigir el informe como condición general de acceso. La competencia exclusiva de la UE y la decisión que corresponde al poder adjudicador en ausencia de reglas de la Unión se desprenden de Qingdao. Las otras opciones tampoco describen válidamente el supuesto.",
+    "revision2": "El supuesto sin acuerdo aplicable encaja en la regla del art. 68 para quien procede de fuera de UE/EEE. El informe lo elabora la Oficina Económica y Comercial española, con excepciones. No se exige todo servicio clasificado ni desaparece la capacidad de obrar. «Extracomunitaria» no delimita por sí sola el EEE.",
+    "huella": "853eb54e596f073a864c6bf089c52dd6c3ce9fe1a09ee27c384d7c795ed34cef"
+  },
+  {
+    "id": 3411,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro artículos vecinos son opciones homogéneas y distinguen clases de solvencia y tipos de contrato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-9 (LCSP, art. 87) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (LCSP, art. 88) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-11 (LCSP, art. 89) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a9-2 (LCSP, art. 90) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 87–90 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El 88 enumera los medios técnicos en obras; el 87 es económico-financiero, el 89 es de suministros y el 90 de servicios.",
+    "revision2": "La solvencia técnica de obras se regula en el 88. El 87 es económico-financiero, el 89 de suministros y el 90 de servicios. Distractores próximos y homogéneos.",
+    "huella": "edde95956509bb107f640ebfa9c22f200a794712f893019f874eec633be9485f"
+  },
+  {
+    "id": 3412,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La relación de obras se vincula a la clase concreta de solvencia y se formula una pregunta completa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-9 (LCSP, art. 87) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (LCSP, art. 88) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-11 (LCSP, art. 89) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a9-2 (LCSP, art. 90) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 87–90 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Los certificados de buena ejecución de las obras avalan la relación del 88.1.a. Los otros tres preceptos regulan solvencia económica o solvencia técnica de otros tipos contractuales.",
+    "revision2": "La relación de obras y sus certificados de buena ejecución pertenece al 88.1.a. Los arts. 87, 89 y 90 norman las categorías próximas de solvencia, pero no la consultada. El supuesto repite 3411 con un medio específico.",
+    "huella": "db6a421cbbc95a42ca1465babfc3aa21d4e855f634231ca033afa16b03bf116c"
+  },
+  {
+    "id": 3413,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el horizonte de un medio de prueba, sin tratarlo como un mínimo obligatorio de antigüedad empresarial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (LCSP, art. 88.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 88.1.a y 88.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La relación ordinaria cubre los últimos cinco años. Puede ampliarse a obras pertinentes de los últimos diez años para garantizar competencia adecuada; dos, tres o diez no son la regla general.",
+    "revision2": "La relación ordinaria comprende los cinco últimos años. Tres y dos son lapsos menores y diez solo puede tomarse cuando sea necesario garantizar competencia. «Se exige experiencia» podría leerse como antigüedad empresarial y el distractor de diez es el único con «siempre».",
+    "huella": "06a93219cc0a080d734c9a8a88854984e16c75a049392a815269930e20c75296"
+  },
+  {
+    "id": 3414,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica lo que se cuenta, con opciones de la misma forma y una excepción cercana como distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (LCSP, art. 88.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 88.1.a y 88.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Cinco años es el periodo de obras que recoge la letra a sin aplicación de la excepción. Diez solo opera en los términos del precepto y dos o tres no son el horizonte ordinario.",
+    "revision2": "La regla general toma cinco años de obras realizadas. Tres y dos no son la regla y diez corresponde a la excepción condicionada. Conviene conservar ambas cifras en la explicación y quitar «siempre» de la segunda opción.",
+    "huella": "bcb8d4c5e1524118dda87922864b1ad12899beb6d656c0929316faa097e00fbf"
+  },
+  {
+    "id": 3415,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija la regla ordinaria por valor estimado de obras de un poder adjudicador y se desarrollan las abreviaturas al preguntar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (LCSP, art. 77.1.a y 5) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-10 (LCSP, art. 78.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 77.1.a, 77.3, 78.1, 100.1 y 101.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Se clasifica con valor estimado igual o superior a 500.000. Si se excluye la igualdad, se rebaja a 80.000 o se utiliza el presupuesto con IVA, se altera el criterio.",
+    "revision2": "El umbral general se alcanza con VE de 500.000 € inclusive. La superioridad estricta excluiría la igualdad, 80.000 € pertenece a otra regla y el PBL con IVA es magnitud distinta. Los empresarios no españoles UE/EEE cuentan con una exención de clasificación.",
+    "huella": "9171cdcb864df0b0796974431c20673e0d8c27fc6bdb6942827953a3598be2aa"
+  },
+  {
+    "id": 3416,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el umbral general aplicable a una empresa sin exención y se evita repetirlo en el enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (LCSP, art. 77.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-10 (LCSP, art. 78.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 77.1.a, 78.1 y 101.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El criterio del artículo 77.1.a usa el valor estimado igual o superior a 500.000. 80.000 no es el límite, no se usa el PBL, y la igualdad sí activa la regla.",
+    "revision2": "La cifra exacta de 500.000 € activa la clasificación general. La opción de superioridad estricta la excluiría, la de 80.000 adelanta indebidamente el requisito y la de PBL usa una base incorrecta.",
+    "huella": "490ef3aeee2f0222bd48f9c1bcc0e5b476de35e51b7b0e799cb6b90df8eb55ab"
+  },
+  {
+    "id": 3417,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el carácter facultativo de la clasificación de las obligaciones de acreditar solvencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (LCSP, art. 77.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 77.1.b de la Ley 9/2017, texto consolidado).",
+    "revision1": "La clasificación no se exige para contratar servicios, pero puede acreditar solvencia en grupo, subgrupo y categoría correspondientes. Ni el umbral armonizado ni 35.000 generan obligatoriedad, y la clasificación sí puede servir como prueba.",
+    "revision2": "En servicios la clasificación nunca es exigible como condición general de acceso, aunque acredita solvencia si el objeto encaja en grupo o subgrupo. Ni SARA ni 35.000 € la hacen obligatoria, y negar su valor como prueba es incorrecto.",
+    "huella": "1f994a41f4d83935ace0efa1d852c78590bbf5000b287e3412803c7fa34a91ac"
+  },
+  {
+    "id": 3418,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la validez de una exigencia del pliego y se incorpora el supuesto en que la clasificación puede ser medio alternativo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (LCSP, art. 77.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 77.1.b de la Ley 9/2017, texto consolidado).",
+    "revision1": "La clasificación puede acreditar solvencia si el objeto encaja en el ámbito de clasificación, pero no puede ser el único medio obligatorio. No cambia por regulación armonizada, cuantía o existencia de inscripción.",
+    "revision2": "El órgano no puede exigir siempre clasificación empresarial para servicios. La clasificación adecuada funciona como alternativa de solvencia, sin exigirla por umbral SARA o 35.000 €. Las proposiciones de sí y no responden mejor a una pregunta sobre la legalidad de la exigencia.",
+    "huella": "0ad6d1cc2432a90d509b537d2c7c489b8250fb4c99caa27621a5d2f03ca68b27"
+  },
+  {
+    "id": 3419,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se denomina la clase de solvencia correctamente y se mantienen cuatro frecuencias comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-4 (LCSP, art. 82.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 82.1–2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La solvencia económica y financiera se justifica cada año para conservar la clasificación; tres años es el plazo de la técnica y profesional, y dos o cinco no son los periodos del artículo.",
+    "revision2": "La periodicidad para conservar clasificación es anual respecto de la solvencia económica y financiera. Tres años es para la técnica y profesional, mientras dos y cinco no corresponden a la regla.",
+    "huella": "b07fa5e4a5cd74aceb8f3ae524a9de04b60ff3700314f00f642942aff0722e1c"
+  },
+  {
+    "id": 3420,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la formulación telegráfica por un caso sobre el mantenimiento de la clasificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-4 (LCSP, art. 82.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 82.1–2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La frecuencia anual rige para solvencia económica y financiera. La trienal corresponde a la técnica y profesional y los otros dos plazos no se aplican.",
+    "revision2": "La justificación del mantenimiento económico-financiero es anual. Tres años se reserva a la solvencia técnica y profesional, dos y cinco son cadencias distintas. El requisito periódico no significa que la clasificación caduque anualmente.",
+    "huella": "addb8b5bd56b50c16533e5817d3c4b960c11d47c42e4060546f9a13f47967df1"
+  },
+  {
+    "id": 3422,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el mantenimiento de solvencia de la categoría de clasificación y se evita asumir que solo se admite documentación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-4 (LCSP, art. 82.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 79.1 y 82.2 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La acreditación de la solvencia técnica y profesional se justifica cada tres años. La anualidad es económica y financiera, y dos y cinco no corresponden a esas comprobaciones.",
+    "revision2": "La solvencia técnica y profesional se justifica cada tres años. Cada año es la económica-financiera; dos y cinco no expresan este control. «Categoría técnica» no es la denominación del requisito objeto de acreditación.",
+    "huella": "2ddec8aac7a2dc6a94615c0b91cd9d1a69ca443648b0611f17566e85607eee2d"
+  },
+  {
+    "id": 3423,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centra el caso en la participación preparatoria del apartado 1 y las opciones diferencian medidas y efectos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-2 (LCSP, art. 70.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 70.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El órgano debe prevenir distorsiones. Solo si no hay otra medida para garantizar igualdad y tras audiencia cabe excluir; no se adjudica directamente ni se prohíbe indefinidamente a vinculadas. El apartado 2 regula otros objetos de vigilancia y control.",
+    "revision2": "El órgano previene que la participación preparatoria falsee la competencia. La exclusión se reserva al caso sin otro medio de garantizar igualdad y requiere audiencia. Ni adjudicación directa obligatoria ni prohibición permanente son consecuencias legales.",
+    "huella": "87519d03fb9e4886c96259b87c1d76615002f988c0b242565736f575bac85450"
+  },
+  {
+    "id": 3424,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la intervención de la ingeniería y se sustituyen dos consecuencias extremas por alternativas cercanas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-2 (LCSP, art. 70.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 70.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Si la ingeniería asesoró en preparar el contrato, pueden compartirse informaciones y ampliarse plazos para preservar igualdad. No procede excluir automáticamente, limitarse a pedir declaración ni aceptar sin garantizar competencia.",
+    "revision2": "Una ingeniería que intervino en la preparación está sujeta a medidas de igualdad, entre ellas compartir información pertinente o fijar plazos adecuados. Solo cabe exclusión subsidiaria con audiencia, no adjudicación directa ni prohibición permanente de filiales.",
+    "huella": "de03b8e228c1114aaae5985efd6dd042cec48408e6762543b104b1a189e9220f"
+  },
+  {
+    "id": 3425,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias próximas permiten diferenciar aptitud, compatibilidad, prohibiciones y procedimiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-7 (LCSP, art. 65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-2 (LCSP, art. 70) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-3 (LCSP, art. 71) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-4 (LCSP, art. 72) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 65 y 70–72 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El 71 enumera causas; el 72 trata apreciación, competencia y procedimiento; el 65 aptitud general y el 70 compatibilidad.",
+    "revision2": "El art. 71 enumera las causas. El 65 regula aptitud de forma general, el 70 incompatibilidades y el 72 apreciación, competencia y procedimiento. Distractores cercanos por materia.",
+    "huella": "2c58f8ac4c8f2827759bc6f8b55c07ae578ca933053ae9728b83a68ce84c26ab"
+  },
+  {
+    "id": 3426,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El original dice que la empresa tiene una condena comprendida entre causas de prohibición y pregunta qué artículo consultar, sin especificar para qué. El artículo 71.1.a enumera las condenas firmes que constituyen causa y el 72.2 regula cómo se aprecia esa prohibición en función de lo que disponga la sentencia. Ambas opciones responden a interpretaciones razonables. Propuesta: «Una empresa ha sido condenada por sentencia firme por cohecho. ¿En qué artículo de la LCSP se enumera esta causa de prohibición de contratar?». Mantener «Artículo 71» en su posición original.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-3 (art. 71.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-4 (art. 72.2 y 3)",
+    "revision1": "El cohecho se enumera en el art. 71.1.a. El 72 regula cómo se aprecia la prohibición, no el catálogo; 65 y 70 son aptitud y compatibilidad. La definición de la causa corresponde al 71.1.a, pero la redacción original no pregunta expresamente por ella. Si se ha de apreciar la prohibición por una condena concreta, la remisión al artículo 72.2 también es pertinente.",
+    "revision2": "La causa por condena firme se enumera en el 71.1.a. El supuesto ya dice que la condena está comprendida y pregunta qué artículo consultar, por lo que también es procedente acudir al 72.2 para apreciar efectos y duración. Los arts. 65 y 70 son menos específicos.",
+    "huella": "f3ab65185913d051840f5d3f5114eebfca39f94146d2b7572376501727becc58"
+  },
+  {
+    "id": 3428,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presenta una situación de reparto interno que permite comprobar la responsabilidad solidaria frente a la Administración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (LCSP, art. 69.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 69.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La obligación de los integrantes es solidaria. Ni cuotas ni asignación interna dividen la responsabilidad frente a la Administración, y su representante no responde primero por ese solo cargo.",
+    "revision2": "Las dos empresas quedan obligadas solidariamente. La cuota y el reparto interno no generan mancomunidad ni responsabilidad separada, y el representante común no es un deudor principal cuya falta implique subsidiariedad.",
+    "huella": "2314a5643ae8f296ff017b1a40c513e10dc2abac16ffb53bd2d957270e16a3f4"
+  },
+  {
+    "id": 3429,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la primera fase en que se exige la escritura, acotando a un contrato cuya formalización es preceptiva.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (LCSP, art. 69.1 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-65 (LCSP, art. 153.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 69.1 y 69.3, 140.1.e y 153.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "La adjudicación a la UTE es el hito. Oferta y valoración preceden a la obligación y esperar a formalizar el contrato es tardío si se exige su formalización.",
+    "revision2": "La escritura se exige a partir de la adjudicación. Ni propuesta ni presentación son el momento. Si procede formalizar el contrato, la UTE debe comparecer ya constituida, por lo que una escritura posterior no cumple esa secuencia. Durante licitación hay además declaraciones responsables de los integrantes.",
+    "huella": "30780fcc319c8ce6dad7e63f1b20c2c120c4f18614d92a7b334f2dbc0483a3d6"
+  },
+  {
+    "id": 3430,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la formalización de la UTE de la contractual y se precisa el compromiso durante la oferta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (LCSP, art. 69.1 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-65 (LCSP, art. 153.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (arts. 69.1 y 69.3, 140.1.e y 153.1 de la Ley 9/2017, texto consolidado).",
+    "revision1": "El compromiso permite concurrir sin escritura constituida en ese momento; ni registro de oferta ni valoración la exigen. Tras adjudicación debe otorgarse antes de formalizar el contrato si procede.",
+    "revision2": "Se exige escritura de la UTE que resulta adjudicataria, no para presentar la oferta o completar su valoración. En un contrato que exige formalización no se pospone la escritura a después del contrato. El compromiso acompaña otros datos y las declaraciones de cada empresa.",
+    "huella": "877086d080ceaa5fb0e3854d07f34b450460a4a32d3f85bfdcce5ac8454745b5"
+  },
+  {
+    "id": 3431,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas designan un posible modelo de representación y la explicación separa representación general de poderes para pagos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (LCSP, art. 69.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 69.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Debe existir representante o apoderado común único. Ni cada integrante por separado, ni el órgano contratante ni dos apoderados solidarios obligatorios son la representación general prevista.",
+    "revision2": "La representación de la UTE requiere un representante o apoderado único con poderes bastantes hasta la extinción. No es un representante por empresa ni lo elige el órgano de contratación. La opción de dos apoderados solidarios es incompatible con esa regla general.",
+    "huella": "fe23ecea4f2ee879409d0c2ed7ff22ad4601406f76c777ebb0b212745cf46350"
+  },
+  {
+    "id": 3432,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso aplica la representación única al ejercicio de derechos en nombre de la UTE.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (LCSP, art. 69.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (art. 69.3 de la Ley 9/2017, texto consolidado).",
+    "revision1": "Tres miembros no obligan a tres representantes ni elección administrativa. La representación común es única, incluso si se otorgan poderes mancomunados para cobros y pagos significativos.",
+    "revision2": "Tres integrantes siguen actuando por representante o apoderado único para obligaciones y derechos del contrato. No se multiplica el número de representantes ni lo designa la Administración. El apoderamiento mancomunado para cobros y pagos significativos no sustituye al general.",
+    "huella": "b0d315e02310aa8f93c357028a4dc3e42e7179990e3e0ddaf5b511d32122b82c"
+  }
+]
