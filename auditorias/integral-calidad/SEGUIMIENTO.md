@@ -1,12 +1,21 @@
-# Seguimiento de la auditoría integral
+# Informe consolidado de la auditoría integral
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **4084 de 4104** preguntas activas. Se han aprobado **3917**, bloqueado **167** y reescrito **3597**. Quedan **20** sin doble revisión consolidada.
+Doble revisión registrada para **4104 de 4104** preguntas activas.
 
-El registro contiene **109 lotes consolidados**. El último según la cola es el **109**, hasta el ID **900399**.
+| Resultado | Preguntas |
+| --- | ---: |
+| Aprobadas | 3937 |
+| Aprobadas y modificadas | 3617 |
+| Aprobadas sin cambios | 320 |
+| Modificadas en total | 3617 |
+| Bloqueadas, pendientes de resolución | 167 |
+| Pendientes de doble revisión | 0 |
 
-El primer lote pendiente de consolidación es el **110** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900400**. La [cola](cola.json) conserva el orden.
+El registro contiene **110 lotes consolidados**. El último según la cola es el **110**, hasta el ID **900419**.
+
+La certificación queda pendiente hasta resolver y volver a revisar los casos bloqueados. El encargo exige aprobar las 4.104 preguntas y resolver todos los bloqueos.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -17,15 +26,6 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2 · lote 092, 3, 4, 1, 2 · lote 093, 1, 2, 3, 4. Las posiciones se conservaron.
 
 En los 200 IDs de organización de la Unión Europea de los lotes 095 a 099, la posición original de la clave repite el ciclo 3, 2, 1, 4. El patrón se conserva por la misma restricción del encargo.
-
-## Lecturas guardadas para reanudar
-
-Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
-
-| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
-| --- | --- | ---: | ---: | --- |
-| [110](en-curso/110-primera-lectura.json) | Primera | 20 de 20 | 900419 | Lectura completa |
-| [110](en-curso/110-segunda-lectura.json) | Segunda | 10 de 20 | 900409 | ID 900410 |
 
 
 ## Cobertura por tema
@@ -53,7 +53,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 196 | 4 | 0 | 194 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 85 | 1 | 0 | 76 |
-| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 269 | 11 | 20 | 249 |
+| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 289 | 11 | 0 | 269 |
 
 ## Registro por lote
 
@@ -166,6 +166,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [107](resultados/107.json) · 38 aprobadas, 2 bloqueadas, 32 reescritas. IDs reescritos 900280, 900281, 900282, 900283, 900284, 900285, 900287, 900288, 900289, 900290, 900292, 900293, 900294, 900295, 900296, 900298, 900300, 900302, 900304, 900305, 900306, 900308, 900309, 900310, 900311, 900312, 900313, 900314, 900316, 900317, 900318, 900319.
 - [108](resultados/108.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 900320, 900321, 900322, 900323, 900324, 900325, 900326, 900327, 900328, 900329, 900330, 900331, 900332, 900333, 900334, 900335, 900337, 900338, 900340, 900341, 900342, 900345, 900346, 900348, 900349, 900350, 900351, 900352, 900353, 900354, 900355, 900356, 900357, 900358, 900359.
 - [109](resultados/109.json) · 40 aprobadas, 0 bloqueadas, 37 reescritas. IDs reescritos 900360, 900361, 900362, 900363, 900364, 900365, 900366, 900367, 900368, 900369, 900370, 900371, 900372, 900373, 900374, 900375, 900376, 900377, 900378, 900379, 900381, 900382, 900383, 900384, 900385, 900386, 900387, 900388, 900389, 900390, 900391, 900392, 900394, 900395, 900396, 900398, 900399.
+- [110](resultados/110.json) · 20 aprobadas, 0 bloqueadas, 20 reescritas. IDs reescritos 900400, 900401, 900402, 900403, 900404, 900405, 900406, 900407, 900408, 900409, 900410, 900411, 900412, 900413, 900414, 900415, 900416, 900417, 900418, 900419.
 
 ## Preguntas bloqueadas
 
@@ -681,6 +682,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
 - [BOE-A-1985-5392](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392>) · 10 preguntas.
 - [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 4 preguntas.
+- [BOE-A-1987-12636](<https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636>) · 1 pregunta.
 - [BOE-A-1987-25284](<https://www.boe.es/buscar/act.php?id=BOE-A-1987-25284>) · 1 pregunta.
 - [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
 - [BOE-A-1989-10767](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767>) · 1 pregunta.
@@ -693,6 +695,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1997-28053](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053>) · 2 preguntas.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
 - [BOE-A-1998-19580](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-19580>) · 1 pregunta.
+- [BOE-A-1998-29722](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-29722>) · 4 preguntas.
 - [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 36 preguntas.
 - [BOE-A-2000-12140](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140>) · 1 pregunta.
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
@@ -720,7 +723,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 36 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 52 preguntas.
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
-- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
+- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 17 preguntas.
 - [BOE-A-2015-5677](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-5677>) · 3 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
 - [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 927 preguntas.
@@ -792,7 +795,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 395 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 415 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
@@ -1086,3 +1089,5 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 ## Verificación
 
 El verificador comprueba las huellas SHA-256 y la integridad del banco. Se ejecuta con `node auditorias/integral-calidad/verificar.cjs`.
+
+Se comprobaron los campos protegidos y la posición de cada respuesta frente a los bancos de partida, así como las huellas de los resultados por ID. Los registros inactivos se conservaron íntegros.
