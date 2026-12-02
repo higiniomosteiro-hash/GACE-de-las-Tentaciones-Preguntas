@@ -1,0 +1,402 @@
+[
+  {
+    "id": 3001,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo absolutos fáciles de descartar por fórmulas que distinguen declaración, confesión y momento procesal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 (CE, arts. 24.2)",
+    "revision1": "El art. 24.2 reconoce dos garantías diferenciadas sin subordinarlas a la ausencia de indicios ni al momento del juicio. Tampoco impone contestar a preguntas del juez.",
+    "revision2": "La garantía permite no autoincriminarse y no confesarse culpable, sin impedir declaraciones voluntarias. No es una dispensa circunscrita a testigos ni hay deber de confesar cuando existen indicios. Los absolutos de los otros tres enunciados delatan la solución.",
+    "huella": "20c5e73d1ded72cbe2eb6ec2209901d4dc8167d0acfaad261cfc5206fb24cb71"
+  },
+  {
+    "id": 3002,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado distingue la tutela ordinaria de la vía de amparo. Ahora todos los distractores proponen rasgos procesales de una tutela judicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, arts. 53.2)",
+    "revision1": "El procedimiento ante tribunales ordinarios se basa en preferencia y sumariedad. Oralidad, doble instancia o amparo previo no constituyen la regla del art. 53.2.",
+    "revision2": "La vía ordinaria tiene preferencia y sumariedad. Arbitraje, Parlamento Europeo y queja administrativa no constituyen esa tutela judicial. El mismo apartado prevé también amparo, por lo que la pregunta abierta debe acotarse a la jurisdicción ordinaria.",
+    "huella": "46ebb3bcbb08718da80ec5a65ad591749c72afb36c108c6ecbb9b1f54341dd71"
+  },
+  {
+    "id": 3003,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro combinaciones utilizan principios tributarios plausibles y hacen variar la progresividad o el alcance confiscatorio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31 (CE, arts. 31.1)",
+    "revision1": "El precepto vincula la contribución a la capacidad económica y exige un sistema inspirado en igualdad y progresividad sin alcance confiscatorio. La proporcionalidad fija y el posible alcance confiscatorio se apartan de esa regla.",
+    "revision2": "Igualdad y progresividad inspiran el sistema, y la confiscatoriedad está proscrita. Uniformidad absoluta, confidencialidad y discrecionalidad no son ese binomio; «con efecto confiscatorio» facilita desechar la única opción cercana.",
+    "huella": "34967297fa59006486a5082f206b13b9e8bc08a0ccbf17a58012bb7767191d1f"
+  },
+  {
+    "id": 3004,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta se refiere al régimen general de la persona que cumple prisión. Las alternativas comparan criterios de limitación, con extensión semejante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25 (CE, arts. 25.2)",
+    "revision1": "El cumplimiento de prisión preserva los derechos fundamentales de ese capítulo con los límites expresos del fallo, el sentido de la pena y la ley penitenciaria. Ni la autorización de la dirección, ni una lista subsidiaria del reglamento, ni la enumeración de derechos subsistentes en el fallo son esa regla.",
+    "revision2": "Se conservan los derechos fundamentales del capítulo con las restricciones expresas derivadas del fallo, el sentido de la pena y la ley penitenciaria. El sufragio por sí solo no agota el estatuto y el director no concede estos derechos. El enunciado singular y la clave muy larga desentonan.",
+    "huella": "e105060da34ead97f3d3f5cc7d3cfddb593a93ed70451e1059b4d7adccc9dee2"
+  },
+  {
+    "id": 3005,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta sitúa el ejercicio profesional durante el mandato y las alternativas ofrecen supuestos de compatibilidad que cabría confundir.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aseptimo (LO 3/1981, art. 7)",
+    "revision1": "La incompatibilidad comprende la actividad profesional liberal, mercantil o laboral con independencia de que se realice fuera de horario, sea ocasional o se autorice internamente.",
+    "revision2": "La ley declara incompatibles las actividades profesionales, liberales, mercantiles y laborales. La dirección empresarial y la profesión jurídica no son deberes, y la compatibilidad pública remunerada sin límites contradice tanto el régimen profesional como el de servicio activo.",
+    "huella": "9b7a81804c45fcdb0e22abd971ed4742b01ce72114b2a698f507f1bbdf9f7377"
+  },
+  {
+    "id": 3006,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas presentan pares paralelos de régimen general e individual y prueban la diferencia entre situación constitucional habilitante y objeto de investigación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE, arts. 55.1-2)",
+    "revision1": "La suspensión general se vincula a excepción o sitio y la individual a investigaciones tasadas, con ley orgánica, control judicial y parlamentario. La declaración de alarma y la sola investigación de delincuencia organizada ordinaria no sustituyen esas condiciones.",
+    "revision2": "La suspensión general está ligada a excepción o sitio; la individual solo puede regularse por ley orgánica para personas determinadas en investigaciones sobre bandas armadas o elementos terroristas, con controles. Alarma y falta de base legal son falsas, y la inversión general/individual es demasiado obvia.",
+    "huella": "85b434d711732cbaaac65f45638b6a4745c5f313fbdd26f6038c8552d0b8ea07"
+  },
+  {
+    "id": 3007,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto se circunscribe a la privación expropiatoria. Los distractores presentan condiciones parcialmente correctas y cambian la indemnización, la causa o el supuesto de autorización judicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33 (CE, arts. 33.3)",
+    "revision1": "El art. 33.3 exige causa justificada de utilidad pública o interés social, indemnización y sujeción a la ley. Ni cabe omitir la compensación por criterio administrativo ni se impone autorización judicial en toda expropiación.",
+    "revision2": "Debe existir causa justificada de utilidad pública o interés social, indemnización y conformidad legal. El control judicial o iniciativa privada no sustituyen esos requisitos y la conveniencia sin indemnización no los cumple. La clave es la única que enumera formalmente un estándar completo.",
+    "huella": "f3b5b12d04e831f6d366bc721e4af9a5308378d3b0fbeb34878a43499efdf160"
+  },
+  {
+    "id": 3008,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparan interlocutores de la negociación colectiva. La clave deja de ser la única que presenta al menos dos interlocutores laborales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a37 (CE, arts. 37.1)",
+    "revision1": "El art. 37.1 manda garantizar la negociación colectiva laboral entre representantes de trabajadores y empresarios, y la fuerza vinculante de convenios. Gobierno, autoridades conciliadoras y colegios profesionales no se designan como contrapartes generales.",
+    "revision2": "El apartado 37.1 delimita la negociación colectiva entre representantes de trabajadores y empresarios y la fuerza vinculante de los convenios. No entrega la negociación al Gobierno o a los tribunales ni prohíbe convenios.",
+    "huella": "e15669b0a5dd49c17c1c9940c7b1619a09cad80ec3a91057ece39c9a83a869a4"
+  },
+  {
+    "id": 3009,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores pasan de plusvalías bursátiles y ganancias empresariales a incrementos del valor de inmuebles, algunos relacionados con bienes públicos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47 (CE, arts. 47)",
+    "revision1": "La participación comunitaria corresponde a las plusvalías generadas por la acción urbanística de entes públicos. Ni la titularidad pública del inmueble ni la actualización fiscal o transmisión privada reemplazan ese origen causal.",
+    "revision2": "La comunidad participa en plusvalías producidas por la acción urbanística de los entes públicos, no en beneficios bursátiles, privados en general o extrínsecos al urbanismo. Tres alternativas se eliminan por falta de relación con el suelo.",
+    "huella": "f13b7757c48b63e1fef8f5ffa4ecbd9840db4aa1d0076ab263927f7d2283635c"
+  },
+  {
+    "id": 3010,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores formulan objetivos económicos verosímiles, con combinaciones de empleo y reparto de renta comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a40 (CE, arts. 40.1 y 40.2)",
+    "revision1": "La distribución regional y personal más equitativa y la orientación al pleno empleo aparecen en el apartado 1. Estabilidad o disciplina presupuestaria no sustituyen esos objetivos, y la población o recaudación no fijan por sí solas el criterio constitucional de reparto.",
+    "revision2": "La política debe favorecer distribución más equitativa de renta regional y personal y orientarse especialmente al pleno empleo, en marco de estabilidad. Formación y readaptación son materia del apartado 2; desempleo estructural y criterio solo municipal no son objetivos.",
+    "huella": "7942f3833be01081760bd21aa94d32f6c98c98e08bd8905d29661151f65c58c9"
+  },
+  {
+    "id": 3011,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro fórmulas de participación y se eliminan absolutos que distinguían a los distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23 (CE, arts. 23.1–2)",
+    "revision1": "El art. 23.1 une participación directa y representantes libremente elegidos mediante sufragio universal en elecciones periódicas. No basta una designación administrativa, el sufragio restringido o una regla exclusivamente representativa.",
+    "revision2": "Participación directa y representativa por elección periódica universal son vías reconocidas. Ni organizaciones profesionales ni Gobierno nombran a esos representantes y la iniciativa legislativa popular es solo un cauce, no toda la participación directa. Los tres exclusivos delatan la opción válida.",
+    "huella": "7997e2ce2d06efe6a18a05481328b6065fa2608f57d5c10d6729e65214528587"
+  },
+  {
+    "id": 3012,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La comparación utiliza otros derechos y libertades del mismo apartado y conserva la distinción entre opiniones e información veraz.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (CE, arts. 20.1.a–d)",
+    "revision1": "El apartado a ampara expresión y difusión de pensamientos, ideas y opiniones. La información veraz, la creación artística y la cátedra corresponden respectivamente a los apartados d, b y c.",
+    "revision2": "Expresión y difusión de pensamientos, ideas y opiniones son art. 20.1.a; información veraz corresponde a d). Reunión y asociación están en otros artículos y la autorización previa contradice la exclusión de censura.",
+    "huella": "8b3ac06f000aa54f53b78f62abd991789097df598bba8f5f138c1cf307f788a4"
+  },
+  {
+    "id": 3013,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores comparan distintos enunciados literales sobre el alcance de la abolición. La explicación separa expresamente el tenor constitucional de la situación legal vigente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 (CE, arts. 15); https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714 (LO 11/1995, art. primero); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-5208 (Protocolo núm. 13 al CEDH, art. 1)",
+    "revision1": "El texto constitucional conserva la salvedad de leyes penales militares para tiempos de guerra. Desde la LO 11/1995 no existe pena de muerte en el ordenamiento español. Las otras opciones describen reglas distintas de la letra constitucional.",
+    "revision2": "El tenor constitucional conserva la salvedad de leyes penales militares en tiempo de guerra. La ley orgánica abolió también en ese ámbito y el Protocolo 13 confirma la abolición en todas las circunstancias. Autoridad autonómica, Consejo de Ministros y todos los delitos dolosos no coinciden con el artículo.",
+    "huella": "9704c5d936e843e3017e95f7c3a5bb572f9543060a1ab04402a7280e629e2a82"
+  },
+  {
+    "id": 3014,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones ya combinan colectivos reales. Distribuyo la expresión condicional entre distractores y clave para evitar que identifique por sí sola la cita literal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 (CE, arts. 27.7)",
+    "revision1": "El texto constitucional menciona a los profesores, padres y, en su caso, alumnos. Administración, personal de servicios o titulares del centro no forman parte de esa enumeración constitucional, aunque una ley pueda regular su participación.",
+    "revision2": "Solo la opción con profesores, padres y alumnos en su caso reproduce el elenco constitucional. Los otros grupos plausibles en un consejo escolar no sustituyen el listado del precepto. La fórmula común «en los términos que establezca la ley» nivela los cuatro ítems.",
+    "huella": "167a99ba6322cdb53c67c95f028b2ddac2e3fc0ca982ad984324f01cd07db0ee"
+  },
+  {
+    "id": 3015,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto identifica al personal funcionario civil y contrapone fórmulas sobre el ejercicio del mismo derecho.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 (CE, arts. 28.1)",
+    "revision1": "La ley regula peculiaridades de la sindicación en función pública. La posible limitación o excepción para cuerpos sometidos a disciplina militar es una previsión distinta y el precepto prohíbe obligar a afiliarse.",
+    "revision2": "Para los funcionarios la ley regula peculiaridades del ejercicio de la sindicación; para cuerpos sometidos a disciplina militar puede limitarlo o exceptuarlo. Afiliación obligatoria, potestad sancionadora sindical y supresión de derechos no son sus reglas.",
+    "huella": "ccf3de4e1d329090ad4f0d60611bd65294e2e59318b712a18215b08d73b3801c"
+  },
+  {
+    "id": 3016,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se pregunta por la vulneración del apartado anterior y comparo sanción y reparación en todas las alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a45 (CE, arts. 45.2–3)",
+    "revision1": "La ley establece sanciones penales o administrativas según proceda y la obligación de reparar. No requiere acumular ambas sanciones ni permite optar por reparar en sustitución de la consecuencia sancionadora.",
+    "revision2": "El precepto prevé sanciones penales o, en su caso, administrativas y reparación del daño en términos legales. No habilita al Gobierno para imponer penas ni sustituye sanción por recomendación o pérdida de sufragio.",
+    "huella": "500db6e3b21f12f034893f428b03fa4b04ced891d19a45bd6bd70e519d245dbe"
+  },
+  {
+    "id": 3017,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas contienen datos plausibles de un informe anual y prueban si se conocen las quejas rechazadas, el resultado y la reserva de identidades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreintaytres (LO 3/1981, art. 33.1–2)",
+    "revision1": "Se informa sobre cantidad y clases de quejas, rechazos y sus razones e investigaciones y resultados. El informe no omite esas categorías ni publica datos identificativos de los interesados.",
+    "revision2": "El informe recoge número y tipo de quejas, rechazos y sus causas, y las investigadas y resultados, con recomendaciones aceptadas. No se limita a personal ni identifica a todos los reclamantes y la institución no dicta sentencias. La clave es la única enumeración propia de un informe.",
+    "huella": "b7befae14c9caabe1ec1a3f7553e0d91eba0378d0142334d8674669592ca4641"
+  },
+  {
+    "id": 3018,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones proponen comunicar el problema a órganos reconocibles, con distintas competencias de supervisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aveintidos (LO 3/1981, art. 22.1 y 22.3)",
+    "revision1": "Cuando el documento declarado secreto y no remitido pueda afectar de forma decisiva a la investigación, se comunica a la Comisión Mixta. La no remisión corresponde al Consejo de Ministros y el Defensor no desclasifica ni solicita dictamen obligatorio.",
+    "revision2": "Si no se remite un secreto que el Defensor considera decisivo para la investigación, informa a la Comisión Mixta. No desclasifica, sanciona al Gobierno ni archiva necesariamente. Dos de los distractores presuponen potestades ejecutivas inexistentes.",
+    "huella": "a86acf0014db1d4ef6fa4393e9a5d78bcb58636d3b9d7d6a1cec1de98cdb1f66"
+  },
+  {
+    "id": 3019,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores pasan de empleadores y administraciones sin conexión a hipótesis de representación o categoría laboral que compiten con la regla.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 (CE, arts. 28.1–2)",
+    "revision1": "La titularidad se atribuye a los trabajadores para defender sus intereses. La promoción colectiva por sindicatos o representantes no reduce la titularidad a ellos ni el contrato indefinido es requisito constitucional.",
+    "revision2": "El derecho de huelga es de los trabajadores para defender sus intereses. Sindicatos, patronal y Administración no sustituyen a los titulares, aunque los sindicatos puedan intervenir en su ejercicio. Las opciones de empresarios y administraciones son muy distantes.",
+    "huella": "16f6ab957c4a5327a9bf6a0d9810cb00f5b8ee7ea3deaf10773c89564b7ab823"
+  },
+  {
+    "id": 3020,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores adoptan listas de tres elementos comparables, varios plausibles en la legislación de consumo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a51 (CE, arts. 51.1–2)",
+    "revision1": "El apartado 1 protege seguridad, salud e intereses económicos legítimos. Información y educación figuran en el apartado siguiente y las demás combinaciones no reproducen la terna del mandato.",
+    "revision2": "El apartado 1 ordena proteger seguridad, salud y legítimos intereses económicos mediante procedimientos eficaces. Información y educación se regulan en 51.2, mientras que marcas y datos no son el catálogo de 51.1. La clave es la única terna.",
+    "huella": "088cdc19171555acc325afac7d35378a63979ea6ecb91824cfdf0a120f19f34e"
+  },
+  {
+    "id": 3021,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Redacto alternativas sobre estructura y funcionamiento de las organizaciones en vez de obligaciones extremas o sin relación directa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a52 (CE, arts. 52)",
+    "revision1": "El art. 52 exige democracia en las dos dimensiones. El nombramiento administrativo o la tutela parlamentaria no son rasgos prescritos; la CE formula exigencias parecidas para otras entidades en preceptos distintos.",
+    "revision2": "El artículo 52 exige estructura interna y funcionamiento democráticos. Los otros tres rasgos son opuestos o ajenos a la democracia interna; se puede contestar por inferencia extrajurídica sin conocer el precepto.",
+    "huella": "d7b6f58405136513f8841f01f9a4a0032c08da7451e47166ac4b1d4275e55e12"
+  },
+  {
+    "id": 3022,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones describen un posible comisionado institucional. La precisión de la clave deja de ser la única opción relacionada con las Cortes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (CE, arts. 54); https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aprimero (LO 3/1981, arts. 1 y 2.1)",
+    "revision1": "El comisionado es de las Cortes Generales, que lo designan y reciben sus informes. El Congreso por sí solo, el Gobierno y el CGPJ no son la institución de la que recibe esa condición.",
+    "revision2": "La Constitución define al Defensor como alto comisionado de las Cortes, designado por ellas. No integra Consejo de Ministros o Tribunal Supremo ni es elegido por el Rey. El único órgano parlamentario destaca ante procedencias extremas.",
+    "huella": "f77b6ca2838e590f418d068cee671c4de12d9d869d1a24787ac6e0ed5f05998b"
+  },
+  {
+    "id": 3023,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas presentan simultáneamente un derecho y un deber. La clave deja de destacar por ser la única respuesta doble.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a45 (CE, arts. 45.1–3)",
+    "revision1": "El derecho se refiere a disfrutar de un medio ambiente adecuado y el deber a conservarlo. La reparación del daño se contempla en el apartado 3, y otras formulaciones sustituyen conservación o disfrute por obligaciones o facultades distintas.",
+    "revision2": "El derecho de disfrute va unido al deber de conservar. Los distractores separan erróneamente los dos componentes o cambian a una competencia municipal. La tercera variante rompe el paralelismo entre combinaciones de derecho y deber.",
+    "huella": "6bcfa0dc4af0f52da85bc7ea8bd4ddb725aea8a969a88fdfc83b392e739656e3"
+  },
+  {
+    "id": 3024,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se amplía el enunciado a derechos económicos o laborales para incluir la libertad de empresa entre las alternativas de forma coherente. Se conserva el paralelismo de las opciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28 (arts. 28.1 y 28.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a35 (art. 35.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38 (art. 38 CE)",
+    "revision1": "La enumeración del 55.1 incluye el apartado segundo del 28. La libertad sindical del 28.1 no está incluida, como tampoco el derecho al trabajo ni la libertad de empresa.",
+    "revision2": "El listado incluye el 28.2 de huelga. Sindicación 28.1, trabajo 35.1 y libertad de empresa 38 no figuran; esta última no se califica normalmente como derecho laboral.",
+    "huella": "4f1ebcbc1d145420c2eafd40b97a6d614bb52bb01af2386f3c86bbcc978495e4"
+  },
+  {
+    "id": 3025,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones utilizan el mismo tipo de fórmula sobre alcance y condiciones del ejercicio. Evito asumir que el artículo restringe derechos a través de una representación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 (CE, arts. 49.1–2, redacción de la reforma de 15/02/2024); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 (artículo único)",
+    "revision1": "El apartado 1 abarca los derechos de todo el título I y exige libertad e igualdad reales y efectivas. La igualdad meramente formal y las restricciones por categoría no reproducen esa garantía; la promoción de autonomía se desarrolla en el apartado 2.",
+    "revision2": "La reforma reconoce el ejercicio de todos los derechos del título en libertad e igualdad reales y efectivas. Ni representación exigida ni limitación a derechos sociales ni igualdad formal bastan. Los literales extremos y la longitud hacen destacar la cláusula correcta.",
+    "huella": "5f51940e618a98e84538c3d18854f79978a2ba8aa0a11151b07620def48547c1"
+  },
+  {
+    "id": 3026,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la exclusión sin mayúsculas y se conservan las cuatro alternativas homogéneas sobre garantías constitucionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (art. 16 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 (arts. 18.2 y 18.3 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21 (art. 21 CE)",
+    "revision1": "El domicilio, el secreto de comunicaciones y la reunión aparecen en el listado. La libertad ideológica del artículo 16 es la única opción ajena a la enumeración.",
+    "revision2": "La libertad ideológica del artículo 16 no figura, mientras domicilio, comunicaciones y reunión sí. Son denominaciones y referencias homogéneas. Las mayúsculas remarcan innecesariamente la negación.",
+    "huella": "c50d4845b692320843040a9ae4155f2551538500fb0428d37c87732eed11b282"
+  },
+  {
+    "id": 3027,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas diferencian apartados del mismo precepto. Completo la explicación para precisar que la suspensión requiere autorización en la declaración de sitio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (arts. 17.1–4 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#atreintaydos (art. 32.3 LO 4/1981)",
+    "revision1": "El 55.1 preserva expresamente durante la excepción la información, la no obligación de declarar y la asistencia letrada del 17.3. En sitio se puede autorizar su suspensión temporal. La salvedad no incluye los apartados 1 y 2 ni todo el art. 17.",
+    "revision2": "El 17.3 se exceptúa solo en estado de excepción y en sitio puede autorizarse su suspensión temporal. 17.1 y 17.2 no gozan de esa excepción y no se excluye el artículo completo. El enunciado delimita la diferencia entre ambos estados.",
+    "huella": "60deff840b8359b1790c7898b7966a8a359d87d8c0baa4431e1d74a9c6d0713a"
+  },
+  {
+    "id": 3028,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los tres distractores se aproximan a la clave: pertenecen a los artículos 17 y 18 y son garantías próximas a las tres del catálogo de suspensión individual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18 (arts. 18.1–3 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (arts. 17.1–3 CE)",
+    "revision1": "El art. 55.2 incluye la inviolabilidad del domicilio del 18.2 junto al 17.2 y 18.3. Vida, libertad de enseñanza y tutela judicial quedan fuera de ese listado.",
+    "revision2": "La inviolabilidad domiciliaria está en la lista de suspensión individual, que también contiene 17.2 y 18.3. Vida, enseñanza y tutela judicial efectiva no figuran y resultan remotas.",
+    "huella": "5af03dbe50f3427d760e4cdc37aaaf2636bc7ad1b06453aeba3a14c9ed72943e"
+  },
+  {
+    "id": 3029,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores comparten el objeto de protección especial y alteran el ámbito o la fuente jurídica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49 (CE, arts. 49.1–2); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099 (artículo único)",
+    "revision1": "El art. 49.1 remite a la ley la protección especial que sea necesaria para el ejercicio de derechos. No la reduce a garantías judiciales o laborales ni permite sustituir la regulación legal por decisión administrativa.",
+    "revision2": "Se reserva a ley la protección especial necesaria para el ejercicio efectivo de derechos, sin circunscribirla a tutela judicial o empleo ni dejarla al solo acuerdo administrativo. La clave es la única que afirma la reserva sin limitación sectorial.",
+    "huella": "9c47a412008678eedb785753bea2fa48235392fe5343f5dde330680af6dfebcc"
+  },
+  {
+    "id": 3030,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas mantienen la misma formulación relativa a la presunción y contrastan su alcance personal, temporal o probatorio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24 (CE, arts. 24.2)",
+    "revision1": "El art. 24.2 formula la garantía para todos y no la subordina a antecedentes, a una fase procesal posterior o a que la persona acusada pruebe su inocencia.",
+    "revision2": "La Constitución reconoce a todos la presunción de inocencia. Carecer de antecedentes, recurrir en apelación o probarla inicialmente no son condiciones constitucionales. Los absolutos de los tres distractores debilitan el ítem.",
+    "huella": "c5d3447e4f18652d9ba26914be947e11a6e358e0fccce322a79d15f7057b7ba0"
+  },
+  {
+    "id": 3031,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo enunciados absolutos o ajenos por categorías constitucionales y preciso qué posición se pregunta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 (CE, arts. 10.1)",
+    "revision1": "El libre desarrollo de la personalidad forma parte del fundamento del orden político y de la paz social. No se clasifica en este precepto como principio rector, objetivo administrativo ni derecho de participación reservado a nacionales.",
+    "revision2": "El libre desarrollo de la personalidad forma parte, con otros elementos, del fundamento del orden político y de la paz social. No se condiciona a intereses privados, autorización judicial o mayoría de edad española. La opción válida destaca por lenguaje constitucional y extensión.",
+    "huella": "41488cdd9f754483e6aab7be580d3f62d35a66aa40b0cd1778ee479b0de5a0f1"
+  },
+  {
+    "id": 3032,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado delimita residencia y circulación dentro del territorio nacional. Los distractores modifican alcance territorial o autorización en las mismas dos libertades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a19 (CE, arts. 19)",
+    "revision1": "El art. 19 permite elegir residencia y circular por todo el territorio nacional y trata por separado la entrada y salida. No hay un requisito constitucional general de autorización ni un límite autonómico.",
+    "revision2": "El primer inciso reconoce elección de residencia y circulación nacional; el segundo también protege entrar y salir de España. Restringir circulación a una comunidad, pedir permiso gubernamental general o impedir cambiar residencia carece de base.",
+    "huella": "0d101e8d002ce86fe7788e3471774c5d9153b2ab65c02bbc3cc9bfad0ef3f5fb"
+  },
+  {
+    "id": 3033,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas expresan posibles formas de confesionalidad y de cooperación, con una segunda proposición negativa de extensión semejante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (CE, arts. 16.3)",
+    "revision1": "Ninguna confesión tiene carácter estatal. La implantación mayoritaria o la ley orgánica no habilitan su oficialidad, y la ausencia de confesión estatal es compatible con cooperación institucional.",
+    "revision2": "Ninguna confesión es estatal, y ello convive con cooperación pública con la Iglesia Católica y otras confesiones. Ni confesión siempre estatal ni potestad autonómica para declararla ni dirección religiosa del Gobierno se ajustan a la regla.",
+    "huella": "fbf3db9378f3385611909cc6d9b46a97570252b9d1f8dcf3b57dc1a53aef491c"
+  },
+  {
+    "id": 3034,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones describen facultades de comunicación o recepción. Se distinguen el requisito de veracidad, la extensión a cualquier medio y la referencia a información de interés público.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (CE, arts. 20.1.a, 20.1.c y 20.1.d)",
+    "revision1": "La letra d reconoce comunicar o recibir información veraz por cualquier medio. La libertad de opinión y de cátedra figuran en otras letras; la información no se limita a medios estatales.",
+    "revision2": "Información veraz puede comunicarse o recibirse libremente por cualquier medio y no se limita a canales públicos o autorizados. «Sin referencia a la veracidad» contrasta por sí sola con la larga cláusula literal.",
+    "huella": "ce40fb80559e0b3c12f3421560bf43720ac2bb1ba97a5d6913e8a6003494ed2a"
+  },
+  {
+    "id": 3035,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas comparan formas individual y colectiva y régimen general o especial. La explicación identifica a los miembros afectados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 (CE, arts. 29.1–2)",
+    "revision1": "Los miembros de Fuerzas o Institutos armados y otros cuerpos disciplinados pueden presentar petición individual con arreglo a su legislación. No admiten forma colectiva ni se aplica sin especialidad el régimen general.",
+    "revision2": "En estos cuerpos el derecho de petición se ejerce individualmente y de acuerdo con su legislación específica. La reserva, la petición colectiva y la negación general no son reglas del artículo. La única opción con remisión normativa es mucho más larga.",
+    "huella": "3a094d1b431716d78db87a41c77763afe84c4b296ea050a61877e692f21cc51c"
+  },
+  {
+    "id": 3036,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta mantiene el alcance ordinario y las opciones presentan cuatro tipos de resolución con extensiones semejantes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (art. 20.5 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55.1 CE)",
+    "revision1": "La garantía ordinaria exige resolución judicial para acordar el secuestro. Una resolución administrativa o parlamentaria no satisface ese requisito; la eventual suspensión en excepción o sitio se rige por el art. 55.1.",
+    "revision2": "El secuestro de publicaciones, grabaciones y otros medios corresponde a resolución judicial, garantía suspendible en excepción o sitio. Una resolución administrativa con revisión posterior, parlamentaria o indistinta no satisface la regla ordinaria. La pregunta acota la excepción.",
+    "huella": "d18e87bd3a5877182b78e012ed5bd30e4bdc167797e46918eb29bf765bd0136d"
+  },
+  {
+    "id": 3037,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones mantienen idéntica estructura y presentan derechos fuera del intervalo. La objeción destaca solo por su mención expresa en la regla de amparo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, arts. 53.2 y 30.2); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno (LOTC, art. 41.1); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 (art. 30.2 CE)",
+    "revision1": "El art. 53.2 y el art. 41.1 LOTC incluyen la objeción de conciencia del art. 30.2. Vivienda, salud y propiedad privada carecen de esa inclusión directa por sí mismas.",
+    "revision2": "La extensión expresa del amparo alcanza a la objeción de conciencia del art. 30.2. Vivienda, salud y propiedad tampoco están en 14 a 29, pero no gozan de esa extensión. Las opciones son comparables y mencionan artículos correctos.",
+    "huella": "09d6197840885175199c817eb086d2492c8e83fe0507cccb28e29359ddaa11ca"
+  },
+  {
+    "id": 3038,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas comparan plazos máximos, necesidad de averiguaciones y momento de puesta a disposición. Se mantiene el límite ordinario frente a regímenes específicos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17 (CE, arts. 17.2)",
+    "revision1": "El límite combina necesidad estricta y tope absoluto ordinario de 72 horas. Terminar antes las averiguaciones impide agotar el máximo por principio, y el art. 17.2 no fija un tope de 24 horas ni de cinco días.",
+    "revision2": "Rige el tiempo estrictamente necesario con tope de 72 horas y liberación o puesta a disposición judicial. Llegar siempre al tope, fijar un máximo constitucional de 24 horas y permitir cinco días sin control contradicen la regla ordinaria. La cláusula correcta es la única con dos límites que el mandato exige.",
+    "huella": "4ca22524ae0b23f78f2db103cd5025a7dd61182b13a80adfb1dcb8625155c6c8"
+  },
+  {
+    "id": 3039,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores incorporan el alcance concreto de garantías constitucionales y su fuente para que la clave no sea la única descripción completa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (art. 55.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (art. 20.5 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 (art. 15 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16 (art. 16.1 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22 (art. 22.4 CE)",
+    "revision1": "El art. 55.1 cita expresamente el 20.5 al enumerar las garantías suspendibles. Su lista no incluye la prohibición de penas o tratos inhumanos ni los derechos de libertad religiosa y tutela judicial efectiva.",
+    "revision2": "La lista del 55.1 incluye el secuestro judicial exclusivo del 20.5. Prohibición de tortura, libertad religiosa y tutela judicial efectiva no están incluidas. La descripción de la alternativa correcta ocupa claramente más espacio.",
+    "huella": "d56943e85f36f61acae520c443fef605903bba71033f3f7813c4549860ad6085"
+  },
+  {
+    "id": 3040,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones cruzan obligatoriedad y gratuidad sin introducir el carácter privado ni absolutos que den una pista.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 (CE, arts. 27.1 y 27.4)",
+    "revision1": "La enseñanza básica es obligatoria y gratuita. La CE no condiciona la gratuidad a su carácter voluntario ni permite cobrar por la enseñanza básica que garantiza.",
+    "revision2": "La enseñanza básica es a la vez obligatoria y gratuita. Las restantes combinaciones alteran obligatoriedad o gratuidad. «Siempre privada» añade una tercera dimensión de titularidad, ajena a la comparación.",
+    "huella": "437d21965a3eaf0151b6fa4e682b19aaee7f8cd30638df788ef5c6a69264c80b"
+  }
+]
