@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2018,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la técnica histórica a un documento oficial que describe sus fases y se pregunta por la estimación del ejercicio a partir del programa.",
+    "fuente": "https://www.gao.gov/assets/a233977.html (GAO-02-50, pasaje «Program Objective Memoranda (POM)» y Budget Estimate Submission) | https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170#page=12 Juan Calvo Vérgez, REALA (INAP), fases del presupuesto por programas | https://www.ief.es/docs/destacados/publicaciones/revistas/cf/13_01.pdf#page=4 IEF, Diagnóstico de la técnica presupuestaria, apartado VI.1.3",
+    "revision1": "En el PPBS los planes fijan objetivos, la programación los convierte en requerimientos plurianuales y la presupuestación usa esos programas para preparar la estimación presupuestaria. El control de desviaciones opera al examinar la ejecución.",
+    "revision2": "La presupuestación anual asigna y cuantifica los recursos físicos y financieros para el tramo de ejecución del programa. La planificación fija prioridades, la programación concreta programas a medio plazo y el control compara ejecución y objetivos.",
+    "huella": "9e0d497700449d5b7260a8a24aba12461fe429dc3a8ccddcd1f3054d036193fe"
+  },
+  {
+    "id": 2019,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen pares de magnitudes propias del ciclo financiero y se vincula la evaluación a resultados del programa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a71 (Ley 47/2003, art. 71) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a128 (Ley 47/2003, art. 128.1) | https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170#page=12 Juan Calvo Vérgez, REALA (INAP), fases del presupuesto por programas | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a71 art. 71 Ley General Presupuestaria",
+    "revision1": "El balance de resultados verifica el grado de cumplimiento de los objetivos y las desviaciones, comparando resultados previstos y obtenidos. Las comparaciones de previsiones de ingresos, créditos y periodos no responden a la evaluación de objetivos.",
+    "revision2": "El control contrasta resultados logrados con los objetivos previstos y permite explicar desviaciones. Ni tipos impositivos y base monetaria ni el cotejo de misiones abstractas ni una comparación de recursos jurídicos describen ese contraste.",
+    "huella": "ea1ba25b6fa0e88a319d9e9523fd611621e1e41c9bc416807d037f01ede8d919"
+  },
+  {
+    "id": 2020,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se armonizan las alternativas como métodos para examinar las necesidades y sus recursos.",
+    "fuente": "https://www.gao.gov/assets/pad-81-27.pdf (GAO, Glossary of Terms Used in the Federal Budget Process, 1981, «Zero-Base Budgeting») | https://www.gao.gov/assets/pad-81-27.pdf (GAO, Glossary of Terms Used in the Federal Budget Process, 1981, «Ranking») | https://www.gao.gov/products/pad-79-45 (GAO, Streamlining Zero-Base Budgeting Will Benefit Decisionmaking, 1979) | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf#page=17 IEF, Papeles de Trabajo 10/2013, apartado 3.2 Características del Presupuesto Base Cero | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2022_04.pdf#page=36 IEF, Papeles de Trabajo 4/2022, modalidades de presupuestación autonómica",
+    "revision1": "Base cero exige analizar nuevamente los recursos y alternativas y ordenar las prioridades de programas nuevos y anteriores. No equivale a congelación, recorte uniforme ni exclusión de inversión plurianual.",
+    "revision2": "Cada actividad debe volver a justificarse y no parte de consolidar de oficio el gasto del presupuesto previo. Un incremento cero es una regla incremental, mantener gasto hasta probar ahorro presupone continuidad y eliminar inversión plurianual no es inherente al método.",
+    "huella": "5cb48be112ca83931f4df920210386ea903d1125ad9a8e8e2e7c88f73ade8315"
+  },
+  {
+    "id": 2021,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son documentos o informes que podrían intervenir en el ciclo y se explicita el contenido del paquete de decisión.",
+    "fuente": "https://www.gao.gov/assets/pad-81-27.pdf#page=60 (GAO, Glossary of Terms Used in the Federal Budget Process, 1981, «Decision Package») | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf#page=17 IEF, Papeles de Trabajo 10/2013, apartado 3.2 Características del Presupuesto Base Cero | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2022_04.pdf#page=36 IEF, Papeles de Trabajo 4/2022, modalidades de presupuestación autonómica",
+    "revision1": "El paquete reúne datos para decidir niveles de actividad, coste y rendimiento. Ni estados consolidados, ni una relación de pagos, ni modificaciones de crédito sustituyen la justificación del programa o actividad.",
+    "revision2": "Un paquete de decisión documenta la actividad, objetivo, alternativas y recursos para poder evaluarlos y ordenarlos. Ni pagos ya ordenados ni modificaciones parlamentarias ni estados consolidados finales son ese documento.",
+    "huella": "fc7847949ba19c51d7bd773c0aaa9c996faf25e4b4f7bf4b0b9abb4ffb483d2b"
+  },
+  {
+    "id": 2022,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencian preparación, ordenación y revisión final siguiendo la secuencia publicada por el IEF.",
+    "fuente": "https://www.gao.gov/assets/pad-81-27.pdf (GAO, Glossary of Terms Used in the Federal Budget Process, 1981, «Ranking») | https://www.gao.gov/products/pad-79-45 (GAO, Streamlining Zero-Base Budgeting Will Benefit Decisionmaking, 1979) | https://www.gao.gov/assets/pad-81-27.pdf#page=60 (GAO, Glossary of Terms Used in the Federal Budget Process, 1981, «Decision Package») | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf#page=17 IEF, Papeles de Trabajo 10/2013, apartado 3.2 Características del Presupuesto Base Cero",
+    "revision1": "Una vez preparados los paquetes, se comparan y ordenan por prioridad. La unidad de decisión se identifica antes, el control ocurre después y la técnica no exige seleccionar financiación europea.",
+    "revision2": "Tras preparar los paquetes se ordenan y jerarquizan. Identificar las unidades de decisión es previo, controlar ejecución es posterior y seleccionar financiación europea no es fase necesaria.",
+    "huella": "5c020a5163ee0ec8d5e52220d41d5d466dcf2f69540254f3645e5ce82f1cb374"
+  },
+  {
+    "id": 2023,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se confirma el literal como traducción de «Current Level» en el glosario oficial y se indica el equivalente funcional publicado por el IEF.",
+    "fuente": "https://www.gao.gov/assets/pad-81-27.pdf#page=60 (GAO, Glossary of Terms Used in the Federal Budget Process, 1981, «Decision Package») | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2022_04.pdf#page=36 IEF, Papeles de Trabajo 4/2022, modalidades de presupuestación autonómica | https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf#page=17 IEF, Papeles de Trabajo 10/2013, apartado 3.2 Características del Presupuesto Base Cero",
+    "revision1": "El nivel corriente mantiene los niveles de servicio o actividad sin cambios importantes. Mínimo representa el nivel de menor esfuerzo, mejora un mayor servicio y plurianual es un horizonte temporal, no el nivel descrito.",
+    "revision2": "El nivel de continuidad, llamado corriente en el banco, permite sostener los servicios previos. Mínimo designa la operación a escala razonable, mejora supone expansión y plurianual es un horizonte temporal distinto.",
+    "huella": "e08c0fd9b8bdf5e0dd03198a4631de6d51b9951998532206bda39596f3d5b6dc"
+  },
+  {
+    "id": 2024,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La Orden de 17 de junio de 1983 se dirigió a elaborar los PGE de 1984 y a orientar el presupuesto hacia programas. El Tribunal de Cuentas constató carencias sustanciales de objetivos, indicadores y seguimiento que impiden afirmar que se aplicó plenamente. Propuesta: «¿Para qué ejercicio dictó la Orden de 17 de junio de 1983 las normas de elaboración de los PGE y orientó el proceso hacia la presupuestación por programas?». Conservar «Para los PGE de 1984» en su posición original.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-1983-17577 (Orden de 17/06/1983, título y preámbulo) | https://www.boe.es/boe/dias/1983/06/23/pdfs/A17623-17624.pdf#page=2 (preámbulo) | https://www.boe.es/boe/dias/1989/08/01/pdfs/R24628-24896.pdf#page=10 (Tribunal de Cuentas, fiscalización del ejercicio 1984, pág. 24637) | https://www.boe.es/buscar/doc.php?id=BOE-A-1983-17577 Orden de 17 de junio de 1983, denominación y normas de elaboración | https://www.boe.es/buscar/doc.php?id=BOE-A-1983-34167 exposición de motivos de la Ley 44/1983, de PGE para 1984 | https://www.boe.es/boe/dias/1989/08/01/pdfs/R24628-24896.pdf#page=10 Tribunal de Cuentas, declaración de la Cuenta General del Estado de 1984, p. 24637",
+    "revision1": "El título y preámbulo de la Orden acreditan 1984 como ejercicio. La fiscalización oficial rechaza la premisa de aplicación plena y las otras tres fechas tampoco son el ejercicio contemplado por la Orden.",
+    "revision2": "La orden se dictó para 1984, pero el enunciado afirma una aplicación plena del método. La fiscalización de ese ejercicio constató que faltaban objetivos diferenciados, indicadores y seguimiento mínimos, y la exposición de motivos de la Ley 44/1983 presenta el inicio de la reforma.",
+    "huella": "e5a1c672215bd29583d6dd713b1e9bb301aecb10a6261a1c55e1440d5a8e6f09"
+  },
+  {
+    "id": 2025,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota el criterio al grupo de entidades que debe cumplir alguna de las características del apartado b.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 (Ley 47/2003, art. 3.1.b.1.ª) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 art. 3.1.b.1 Ley General Presupuestaria",
+    "revision1": "La redistribución sin ánimo de lucro encaja en el criterio material. Producción y ventas lucrativas e intermediación comercial no representan la actividad descrita en 3.1.b.1.ª.",
+    "revision2": "Las operaciones redistributivas de renta y riqueza sin ánimo de lucro encajan en el criterio del art. 3.1.b.1. La intermediación comercial, industria de mercado sin participación pública y producción mercantil lucrativa no representan ese criterio.",
+    "huella": "048e90372c007c986f800d144177ef2754cd5c6d76390fb345c40561e1ff5a4c"
+  },
+  {
+    "id": 2026,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por una entidad que la ley incluye expresamente y se mantienen figuras del sector estatal como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 (Ley 47/2003, art. 3.1 y 2.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2 art. 2.2.a Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 art. 3.1 y 3.2 Ley General Presupuestaria",
+    "revision1": "Las entidades públicas empresariales forman parte del sector empresarial. Los organismos autónomos se enumeran en el sector administrativo. El artículo 3.2 no incluye expresamente a las agencias por su denominación, y una dotación diferenciada tampoco identifica un tipo de entidad empresarial.",
+    "revision2": "La entidad pública empresarial integra expresamente el sector empresarial. Organismos autónomos y órganos con dotación diferenciada de art. 2.3 se encuadran en el administrativo. Una agencia estatal no figura por su forma en el listado expreso de entidades empresariales.",
+    "huella": "23009e8fe683a6af8ed78fe6f3fe3c080df23799ce67bee232c6ea7d967461a1"
+  },
+  {
+    "id": 2027,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el criterio de financiación de las entidades comprendidas en el apartado y se usan opciones sobre composición de ingresos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 (Ley 47/2003, art. 3.1.b.2.ª) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 art. 3.1.b.2 Ley General Presupuestaria",
+    "revision1": "La falta de financiación comercial mayoritaria es una de las características alternativas. La mayoría comercial contradice el criterio, y recibir transferencias presupuestarias o tener beneficio no son la formulación legal.",
+    "revision2": "No financiarse mayoritariamente con ingresos comerciales es criterio de inclusión para los entes de la letra b). Ingresos comerciales por encima de la mitad significan lo contrario; ausencia de aportación presupuestaria y beneficio de mercado no son el criterio financiero legal.",
+    "huella": "3b6204238451a7fdec84ac30590050e03741f96bcbcd27c5c7f988db7ae05b0b"
+  },
+  {
+    "id": 2028,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la autonomía con fundamento constitucional y se diferencia de la existencia de una dotación propia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2 (Ley 47/2003, art. 2.3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 (Constitución, art. 72.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2 art. 2.3 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 art. 72.1 Constitución Española | https://www.boe.es/buscar/doc.php?id=BOE-A-1982-11584 art. 6 Ley Orgánica 2/1982",
+    "revision1": "El art. 72.1 reconoce autonomía presupuestaria a las Cámaras y la LGP exceptúa a las Cortes, manteniendo coordinación. Tener dotación diferenciada, como el Tribunal de Cuentas, no equivale a la exclusión de la LGP.",
+    "revision2": "Las Cortes tienen autonomía presupuestaria constitucional y están expresamente excluidas de la aplicación de la LGP. El Tribunal de Cuentas elabora presupuesto propio por su ley orgánica pero no comparte esa exclusión general. Consorcios y organismos autónomos están dentro del ámbito sectorial.",
+    "huella": "08ece04dee52b1183abe9fd2479f4b77a91ad088c45bec25d0baf06d2b3d6ecf"
+  },
+  {
+    "id": 2029,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla en el enunciado y se comparan cuatro combinaciones de titulares.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a5 (Ley 47/2003, art. 5.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a5 art. 5.1 Ley General Presupuestaria",
+    "revision1": "La Hacienda Pública estatal incluye derechos y obligaciones de contenido económico de la AGE y sus organismos autónomos. No se extiende por ello a todas las sociedades estatales, a entes territoriales o a los de carácter empresarial.",
+    "revision2": "La Hacienda Pública estatal se compone de derechos y obligaciones de contenido económico de la AGE y sus organismos autónomos. Las otras opciones añaden sociedades mercantiles, entidades territoriales o entes empresariales que el art. 5.1 no incluye.",
+    "huella": "4147ca59ef0218c0728a1e73396f8d08d67b3d7ccb748e8cd0469ed91a29b0a1"
+  },
+  {
+    "id": 2030,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones identifican órganos reales con distintas funciones de control o coordinación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140 (Ley 47/2003, art. 140.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140 art. 140.1 y 140.2 Ley General Presupuestaria",
+    "revision1": "La IGAE ejerce el control interno con autonomía respecto de la gestión controlada. El Tribunal de Cuentas fiscaliza externamente; Comisión parlamentaria y Consejo de Política Fiscal y Financiera tienen otros cometidos.",
+    "revision2": "La IGAE ejerce el control interno con autonomía respecto de la gestión controlada. Tribunal de Cuentas es control externo, Comisión de Presupuestos ejerce funciones parlamentarias y el CPFF es órgano de coordinación fiscal.",
+    "huella": "413ba7a3bb3f5b4b7f6ccf9391ca4cdaa8688742dd1e023b2aefdefb726aa774"
+  },
+  {
+    "id": 2031,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pregunta por la gestión económico-financiera y se ofrece un órgano parlamentario como distractor cercano.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140 (Ley 47/2003, art. 140.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136 (Constitución, art. 136.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140 art. 140.1 y 140.2 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136 art. 136 Constitución Española",
+    "revision1": "El Tribunal de Cuentas ejerce el control externo del sector público estatal. La IGAE ejerce el interno; la Dirección General de Presupuestos elabora y gestiona en su ámbito, y la Comisión parlamentaria no sustituye al Tribunal.",
+    "revision2": "El Tribunal de Cuentas realiza el control externo, la IGAE el interno. Dirección de Presupuestos y CGPJ no tienen atribuida la fiscalización externa general.",
+    "huella": "25c858a63a55c9a1822d80868a85b5aacee6562a193a19c4eef6ff9b1bda01c5"
+  },
+  {
+    "id": 2032,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica el criterio de liquidación a tres momentos de ejercicios distintos: procedencia, liquidación y cobro.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 (Ley 47/2003, art. 34.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 art. 34.1.a Ley General Presupuestaria",
+    "revision1": "La imputación se produce en el ejercicio de liquidación independientemente del periodo del que derive el derecho. El nacimiento, pago o pendencia de cobro no desplazan esa regla.",
+    "revision2": "El derecho se imputa al ejercicio de su liquidación, aunque se origine antes o se cobre después. Nacimiento, pago efectivo y paso al siguiente por impago son hitos distintos.",
+    "huella": "f6e0f88cb73cf5ac50baa3b7a9e39ffa8a50826d16e732a897bb1b8ea4455e50"
+  },
+  {
+    "id": 2033,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota a la regla general de imputación de obligaciones y se eliminan absolutos que delatan los distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 (Ley 47/2003, art. 34.1.b a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 art. 34.1.b y 34.2 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 (Ley 47/2003, art. 73.1.c y e)",
+    "revision1": "Se imputan las reconocidas hasta el fin de diciembre por gastos del ejercicio con cargo a sus créditos. Reconocer en enero, el devengo anterior genérico o el pago material no satisfacen por sí solos esa regla.",
+    "revision2": "Las obligaciones se reconocen hasta fin de diciembre cuando corresponden a gastos realizados en el ejercicio y se cargan a sus créditos. No se imputan indistintamente las reconocidas en enero o devengadas en años anteriores y no se exige pago antes del cierre.",
+    "huella": "4c48fa406a59d9dbf036c06826dc6888a49207e16061275fcab8f84f63239480"
+  },
+  {
+    "id": 2034,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la imputación de atrasos y resoluciones judiciales del tratamiento de obligaciones con crédito anulado o específico en el apartado 3.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 (Ley 47/2003, art. 34.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 art. 34.2 y 34.3 Ley General Presupuestaria",
+    "revision1": "Los atrasos del personal retribuido con cargo a los PGE y obligaciones de origen judicial se imputan al presupuesto vigente al expedir las órdenes. Un contrato pendiente, un gasto sin autorizar o falta de crédito específico no definen el apartado.",
+    "revision2": "El presupuesto vigente al expedir las órdenes de pago soporta los atrasos de personal retribuido con cargo a los PGE y las obligaciones originadas en resoluciones judiciales. Los otros supuestos no reciben esa imputación automática por el apartado 2.",
+    "huella": "f2fd569ebc00080df0d8b1aff433165c496d6862bc544f63e53afacf54e8e772"
+  },
+  {
+    "id": 2035,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la remisión y las cuatro opciones identifican autorizaciones de distinta forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 (Ley 47/2003, art. 34.2 a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34 art. 34.2 a 34.4 Ley General Presupuestaria",
+    "revision1": "Fuera de los supuestos de los apartados 2 y 3 se requiere norma con rango de ley. Una resolución administrativa, autorización de la Dirección General o acuerdo de Intervención no satisfacen el apartado 4.",
+    "revision2": "La imputación de obligaciones anteriores fuera de los supuestos precedentes requiere norma con rango de ley. Una autorización administrativa de Presupuestos, una resolución de gestor o acuerdo de Intervención no tienen ese rango.",
+    "huella": "0a185752a75a608386686489f63dcacc36c831c77ed17393cf32872187e09952"
+  },
+  {
+    "id": 2036,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el destino de los créditos para gastos que no están afectados a obligaciones reconocidas a fecha de cierre.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a49 (Ley 47/2003, art. 49.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a58 (Ley 47/2003, art. 58) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a49 art. 49.2 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a58 art. 58 Ley General Presupuestaria",
+    "revision1": "La Ley impone anulación de pleno derecho, sin perjuicio de incorporaciones legalmente autorizadas. No se trasladan automática o indefinidamente ni se convierten en ampliables.",
+    "revision2": "El crédito de gastos no afectado a obligaciones ya reconocidas al cierre se anula de pleno derecho, sin perjuicio de incorporaciones del art. 58. No hay incorporación general de oficio, disponibilidad trienal ni transformación en crédito ampliable.",
+    "huella": "01e1aa86b8b60a27dd48600f2c25f12a491591009086175eebfb560a759c3ced"
+  },
+  {
+    "id": 2037,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan fases de dos procedimientos y se limitan los gastos al ámbito del artículo 73.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 (Ley 47/2003, art. 73.1 y 7) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a80 (Ley 47/2003, art. 80.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 art. 73.1 y 73.7 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a80 art. 80.1 Ley General Presupuestaria",
+    "revision1": "Los ingresos tienen fase de reconocimiento y de extinción, posibles simultáneas. Los gastos tienen aprobación, compromiso, reconocimiento, ordenación y pago material. Los tres distractores invierten conteo, comparten fases o mezclan clases.",
+    "revision2": "Ingresos distingue reconocimiento y extinción del derecho; gastos prevé aprobación, compromiso, reconocimiento de obligación, ordenación y pago material. Las opciones trasladan indebidamente fases o invierten el número.",
+    "huella": "cbb57fb72489fd6a50539f616da4ac323313b366a9ba26030c0896af1009886d"
+  },
+  {
+    "id": 2038,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Todas las opciones son fases reales de la gestión y la secuencia hace única la respuesta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 (Ley 47/2003, art. 73.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73 art. 73.1 Ley General Presupuestaria",
+    "revision1": "El reconocimiento está inmediatamente antes de ordenar el pago. La aprobación y el compromiso son anteriores, y el pago material es posterior.",
+    "revision2": "Reconocer la obligación precede a ordenar el pago. Aprobación y compromiso son anteriores, mientras que pago material viene después.",
+    "huella": "a2565786749f65b7e275b6ea7dbdb544a5b4bd04a834d460abb725602c377981"
+  },
+  {
+    "id": 2039,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide en positivo la regla del artículo 27.3 y se distingue de tres principios de programación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a26 (Ley 47/2003, art. 26.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 (Ley 47/2003, art. 27.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a26 art. 26.1 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 art. 27.3 Ley General Presupuestaria",
+    "revision1": "El destino general de recursos es regla de gestión del art. 27.3. Lealtad, sostenibilidad y estabilidad están expresamente entre los principios de programación del art. 26.1.",
+    "revision2": "No afectación general de recursos es regla de gestión del art. 27.3. Lealtad institucional, sostenibilidad y estabilidad aparecen como principios de programación en art. 26.1.",
+    "huella": "82335505e8258385671537a9605cda247e70ab60946f06fe5d80384c9b3cfddb"
+  },
+  {
+    "id": 2040,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las decisiones administrativas próximas compiten con la única habilitación normativa prevista.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 (Ley 47/2003, art. 27.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27 art. 27.3 Ley General Presupuestaria",
+    "revision1": "La regla general destina recursos al conjunto de obligaciones. Solo la ley establece una afectación a fines concretos; acuerdo de retención, resolución de ejecución y decisión del gestor no sustituyen esa base.",
+    "revision2": "La excepción se establece por ley. Retención de crédito, resolución de ejecución y decisión del centro gestor sin habilitación no pueden crear una afectación.",
+    "huella": "90877e704ae04f1a7b81163bad896eff034d471ab062d2143aab61cbc4826132"
+  },
+  {
+    "id": 2041,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el régimen contable en lugar de tratar Código y Plan como una sola norma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a121 (Ley 47/2003, art. 121.1 a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a121 art. 121.2 a 121.4 Ley General Presupuestaria",
+    "revision1": "Las entidades empresariales aplican Código de Comercio, PGC de la empresa y adaptaciones. La contabilidad pública y la adaptación sin fines lucrativos corresponden a otros ámbitos.",
+    "revision2": "El sector empresarial aplica Código de Comercio y PGC de la empresa española, con adaptaciones y desarrollo. La adaptación no lucrativa es de fundaciones; PGCP corresponde al administrativo y el régimen contable mercantil no se excluye por instrucciones presupuestarias.",
+    "huella": "bbc7f907f51cb7e459fd7ad04e3568e4dad93ee9e7240541b152cf11d4c54c73"
+  },
+  {
+    "id": 2042,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta expresamente por las entidades fundacionales estatales y se comparan marcos contables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a121 (Ley 47/2003, art. 121.1 a 4) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a121 art. 121.2 a 121.4 Ley General Presupuestaria",
+    "revision1": "Las fundaciones estatales aplican la adaptación del PGC a entidades sin fines lucrativos. No el PGC mercantil sin adaptación, el PGCP exclusivo ni las normas de las Cortes.",
+    "revision2": "Al fundacional se aplica la adaptación a entidades sin fines lucrativos y desarrollo. Ni el régimen de Cortes, ni PGCP en exclusivo ni PGC mercantil sin adaptación corresponden a esta categoría.",
+    "huella": "ac3fd95c8be4bbbd18f15d767e33537a1e5ab32da0b123e48492123449dcd39f"
+  },
+  {
+    "id": 2043,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El Poder Ejecutivo es un poder del Estado y el original pide identificar un único órgano competente para toda la ejecución presupuestaria estatal. El artículo 74 distribuye los actos de gestión entre los ministros, titulares de otros órganos estatales con dotación diferenciada y responsables de determinadas entidades. Propuesta: «¿A qué poder del Estado corresponde con carácter general dirigir la ejecución presupuestaria de la Administración General del Estado?». Conservar «El Poder Ejecutivo» en su posición original y explicar las atribuciones del artículo 74.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (Constitución, art. 97) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (Constitución, art. 134.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a74 (Ley 47/2003, art. 74.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 art. 97 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 art. 134.1 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a74 art. 74.1 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2 art. 2.3 Ley General Presupuestaria",
+    "revision1": "Los ministros y otros órganos de la Administración ejecutan créditos dentro de las funciones del Ejecutivo. El Legislativo aprueba presupuestos, el Tribunal de Cuentas fiscaliza y la AIReF supervisa reglas fiscales. La conclusión se refiere a la dirección ordinaria dentro de la Administración General del Estado. No identifica un único órgano con competencias sobre todas las secciones estatales.",
+    "revision2": "El Poder Ejecutivo ejerce la función ejecutiva, pero es un poder del Estado y no el órgano concreto competente para la ejecución. Los actos de gestión se atribuyen a diferentes órganos, como ministros y titulares de órganos con dotación diferenciada. Legislativo aprueba y controla en su plano, AIReF supervisa estabilidad y Tribunal de Cuentas fiscaliza externamente.",
+    "huella": "2b05acf510cd671b7a3ab484dbe20f1e4b94412d4ba84a3d43f6f4fb698a7ea2"
+  },
+  {
+    "id": 2044,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por una exclusión expresa y se compara con personas y recursos incluidos en el Tesoro.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a90 (Ley 47/2003, art. 90) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2 (Ley 47/2003, art. 2.2.b y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a90 art. 90 Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2 art. 2.2.b Ley General Presupuestaria | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3 art. 3.1.a Ley General Presupuestaria",
+    "revision1": "El artículo 90 excluye las autoridades administrativas independientes del 2.2.b. Finanzas de la AGE y sus organismos autónomos sí se incluyen, y un órgano ordinario de la AGE no se separa por carecer de dotación diferenciada.",
+    "revision2": "Las autoridades administrativas independientes están excluidas del Tesoro por la remisión del art. 90 al art. 2.2.b, aunque integren el sector administrativo. AGE y sus organismos autónomos están incluidos, y los órganos integrados sin dotación diferenciada no constituyen sujeto excluido por el art. 2.3.",
+    "huella": "68bc285b377ac4f70d78d5f6e1dbac1e5be7beb3b85cd980f7232ee53842bd61"
+  },
+  {
+    "id": 2045,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones contrastan estabilidad local, déficit estructural y endeudamiento sin introducir una exigencia de autorización inexistente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (Constitución, art. 135.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11 (Ley Orgánica 2/2012, art. 11.4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 art. 135.2 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a11 art. 11.4 Ley Orgánica 2/2012",
+    "revision1": "Las entidades locales deben presentar equilibrio. No tienen presupuesto exclusivo por nivel deuda, ni déficit estructural máximo individual constitucional, ni autorización para toda modificación de crédito.",
+    "revision2": "El art. 135.2 ordena equilibrio presupuestario a entidades locales. Deuda igual a central, máximo individual de déficit estructural y autorización estatal para toda modificación no se derivan de ese precepto.",
+    "huella": "0f6ce9328de63999c1b874b5ae00ad61dc0aff1c41b6243c64f26ce5f7c71f12"
+  },
+  {
+    "id": 2046,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica qué decisión adopta la mayoría del Congreso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (Constitución, art. 135.4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 art. 135.4 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a11 art. 11.3 Ley Orgánica 2/2012",
+    "revision1": "La apreciación de las circunstancias excepcionales exige mayoría absoluta de miembros del Congreso. Ni mayoría simple del Congreso, ni mayoría del Senado ni tres quintos de Cortes reunidas.",
+    "revision2": "Se requiere mayoría absoluta de los miembros del Congreso. Ni tres quintos de Cortes reunidas ni mayoría absoluta del Senado ni mayoría simple del Congreso cumplen la regla.",
+    "huella": "bd602c9101d33a5ed32cfc2223a0f2ad8d08e88189d0c2de7b05f3ba39f8098d"
+  },
+  {
+    "id": 2047,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue prioridad sobre ambos componentes de deuda de otras preferencias presupuestarias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 (Constitución, art. 135.3) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a14 (Ley Orgánica 2/2012, art. 14) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135 art. 135.3 Constitución Española | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a14 art. 14 Ley Orgánica 2/2012",
+    "revision1": "Capital e intereses gozan de prioridad absoluta. Limitarla a intereses u otorgar preferencia de personal o prestaciones sociales sobre deuda contradice la regla.",
+    "revision2": "El capital y los intereses de la deuda pública gozan de prioridad absoluta. Intereses solos omiten principal; prestaciones sociales y personal no tienen preferencia sobre ambos en esta regla.",
+    "huella": "827db4b110fc126d6682f67076fe7978700b55e09cb15e11f8d9f931ca0d7574"
+  },
+  {
+    "id": 2048,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la cita genérica a apuntes por la definición de la Ley Orgánica y se comparan cuatro tipos de déficit.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11 (Ley Orgánica 2/2012, art. 11.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a11 art. 11.2 y 11.6 Ley Orgánica 2/2012 | https://eur-lex.europa.eu/eli/reg/2024/1263/oj art. 3.10 Reglamento (UE) 2024/1263",
+    "revision1": "El saldo estructural ajusta el ciclo y descuenta medidas temporales y excepcionales. Déficit de recesión, saldo de caja e importe nominal no aplican ambos ajustes.",
+    "revision2": "El déficit estructural se obtiene ajustando el ciclo y descontando medidas excepcionales y temporales. No es déficit por recesión, una diferencia de caja ni todo déficit nominal. La formulación de la clave identifica las dos clases de medidas excluidas.",
+    "huella": "13adf2f0791cafb0651198e682c7243bb094aa01d3cd546f6b180b30e1282b69"
+  },
+  {
+    "id": 2049,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la excepción para el conjunto de Administraciones y se armoniza el denominador de las cantidades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11 (Ley Orgánica 2/2012, art. 11.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a11 art. 11.2 Ley Orgánica 2/2012",
+    "revision1": "Las reformas estructurales de largo plazo permiten 0,4 % del PIB nacional nominal o el límite europeo inferior. No se calcula sobre PIB regional o gastos, y el 0,3 % no es el umbral del precepto.",
+    "revision2": "En reformas estructurales con efectos presupuestarios de largo plazo se admite, para el conjunto de AAPP, hasta 0,4 % del PIB nacional nominal, o límite europeo inferior. No se refiere a PIB regional o al presupuesto de gastos ni al 0,3 % por autorización parlamentaria.",
+    "huella": "93cf14b9f1334a2a0a0c2380ab21e67ccdc85e4e2e74ebd8a4079fe55db9d087"
+  },
+  {
+    "id": 2050,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el reparto de la referencia legal nacional de la deuda efectiva u objetivos anuales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a13 (Ley Orgánica 2/2012, art. 13.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a13 art. 13.1 Ley Orgánica 2/2012",
+    "revision1": "El reparto nacional 44 + 13 + 3 suma 60. Las otras opciones suman 60 pero alteran la distribución. Si la normativa europea determina otro límite, se respetan las mismas proporciones.",
+    "revision2": "La distribución de la referencia del 60 % del PIB nacional es 44 puntos para Administración central, 13 para CCAA y 3 para corporaciones locales. Cada otro reparto falsea al menos dos componentes.",
+    "huella": "64b27d1044b3060ddbdd2cacd1f683108211ea4cbf2dd0086fefe7026179ae38"
+  },
+  {
+    "id": 2051,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa el límite individual autonómico del porcentaje agregado sobre PIB nacional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a13 (Ley Orgánica 2/2012, art. 13.1 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a13 art. 13.1 y 13.3 Ley Orgánica 2/2012",
+    "revision1": "Cada comunidad se sujeta al 13 % de su PIB regional. El 13 % nacional distribuye el agregado autonómico, el 44 % corresponde al subsector central y el 3 % al local.",
+    "revision2": "El techo individual es 13 % del PIB regional de cada comunidad. 13 % del PIB nacional es para el conjunto de las CCAA; 44 y 3 se refieren a los otros subsectores en PIB nacional.",
+    "huella": "8da53928864c50038c05f75a38452815a19827543e7e25df62632824169338a5"
+  },
+  {
+    "id": 2052,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota al criterio legal de sostenibilidad de la deuda comercial, con cuatro posibles límites relacionados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a4 (Ley Orgánica 2/2012, art. 4.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a4 art. 4.2 Ley Orgánica 2/2012",
+    "revision1": "Se cumple si el periodo medio de pago a proveedores no supera el máximo de morosidad. Los porcentajes de deuda, la comparación interanual y el cierre del ejercicio no son el límite exigido.",
+    "revision2": "La deuda comercial es sostenible si el período medio de pago a proveedores no supera el plazo máximo de morosidad. Ni un porcentaje de PIB, ni el dato del ejercicio previo, ni el final del año son el límite legal.",
+    "huella": "b4132bc4135d5dc14c60c8761550be73e81fe3b4f7350084a7071a056a9ceee9"
+  },
+  {
+    "id": 2053,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el ámbito subjetivo de la regla de gasto con grupos de entidades paralelos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (Ley Orgánica 2/2012, art. 12.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a2 (Ley Orgánica 2/2012, art. 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a12 art. 12.1 Ley Orgánica 2/2012",
+    "revision1": "El art. 12.1 comprende Administración central, comunidades autónomas y corporaciones locales. No se restringe a entes incumplidores ni atribuye esa regla a la Seguridad Social como subsector separado o solo al sector empresarial.",
+    "revision2": "La regla del art. 12.1 se aplica a Administración central, comunidades autónomas y corporaciones locales. No se limita a empresas o comunidades incumplidoras y no enumera separadamente las Administraciones de Seguridad Social.",
+    "huella": "5380f2ec0029abb613134735184f0e78937d38bfa8d4f4434b46af510c06e26f"
+  },
+  {
+    "id": 2054,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el nombre de la tasa y se ofrecen magnitudes de cálculo próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (Ley Orgánica 2/2012, art. 12.1 a 3) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a12 art. 12.1 y 12.4 Ley Orgánica 2/2012",
+    "revision1": "La variación del gasto computable se compara con la tasa de referencia de crecimiento del PIB español de medio plazo. Ni el crédito financiero, ni los ingresos tributarios, ni la deuda total son la base de esa comparación.",
+    "revision2": "Se compara variación del gasto computable con tasa de crecimiento del PIB a medio plazo de España. Créditos financieros, ingresos tributarios y volumen de deuda son magnitudes diferentes, aunque ciertos cambios normativos recaudatorios ajusten el gasto computable.",
+    "huella": "71061cc5e0379bfbeb0f32da3175a6c64d391c9d1432adf3216dc523d67d37d3"
+  },
+  {
+    "id": 2055,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El artículo 12.2 excluye expresamente los intereses. La amortización contable de equipos tampoco es por sí misma un empleo no financiero adicional en términos SEC; se utiliza como ajuste para reconstruir la formación bruta de capital a partir de los saldos contables. La formulación general permite escoger esa opción al interpretar «excluye» como «no se computa». Propuesta: «¿Cuál de estos conceptos excluye expresamente el artículo 12.2 de la Ley Orgánica 2/2012 del gasto computable?». Mantener «Intereses de la deuda» y su posición, sustituyendo el distractor de amortización por «Adquisición de equipos informáticos financiada con recursos ordinarios».",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (Ley Orgánica 2/2012, art. 12.2) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901#page=129 (Reglamento 549/2013, SEC 2010, § 3.124) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901#page=133 (SEC 2010, § 3.139) | https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/InformacionGeneral/Documents/Manual_AATT/RegladegastoCCAA_Edici%C3%B3n2015_DEF_%2030deoctubre.pdf#page=22 (IGAE, Manual de aplicación de la regla de gasto para CCAA, apartado 2.2, ajuste de amortizaciones) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a12 art. 12.2 Ley Orgánica 2/2012 | https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/InformacionGeneral/Documents/Manual_AATT/RegladegastoCCAA_Edici%C3%B3n2015_DEF_%2030deoctubre.pdf IGAE, guía de regla de gasto para CCAA, apartado 1.2 Gasto computable, tabla de empleos no financieros",
+    "revision1": "Los intereses son una exclusión literal de la ley. Si amortización es depreciación contable y no una compra, no entra como gasto computable autónomo, lo que vuelve defendible esa segunda lectura. Retribuciones y suministros ordinarios sí forman parte de los empleos no financieros, sin circunstancias adicionales.",
+    "revision2": "Los intereses de la deuda sí son una exclusión expresa. El distractor de amortización de equipos puede entenderse como depreciación, que tampoco integra por sí sola el gasto computable porque no es un empleo no financiero de la lista de base de la IGAE. Retribuciones y suministros ordinarios corresponden a operaciones de base salvo financiación excluida.",
+    "huella": "b841856a4dfb606c5e147046801bb2132c6216d84b5ac9a060495ef48eec4886"
+  },
+  {
+    "id": 2056,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara la exclusión de una parte de las prestaciones con fórmulas alternativas de delimitación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (Ley Orgánica 2/2012, art. 12.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a12 art. 12.2 Ley Orgánica 2/2012",
+    "revision1": "El gasto no discrecional de las prestaciones de desempleo se excluye. No es toda la política de empleo, una ayuda discrecional, el origen de cuotas ni el ámbito contributivo por sí solo.",
+    "revision2": "La exclusión afecta a prestaciones por desempleo no discrecionales. No depende de cuotas de funcionarios y el gasto discrecional o ayudas discrecionales no son la exclusión.",
+    "huella": "911647ffb95280d5252979f77d1e1075aa7f347335de982c139a633246c21a32"
+  },
+  {
+    "id": 2057,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue financiación finalista externa de ingresos propios y endeudamiento, con abreviatura aclarada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12 (Ley Orgánica 2/2012, art. 12.2 y 4) | https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730&p=20261118&tn=0#a12 art. 12.2 Ley Orgánica 2/2012",
+    "revision1": "Se deduce la parte del gasto financiada con fondos finalistas de la UE u otras Administraciones Públicas. Tasas, impuestos propios o crédito bancario no bastan como fuente de exclusión.",
+    "revision2": "Se excluye la parte efectivamente financiada con fondos finalistas de la UE u otras AAPP. Tasas, recursos tributarios propios y endeudamiento autorizado no equivalen a esos fondos.",
+    "huella": "78b972a2ae33a48e9d6cc9dad3b644f4b5a3fd973bf1f4da1e425e5b2ca65d90"
+  }
+]

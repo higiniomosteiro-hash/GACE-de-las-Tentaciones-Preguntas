@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **2421 de 4104** preguntas activas. Se han aprobado **2333**, bloqueado **88** y reescrito **2063**. Quedan **1683** sin revisar.
+Avance parcial de **2461 de 4104** preguntas activas. Se han aprobado **2370**, bloqueado **91** y reescrito **2099**. Quedan **1643** sin revisar.
 
-El primer lote pendiente es el **065** (Gestión Financiera, Tema 1 · Presupuesto y principios presupuestarios), desde el ID **2018**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **066** (Gestión Financiera, Tema 1 · Presupuesto y principios presupuestarios), desde el ID **2058**. La [cola](cola.json) conserva el orden para reanudar.
 
 En el lote 062 las 24 claves ocupan la primera posición en el banco de partida. Se conservó su posición según el encargo. En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` conserva la cita original.
 
@@ -21,7 +21,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 | Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 269 | 10 | 0 | 251 |
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 326 | 21 | 0 | 310 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
-| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 75 | 5 | 63 | 75 |
+| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 112 | 8 | 23 | 111 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 0 | 0 | 268 | 0 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 0 | 0 | 240 | 0 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
@@ -101,6 +101,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - [062](resultados/062.json) · 24 aprobadas, 0 bloqueadas, 24 reescritas. IDs reescritos 2796, 2797, 2798, 2799, 2800, 2801, 2802, 2803, 2804, 2805, 2806, 2807, 2808, 2809, 2810, 2811, 2812, 2813, 2814, 2815, 2816, 2817, 2818, 2819.
 - [063](resultados/063.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 1627, 1629, 1631, 1633, 1635, 1637, 1639, 1641, 1643, 1645, 1647, 1651, 1653, 1683, 1685, 1687, 1689, 1691, 1693, 1695, 1697, 1711, 1735, 1739, 1741, 1743, 1745, 1747, 1749, 1751, 1753, 1755, 1757, 1759, 1761, 1763, 1941, 1943, 1945, 1947.
 - [064](resultados/064.json) · 35 aprobadas, 5 bloqueadas, 35 reescritas. IDs reescritos 1949, 1951, 1953, 1955, 1957, 1959, 1961, 1963, 1965, 1969, 1971, 1973, 1975, 1985, 1987, 1989, 1991, 1993, 1995, 1997, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2013, 2016, 2017.
+- [065](resultados/065.json) · 37 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2039, 2040, 2041, 2042, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2056, 2057.
 
 ## Preguntas bloqueadas
 
@@ -192,6 +193,9 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - ID 2012. La fuente citada por la pregunta no está accesible. La tesis de la UNED aproxima el horizonte a ocho años con carácter histórico, pero no acredita el intervalo del Tema 1 citado. Propuesta: identificar la edición y página del material que fija el intervalo o, con revisión autorizada de la clave, preguntar por el equilibrio a lo largo del ciclo completo. [Lote 064](resultados/064.json)
 - ID 2014. La fuente institucional distingue la estabilización automática del criterio de superávit de pleno empleo. No se pudo contrastar la taxonomía exacta citada en los apuntes. Propuesta: identificar y acreditar esa taxonomía o preguntar por la situación que da nombre a la medida de superávit de pleno empleo, conservando la clave. [Lote 064](resultados/064.json)
 - ID 2015. No se localizó el esquema de los apuntes citados. La publicación del INAP documenta las fases del presupuesto por programas, pero no establece la jerarquía preguntada. Propuesta: identificar y consultar la edición y página del esquema de cuatro niveles o, con revisión de clave, preguntar por una fase documentada por el INAP. [Lote 064](resultados/064.json)
+- ID 2024. La Orden de 17 de junio de 1983 se dirigió a elaborar los PGE de 1984 y a orientar el presupuesto hacia programas. El Tribunal de Cuentas constató carencias sustanciales de objetivos, indicadores y seguimiento que impiden afirmar que se aplicó plenamente. Propuesta: «¿Para qué ejercicio dictó la Orden de 17 de junio de 1983 las normas de elaboración de los PGE y orientó el proceso hacia la presupuestación por programas?». Conservar «Para los PGE de 1984» en su posición original. [Lote 065](resultados/065.json)
+- ID 2043. El Poder Ejecutivo es un poder del Estado y el original pide identificar un único órgano competente para toda la ejecución presupuestaria estatal. El artículo 74 distribuye los actos de gestión entre los ministros, titulares de otros órganos estatales con dotación diferenciada y responsables de determinadas entidades. Propuesta: «¿A qué poder del Estado corresponde con carácter general dirigir la ejecución presupuestaria de la Administración General del Estado?». Conservar «El Poder Ejecutivo» en su posición original y explicar las atribuciones del artículo 74. [Lote 065](resultados/065.json)
+- ID 2055. El artículo 12.2 excluye expresamente los intereses. La amortización contable de equipos tampoco es por sí misma un empleo no financiero adicional en términos SEC; se utiliza como ajuste para reconstruir la formación bruta de capital a partir de los saldos contables. La formulación general permite escoger esa opción al interpretar «excluye» como «no se computa». Propuesta: «¿Cuál de estos conceptos excluye expresamente el artículo 12.2 de la Ley Orgánica 2/2012 del gasto computable?». Mantener «Intereses de la deuda» y su posición, sustituyendo el distractor de amortización por «Adquisición de equipos informáticos financiada con recursos ordinarios». [Lote 065](resultados/065.json)
 
 ## Fuentes consultadas
 
@@ -227,6 +231,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, reg_del 2025 2152 oj](<https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa>) · 2 preguntas.
 - [EUR-Lex, reg 2002 2195 2022-07-10](<https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es>) · 2 preguntas.
 - [EUR-Lex, reg 2017 1939 oj](<https://eur-lex.europa.eu/eli/reg/2017/1939/oj?locale=es>) · 2 preguntas.
+- [EUR-Lex, reg 2024 1263 oj](<https://eur-lex.europa.eu/eli/reg/2024/1263/oj>) · 1 pregunta.
 - [EUR-Lex, treaty acc_1972 act_1 exl_1](<https://eur-lex.europa.eu/eli/treaty/acc_1972/act_1/exl_1/sign/eng>) · 2 preguntas.
 - [EUR-Lex, treaty acc_1972 art_2 sign](<https://eur-lex.europa.eu/eli/treaty/acc_1972/art_2/sign/eng>) · 2 preguntas.
 - [EUR-Lex, treaty acc_1979 fna_1 sign](<https://eur-lex.europa.eu/eli/treaty/acc_1979/fna_1/sign/eng>) · 2 preguntas.
@@ -331,6 +336,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001>) · 6 preguntas.
 - [EUR-Lex, CELEX:62022CJ0266](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0266>) · 4 preguntas.
 - [EUR-Lex, CELEX:62022CJ0652](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0652>) · 4 preguntas.
+- [EUR-Lex, CELEX:02013R0549-20250901](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901>) · 1 pregunta.
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
@@ -363,6 +369,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [pdf.jsp](<https://portal.uned.es/Publicaciones/htdocs/pdf.jsp?articulo=6501203CP01A01>) · 1 pregunta.
 - [st11218.es07.pdf](<https://register.consilium.europa.eu/pdf/es/07/st11/st11218.es07.pdf>) · 1 pregunta.
 - [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 7 preguntas.
+- [12170](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170>) · 2 preguntas.
 - [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
 - [showDetails.aspx](<https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164b5f>) · 1 pregunta.
 - [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
@@ -371,16 +378,18 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
 - [A00329-00335.pdf](<https://www.boe.es/boe/dias/1971/01/09/pdfs/A00329-00335.pdf>) · 2 preguntas.
 - [BOE-S-1978-311](<https://www.boe.es/boe/dias/1978/12/29/pdfs/BOE-S-1978-311.pdf>) · 1 pregunta.
+- [A17623-17624.pdf](<https://www.boe.es/boe/dias/1983/06/23/pdfs/A17623-17624.pdf>) · 1 pregunta.
+- [R24628-24896.pdf](<https://www.boe.es/boe/dias/1989/08/01/pdfs/R24628-24896.pdf>) · 1 pregunta.
 - [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 683 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 689 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
 - [BOE-A-1981-12774](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774>) · 6 preguntas.
-- [BOE-A-1982-11584](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584>) · 1 pregunta.
+- [BOE-A-1982-11584](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584>) · 2 preguntas.
 - [BOE-A-1982-13818](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-13818>) · 2 preguntas.
 - [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 10 preguntas.
 - [BOE-A-1983-10613](<https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613>) · 7 preguntas.
@@ -404,11 +413,11 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 39 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 60 preguntas.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
-- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 23 preguntas.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 36 preguntas.
 - [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 1 pregunta.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 24 preguntas.
@@ -426,6 +435,8 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1918-3941](<https://www.boe.es/buscar/doc.php?id=BOE-A-1918-3941>) · 1 pregunta.
 - [BOE-A-1965-16228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1965-16228>) · 1 pregunta.
 - [BOE-A-1980-10270](<https://www.boe.es/buscar/doc.php?id=BOE-A-1980-10270>) · 3 preguntas.
+- [BOE-A-1983-17577](<https://www.boe.es/buscar/doc.php?id=BOE-A-1983-17577>) · 1 pregunta.
+- [BOE-A-1983-34167](<https://www.boe.es/buscar/doc.php?id=BOE-A-1983-34167>) · 1 pregunta.
 - [BOE-A-1984-17387](<https://www.boe.es/buscar/doc.php?id=BOE-A-1984-17387>) · 13 preguntas.
 - [BOE-A-1985-151](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-151>) · 15 preguntas.
 - [BOE-A-1985-16660](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-16660>) · 6 preguntas.
@@ -595,11 +606,18 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [supranational-decision-making-procedures](<https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures>) · 2 preguntas.
 - [08-historical_overview_20160309_en.pdf](<https://www.europarl.europa.eu/meetdocs/2014_2019/documents/deea/dv/08-historical_overview_20160309_/08-historical_overview_20160309_en.pdf>) · 1 pregunta.
 - [EPRS_BRI(2015)563513](<https://www.europarl.europa.eu/thinktank/es/document/EPRS_BRI%282015%29563513>) · 1 pregunta.
+- [a233977.html](<https://www.gao.gov/assets/a233977.html>) · 1 pregunta.
+- [pad-81-27.pdf](<https://www.gao.gov/assets/pad-81-27.pdf>) · 4 preguntas.
 - [planning_programming_budgeting.pdf](<https://www.gao.gov/assets/planning_programming_budgeting.pdf>) · 3 preguntas.
+- [pad-79-45](<https://www.gao.gov/products/pad-79-45>) · 2 preguntas.
 - [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
 - [sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100](<https://www.iberley.es/jurisprudencia/sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100>) · 1 pregunta.
 - [2014_01.pdf](<https://www.ief.es/docs/destacados/publicaciones/documentos_trabajo/2014_01.pdf>) · 17 preguntas.
+- [2013_10.pdf](<https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf>) · 4 preguntas.
+- [2022_04.pdf](<https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2022_04.pdf>) · 3 preguntas.
+- [13_01.pdf](<https://www.ief.es/docs/destacados/publicaciones/revistas/cf/13_01.pdf>) · 1 pregunta.
+- [RegladegastoCCAA_Edición2015_DEF_ 30deoctubre.pdf](<https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/InformacionGeneral/Documents/Manual_AATT/RegladegastoCCAA_Edici%C3%B3n2015_DEF_%2030deoctubre.pdf>) · 1 pregunta.
 - [fiscal-spa.pdf](<https://www.imf.org/-/media/files/publications/reo/whd/2020/oct/spanish/fiscal-spa.pdf>) · 1 pregunta.
 - [paneurope-the-parent-idea-of-a-united-europe](<https://www.international-paneuropean-union.eu/index.php/en/pan-european-union/paneurope-the-parent-idea-of-a-united-europe>) · 1 pregunta.
 - [the-organisation-for-european-economic-co-operation-oeec.html](<https://www.oecd.org/es/about/history/the-organisation-for-european-economic-co-operation-oeec.html>) · 1 pregunta.
