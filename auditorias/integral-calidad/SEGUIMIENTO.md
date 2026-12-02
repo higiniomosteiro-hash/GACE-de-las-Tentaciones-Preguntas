@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3199 de 4104** preguntas activas. Se han aprobado **3057**, bloqueado **142** y reescrito **2769**. Quedan **905** sin doble revisión consolidada.
+Doble revisión consolidada de **3239 de 4104** preguntas activas. Se han aprobado **3095**, bloqueado **144** y reescrito **2807**. Quedan **865** sin doble revisión consolidada.
 
-El registro contiene **85 lotes consolidados**. El último según la cola es el **085**, hasta el ID **3607**.
+El registro contiene **86 lotes consolidados**. El último según la cola es el **086**, hasta el ID **3647**.
 
-El primer lote pendiente de consolidación es el **086** (Contratos del Sector Público, Tema 1 · Especial · Régimen jurídico y jurisdicción) y comienza en el ID **3608**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **087** (Contratos del Sector Público, Tema 1 · Especial · Régimen jurídico y jurisdicción) y comienza en el ID **3648**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -33,7 +33,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
-| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
+| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 38 | 2 | 75 | 38 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
 | Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
@@ -129,6 +129,7 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 - [083](resultados/083.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 3501, 3502, 3503, 3504, 3505, 3506, 3507, 3508, 3509, 3510, 3511, 3512, 3513, 3514, 3515, 3516, 3517, 3518, 3519, 3520, 3521, 3522, 3523, 3524, 3525, 3526, 3527, 3528, 3529, 3530, 3531, 3534, 3536, 3537, 3538, 3539, 3540.
 - [084](resultados/084.json) · 23 aprobadas, 17 bloqueadas, 23 reescritas. IDs reescritos 3541, 3542, 3543, 3544, 3545, 3546, 3547, 3548, 3549, 3550, 3554, 3562, 3564, 3566, 3567, 3568, 3569, 3570, 3571, 3574, 3578, 3579, 3580.
 - [085](resultados/085.json) · 21 aprobadas, 6 bloqueadas, 21 reescritas. IDs reescritos 3581, 3586, 3588, 3589, 3590, 3591, 3592, 3593, 3594, 3595, 3596, 3597, 3599, 3600, 3601, 3602, 3603, 3604, 3605, 3606, 3607.
+- [086](resultados/086.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 3608, 3609, 3610, 3611, 3612, 3613, 3614, 3615, 3616, 3617, 3619, 3620, 3621, 3622, 3623, 3625, 3626, 3627, 3628, 3629, 3630, 3631, 3632, 3633, 3634, 3635, 3636, 3637, 3638, 3639, 3640, 3641, 3642, 3643, 3644, 3645, 3646, 3647.
 
 ## Preguntas bloqueadas
 
@@ -274,6 +275,8 @@ El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 353
 - ID 3585. Bloqueo. El 55 % público da pertenencia al sector público y el organismo autónomo satisface el vínculo de control, pero desarrollar una actividad industrial ordinaria no excluye que la entidad haya sido creada además para una necesidad general no industrial o mercantil. Propongo especificar que se constituyó para comercializar exclusivamente los productos de su propia actividad industrial con ánimo de lucro, a precios de mercado y asumiendo las pérdidas. Literal y posición de la clave quedarían intactos. [Lote 085](resultados/085.json)
 - ID 3587. Bloqueo. El artículo 3.1.k incorpora la asociación al sector público y el 3.3.e no se aplica si todos sus miembros quedan fuera de los poderes adjudicadores. La asociación podría reunir sin embargo los requisitos por sí misma conforme al 3.3.d; no se describe su objeto ni la financiación, gestión o nombramientos. Propongo precisar que sirve sólo para realizar compras comerciales conjuntas de sus socios y que ningún poder adjudicador financia mayoritariamente su actividad, controla su gestión o nombra a más de la mitad del órgano correspondiente. [Lote 085](resultados/085.json)
 - ID 3598. Bloqueo. Ser contratista de una universidad pública y carecer de participación y control públicos no descarta que la entidad haya sido creada para necesidades de interés general no mercantiles y reciba mayoritariamente subvenciones de poderes adjudicadores o de otros sujetos del sector público. Tampoco se explicitan los nombramientos. Propongo concretar que es una sociedad de limpieza a precios de mercado, con socios y administradores privados, que recibe únicamente el precio de los servicios prestados y no subvenciones. La respuesta y su posición quedarían intactas. [Lote 085](resultados/085.json)
+- ID 3618. «Encarga» también puede referirse a un encargo a medio propio. Cumplidos los requisitos del art. 32.1, esa operación no se considera contrato, por lo que la opción de negocio o relación excluidos también es defendible. Propuesta conservando clave e índice: «Una comunidad autónoma adjudica a una empresa externa un contrato oneroso para desarrollar un programa informático a medida. ¿Qué naturaleza tiene el contrato?». Explicar que el desarrollo a medida es un servicio del art. 16.3.b. [Lote 086](resultados/086.json)
+- ID 3624. El enunciado acredita carácter administrativo por declaración legal. El fundamento 6 de la Resolución DGSJFP de 11/04/2022 incluye entre los especiales los declarados expresamente «así» por una ley. El Dictamen del Consejo de Estado 1116/2015 enumera por separado los declarados administrativos por ley y los que tienen naturaleza especial por el giro o la finalidad específica, sobre la misma fórmula después aprobada. La ley hipotética no declara el carácter especial y el enunciado no aporta otro criterio para afirmarlo con rigor. Propuesta conservando clave e índice: «Una Administración Pública celebra un contrato sujeto a la LCSP cuyo objeto no corresponde a los tipos del art. 25.1.a. Una ley sectorial lo declara administrativo y lo vincula al giro específico de la Administración contratante. ¿En qué categoría se encuadra?». Explicar la conexión con el giro específico y la aplicación preferente de las normas específicas. [Lote 086](resultados/086.json)
 
 ## Fuentes consultadas
 
@@ -311,6 +314,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=54>) · 1 pregunta.
 - [plenos-congreso-senado](<https://constitucion.congreso.es/plenos-congreso-senado>) · 2 preguntas.
 - [GetDocumentByIdServlet](<https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=itSY260XTdpwdKFJbzX0qHbGTFRmxUUA5wIKCPPDJGlBfZ5CPcbQYAa%2BNl3UnYqvE8tgklG0EX7JvcEpFXvhUMid0SoCEtn4p%2BlHwJCETGxJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D>) · 1 pregunta.
+- [docAccCmpnt](<https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=ccf6651f-ae34-42e5-99b4-cd3ad98186da&cmpntname=GetDocumentsById&source=library&srv=cmpnt>) · 3 preguntas.
 - [TFG__Garca_Daz_David.pdf](<https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf>) · 7 preguntas.
 - [20-presupuesto-base-cero.html](<https://cuadrodemando.unizar.es/TemasCG/Presupuestos_TIPO/20-presupuesto-base-cero.html>) · 1 pregunta.
 - [historia](<https://curia.europa.eu/site/jcms/d2_5100/es/historia>) · 1 pregunta.
@@ -447,6 +451,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:02014L0024-20240101](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02014L0024-20240101>) · 6 preguntas.
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
+- [EUR-Lex, CELEX:32002R2195](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32002R2195>) · 3 preguntas.
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
 - [EUR-Lex, CELEX:32021D0856](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32021D0856>) · 1 pregunta.
 - [EUR-Lex, CELEX:61996CJ0360_SUM](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM>) · 20 preguntas.
@@ -528,7 +533,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1985-11672](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672>) · 11 preguntas.
 - [BOE-A-1985-12666](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666>) · 4 preguntas.
 - [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
-- [BOE-A-1985-5392](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392>) · 9 preguntas.
+- [BOE-A-1985-5392](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392>) · 10 preguntas.
 - [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 4 preguntas.
 - [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
 - [BOE-A-1989-10767](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767>) · 1 pregunta.
@@ -546,6 +551,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2001-24963](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-24963>) · 1 pregunta.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 11 preguntas.
+- [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 1 pregunta.
 - [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 186 preguntas.
 - [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
@@ -562,9 +568,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 26 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 51 preguntas.
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
-- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 14 preguntas.
+- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 742 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 782 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
 - [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
@@ -625,7 +631,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 216 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 217 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
@@ -659,7 +665,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-T-1997-1181](<https://www.boe.es/buscar/doc.php?id=BOE-T-1997-1181>) · 3 preguntas.
 - [BOE-T-2005-111](<https://www.boe.es/buscar/doc.php?id=BOE-T-2005-111>) · 1 pregunta.
 - [BOE-T-2008-638](<https://www.boe.es/buscar/doc.php?id=BOE-T-2008-638>) · 2 preguntas.
-- [CE-D-2015-1116](<https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116>) · 2 preguntas.
+- [CE-D-2015-1116](<https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116>) · 3 preguntas.
 - [CE-D-2019-195](<https://www.boe.es/buscar/doc.php?id=CE-D-2019-195>) · 1 pregunta.
 - [DOUE-L-1988-81332](<https://www.boe.es/buscar/doc.php?id=DOUE-L-1988-81332>) · 1 pregunta.
 - [DOUE-L-2008-80475](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2008-80475>) · 1 pregunta.
@@ -690,6 +696,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2018-9585](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585>) · 4 preguntas.
 - [BOE-A-2020-3346](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-3346>) · 2 preguntas.
 - [BOE-A-2022-17967](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17967>) · 1 pregunta.
+- [BOE-A-2022-7380](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-7380>) · 1 pregunta.
 - [BOE-A-2023-14930](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14930>) · 2 preguntas.
 - [BOE-A-2023-6656](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656>) · 3 preguntas.
 - [BOE-A-2024-3099](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099>) · 12 preguntas.
@@ -699,6 +706,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2025-7429](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429>) · 1 pregunta.
 - [BOE-A-2026-10881](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881>) · 14 preguntas.
 - [BOE-A-2026-11837](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11837>) · 1 pregunta.
+- [BOE-B-2026-29314](<https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29314>) · 1 pregunta.
 - [BOE-T-1981-4524](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524>) · 2 preguntas.
 - [BOE-T-1992-17448](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448>) · 1 pregunta.
 - [20260312](<https://www.boe.es/eli/es-an/l/2023/06/07/5/con/20260312>) · 2 preguntas.
@@ -820,6 +828,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [planning_programming_budgeting.pdf](<https://www.gao.gov/assets/planning_programming_budgeting.pdf>) · 3 preguntas.
 - [pad-79-45](<https://www.gao.gov/products/pad-79-45>) · 2 preguntas.
 - [art_67.html](<https://www.gesetze-im-internet.de/gg/art_67.html>) · 1 pregunta.
+- [2018-58interpretaciónartículo9lcsp.pdf](<https://www.hacienda.gob.es/DGPatrimonio/junta%20consultiva/informes/informes2019/2018-58interpretaci%C3%B3nart%C3%ADculo9lcsp.pdf>) · 2 preguntas.
 - [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
 - [recurso 0880-2024 (res 1192) 03-10-2024.pdf](<https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%91o%202024/recurso%200880-2024%20%28res%201192%29%2003-10-2024.pdf>) · 3 preguntas.
