@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **2872 de 4104** preguntas activas. Se han aprobado **2762**, bloqueado **110** y reescrito **2478**. Quedan **1232** sin doble revisión consolidada.
+Doble revisión consolidada de **2912 de 4104** preguntas activas. Se han aprobado **2802**, bloqueado **110** y reescrito **2518**. Quedan **1192** sin doble revisión consolidada.
 
-El registro contiene **76 lotes consolidados**. El último según la cola es el **076**, hasta el ID **2868**.
+El registro contiene **77 lotes consolidados**. El último según la cola es el **077**, hasta el ID **2908**.
 
-El primer lote pendiente de consolidación es el **077** (Organización del Estado, Tema 1 · Constitución: estructura, contenido y reforma) y comienza en el ID **2869**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **078** (Organización del Estado, Tema 1 · Constitución: estructura, contenido y reforma) y comienza en el ID **2909**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -28,7 +28,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 135 | 8 | 0 | 132 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
-| Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 115 | 5 | 120 | 105 |
+| Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 155 | 5 | 80 | 145 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
@@ -118,6 +118,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 - [074](resultados/074.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 2187, 2188, 2189, 2190, 2191, 2192, 2193, 2194, 2195, 2198, 2199, 2200, 2201, 2202, 2203, 2204, 2205, 2206, 2207, 2208, 2209, 2210, 2211, 2212, 2214, 2216, 2217, 2218, 2219, 2220, 2221, 2224, 2459, 2460, 2461, 2462, 2463, 2464.
 - [075](resultados/075.json) · 38 aprobadas, 2 bloqueadas, 30 reescritas. IDs reescritos 2465, 2466, 2467, 2468, 2470, 2471, 2472, 2473, 2474, 2475, 2476, 2478, 2481, 2485, 2486, 2487, 2490, 2493, 2494, 2495, 2637, 2638, 2639, 2821, 2822, 2823, 2824, 2825, 2826, 2827.
 - [076](resultados/076.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 2829, 2831, 2832, 2833, 2834, 2835, 2836, 2837, 2838, 2839, 2840, 2841, 2842, 2843, 2844, 2845, 2846, 2847, 2848, 2849, 2850, 2851, 2852, 2853, 2854, 2855, 2856, 2857, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2867, 2868.
+- [077](resultados/077.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2887, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2897, 2898, 2899, 2900, 2901, 2902, 2903, 2904, 2905, 2906, 2907, 2908.
 
 ## Preguntas bloqueadas
 
@@ -245,10 +246,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [la-constitucion-y-su-reforma-ordinaria](<https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/>) · 2 preguntas.
 - [tenemos-proyecto-de-constitucion-2](<https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/>) · 9 preguntas.
 - [tramitacion-pge](<https://blog.congreso.es/tramitacion-pge/>) · 4 preguntas.
+- [PUB-DH-2020-184.pdf](<https://boe.es/biblioteca_juridica/pdf/PUB-DH-2020-184.pdf>) · 1 pregunta.
 - [BOE-A-2019-18748](<https://boe.es/buscar/act.php?id=BOE-A-2019-18748>) · 1 pregunta.
 - [BOE-A-2020-1651](<https://boe.es/buscar/doc.php?id=BOE-A-2020-1651>) · 3 preguntas.
 - [BOE-A-2023-25764](<https://boe.es/buscar/doc.php?id=BOE-A-2023-25764>) · 6 preguntas.
 - [BOE-A-1978-27525](<https://boe.es/diario_boe/txt.php?id=BOE-A-1978-27525>) · 3 preguntas.
+- [BOE-A-1997-4604](<https://boe.es/diario_boe/txt.php?id=BOE-A-1997-4604>) · 1 pregunta.
 - [BOE-A-2018-282](<https://boe.es/diario_boe/txt.php?id=BOE-A-2018-282>) · 1 pregunta.
 - [dof](<https://boe.es/eli/es/l/2015/10/01/40/dof>) · 2 preguntas.
 - [6abf9dd850e55128790611b8](<https://canal.uned.es/video/6abf9dd850e55128790611b8>) · 1 pregunta.
@@ -262,6 +265,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=167>) · 3 preguntas.
 - [plenos-congreso-senado](<https://constitucion.congreso.es/plenos-congreso-senado>) · 2 preguntas.
 - [GetDocumentByIdServlet](<https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=itSY260XTdpwdKFJbzX0qHbGTFRmxUUA5wIKCPPDJGlBfZ5CPcbQYAa%2BNl3UnYqvE8tgklG0EX7JvcEpFXvhUMid0SoCEtn4p%2BlHwJCETGxJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D>) · 1 pregunta.
+- [TFG__Garca_Daz_David.pdf](<https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf>) · 3 preguntas.
 - [20-presupuesto-base-cero.html](<https://cuadrodemando.unizar.es/TemasCG/Presupuestos_TIPO/20-presupuesto-base-cero.html>) · 1 pregunta.
 - [historia](<https://curia.europa.eu/site/jcms/d2_5100/es/historia>) · 1 pregunta.
 - [el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza](<https://curia.europa.eu/site/jcms/p1_1000085936/en/el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza>) · 1 pregunta.
@@ -406,13 +410,18 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [Unidad 3-Normativa_presupuestaria_y_gestión  _administrativa_y_económica.pdf](<https://formacion.intef.es/tutorizados_2013_2019/pluginfile.php/44065/mod_folder/content/0/Unidad%203-Normativa_presupuestaria_y_gesti%C3%B3n%20%20_administrativa_y_econ%C3%B3mica.pdf?forcedownload=1>) · 2 preguntas.
 - [T.-1.1-Tema-1.pdf](<https://gestiondeestado.com/wp-content/uploads/T.-1.1-Tema-1.pdf>) · 1 pregunta.
 - [fuentes-derecho-administrativo.md](<https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/blob/v7-auditoria-integral-calidad/hoy-estudiamos/fuentes-derecho-administrativo.md>) · 2 preguntas.
+- [Tribunal Constitucional, resolución 6670](<https://hj.tribunalconstitucional.es/ca/Resolucion/Show/6670>) · 2 preguntas.
 - [Tribunal Constitucional, resolución 1963](<https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/1963>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 25221](<https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/25221>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 23437](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23437>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 23557](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23557>) · 2 preguntas.
 - [Tribunal Constitucional, resolución 25602](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/25602>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 26367](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/26367>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 29821](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/29821>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 4632](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/4632>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 6214](<https://hj.tribunalconstitucional.es/es/resolucion/show/6214>) · 4 preguntas.
 - [Tribunal Constitucional, resolución 71](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/71>) · 2 preguntas.
+- [Tribunal Constitucional, resolución 4](<https://hj.tribunalconstitucional.es/HJ/es-ES/Resolucion/Show/SENTENCIA/1981/4>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 76](<https://hj.tribunalconstitucional.es/HJ/es-ES/Resolucion/Show/SENTENCIA/1992/76>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 31455](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/31455>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 32080](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/32080>) · 1 pregunta.
@@ -421,8 +430,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [content](<https://oai.e-spacio.uned.es/server/api/core/bitstreams/35e3ae8f-7449-47b3-b930-6317ffb09e4e/content>) · 9 preguntas.
 - [pdf](<https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29>) · 2 preguntas.
 - [es](<https://op.europa.eu/webpub/com/abc-of-eu-law/es/>) · 2 preguntas.
+- [PyC16_Diaz_Retos.pdf](<https://parlamentoyconstitucion.cortesclm.es/recursos/articulos/PyC16_Diaz_Retos.pdf>) · 4 preguntas.
 - [pdf.jsp](<https://portal.uned.es/Publicaciones/htdocs/pdf.jsp?articulo=6501203CP01A01>) · 2 preguntas.
 - [st11218.es07.pdf](<https://register.consilium.europa.eu/pdf/es/07/st11/st11218.es07.pdf>) · 1 pregunta.
+- [3110](<https://revistas.mjusticia.gob.es/index.php/ADC/article/download/3110/3110>) · 2 preguntas.
 - [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 8 preguntas.
 - [12170](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170>) · 2 preguntas.
 - [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
@@ -442,14 +453,14 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 790 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 828 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
 - [BOE-A-1981-12774](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774>) · 6 preguntas.
 - [BOE-A-1982-11584](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584>) · 2 preguntas.
 - [BOE-A-1982-13818](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-13818>) · 2 preguntas.
-- [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 23 preguntas.
+- [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 26 preguntas.
 - [BOE-A-1983-10613](<https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613>) · 7 preguntas.
 - [BOE-A-1984-17387.](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387.>) · 1 pregunta.
 - [BOE-A-1984-26864](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864>) · 6 preguntas.
@@ -545,6 +556,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
 - [BOE-A-2017-3258](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3258>) · 1 pregunta.
 - [BOE-A-2017-8652](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-8652>) · 2 preguntas.
+- [BOE-A-2019-11910](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11910>) · 2 preguntas.
 - [BOE-A-2019-8644](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-8644>) · 1 pregunta.
 - [BOE-A-2021-13032](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-13032>) · 1 pregunta.
 - [BOE-A-2021-21651](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-21651>) · 10 preguntas.
@@ -627,6 +639,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [GMD-1918-251.pdf](<https://www.boe.es/gazeta/dias/1918/09/08/pdfs/GMD-1918-251.pdf>) · 1 pregunta.
 - [constituciones-flexibles-y-constituciones-rigidas-14](<https://www.cepc.gob.es/publicaciones/monografias/constituciones-flexibles-y-constituciones-rigidas-14>) · 2 preguntas.
 - [15777repne009073.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15777repne009073.pdf>) · 1 pregunta.
+- [15827repne013021.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf>) · 4 preguntas.
+- [25072redc035097.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25072redc035097.pdf>) · 2 preguntas.
+- [25382redc052015.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25382redc052015.pdf>) · 1 pregunta.
 - [count-richard-n.-coudenhove-kalergi-and-the-council-of-europe](<https://www.coe.int/en/web/documents-records-archives-information/count-richard-n.-coudenhove-kalergi-and-the-council-of-europe>) · 1 pregunta.
 - [timeline-1948](<https://www.coe.int/en/web/documents-records-archives-information/timeline-1948>) · 2 preguntas.
 - [busqueda-de-iniciativas](<https://www.congreso.es/ca/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.

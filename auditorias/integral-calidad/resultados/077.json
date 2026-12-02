@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2869,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneiza la notación de los cuatro capítulos y se explica su ubicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#ccuarto CE, título I, capítulos I, III, IV y V | BOE, Constitución Española, capítulo IV del título I, arts. 53 y 54, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "revision1": "El IV comprende los arts. 53 y 54. El I trata españoles y extranjeros, el III principios rectores y el V suspensión.",
+    "revision2": "El capítulo IV comprende las garantías del art. 53 y el Defensor del Pueblo. El I se dedica a españoles y extranjeros, el III a principios rectores y el V a suspensión. Mezclar romanos y ordinales deja la clave como única opción con números romanos.",
+    "huella": "4058acb4c5b152c90a2f944de75a9ec8b81a6408e3f895b6a1c87784ada93f19"
+  },
+  {
+    "id": 2870,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el capítulo sobre suspensión del dedicado a las garantías con alternativas de formato homogéneo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#cquinto CE, título I, capítulos I, II, III y V y art. 55 | BOE, Constitución Española, capítulo V del título I y art. 55, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55",
+    "revision1": "Solo el V contiene el art. 55. El I regula españoles y extranjeros, la sección segunda del II se ocupa de derechos y deberes y el III de principios rectores.",
+    "revision2": "La suspensión se regula en capítulo V, con supuestos colectivos e individuales. El I versa sobre españoles y extranjeros, la sección segunda del capítulo II sobre derechos y deberes de los ciudadanos y el III sobre principios rectores. Una alternativa de nivel de detalle distinto es fácil de descartar.",
+    "huella": "30e0bd5e2370c8932d5aa85d5185ce9607ed29959ede1b5890ac709442efd803"
+  },
+  {
+    "id": 2871,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centra la comparación en el régimen de protección y se sustituyen afirmaciones inverosímiles por regímenes constitucionales próximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 CE, arts. 53.1–3 y 81.1 | BOE, Constitución Española, art. 53.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 y BOE, Constitución Española, art. 81.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81",
+    "revision1": "Los arts. 53.2 y 81.1 establecen amparo y reserva orgánica del desarrollo. La invocación según leyes de desarrollo rige principios rectores, la ausencia de amparo no es aplicable y la reserva reglamentaria contradice la CE.",
+    "revision2": "Preferencia, sumariedad y eventual amparo, junto con reserva orgánica para el desarrollo, identifican la protección reforzada. Ausencia de tutela, exclusiva potestad reglamentaria y requisito universal de edad contradicen el sistema. Las opciones negativas o radicales contrastan con la forma de la clave.",
+    "huella": "af2b4e0b87da3dc41c947d076085bb005ce784322e2b5c0f52f009f2d30aa8b1"
+  },
+  {
+    "id": 2872,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa la supremacía material de la rigidez y de otras garantías constitucionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 CE, arts. 9.1, 9.3, 161.1.a y 163 | https://boe.es/diario_boe/txt.php?id=BOE-A-1997-4604 programa, tema de supremacía de la Constitución | BOE, Constitución Española, art. 9.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 y Eduardo García de Enterría, La Constitución como norma jurídica, Anuario de Derecho Civil, § II.1, repositorio del Ministerio de Justicia, https://revistas.mjusticia.gob.es/index.php/ADC/article/download/3110/3110#page=9",
+    "revision1": "La conformidad de las normas infraconstitucionales con la CE es material. La rigidez regula el cambio del parámetro, la jerarquía entre ley y reglamento es infraconstitucional y la publicidad es garantía distinta.",
+    "revision2": "La superlegalidad material es la primacía de la Constitución respecto del contenido de normas inferiores. Inaplicación por el Gobierno, reforma ordinaria y exclusión de tratados son efectos distintos que el ordenamiento no reconoce como consecuencia de esa primacía.",
+    "huella": "0414a59b1b1d2088b2f030cd6a86b4d1062d98534b79b8a43678fac8f5cbbd90"
+  },
+  {
+    "id": 2873,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisan los efectos de la rigidez constitucional y se ofrecen tres rasgos próximos como alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 CE, arts. 166 a 169 | https://boe.es/biblioteca_juridica/pdf/PUB-DH-2020-184.pdf#page=172 Enciclopedia de Ciencias Morales y Políticas, p. 172 del PDF | BOE, Constitución Española, título X, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y Eduardo García de Enterría, La Constitución como norma jurídica, Anuario de Derecho Civil, § II.1, repositorio del Ministerio de Justicia, https://revistas.mjusticia.gob.es/index.php/ADC/article/download/3110/3110#page=9",
+    "revision1": "Los trámites reforzados del título X caracterizan la rigidez. El parámetro material, la reserva orgánica de materias y la publicación de normas son conceptos distintos.",
+    "revision2": "La dimensión formal se refleja en un procedimiento de reforma constitucional distinto y más rígido que el legislativo ordinario. La Constitución entró en vigor con su publicación y las opciones de rango de los decretos y carácter consuetudinario son fácilmente descartables.",
+    "huella": "748227922315eb0f6b2549b46b5fd87af1c1072ff5b7a9483796bec1e54a091d"
+  },
+  {
+    "id": 2874,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el artículo y se emplean tres categorías constitucionales relacionadas como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 CE, arts. 1.1, 9.3, 53.3 y 103.1 | BOE, Constitución Española, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 y Teresa Freixes Sanjuán y José Carlos Remotti Carbonell, Los valores y principios en la interpretación constitucional, CEPC, apartados III–IV, https://www.cepc.gob.es/sites/default/files/2021-12/25072redc035097.pdf",
+    "revision1": "El art. 1.1 enuncia libertad, justicia, igualdad y pluralismo político como valores superiores. La publicidad y la jerarquía son garantías del 9.3, la descentralización administrativa obedece al 103 y los mandatos sociales se encuentran en el cap. III.",
+    "revision2": "Los valores superiores tienen función orientadora e informadora en la producción e interpretación del Derecho. Las otras opciones describen reglamentos, reparto competencial y medidas territoriales. La clave no debe entenderse como descripción completa y excluyente del valor normativo.",
+    "huella": "e23237a2c5da474792783a5ace7549faba864a69fef70c694c2f5d6354da6390"
+  },
+  {
+    "id": 2875,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el alcance de la afirmación a los principios que configuran el modelo de Estado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 CE, arts. 1, 2, 9 y 137 | BOE, Constitución Española, art. 1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1, BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2, BOE, Constitución Española, art. 9.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 y Teresa Freixes Sanjuán y José Carlos Remotti Carbonell, Los valores y principios en la interpretación constitucional, CEPC, apartados III–IV, https://www.cepc.gob.es/sites/default/files/2021-12/25072redc035097.pdf",
+    "revision1": "Los arts. 1 y 2 configuran la forma política, el carácter social y democrático y la unidad con autonomía. El 137 aplica la autonomía territorial. Las tres opciones que reducen su alcance a trámites parlamentarios, relaciones privadas o declaraciones sin fuerza jurídica no describen esos efectos.",
+    "revision2": "Los principios constitucionales fundamentan instituciones y orientan el funcionamiento estatal. No son exclusivos del procedimiento parlamentario ni de las relaciones privadas y vinculan jurídicamente. La clave usa «organización» y «organizativa» de forma redundante.",
+    "huella": "5b229334ab087c548bb8aaeeeddcb5e2a715d8b19053c52bbfc4fddab016f991"
+  },
+  {
+    "id": 2876,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la referencia genérica al temario por una distinción entre rasgos del propio Estado constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 CE, arts. 1.1, 9.2, 23.1, 41 y 117.1 | BOE, Constitución Española, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1, BOE, Constitución Española, art. 9.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9, BOE, Constitución Española, art. 41, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a41 y BOE, Constitución Española, art. 43.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43",
+    "revision1": "El régimen público de Seguridad Social del 41 es una manifestación social. La tutela judicial y los jueces independientes expresan Estado de Derecho, el sufragio periódico la democracia y la sucesión hereditaria la monarquía.",
+    "revision2": "El Estado social se expresa, entre otros mandatos, en igualdad efectiva, Seguridad Social pública y organización de la salud. Las alternativas contrarias a pensiones públicas, asistencia general y reducción de desigualdad son demasiado extremas.",
+    "huella": "a7931d05d65941d326fd7e69ee6dd5b07c25d5733f203b534fed80ea4ff804d8"
+  },
+  {
+    "id": 2877,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mejora la plausibilidad mediante alternativas que restringen indebidamente la participación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23 CE, arts. 1.2 y 23.1 | BOE, Constitución Española, art. 1.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 y BOE, Constitución Española, art. 23.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23",
+    "revision1": "La participación en asuntos públicos puede ser directa o por representantes libremente elegidos en elecciones periódicas. Las alternativas limitan una de las dos modalidades, restringen sufragio o sustituyen elección por designación.",
+    "revision2": "El derecho de participación constitucional abarca el ejercicio directo y el representativo por representantes libremente elegidos en elecciones periódicas por sufragio universal. Ni la Corona ni una designación administrativa sustituyen a los electores y la participación no se reserva a partidos mayoritarios.",
+    "huella": "8396f588e877b566e984d0f5c4c3562a5de0191d5bdf0163fd70a3e435db4cd0"
+  },
+  {
+    "id": 2878,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utilizan rasgos constitucionales reales de otras dimensiones del Estado para comprobar la distinción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 CE, arts. 1.1, 9.1, 9.2, 23.1 y 56.1 | BOE, Constitución Española, art. 9.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 y BOE, Constitución Española, art. 106.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a106",
+    "revision1": "La sujeción jurídica de los poderes públicos define la dimensión preguntada. Participación política, igualdad material y jefatura de la Corona apuntan a democracia, Estado social y forma política.",
+    "revision2": "Los poderes públicos se sujetan a la Constitución y al resto del ordenamiento. Control judicial, responsabilidad pública y sujeción de actos a la ley son garantías coherentes con esa característica. Las alternativas actuales niegan cada garantía de forma rotunda.",
+    "huella": "a597d9e84b9ce9dd1594caa83051c708c0846343bfcb78abb292dd4d6534258b"
+  },
+  {
+    "id": 2879,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la institución incompatible sin anticipar en el enunciado los tres rasgos constitucionales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 CE, arts. 1.1, 1.3, 2, 99 y título VIII | BOE, Constitución Española, art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1, BOE, Constitución Española, art. 1.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1, BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2, BOE, Constitución Española, art. 99, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 y BOE, Constitución Española, art. 137, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
+    "revision1": "Las tres fórmulas restantes se justifican por los arts. 1.1, 1.3 y 2 con título VIII. En el art. 99 el Congreso otorga confianza al candidato y el Rey lo nombra.",
+    "revision2": "La Presidencia del Gobierno recibe la confianza del Congreso. Estado social y democrático de Derecho y monarquía parlamentaria están expresamente proclamados, y los arts. 2 y 137 sustentan el modelo autonómico. «Tres grandes principios» es una agrupación expositiva, no un listado constitucional denominado así.",
+    "huella": "6c3e8802d27edbacc3f9caa037487ade94ce5fdf17e289aee7351c8ed28c1c61"
+  },
+  {
+    "id": 2880,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la diferencia con el control del Gobierno, el refrendo y las funciones de las Cortes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 CE, arts. 1.3, 56, 64, 66, 97, 99, 108 y 113 | https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf#page=14 CEPC, La Monarquía parlamentaria actual española, pp. 30–34 | Francisco Javier Díaz Revorio, Los retos de la monarquía parlamentaria en España, Parlamento y Constitución núm. 16, § 2, publicación de las Cortes de Castilla-La Mancha, https://parlamentoyconstitucion.cortesclm.es/recursos/articulos/PyC16_Diaz_Retos.pdf#page=5 y BOE, Constitución Española, art. 97, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 y BOE, STC 98/2019, FJ 3.a, https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11910",
+    "revision1": "El Gobierno dirige la política según el art. 97 y las Cortes legislan y controlan según el 66. El Rey conserva la jefatura y funciones del 56, pero las propuestas de dirección general por la Corona, supresión de la jefatura o exclusión del Parlamento contradicen el modelo.",
+    "revision2": "En la tipología histórica, la monarquía constitucional clásica puede conservar potestad política efectiva en el monarca. En la parlamentaria no dirige la política, que corresponde al Gobierno bajo controles parlamentarios. No desaparecen jefatura ni tareas políticas del Parlamento. Otras tipologías usan «constitucional» como género.",
+    "huella": "c3098a4751c9a29d40aea56ad63e04bf3c2507e6d4c61d97de14e138e746e005"
+  },
+  {
+    "id": 2881,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisan el ámbito español y las funciones expresamente atribuidas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 CE, arts. 1.3 y 56–57 | BOE, Constitución Española, art. 56, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 y BOE, Constitución Española, art. 57.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+    "revision1": "La Corona es hereditaria y el Rey es jefe del Estado. Las otras opciones la hacen rotatoria, confunden jefatura del Estado y de Gobierno o introducen elección parlamentaria del monarca.",
+    "revision2": "En España el Rey ocupa la Jefatura del Estado y la Corona es hereditaria. No la ejercen las Cámaras por turnos, no corresponde al presidente del Gobierno ni se elige un presidente como jefe del Estado. El enunciado genérico excede la fuente y abarcaría otras monarquías parlamentarias.",
+    "huella": "91d8b8af4d9681310dd42e03ff568c7f4a44c882aa79af301742dcaac029ec63"
+  },
+  {
+    "id": 2882,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la responsabilidad política solidaria del control parlamentario general.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 CE, arts. 66.2, 108 y 113.1 | BOE, Constitución Española, art. 108, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108",
+    "revision1": "La responsabilidad solidaria se exige ante el Congreso. Aunque ambas Cámaras ejercen control parlamentario, el Senado y la reunión conjunta no reciben esa responsabilidad. El Tribunal Constitucional ejerce jurisdicción constitucional.",
+    "revision2": "La gestión política del Gobierno genera responsabilidad solidaria ante el Congreso. Senado, reunión conjunta de Cortes y Tribunal Constitucional son órganos distintos. El Senado también tiene funciones de control, que hacen plausible el distractor sin hacerlo verdadero.",
+    "huella": "359646e2e0b4e558c5a3f89844e9f79350b9f9e193f59d1686b21d98899bc996"
+  },
+  {
+    "id": 2883,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen alternativas ajenas al control político por instrumentos parlamentarios próximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 CE, arts. 99 y 111–114 | BOE, Constitución Española, art. 113.1–2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 y BOE, Constitución Española, art. 114.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a114",
+    "revision1": "La moción de censura exige mayoría absoluta e incluye candidato. La cuestión de confianza la plantea el Presidente con mayoría simple, la investidura otorga confianza a un candidato y la interpelación puede dar lugar a una moción de posición política.",
+    "revision2": "La censura constructiva exige mayoría absoluta e incluye candidato a la Presidencia. Alzada, cuestión de inconstitucionalidad e iniciativa legislativa popular son institutos de finalidades ajenas, por lo que la clave destaca de inmediato.",
+    "huella": "aff520807a436d09e992fedb5d8503de9b61b52ace1531361d1d384af5b4598c"
+  },
+  {
+    "id": 2884,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan las tareas de dirección política mediante pares que describen ambas formas históricas.",
+    "fuente": "https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf#page=14 CEPC, La Monarquía parlamentaria actual española, pp. 20–22 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 CE, arts. 56, 64 y 97 | Francisco Javier Díaz Revorio, Los retos de la monarquía parlamentaria en España, Parlamento y Constitución núm. 16, § 2, publicación de las Cortes de Castilla-La Mancha, https://parlamentoyconstitucion.cortesclm.es/recursos/articulos/PyC16_Diaz_Retos.pdf#page=5 y BOE, Constitución Española, art. 97, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 y BOE, STC 98/2019, FJ 3.a, https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11910",
+    "revision1": "La clasificación distingue concentración del poder en la absoluta y Gobierno políticamente responsable en la parlamentaria. Las otras opciones trasladan al monarca la potestad legislativa o contradicen la evolución histórica.",
+    "revision2": "El modelo absoluto se caracteriza por concentración de poderes y el parlamentario por ausencia de dirección política en el Rey. El sufragio invertido, la potestad unilateral de legislar en el parlamentarismo y las funciones sólo simbólicas en el absolutismo contradicen los modelos. Las cuatro alternativas no tienen estructura comparativa uniforme.",
+    "huella": "e27219e1bb26228634f1bfbdafef64496e8b581a22981f8701776cf41ebc2516"
+  },
+  {
+    "id": 2885,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cita la tipología concreta y se emplean conceptos propios de otros modelos de jefatura.",
+    "fuente": "https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf#page=14 CEPC, La Monarquía parlamentaria actual española, p. 20, clasificación de Biscaretti di Ruffia | Francisco Javier Díaz Revorio, Los retos de la monarquía parlamentaria en España, Parlamento y Constitución núm. 16, § 2, publicación de las Cortes de Castilla-La Mancha, https://parlamentoyconstitucion.cortesclm.es/recursos/articulos/PyC16_Diaz_Retos.pdf#page=5",
+    "revision1": "La presunción residual pertenece a la monarquía limitada en sentido estricto. Poderes tasados es la categoría constitucional estricta, elección es republicana y confianza parlamentaria corresponde al modelo parlamentario.",
+    "revision2": "La hipótesis del monarca con poderes generales y del Parlamento con poderes atribuidos corresponde a la monarquía limitada en la tipología citada. La regla de poderes regios sólo atribuidos corresponde al modelo constitucional de esa tipología. Control europeo y elección popular pertenecen a clasificaciones ajenas.",
+    "huella": "7aeec824854c13c693f7609d3d2a7193e45ed5c9e313e4a6194d4ef0a602a3f5"
+  },
+  {
+    "id": 2886,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el sentido estricto del término histórico y se usa un distractor de otro modelo próximo.",
+    "fuente": "https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf#page=14 CEPC, La Monarquía parlamentaria actual española, p. 20, clasificación de Biscaretti di Ruffia | Francisco Javier Díaz Revorio, Los retos de la monarquía parlamentaria en España, Parlamento y Constitución núm. 16, § 2, publicación de las Cortes de Castilla-La Mancha, https://parlamentoyconstitucion.cortesclm.es/recursos/articulos/PyC16_Diaz_Retos.pdf#page=5",
+    "revision1": "La competencia del Rey se determina por atribución positiva. Los poderes residuales pertenecen a la limitada, la supresión de las Cortes no es requisito y la elección de la jefatura no define monarquía constitucional.",
+    "revision2": "La monarquía constitucional de la clasificación analizada reserva los poderes generales al Parlamento y atribuye al monarca competencias específicas. Los poderes residuales regios son propios de la limitada. No desaparecen ni Cortes ni jefe del Estado.",
+    "huella": "ebdf08384740a8a774cb4072aa8c39816e0e3d311dc51c5f9453ad56fa6113ed"
+  },
+  {
+    "id": 2887,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el fundamento estatutario de la distinción doctrinal y se precisa la subordinación constitucional de los estatutos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 CE, arts. 2, 137, 147, 149 y título X | https://hj.tribunalconstitucional.es/ca/Resolucion/Show/6670 STC 31/2010, FJ 3 | BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2, BOE, Constitución Española, art. 147, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 y Eduardo García de Enterría, Los fundamentos constitucionales del Estado, § I.4.C, CEPC, https://www.cepc.gob.es/sites/default/files/2021-12/25382redc052015.pdf#page=7",
+    "revision1": "Las CCAA tienen potestades legislativas estatutarias, subordinadas al marco constitucional, y carecen de soberanía propia. La comparación con el federalismo clásico es descriptiva y no parte dispositiva de la sentencia. El art. 2 reconoce autonomía.",
+    "revision2": "La doctrina consultada describe una forma compuesta propia y explica la función de la Constitución y los Estatutos en la delimitación de competencias, frente al modelo federal que analiza. Las comunidades gozan de autonomía y potestades legislativas, pero no de soberanía propia. La clave actual repite el no encaje sin aportar una razón.",
+    "huella": "9897689f41b051ca34d40851549ecb42353fcd81773e5dd8e818a000554fe90d"
+  },
+  {
+    "id": 2888,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el precepto y se incorporan términos territoriales cercanos sin introducir otra tríada válida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 CE, arts. 1.2, 2, 137 y 138.1 | BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 y Tribunal Constitucional, STC 247/2007, FJ 4 y 13, https://hj.tribunalconstitucional.es/es/resolucion/show/6214",
+    "revision1": "El art. 2 combina unidad, autonomía y solidaridad. La soberanía aparece en el 1.2, la descentralización administrativa en el 103.1 y la coordinación aparece en normas específicas, no como término de la tríada.",
+    "revision2": "El art. 2 reúne la unidad, el derecho a la autonomía y la solidaridad. Soberanía, independencia y confederación forman otro modelo. Centralización, tutela y jerarquía se apartan de la autonomía. Secesión y cooperación obligatoria no son los principios que enumera el artículo.",
+    "huella": "6dc08ced1596e38d4552d1aab99886d09cae039b9dd8f8ca4f4927ac601b9c57"
+  },
+  {
+    "id": 2889,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la fórmula al tribunal y se explica su alcance sobre el reparto territorial de poder.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 CE, arts. 1.2, 2 y 137 | https://hj.tribunalconstitucional.es/HJ/es-ES/Resolucion/Show/SENTENCIA/1981/4 STC 4/1981, FJ 3 | BOE, Constitución Española, art. 1.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1, BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 y Tribunal Constitucional, STC 247/2007, FJ 4 y 13, https://hj.tribunalconstitucional.es/es/resolucion/show/6214",
+    "revision1": "El FJ 3 caracteriza la autonomía como poder limitado inserto en la unidad. Las tres alternativas atribuyen soberanía propia, desplazan al titular del art. 1.2 o admiten convertir unilateralmente la autonomía en soberanía.",
+    "revision2": "La doctrina constitucional distingue el poder autonómico limitado y ejercido dentro de la unidad del Estado de la soberanía nacional. Estatuto constituyente soberano, sustitución de la soberanía nacional y decisión libre de la condición estatal contradicen esa distinción.",
+    "huella": "10c2072f16c4765c469d2d0cb83440d5d8cd963c147cfd56ab1a6e6b2741d3f4"
+  },
+  {
+    "id": 2890,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la jerarquía abstracta de principios y se pregunta por el fundamento que declara el artículo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2 CE, art. 2 | BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2",
+    "revision1": "El art. 2 enuncia la unidad de la Nación como fundamento. Ni simetría competencial, ni autodeterminación, ni número de comunidades figuran como fundamentos en el precepto.",
+    "revision2": "La unidad de la Nación española se formula como fundamento constitucional. La CE admite diversidad competencial y no consagra autodeterminación regional ni un número fijo de comunidades. «Prevalece como base» puede sugerir una jerarquía simple que no recoge la relación entre unidad, autonomía y solidaridad.",
+    "huella": "ddf6325e29767524e9916319dca827ae0ae37a9c26a0aee9ff4e791b7b6af07d"
+  },
+  {
+    "id": 2891,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aborda la relación entre Constitución, ordenamientos territoriales y distribución de competencias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 CE, arts. 9.1, 137, 147.1 y 149.3 | https://hj.tribunalconstitucional.es/ca/Resolucion/Show/6670 STC 31/2010, FJ 3 | BOE, Constitución Española, art. 9.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9, BOE, Constitución Española, art. 137, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 y Tribunal Constitucional, STC 247/2007, FJ 4 y 13, https://hj.tribunalconstitucional.es/es/resolucion/show/6214",
+    "revision1": "La sujeción común procede del art. 9.1. El reparto de competencias no permite que leyes o reglamentos ocupen el lugar de la Constitución y una ordenanza no puede desplazar leyes.",
+    "revision2": "La autonomía de las organizaciones territoriales se ejerce dentro de un marco constitucional común. Una ordenanza no deroga leyes. Los reglamentos autonómicos no prevalecen siempre sobre la ley estatal y resulta ajena una constitución autonómica superior.",
+    "huella": "efcb5010d503732061471190162c053a88546d436894a977950238d6d0f366b9"
+  },
+  {
+    "id": 2892,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica expresamente la sentencia y se explica la convivencia entre unidad de mercado y diversidad de competencias.",
+    "fuente": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/4632 STC 96/2002, FJ 11 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a139 CE, arts. 2 y 139.2 | Tribunal Constitucional, STC 149/2023, doctrina de unidad del orden económico nacional y remisión a STC 1/1982, FJ 1, https://hj.tribunalconstitucional.es/es/Resolucion/Show/29821",
+    "revision1": "El FJ 11 caracteriza la unidad de mercado como manifestación de un solo orden económico. Diversidad autonómica y tributos diferentes dentro del marco constitucional son compatibles con ella. Un orden segmentado territorialmente contradice su alcance.",
+    "revision2": "La unidad del orden económico nacional permite la diversidad normativa sin fragmentación del mercado. No excluye competencias económicas territoriales, no obliga a tributos idénticos y no admite monedas autonómicas. Este último distractor es demasiado ajeno a la cuestión competencial.",
+    "huella": "2236cdb16be1e92c0bf95c26f556b16b7045ab57203ea0b472aef78b9fb93d29"
+  },
+  {
+    "id": 2893,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ancla el rasgo doctrinal en la iniciativa ordinaria de acceso al autogobierno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a143 CE, arts. 143.1–2 y 144.c | https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf#page=13 García Díaz, p. 12, cita de Entrena Cuesta, Comentarios al artículo 2 (1980) | Universidad de Jaén, García Díaz, trabajo sobre el Estado autonómico, § 3.1 y nota 7, que reproduce clasif. de Rafael Entrena Cuesta, Comentarios al artículo 2 (1980), https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf#page=13 y BOE, Constitución Española, art. 143, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a143, BOE, Constitución Española, art. 144, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a144",
+    "revision1": "La voluntariedad se concreta en que los sujetos territoriales pueden promover el acceso. El 144.c admite sustitución de iniciativa. La aprobación superior no crea jerarquía, los entes carecen de soberanía y la iniciativa fallida puede reiterarse tras el plazo constitucional.",
+    "revision2": "La enumeración reproducida con referencia precisa a Entrena Cuesta incluye voluntariedad en el ejercicio, generalidad, igualdad, progresividad y diversidad. Ni dependencia jerárquica ni soberanía aparecen. Irreversibilidad absoluta no figura en esa relación.",
+    "huella": "5233feba5fbe9f4d742770b2fd85dbff5790f7f6bdb590b97a862337d1d28d86"
+  },
+  {
+    "id": 2894,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se traduce la categoría doctrinal a la ampliación sucesiva de competencias en el marco constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148 CE, arts. 148.2, 149 y 151.1 | https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf#page=13 García Díaz, p. 12, clasificación citada de Entrena Cuesta | Universidad de Jaén, García Díaz, trabajo sobre el Estado autonómico, § 3.1 y nota 7, que reproduce clasif. de Rafael Entrena Cuesta, Comentarios al artículo 2 (1980), https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf#page=13 y BOE, Constitución Española, art. 148.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148",
+    "revision1": "La ampliación gradual del art. 148.2 mediante reforma estatutaria es ejemplo de progresividad. Las alternativas convierten el plazo en caducidad, la autonomía en soberanía o la reforma en anualidad obligatoria.",
+    "revision2": "Progresividad en la integración significa desarrollo gradual. Los cinco años del art. 148.2 abren una posibilidad de ampliar competencias, no agotan el ejercicio de la autonomía. Aumento unilateral de soberanía y reforma estatutaria anual tampoco corresponden.",
+    "huella": "e420c43645266fa303a29af913c83c65252b0236fbdfa858149dc063e9c797fb"
+  },
+  {
+    "id": 2895,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta el rasgo doctrinal en la regulación de las instituciones por los respectivos estatutos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 CE, arts. 138.2, 147.2.c y 152.1 | https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf#page=13 García Díaz, p. 12, clasificación citada de Entrena Cuesta | Universidad de Jaén, García Díaz, trabajo sobre el Estado autonómico, § 3.1 y nota 7, que reproduce clasif. de Rafael Entrena Cuesta, Comentarios al artículo 2 (1980), https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf#page=13 y BOE, Constitución Española, art. 138.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a138, BOE, Constitución Española, art. 147.2.c, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 y Tribunal Constitucional, STC 247/2007, FJ 4 y 13, https://hj.tribunalconstitucional.es/es/resolucion/show/6214",
+    "revision1": "El 147.2.c remite a cada estatuto las instituciones propias. Esa diversidad no implica poder constituyente, privilegios ni estatutos idénticos. Existen condiciones constitucionales comunes.",
+    "revision2": "La diversidad admite configuraciones institucionales diferenciadas en los Estatutos. Singularidad prohibida y Estatutos idénticos niegan el propio rasgo, y el poder constituyente propio no sigue de la autonomía. La diversidad no habilita privilegios económicos o sociales.",
+    "huella": "c301f534af73569b9d21014cde1db20b9ab48fededee5f6567f8393b244dcc53"
+  },
+  {
+    "id": 2896,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula solidaridad con el equilibrio económico y el Fondo de Compensación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a138 CE, arts. 2, 138 y 158.2 | BOE, Constitución Española, art. 2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2, BOE, Constitución Española, art. 138, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a138, BOE, Constitución Española, art. 158.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a158",
+    "revision1": "El art. 2 establece solidaridad entre nacionalidades y regiones. El 138.1 la conecta con el equilibrio y el 158.2 prevé transferencias con finalidad territorial. No exige uniformidad ni independencia económica.",
+    "revision2": "Solidaridad implica atender el equilibrio económico adecuado y justo, con el Fondo de Compensación como instrumento. La prohibición de redistribución, independencia económica y uniformidad institucional son incompatibles con su finalidad. La clave repite la raíz del principio sin describirlo.",
+    "huella": "4a9b02e2585b25b5a80f91d755ff9e270405467f6a9a8c1ca99a3ee7a2db3b51"
+  },
+  {
+    "id": 2897,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen titulares y vías de ejercicio de la iniciativa de reforma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 CE, arts. 166 y 87.1–2 | BOE, Constitución Española, art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y BOE, Constitución Española, art. 87.1–2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87",
+    "revision1": "La remisión incluye Gobierno, ambas Cámaras y asambleas autonómicas en sus términos. Excluye iniciativa popular, municipal y regia. La restricción a una sola cámara sería incorrecta.",
+    "revision2": "Gobierno y Cámaras tienen iniciativa. Las asambleas autonómicas pueden pedir proyecto al Gobierno o elevar proposición a la Mesa del Congreso. Ni los ayuntamientos ni el Rey disponen de la iniciativa y la popular queda fuera. La opción correcta es la única enumeración institucional completa.",
+    "huella": "46bdd29d4b4a21251068ff1edc70fefb0685d5cfb5f67b63d2424e1c534b957a"
+  },
+  {
+    "id": 2898,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen formulaciones absolutas por explicaciones alternativas que someten a contraste los preceptos del título X.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 CE, arts. 87.1–3 y 166–169 | BOE, Constitución Española, art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y BOE, Constitución Española, art. 87.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87",
+    "revision1": "El art. 166 deja fuera el apartado 87.3 donde se regula la iniciativa popular. El 168 regula aprobación y disolución, el 167.3 referéndum de ratificación y el 169 prohibición temporal, materias diferentes.",
+    "revision2": "El art. 166 remite a los apartados 1 y 2, por lo que deja fuera la iniciativa popular del 87.3. La disolución opera en la vía agravada tras aprobar el principio, el referéndum ratificatorio no es consultivo y el 169 impone límites temporales.",
+    "huella": "91aa11c062ba6cb451975d487b186bf51673107937cdb3ede8dc5bb45e39736a"
+  },
+  {
+    "id": 2899,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustenta la iniciativa autonómica en el órgano y las dos vías que identifica la remisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 CE, arts. 166 y 87.2 | BOE, Constitución Española, art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y BOE, Constitución Española, art. 87.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87",
+    "revision1": "La asamblea autonómica puede solicitar proyecto o remitir proposición. El 87.2 no atribuye estas dos facultades al ejecutivo, la diputación provincial ni al órgano consultivo autonómico.",
+    "revision2": "La asamblea autonómica es el órgano legitimado para impulsar la reforma en las dos vías del art. 87.2. Diputación, órgano consultivo y Tribunal Superior no tienen esa competencia. «Mediante referéndum» añade una señal innecesaria a un solo distractor.",
+    "huella": "79e560d1e1da427187a2e6060d9b11ddab973246f6c4f7a29c4c401be116d4a4"
+  },
+  {
+    "id": 2900,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el procedimiento ordinario y se ofrecen combinaciones de firmas cercanas al umbral reglamentario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art146 Reglamento del Congreso, art. 146.1, redacción de la reforma de 22 de julio de 2025 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 CE, arts. 166 y 167 | BOE, Reglamento del Congreso de los Diputados, art. 146.1, https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art146 y BOE, Constitución Española, art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166",
+    "revision1": "Las dos vías previstas son dos grupos o una quinta parte de miembros. Un grupo, una décima parte y un solo diputado no satisfacen ninguna vía por sí solos.",
+    "revision2": "La iniciativa de proposición puede suscribirse por dos grupos o una quinta parte de miembros de la Cámara. Un diputado, el Defensor del Pueblo o una comisión ministerial no satisfacen la vía reglamentaria. Los dos últimos son manifiestamente ajenos a la iniciativa parlamentaria.",
+    "huella": "c835b61b72ffde4c82becd303fbe8fe86284d6aff1a53c884b7c8da041d448b1"
+  },
+  {
+    "id": 2901,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utilizan alternativas de revisión parcial de partes no incluidas en la protección del artículo 168.1.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, arts. 167 y 168.1 | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "La revisión total activa por sí sola el 168. El título VII, el art. 31 y una disposición adicional fiscal, considerados aisladamente, siguen la vía del 167.",
+    "revision2": "La revisión total inicia el procedimiento agravado. Una modificación aislada del título VII, del art. 31 o de una disposición adicional fiscal no está en la lista protegida. Los tres distractores son parciales, por lo que su estructura uniforme deja que la clave destaque por ser la única «total».",
+    "huella": "170d2ffcbabaec25e403b9268bc328a57b38d26ebe84b3624b8853747c6c1277"
+  },
+  {
+    "id": 2902,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la premisa a una reforma que solo modifica el ámbito indicado por cada alternativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, arts. 167 y 168.1 | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "De las cuatro partes enumeradas, solo el título preliminar está protegido. Títulos VII y VIII y disposiciones transitorias no figuran en la lista, bajo la condición de no afectar otras partes.",
+    "revision2": "El título preliminar está íntegramente dentro del ámbito del artículo. El VIII, el VII y una transitoria aislada no figuran en la lista. Los tres distractores llevan fórmulas excluyentes ausentes en la clave.",
+    "huella": "be97b43bf387767a4d64b86be441df871ba688b1a754ecdf92b268b28933ba56"
+  },
+  {
+    "id": 2903,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se completa la pregunta y se contraponen vías de reforma con distractores de rango y trámite próximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 CE, arts. 167 y 168.1 | BOE, Constitución Española, art. 167, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 y BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "La modificación aislada de la sección segunda queda fuera de las materias protegidas por el 168. La ley orgánica no modifica la CE, la revisión agravada no procede y no hay referéndum obligatorio previo.",
+    "revision2": "La sección segunda del capítulo II queda fuera de las áreas de aplicación expresa del art. 168 y su reforma aislada sigue la vía ordinaria. Una ley orgánica no modifica el texto constitucional y el referéndum ordinario, cuando se solicita, es posterior a la aprobación.",
+    "huella": "a1dd43f32ac83f40b3c6bedb4e97a4e8dd3cf2da8500c36b4a7b6df0d454b645"
+  },
+  {
+    "id": 2904,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se convierten los distractores en reformas parciales de otras partes del mismo título para comprobar el alcance de la protección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, título I capítulos I a V y art. 168.1 | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 y BOE, Constitución Española, sección primera del capítulo II del título I, arts. 15 a 29, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15",
+    "revision1": "La primera sección comprende arts. 15 a 29 y figura en el 168.1. Los capítulos I, III y IV no quedan protegidos por sí solos.",
+    "revision2": "El art. 168 protege la sección primera de los derechos fundamentales. El capítulo III no activa por sí solo esa vía. Una ley laboral ordinaria y una ley sobre derechos quedan fuera de una pregunta sobre reforma constitucional, por lo que son distractores débiles.",
+    "huella": "0584f05854130d03efda322f1ee7366104eed4a8a4591bbe5d1fc25ca2c4abcf"
+  },
+  {
+    "id": 2905,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la materia de la Corona y se distinguen procedimientos y clases de norma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, título II y arts. 167–168 | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "El título II está expresamente protegido. La vía ordinaria no procede, y ni decreto legislativo ni ley orgánica pueden reformar el texto constitucional.",
+    "revision2": "El título II, sobre la Corona, está incluido expresamente. La vía ordinaria se descarta y ni un decreto legislativo ni una ley orgánica ordinaria reforman la Constitución. Los dos últimos repiten la misma confusión.",
+    "huella": "c0a413c607550581346300765f843c67a8a9e30e72932fee98130893235ec612"
+  },
+  {
+    "id": 2906,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen aprobación inicial, disolución, ratificación de nuevas Cámaras y referéndum.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, art. 168.1–3 | https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art147 Reglamento del Congreso, art. 147.2–3 | BOE, Constitución Española, art. 168.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "La disolución sigue inmediatamente a la aprobación del principio por dos tercios en cada Cámara. Una décima parte remite a otro procedimiento; referéndum y ratificación son posteriores y la iniciativa es anterior.",
+    "revision2": "La disolución sigue de inmediato a la aprobación del principio por dos tercios de cada Cámara. La décima parte es un umbral de solicitud de referéndum en la vía ordinaria. El referéndum final es posterior y no se disuelven las Cortes antes de la propuesta.",
+    "huella": "b12a64e5f0e2a9c8bca785bd8a64207ac92e22d3c299318a28c20bcd1c837347"
+  },
+  {
+    "id": 2907,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota el primer trámite a la secuencia del procedimiento constitucional y se usan sus fases posteriores como alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, art. 168.2–3 | https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art147 Reglamento del Congreso, art. 147.4–6 | BOE, Constitución Española, art. 168.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "Una vez constituidas las nuevas Cortes, primero ratifican la decisión anterior. Después estudian y aprueban el texto antes del referéndum; la Constitución no exige autorización del Gobierno.",
+    "revision2": "Las nuevas Cámaras ratifican la decisión y proceden luego al estudio del texto. No existe obligación de reproducir la Ponencia de siete del proceso constituyente ni de pedir dictamen vinculante al Gobierno. El referéndum llega tras aprobar la reforma.",
+    "huella": "ffacb5aba9bcd47c79ea1f5a0d87fbba118e3f4875d38fe9fc7ead237264e796"
+  },
+  {
+    "id": 2908,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara la votación final agravada con las mayorías de la vía ordinaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 CE, arts. 167.1–2 y 168.2–3 | BOE, Constitución Española, art. 168.2–3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "El nuevo texto exige dos tercios de cada Cámara. Tres quintos en ambas y dos tercios en el Congreso con mayoría absoluta en el Senado son reglas del 167. La mayoría absoluta en ambas no basta.",
+    "revision2": "Se requiere mayoría de dos tercios en cada Cámara. Mitades reforzadas y votación exclusiva del Senado son falsas. El referéndum obligatorio posterior es otro requisito, ajeno a la mayoría parlamentaria que evalúan todas las opciones.",
+    "huella": "8a3aba1c747c1ca9f4675a26ab53fc398c224cf05738fcca401a570c8ad6922b"
+  }
+]
