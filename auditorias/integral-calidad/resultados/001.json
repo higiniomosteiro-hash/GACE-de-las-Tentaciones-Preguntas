@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La composición legal se pregunta como cifra y las tres cantidades alternativas están próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aquinto — LOTC, art. 5. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "La CE fija 12 puestos y la LOTC los califica de magistrados. Ni 11 ni 13 ni 14 coincide con esa composición. La explicación reparte correctamente las propuestas y distingue el nombramiento.",
+    "revision2": "Los números 11, 13 y 14 rodean la cifra legal de 12 con idéntico formato. El desglose de las cuatro propuestas explica el total.",
+    "huella": "67a723fa6f7bdffae33257750fdc6b6de7f0acb754d8221a5f5fe197846c71fc"
+  },
+  {
+    "id": 2,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La solución era la única del año inmediatamente posterior a la Constitución. Los nuevos distractores corresponden a leyes orgánicas del mismo año.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 — LOTC, denominación y ficha BOE. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708 — rúbrica LO 1/1979. https://www.boe.es/eli/es/lo/1979/12/18/3 — rúbrica LO 3/1979. https://www.boe.es/eli/es/lo/1979/12/18/4 — rúbrica LO 4/1979. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC, encabezamiento y art. 1). https://www.boe.es/eli/es/lo/1985/01/18/1/con (objeto); https://www.boe.es/eli/es/lo/1981/04/06/3 (título); https://www.boe.es/eli/es/lo/1985/07/01/6 (título).",
+    "revision1": "El encabezamiento del BOE identifica la LO 2/1979 como norma del Tribunal. Las alternativas del mismo año son la ley penitenciaria y dos estatutos de autonomía. La fecha de la ley y la de publicación que recoge la explicación se distinguen en la ficha.",
+    "revision2": "Las cuatro referencias tienen el mismo aspecto. La LO 1/1985 regula un aspecto del personal y por eso funciona como distractor cercano si se precisa que se busca la ley orgánica prevista en el art. 165 CE. Las LO 3/1981 y 6/1985 corresponden al Defensor del Pueblo y al Poder Judicial.",
+    "huella": "080c99b5567f15965b577ab00a654f6ce9b04970603142ff98c125d1105f70fc"
+  },
+  {
+    "id": 3,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado identifica al Congreso y las opciones tienen el mismo formato y magnitud.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "El Congreso propone cuatro de los doce. Dos corresponde al Gobierno o al CGPJ. Tres y cinco son cantidades posibles en abstracto, descartadas por la distribución constitucional. La explicación acierta también con la mayoría.",
+    "revision2": "La propuesta del Congreso es de cuatro. Dos reproduce la cuota del Gobierno y el CGPJ y tres y cinco son recuentos próximos que no reciben apoyo del artículo.",
+    "huella": "83b997c5541cc8c833a09bcd3e374c50e4a18abfa8b0eccb33391e5ee39d50dc"
+  },
+  {
+    "id": 4,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La opción de 1980 se descartaba a partir del número 2/1979 en el enunciado. Las nuevas fechas pertenecen a octubre de 1979.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 — LOTC, denominación y ficha de publicación y entrada en vigor. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (LOTC, encabezamiento y firma).",
+    "revision1": "El encabezamiento fecha la ley el 3 de octubre. La ficha distingue 5 de octubre como publicación y 25 como entrada en vigor. El 4 no coincide con esas fechas y todas las opciones comparten formato.",
+    "revision2": "La fecha del encabezamiento es 3 de octubre de 1979 y el BOE es del 5. Los días 2 y 4 y el cambio a 1980 prueban el recuerdo de la fecha en una sola escala.",
+    "huella": "fd1493663b9a2b741ea50c936242afc9c3247240a88635cc055123358ce95ab9"
+  },
+  {
+    "id": 5,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El número de candidatos del Senado se pregunta entre cuatro cantidades breves y próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "El art. 159.1 iguala al Senado y al Congreso en cupo de cuatro y mayoría de tres quintos. Dos es el cupo de otros proponentes, tres y cinco no resultan del precepto. La explicación mantiene separados los cuatro órganos.",
+    "revision2": "El Senado tiene la misma cuota que el Congreso. Dos pertenece a otros proponentes, tres y cinco quedarían entre repartos numéricamente verosímiles. Ninguna opción incluye un rasgo editorial especial.",
+    "huella": "ef9ceb401226475182d27e8b751f8bff1dce2745c320b8a61f264592cab7c850"
+  },
+  {
+    "id": 6,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Todos los distractores son títulos constitucionales reales cercanos por número o contenido.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tix — Constitución, título IX, arts. 159 a 165. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tix (CE, título IX).",
+    "revision1": "El título IX lleva la rúbrica del Tribunal Constitucional. El VI es Poder Judicial, el VIII organización territorial y el X reforma constitucional. La enumeración de materias del título IX en la explicación coincide con los preceptos.",
+    "revision2": "VI judicial, VIII territorial y X reforma son títulos reales próximos al contenido constitucional. IX es el epígrafe expreso y la explicación sitúa correctamente sus artículos.",
+    "huella": "0eff1462e4de77076118f4d552a2826e7c49010392433c52ccd177f5d9deb395"
+  },
+  {
+    "id": 7,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son cifras próximas y el enunciado se refiere a la propuesta del Gobierno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "La CE atribuye dos propuestas al Gobierno. Cuatro es el cupo de cada Cámara y uno y tres no son cupos previstos. La explicación distribuye los doce puestos y atribuye su nombramiento al Rey.",
+    "revision2": "Dos es la cuota del Gobierno y cuatro la de cada Cámara. Uno y tres conservan la misma escala de recuento y la explicación vincula correctamente los dos al Gobierno.",
+    "huella": "b2175f929b2063ade58bab03a2438715b1a4cfb12c721aecf47cd3c70a9ac286"
+  },
+  {
+    "id": 8,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias son artículos reales contiguos y la materia preguntada es concreta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1 y arts. 157, 158 y 160. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159).",
+    "revision1": "El 159 abre la regulación de la composición. El 160 se refiere a la presidencia y los arts. 157 y 158 a la financiación autonómica. La explicación ubica la composición en el título IX.",
+    "revision2": "El 160 regula la presidencia y 157 y 158 la financiación territorial. Son artículos reales adyacentes y solo el 159 establece la planta de doce y la vía de nombramiento.",
+    "huella": "8b1b4df5f0de72fc3c96ba269c4cdb5e3fa89390bcac39c433d88ee6dd95c4b1"
+  },
+  {
+    "id": 9,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta identifica al CGPJ y ofrece números de una cifra sin pista por longitud.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "Al CGPJ le corresponden dos propuestas. Cuatro pertenece a cada Cámara, y uno y tres quedan fuera de la asignación del artículo. La explicación distingue correctamente proponentes y autoridad de nombramiento.",
+    "revision2": "El Consejo comparte con el Gobierno la cuota de dos. Las demás cifras conservan el mismo formato y cuatro supone confundirla con la cuota parlamentaria.",
+    "huella": "356fe8a415ea204c980f36d99eb1772cdd2b9060fe8457564d69c789b7bf2d7b"
+  },
+  {
+    "id": 10,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La respuesta compete a un precepto y los distractores son preceptos contiguos del mismo título.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 — Constitución, arts. 160 a 163. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (CE, 161).",
+    "revision1": "El 161 atribuye las competencias, el 160 regula la presidencia, el 162 la legitimación y el 163 el planteamiento judicial de la cuestión. La explicación recoge la sucesión temática correcta.",
+    "revision2": "La enumeración constitucional de competencias aparece en el 161. Los artículos 160, 162 y 163 regulan presidencia, legitimación y cuestión de inconstitucionalidad y son alternativas cercanas.",
+    "huella": "78c76dc9260031384d127e3dcf5d484b705f5553dfa3a18a0d06d8c946d23faa"
+  },
+  {
+    "id": 11,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se unifica el formato fraccionario de las opciones y se identifica el número de miembros del Congreso como base del cálculo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "Tres quintos es el mínimo constitucional sobre los miembros de la Cámara. La mitad, dos tercios y tres cuartos son umbrales distintos. La explicación conserva que el Senado utiliza la misma mayoría para su propio cupo.",
+    "revision2": "El requisito es la fracción de los miembros de la Cámara. Mezclar fracciones desnudas y términos de mayoría interrumpe el paralelismo, aunque solo 3/5 es jurídicamente válido.",
+    "huella": "9a09153a7030c35de53afc4e6d72c2fef0db0fe9429c9ec41864a94cf66c0e93"
+  },
+  {
+    "id": 12,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El término valor podía abarcar varios efectos. El enunciado y la explicación identifican la cosa juzgada de las sentencias del propio Tribunal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 — Constitución, arts. 162 a 165, en especial art. 164.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 (CE, 164.1).",
+    "revision1": "Solo el art. 164 de los ofrecidos regula la cosa juzgada de estas sentencias desde el día siguiente a su publicación. El 162 trata la legitimación, el 163 la cuestión y el 165 la remisión a ley orgánica.",
+    "revision2": "Cosa juzgada y efectos están en el 164. Los artículos 162, 163 y 165 tienen asuntos colindantes igualmente plausibles como números, pero el recorrido genérico del título apenas explica el valor de las sentencias.",
+    "huella": "3bceee3bc7f57ce595b64ab2c6e9dc3fda94f67e7d74c53108df4ecebb885006"
+  },
+  {
+    "id": 14,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los nuevos distractores se sitúan en el mismo título y reducen el descarte por simple ubicación temática.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a165 — Constitución, arts. 162 a 165. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a165 (CE, 165).",
+    "revision1": "El art. 165 encarga a una ley orgánica regular el funcionamiento, el estatuto de los miembros, el procedimiento y las condiciones de ejercicio de las acciones. Los arts. 162, 163 y 164 regulan otras materias del Tribunal.",
+    "revision2": "El paso a una ley orgánica está al final del título IX. El 164 se refiere a sentencias y el 166 y 167 abren la reforma constitucional, distractores de numeración próximos.",
+    "huella": "a92a8a9bac0aefae86a15f033872a6af1055db0c905a7454fd2f87c98914efd6"
+  },
+  {
+    "id": 15,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pregunta por la duración ordinaria de la designación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.3 y 16.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.3).",
+    "revision1": "Nueve años es la duración de la designación ordinaria. Seis, ocho y doce no son plazos legales ordinarios. La LOTC distingue la cobertura del tiempo restante de una vacante y el descuento por retraso de la renovación.",
+    "revision2": "Nueve años corresponde a la designación ordinaria y los otros tres plazos en años son verosímiles por analogía con mandatos de otros cargos. La renovación trienal explica su escalonamiento.",
+    "huella": "2b21a006e4fec4937b4d4d8dbfb704df81bbb03ebfee83ec9d9d862e2eefb34f"
+  },
+  {
+    "id": 16,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son órganos con intervención constitucional en la propuesta de magistrados de modo que la pregunta discrimina funciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1).",
+    "revision1": "La propuesta corresponde, entre otros, a Gobierno, Congreso y Senado. El acto de nombramiento corresponde al Rey. Los cuatro sujetos son verosímiles para quien confunda las dos fases y la explicación menciona también al CGPJ.",
+    "revision2": "La firma del nombramiento corresponde al Rey. Congreso y Senado sí tienen intervención en las propuestas y el Presidente del Gobierno resulta plausible como confusión con la participación del Gobierno. La explicación separa ambas fases.",
+    "huella": "20ff0f6c5a48222d6290e2d4b0448f2e329c319c8fec14d6403ba48ac93c3138"
+  },
+  {
+    "id": 17,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro periodicidades son intervalos equiparables y no se da en el enunciado una cifra para calcularla.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.3).",
+    "revision1": "La renovación ordinaria de un tercio es trienal por mandato constitucional. Dos, cuatro y cinco años no son las frecuencias señaladas. La explicación liga correctamente periodicidad y mandato individual.",
+    "revision2": "El intervalo reglado es de tres años. Dos, cuatro y cinco años no se pueden descartar por forma y la explicación identifica el tercio al que se aplica cada intervalo.",
+    "huella": "a56eddcf4711d1715f0ef978a6aba29784bf5945dfc785b540e77f59ee8b3f24"
+  },
+  {
+    "id": 18,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye un órgano gubernativo real por una Sección para usar distractores de la estructura jurisdiccional del Tribunal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — LOTC, arts. 6 a 8. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.1). https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/organizacion/Paginas/default.aspx (organización gubernativa).",
+    "revision1": "El Pleno elige de entre sus miembros a quien propone al Rey para la presidencia. La Sala Primera, la Sala Segunda y las Secciones no tienen atribuida esa votación.",
+    "revision2": "La elección previa es del Pleno y el nombramiento es del Rey. Las Salas son órganos jurisdiccionales y la Junta de Gobierno es un órgano gubernativo real según el organigrama del TC. Ninguna tiene esa atribución.",
+    "huella": "b60c84166419bbd3cfad2abdafbefdf1bd45ec6f24ab68b786c521cc89a14957"
+  },
+  {
+    "id": 19,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro proporciones están en notación homogénea y ninguna se cita en el enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.3).",
+    "revision1": "Cada renovación periódica abarca un tercio. Un medio, dos tercios y un cuarto son proporciones diferentes de la exigida. El desarrollo de la explicación es coherente con los doce puestos y los ciclos de tres años.",
+    "revision2": "La Constitución fija un tercio. Un medio, dos tercios y un cuarto son fracciones comparables que equivalen a recuentos enteros para una planta de doce.",
+    "huella": "e4024d1e3577496f042f495e644e0465735b54390d0c5f88093d6a6f229c9bed"
+  },
+  {
+    "id": 20,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen varias variantes de voto abierto por modalidades diferenciadas y plausibles para una decisión colegiada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.1. https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a82 — Reglamento del Congreso, art. 82, referencia de modalidades de votación. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.1).",
+    "revision1": "El art. 9.1 requiere el secreto en la elección que realiza el Pleno. Votación ordinaria, por llamamiento público y por asentimiento son categorías reconocibles de votación colegiada distintas de la exigida aquí.",
+    "revision2": "Secreto es la regla expresa. La única opción breve destaca frente a tres variantes de publicidad, dos de ellas nominales y cercanas entre sí.",
+    "huella": "1e0f7831d401f7afb8b826c36b8a4153d8d1da6333d8cd2e6b07337e964b1d74"
+  },
+  {
+    "id": 21,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retira del enunciado la mención al tercio para evitar que anticipe la operación que se pretende evaluar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 — Constitución, art. 159.1 y 159.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, 159.1 y 159.3).",
+    "revision1": "La composición de doce y la regla de renovación por tercios dan cuatro plazas por renovación ordinaria. Dos, tres y cinco siguen siendo respuestas simétricas en forma pero no en número a ese reparto.",
+    "revision2": "La cifra de cuatro surge de aplicar el tercio a los doce puestos. Los distractores de dos, tres y cinco también son cardinales y solo se eliminan al conocer la regla o la planta.",
+    "huella": "891563361f9aaa49869538b3b5c46b2952a823646f183536c0e254cd8ba143e3"
+  },
+  {
+    "id": 22,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula de manera expresa el supuesto sin empate y se sustituye la unanimidad por un umbral de mayoría verosímil.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.2).",
+    "revision1": "En segunda votación se elige a quien obtiene más votos, sin exigir una mayoría predeterminada. La absoluta pertenece a la primera votación, tres quintos y dos tercios son otros umbrales. El desempate que explica el texto coincide con la LOTC.",
+    "revision2": "En la segunda votación se compara quién obtuvo más apoyos y la mayoría absoluta es requisito de la primera. El empate tiene trámite separado. La respuesta es la única de la lista formulada como comparación de apoyos.",
+    "huella": "242868204688ac8a9e0c87c7e3705d0dc11402a484e2195e3ca35ce6bad5bfd7"
+  },
+  {
+    "id": 24,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incluye una Sala del Tribunal entre los distractores para que la única opción interna ya no destaque por su pertenencia al Tribunal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 — Constitución, art. 160. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.1).",
+    "revision1": "El Rey recibe la propuesta del Tribunal reunido en Pleno. La Sala Primera no la realiza. Congreso y CGPJ proponen magistrados en otro trámite conforme al art. 159.1. La explicación separa propuesta, elección y nombramiento.",
+    "revision2": "La atribución del Pleno en la propuesta distingue esta fase del nombramiento regio. Congreso, CGPJ y Gobierno tienen atribuciones sobre propuestas de magistrados, lo que los hace plausibles sin ser acertados para la presidencia.",
+    "huella": "1f8e8486c2a7b850c5d727f98a90780714d372b5b51a3fb7442c78a65d278c59"
+  },
+  {
+    "id": 25,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica la duración para la que se efectúa el nombramiento y se incorpora la regla legal sobre la prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160 — Constitución, art. 160. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.3 y 16.3).",
+    "revision1": "El período de nombramiento es de tres años. Dos, cuatro y cinco no son el período fijado. El desacoplamiento con la renovación del Tribunal puede prolongar el mandato efectivo hasta la toma de posesión de los nuevos magistrados.",
+    "revision2": "Tres años es el período de nombramiento, pero cabe prórroga si el final no coincide con la renovación. Cinco, cuatro y dos años son duraciones alternativas homogéneas y la reelección citada es correcta.",
+    "huella": "2a594cdec90ec63c9450b64aeb02f420f95519a4af29913ef1a111fe9d903da5"
+  },
+  {
+    "id": 26,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el distractor absoluto y se usan figuras que pueden confundirse con el titular o los sustitutos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo — LOTC, art. 7.2 y 7.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo (LOTC, 7.2 y 7.3).",
+    "revision1": "La presidencia ordinaria de la Sala Primera corresponde al presidente del Tribunal. El vicepresidente preside la Segunda. La antigüedad y la edad operan como reglas subsidiarias, de forma coherente con la explicación.",
+    "revision2": "Al titular del Tribunal le corresponde la Sala Primera y al Vicepresidente la Segunda. La antigüedad opera por sustitución, por lo que la frase «en todo caso» del distractor lo hace fácilmente descartable.",
+    "huella": "d6261b6875752ebf0dd2c419c55f6eec41b2a3b78861c108d28f7f5644eea41a"
+  },
+  {
+    "id": 27,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El artículo citado no adelanta el número y las cuatro posibilidades comparten escala y forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno — LOTC, art. 9.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno (LOTC, 9.3).",
+    "revision1": "El art. 9.3 admite una sola reelección al acabar el período. Cero impediría la reelección y dos o tres excederían el límite. La explicación diferencia correctamente el número de reelecciones de la duración del período.",
+    "revision2": "La ley autoriza una reelección tras el período de nombramiento. Cero, dos y tres son alternativas simétricas y no se confunde el número de reelecciones con el de mandatos totales.",
+    "huella": "bbe68a57140412f2e985843adaed03d19e8f596c7978f3dbdaedb507864d96fb"
+  },
+  {
+    "id": 28,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retiran dos opciones con exclusiones enfáticas y se añaden criterios alternativos plausibles para una suplencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — LOTC, art. 6.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto (LOTC, 6.2).",
+    "revision1": "En ausencia de los dos titulares corresponde al miembro de mayor antigüedad en el cargo. La experiencia profesional anterior y la elección por el Pleno no rigen la suplencia. La edad solo desempata si hay igual antigüedad.",
+    "revision2": "Ante la doble ausencia el criterio general es la antigüedad, con edad subsidiaria. Los incisos «con independencia» y «exclusivamente» hacen sobresalir dos distractores y el secretario es de distinta clase que los otros candidatos.",
+    "huella": "7ffa12acc21f6dedb44fb182f66b5daae77c7fdcf0abdc8f4a30c265af7c196c"
+  },
+  {
+    "id": 29,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El término general delimita la regla que deben discriminar cuatro plazos homogéneos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres — LOTC, art. 33.1 y 33.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC, 33.1 y 33.2).",
+    "revision1": "El plazo ordinario corre tres meses desde la publicación de la norma. Los plazos de dos, cuatro y cinco meses no corresponden a esta vía. La explicación distingue el plazo excepcional de nueve meses y el acuerdo bilateral.",
+    "revision2": "La regla general cuenta tres meses desde publicación. Los plazos de dos, cuatro y cinco meses son homogéneos. La excepción de nueve meses no genera una segunda solución porque la pregunta acota la regla general.",
+    "huella": "0e49a2c2be8303fae28acb7b0f491657f9a1dc5d392994d11b3f061ab1533207"
+  },
+  {
+    "id": 30,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas se expresan como fracciones de asistencia y se sustituye el término mayoría simple, propio de votación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce — LOTC, art. 14. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce (LOTC, 14).",
+    "revision1": "El quórum exige presencia de dos tercios de la composición en ese momento. La mitad, tres quintos y tres cuartos son umbrales de asistencia verosímiles pero distintos. La explicación se ajusta también a la regla de Salas y Secciones.",
+    "revision2": "Dos tercios de quienes integren el Pleno en ese momento es quórum de presencia. «Mayoría simple» suele aludir a votos emitidos y rompe la serie de fracciones de integrantes.",
+    "huella": "a4e0401c232c2c84fee9089adaece448cf8e67e9f867bfcada4e4b0f5517decc"
+  },
+  {
+    "id": 31,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El plazo de tres meses de la vía ordinaria reemplaza el distractor de dieciocho meses. La explicación recoge los requisitos acumulativos de la ampliación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres — LOTC, art. 33.1 a 33.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres (LOTC, 33.2).",
+    "revision1": "El plazo especial es nueve meses. Los tres meses son la regla general y el plazo para comunicar el acuerdo al TC, y seis y doce no figuran como alternativas. La ampliación exige reunión bilateral, acuerdo, comunicación y doble publicación.",
+    "revision2": "El supuesto bilateral puede llevar el plazo a nueve meses y los demás son plazos de la misma unidad. El detalle del acuerdo es abreviado en la explicación y puede orientar sobre cuándo empieza el cómputo.",
+    "huella": "cbfd53efd3da59b635c982554dd8c3f5fc9d4584b57a480423e275c494e705ed"
+  },
+  {
+    "id": 32,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El caso sin discrepancia permite una respuesta mínima inequívoca y alternativas de igual forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce — LOTC, art. 14. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo — LOTC, art. 8.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce (LOTC, 14 y 8.1).",
+    "revision1": "Dos integrantes bastan. Uno no alcanza el quórum, tres se exigen si hay discrepancia y cuatro supera la composición legal de la Sección. La explicación distingue el quórum de la Sección del que se exige al Pleno y a las Salas.",
+    "revision2": "En una Sección sin discrepancia el mínimo es dos. Tres es la regla cuando sí la hay, uno es un quórum inferior y cuatro confunde la composición de una Sección con la de un órgano más amplio. Los números tienen igual presentación.",
+    "huella": "ebdabe57c9f1c2985d6d84ce23e03715561399be61ac379205a58e0924bc833b"
+  },
+  {
+    "id": 33,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica un órgano colegiado ejecutivo autonómico para precisar el origen de la lesión y evitar confundir los cargos abarcados por el término Ejecutivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres — LOTC, art. 43.1 y 43.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro — art. 44.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres (LOTC, 43.1 y 43.2).",
+    "revision1": "El plazo de veinte días se inicia con la notificación de la resolución judicial previa. Treinta días rige la lesión de origen judicial, y los diez y quince no tienen base para el supuesto. La explicación ya distingue ambos plazos.",
+    "revision2": "Los 20 días corren desde la notificación de la resolución judicial previa. Treinta corresponde al amparo de origen judicial y 10 y 15 son plazos cercanos. El término Ejecutivo resulta amplio y la enumeración no separa el ámbito estatal del autonómico.",
+    "huella": "66b3781394328a76cc55df5c29d212102525cbe80b03482df5dc9cadfb70ef40"
+  },
+  {
+    "id": 34,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se reduce a uno el número de distractores que exceden la composición de una Sección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce — LOTC, art. 14. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo — LOTC, art. 8.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce (LOTC, 14 y 8.1).",
+    "revision1": "Con discrepancia deben comparecer los tres integrantes. Dos es el quórum ordinario sin discrepancia, uno no basta y cuatro no es posible. El contraste con el quórum ordinario en la explicación está fundado.",
+    "revision2": "La discrepancia exige presencia de la Sección al completo y dos es el quórum ordinario. Las cifras de cuatro y cinco pueden eliminarse juntas si se conoce el tamaño de la Sección, aunque su tamaño es conocimiento jurídico.",
+    "huella": "b222ce2596a73d328407b05c2ae7331ce65e5c79d9aa0f5e78f0f78c95141488"
+  },
+  {
+    "id": 35,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La mención a resoluciones judiciales no basta para decidir si el plazo es de 20 o 30 días. Propuesta de enunciado: «¿Qué plazo hay para interponer amparo por una vulneración que tiene su origen inmediato y directo en un acto u omisión judicial?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro — LOTC, art. 44.1.b y 44.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres — LOTC, art. 43.2. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12404 — STC 106/2025, FJ 3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro (LOTC, 44.1 y 44.2).",
+    "revision1": "El art. 44.2 prevé treinta días por lesión autónoma del órgano judicial. La STC 106/2025, FJ 3, aplica veinte días a un amparo planteado respecto de un auto que no reparó una lesión gubernativa. Los plazos de quince y cuarenta y cinco días son ajenos a ambos supuestos. La explicación sí delimita el origen, a diferencia del enunciado.",
+    "revision2": "Treinta días se aplican si la lesión nace de un acto u omisión judicial. Los 20 días del art. 43 pueden parecer aplicables cuando el proceso judicial solo confirma una lesión administrativa. La explicación identifica el origen de la lesión mejor que el enunciado.",
+    "huella": "347ef8a874bce674d6c992111e3f3c235ba966b7e551990a141ac5e27b44c22d"
+  },
+  {
+    "id": 36,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado distingue composición ordinaria de asistencia mínima y las alternativas son cantidades próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo — LOTC, art. 8.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acatorce — LOTC, art. 14. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo (LOTC, 8.1 y 14).",
+    "revision1": "Una Sección tiene presidencia o suplencia y dos magistrados, para un total de tres. Dos es quórum en determinados casos y no composición. Cuatro y cinco se oponen al reparto de la ley. La explicación refleja los tres puestos.",
+    "revision2": "El puesto de presidencia o sustitución y las otras dos plazas suman tres. Dos es el posible error de confundir el quórum común con la planta y cuatro y cinco son tamaños próximos en igual formato.",
+    "huella": "20eca318690a0747549bac4c2aaa525bcec6c038ffb4d4ca71349ad3e9ca7355"
+  },
+  {
+    "id": 37,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisan los órganos de procedencia y la firmeza que inicia el plazo en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos — LOTC, art. 42. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos (LOTC, 42).",
+    "revision1": "El art. 42 fija tres meses para impugnar decisiones parlamentarias firmes que carezcan de valor de ley y lesionen derechos susceptibles de amparo. Dos, cuatro y cinco meses son incompatibles con ese plazo. Las normas internas aplicables pueden ser las de una Cámara o las de una Asamblea autonómica.",
+    "revision2": "La firmeza parlamentaria inicia el plazo de tres meses. Los otros tres plazos son cercanos y homogéneos. La explicación puede recordar que los actos de asambleas autonómicas también están incluidos y que deben lesionar un derecho susceptible de amparo.",
+    "huella": "872549e4caea007023e34b9106fa571c79355a0339d5b120b501c3e4a92344ec"
+  },
+  {
+    "id": 38,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equiparan la estructura y la extensión de las cuatro fracciones de votos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticuatro — LOTC, art. 24. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveinticuatro (LOTC, 24).",
+    "revision1": "La suspensión previa exige el voto favorable de tres cuartas partes de los miembros del Tribunal reunido en Pleno. Dos terceras partes, tres quintas y cuatro quintas no son el umbral aplicable. Nueve votos es el resultado cuando hay doce miembros, como indica la explicación.",
+    "revision2": "El umbral favorable es de tres cuartas partes de los miembros reunidos en Pleno. La cifra de nueve está expresamente condicionada a doce miembros y tres quintos, absoluta y simple son umbrales alternativos reconocibles.",
+    "huella": "3294f4dcd3abf915f3d9102cd09160e2c745976325ad8be44b98c4a43dacbebb"
+  },
+  {
+    "id": 39,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue en el enunciado el momento de la notificación y se añade a la explicación el cómputo en caso de rechazo tácito.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres — LOTC, art. 63.4 y 63.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres (LOTC, 63.4 y 63.5).",
+    "revision1": "Tras el rechazo expreso el mes empieza con su notificación y, sin respuesta, al expirar el mes concedido para atenderlo. Los dos meses corresponden a la fase de formulación del requerimiento. Tres y cuatro meses no son plazos de esta fase.",
+    "revision2": "Un mes es el tiempo de que dispone el órgano requirente desde la notificación del rechazo expreso o la expiración del plazo de contestación. Los plazos de dos a cuatro meses tienen igual formato, pero «tras el rechazo» imprecisa el instante que inicia el cómputo.",
+    "huella": "cadc9c39d5e514b66460324f7e2c4476c29bacf85a824ec018c20e49d34574e1"
+  },
+  {
+    "id": 40,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan las fracciones y se expresa que la causa de cese presupone una declaración de responsabilidad civil por dolo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres — LOTC, art. 23.1, causa séptima, y art. 23.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres (LOTC, 23.1.7.º y 23.2).",
+    "revision1": "La causa séptima exige tres cuartas partes del Pleno, igual que las causas quinta y sexta. Dos tercios, tres quintos y cuatro quintos son umbrales distintos. La explicación acierta al distinguir incapacidad e incompatibilidad, sujetas a mayoría simple.",
+    "revision2": "La responsabilidad civil declarada por dolo está en el caso séptimo y se le aplica la mayoría de tres cuartas partes. Las demás mayorías son umbrales reales y la simple corresponde efectivamente a otros supuestos de cese.",
+    "huella": "fdfa25eb7f2c2be4997e8fd9adf2bad8027ce3f272b02f5c13ec1c654e563fa0"
+  },
+  {
+    "id": 41,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enuncia el supuesto de cómputo desde la publicación o comunicación para distinguirlo del requerimiento motivado por un acto concreto de aplicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres — LOTC, art. 63.2, 63.4 y 63.5. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres (LOTC, 63.2).",
+    "revision1": "Dos meses es el intervalo del art. 63.2. Un mes corresponde a contestar al requerimiento o plantear el conflicto tras el rechazo. Tres y cuatro meses no son los plazos del requerimiento. La explicación recoge la posibilidad de fundarlo en un acto de aplicación.",
+    "revision2": "Dos meses se cuenta desde la publicación o comunicación para el supuesto ordinario, con la posibilidad de formular un requerimiento con motivo de un acto concreto de aplicación. Uno corresponde al trámite posterior y tres y cuatro siguen la escala de meses.",
+    "huella": "65458993d7d23dd60c48fde39b20a5fef139a0882e0a4eee90ca036d20a3f5b1"
+  },
+  {
+    "id": 42,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado se refiere al porcentaje fijado en la ley para cada órgano proponente y evita confundir la cuota legal con su conversión en plazas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis — LOTC, art. 16.1. https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936#dt-2 — LO 2/2024, disposición transitoria segunda.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (LOTC, 16.1 y LO 2/2024, DT 2.1). https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15936 (art. 2 y DT 2.1).",
+    "revision1": "El art. 16.1 fija el 40 % para cada sexo. El 30 % queda por debajo de lo prescrito y el 45 % y el 50 % no son el mínimo legal abstracto. La explicación recoge la aplicación a partir de la renovación o nombramiento posterior a la entrada en vigor.",
+    "revision2": "La cifra literal de la ley es 40 % para cada sexo, no 50 % aunque en una lista pequeña la composición efectiva tenga que ser paritaria. Los cuatro porcentajes son homogéneos y la explicación sitúa la primera renovación o nombramiento tras la entrada en vigor.",
+    "huella": "cbc788a3eedbd6ab65571fc12db04366dcf65389493f9c1df0145d62fbf7d670"
+  }
+]
