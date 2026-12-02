@@ -1,0 +1,402 @@
+[
+  {
+    "id": 4174,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el objeto legal por su contenido. En el lote completo, las claves siguen el orden ascendente de artículos dentro de cada ley y sus posiciones repiten 3, 4, 1, 2. El encargo exige conservar el orden, la clave literal y su posición, por lo que la pista estructural se documenta.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 1 a 4, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 1 fija el objeto. El 2 delimita el ámbito subjetivo, el 3 define estabilidad y el 4 sostenibilidad. Ambos últimos regulan principios, pero no identifican el objeto legal.",
+    "revision2": "El artículo 1 enuncia el objeto y engloba los principios rectores de la política presupuestaria. El 2 delimita sujetos, el 3 define estabilidad y el 4 sostenibilidad. Como 3 y 4 sí contienen principios, la referencia al objeto y a los dos principios en conjunto es decisiva.",
+    "huella": "70e132c6712dc8c10bde6402a33755bdd960353b81db5be84c88fd09c6e075ad"
+  },
+  {
+    "id": 4175,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe el criterio subjetivo y la aplicación parcial a las entidades situadas fuera del sector Administraciones Públicas.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 1 a 4, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 2 identifica los subsectores de Administraciones Públicas y el resto de entidades incluidas. El 1 regula objeto, 3 estabilidad y 4 sostenibilidad, no composición.",
+    "revision2": "El artículo 2 distingue el subsector de Administraciones Públicas y las demás entidades dependientes a las que se aplican reglas específicas. Los artículos 1, 3 y 4 regulan objeto y dos principios, sin efectuar esa delimitación.",
+    "huella": "adab9b2945bc6dca857a0ce0f5638516a6c0169ebecae807bb5817b71344f75b"
+  },
+  {
+    "id": 4176,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la rúbrica por la definición de equilibrio o superávit estructural para las Administraciones Públicas.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 1 a 4, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El 3.2 define estabilidad de las Administraciones Públicas. El 2 fija ámbito, el 4 se refiere a capacidad de financiar compromisos y el 1 define el objeto legal.",
+    "revision2": "El artículo 3 define estabilidad como equilibrio o superávit estructural para Administraciones y como equilibrio financiero para los sujetos del 2.2. El 2 identifica los sujetos, el 4 define sostenibilidad y el 1 formula el objeto general.",
+    "huella": "d0bad69af6f521c50a957c194ad5f6671094f97d191184e504a6aec965312800"
+  },
+  {
+    "id": 4177,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta usa la capacidad de financiar compromisos y precisa los límites que distinguen el principio de sostenibilidad.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 2 a 5, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 4 regula sostenibilidad. El 3 corresponde al equilibrio presupuestario, el 5 al marco de medio plazo y el 2 a ámbito subjetivo.",
+    "revision2": "El artículo 4 mide la capacidad de financiar compromisos presentes y futuros atendiendo a déficit, deuda pública y morosidad comercial. El 3 define estabilidad, el 5 plurianualidad y el 2 ámbito subjetivo.",
+    "huella": "091bf0ecfae8fd2eb8c41d046b7daa65572e182522c78b5ea9e834e5ce140641"
+  },
+  {
+    "id": 4178,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la elaboración en un marco de medio plazo de la aprobación y ejecución anuales.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 3 a 6, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 5 compatibiliza marco de medio plazo y anualidad. El 4 regula sostenibilidad, el 6 transparencia y el 3 estabilidad.",
+    "revision2": "El artículo 5 hace compatible el marco de elaboración a medio plazo con la anualidad de aprobación y ejecución. El 4 versa sobre sostenibilidad, el 6 transparencia y el 3 estabilidad. Ninguna de sus reglas recoge esa compatibilidad.",
+    "huella": "12ea0513c74df27797e57fbc80fcde9e475d117ffc09f88bb7416058ef5ad345"
+  },
+  {
+    "id": 4179,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la información exigida para comprobar la situación financiera de las reglas de planificación o eficiencia.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 4 a 7, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 6 exige información adecuada en contabilidad, presupuestos y liquidaciones. El 5 regula plurianualidad, el 7 eficiencia y el 4 sostenibilidad.",
+    "revision2": "Por el artículo 6, presupuestos, cuentas y liquidaciones deben suministrar información que permita comprobar situación financiera y objetivos. El 5 impone el marco plurianual, el 7 criterios de gestión del gasto y el 4 sostenibilidad.",
+    "huella": "9d7ce1a2598bed59c875b0c9de48078077abd9ab3dc5f721ff0bfba187414328"
+  },
+  {
+    "id": 4180,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta a partir de los criterios de gestión del artículo, no solo por su rúbrica.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 5 a 8, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 7 combina eficacia, eficiencia, economía y calidad en gestionar recursos. El 6 regula información, el 8 responsabilidad por incumplir y el 5 plurianualidad.",
+    "revision2": "El artículo 7 exige que la gestión de recursos atienda a eficacia, eficiencia, economía y calidad, con políticas de racionalización y mejora. La información verificable del 6, la imputación de incumplimientos del 8 y la plurianualidad del 5 son reglas distintas.",
+    "huella": "e1858bbbd50a43ce54b968d280912179cadc77b4fc9cc8ebd034f44c2a0f825d"
+  },
+  {
+    "id": 4181,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la imputación de responsabilidad de la lealtad entre administraciones y de los deberes de gasto e información.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 6 a 9, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 8 obliga a asumir las responsabilidades imputables y garantiza audiencia. El 7 regula eficiencia, el 9 lealtad y el 6 transparencia.",
+    "revision2": "El artículo 8 exige asumir la parte imputable de las responsabilidades del incumplimiento y prevé audiencia. El 7 fija los criterios de gestión, el 9 delimita la lealtad entre Administraciones y el 6 la transparencia.",
+    "huella": "5ed7d13b7d50fe3e8a9ff4b8793a5b3f8f59d0f907ec92a41b161a25fcb2fa76"
+  },
+  {
+    "id": 4182,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enuncian deberes de cooperación y de respeto competencial que permiten identificar el principio sin repetir su nombre.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 7 a 9 y 11, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 9 recoge esos deberes. El 8 regula responsabilidad, el 7 utilización eficiente de recursos y el 11 los límites y reglas de estabilidad.",
+    "revision2": "El artículo 9 exige valorar el impacto en otras Administraciones y respetar sus competencias. El artículo 8 trata de asumir incumplimientos, el 7 de eficiencia de recursos y el 11 instrumenta la estabilidad.",
+    "huella": "02ed68b124cf1a0c5e71c7b5258989e4486d6c8cc404ddc52c2232c5872a962c"
+  },
+  {
+    "id": 4183,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta el contenido de la instrumentación de estabilidad frente a otros mecanismos presupuestarios.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 9 y 11 a 13, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 11 regula déficit estructural y sus excepciones. El 12 limita crecimiento del gasto, el 9 trata lealtad y el 13 regula sostenibilidad y deuda.",
+    "revision2": "El artículo 11 instrumenta la estabilidad y concreta el déficit estructural y sus excepciones. El 12 es el límite a la variación de gasto computable, el 9 la lealtad y el 13 la deuda como instrumento de sostenibilidad.",
+    "huella": "fa644e51f83fcce1b20283bd175f71f370906d78991a419fd8e56fa6082781a0"
+  },
+  {
+    "id": 4184,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza el criterio de crecimiento del gasto computable que identifica la regla de gasto.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 11 a 14, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 12 limita la variación del gasto computable. El 11 contiene estabilidad y déficit, el 13 límites de deuda y el 14 prioridad de su pago.",
+    "revision2": "El artículo 12 limita la variación del gasto computable con la tasa de crecimiento del PIB a medio plazo. El 11 instrumenta la estabilidad, el 13 regula sostenibilidad mediante la deuda y el 14 prioriza el servicio de la deuda. Identificar la tasa distingue también el límite de gasto no financiero del artículo 30.",
+    "huella": "35488b481c6fac70e90cf1ac89589c662676936349ecc12637a7de4276a2632e"
+  },
+  {
+    "id": 4185,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el límite del volumen de deuda y su distribución, diferenciados de la prioridad de pago.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 11 a 14, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 13 fija límites de deuda y su distribución. El 12 regula gasto computable, el 14 prioridad de pago y el 11 estabilidad y déficit estructural.",
+    "revision2": "El artículo 13 instrumenta la sostenibilidad a través del volumen y los límites de deuda pública. El 12 limita la variación de gasto, el 14 ordena el pago prioritario de la deuda y el 11 se ocupa del déficit estructural y la estabilidad.",
+    "huella": "d0d0c7b64b01c8642eaec6c31f4c754976398bdab79e1ebce3091a95ba07d721"
+  },
+  {
+    "id": 4186,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enuncia el efecto de la prioridad del capital y los intereses frente a cualquier otro gasto.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 12 a 15, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 14 atribuye prioridad absoluta al pago. El 13 trata límites de deuda, el 15 objetivos y el 12 crecimiento del gasto computable.",
+    "revision2": "El artículo 14 da prioridad al pago del capital y los intereses de deuda pública y protege determinados créditos. El 13 pone límites de deuda, el 15 establece objetivos agregados y el 12 contiene la regla de gasto. Estos no establecen la prelación de pago.",
+    "huella": "194e2df284da1b948bd6c854074c6187fee3a362464fb9138da6b08e423703fd"
+  },
+  {
+    "id": 4187,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el ámbito conjunto y de subsectores de la fijación posterior para cada comunidad autónoma.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 13 a 16, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 15 fija objetivos del conjunto y subsectores para tres ejercicios. El 14 trata prioridad, el 16 objetivos individuales autonómicos y el 13 límites de volumen de deuda.",
+    "revision2": "El artículo 15 establece los objetivos para las Administraciones en conjunto y sus subsectores. El 14 trata de prelación de pagos, el 16 de objetivos individuales autonómicos y el 13 de la instrumentación general de sostenibilidad.",
+    "huella": "eb1a8ced62ce7f394b708e820e92dbda2ef2cfb3b3cd04a3c5218c59409975ba"
+  },
+  {
+    "id": 4188,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se hace explícito el carácter individual de los objetivos y la intervención de la AIReF.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 14 a 17, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 16 fija el procedimiento para cada comunidad. El 15 se refiere al conjunto y los subsectores, el 17 a informes de cumplimiento y el 14 a prioridad del servicio de deuda.",
+    "revision2": "El artículo 16 regula los objetivos individuales por comunidad autónoma tras aprobarse los colectivos del artículo 15. El 17 versa sobre informes de cumplimiento y el 14 sobre prelación de la deuda. La distinción individual/colectivo genera una sola respuesta.",
+    "huella": "523e73521fdd08e08da5592b84857260f55b6ec06d46a5960cd828e44b21fa2a"
+  },
+  {
+    "id": 4189,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el informe sobre presupuestos iniciales y se elimina «seguimiento» como término que también aparece en otros artículos.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 15 a 18, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El 17.2 exige el informe de AIReF antes del 1 de abril. El 16 regula objetivos individuales, el 18 medidas preventivas y seguimiento de ejecución, y el 15 fijación de objetivos generales.",
+    "revision2": "El artículo 17 regula informes sobre cumplimiento de estabilidad presupuestaria, deuda y regla de gasto. El 16 fija objetivos autonómicos individuales, el 18 medidas preventivas y el 15 objetivos conjuntos, aun cuando el 15 prevé informes con otro objeto.",
+    "huella": "d16fe678c1ba2404d40c3458a90edddefe1e495560c85fab1eebf4e182b0c3da"
+  },
+  {
+    "id": 4190,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la prevención automática de la advertencia formal mediante el umbral preventivo de deuda.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 16 a 19, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El 18.2 limita a operaciones de tesorería al superar el 95 % del límite de deuda. El 17 regula informes, el 19 advertencias y el 16 objetivos individuales.",
+    "revision2": "El artículo 18 obliga a seguir la ejecución y ajustar el gasto para evitar incumplimiento al cierre. El 17 regula informes, el 19 advertencia formal y el 16 objetivos individuales. El seguimiento del 17 puede servir a prevención en sentido amplio, pero no es el ajuste preventivo del 18.",
+    "huella": "5459404741883900c5b878f974b06b321046ca22a51be1435360a1792d42a778"
+  },
+  {
+    "id": 4191,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la actuación ante un riesgo de las medidas sobre un incumplimiento ya constatado.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 17 a 20, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 19 exige advertencia motivada del Gobierno con audiencia. El 18 recoge medidas preventivas automáticas, el 20 medidas correctivas y el 17 informes.",
+    "revision2": "El artículo 19 regula advertencia motivada previa audiencia si hay riesgo para una comunidad autónoma o corporación local. El 18 obliga a prevenir con seguimiento, el 20 contiene corrección automática y el 17 informes de cumplimiento.",
+    "huella": "6f2e3deb1142fb4d2f8072942052dd27d9b92cf2dff8b854736ba41bc58b6552"
+  },
+  {
+    "id": 4192,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplea la autorización estatal de endeudamiento tras constatar un incumplimiento como criterio identificador.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 18 a 21, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 20.1 prevé autorización estatal como medida automática de corrección. El 19 trata advertencia, el 21 formulación del plan y el 18 prevención.",
+    "revision2": "El artículo 20 establece medidas correctoras automáticas, entre ellas la autorización estatal de las operaciones de endeudamiento autonómico mientras persista determinado incumplimiento. El 19 regula advertencia, el 21 el plan económico-financiero y el 18 la prevención. El 20.4 contempla también advertencia previa.",
+    "huella": "b3905a28f1ca67da429dcf6c9be24002c6ad23a5e69ea7b8f4570df19165e3c9"
+  },
+  {
+    "id": 4193,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el plan por la obligación de formularlo y su horizonte, diferenciándolo del simple aviso.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 19 a 22, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 21 regula el plan económico-financiero para el año actual y siguiente. El 20 prevé medidas automáticas de corrección y menciona el plan al fijar excepciones, el 22 regula reequilibrio y el 19 advertencia.",
+    "revision2": "El artículo 21 obliga a formular el plan económico-financiero para volver a cumplir en el año en curso y el siguiente tras incumplimiento de objetivo o de regla de gasto. Los artículos 20 y 19 regulan medidas y advertencias, aunque se remitan al plan. El 22 regula otro plan, de reequilibrio.",
+    "huella": "741491f02692693eaad2edfc23c1119923477a5014554a0a1e4e40ca2195ed14"
+  },
+  {
+    "id": 4194,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el plan por las circunstancias que lo activan y por la senda que debe incorporar.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 20 a 23, 11.3 y 13.3, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 22 regula el plan de reequilibrio. El 21 regula el plan económico-financiero, el 23 tramita ambos y el 20 contiene medidas correctivas de otro tipo.",
+    "revision2": "El artículo 22 regula el plan de reequilibrio para los supuestos excepcionales a que se refieren los artículos 11.3 y 13.3. El 21 regula el plan económico-financiero, el 23 tramita ambos y el 20 establece medidas correctoras automáticas. La proximidad del 23 aconseja preguntar por el contenido del plan.",
+    "huella": "11b75b0c9b625c359bf3734a3c2085ac302cfd50b337b7ba87dea41c6a144a96"
+  },
+  {
+    "id": 4195,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen las fases de tramitación y se añade el cómputo que identifica el artículo.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 21 a 24, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 23 fija presentación, aprobación y puesta en marcha. El 22 regula supuestos y contenido de reequilibrio, el 24 informes de seguimiento y el 21 formulación y contenido del plan económico-financiero.",
+    "revision2": "El artículo 23 fija presentación, aprobación y puesta en marcha de ambos planes. El 22 regula el plan de reequilibrio, el 24 los informes periódicos y el 21 el plan económico-financiero. Aunque el título del 23 dice también seguimiento, los informes periódicos específicos corresponden al 24.",
+    "huella": "1419aa1eb456380b65c81f027529721e956e8c23334a010077ba65152b735b5e"
+  },
+  {
+    "id": 4196,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el informe trimestral de Hacienda y se distingue del seguimiento en sentido amplio que aparece en otra rúbrica.",
+    "fuente": "BOE, Ley Orgánica 2/2012, arts. 22 a 25 y en particular 24.1 y 4, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a24",
+    "revision1": "El art. 24.1 contiene los informes trimestrales. El 23 regula la tramitación y también se titula seguimiento, pero no fija tales informes. El 25 establece coerción y el 22 contenido del plan de reequilibrio.",
+    "revision2": "El artículo 24.1 contiene los informes trimestrales sobre aplicación de las medidas de los dos planes. El 23 es tramitación, el 25 coerción y el 22 reequilibrio. Para las corporaciones locales de su ámbito el 24.4 prevé seguimiento semestral, por lo que la explicación debe evitar generalizar el trimestre.",
+    "huella": "fa50070023d5a5ec1bde371a83a5b1253b4459080285232bb09d91eda92ef641"
+  },
+  {
+    "id": 4197,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la adopción de medidas coercitivas y el requerimiento posterior para su cumplimiento forzoso.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 23 a 26, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 25 prevé no disponibilidad de créditos y depósito. El 24 se ocupa de informes, el 26 de ejecución forzosa y el 23 de tramitación de planes.",
+    "revision2": "El artículo 25 prevé medidas coercitivas, incluida no disponibilidad y eventual depósito. El 24 sigue la aplicación de los planes, el 26 prevé ejecución forzosa cuando no se adopten las medidas exigidas y el 23 regula la tramitación. El hito de coerción inicial distingue 25 de 26.",
+    "huella": "350d643db301b28bedfc8a91806ddbecd0624a72e1d2c4c871d34331b0b11c57"
+  },
+  {
+    "id": 4198,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta el requerimiento al presidente autonómico como fase del cumplimiento forzoso.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 23 a 26, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730 | BOE, Constitución Española, art. 155.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+    "revision1": "El art. 26 prevé requerimiento y ejecución forzosa posterior. El 25 regula las medidas exigibles, el 24 su seguimiento y el 23 la tramitación de planes.",
+    "revision2": "El artículo 26 regula el requerimiento y cumplimiento forzoso ante la omisión de las medidas exigidas. El 25 crea las medidas coercitivas cuyo incumplimiento activa el 26, el 24 regula informes y el 23 tramitación. La falta de actuación tras la medida inicial permite distinguir los artículos.",
+    "huella": "3fc5e1f8c8291a66bd260588c0bf27dc92f9a619f024f844afdc63f175270410"
+  },
+  {
+    "id": 4199,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el techo de asignación de recursos por su coherencia con el objetivo de estabilidad y la regla de gasto.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 26 y 30 a 32, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 30 regula límite de gasto no financiero. El 31 regula contingencia, el 32 superávit y el 26 ejecución forzosa.",
+    "revision2": "El artículo 30 exige un máximo de gasto no financiero coherente con estabilidad y regla de gasto. El 31 dota el fondo de contingencia, el 32 da destino al superávit y el 26 se ocupa del cumplimiento forzoso. El techo presupuestario del 30 se distingue de la tasa sobre gasto computable del 12.",
+    "huella": "6f086556f1e153716acc6f307f41c21b5dda4bf8149b9f853a6a7182098e1305"
+  },
+  {
+    "id": 4200,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa qué contingencias atiende la dotación y qué administraciones quedan comprendidas.",
+    "fuente": "BOE, Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, arts. 26 y 30 a 32, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730",
+    "revision1": "El art. 31 exige la dotación diferenciada. El 30 fija el techo, el 32 destino del superávit y el 26 medidas de cumplimiento forzoso.",
+    "revision2": "El artículo 31 prevé la dotación diferenciada para necesidades no discrecionales no previstas inicialmente. El 30 fija el techo de gasto, el 32 el destino del superávit y el 26 cumplimiento forzoso. La norma alcanza Estado, comunidades y las corporaciones locales incluidas en la remisión legal, no toda entidad local indistintamente.",
+    "huella": "23198247a1033d49cedd2146cf3d6eab0528bb95d90723054691f78656f08027"
+  },
+  {
+    "id": 4201,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la liquidación estatal y se explicita el límite del volumen de endeudamiento.",
+    "fuente": "BOE, Ley Orgánica 2/2012, arts. 26, 30, 31 y 32.1–3, https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a32",
+    "revision1": "El art. 32 fija el destino del superávit. El 31 regula contingencias, el 30 techo de gasto y el 26 cumplimiento forzoso.",
+    "revision2": "El artículo 32 destina el superávit estatal, autonómico y local a reducir el endeudamiento neto con su límite, y contempla aplicación preferente al Fondo de Reserva en Seguridad Social. El 31 regula contingencia, el 30 techo de gasto y el 26 cumplimiento forzoso.",
+    "huella": "287de89907cc9daedbb258fc7637fa02c8140436d4c25c5e6d3d1ebcc8cfc955"
+  },
+  {
+    "id": 4202,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el objeto material de la ley y se distingue de la delimitación de entidades y de Hacienda Pública.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 1 a 3 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 1 fija el objeto material. El 2 enumera entidades del sector estatal, el 3 las clasifica y el 5 define la Hacienda Pública estatal.",
+    "revision2": "El artículo 1 de la Ley General Presupuestaria fija el objeto de regular presupuesto, régimen económico-financiero, contabilidad, intervención y control financiero estatal. El 2 enumera las instituciones, el 3 las clasifica y el 5 define Hacienda Pública estatal. La mención amplia a alcance puede aproximar impropiamente el 2 si se confunde con ámbito subjetivo.",
+    "huella": "e34c577f09b53a581df6d6b60078a2e14ef5a54b2440de6996b51db1a54cc78b"
+  },
+  {
+    "id": 4203,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la composición del sector público estatal de su clasificación funcional.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 1 a 3 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 2 identifica los componentes del sector estatal, incluido el institucional. El 1 regula objeto, el 3 clasificación tripartita y el 5 Hacienda Pública.",
+    "revision2": "El artículo 2 integra AGE y sector público institucional estatal y enumera este último. El 1 contiene el objeto, el 3 reagrupa en sectores administrativo, empresarial y fundacional y el 5 define Hacienda Pública estatal. Distinguir inventario de entidades y clasificación evita solapamiento.",
+    "huella": "9d75d770f6da488f195283d261034efda18d0a11af7c45c30ab6ca5159f8c92b"
+  },
+  {
+    "id": 4204,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la clasificación tripartita y se contrasta con la definición de los sujetos que integran el sector estatal.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 1 a 3 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 3 divide los entes en administrativos, empresariales y fundacionales. El 2 enumera componentes, el 1 objeto y el 5 Hacienda Pública.",
+    "revision2": "El artículo 3 clasifica en sector administrativo, empresarial y fundacional. El artículo 2 enumera entidades del sector público estatal desde el punto de vista institucional, el 1 define objeto y el 5 Hacienda Pública estatal. La clasificación en tres sectores aporta la diferencia frente al 2.",
+    "huella": "b426b4c8cac961b13e937e1e70b616f3a550d01f4bfa59c56d678d00dba17aac"
+  },
+  {
+    "id": 4205,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe la titularidad de los derechos y obligaciones de contenido económico para distinguir Hacienda Pública del conjunto del sector estatal.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 1 a 3 y 5, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 5.1 define Hacienda Pública estatal y el 5.2 clasifica sus derechos. Los arts. 3, 2 y 1 tratan respectivamente clasificación, composición y objeto de la ley.",
+    "revision2": "El artículo 5.1 define Hacienda Pública estatal por derechos y obligaciones de contenido económico de la AGE y de sus organismos autónomos. El 3 clasifica todo el sector público estatal, el 2 enumera sus entidades y el 1 fija el objeto de la ley.",
+    "huella": "b1918399b2b96218e6c36b82d39072a4cd6f7b403bdbf1dde8d15361a7a890f5"
+  },
+  {
+    "id": 4206,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan las reglas aplicables a la programación y a las actuaciones con incidencia presupuestaria.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 26 a 29, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 26 enumera los principios de programación y exige valorar efectos presupuestarios. El 27 trata gestión, el 28 escenarios y el 29 programas ministeriales.",
+    "revision2": "El artículo 26 enuncia principios de programación y exige valorar efectos del gasto dentro de disponibilidades y escenarios. El 27 gobierna gestión, el 28 escenarios y el 29 programas plurianuales ministeriales. El 28 y el 29 tratan también de programación en un sentido amplio, por lo que conviene acotar a la fijación de principios.",
+    "huella": "196cde8b304a3e3d9ff920885614a266f389d446be5abca24d6c236a615d7a04"
+  },
+  {
+    "id": 4207,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplean la especialidad de los créditos y la aplicación por importe íntegro como rasgos distintivos de gestión.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 26 a 29, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 27 establece la finalidad específica y la aplicación íntegra. El 26 fija reglas de programación, el 28 escenarios y el 29 programas plurianuales ministeriales.",
+    "revision2": "El artículo 27 fija los principios de gestión. Su apartado 2 recoge la especialidad cualitativa de los créditos y el 4 exige presupuestar por importe íntegro con excepciones. El 26 dicta principios de programación, el 28 escenarios y el 29 programas ministeriales.",
+    "huella": "6f56df40b3c3cb14e231365eca07c9027d1bd3da508d7a019f00e05f1ed7eb0a"
+  },
+  {
+    "id": 4208,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el escenario global de ingresos y gastos del desarrollo de programas por ministerios.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 26 a 29, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 28 regula los escenarios y su ajuste al objetivo de estabilidad. El 27 se refiere a gestión, el 29 a programas ministeriales y el 26 a principios de programación.",
+    "revision2": "El artículo 28 define los escenarios plurianuales que enmarcan cada año los PGE y fijan equilibrios básicos, previsiones de ingresos y recursos de políticas de gasto del sector estatal con presupuesto limitativo. El 27 aplica principios de gestión, el 29 desarrolla la programación ministerial y el 26 enuncia principios.",
+    "huella": "5035a8b3aceedb65e8f276b51e0795ba17033fa4d14700be1a3b8a6b739fced0"
+  },
+  {
+    "id": 4209,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el programa ministerial por su aprobación y remisión anual, separándolo del elaborado por cada centro gestor.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 27 a 30, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 29 regula programas ministeriales y atribuye aprobación al ministro del departamento. El 28 trata escenarios, el 30 elaboración de programas por centros y el 27 gestión.",
+    "revision2": "El artículo 29 regula programas plurianuales ministeriales referidos a los tres ejercicios siguientes. El 28 regula escenarios, el 30 programas de los centros gestores integrados en los ministeriales y el 27 gestión presupuestaria. El numeral y la escala ministerial permiten diferenciar los dos programas.",
+    "huella": "0196f7623b8a8a7714f8d04f869e4f6b6cefc5d173ec3a4e3b58d7be5f2a02c6"
+  },
+  {
+    "id": 4210,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la elaboración por cada centro de la aprobación ministerial y de la asignación ligada al cumplimiento.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 28 a 31, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 30 atribuye la elaboración a los titulares de los centros. El 29 se refiere a programas ministeriales, el 31 a asignación y objetivos y el 28 a escenarios.",
+    "revision2": "El artículo 30 exige integrar los programas de centros gestores del gasto en el ministerial y encarga elaborarlos a los titulares de los centros. El 29 se ocupa del programa ministerial, el 31 de asignación y objetivos y el 28 de escenarios plurianuales.",
+    "huella": "21e3a71366629b96c927db1cf52894325085075386c58d29ca989d3aca405505"
+  },
+  {
+    "id": 4211,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la relación entre asignaciones a centros y cumplimiento de objetivos en ejercicios anteriores.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 29 a 32, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 31 establece ese criterio. El 30 trata programas de los centros, el 32 define los PGE y el 29 regula programas ministeriales.",
+    "revision2": "El artículo 31 liga la asignación a centros gestores al nivel de cumplimiento de ejercicios anteriores, entre otros factores. El 30 trata sus programas, el 32 define el conjunto de los PGE y el 29 regula programas ministeriales con objetivos y dotaciones. La relación evaluativa retrospectiva distingue 31 frente a 29.",
+    "huella": "8b3cfd2f1936eaeba7584be1b750fd61d88d8c3b5f3a5d989b5d4523c7430e9f"
+  },
+  {
+    "id": 4212,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta a partir del contenido de la definición y se distingue de la enumeración de los presupuestos integrantes.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 30 a 33, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 32 define los PGE. El 31 trata asignaciones y objetivos, el 33 detalla ámbito y contenido y el 30 regula programas de centros gestores.",
+    "revision2": "El artículo 32 define los PGE como expresión cifrada, conjunta y sistemática de derechos y obligaciones a liquidar durante el ejercicio por los integrantes del sector público estatal. El 31 trata de asignaciones, el 33 concreta composición y contenido y el 30 programas plurianuales de centros gestores.",
+    "huella": "648d7b2c36c9c066c11876bb577349e78d6483b3cac6ee0a6613756153824958"
+  },
+  {
+    "id": 4213,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el alcance subjetivo de los PGE de la definición y del año natural presupuestario.",
+    "fuente": "BOE, Ley 47/2003, General Presupuestaria, arts. 31 a 34, https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+    "revision1": "El art. 33 indica qué presupuestos se integran y su contenido. El 32 define los PGE, el 34 regula el ámbito temporal y el 31 asignación y objetivos.",
+    "revision2": "El artículo 33 identifica los presupuestos limitativos y estimativos que integran los PGE y su contenido. El 32 aporta la definición, el 34 el ámbito temporal y el 31 la relación entre asignaciones y objetivos. Nombrar composición subjetiva y contenido mantiene una sola clave.",
+    "huella": "3cced2b4d988865ea2b7e08f81ed108bf508e47ef4063e1852ef724bd4cabe31"
+  }
+]

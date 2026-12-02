@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3384 de 4104** preguntas activas. Se han aprobado **3236**, bloqueado **148** y reescrito **2947**. Quedan **720** sin doble revisión consolidada.
+Doble revisión consolidada de **3424 de 4104** preguntas activas. Se han aprobado **3276**, bloqueado **148** y reescrito **2987**. Quedan **680** sin doble revisión consolidada.
 
-El registro contiene **90 lotes consolidados**. El último según la cola es el **090**, hasta el ID **4172**.
+El registro contiene **91 lotes consolidados**. El último según la cola es el **091**, hasta el ID **4213**.
 
-El primer lote pendiente de consolidación es el **091** (Identifica el artículo, Gestión financiera) y comienza en el ID **4174**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **092** (Identifica el artículo, Gestión financiera) y comienza en el ID **4214**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -14,15 +14,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 
 El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 3536–3565, 3566–3587 y 3588–3607. En esos 107 IDs la posición de la clave repite el ciclo 4, 3, 2, 1. El patrón permite anticipar respuestas al recorrer el banco en su orden original. El encargo exige conservar tanto el orden como el literal y la posición de las claves. Si se autoriza una actuación posterior, puede evaluarse un orden de presentación aleatorio que mantenga los identificadores y el progreso almacenado.
 
-En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3. Las posiciones se conservaron.
-
-## Lecturas guardadas para reanudar
-
-Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
-
-| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
-| --- | --- | ---: | ---: | --- |
-| [091](en-curso/091-primera-lectura.json) | Primera | 10 de 40 | 4183 | ID 4184 |
+En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2. Las posiciones se conservaron.
 
 
 ## Cobertura por tema
@@ -45,7 +37,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 111 | 4 | 0 | 111 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 68 | 2 | 0 | 67 |
-| Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
+| Identifica el artículo · Gestión financiera | 62 | 40 | 0 | 22 | 40 |
 | Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
 | Identifica el artículo · Global · Todas las normas | 33 | 0 | 0 | 33 | 0 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 0 | 0 | 200 | 0 |
@@ -144,6 +136,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [088](resultados/088.json) · 34 aprobadas, 1 bloqueadas, 34 reescritas. IDs reescritos 3688, 3689, 3690, 3691, 3692, 3693, 3694, 3695, 3696, 3697, 3698, 3699, 3700, 3701, 3702, 3703, 3704, 3705, 3706, 3707, 3708, 3709, 3710, 3711, 3712, 3713, 3714, 3715, 3716, 3717, 3718, 3720, 3721, 3722.
 - [089](resultados/089.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 4095, 4096, 4097, 4100, 4101, 4102, 4103, 4104, 4105, 4107, 4108, 4109, 4110, 4111, 4112, 4113, 4114, 4115, 4116, 4117, 4118, 4119, 4120, 4122, 4123, 4125, 4126, 4127, 4128, 4130, 4131, 4132, 4133, 4134, 4135, 4137, 4138.
 - [090](resultados/090.json) · 30 aprobadas, 0 bloqueadas, 30 reescritas. IDs reescritos 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151, 4152, 4153, 4154, 4155, 4156, 4157, 4158, 4159, 4164, 4165, 4166, 4167, 4168, 4169, 4170, 4171, 4172.
+- [091](resultados/091.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4174, 4175, 4176, 4177, 4178, 4179, 4180, 4181, 4182, 4183, 4184, 4185, 4186, 4187, 4188, 4189, 4190, 4191, 4192, 4193, 4194, 4195, 4196, 4197, 4198, 4199, 4200, 4201, 4202, 4203, 4204, 4205, 4206, 4207, 4208, 4209, 4210, 4211, 4212, 4213.
 
 ## Preguntas bloqueadas
 
@@ -537,7 +530,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1885-6627](<https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627>) · 5 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 25 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 904 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 905 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [BOE-A-1980-8648](<https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648>) · 1 pregunta.
@@ -571,13 +564,13 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2001-24963](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-24963>) · 1 pregunta.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 11 preguntas.
 - [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 2 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 186 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 198 preguntas.
 - [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
 - [BOE-A-2011-8282](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-8282>) · 1 pregunta.
-- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 116 preguntas.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 144 preguntas.
 - [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 3 preguntas.
 - [BOE-A-2013-13756](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-13756>) · 1 pregunta.
 - [BOE-A-2013-5940](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-5940>) · 1 pregunta.
