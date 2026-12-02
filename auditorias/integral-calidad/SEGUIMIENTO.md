@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **741 de 4104** preguntas activas. Se han aprobado **727**, bloqueado **14** y reescrito **629**. Quedan **3363** sin revisar.
+Avance parcial de **1044 de 4104** preguntas activas. Se han aprobado **1022**, bloqueado **22** y reescrito **827**. Quedan **3060** sin revisar.
 
-El primer lote pendiente es el **021** (Constitución, Repaso transversal · Articulado de la Constitución), desde el ID **67**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **029** (Unión Europea, Tema 1 · Unión Europea: integración, tratados y procedimientos), desde el ID **139**. La [cola](cola.json) conserva el orden para reanudar.
 
 ## Cobertura por tema
 
@@ -12,7 +12,7 @@ El primer lote pendiente es el **021** (Constitución, Repaso transversal · Art
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Organización del Estado · Tema 3 · Tribunal Constitucional | 447 | 437 | 10 | 0 | 383 |
 | Organización del Estado · Tema 2 · Derechos fundamentales, garantías y Defensor del Pueblo | 294 | 290 | 4 | 0 | 246 |
-| Constitución · Repaso transversal · Articulado de la Constitución | 303 | 0 | 0 | 303 | 0 |
+| Constitución · Repaso transversal · Articulado de la Constitución | 303 | 295 | 8 | 0 | 198 |
 | Unión Europea · Tema 1 · Unión Europea: integración, tratados y procedimientos | 231 | 0 | 0 | 231 | 0 |
 | Derecho Administrativo · Tema 1 · Fuentes del Derecho | 38 | 0 | 0 | 38 | 0 |
 | Derecho Administrativo · Tema 2 · La ley | 58 | 0 | 0 | 58 | 0 |
@@ -55,6 +55,14 @@ El primer lote pendiente es el **021** (Constitución, Repaso transversal · Art
 - [018](resultados/018.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 3042, 3043, 3044, 3045, 3046, 3047, 3048, 3049, 3050, 3051, 3052, 3053, 3054, 3055, 3056, 3057, 3059, 3060, 3061, 3062, 3063, 3064, 3065, 3066, 3068, 3069, 3070, 3071, 3072, 3073, 3074, 3075, 3076, 3077, 3078, 3079, 3080.
 - [019](resultados/019.json) · 40 aprobadas, 0 bloqueadas, 36 reescritas. IDs reescritos 3081, 3082, 3083, 3084, 3085, 3086, 3087, 3088, 3089, 3090, 3091, 3092, 3093, 3094, 3095, 3096, 3097, 3098, 3099, 3100, 3101, 900003, 900004, 900005, 900007, 900008, 900010, 900011, 900012, 900013, 900014, 900015, 900016, 900017, 900018, 900019.
 - [020](resultados/020.json) · 14 aprobadas, 0 bloqueadas, 13 reescritas. IDs reescritos 900020, 900021, 900022, 900023, 900024, 900025, 900026, 900027, 900028, 900030, 900031, 900032, 900033.
+- [021](resultados/021.json) · 38 aprobadas, 2 bloqueadas, 29 reescritas. IDs reescritos 67, 68, 69, 70, 72, 74, 76, 78, 79, 80, 82, 84, 85, 87, 88, 89, 90, 92, 94, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106.
+- [022](resultados/022.json) · 39 aprobadas, 1 bloqueadas, 26 reescritas. IDs reescritos 108, 109, 111, 112, 114, 115, 116, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 134, 136, 137, 367, 373.
+- [023](resultados/023.json) · 40 aprobadas, 0 bloqueadas, 25 reescritas. IDs reescritos 383, 385, 391, 399, 401, 403, 405, 407, 409, 411, 415, 417, 423, 425, 427, 431, 435, 437, 443, 445, 449, 451, 455, 459, 461.
+- [024](resultados/024.json) · 39 aprobadas, 1 bloqueadas, 22 reescritas. IDs reescritos 463, 469, 471, 475, 487, 489, 491, 493, 495, 497, 499, 501, 503, 505, 509, 515, 519, 523, 529, 531, 533, 539.
+- [025](resultados/025.json) · 39 aprobadas, 1 bloqueadas, 28 reescritas. IDs reescritos 541, 543, 545, 547, 549, 551, 555, 557, 559, 561, 563, 567, 569, 571, 575, 577, 583, 587, 591, 595, 599, 605, 607, 609, 611, 613, 617, 619.
+- [026](resultados/026.json) · 38 aprobadas, 2 bloqueadas, 27 reescritas. IDs reescritos 623, 625, 627, 631, 633, 635, 643, 645, 647, 651, 653, 655, 657, 659, 663, 667, 669, 671, 673, 675, 679, 683, 687, 693, 695, 697, 699.
+- [027](resultados/027.json) · 40 aprobadas, 0 bloqueadas, 20 reescritas. IDs reescritos 701, 794, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 849, 850, 851, 852, 853, 854.
+- [028](resultados/028.json) · 22 aprobadas, 1 bloqueadas, 21 reescritas. IDs reescritos 855, 856, 857, 858, 859, 861, 862, 863, 864, 865, 866, 867, 868, 869, 871, 872, 873, 2640, 2641, 2642, 2643.
 
 ## Preguntas bloqueadas
 
@@ -72,11 +80,21 @@ El primer lote pendiente es el **021** (Constitución, Repaso transversal · Art
 - ID 2570. La clave indica que preside el adjunto a quien se delegue «esa función», cuyo antecedente en el enunciado es presidir el Consejo. La presidencia titular corresponde legalmente al adjunto que recibe las funciones del Mecanismo, y el Reglamento prevé que el otro lo supla en caso de ausencia o vacante. Propuesta: preguntar «¿Quién asume la presidencia titular del Consejo Asesor cuando el Defensor del Pueblo delega la función de ejercer los cometidos del Mecanismo Nacional de Prevención de la Tortura?» y explicar que se delega el ejercicio del Mecanismo, del que deriva la presidencia. [Lote 016](resultados/016.json)
 - ID 3041. El enunciado no identifica la norma y admite otros criterios presupuestarios que prevé la legislación. Propuesta: «¿Qué dos criterios menciona expresamente el artículo 31.2 de la Constitución respecto de la programación y ejecución del gasto público?» [Lote 018](resultados/018.json)
 - ID 3067. La clave expresa una facultad, pero el artículo impone las garantías como requisito de la ley reguladora. Propuesta de clave: «La ley incluirá las garantías precisas para asegurar el funcionamiento de los servicios esenciales de la comunidad». Reescribir la explicación para distinguir el mandato de garantías de las limitaciones que la ley pueda establecer. [Lote 018](resultados/018.json)
+- ID 91. La clave identifica el umbral constitucional, pero el enunciado pregunta qué mayoría puede solicitar la sesión y tres quintos también reúnen ese umbral. Propuesta: «¿Qué mayoría mínima de los miembros de una Cámara se requiere para solicitar una sesión extraordinaria por iniciativa de sus miembros?» [Lote 021](resultados/021.json)
+- ID 93. Se pide qué fracción puede solicitar el referéndum, por lo que todas las fracciones ofrecidas cumplen el mínimo. Propuesta: «¿Qué fracción mínima de los miembros de cualquiera de las Cámaras se requiere para solicitar el referéndum de una reforma constitucional ordinaria?» [Lote 021](resultados/021.json)
+- ID 133. El enunciado pregunta por una duración inicial posible, de modo que tanto los 15 como los 30 días son compatibles con el artículo 116.3 CE y el art. 13.2.c LO 4/1981. Propuesta: «¿Cuál es la duración máxima inicial del estado de excepción conforme al artículo 116.3 de la Constitución?». Solo con ese alcance resulta inequívoca la clave de 30 días. [Lote 022](resultados/022.json)
+- ID 513. Dos opciones regulan sesiones conjuntas. El artículo 72.2 establece la presidencia y el reglamento de esas sesiones. El artículo 74.1 dispone cuándo se reúnen conjuntamente. Propuesta: preguntar por el precepto que prevé la sesión conjunta para ejercer las competencias no legislativas del título II. [Lote 024](resultados/024.json)
+- ID 553. El enunciado original pide identificar qué artículo regula la autorización de las Cortes para celebrar determinados tratados. El artículo 94 exige autorización previa de las Cortes para determinadas categorías y el artículo 93 autoriza mediante ley orgánica los tratados de atribución del ejercicio de competencias. Ambas opciones responden a la redacción original. Propuesta de enunciado: «¿Qué artículo de la Constitución exige autorización previa de las Cortes Generales para que el Estado preste su consentimiento a tratados por su carácter militar o por implicar obligaciones financieras para la Hacienda Pública?» [Lote 025](resultados/025.json)
+- ID 661. El enunciado abarca las competencias asumibles en general y ofrece el artículo 149, que regula la asunción residual además de la enumeración del 148. Propuesta: «¿Qué artículo enumera las materias que pueden asumir inicialmente las comunidades autónomas y prevé su ampliación pasados cinco años mediante reforma estatutaria?» [Lote 026](resultados/026.json)
+- ID 681. La pregunta genérica admite el 157.1.c, que incluye en los recursos autonómicos las transferencias del Fondo y las asignaciones presupuestarias. Propuesta: «¿Qué artículo prevé asignaciones para garantizar un nivel mínimo de servicios públicos fundamentales y atribuye a las Cortes el reparto del Fondo de Compensación para gastos de inversión?» [Lote 026](resultados/026.json)
+- ID 860. La pregunta admite cualquier mayoría superior a la simple porque pregunta cuál se puede utilizar. Además, el Reglamento exige en todo caso mayoría absoluta para levantar un veto sobre una ley orgánica. Propuesta: preguntar por la mayoría mínima que basta para ratificar el texto inicial de un proyecto de ley ordinaria tras dos meses desde la interposición del veto. [Lote 028](resultados/028.json)
 
 ## Fuentes consultadas
 
 Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicable. La lista agrupa las referencias por documento.
 
+- [detalle-articulo](<https://constitucion.congreso.es/detalle-articulo?numero=135>) · 1 pregunta.
+- [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=167>) · 2 preguntas.
 - [Tribunal Constitucional, resolución 25221](<https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/25221>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 23437](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23437>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 23557](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23557>) · 2 preguntas.
@@ -84,14 +102,15 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [Tribunal Constitucional, resolución 26367](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/26367>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 31455](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/31455>) · 1 pregunta.
 - [Tribunal Constitucional, resolución 32080](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/32080>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 284 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 587 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
-- [BOE-A-1981-12774](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774>) · 3 preguntas.
+- [BOE-A-1981-12774](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774>) · 6 preguntas.
 - [BOE-A-1982-11584](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584>) · 1 pregunta.
-- [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 2 preguntas.
+- [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 8 preguntas.
 - [BOE-A-1983-10613](<https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613>) · 7 preguntas.
+- [BOE-A-1985-11672](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672>) · 11 preguntas.
 - [BOE-A-1985-12666](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666>) · 2 preguntas.
 - [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
 - [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
@@ -101,11 +120,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1995-25714](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714>) · 1 pregunta.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 6 preguntas.
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
-- [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 1 pregunta.
+- [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 2 preguntas.
 - [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 1 pregunta.
 - [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 1 pregunta.
+- [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 1 pregunta.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 1 pregunta.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
@@ -121,21 +141,24 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2021-13032](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-13032>) · 1 pregunta.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
 - [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
+- [BOE-A-2026-14329](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329>) · 1 pregunta.
 - [BOE-T-1989-4943](<https://www.boe.es/buscar/doc.php?id=BOE-T-1989-4943>) · 1 pregunta.
 - [BOE-T-1996-24338](<https://www.boe.es/buscar/doc.php?id=BOE-T-1996-24338>) · 1 pregunta.
 - [BOE-A-2009-17492](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-17492>) · 1 pregunta.
 - [BOE-A-2010-5208](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-5208>) · 1 pregunta.
+- [BOE-A-2011-15210](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210>) · 1 pregunta.
 - [BOE-A-2012-2143](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-2143>) · 1 pregunta.
 - [BOE-A-2015-3439](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-3439>) · 1 pregunta.
 - [BOE-A-2020-3346](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-3346>) · 2 preguntas.
 - [BOE-A-2022-17967](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17967>) · 1 pregunta.
 - [BOE-A-2023-14930](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14930>) · 2 preguntas.
 - [BOE-A-2023-6656](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656>) · 3 preguntas.
-- [BOE-A-2024-3099](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099>) · 4 preguntas.
+- [BOE-A-2024-3099](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099>) · 5 preguntas.
 - [BOE-A-2025-12404](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12404>) · 1 pregunta.
 - [BOE-A-2025-22784](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22784>) · 1 pregunta.
 - [BOE-A-2025-294](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-294>) · 1 pregunta.
 - [BOE-A-2025-7429](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429>) · 1 pregunta.
+- [BOE-A-2026-10881](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881>) · 4 preguntas.
 - [(1](<https://www.boe.es/eli/es/a/1982/07/14/(1>) · 1 pregunta.
 - [3](<https://www.boe.es/eli/es/lo/1979/12/18/3>) · 1 pregunta.
 - [4](<https://www.boe.es/eli/es/lo/1979/12/18/4>) · 1 pregunta.
