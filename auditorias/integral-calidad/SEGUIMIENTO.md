@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3718 de 4104** preguntas activas. Se han aprobado **3563**, bloqueado **155** y reescrito **3272**. Quedan **386** sin doble revisión consolidada.
+Doble revisión consolidada de **3758 de 4104** preguntas activas. Se han aprobado **3602**, bloqueado **156** y reescrito **3311**. Quedan **346** sin doble revisión consolidada.
 
-El registro contiene **99 lotes consolidados**. El último según la cola es el **099**, hasta el ID **4705**.
+El registro contiene **100 lotes consolidados**. El último según la cola es el **100**, hasta el ID **900073**.
 
-El primer lote pendiente de consolidación es el **100** (Organización del Estado, Tema 4 · La Corona) y comienza en el ID **900034**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **101** (Organización del Estado, Tema 4 · La Corona) y comienza en el ID **900074**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -24,8 +24,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [100](en-curso/100-primera-lectura.json) | Primera | 20 de 40 | 900053 | ID 900054 |
-| [100](en-curso/100-segunda-lectura.json) | Segunda | 14 de 40 | 900047 | ID 900048 |
 | [101](en-curso/101-primera-lectura.json) | Primera | 20 de 40 | 900093 | ID 900094 |
 | [102](en-curso/102-segunda-lectura.json) | Segunda | 6 de 6 | 900119 | Lectura completa |
 
@@ -54,7 +52,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Recursos humanos | 39 | 36 | 3 | 0 | 36 |
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 196 | 4 | 0 | 194 |
-| Organización del Estado · Tema 4 · La Corona | 86 | 0 | 0 | 86 | 0 |
+| Organización del Estado · Tema 4 · La Corona | 86 | 39 | 1 | 46 | 39 |
 | RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 0 | 0 | 300 | 0 |
 
 ## Registro por lote
@@ -158,6 +156,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [097](resultados/097.json) · 40 aprobadas, 0 bloqueadas, 38 reescritas. IDs reescritos 4586, 4587, 4588, 4589, 4590, 4591, 4592, 4593, 4594, 4595, 4596, 4597, 4598, 4599, 4600, 4601, 4603, 4604, 4605, 4606, 4607, 4608, 4609, 4610, 4611, 4612, 4613, 4614, 4615, 4616, 4617, 4618, 4620, 4621, 4622, 4623, 4624, 4625.
 - [098](resultados/098.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 4626, 4627, 4628, 4629, 4630, 4631, 4632, 4633, 4634, 4635, 4636, 4637, 4638, 4639, 4640, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4648, 4649, 4650, 4651, 4652, 4653, 4654, 4655, 4656, 4657, 4658, 4660, 4661, 4662, 4663, 4664, 4665.
 - [099](resultados/099.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 4666, 4667, 4668, 4669, 4670, 4671, 4672, 4673, 4674, 4675, 4676, 4677, 4678, 4679, 4680, 4681, 4682, 4683, 4684, 4685, 4686, 4687, 4688, 4689, 4690, 4691, 4692, 4693, 4694, 4695, 4696, 4697, 4698, 4700, 4701, 4702, 4703, 4704, 4705.
+- [100](resultados/100.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 900034, 900035, 900036, 900037, 900038, 900039, 900040, 900041, 900042, 900043, 900044, 900045, 900046, 900047, 900048, 900049, 900050, 900052, 900053, 900054, 900055, 900056, 900057, 900058, 900059, 900060, 900061, 900062, 900063, 900064, 900065, 900066, 900067, 900068, 900069, 900070, 900071, 900072, 900073.
 
 ## Preguntas bloqueadas
 
@@ -316,6 +315,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 4584. El desacuerdo en el Coreper permite elevar un punto al Consejo, pero la práctica oficial también prevé seguir negociando o devolverlo al grupo de trabajo. El original no indica si ya se elevó y la clave da por necesario un paso que es solo una posibilidad. Propuesta conservando clave e índice: «¿Qué tratamiento reciben los asuntos que, tras examinarse en el Coreper, se inscriben como puntos B del orden del día del Consejo?». Explicar que esos puntos requieren debate en el Consejo, que decide sobre el fondo. [Lote 096](resultados/096.json)
 - ID 4659. «Apartarse de la posición parlamentaria» puede referirse al rechazo de la posición común o a la falta de incorporación de enmiendas. En el primer caso se exige unanimidad. Si la Comisión no acepta las enmiendas, el Consejo puede adoptar por mayoría cualificada su propuesta reexaminada sin incorporarlas. Propuesta: «En el antiguo procedimiento de cooperación, ¿qué mayoría necesitaba el Consejo para pronunciarse en segunda lectura si el Parlamento Europeo había rechazado su posición común?». Mantener «Unanimidad» y su posición. [Lote 098](resultados/098.json)
 - ID 4699. El enunciado original permite tanto 28 como 36, pues ambas cifras superan la mitad de los 54 votos. Propuesta: «¿Cuál es el número mínimo de votos necesario para alcanzar la mayoría simple, si los parlamentos nacionales disponen en total de 54 votos?» Conserva la clave «28» y su posición. [Lote 099](resultados/099.json)
+- ID 900051. El enunciado original solo indica la inhabilitación del Rey y la mayoría de edad del heredero. El artículo 59.2 CE exige además que las Cortes Generales reconozcan la imposibilidad del Rey para ejercer su autoridad. Sin ese reconocimiento no se abre la Regencia por esta vía y ninguna alternativa puede asegurarse. Queda bloqueada conforme al ENCARGO. Propuesta: «Si el Rey se inhabilita para ejercer su autoridad, las Cortes Generales reconocen esa imposibilidad y la persona heredera de la Corona es mayor de edad y española, ¿quién asume de inmediato la Regencia?». Se conservan el literal «El Príncipe heredero» y su posición original. [Lote 100](resultados/100.json)
 
 ## Fuentes consultadas
 
@@ -636,7 +636,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1885-6627](<https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627>) · 5 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 26 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 929 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 968 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [BOE-A-1980-8648](<https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648>) · 1 pregunta.
@@ -653,6 +653,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
 - [BOE-A-1985-5392](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392>) · 10 preguntas.
 - [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 4 preguntas.
+- [BOE-A-1987-25284](<https://www.boe.es/buscar/act.php?id=BOE-A-1987-25284>) · 1 pregunta.
 - [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
 - [BOE-A-1989-10767](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767>) · 1 pregunta.
 - [BOE-A-1989-8508](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508>) · 1 pregunta.
@@ -672,6 +673,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 2 preguntas.
 - [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 220 preguntas.
 - [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
+- [BOE-A-2005-18933](<https://www.boe.es/buscar/act.php?id=BOE-A-2005-18933>) · 1 pregunta.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
@@ -745,6 +747,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2013-5126](<https://www.boe.es/buscar/doc.php?id=BOE-A-2013-5126>) · 1 pregunta.
 - [BOE-A-2013-7094](<https://www.boe.es/buscar/doc.php?id=BOE-A-2013-7094>) · 2 preguntas.
 - [BOE-A-2014-11064](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-11064>) · 1 pregunta.
+- [BOE-A-2014-2709](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2709>) · 1 pregunta.
+- [BOE-A-2014-5395](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5395>) · 1 pregunta.
+- [BOE-A-2014-6476](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-6476>) · 2 preguntas.
+- [BOE-A-2014-7368](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7368>) · 1 pregunta.
 - [BOE-A-2014-9467](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-9467>) · 1 pregunta.
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
@@ -808,6 +814,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1977-9545](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-9545>) · 3 preguntas.
 - [BOE-A-1978-30906](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-30906>) · 1 pregunta.
 - [BOE-A-1979-1](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1979-1>) · 1 pregunta.
+- [BOE-A-1980-1564](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-1564>) · 1 pregunta.
 - [BOE-A-1994-626](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626>) · 7 preguntas.
 - [BOE-A-2009-17492](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-17492>) · 1 pregunta.
 - [BOE-A-2009-18898](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898>) · 16 preguntas.
@@ -845,6 +852,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [3](<https://www.boe.es/eli/es/lo/1981/04/06/3>) · 1 pregunta.
 - [con](<https://www.boe.es/eli/es/lo/1985/01/18/1/con>) · 1 pregunta.
 - [6](<https://www.boe.es/eli/es/lo/1985/07/01/6>) · 1 pregunta.
+- [3](<https://www.boe.es/eli/es/lo/2014/06/18/3>) · 2 preguntas.
 - [con](<https://www.boe.es/eli/es/lo/2015/07/28/9/con>) · 2 preguntas.
 - [con](<https://www.boe.es/eli/es/o/2002/06/06/apu1461/con>) · 3 preguntas.
 - [snd196](<https://www.boe.es/eli/es/o/2025/02/25/snd196>) · 2 preguntas.
@@ -853,6 +861,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [(2)](<https://www.boe.es/eli/es/res/2018/07/20/%282%29>) · 9 preguntas.
 - [GMD-1918-251.pdf](<https://www.boe.es/gazeta/dias/1918/09/08/pdfs/GMD-1918-251.pdf>) · 1 pregunta.
 - [flyer_ley_fundamental_pdf.pdf](<https://www.bundestag.de/resource/blob/658022/160ce346b7f4d14f05fcbf8080a60fc0/flyer_ley_fundamental_pdf.pdf>) · 2 preguntas.
+- [biografia.aspx](<https://www.casareal.es/ES/FamiliaReal/PrincesaLeonor/Paginas/biografia.aspx>) · 1 pregunta.
 - [italia-y-españa-influencias-y-dinámica-constitucional](<https://www.cepc.gob.es/blog/italia-y-espa%C3%B1a-influencias-y-din%C3%A1mica-constitucional>) · 2 preguntas.
 - [constituciones-flexibles-y-constituciones-rigidas-14](<https://www.cepc.gob.es/publicaciones/monografias/constituciones-flexibles-y-constituciones-rigidas-14>) · 2 preguntas.
 - [15777repne009073.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15777repne009073.pdf>) · 1 pregunta.

@@ -1,0 +1,402 @@
+[
+  {
+    "id": 900034,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el reconocimiento de la denominación constitucional exacta y empleo otros títulos o fórmulas nominales próximas.",
+    "fuente": "Constitución Española, art. 56.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (Constitución Española, art. 56.2)",
+    "revision1": "El artículo 56.2 emplea «Rey de España». Las otras fórmulas no son el título que fija el artículo. Se mantiene la posibilidad de usar otros títulos de la Corona.",
+    "revision2": "El título que menciona la Constitución es Rey de España, además de los demás que corresponden a la Corona. Las variantes Rey del Estado español, Príncipe de España y Rey de las Cortes Generales no son el título constitucional que se pregunta.",
+    "huella": "3ac83787e1b897fd4725e0b8ce91bdc158cb3fe39343f9ee0dcf655126339606"
+  },
+  {
+    "id": 900035,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclaro que su comunidad histórica remite a España. Conservo categorías de países de formato comparable.",
+    "fuente": "Constitución Española, art. 56.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (Constitución Española, art. 56.1)",
+    "revision1": "El artículo 56.1 menciona expresamente las naciones de la comunidad histórica de España. No identifica al grupo destacado mediante su pertenencia a la UE, al Consejo de Europa o a la OTAN.",
+    "revision2": "La más alta representación es del Estado español y se destaca respecto de las naciones de su comunidad histórica. La Unión Europea, el Consejo de Europa y la OTAN son marcos de pertenencia que el precepto no utiliza como criterio.",
+    "huella": "a8f825e634d0bd5d16adae085530ad384a25121676da5274c91c1d215377a03b"
+  },
+  {
+    "id": 900036,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto a la persona nombrada literalmente en el artículo y conservo cuatro monarcas españoles de la dinastía.",
+    "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.1)",
+    "revision1": "El texto menciona a Juan Carlos I de Borbón y lo identifica como legítimo heredero de la dinastía histórica. Felipe VI, Alfonso XII y Alfonso XIII no son el monarca designado en el precepto.",
+    "revision2": "El precepto identifica a los sucesores de Juan Carlos I de Borbón y lo califica de legítimo heredero de la dinastía histórica. Felipe VI, Alfonso XII y Alfonso XIII son monarcas distintos de aquel a quien se refiere el texto.",
+    "huella": "521bc4517f56d206083a68e68aab41dd815d7ad3cbd0a14dbc9f3cff0589b97a"
+  },
+  {
+    "id": 900037,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que la comparación se produce entre líneas y que el grado se examina después. Reúno factores reales del orden sucesorio.",
+    "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.1)",
+    "revision1": "La línea anterior prevalece sobre las posteriores. Proximidad de grado, sexo y edad solo operan después, en la secuencia del artículo.",
+    "revision2": "La línea anterior prevalece sobre las posteriores. El grado, el sexo y la edad operan después, en la secuencia legal. El grado más remoto no se prefiere dentro de la misma línea y ni la edad ni el sexo tienen prioridad sobre la línea.",
+    "huella": "28388b029c5e9eb44c7e83a9853e5b9b99850ac55da40936a77d643c7b958ba3"
+  },
+  {
+    "id": 900038,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo la pregunta dentro de una misma línea y convierto los distractores en otros criterios comparables para elegir el grado.",
+    "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.1)",
+    "revision1": "Dentro de la línea se prefiere el grado más próximo. Lejanía, edad o sexo no sustituyen ese criterio cuando los grados difieren.",
+    "revision2": "En una misma línea se prefiere el grado de parentesco más próximo al más remoto. La edad solo entra en juego tras el grado y el sexo. Las Cortes pueden proveer a la sucesión si se extinguen las líneas, pero no fijan un grado bajo la regla ordinaria.",
+    "huella": "fe83b1159fec54707d8f3c8b08259e0023a7ae79461914bc87c92a0d87296b50"
+  },
+  {
+    "id": 900039,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Indico las dos condiciones que preceden a la comparación por sexo. Enfrento reglas de preferencia comparables en vez de un órgano que no decide en este supuesto.",
+    "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.1)",
+    "revision1": "Dentro de la misma línea y grado, el artículo prefiere al varón. Anteponer a la mujer, la edad o la mayoría de edad no refleja ese criterio.",
+    "revision2": "La preferencia del varón es el criterio de sexo que aplica una vez igualadas línea y grado. No existe una preferencia constitucional de la mujer por sexo, ni se llega directamente a la edad en grados iguales, ni deciden las Cortes en ese punto de la secuencia.",
+    "huella": "f9ff3545c8c32a2d6e2d8358fd910b031891814bfeea7d73551bfda275016e32"
+  },
+  {
+    "id": 900040,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclaro los tres criterios previos a la edad. Sustituyo designaciones de órganos sin papel en el supuesto por otras reglas de elección plausibles.",
+    "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.1)",
+    "revision1": "La mayor edad es el último criterio, después de línea, grado y sexo. Ni se prefiere la menor edad ni se remite el desempate al Rey o a las Cortes.",
+    "revision2": "Una vez coinciden línea, grado y sexo, precede la persona de más edad. La de menos edad tendría la prioridad inversa. Ni el Gobierno ni el Rey designan libremente a la persona que debe preceder en ese empate.",
+    "huella": "cee186c9d4947ae21e46a0a380e347fd5b5b77aa60d201f18c96d39567eb1700"
+  },
+  {
+    "id": 900041,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por la denominación expresamente recogida en la Constitución y suprimo adverbios que delataban los distractores. La explicación recoge la forma femenina del régimen de títulos.",
+    "fuente": "Constitución Española, art. 57.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) y Real Decreto 1368/1987, art. 2 (https://www.boe.es/buscar/act.php?id=BOE-A-1987-25284#a2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.2) | https://www.casareal.es/ES/FamiliaReal/PrincesaLeonor/Paginas/biografia.aspx (Casa de S. M. el Rey, dignidad y títulos de la heredera)",
+    "revision1": "El artículo 57.2 cita Príncipe de Asturias. Las dignidades de Infante de España, Príncipe de Viana y Príncipe de Girona no son la denominación que el artículo menciona expresamente.",
+    "revision2": "El artículo 57.2 menciona expresamente Príncipe de Asturias, que la actual heredera ostenta en femenino. Infante y Regente no son la dignidad del heredero. Girona es un título histórico que puede acompañarla y la opción que dice exclusivamente es incorrecta.",
+    "huella": "0d6164346e38d24f4c115a7f4b6fdcf92ddecfed8896449b8db6abe39b1dccdf"
+  },
+  {
+    "id": 900042,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo la hipótesis de que se extingan todas las líneas sucesorias. Las cuatro alternativas son órganos constitucionales reales.",
+    "fuente": "Constitución Española, art. 57.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.3)",
+    "revision1": "La competencia corresponde a las Cortes Generales. Ni el Tribunal Constitucional, ni el Consejo de Estado, ni el Consejo de Ministros proveen la sucesión en ese supuesto.",
+    "revision2": "Extinguidas todas las líneas llamadas en Derecho, proveen a la sucesión las Cortes Generales atendiendo a los intereses de España. El Tribunal Constitucional, el Consejo de Estado y el Consejo de Ministros no ejercen esa atribución.",
+    "huella": "a8cc3072c2c3505cbe6d3146dac07f4f04fd3ca47f1a10c0e497305b6eba7e71"
+  },
+  {
+    "id": 900043,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico que la prohibición ha de proceder de los dos sujetos constitucionales. Sustituyo tres opciones asimétricas por pares de autoridades.",
+    "fuente": "Constitución Española, art. 57.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.4)",
+    "revision1": "El artículo exige prohibición expresa del Rey y de las Cortes Generales. Ni solo una Cámara ni el Gobierno reemplazan a alguno de los dos titulares requeridos.",
+    "revision2": "La exclusión requiere que el matrimonio contravenga la prohibición expresa tanto del Rey como de las Cortes Generales. El Gobierno, el Congreso por sí solo y el Rey sin la prohibición de las Cortes no cumplen la exigencia conjunta.",
+    "huella": "3529a979a1a4d78aae787b29ab1c61ddd47d3abf379d9f205157938fb6743d32"
+  },
+  {
+    "id": 900044,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Incluyo las condiciones de la exclusión y ofrezco perímetros sucesorios alternativos. Mantengo la diferencia entre descendientes y otros familiares.",
+    "fuente": "Constitución Española, art. 57.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.4)",
+    "revision1": "Quedan fuera la persona con derecho a suceder y sus descendientes. No se limita a la persona, a hijos mayores de edad o a una línea ascendente o colateral.",
+    "revision2": "La persona que tiene derecho sucesorio y contrae matrimonio pese a la prohibición conjunta queda excluida, igual que su descendencia. La consecuencia no se extiende a ascendientes o colaterales y no depende de la mayoría de edad de sus hijos.",
+    "huella": "cf369fe7fb34971e5d46ec151851c84c821a77c40dd06839755772678c4c67d2"
+  },
+  {
+    "id": 900045,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclaro que se busca la clase de norma exigida por la Constitución. Mantengo cuatro tipos normativos comparables y fundamento el alcance de la reserva.",
+    "fuente": "Constitución Española, art. 57.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 (Constitución Española, art. 57.5)",
+    "revision1": "El artículo 57.5 reserva la materia a ley orgánica. Reales decretos, decretos legislativos y leyes ordinarias no tienen el rango específico requerido.",
+    "revision2": "La Constitución reserva a la ley orgánica las abdicaciones, renuncias y dudas de hecho o de derecho sucesorias. Real decreto, decreto legislativo y ley ordinaria no satisfacen esa reserva.",
+    "huella": "766a566bb6dad2452ad9e932a4ca454593e855757a03e232667019eb3e1dabaa"
+  },
+  {
+    "id": 900046,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo la clave y confronto cuatro referencias reales de 2014. La explicación distingue la fecha de la disposición de la fecha en que produjo efectos.",
+    "fuente": "Constitución Española, art. 57.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) y Ley Orgánica 3/2014, artículo único y disposición final única, BOE del 19 de junio de 2014 (https://www.boe.es/eli/es/lo/2014/06/18/3) | https://www.boe.es/buscar/doc.php?id=BOE-A-2014-6476 (Ley Orgánica 3/2014, artículo único, disposición final y datos de publicación) | https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2709 (LO 1/2014, justicia universal) | https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5395 (LO 2/2014, Estatuto de Castilla-La Mancha) | https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7368 (LO 4/2014, reforma del Poder Judicial) | BOE, LO 1/2014 (https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2709), LO 2/2014 (https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5395) y LO 4/2014 (https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7368)",
+    "revision1": "La disposición aprobada fue la LO 3/2014, de 18 de junio. La publicación el 19 de junio determinó su entrada en vigor y la eficacia de la abdicación. Los demás números, fechas y años no identifican esa ley.",
+    "revision2": "La abdicación la hizo efectiva la LO 3/2014, de 18 de junio. Junio de 2015 o las numeraciones 1 y 2 no identifican la norma, y la publicación al día siguiente no cambia su fecha de disposición.",
+    "huella": "aff7a838721958a57d06d3ec97f15b1d92461c5e1a0ae27752d84fe2cb76bbbc"
+  },
+  {
+    "id": 900047,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uso fechas del expediente que compiten con la publicación y entrada en vigor. Separo la comunicación de la voluntad, la fecha de la ley y la eficacia.",
+    "fuente": "Ley Orgánica 3/2014, artículo único y disposición final única, BOE del 19 de junio de 2014 (https://www.boe.es/eli/es/lo/2014/06/18/3) | https://www.boe.es/buscar/doc.php?id=BOE-A-2014-6476 (Ley Orgánica 3/2014, artículo único, disposición final y datos de publicación)",
+    "revision1": "La abdicación tuvo efecto el 19 de junio de 2014. La ley está fechada el día 18 y Juan Carlos I comunicó su voluntad el 2 de junio. El día 20 es posterior.",
+    "revision2": "La fecha de efectividad es la de publicación y entrada en vigor, 19 de junio de 2014. El 18 es la fecha de la disposición y el 20 de junio y 19 de julio son posteriores a su publicación.",
+    "huella": "534d0ba3b7f196c5b2ab9f2063fa0ae43b010c8efa654700f4290efe93570233"
+  },
+  {
+    "id": 900048,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Uso la terminología constitucional para la pareja de la persona titular y comparo la Regencia con otras funciones constitucionales de la Corona.",
+    "fuente": "Constitución Española, art. 58 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a58) y Constitución Española, art. 59 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a58 (Constitución Española, art. 58) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.1 a .4)",
+    "revision1": "El artículo 58 contempla la Regencia como única excepción. Sancionar leyes, acreditar representantes o presidir sesiones del Consejo de Ministros no son excepciones autónomas por la condición de consorte.",
+    "revision2": "El artículo 58 exceptúa únicamente la Regencia, en las condiciones del artículo 59. La tutela, el mando ordinario y la sanción por delegación no son excepciones para la Reina consorte o el consorte de la Reina.",
+    "huella": "9cb3c98c5dbcf31c148dc7af0672cb7ecb6be486deba28c4debb73721f08b75e"
+  },
+  {
+    "id": 900049,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencio la prioridad de los progenitores de la llamada subsidiaria al pariente adulto y de la tutela testamentaria.",
+    "fuente": "Constitución Española, art. 59.1 y 59.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.1 y .4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1)",
+    "revision1": "El padre o la madre ejerce la Regencia con prioridad si reúne los requisitos. El pariente adulto más próximo solo actúa en defecto de progenitor habilitado. El tutor y el presidente del Congreso no son titulares prioritarios.",
+    "revision2": "El padre o la madre del Rey menor ocupa el primer lugar para la Regencia y debe reunir los requisitos generales. Tutor testamentario e institución del Congreso no son llamadas prioritarias. El pariente inmediato en el orden sucesorio actúa en defecto de los progenitores.",
+    "huella": "d8c53171c27479b334ad776e0dc7636c306f3deff42c87f6c921b8a47a03a44e"
+  },
+  {
+    "id": 900050,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enuncio la actuación necesaria para abrir la Regencia por inhabilitación sin presentar la decisión como una declaración judicial. Comparo órganos constitucionales.",
+    "fuente": "Constitución Española, art. 59.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.2)",
+    "revision1": "Las Cortes Generales reconocen la imposibilidad del Rey de ejercer su autoridad. El Congreso por sí solo, el Gobierno o el Tribunal Constitucional no tienen esta atribución.",
+    "revision2": "Las Cortes Generales reconocen la imposibilidad del Rey para ejercer su autoridad. El Congreso por sí solo, el Tribunal Constitucional y el Consejo de Ministros no asumen ese reconocimiento.",
+    "huella": "eb13b26c71f046dd639bb49cfdf69eca52092170105edb6bbd2ab8c7950a23b6"
+  },
+  {
+    "id": 900051,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado original solo indica la inhabilitación del Rey y la mayoría de edad del heredero. El artículo 59.2 CE exige además que las Cortes Generales reconozcan la imposibilidad del Rey para ejercer su autoridad. Sin ese reconocimiento no se abre la Regencia por esta vía y ninguna alternativa puede asegurarse. Queda bloqueada conforme al ENCARGO. Propuesta: «Si el Rey se inhabilita para ejercer su autoridad, las Cortes Generales reconocen esa imposibilidad y la persona heredera de la Corona es mayor de edad y española, ¿quién asume de inmediato la Regencia?». Se conservan el literal «El Príncipe heredero» y su posición original.",
+    "fuente": "Constitución Española, art. 59.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.2)",
+    "revision1": "El Príncipe heredero adulto asume inmediatamente la Regencia una vez reconocida la imposibilidad. El progenitor o el pariente adulto se consideran en el supuesto subsidiario previsto para un heredero menor. La tutela tiene otra finalidad.",
+    "revision2": "La imposibilidad de ejercer la autoridad debe haber sido reconocida por las Cortes Generales. La mera inhabilitación más la mayoría de edad del heredero no acreditan el presupuesto constitucional para asumir inmediatamente la Regencia. Ninguno de los otros cargos adquiere la Regencia en ese supuesto incompleto.",
+    "huella": "847ab52d8883614ffb2af6e238d28040e283e9d6c9a07e4ae4e9a1f39ff5d5b9"
+  },
+  {
+    "id": 900052,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por la lista completa de composiciones permitidas y hago homogéneas las cuatro listas numéricas.",
+    "fuente": "Constitución Española, art. 59.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.3)",
+    "revision1": "El artículo 59.3 permite una, tres o cinco personas. Las restantes series contienen cifras no previstas, como dos o siete, u omiten una composición permitida.",
+    "revision2": "El artículo 59.3 admite uno, tres o cinco regentes. Una, dos o tres incluye dos y omite cinco. Cinco o siete incluye siete. Tres o cinco exclusivamente deja fuera la composición unipersonal.",
+    "huella": "2ecd3494d7b509e1dbc8739056c4b5bbc3deb25e7061027b87f4f55772738abe"
+  },
+  {
+    "id": 900053,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo el carácter subsidiario del nombramiento y acerco los distractores a sus órganos constitucionales, incluido el Congreso por sí solo.",
+    "fuente": "Constitución Española, art. 59.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.3)",
+    "revision1": "Las Cortes Generales nombran la Regencia cuando nadie está llamado a ejercerla. No corresponde al Congreso por sí solo, al Rey ni al Gobierno.",
+    "revision2": "Cuando no hay ninguna persona llamada, las Cortes Generales nombran la Regencia. El Rey, el Tribunal Supremo y el Gobierno no nombran este órgano subsidiario.",
+    "huella": "3134637dea5d9c66cff6bc6360eb59e77b94a23ecf86991666742e18d18c82dc"
+  },
+  {
+    "id": 900054,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por los requisitos personales exactos, con alternativas paralelas de nacionalidad y edad. Distingo la exigencia adicional propia del tutor testamentario.",
+    "fuente": "Constitución Española, art. 59.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.4) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1)",
+    "revision1": "El artículo 59.4 exige nacionalidad española y mayoría de edad. No fija 25 años ni exige nacionalidad de nacimiento o pertenencia a la Familia Real.",
+    "revision2": "El artículo 59.4 exige nacionalidad española y mayoría de edad. No fija 25 años ni exige ser español de nacimiento o pertenecer a la Familia Real. El requisito de español de nacimiento se aplica al tutor testamentario.",
+    "huella": "6f6cfea5722f0d4d3f601d6647b6c83a7cd989be0fead986971add8723f15238"
+  },
+  {
+    "id": 900055,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el nombre en que se ejerce la Regencia del órgano que puede nombrarla. Mantengo cuatro titulares constitucionales próximos.",
+    "fuente": "Constitución Española, art. 59.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.5)",
+    "revision1": "La Regencia se ejerce en nombre del Rey por mandato constitucional. El pueblo, las Cortes y el Gobierno no son el titular en cuyo nombre se ejerce.",
+    "revision2": "La Regencia se ejerce siempre en nombre del Rey por mandato constitucional. El pueblo, las Cortes y el Gobierno no son el sujeto en cuyo nombre se ejerce, incluso si las Cortes nombran a los regentes.",
+    "huella": "02f48049afa870313515fe13de9a655a67d4654324bd47fb8ec2a2ceda651668"
+  },
+  {
+    "id": 900056,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto a la nacionalidad del tutor designado en testamento. Comparo la exigencia con nacionalidad española adquirida y nacionalidad de otro Estado miembro.",
+    "fuente": "Constitución Española, art. 60.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) y Constitución Española, art. 59.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.4)",
+    "revision1": "El artículo 60.1 exige nacionalidad española de nacimiento. Otras nacionalidades y la adquisición posterior no satisfacen esa exigencia para el tutor testamentario.",
+    "revision2": "El tutor testamentario debe ser español de nacimiento, además de mayor de edad. La nacionalidad de otro Estado miembro y una nacionalidad iberoamericana no satisfacen la exigencia. La simple nacionalidad española corresponde al requisito nacional de la Regencia.",
+    "huella": "9cbb5bb0d18e557f6e3f12271a31e1f8c391527a841167e7fac19eafdc6d5a11"
+  },
+  {
+    "id": 900057,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Indico que el nombramiento en testamento debe reunir los requisitos de nacionalidad y edad. Los distractores muestran las vías subsidiarias o confunden tutela y Regencia.",
+    "fuente": "Constitución Española, art. 60.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1)",
+    "revision1": "La designación testamentaria válida prevalece sobre la tutela del padre o la madre y el nombramiento de las Cortes. El pariente más próximo figura en la Regencia, no en esta prelación de tutela.",
+    "revision2": "La primera llamada es la persona nombrada por el Rey difunto en testamento que sea mayor de edad y española de nacimiento. El padre o madre actúa subsidiariamente. El pariente sucesorio interviene en la Regencia, no ocupa esa plaza en la tutela, y el Presidente del Gobierno carece de prioridad jurídica.",
+    "huella": "b96c1115759b247bee96748eb46672d0431bb52f8693dc50a29472053a17bb63"
+  },
+  {
+    "id": 900058,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Formulo el requisito de viudedad al ejercer la tutela legítima. Hago paralelas alternativas de estado personal o cargo, distintas de la condición constitucional.",
+    "fuente": "Constitución Española, art. 60.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) y Constitución Española, art. 59.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 (Constitución Española, art. 59.1)",
+    "revision1": "La madre o el padre ejerce la tutela mientras permanezca viudo. La residencia, la Regencia y la ausencia de otros descendientes no son el requisito del artículo 60.1.",
+    "revision2": "En defecto de tutor testamentario, la tutela parental subsiste mientras el padre o la madre permanezcan viudos. Tener otros hijos, ejercer simultáneamente la Regencia o residir en España no son las condiciones del apartado.",
+    "huella": "bd0faadc39dd14181d27cff326d1db032276b86c47757e247fc048ac69e4110f"
+  },
+  {
+    "id": 900059,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicito las dos vías preferentes agotadas y confronto órganos plausibles. Distingo Cortes Generales de la actuación de una sola Cámara.",
+    "fuente": "Constitución Española, art. 60.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1)",
+    "revision1": "El nombramiento subsidiario corresponde a las Cortes Generales. Ni el Gobierno, ni el Congreso por sí solo ni el Tribunal Supremo designan al tutor en ese caso.",
+    "revision2": "Las Cortes Generales nombran al tutor cuando no puede ejercerlo la persona designada válidamente en testamento ni el progenitor llamado. No lo nombran el Consejo de Ministros, el Tribunal Supremo ni el Presidente del Senado.",
+    "huella": "5d06c25db6e2b754447106c95a8815b4888bc657a1fed797db535f641cd7eab9"
+  },
+  {
+    "id": 900060,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto por la lista de personas en las que pueden acumularse ambos cargos. Comparo relaciones familiares cercanas y un nombramiento parlamentario.",
+    "fuente": "Constitución Española, art. 60.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.1)",
+    "revision1": "La excepción abarca padre, madre o ascendientes directos. El parentesco colateral, la condición de tutor testamentario y la designación parlamentaria no habilitan por sí mismos la acumulación.",
+    "revision2": "La acumulación solo se permite al padre, madre o ascendientes directos del Rey. Un tutor testamentario, un heredero adulto u otro pariente mayor de edad no puede acumular ambos cargos por esa sola condición.",
+    "huella": "8f14f47d39f1fdf27a4f7c92490e81e9fadf8bea377233cf4ea087ab138b9e88"
+  },
+  {
+    "id": 900061,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifico la incompatibilidad adicional a la acumulación de tutela y Regencia. Las alternativas limitan o amplían el alcance legal de forma comprobable.",
+    "fuente": "Constitución Española, art. 60.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60 (Constitución Española, art. 60.2)",
+    "revision1": "El artículo 60.2 cubre todo cargo o representación política. Limitarlo a senadores o ministros reduce indebidamente el alcance y extenderlo a toda actividad privada lo amplía sin base.",
+    "revision2": "La tutela es incompatible con cualquier cargo o representación política. Limitarla a senadores o ministros reduce indebidamente el alcance. El precepto tampoco prohíbe toda actividad privada.",
+    "huella": "259676ad71f1aa068072679782f75d9420255affe4e2f66e0bad8f9b984f9896"
+  },
+  {
+    "id": 900062,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el juramento unido a la proclamación y uso como alternativas las dos Cámaras por separado y un órgano ejecutivo.",
+    "fuente": "Constitución Española, art. 61.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61) y Constitución Española, art. 74.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61 (Constitución Española, art. 61.1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74 (Constitución Española, art. 74.1)",
+    "revision1": "El Rey es proclamado y jura ante las Cortes Generales. Ni el Congreso ni el Senado por separado ni el Consejo de Ministros sustituyen a las Cortes en este acto.",
+    "revision2": "El Rey jura al ser proclamado ante las Cortes Generales. El Senado no actúa por sí solo ni intervienen como destinatarios el Consejo de Ministros o el Tribunal Constitucional. Las competencias no legislativas de las Cortes en el Título II se ejercen en sesión conjunta.",
+    "huella": "f0e814ba35c808bbabc195739c474f83b236bbd34a039e09dce139ba40b3b399"
+  },
+  {
+    "id": 900063,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el juramento de la persona heredera de los hitos de nacimiento, llamamiento, Regencia y futura proclamación.",
+    "fuente": "Constitución Española, art. 61.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61) y Constitución Española, art. 12 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61 (Constitución Española, art. 61.1 y .2)",
+    "revision1": "La mayoría de edad activa el juramento como heredero. Ni su nacimiento, ni su llamamiento, ni su proclamación como Rey son el momento constitucional de ese juramento.",
+    "revision2": "El heredero jura al alcanzar la mayoría de edad. La proclamación como Rey es un supuesto diferente del apartado 1. El nacimiento puede originar el llamamiento sucesorio, pero no es el hito del juramento. La tutela tampoco lo determina.",
+    "huella": "4354715db03d41172b51dc3384686605b6a6740ed489e75c0ed56ae829804671"
+  },
+  {
+    "id": 900064,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el acto de asumir funciones del nombramiento, la proclamación y el fin del ejercicio. Las cuatro alternativas son hitos temporales comparables.",
+    "fuente": "Constitución Española, art. 61.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61 (Constitución Española, art. 61.2)",
+    "revision1": "Los regentes juran cuando asumen sus funciones. Nombramiento, proclamación y cese no son por sí solos el momento previsto.",
+    "revision2": "El juramento corresponde al momento en que el regente o los regentes se hacen cargo de las funciones. La mera designación, la finalización de la Regencia y la proclamación del Rey por sí solas no fijan ese momento.",
+    "huella": "e00c023b20f540894213d5296ce969e834f9943d02dcd97dd7114b926c6882f7"
+  },
+  {
+    "id": 900065,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Preciso que se pregunta por el juramento que se añade al previsto para el Rey. Hago paralelas alternativas de autoridades constitucionales.",
+    "fuente": "Constitución Española, art. 61.1 y 61.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61 (Constitución Española, art. 61.1 y .2)",
+    "revision1": "Heredero y regentes juran fidelidad al Rey. El Gobierno, las Cortes Generales y el Tribunal Constitucional no son los destinatarios de ese juramento adicional.",
+    "revision2": "Además del juramento de desempeño fiel, respeto del orden constitucional y garantías de derechos, el heredero y los regentes juran fidelidad al Rey. El Gobierno, el Presidente del Congreso y el Tribunal Constitucional no son receptores de esa fidelidad adicional.",
+    "huella": "5ad43227a906e4e88f0c7ce8838938e09bd552ed47d19255a00f073bbdeb78e5"
+  },
+  {
+    "id": 900066,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto el plazo máximo de convocatoria desde el día de la elección. La explicación distingue ese hito del intervalo para celebrar elecciones tras terminar el mandato.",
+    "fuente": "Constitución Española, art. 68.6 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68 (Constitución Española, art. 68.6)",
+    "revision1": "El plazo máximo es de veinticinco días desde las elecciones. Treinta y sesenta días son cifras del intervalo electoral del mismo apartado y quince no es el límite citado.",
+    "revision2": "El Congreso electo se convoca dentro de 25 días desde las elecciones. Treinta y sesenta son los límites de la celebración de elecciones respecto del fin del mandato, no los de esta convocatoria. Quince tampoco corresponde a este apartado.",
+    "huella": "047f2ae6848bf8338340d94ab6da0a30f327e4c5f36804b64b906c2fe79439ca"
+  },
+  {
+    "id": 900067,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto a la atribución constitucional de conferir empleos y uso autoridades con funciones propias de personal o defensa.",
+    "fuente": "Constitución Española, art. 62.f (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 (Constitución Española, art. 62.f)) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 (Constitución Española, art. 64.1)",
+    "revision1": "El artículo 62.f atribuye esta función al Rey. Presidente del Gobierno y ministros no son el titular de la función en este precepto, aunque tengan competencias propias en otras materias.",
+    "revision2": "El artículo 62.f atribuye al Rey conferir empleos civiles y militares con arreglo a las leyes. El Congreso, el Ministro de Defensa y el Consejo de Estado no ostentan esa función constitucional. El ejercicio de las competencias de los órganos administrativos y el refrendo no alteran la atribución constitucional.",
+    "huella": "fb1212ba6dddc797a6a54c226256e91c389a8efa3e280dcabdcfd7e54366e7d7"
+  },
+  {
+    "id": 900068,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo la manifestación del consentimiento que atribuye la Constitución de otros actos de autorización. Comparo órganos con funciones plausibles en la actuación exterior o parlamentaria.",
+    "fuente": "Constitución Española, art. 63.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63) y Constitución Española, art. 94.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63 (Constitución Española, art. 63.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93 (Constitución Española, art. 93) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94 (Constitución Española, art. 94.1)",
+    "revision1": "Al Rey corresponde manifestar el consentimiento conforme al artículo 63.2. La eventual autorización de las Cortes, la actuación del Gobierno y la dirección de la Cámara no son la atribución que pide el precepto.",
+    "revision2": "La Constitución atribuye al Rey la manifestación del consentimiento. Tribunal Constitucional, Consejo de Estado y Presidente del Congreso desempeñan otras funciones. La manifestación del consentimiento se diferencia de la intervención previa de las Cortes en los supuestos previstos.",
+    "huella": "3d2ce4044e7167c656550982ffabb9425ff30fb7ac1cb8ac338092d0346919c3"
+  },
+  {
+    "id": 900069,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasto el origen popular de la justicia con la titularidad en cuyo nombre se administra y con otros órganos constitucionales.",
+    "fuente": "Constitución Española, art. 117.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (Constitución Española, art. 117.1)",
+    "revision1": "El pueblo es el origen de la justicia, pero los jueces y magistrados la administran en nombre del Rey. Ni el pueblo, ni el Tribunal Supremo ni las Cortes son la autoridad nombrada en esa cláusula.",
+    "revision2": "La justicia emana del pueblo y se administra en nombre del Rey por jueces y magistrados. Gobierno, Tribunal Supremo y Cortes Generales no son el sujeto en cuyo nombre se administra.",
+    "huella": "19213be9671254445b78fa06f10defc37f85f882acb22514c2f878e2d3cb78c1"
+  },
+  {
+    "id": 900070,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunto quién nombra y cesa y si lo hace libremente. Uso alternativas que confunden la libre decisión con propuestas o refrendos.",
+    "fuente": "Constitución Española, art. 65.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65) y Constitución Española, art. 56.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65 (Constitución Española, art. 65.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (Constitución Española, art. 56.3)",
+    "revision1": "El Rey nombra y releva libremente a los miembros de su Casa. El artículo 56.3 exceptúa del refrendo lo previsto en el 65.2. El nombramiento no corresponde a la Presidencia ni al Consejo de Ministros.",
+    "revision2": "La Constitución atribuye libremente al Rey el nombramiento y relevo de los miembros civiles y militares de su Casa. No lo acuerdan el ministro de la Presidencia, el Consejo de Ministros ni el Presidente del Congreso. Queda comprendido en la excepción al refrendo del artículo 56.3.",
+    "huella": "926a65583964d6ef79b21f45948738d076c5e2ecae6d32e8c5fc8319aaa24830"
+  },
+  {
+    "id": 900071,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo la solicitud, la autorización previa y la convocatoria. Todas las alternativas comparan órgano y umbral de votación.",
+    "fuente": "Constitución Española, art. 92.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92) y Ley Orgánica 2/1980, art. 6 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-1564) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (Constitución Española, art. 92.2) | https://www.boe.es/buscar/act.php?id=BOE-A-1980-1564#asexto (LO 2/1980, art. sexto)",
+    "revision1": "El Congreso autoriza por mayoría absoluta a solicitud del presidente del Gobierno. La mayoría simple del Congreso y las votaciones de ambas Cámaras no son la regla del artículo 6.",
+    "revision2": "El Congreso de los Diputados autoriza por mayoría absoluta a solicitud del Presidente del Gobierno. La mayoría simple del Congreso y las mayorías que requieren participación del Senado no son las exigidas. La convocatoria corresponde al Rey.",
+    "huella": "824579d262a6a6612524c7460a3cbb2fea11aafb5efa414e4e4507a2b58180a3"
+  },
+  {
+    "id": 900072,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicito la finalidad informativa y la apreciación del Rey. Comparo autoridades que pertenecen o intervienen en el ámbito del Gobierno y del Parlamento.",
+    "fuente": "Constitución Española, art. 62.g (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 (Constitución Española, art. 62.g))",
+    "revision1": "El artículo 62.g requiere una petición del presidente del Gobierno. La petición en nombre propio de un vicepresidente, un ministro o el presidente del Congreso no satisface la regla.",
+    "revision2": "Se necesita petición del Presidente del Gobierno y la sesión tiene finalidad informativa. La solicitud de otro ministro, del Consejo de Estado o del Presidente del Congreso no activa esa posibilidad.",
+    "huella": "270aa7564d8700e682925b5d6017e5b4b332335b2d311903a1005e262a11f99f"
+  },
+  {
+    "id": 900073,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Delimito la expresión constitucional «mando supremo» y la diferencia de la dirección gubernamental de la defensa. Mantengo cargos relevantes en la materia.",
+    "fuente": "Constitución Española, art. 62.h (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62) y Constitución Española, art. 97 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 (Constitución Española, art. 62.h)) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (Constitución Española, art. 97) | https://www.boe.es/buscar/act.php?id=BOE-A-2005-18933 (LO 5/2005, arts. 3, 5 a 7)",
+    "revision1": "El artículo 62.h da el mando supremo al Rey. El presidente del Gobierno, el jefe de Estado Mayor de la Defensa y el ministro de Defensa ejercen funciones distintas.",
+    "revision2": "El Rey ostenta el mando supremo de las Fuerzas Armadas. El Gobierno dirige la defensa, el Presidente tiene atribuciones de dirección de la política de defensa y el Ministro la desarrolla y ejecuta. El cargo de Jefe de Estado Mayor no es titular del mando supremo constitucional.",
+    "huella": "7f2f50dd7bb5a44d5fc99107a564e64aeca76ee1c130e189deff46de70bcd98b"
+  }
+]
