@@ -1,0 +1,402 @@
+[
+  {
+    "id": 43,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro plazos en meses son homogéneos y la excepción de la sentencia previa figura en la LOTC.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (art. 161.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaysiete (art. 77 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 art. 161.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaysiete art. 77 LOTC",
+    "revision1": "La Constitución fija el tope de cinco meses frente a cuatro, seis o siete. El art. 77 LOTC confirma que no hace falta pronunciarse sobre la suspensión si ya se dictó sentencia.",
+    "revision2": "La expresión «plazo máximo» excluye cuatro meses aunque el Tribunal pueda pronunciarse entonces. Seis y siete exceden el límite constitucional. La salvedad de la sentencia previa figura en el art. 77.",
+    "huella": "9868fc2a25189f3754750c7e97d882e1991838752b2828e9e4e43266e394992e"
+  },
+  {
+    "id": 44,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La opción «Pleno» es un órgano colegiado y el enunciado pedía un cargo; la sustituyo por otro cargo institucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 15 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aquince art. 15 LOTC; #anoveno art. 9.4 LOTC",
+    "revision1": "En el art. 15 la comunicación formal corresponde a la Presidencia del TC. Ni la Vicepresidencia ni la Secretaría General la ejercen por sí, y la Presidencia del CGPJ es un posible destinatario, no el remitente.",
+    "revision2": "El art. 15 atribuye la comunicación a la Presidencia, aun cuando el Vicepresidente pueda sustituirla legalmente. El Pleno es un órgano colegiado, mientras que la pregunta habla de un cargo.",
+    "huella": "86966d3502fc344e1a75438864652cd2b88dfb4d157435554b7f64dec2fd2cdf"
+  },
+  {
+    "id": 45,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado admite 50 y 75 diputados. Propuesta: preguntar por el número mínimo de diputados que, como agrupación, están legitimados para interponer el recurso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (art. 162.1.a CE); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656 (ATC 32/2023, FJ 2.b); falta delimitar el umbral en el enunciado. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.a CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos art. 32.1.c LOTC; https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508 STC 145/2023, antecedentes 1 y fallo",
+    "revision1": "La norma establece un umbral de 50. El ATC 32/2023 alude expresamente a grupos de cincuenta o más; 25 y 35 no alcanzan el umbral, pero 75 sí.",
+    "revision2": "Veinticinco y treinta y cinco no alcanzan el umbral. Setenta y cinco sí lo alcanzan y también pueden recurrir, como acredita la STC 145/2023 sobre un recurso de más de cincuenta diputados. Falta delimitar el umbral mínimo.",
+    "huella": "fd0831dab8d2d594f3fdd713dc68cf754c4344467130dd82c13a73a3ed5b11ec"
+  },
+  {
+    "id": 47,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado admite 50 y 75 senadores. Propuesta: preguntar por el número mínimo de senadores que, como agrupación, están legitimados para interponer el recurso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 (art. 162.1.a CE); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656 (ATC 32/2023, FJ 2.b); falta delimitar el umbral en el enunciado. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.a CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos art. 32.1.d LOTC; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429 STC 63/2025, antecedentes 1 y admisión",
+    "revision1": "El TC aplica también a senadores el criterio de cincuenta o más. Los dos valores inferiores se descartan, pero el superior y la clave son posibles.",
+    "revision2": "La STC 63/2025 estudió un recurso admitido de más de cincuenta senadores. La opción de setenta y cinco satisface el umbral junto a cincuenta, mientras que veinticinco y treinta y cinco no lo alcanzan. Falta preguntar por el mínimo.",
+    "huella": "8e9a610cd90d1d260075e1a61d773a222bd779b34f5d3c44e6dfdbc0ed9360a8"
+  },
+  {
+    "id": 824,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las respuestas con «únicamente» o «solo» y el único listado completo daban pistas. Las cuatro opciones enumeran ahora tres formas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 6.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto art. 6.1 LOTC",
+    "revision1": "Tras la reforma de 2007 el art. 6.1 incluye las Secciones junto al Pleno y las Salas. La Junta de Gobierno, una ponencia o una comisión no completan esa enumeración.",
+    "revision2": "La LOTC enumera tres formas de actuación, por lo que Pleno solo y Pleno con Sala omiten órganos. Las Juntas no figuran en esa enumeración. La opción con las tres formas destaca por su formulación.",
+    "huella": "addd187cb2821408f9d6558edded409e31c96809150225d973f37079d73ba6f0"
+  },
+  {
+    "id": 825,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneiza la fórmula «cada una» en las opciones que enuncian varias Salas; así se pueden comparar solo el número de Salas y el de integrantes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 7.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo art. 7.1 LOTC",
+    "revision1": "La composición legal son dos Salas de seis. Una de doce y tres de cuatro mantienen el total de magistrados, pero no la organización; dos de cinco mantiene solo la división.",
+    "revision2": "La cifra de doce magistrados no permite deducir si se distribuyen en dos Salas, en tres o en una. Dos Salas de cinco fallan por la cifra de miembros y la clave sobresale levemente por el añadido «cada una».",
+    "huella": "1347b394859ea56fe47431de050e9f66ace1568140fd348328487bece944761c"
+  },
+  {
+    "id": 826,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Una opción era la única detallada y puntuada. Las nuevas combinaciones permiten comparar el integrante que preside y el número de magistrados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 8.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo art. 8.1 LOTC",
+    "revision1": "La Sección reúne al respectivo presidente o sustituto y a dos magistrados. La composición con otros tres, la presidida por el secretario general y la integrada solo por magistrados no se ajustan a esa regla.",
+    "revision2": "La Sección se integra por el presidente de la formación que la constituye o su sustituto y otros dos magistrados. La alternativa gubernamental falla por el designante. Las otras dos fallan por cómputo y por falta de presidencia, respectivamente. Solo la clave menciona sustitución.",
+    "huella": "ca9a89b32eed41a0d7fe4dbe09a0dae5b7a28c2545831a247c8b419dca1476dc"
+  },
+  {
+    "id": 827,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Elimino el absoluto «en todo caso» y reviso los distractores para que sean autoridades con una relación plausible con la Sala.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 7.2 y 7.3 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo art. 7.2–3 LOTC",
+    "revision1": "La Presidencia del Tribunal corresponde ordinariamente a la Sala Primera; en la Segunda la ejerce la Vicepresidencia. Antigüedad y edad intervienen en el régimen de sustitución.",
+    "revision2": "La presidencia de la Sala Segunda corresponde al Vicepresidente. El Presidente está asignado a la Primera y el magistrado decano solo actúa en defecto del titular. El Secretario General no preside.",
+    "huella": "4dd9ebf72942240bc2393df1baac377c431af710db0bb8f0810c7dc78bedf649"
+  },
+  {
+    "id": 828,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Suprimo «siempre» de la mayoría simple, que la delataba como distractor frente a tres denominaciones de mayorías.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 9.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno art. 9.2 LOTC",
+    "revision1": "La primera votación requiere mayoría absoluta. Los tres quintos y los dos tercios no son los umbrales de esa votación; el mayor número de votos solo rige en la segunda.",
+    "revision2": "La mayoría absoluta es requisito de la primera votación. Tres quintos y dos tercios describen umbrales distintos; el mayor número de votos solo opera en segunda votación.",
+    "huella": "032534d3f14875fc106b79e21eb8208d38716dd40e1b04030d90cebcaa2812fc"
+  },
+  {
+    "id": 829,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones quedan con estructuras y puntuación comparables y permiten distinguir al órgano elector del origen de la candidatura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 9.2 y 9.4 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno art. 9.4 LOTC",
+    "revision1": "La elección es del Pleno entre sus propios miembros y sigue el apartado 2. La Sala Segunda, el Gobierno y el presidente no son la instancia electora o proponente que describe la ley.",
+    "revision2": "Presidir la Sala Segunda es consecuencia de la elección, por lo que esa Sala no designa al Vicepresidente. El Pleno decide entre sus miembros y el art. 9.4 no requiere propuesta del Gobierno ni designación de la Presidencia.",
+    "huella": "346f07d0a5ccd2e85f5e62b92f1a157d39ba398d725f1d1fa83488fae4c91801"
+  },
+  {
+    "id": 830,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Acoto la elección ordinaria al supuesto de candidaturas autonómicas suficientes y sustituyo opciones heterogéneas por distintos órganos proponentes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis (art. 16.1 LOTC); https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a184 (art. 184.7 del Reglamento del Senado) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis art. 16.1 LOTC; https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a184 art. 184.7.a–b del Reglamento del Senado",
+    "revision1": "La LOTC remite al Reglamento del Senado, que permite incluir otros candidatos ante una insuficiencia. En la vía ordinaria los presentan las asambleas autonómicas, no los consejos de gobierno autonómicos, el CGPJ ni el Congreso.",
+    "revision2": "La procedencia ordinaria son las asambleas autonómicas. Ni Gobierno, CGPJ ni Congreso son proponentes de esas plazas por esa vía. Si faltan candidaturas autonómicas suficientes en plazo, la propuesta al Pleno del Senado puede incluir otros candidatos.",
+    "huella": "157395eb0d226e3f78ef1b815dd3885f9531ea1f1781b04d7cbcf3e6aa54179d"
+  },
+  {
+    "id": 831,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Reemplazo plazos desnudos y el distractor sobre legislaturas por fórmulas de mandato comparables. Distingo la sustitución anticipada del retraso de la renovación por tercios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 16.5 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis art. 16.5 LOTC",
+    "revision1": "El sustituto de una vacante anticipada completa el mandato pendiente y se designa por el mismo procedimiento. Los plazos fijos de tres, seis y nueve años no son la regla de sustitución.",
+    "revision2": "La duración de la vacante antes de expirar sigue al mandato de la persona sustituida. Tres años corresponden al ciclo de renovación, nueve al nombramiento ordinario y la legislatura no determina el término.",
+    "huella": "09afa13a96290cad6bdf9a742e9cb9584e9b98d0b2aeb45d3e4e4a4706cb5fab"
+  },
+  {
+    "id": 832,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La excepción correcta era la única formulada como duración plausible junto a un segundo plazo vago. Las cuatro opciones se refieren ahora a la duración del mandato previo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 16.4 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis art. 16.4 LOTC",
+    "revision1": "El límite de la excepción son tres años, incluidos los tres exactos. Haber superado tres años excluye la propuesta para el período inmediatamente posterior.",
+    "revision2": "El único elemento que habilita la propuesta inmediata es no haber excedido tres años en el cargo, incluidos exactamente tres. Haber superado seis es incompatible con esa condición y las intervenciones del Consejo de Ministros y del Defensor no la sustituyen.",
+    "huella": "7bf6ad999023621910d8349463376c4d7e44b242edb59633d6774a4ded252521"
+  },
+  {
+    "id": 833,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas de trasladar el puesto a otras instituciones se descartaban sin conocer el régimen. Ahora se distinguen varios momentos de relevo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 17.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecisiete art. 17.2 LOTC",
+    "revision1": "El magistrado sigue hasta que su sucesor toma posesión. Cumplir una fecha arbitraria, publicar el nombramiento o agotar el plazo original no pone fin por sí solo a esta continuidad.",
+    "revision2": "Tras la expiración, la toma de posesión es el hecho que cierra la continuidad en funciones. Ni el Supremo ni el Presidente del Senado pueden suplir al magistrado y el puesto no queda automáticamente sin ejercicio.",
+    "huella": "fed9f06dea56a073e784b6e79983f6824f6773118c401d848f18545187e54237"
+  },
+  {
+    "id": 834,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La opción del TSJ se precisa mediante su Sala y la alternativa autorreferencial se sustituye por otra sala real del Tribunal Supremo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 26 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintiseis art. 26 LOTC",
+    "revision1": "La LOTC atribuye en exclusiva la responsabilidad criminal de estos magistrados a la Sala de lo Penal del Tribunal Supremo. Las otras salas no tienen esa competencia.",
+    "revision2": "La competencia penal nominativa del Tribunal Supremo excluye a la Audiencia Nacional y al TSJ de Madrid. La intervención del Pleno en el cese pertenece al régimen interno y no equivale a juzgar penalmente.",
+    "huella": "b9a12230cc65d38493e6c2e04216dab23391dff2b7d888655ba86500b33455cf"
+  },
+  {
+    "id": 835,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo la Junta Electoral y los absolutos por órganos jurisdiccionales del TC que cabe confundir con la atribución inicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 10.1.d y 10.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez art. 10.1.d y 10.2 LOTC",
+    "revision1": "El conflicto entre el Estado y una comunidad corresponde inicialmente al Pleno. La Sala por turno puede resolver el fondo si se le atribuye en admisión; la Sección tampoco tiene la competencia inicial.",
+    "revision2": "La decisión de fondo puede pasar a una Sala en admisión por turno objetivo y ello no cambia la atribución legal inicial al Pleno. La Junta Electoral es ajena y una Sección no es el órgano al que se atribuye inicialmente el conflicto.",
+    "huella": "da36f2ef6a9427dde749448caa283260ff2acb79ee5aa527db1ecb56cd48f2c2"
+  },
+  {
+    "id": 836,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones mezclaban órgano, turno y fase procesal. Ahora todas identifican órganos del TC con una forma equivalente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 10.1.d bis y 79.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez art. 10.1.d bis y 10.2 LOTC",
+    "revision1": "El Pleno conoce del recurso previo contra el proyecto de Estatuto. La posibilidad de deferir la decisión a una Sala del art. 10.2 no alcanza la letra d bis.",
+    "revision2": "El traslado de la decisión a una Sala del art. 10.2 abarca las letras d, e y f, no d bis. Una Sección puede intervenir en admisión como órgano de propuesta, sin que se le atribuya el conocimiento del recurso previo.",
+    "huella": "1cadb73e3f5aba4a46c6073d08eb9de466329eb4fff6e4ca9aa54dd6eda7fe1d"
+  },
+  {
+    "id": 837,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo el Tribunal de Cuentas y la inmunidad genérica por alternativas sobre cauces de control jurisdiccional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 27.2.f LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintisiete art. 27.2.f LOTC",
+    "revision1": "El art. 27.2.f menciona el reglamento parlamentario autonómico como objeto susceptible de declaración de inconstitucionalidad sin exigir rango orgánico, impugnación incidental ni exclusividad contenciosa.",
+    "revision2": "La disposición está incluida en una categoría propia de control. La reserva de ley orgánica de los estatutos no se traslada al reglamento y el Tribunal de Cuentas no decide la constitucionalidad de esas normas.",
+    "huella": "4cc9d7362de9f6b075ab78a9e7faba78a4228032518654ec47bd8c5ce255bfe0"
+  },
+  {
+    "id": 838,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas originales enfrentaban una opción precisa a momentos manifiestamente improcedentes. Se comparan ahora distintos hitos procesales de forma paralela.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 35.1 y 35.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.1–2 LOTC",
+    "revision1": "El órgano proponente necesita una norma aplicable y decisiva para el fallo. El art. 35.2 fija la ventana después de concluir el procedimiento y antes de dictar la resolución, no entre admisión, prueba o conclusiones.",
+    "revision2": "La fase va desde el cierre del procedimiento hasta la resolución jurisdiccional que proceda. Una sentencia firme llegaría tarde y el planteamiento no cabe al inicio ni en cualquier fase. La relevancia es un requisito distinto del momento procesal.",
+    "huella": "3f6346135f3f0ac35414669387eba25fcc6f5f5afe2bb8eda5d534a8a242c448"
+  },
+  {
+    "id": 839,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro duraciones son formalmente iguales y tres días funciona como distractor por corresponder a otro trámite.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 35.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.2 LOTC",
+    "revision1": "La audiencia de partes y Fiscal dura diez días comunes e improrrogables. Tres días corresponden al auto posterior; quince y treinta no son el plazo de esta audiencia.",
+    "revision2": "El plazo común de diez días para las alegaciones previas no es el plazo de tres días para dictar el auto. Quince y treinta días tampoco son la audiencia previa y todas las opciones tienen igual formato.",
+    "huella": "ea46405c414d8801a6aa607ddb48b077add876715d1791e4f0e015783914d064"
+  },
+  {
+    "id": 840,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones numéricas son homogéneas y la de diez días comprueba la distinción con la fase de audiencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 35.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.2 LOTC",
+    "revision1": "El juez resuelve por auto en tres días tras la audiencia. Diez es el plazo anterior; quince y veinte pertenecen a otros trámites de la LOTC, no a esta decisión.",
+    "revision2": "Los tres días corresponden al órgano judicial tras la audiencia, frente a los diez días de las partes y del Fiscal y a los plazos de quince o veinte ofrecidos. La actuación debe producirse mediante auto sin más trámite.",
+    "huella": "971510158133b05cf8ee2d26ac6194363073e9d0b1440ede81d36a9eb6a749fc"
+  },
+  {
+    "id": 841,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La clave negativa era la única opción extensa. Los tres recursos se formulan ahora como recursos contra el mismo auto y con una longitud semejante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 35.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.2 LOTC",
+    "revision1": "El auto sobre el planteamiento no admite reposición, apelación ni casación. Volver a intentar la cuestión en otra instancia, antes de sentencia firme, es una posibilidad distinta de recurrir el auto.",
+    "revision2": "El auto es irrecurrible en casación, reposición y apelación. Que pueda intentarse nuevamente la cuestión en una instancia posterior antes de sentencia firme no introduce un recurso contra el auto.",
+    "huella": "689820260c15a6d3d7411b6fc2d228c3611e46852fb6ac6d9b4cde55b8a3f63b"
+  },
+  {
+    "id": 842,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El archivo definitivo y que el TC se haga cargo del litigio eran distractores poco plausibles. Las nuevas opciones comparan hasta dónde avanza el proceso de origen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco (art. 35.3 LOTC); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 (art. 163 CE) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.3 LOTC",
+    "revision1": "Admitida la cuestión, el litigio sigue suspendido hasta la decisión definitiva del TC. No basta la admisión para reanudarlo, ni se puede dictar sentencia y diferir solo la ejecución.",
+    "revision2": "El proceso ordinario sigue a cargo del órgano judicial de origen y se suspende hasta la resolución definitiva de la cuestión. Admisión, transferencia del litigio y archivo son efectos jurídicos distintos.",
+    "huella": "47f89507332d8a55856bba2c2f74187e21d1ea339dce950bef15c4d6994cebad"
+  },
+  {
+    "id": 843,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Homogeneizo extensión y verbos y sitúo la dificultad entre el alcance sobre la misma ley y sobre otras normas conexas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 39.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaynueve art. 39.1 LOTC",
+    "revision1": "La declaración se extiende por conexión o consecuencia a otros preceptos de la misma ley si procede. La ley no obliga a ceñirse siempre al impugnado ni autoriza extender la nulidad por esta vía a otro cuerpo normativo.",
+    "revision2": "El supuesto ordinario del artículo extiende la nulidad por conexión o consecuencia a otro precepto de la misma norma. La norma ajena sin vínculo no encaja y tampoco existe prohibición de extender la nulidad a preceptos conexos.",
+    "huella": "aa93756917993238630af57b64e404becf31325e82fcd7e6a4ec4cec340f3ec8"
+  },
+  {
+    "id": 844,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cambio distractores extremos por condiciones procesales que podrían confundirse con los límites de la excepción penal favorable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 40.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarenta art. 40.1 LOTC",
+    "revision1": "La reducción de la pena posibilita la revisión de la sentencia firme. La excepción no exige eliminar enteramente la responsabilidad, ni depende de que se haya impugnado en el proceso de origen.",
+    "revision2": "La cosa juzgada cede si la nulidad de la norma aplicada en el proceso penal firme reduce la pena. La excepción no ampara aumentar la pena ni revisar cualquier materia, por lo que los distractores de aumento y toda materia son demasiado fáciles.",
+    "huella": "f273ab79a079fa68fc7519298923455cbf1b42b647c45f78776f8b811e7c6edb"
+  },
+  {
+    "id": 845,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado contenía literalmente la solución. Ahora da por cumplidos otros requisitos de contenido y pregunta por el deber de justificación restante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 49.1 y 50.1.a-b LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaynueve art. 49.1 LOTC; #acincuenta art. 50.1.a–b LOTC",
+    "revision1": "Relatar hechos, citar el precepto infringido y precisar lo solicitado no acredita la trascendencia del caso. La casación, la cautela y las sentencias contradictorias se refieren a otras cuestiones procesales.",
+    "revision2": "Mencionar el derecho afectado no satisface la carga de justificar la trascendencia del recurso. Cuestión previa, sentencias contradictorias y medida cautelar no son requisitos generales. El enunciado copia literalmente la clave.",
+    "huella": "f68928beb82815c040514ae1e8d518277cf10447de58cddb7a301c46d71dc3da"
+  },
+  {
+    "id": 846,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Elimino el reenvío inverosímil al Supremo y fórmulas absolutas. Las alternativas representan decisiones que la propia Sección podría adoptar ante una votación dividida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 50.1 y 50.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta art. 50.1–2 LOTC",
+    "revision1": "La mayoría favorable sin unanimidad no basta para admitir en Sección. El efecto legal de esa votación es remitir la decisión a la Sala, no resolver en Sección ni elevar al Pleno.",
+    "revision2": "La mayoría favorable ya se ha alcanzado, pero falta la unanimidad necesaria para que la Sección admita. La Sala resuelve en este supuesto y el Supremo no interviene. La inadmisión automática tampoco procede.",
+    "huella": "dae9f5c3813c77e50cf1a99ed8659d2e4eef5dc171170a978a29035da8585baf"
+  },
+  {
+    "id": 847,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Delimito la clase de providencia de inadmisión y distribuyo plazos y cargos de forma homogénea. El supuesto por falta de subsanación tiene su propio régimen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 50.3 y 50.4 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta art. 50.3–4 LOTC",
+    "revision1": "La providencia de inadmisión regida por el apartado 3 solo puede recurrirla en súplica el Ministerio Fiscal y en tres días. El apartado 4 excluye recurso contra la inadmisión por no subsanar el defecto.",
+    "revision2": "La súplica del art. 50.3 se reserva al Fiscal por tres días. El recurrente, el Abogado del Estado y el Defensor del Pueblo quedan excluidos. La providencia por no subsanar un defecto del art. 50.4 es irrecurrible.",
+    "huella": "2527070bddedbf03e872151377140753e1041ae8bacfde7504c939c7554baf54"
+  },
+  {
+    "id": 874,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La clave se distinguía por ser la única que mencionaba la Constitución. Los distractores presentan otros papeles constitucionales plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 1.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aprimero art. 1.1 LOTC",
+    "revision1": "El artículo configura al TC como intérprete supremo e independiente. No le atribuye una función asesora ni lo subordina al Tribunal Supremo o a las Cortes.",
+    "revision2": "La LOTC define al TC como autoridad interpretativa suprema en materia constitucional, lo que no lo convierte en superior jerárquico del Supremo ni en tribunal de apelación o asesor de las Cortes. Solo la clave liga su objeto a la Constitución.",
+    "huella": "2a89a1ff148ea2a6d29e720c6ffca5fbce220c0bd7c81ac81c160a304ab14ae2"
+  },
+  {
+    "id": 875,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo referencias poco plausibles al Código Civil y a órdenes del Gobierno por parejas de normas de apariencia comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 1.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aprimero art. 1.1 LOTC",
+    "revision1": "El artículo limita la sujeción a la Constitución y la propia ley orgánica. Los reglamentos internos y las leyes procesales no integran ese binomio.",
+    "revision2": "El art. 1.1 identifica la Constitución y la propia ley orgánica como marco de sujeción exclusivo. Las órdenes gubernamentales son inverosímiles para un órgano independiente y el Código Civil no es su norma institucional.",
+    "huella": "7f2ee6df333604ef69da9ae999c0a77e84b17a8d57f22c6e63881d818d1495c5"
+  },
+  {
+    "id": 876,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas quedan expresadas como ámbitos territoriales. La referencia a órganos estatales no contestaba en los mismos términos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aprimero (art. 1.2 LOTC); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 (art. 161.1 CE) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aprimero art. 1.2 LOTC; https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 art. 161.1 CE",
+    "revision1": "La jurisdicción se extiende a todo el territorio nacional. Ni la sede del Tribunal ni el alcance territorial del órgano o actuación de procedencia recortan esa jurisdicción.",
+    "revision2": "La jurisdicción se extiende a todo el territorio, más allá de la sede de Madrid. Órganos estatales es un criterio subjetivo y varias comunidades ofrece un ámbito parcial e indeterminado.",
+    "huella": "ec4b0b6220d7762a466f68b14ab829356b0e6a57287417620c5ecf720ca21284"
+  },
+  {
+    "id": 877,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Cambio las referencias remotas al CGPJ y al Congreso por hipótesis procesales que podrían parecer excepciones a la regla general.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 4.1 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarto art. 4.1 LOTC",
+    "revision1": "El art. 4.1 no permite promover estas cuestiones al TC. El Tribunal aprecia su propia competencia, tanto de oficio como a instancia de parte, pero ello no abre las vías que ofrecen los distractores.",
+    "revision2": "No cabe promover la cuestión formal en ningún caso. Ni los tribunales ordinarios ni un órgano parlamentario pueden autorizarla. El propio TC sí puede apreciar de oficio o a instancia de parte su competencia, facultad diferente.",
+    "huella": "b5464acf9591578c9dad2dcabd94efdd89c75b3cdf4db1aef180410dc34d8f83"
+  },
+  {
+    "id": 878,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La clave literal «No» se equilibró con una afirmación igualmente breve y alternativas sobre tipos de resolución. El TJUE no es un órgano del Estado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 4.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarto art. 4.2 LOTC",
+    "revision1": "El apartado 2 excluye que cualquier órgano jurisdiccional estatal enjuicie una resolución del TC. La regla no distingue entre autos, providencias y sentencias.",
+    "revision2": "La prohibición alcanza al Supremo y a la Audiencia Nacional, y el TJUE ni siquiera es órgano jurisdiccional del Estado. La clave monosilábica destaca frente a las tres respuestas afirmativas.",
+    "huella": "eed607cb0c8bb9ff95b8f1825153fae8ee3b68fcd668ba3e3077877b74675a62"
+  },
+  {
+    "id": 879,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La Sala Primera sustituye a la Junta de Gobierno como distractor para comparar atribuciones de los órganos que intervienen en el funcionamiento del Tribunal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 2.2 y 10.1.m LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asegundo art. 2.2 LOTC; #adiez art. 10.1.m LOTC",
+    "revision1": "El Pleno aprueba los reglamentos. La autorización del Presidente se refiere a su publicación; la Secretaría General y la Junta de Gobierno no son el órgano aprobador.",
+    "revision2": "Aprobación y autorización de publicación son actuaciones distintas y el Pleno decide la primera. El Presidente es un distractor cercano. La Junta de Gobierno no figura como formación del TC y hace fácil la eliminación.",
+    "huella": "6549ded8c14822244b31dbda3313558c01ee3d4f7bd869a561f13a5bceb6d935"
+  },
+  {
+    "id": 880,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo denominaciones imprecisas por boletines y diarios concretos que compiten con la misma forma abreviada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 2.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asegundo art. 2.2 LOTC",
+    "revision1": "La publicación legal se produce en el BOE. El boletín de las Cortes, el de Madrid y el Diario Oficial de la UE tienen ámbitos distintos.",
+    "revision2": "La sede del Tribunal y la naturaleza de sus reglamentos no determinan un boletín territorial o parlamentario, y una publicación del CGPJ es ajena a la aprobación del Pleno. El nombre impreciso de los boletines reduce la dificultad.",
+    "huella": "991b99bf9876710ecd155605d44450ac35d86a1ca22973b89f6b0eaf0ca5f000"
+  },
+  {
+    "id": 881,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La clave era la única con posesivo y sin repetir el nombre del Tribunal. Las alternativas utilizan ahora la misma referencia pospuesta en el enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 2.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asegundo art. 2.2 LOTC; #adiez art. 10.1.m LOTC",
+    "revision1": "El Pleno aprueba el texto y su Presidente autoriza la publicación. La Vicepresidencia y la Secretaría General no reciben esa función en el artículo.",
+    "revision2": "La Presidencia autoriza la publicación y el Pleno aprueba el texto. Vicepresidencia y Secretaría General no reciben esta competencia ordinaria. Solo la clave evita repetir el sustantivo «Tribunal».",
+    "huella": "b69eb2751beab9d272506371c542a6a0e2888b59d7594d529a00d8a70e00a61f"
+  },
+  {
+    "id": 882,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo el absoluto «nunca» y la cosa juzgada universal por criterios que distinguen el alcance y las condiciones de la decisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 3 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atercero art. 3 LOTC",
+    "revision1": "El TC puede resolver una cuestión directamente relacionada para enjuiciar el asunto constitucional. El artículo no exige autorización externa ni le da efecto general en otros procesos.",
+    "revision2": "La conexión directa permite decidir la cuestión no constitucional al solo efecto del enjuiciamiento constitucional. El TC no adquiere jurisdicción universal con efectos autónomos y la ley no requiere autorización del Supremo.",
+    "huella": "e1773eae3488bfd6ee0a75fb5c1ef6a56d11965f292f1424e3369c3b87708012"
+  },
+  {
+    "id": 883,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La palabra «Pleno» anticipaba «Todos». El enunciado identifica al órgano por una función básica y los distractores se limitan a integrantes del propio TC.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 2.2 y 6.2 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto art. 6.2 LOTC; #aseptimo art. 7.1 LOTC",
+    "revision1": "Los reglamentos los aprueba el Pleno y lo integran todos los magistrados. No coincide con una Sala, con los propuestos por las Cámaras ni con las presidencias de Sección.",
+    "revision2": "El criterio es pertenecer al Tribunal, no estar adscrito a una Sala o ser de mayor antigüedad. Incorporar portavoces parlamentarios a un órgano colegiado judicial es un distractor fácilmente descartable.",
+    "huella": "94bf2ebe60b1dfab538403a726eb1635b1a03abb697da48f36124b90662f9a72"
+  },
+  {
+    "id": 884,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las tres alternativas externas hacían resaltar al único órgano interno. Las nuevas opciones comparan atribuciones de órganos del propio Tribunal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 7.1 y 10.1.j LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo art. 7.1 LOTC; #adiez art. 10.1.j LOTC",
+    "revision1": "No se trata de designar magistrados del TC, sino de adscribir a los nombrados a cada Sala. El Pleno decide la composición, a diferencia de la Presidencia, la Junta de Gobierno y la Secretaría General.",
+    "revision2": "El nombramiento para cada Sala es una potestad interna del Pleno y no el nombramiento inicial de magistrados del Tribunal. El CGPJ, el Ministro y el Presidente del Congreso son externos, de modo que basta identificar la única opción interna.",
+    "huella": "2ed51c5eeddd4edb6bff4f09193af3b176f23dc34a183e586de3807637f7095b"
+  },
+  {
+    "id": 885,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La opción presidencial incluía «sin acuerdo del Pleno», que daba una pista sobre la clave. Ahora la propuesta y la decisión se distinguen en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709 (arts. 12 LOTC) | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adoce art. 12 LOTC",
+    "revision1": "La Presidencia propone y el Pleno establece el turno. Ni la Junta de Gobierno ni la Secretaría General lo determinan.",
+    "revision2": "Corresponde al Pleno establecer el turno a propuesta de su Presidente. El distractor que dice «sin acuerdo del Pleno» da una pista directa. Ni Secretaría General ni Junta de Gobierno establecen el turno.",
+    "huella": "0b2e8cc65dddc6bd9e4d4ed72412f82e05c9a071b7848ab715fe558057d39f7b"
+  }
+]
