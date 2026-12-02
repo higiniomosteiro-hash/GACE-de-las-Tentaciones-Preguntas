@@ -52,11 +52,19 @@ El candidato local parte del cierre `43448f8155ca9d360e7360ab4353aa708ef1f091` y
 
 Las huellas SHA-256 de los dos archivos candidatos, en ese orden, son `38e7351fefe5a5d6f0b03086dd591e0cbcc965e4cb2feb5622cc0fc56ba7c639` y `8cc315430023950afdd49ed1ab8348638dbdc70c2a298402b08f4cd33a813c8e`.
 
-### Controles pendientes de superar
+### Impedimentos detectados en el cliente anterior
 
 - En Android, el simulacro completo inicia la selección a partir de los archivos empaquetados. Al reproducir su filtro con el código y los archivos del commit `9b8676937988781e3b25a226e5f8430c392d4832`, quedan **61 de los 167 IDs** en su conjunto de 1.191 preguntas elegibles. La bandera en GitHub no cambia ese conjunto. [Código del simulacro completo](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones/blob/9b8676937988781e3b25a226e5f8430c392d4832/app/src/main/java/es/gace/plazos/FullExamActivity.java#L55-L63)
 - El examen de `ue-reforma` quedaría con **24 de las 25 preguntas requeridas** al retirar los IDs 243 y 255. Android usa su lista explícita y rechaza el inicio si no se alcanza el cupo. [Programa en producción](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/blob/065c06b8364d9f9c70d6e0789db9367ffc1d3c1f/hoy-estudiamos/programa.json) · [Control de cupo en Android](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones/blob/9b8676937988781e3b25a226e5f8430c392d4832/app/src/main/java/es/gace/plazos/MainActivity.java#L685-L694)
 - La validación en iPhone de la versión efectivamente desplegada sigue pendiente. La comprobación de los dos JSON y de las claves de progreso en Android acredita compatibilidad estructural. La conservación visible de estadísticas, trofeos y rankings requiere comprobar las versiones de ambos clientes con progreso previo.
+
+### Candidato de contenidos y actualización Android para validación
+
+El candidato de contenidos está guardado en la rama `v7-contenidos-candidato-auditado`, en el commit `f2d0cbbb8d03216626dfa78dd1392f4ad043b400`. Incluye los dos bancos de la tabla y el único ajuste en `hoy-estudiamos/programa.json`, de 25 a 24 en `ue-reforma`. Se verificaron los tres archivos servidos por GitHub, los 167 IDs de baja y los cupos de las 30 fichas. Contiene **3.937 activas, 1.187 inactivas y 5.124 registros**. [Candidato de contenidos](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/commit/f2d0cbbb8d03216626dfa78dd1392f4ad043b400)
+
+La APK Android privada 714 se compiló desde la rama `v7-candidata-banco-auditado`. El simulacro completo usa la última copia válida y un respaldo auditado sin conexión. El programa y el banco de la prueba apuntan al mismo commit candidato. Se verificaron la firma, el paquete y el incremento desde la versión 713. Pasaron cuatro pruebas JVM. La instalación 713 → 714 en el emulador y sus verificaciones de datos sintéticos siguen pendientes. El paquete, el certificado y el incremento de versión se verificaron directamente en ambos binarios. [Código de la candidata](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones/commit/a28d9b9747608e576ef45189db270107d684609a)
+
+La publicación definitiva en `v7-contenidos` queda pendiente de la validación del responsable en Android y de la compatibilidad con iPhone. Se mantiene la referencia de recuperación `065c06b8364d9f9c70d6e0789db9367ffc1d3c1f`. [Producción actual](https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/commit/065c06b8364d9f9c70d6e0789db9367ffc1d3c1f)
 
 ### Reglas de conservación del progreso
 
