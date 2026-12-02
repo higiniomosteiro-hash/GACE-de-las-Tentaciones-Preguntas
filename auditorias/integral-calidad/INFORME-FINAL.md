@@ -1,0 +1,923 @@
+# Informe final de la auditoría integral de GACE
+
+Cierre de la revisión documental del banco candidato. Rama `v7-auditoria-integral-calidad`.
+
+| Resultado | Preguntas |
+| --- | ---: |
+| Activas auditadas con doble revisión | 4.104 |
+| Aprobadas sin modificaciones | 320 |
+| Aprobadas con modificaciones | 3.617 |
+| Aprobadas en total | 3.937 |
+| Bloqueadas, pendientes de resolución | 167 |
+| Pendientes de revisión | 0 |
+
+Los **110 lotes** tienen resultado por ID. El último ID de la cola es **900419**. El verificador devuelve cero errores de integridad. La certificación del banco sigue pendiente de resolver los 167 bloqueos y revisar sus soluciones.
+
+[Documento de bloqueos](BLOQUEOS.md) · [Registro de continuidad y commits](SEGUIMIENTO.md)
+
+## Tipología de los hallazgos
+
+- **Más de una respuesta defendible por umbrales o plazos.** Una pregunta por el número suficiente de votos admitía tanto el umbral mínimo como cifras superiores. En otro caso, el enunciado dejaba abierta la ampliación excepcional del plazo para aprobar la lista de personas admitidas y excluidas. [ID 4699](BLOQUEOS.md#id-4699) · [ID 900344](BLOQUEOS.md#id-900344)
+- **Supuestos incompletos y ámbito de aplicación.** Omitir un requisito podía cambiar la respuesta. Sucedía con el reconocimiento por las Cortes Generales de la imposibilidad del Rey para ejercer su autoridad y con la aplicación de la reserva de plazas por discapacidad según la Administración convocante. [ID 900051](BLOQUEOS.md#id-900051) · [ID 900257](BLOQUEOS.md#id-900257)
+- **Clave o fundamento jurídico inexactos.** Algunas respuestas confundían el órgano competente con el promotor de una cuestión de inconstitucionalidad o atribuían conjuntamente a dos artículos la regulación de fases contractuales distintas. Cuando el defecto afectaba al literal protegido, la pregunta quedaba bloqueada. [ID 954](BLOQUEOS.md#id-954) · [ID 3719](BLOQUEOS.md#id-3719)
+- **Vigencia normativa y distinción entre hitos.** La revisión detectó preguntas que presentaban como vigente una doctrina superada y otras que confundían un acuerdo político, la adopción formal de una decisión y su entrada en vigor. [ID 1465](BLOQUEOS.md#id-1465) · [ID 179](BLOQUEOS.md#id-179)
+- **Fuentes insuficientes para acreditar la respuesta.** Algunas clasificaciones doctrinales y presupuestarias exigían consultar la edición o el cuadro exacto citados. Las fuentes disponibles aclaraban el contexto y la respuesta siguió bloqueada cuando faltaba acreditación directa. [ID 718](BLOQUEOS.md#id-718) · [ID 2012](BLOQUEOS.md#id-2012) · [ID 1773](BLOQUEOS.md#id-1773)
+- **Pistas y calidad de los distractores.** Se corrigieron fechas deducibles por la numeración de la ley y se sustituyeron distractores de otras materias o etapas por alternativas comparables. Los patrones originales en la posición de la clave se documentaron como limitación del banco. [ID 4](resultados/001.json) · [ID 139](resultados/029.json) · [ID 4669](resultados/099.json)
+- **Explicaciones incompletas y referencias erróneas.** Se precisaron diferencias entre una facultad y una obligación y se corrigieron remisiones en las explicaciones. En los IDs 3387 y 3388 la explicación remite al artículo 332.7.a de la LCSP y el campo protegido conserva la referencia de partida. [ID 900264](resultados/106.json) · [ID 3387](resultados/050.json) · [ID 3388](resultados/050.json)
+
+En el banco de partida las claves de los lotes 062 y 073 ocupan siempre la primera posición. Los IDs 3501–3607 siguen el ciclo 4, 3, 2, 1. También se registraron ciclos en los lotes 090 a 093 y, entre los lotes 095 a 099, un ciclo 3, 2, 1, 4. El banco candidato conserva el orden y las posiciones exigidos por el encargo.
+
+## Resultados por materia y tema
+
+| Materia y tema | Auditadas | Aprobadas sin cambios | Aprobadas con cambios | Bloqueadas |
+| --- | ---: | ---: | ---: | ---: |
+| Organización del Estado · Tema 3 · Tribunal Constitucional | 447 | 54 | 383 | 10 |
+| Organización del Estado · Tema 2 · Derechos fundamentales, garantías y Defensor del Pueblo | 294 | 44 | 246 | 4 |
+| Constitución · Repaso transversal · Articulado de la Constitución | 303 | 97 | 198 | 8 |
+| Unión Europea · Tema 1 · Unión Europea: integración, tratados y procedimientos | 231 | 20 | 203 | 8 |
+| Derecho Administrativo · Tema 1 · Fuentes del Derecho | 38 | 5 | 31 | 2 |
+| Derecho Administrativo · Tema 2 · La ley | 58 | 3 | 51 | 4 |
+| Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 18 | 251 | 10 |
+| Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 16 | 310 | 21 |
+| RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 13 | 315 | 16 |
+| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 3 | 132 | 8 |
+| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 1 | 253 | 14 |
+| Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 11 | 222 | 7 |
+| Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 3 | 93 | 4 |
+| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 81 | 26 |
+| Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 111 | 4 |
+| Identifica el artículo · Contratos del Sector Público | 70 | 1 | 67 | 2 |
+| Identifica el artículo · Gestión financiera | 62 | 0 | 62 | 0 |
+| Identifica el artículo · Recursos humanos | 39 | 0 | 36 | 3 |
+| Identifica el artículo · Global · Todas las normas | 33 | 0 | 33 | 0 |
+| Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 2 | 194 | 4 |
+| Organización del Estado · Tema 4 · La Corona | 86 | 9 | 76 | 1 |
+| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 20 | 269 | 11 |
+| **Total** | **4.104** | **320** | **3.617** | **167** |
+
+## Integridad del banco y conservación del progreso
+
+La comparación con los bancos de partida comprueba los 4.104 registros activos y los 1.020 inactivos. Confirma los IDs, el orden, la respuesta literal, su posición y los demás campos protegidos, incluidos los datos que permiten conservar el progreso. Los 167 bloqueos se mantienen sin cambios en el banco.
+
+El [verificador del encargo](verificar.cjs) valida los resultados y las huellas SHA-256. El indicador `completa` sigue en `false` por los bloqueos pendientes. La [cola de trabajo](cola.json) fija el universo de preguntas y el orden de revisión.
+
+## Registro por lote
+
+- [001](resultados/001.json) · 39 aprobadas, 1 bloqueada, 25 reescritas. IDs reescritos 2, 4, 11, 12, 14, 15, 16, 18, 20, 21, 22, 24, 25, 26, 28, 30, 31, 33, 34, 37, 38, 39, 40, 41, 42.
+- [002](resultados/002.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 44, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 841, 842, 843, 844, 845, 846, 847, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885.
+- [003](resultados/003.json) · 40 aprobadas, 0 bloqueadas, 36 reescritas. IDs reescritos 887, 888, 889, 890, 891, 892, 893, 894, 896, 897, 898, 899, 900, 901, 902, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926.
+- [004](resultados/004.json) · 39 aprobadas, 1 bloqueada, 34 reescritas. IDs reescritos 927, 929, 930, 931, 932, 934, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 951, 953, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966.
+- [005](resultados/005.json) · 39 aprobadas, 1 bloqueada, 35 reescritas. IDs reescritos 967, 968, 969, 970, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 985, 987, 988, 989, 990, 991, 995, 996, 999, 1000, 2440, 2448, 2456, 2504, 2627, 2628, 2629, 2630, 2631, 2632.
+- [006](resultados/006.json) · 38 aprobadas, 2 bloqueadas, 36 reescritas. IDs reescritos 2633, 3102, 3103, 3105, 3106, 3107, 3108, 3109, 3111, 3112, 3113, 3114, 3115, 3116, 3117, 3119, 3120, 3121, 3122, 3123, 3124, 3125, 3126, 3127, 3128, 3129, 3130, 3131, 3132, 3133, 3134, 3135, 3136, 3138, 3139, 3140.
+- [007](resultados/007.json) · 40 aprobadas, 0 bloqueadas, 38 reescritas. IDs reescritos 3141, 3142, 3143, 3144, 3145, 3146, 3147, 3148, 3149, 3150, 3151, 3152, 3153, 3155, 3156, 3157, 3158, 3159, 3160, 3161, 3162, 3163, 3164, 3165, 3167, 3168, 3169, 3170, 3171, 3172, 3173, 3174, 3175, 3176, 3177, 3178, 3179, 3180.
+- [008](resultados/008.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 3181, 3182, 3183, 3184, 3185, 3186, 3187, 3188, 3189, 3190, 3191, 3192, 3193, 3194, 3195, 3196, 3197, 3198, 3199, 3200, 3723, 3725, 3727, 3728, 3729, 3730, 3731, 3732, 3733, 3734, 3735, 3736, 3737, 3738, 3739, 3740, 3741, 3742.
+- [009](resultados/009.json) · 39 aprobadas, 1 bloqueada, 30 reescritas. IDs reescritos 3743, 3744, 3745, 3746, 3747, 3748, 3749, 3753, 3754, 3756, 3759, 3761, 3762, 3763, 3764, 3766, 3767, 3768, 3770, 3771, 3772, 3773, 3774, 3775, 3776, 3778, 3779, 3780, 3781, 3782.
+- [010](resultados/010.json) · 39 aprobadas, 1 bloqueada, 32 reescritas. IDs reescritos 3783, 3784, 3785, 3786, 3787, 3788, 3790, 3791, 3793, 3794, 3797, 3798, 3800, 3801, 3802, 3804, 3806, 3807, 3808, 3809, 3810, 3811, 3812, 3813, 3814, 3815, 3816, 3817, 3819, 3820, 3821, 3822.
+- [011](resultados/011.json) · 40 aprobadas, 0 bloqueadas, 37 reescritas. IDs reescritos 3823, 3824, 3825, 3826, 3827, 3828, 3829, 3830, 3832, 3833, 3834, 3835, 3836, 3837, 3838, 3839, 3840, 3841, 3842, 3843, 3844, 3845, 3846, 3847, 3848, 3860, 3867, 3887, 3901, 3938, 3941, 3943, 3944, 3946, 3947, 3948, 3949.
+- [012](resultados/012.json) · 7 aprobadas, 0 bloqueadas, 7 reescritas. IDs reescritos 3952, 3953, 3954, 3955, 3956, 3957, 3960.
+- [013](resultados/013.json) · 39 aprobadas, 1 bloqueada, 10 reescritas. IDs reescritos 61, 2281, 2284, 2300, 2301, 2302, 2304, 2306, 2307, 2313.
+- [014](resultados/014.json) · 40 aprobadas, 0 bloqueadas, 35 reescritas. IDs reescritos 2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2334, 2335, 2336, 2337, 2338, 2339, 2497, 2498, 2499, 2501, 2503, 2506, 2507, 2508, 2509, 2511, 2512, 2513, 2514, 2516, 2517, 2518.
+- [015](resultados/015.json) · 40 aprobadas, 0 bloqueadas, 38 reescritas. IDs reescritos 2519, 2520, 2521, 2522, 2523, 2524, 2525, 2526, 2527, 2528, 2529, 2530, 2531, 2532, 2533, 2534, 2535, 2536, 2537, 2538, 2539, 2540, 2541, 2542, 2543, 2544, 2545, 2546, 2547, 2548, 2549, 2550, 2551, 2553, 2554, 2555, 2556, 2557.
+- [016](resultados/016.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 2559, 2560, 2561, 2562, 2563, 2564, 2565, 2566, 2567, 2568, 2569, 2571, 2572, 2573, 2574, 2575, 2576, 2577, 2578, 2579, 2580, 2582, 2583, 2634, 2635, 2636, 2989, 2990, 2991, 2992, 2993, 2994, 2995, 2996, 2997, 2998, 2999, 3000.
+- [017](resultados/017.json) · 40 aprobadas, 0 bloqueadas, 39 reescritas. IDs reescritos 3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008, 3009, 3010, 3011, 3012, 3013, 3014, 3015, 3016, 3017, 3018, 3019, 3020, 3021, 3022, 3023, 3024, 3025, 3026, 3027, 3028, 3029, 3030, 3031, 3032, 3033, 3034, 3035, 3036, 3038, 3039, 3040.
+- [018](resultados/018.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 3042, 3043, 3044, 3045, 3046, 3047, 3048, 3049, 3050, 3051, 3052, 3053, 3054, 3055, 3056, 3057, 3059, 3060, 3061, 3062, 3063, 3064, 3065, 3066, 3068, 3069, 3070, 3071, 3072, 3073, 3074, 3075, 3076, 3077, 3078, 3079, 3080.
+- [019](resultados/019.json) · 40 aprobadas, 0 bloqueadas, 36 reescritas. IDs reescritos 3081, 3082, 3083, 3084, 3085, 3086, 3087, 3088, 3089, 3090, 3091, 3092, 3093, 3094, 3095, 3096, 3097, 3098, 3099, 3100, 3101, 900003, 900004, 900005, 900007, 900008, 900010, 900011, 900012, 900013, 900014, 900015, 900016, 900017, 900018, 900019.
+- [020](resultados/020.json) · 14 aprobadas, 0 bloqueadas, 13 reescritas. IDs reescritos 900020, 900021, 900022, 900023, 900024, 900025, 900026, 900027, 900028, 900030, 900031, 900032, 900033.
+- [021](resultados/021.json) · 38 aprobadas, 2 bloqueadas, 29 reescritas. IDs reescritos 67, 68, 69, 70, 72, 74, 76, 78, 79, 80, 82, 84, 85, 87, 88, 89, 90, 92, 94, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106.
+- [022](resultados/022.json) · 39 aprobadas, 1 bloqueada, 26 reescritas. IDs reescritos 108, 109, 111, 112, 114, 115, 116, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 134, 136, 137, 367, 373.
+- [023](resultados/023.json) · 40 aprobadas, 0 bloqueadas, 25 reescritas. IDs reescritos 383, 385, 391, 399, 401, 403, 405, 407, 409, 411, 415, 417, 423, 425, 427, 431, 435, 437, 443, 445, 449, 451, 455, 459, 461.
+- [024](resultados/024.json) · 39 aprobadas, 1 bloqueada, 22 reescritas. IDs reescritos 463, 469, 471, 475, 487, 489, 491, 493, 495, 497, 499, 501, 503, 505, 509, 515, 519, 523, 529, 531, 533, 539.
+- [025](resultados/025.json) · 39 aprobadas, 1 bloqueada, 28 reescritas. IDs reescritos 541, 543, 545, 547, 549, 551, 555, 557, 559, 561, 563, 567, 569, 571, 575, 577, 583, 587, 591, 595, 599, 605, 607, 609, 611, 613, 617, 619.
+- [026](resultados/026.json) · 38 aprobadas, 2 bloqueadas, 27 reescritas. IDs reescritos 623, 625, 627, 631, 633, 635, 643, 645, 647, 651, 653, 655, 657, 659, 663, 667, 669, 671, 673, 675, 679, 683, 687, 693, 695, 697, 699.
+- [027](resultados/027.json) · 40 aprobadas, 0 bloqueadas, 20 reescritas. IDs reescritos 701, 794, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 849, 850, 851, 852, 853, 854.
+- [028](resultados/028.json) · 22 aprobadas, 1 bloqueada, 21 reescritas. IDs reescritos 855, 856, 857, 858, 859, 861, 862, 863, 864, 865, 866, 867, 868, 869, 871, 872, 873, 2640, 2641, 2642, 2643.
+- [029](resultados/029.json) · 37 aprobadas, 3 bloqueadas, 25 reescritas. IDs reescritos 139, 140, 143, 147, 150, 151, 152, 157, 158, 160, 161, 162, 163, 164, 165, 168, 170, 171, 172, 173, 174, 175, 176, 177, 178.
+- [030](resultados/030.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218.
+- [031](resultados/031.json) · 37 aprobadas, 3 bloqueadas, 35 reescritas. IDs reescritos 220, 222, 223, 224, 225, 226, 227, 228, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 256, 257, 258.
+- [032](resultados/032.json) · 40 aprobadas, 0 bloqueadas, 37 reescritas. IDs reescritos 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 273, 274, 277, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299.
+- [033](resultados/033.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 300, 301, 302, 303, 304, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340.
+- [034](resultados/034.json) · 30 aprobadas, 1 bloqueada, 27 reescritas. IDs reescritos 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 358, 359, 361, 362, 363, 364, 366, 2644, 2645, 2648, 2649.
+- [035](resultados/035.json) · 36 aprobadas, 2 bloqueadas, 31 reescritas. IDs reescritos 705, 709, 710, 711, 712, 714, 715, 716, 717, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 731, 732, 733, 734, 735, 736, 737, 2650, 2651, 2652, 2653, 2654.
+- [036](resultados/036.json) · 36 aprobadas, 4 bloqueadas, 34 reescritas. IDs reescritos 738, 741, 742, 743, 744, 745, 747, 749, 750, 751, 752, 753, 754, 755, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 769, 770, 771, 772, 773, 775, 776, 777, 778.
+- [037](resultados/037.json) · 18 aprobadas, 0 bloqueadas, 17 reescritas. IDs reescritos 779, 780, 781, 782, 783, 784, 785, 786, 787, 789, 790, 2655, 2656, 2657, 2658, 2659, 2660.
+- [038](resultados/038.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040.
+- [039](resultados/039.json) · 40 aprobadas, 0 bloqueadas, 39 reescritas. IDs reescritos 1041, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080.
+- [040](resultados/040.json) · 39 aprobadas, 1 bloqueada, 35 reescritas. IDs reescritos 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1094, 1097, 1098, 1099, 1101, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120.
+- [041](resultados/041.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 1121, 1122, 1123, 1124, 1125, 1126, 2661, 2662, 2663, 2664, 2665, 3201, 3202, 3203, 3204, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3213, 3214, 3215, 3216, 3217, 3218, 3219, 3220, 3221, 3222, 3223, 3224, 3225, 3227, 3228, 3229.
+- [042](resultados/042.json) · 39 aprobadas, 1 bloqueada, 35 reescritas. IDs reescritos 3230, 3231, 3232, 3233, 3234, 3236, 3238, 3239, 3240, 3241, 3242, 3243, 3245, 3246, 3247, 3248, 3249, 3250, 3252, 3253, 3254, 3255, 3256, 3257, 3258, 3259, 3260, 3261, 3262, 3263, 3264, 3265, 3266, 3268, 3269.
+- [043](resultados/043.json) · 36 aprobadas, 4 bloqueadas, 28 reescritas. IDs reescritos 3270, 3271, 3272, 3273, 3274, 3276, 3277, 3278, 3279, 3281, 3282, 3283, 3284, 3287, 3288, 3293, 3295, 3296, 3297, 3299, 3300, 3301, 3302, 3303, 3305, 3306, 3307, 3309.
+- [044](resultados/044.json) · 37 aprobadas, 2 bloqueadas, 36 reescritas. IDs reescritos 3310, 3311, 3312, 3313, 3314, 3315, 3316, 3317, 3318, 3319, 3320, 3321, 3323, 3324, 3325, 3326, 3327, 3328, 3329, 3330, 3331, 3332, 3333, 3334, 3335, 3336, 3339, 3340, 3341, 3342, 3344, 3346, 3347, 3348, 3349, 3350.
+- [045](resultados/045.json) · 38 aprobadas, 2 bloqueadas, 36 reescritas. IDs reescritos 1127, 1128, 1129, 1130, 1131, 1132, 1134, 1135, 1136, 1137, 1138, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1148, 1149, 1150, 1151, 1152, 1155, 1156, 1157, 1158, 1159, 1160, 1161, 1162, 1163, 1164, 1165, 1166.
+- [046](resultados/046.json) · 39 aprobadas, 1 bloqueada, 37 reescritas. IDs reescritos 1167, 1168, 1169, 1170, 1172, 1173, 1174, 1175, 1176, 1177, 1178, 1179, 1180, 1181, 1182, 1183, 1184, 1185, 1186, 1187, 1188, 1189, 1190, 1191, 1192, 1193, 1194, 1196, 1197, 1199, 1200, 1201, 1202, 1203, 1204, 1205, 1206.
+- [047](resultados/047.json) · 37 aprobadas, 3 bloqueadas, 32 reescritas. IDs reescritos 1208, 1210, 1211, 1212, 1216, 1217, 1218, 1219, 1220, 1221, 1222, 1223, 1224, 1225, 1226, 1227, 1228, 1229, 1230, 1232, 1233, 1234, 1235, 1236, 1237, 1238, 1240, 1241, 1242, 1243, 1245, 1246.
+- [048](resultados/048.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 1247, 1248, 1249, 1250, 1251, 1252, 1253, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267, 1268, 1269, 1270, 1272, 1273, 1275, 1276, 1277, 1278, 1279, 1280, 1281, 1282, 1283, 1285, 1286.
+- [049](resultados/049.json) · 35 aprobadas, 5 bloqueadas, 33 reescritas. IDs reescritos 1287, 1288, 1289, 1290, 1291, 1292, 1293, 1295, 1297, 1298, 1299, 1300, 1301, 1302, 1303, 1305, 1306, 1309, 1310, 1311, 1312, 1313, 1314, 1315, 1316, 1321, 1323, 1324, 1325, 1326, 2666, 2667, 2668.
+- [050](resultados/050.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 2669, 2670, 3351, 3352, 3353, 3354, 3355, 3356, 3357, 3358, 3359, 3360, 3361, 3362, 3364, 3365, 3366, 3367, 3368, 3369, 3370, 3371, 3372, 3374, 3375, 3376, 3377, 3378, 3379, 3380, 3381, 3383, 3384, 3385, 3386, 3387, 3388, 3389, 3390.
+- [051](resultados/051.json) · 37 aprobadas, 3 bloqueadas, 34 reescritas. IDs reescritos 3391, 3392, 3393, 3395, 3396, 3397, 3398, 3399, 3400, 3401, 3402, 3403, 3404, 3405, 3406, 3407, 3408, 3412, 3413, 3414, 3415, 3416, 3417, 3418, 3419, 3420, 3422, 3423, 3424, 3428, 3429, 3430, 3431, 3432.
+- [052](resultados/052.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 3433, 3434, 3435, 3436, 3437, 3438, 3439, 3440, 3441, 3442, 3443, 3445, 3446, 3447, 3448, 3449, 3450, 3451, 3452, 3453, 3454, 3455, 3456, 3457, 3459, 3460, 3461, 3462, 3463, 3464, 3465, 3466, 3467, 3468, 3469, 3470, 3472, 3473.
+- [053](resultados/053.json) · 24 aprobadas, 3 bloqueadas, 24 reescritas. IDs reescritos 3474, 3475, 3476, 3477, 3478, 3479, 3480, 3481, 3482, 3483, 3484, 3487, 3488, 3489, 3490, 3491, 3492, 3493, 3494, 3495, 3496, 3497, 3499, 3500.
+- [054](resultados/054.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 1327, 1328, 1329, 1330, 1331, 1332, 1333, 1334, 1335, 1336, 1337, 1338, 1339, 1340, 1341, 1342, 1343, 1344, 1345, 1346, 1347, 1348, 1349, 1350, 1351, 1352, 1353, 1354, 1355, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1365, 1366.
+- [055](resultados/055.json) · 40 aprobadas, 0 bloqueadas, 37 reescritas. IDs reescritos 1367, 1368, 1369, 1370, 1371, 1372, 1373, 1374, 1376, 1377, 1378, 1381, 1383, 1385, 1386, 1387, 1388, 1389, 1390, 1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401, 1402, 1403, 1404, 1405, 1406, 1407, 1408.
+- [056](resultados/056.json) · 36 aprobadas, 4 bloqueadas, 31 reescritas. IDs reescritos 1409, 1410, 1411, 1412, 1414, 1416, 1418, 1419, 1422, 1423, 1424, 1425, 1427, 1428, 1429, 1430, 1431, 1432, 1433, 1435, 1436, 1437, 1438, 1439, 1440, 1441, 1443, 1444, 1445, 1446, 1448.
+- [057](resultados/057.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 1449, 1450, 1451, 1452, 1453, 1454, 1455, 1456, 1457, 1458, 1459, 1460, 1461, 1462, 1463, 1464, 1466, 1467, 1468, 1469, 1470, 1471, 1472, 1473, 1474, 1475, 1476, 1477, 1478, 1479, 1480, 1482, 1483, 1484, 1485, 1486, 1487, 1488.
+- [058](resultados/058.json) · 35 aprobadas, 5 bloqueadas, 33 reescritas. IDs reescritos 1489, 1490, 1491, 1492, 1493, 1494, 1495, 1496, 1497, 1498, 1501, 1502, 1503, 1504, 1505, 1506, 1508, 1509, 1510, 1511, 1512, 1514, 1515, 1517, 1518, 1519, 1520, 1521, 1522, 1523, 1524, 1525, 1528.
+- [059](resultados/059.json) · 36 aprobadas, 4 bloqueadas, 36 reescritas. IDs reescritos 1529, 1530, 1531, 1532, 1533, 1534, 1535, 1536, 1537, 1538, 1539, 1540, 1541, 1542, 1543, 1544, 1547, 1549, 1550, 1551, 1552, 1553, 1554, 1555, 1556, 1558, 1559, 1560, 1561, 1562, 1563, 1564, 1565, 1566, 1567, 1568.
+- [060](resultados/060.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 1571, 1572, 1573, 1574, 1575, 1577, 1578, 1579, 1580, 1581, 1582, 1583, 1584, 1585, 1586, 1587, 1588, 1589, 1590, 1591, 1592, 1593, 1594, 1595, 1596, 1597, 1598, 1599, 1600, 1602, 1603, 1604, 1605, 1606, 1608, 1609, 1610, 1611.
+- [061](resultados/061.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 1612, 1613, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 2671, 2672, 2673, 2674, 2675, 2676, 2677, 2778, 2779, 2780, 2781, 2782, 2783, 2784, 2785, 2786, 2788, 2789, 2790, 2791, 2792, 2793, 2794, 2795.
+- [062](resultados/062.json) · 24 aprobadas, 0 bloqueadas, 24 reescritas. IDs reescritos 2796, 2797, 2798, 2799, 2800, 2801, 2802, 2803, 2804, 2805, 2806, 2807, 2808, 2809, 2810, 2811, 2812, 2813, 2814, 2815, 2816, 2817, 2818, 2819.
+- [063](resultados/063.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 1627, 1629, 1631, 1633, 1635, 1637, 1639, 1641, 1643, 1645, 1647, 1651, 1653, 1683, 1685, 1687, 1689, 1691, 1693, 1695, 1697, 1711, 1735, 1739, 1741, 1743, 1745, 1747, 1749, 1751, 1753, 1755, 1757, 1759, 1761, 1763, 1941, 1943, 1945, 1947.
+- [064](resultados/064.json) · 35 aprobadas, 5 bloqueadas, 35 reescritas. IDs reescritos 1949, 1951, 1953, 1955, 1957, 1959, 1961, 1963, 1965, 1969, 1971, 1973, 1975, 1985, 1987, 1989, 1991, 1993, 1995, 1997, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2013, 2016, 2017.
+- [065](resultados/065.json) · 37 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2039, 2040, 2041, 2042, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2056, 2057.
+- [066](resultados/066.json) · 23 aprobadas, 0 bloqueadas, 21 reescritas. IDs reescritos 2058, 2059, 2060, 2061, 2062, 2063, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 2619, 2621, 2622, 2623, 2624, 2625, 2626.
+- [067](resultados/067.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 1649, 1655, 1657, 1659, 1661, 1663, 1665, 1667, 1669, 1671, 1673, 1675, 1677, 1679, 1681, 1699, 1701, 1703, 1705, 1707, 1709, 1713, 1715, 1717, 1719, 1721, 1723, 1725, 1727, 1729, 1731, 1733, 1737, 1771, 1775, 1777, 1779, 1781, 1783.
+- [068](resultados/068.json) · 34 aprobadas, 6 bloqueadas, 34 reescritas. IDs reescritos 1785, 1789, 1795, 1797, 1799, 1801, 1803, 1805, 1807, 1809, 1811, 1813, 1815, 1817, 1819, 1821, 1827, 1829, 1833, 1835, 1837, 1839, 1841, 1843, 1845, 1847, 1849, 1851, 1853, 1855, 1857, 1859, 1861, 1863.
+- [069](resultados/069.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 1865, 1867, 1869, 1871, 1873, 1875, 1877, 1879, 1883, 1885, 1887, 1889, 1891, 1893, 1895, 1897, 1899, 1901, 1903, 1905, 1907, 1909, 1911, 1913, 1915, 1917, 1919, 1921, 1923, 1925, 1927, 1929, 1931, 1933, 1937, 1939, 1977, 1979.
+- [070](resultados/070.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 1981, 1983, 2073, 2074, 2075, 2076, 2077, 2078, 2079, 2080, 2081, 2082, 2083, 2084, 2085, 2086, 2087, 2088, 2090, 2091, 2092, 2093, 2094, 2095, 2096, 2097, 2098, 2099, 2100, 2101, 2102, 2103, 2104, 2105, 2106, 2107, 2108, 2109, 2110.
+- [071](resultados/071.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 2111, 2112, 2113, 2115, 2116, 2117, 2118, 2119, 2120, 2121, 2122, 2123, 2124, 2125, 2126, 2127, 2128, 2129, 2130, 2131, 2132, 2133, 2134, 2135, 2136, 2138, 2139, 2140, 2141, 2142, 2143, 2144, 2145, 2147, 2148, 2149, 2150, 2151.
+- [072](resultados/072.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 2152, 2153, 2154, 2155, 2156, 2157, 2158, 2159, 2161, 2162, 2163, 2164, 2165, 2166, 2167, 2168, 2169, 2170, 2171, 2172, 2173, 2174, 2176, 2177, 2179, 2180, 2181, 2182, 2183, 2184, 2185, 2186, 2585, 2586, 2587, 2588, 2589.
+- [073](resultados/073.json) · 28 aprobadas, 0 bloqueadas, 28 reescritas. IDs reescritos 2590, 2591, 2592, 2593, 2594, 2595, 2596, 2597, 2598, 2599, 2600, 2601, 2602, 2603, 2604, 2605, 2606, 2607, 2608, 2609, 2610, 2611, 2612, 2613, 2614, 2615, 2616, 2618.
+- [074](resultados/074.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 2187, 2188, 2189, 2190, 2191, 2192, 2193, 2194, 2195, 2198, 2199, 2200, 2201, 2202, 2203, 2204, 2205, 2206, 2207, 2208, 2209, 2210, 2211, 2212, 2214, 2216, 2217, 2218, 2219, 2220, 2221, 2224, 2459, 2460, 2461, 2462, 2463, 2464.
+- [075](resultados/075.json) · 38 aprobadas, 2 bloqueadas, 30 reescritas. IDs reescritos 2465, 2466, 2467, 2468, 2470, 2471, 2472, 2473, 2474, 2475, 2476, 2478, 2481, 2485, 2486, 2487, 2490, 2493, 2494, 2495, 2637, 2638, 2639, 2821, 2822, 2823, 2824, 2825, 2826, 2827.
+- [076](resultados/076.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 2829, 2831, 2832, 2833, 2834, 2835, 2836, 2837, 2838, 2839, 2840, 2841, 2842, 2843, 2844, 2845, 2846, 2847, 2848, 2849, 2850, 2851, 2852, 2853, 2854, 2855, 2856, 2857, 2860, 2861, 2862, 2863, 2864, 2865, 2866, 2867, 2868.
+- [077](resultados/077.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2887, 2888, 2889, 2890, 2891, 2892, 2893, 2894, 2895, 2896, 2897, 2898, 2899, 2900, 2901, 2902, 2903, 2904, 2905, 2906, 2907, 2908.
+- [078](resultados/078.json) · 39 aprobadas, 1 bloqueada, 38 reescritas. IDs reescritos 2909, 2910, 2911, 2912, 2913, 2914, 2915, 2916, 2917, 2918, 2919, 2920, 2921, 2922, 2923, 2924, 2925, 2926, 2927, 2928, 2930, 2931, 2932, 2933, 2934, 2935, 2936, 2937, 2938, 2939, 2940, 2941, 2942, 2943, 2944, 2945, 2947, 2948.
+- [079](resultados/079.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 2949, 2950, 2951, 2952, 2953, 2954, 2955, 2956, 2957, 2958, 2959, 2961, 2962, 2963, 2964, 2965, 2966, 2967, 2968, 2969, 2970, 2971, 2972, 2973, 2974, 2975, 2976, 2977, 2978, 2979, 2980, 2981, 2982, 2983, 2984, 2985, 2986, 2987, 2988.
+- [080](resultados/080.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 2678, 2679, 2681, 2682, 2683, 2684, 2685, 2686, 2687, 2688, 2689, 2690, 2691, 2692, 2693, 2694, 2695, 2696, 2697, 2701, 2702, 2703, 2704, 2705, 2706, 2707, 2709, 2710, 2711, 2712, 2713, 2714, 2715, 2716, 2717.
+- [081](resultados/081.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 2718, 2719, 2720, 2721, 2722, 2723, 2724, 2725, 2726, 2727, 2728, 2729, 2730, 2731, 2732, 2733, 2734, 2735, 2736, 2737, 2738, 2739, 2741, 2742, 2743, 2744, 2745, 2746, 2747, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756, 2757.
+- [082](resultados/082.json) · 19 aprobadas, 1 bloqueada, 19 reescritas. IDs reescritos 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2767, 2768, 2769, 2770, 2771, 2772, 2773, 2774, 2775, 2776, 2777.
+- [083](resultados/083.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 3501, 3502, 3503, 3504, 3505, 3506, 3507, 3508, 3509, 3510, 3511, 3512, 3513, 3514, 3515, 3516, 3517, 3518, 3519, 3520, 3521, 3522, 3523, 3524, 3525, 3526, 3527, 3528, 3529, 3530, 3531, 3534, 3536, 3537, 3538, 3539, 3540.
+- [084](resultados/084.json) · 23 aprobadas, 17 bloqueadas, 23 reescritas. IDs reescritos 3541, 3542, 3543, 3544, 3545, 3546, 3547, 3548, 3549, 3550, 3554, 3562, 3564, 3566, 3567, 3568, 3569, 3570, 3571, 3574, 3578, 3579, 3580.
+- [085](resultados/085.json) · 21 aprobadas, 6 bloqueadas, 21 reescritas. IDs reescritos 3581, 3586, 3588, 3589, 3590, 3591, 3592, 3593, 3594, 3595, 3596, 3597, 3599, 3600, 3601, 3602, 3603, 3604, 3605, 3606, 3607.
+- [086](resultados/086.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 3608, 3609, 3610, 3611, 3612, 3613, 3614, 3615, 3616, 3617, 3619, 3620, 3621, 3622, 3623, 3625, 3626, 3627, 3628, 3629, 3630, 3631, 3632, 3633, 3634, 3635, 3636, 3637, 3638, 3639, 3640, 3641, 3642, 3643, 3644, 3645, 3646, 3647.
+- [087](resultados/087.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 3648, 3649, 3650, 3651, 3652, 3653, 3654, 3655, 3656, 3657, 3658, 3659, 3660, 3661, 3662, 3663, 3664, 3665, 3666, 3667, 3668, 3669, 3670, 3671, 3672, 3673, 3674, 3675, 3676, 3677, 3678, 3679, 3680, 3681, 3682, 3683, 3685, 3686, 3687.
+- [088](resultados/088.json) · 34 aprobadas, 1 bloqueada, 34 reescritas. IDs reescritos 3688, 3689, 3690, 3691, 3692, 3693, 3694, 3695, 3696, 3697, 3698, 3699, 3700, 3701, 3702, 3703, 3704, 3705, 3706, 3707, 3708, 3709, 3710, 3711, 3712, 3713, 3714, 3715, 3716, 3717, 3718, 3720, 3721, 3722.
+- [089](resultados/089.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 4095, 4096, 4097, 4100, 4101, 4102, 4103, 4104, 4105, 4107, 4108, 4109, 4110, 4111, 4112, 4113, 4114, 4115, 4116, 4117, 4118, 4119, 4120, 4122, 4123, 4125, 4126, 4127, 4128, 4130, 4131, 4132, 4133, 4134, 4135, 4137, 4138.
+- [090](resultados/090.json) · 30 aprobadas, 0 bloqueadas, 30 reescritas. IDs reescritos 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151, 4152, 4153, 4154, 4155, 4156, 4157, 4158, 4159, 4164, 4165, 4166, 4167, 4168, 4169, 4170, 4171, 4172.
+- [091](resultados/091.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4174, 4175, 4176, 4177, 4178, 4179, 4180, 4181, 4182, 4183, 4184, 4185, 4186, 4187, 4188, 4189, 4190, 4191, 4192, 4193, 4194, 4195, 4196, 4197, 4198, 4199, 4200, 4201, 4202, 4203, 4204, 4205, 4206, 4207, 4208, 4209, 4210, 4211, 4212, 4213.
+- [092](resultados/092.json) · 22 aprobadas, 0 bloqueadas, 22 reescritas. IDs reescritos 4214, 4215, 4216, 4217, 4218, 4219, 4220, 4221, 4222, 4223, 4224, 4225, 4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235.
+- [093](resultados/093.json) · 36 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 4236, 4237, 4238, 4239, 4240, 4241, 4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249, 4250, 4251, 4252, 4255, 4256, 4257, 4258, 4259, 4260, 4261, 4262, 4263, 4264, 4266, 4267, 4268, 4269, 4270, 4271, 4272, 4273, 4274.
+- [094](resultados/094.json) · 33 aprobadas, 0 bloqueadas, 33 reescritas. IDs reescritos 4457, 4458, 4460, 4461, 4463, 4467, 4468, 4469, 4470, 4471, 4472, 4474, 4476, 4477, 4478, 4483, 4484, 4485, 4486, 4487, 4489, 4490, 4491, 4495, 4496, 4497, 4498, 4499, 4500, 4501, 4502, 4503, 4504.
+- [095](resultados/095.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4506, 4507, 4508, 4509, 4510, 4511, 4512, 4513, 4514, 4515, 4516, 4517, 4518, 4519, 4520, 4521, 4522, 4523, 4524, 4525, 4526, 4527, 4528, 4529, 4530, 4531, 4532, 4533, 4534, 4535, 4536, 4537, 4538, 4539, 4540, 4541, 4542, 4543, 4544, 4545.
+- [096](resultados/096.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 4546, 4547, 4548, 4549, 4550, 4551, 4552, 4553, 4554, 4555, 4556, 4557, 4558, 4559, 4560, 4561, 4562, 4563, 4564, 4565, 4566, 4567, 4568, 4569, 4570, 4571, 4572, 4573, 4574, 4575, 4577, 4578, 4579, 4580, 4581, 4582, 4583, 4585.
+- [097](resultados/097.json) · 40 aprobadas, 0 bloqueadas, 38 reescritas. IDs reescritos 4586, 4587, 4588, 4589, 4590, 4591, 4592, 4593, 4594, 4595, 4596, 4597, 4598, 4599, 4600, 4601, 4603, 4604, 4605, 4606, 4607, 4608, 4609, 4610, 4611, 4612, 4613, 4614, 4615, 4616, 4617, 4618, 4620, 4621, 4622, 4623, 4624, 4625.
+- [098](resultados/098.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 4626, 4627, 4628, 4629, 4630, 4631, 4632, 4633, 4634, 4635, 4636, 4637, 4638, 4639, 4640, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4648, 4649, 4650, 4651, 4652, 4653, 4654, 4655, 4656, 4657, 4658, 4660, 4661, 4662, 4663, 4664, 4665.
+- [099](resultados/099.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 4666, 4667, 4668, 4669, 4670, 4671, 4672, 4673, 4674, 4675, 4676, 4677, 4678, 4679, 4680, 4681, 4682, 4683, 4684, 4685, 4686, 4687, 4688, 4689, 4690, 4691, 4692, 4693, 4694, 4695, 4696, 4697, 4698, 4700, 4701, 4702, 4703, 4704, 4705.
+- [100](resultados/100.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 900034, 900035, 900036, 900037, 900038, 900039, 900040, 900041, 900042, 900043, 900044, 900045, 900046, 900047, 900048, 900049, 900050, 900052, 900053, 900054, 900055, 900056, 900057, 900058, 900059, 900060, 900061, 900062, 900063, 900064, 900065, 900066, 900067, 900068, 900069, 900070, 900071, 900072, 900073.
+- [101](resultados/101.json) · 40 aprobadas, 0 bloqueadas, 31 reescritas. IDs reescritos 900074, 900075, 900076, 900077, 900078, 900079, 900080, 900081, 900082, 900083, 900084, 900086, 900087, 900088, 900089, 900090, 900091, 900092, 900093, 900095, 900097, 900100, 900101, 900102, 900105, 900106, 900109, 900110, 900111, 900112, 900113.
+- [102](resultados/102.json) · 6 aprobadas, 0 bloqueadas, 6 reescritas. IDs reescritos 900114, 900115, 900116, 900117, 900118, 900119.
+- [103](resultados/103.json) · 39 aprobadas, 1 bloqueada, 39 reescritas. IDs reescritos 900120, 900121, 900122, 900123, 900124, 900125, 900126, 900127, 900128, 900130, 900131, 900132, 900133, 900134, 900135, 900136, 900137, 900138, 900139, 900140, 900141, 900142, 900143, 900144, 900145, 900146, 900147, 900148, 900149, 900150, 900151, 900152, 900153, 900154, 900155, 900156, 900157, 900158, 900159.
+- [104](resultados/104.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 900160, 900161, 900162, 900163, 900164, 900165, 900166, 900167, 900168, 900169, 900170, 900172, 900173, 900174, 900175, 900176, 900177, 900178, 900179, 900182, 900183, 900184, 900185, 900186, 900187, 900188, 900189, 900190, 900191, 900192, 900193, 900194, 900195, 900196, 900197, 900198, 900199.
+- [105](resultados/105.json) · 39 aprobadas, 1 bloqueada, 31 reescritas. IDs reescritos 900200, 900201, 900202, 900203, 900207, 900208, 900210, 900212, 900213, 900214, 900215, 900216, 900217, 900218, 900219, 900220, 900221, 900222, 900223, 900224, 900225, 900226, 900227, 900228, 900229, 900230, 900231, 900234, 900236, 900237, 900239.
+- [106](resultados/106.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 900240, 900241, 900242, 900243, 900244, 900245, 900246, 900247, 900248, 900249, 900251, 900252, 900253, 900254, 900255, 900256, 900258, 900259, 900260, 900261, 900262, 900263, 900264, 900265, 900266, 900267, 900268, 900269, 900270, 900271, 900272, 900273, 900274, 900275, 900276, 900277, 900278, 900279.
+- [107](resultados/107.json) · 38 aprobadas, 2 bloqueadas, 32 reescritas. IDs reescritos 900280, 900281, 900282, 900283, 900284, 900285, 900287, 900288, 900289, 900290, 900292, 900293, 900294, 900295, 900296, 900298, 900300, 900302, 900304, 900305, 900306, 900308, 900309, 900310, 900311, 900312, 900313, 900314, 900316, 900317, 900318, 900319.
+- [108](resultados/108.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 900320, 900321, 900322, 900323, 900324, 900325, 900326, 900327, 900328, 900329, 900330, 900331, 900332, 900333, 900334, 900335, 900337, 900338, 900340, 900341, 900342, 900345, 900346, 900348, 900349, 900350, 900351, 900352, 900353, 900354, 900355, 900356, 900357, 900358, 900359.
+- [109](resultados/109.json) · 40 aprobadas, 0 bloqueadas, 37 reescritas. IDs reescritos 900360, 900361, 900362, 900363, 900364, 900365, 900366, 900367, 900368, 900369, 900370, 900371, 900372, 900373, 900374, 900375, 900376, 900377, 900378, 900379, 900381, 900382, 900383, 900384, 900385, 900386, 900387, 900388, 900389, 900390, 900391, 900392, 900394, 900395, 900396, 900398, 900399.
+- [110](resultados/110.json) · 20 aprobadas, 0 bloqueadas, 20 reescritas. IDs reescritos 900400, 900401, 900402, 900403, 900404, 900405, 900406, 900407, 900408, 900409, 900410, 900411, 900412, 900413, 900414, 900415, 900416, 900417, 900418, 900419.
+
+## Fuentes registradas
+
+Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicable. La lista agrupa las referencias por documento. Las fichas de bloqueo distinguen las fuentes consultadas del material que faltó verificar.
+
+- [4.pdf](<https://archivos.juridicas.unam.mx/www/bjv/libros/14/6890/4.pdf>) · 1 pregunta.
+- [1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion](<https://blog.congreso.es/1-de-agosto-del-77-hoy-empieza-a-elaborarse-la-constitucion/>) · 4 preguntas.
+- [6-de-diciembre-del-78](<https://blog.congreso.es/6-de-diciembre-del-78/>) · 1 pregunta.
+- [como-se-aprueban-las-leyes](<https://blog.congreso.es/como-se-aprueban-las-leyes/>) · 2 preguntas.
+- [constitucion-mas-longeva-fechas-datos](<https://blog.congreso.es/constitucion-mas-longeva-fechas-datos/>) · 12 preguntas.
+- [es-el-turno-de-los-ciudadanos](<https://blog.congreso.es/es-el-turno-de-los-ciudadanos/>) · 3 preguntas.
+- [la-constitucion-y-su-reforma-ordinaria](<https://blog.congreso.es/la-constitucion-y-su-reforma-ordinaria/>) · 3 preguntas.
+- [tenemos-proyecto-de-constitucion-2](<https://blog.congreso.es/tenemos-proyecto-de-constitucion-2/>) · 9 preguntas.
+- [tramitacion-pge](<https://blog.congreso.es/tramitacion-pge/>) · 4 preguntas.
+- [estructura-y-contenidos-de-la-constitucion-espanola](<https://blogs.uned.es/derechoyconstitucion/estructura-y-contenidos-de-la-constitucion-espanola/>) · 4 preguntas.
+- [PUB-DH-2020-184.pdf](<https://boe.es/biblioteca_juridica/pdf/PUB-DH-2020-184.pdf>) · 1 pregunta.
+- [BOE-A-2013-11935](<https://boe.es/buscar/act.php?id=BOE-A-2013-11935>) · 1 pregunta.
+- [BOE-A-2019-18748](<https://boe.es/buscar/act.php?id=BOE-A-2019-18748>) · 1 pregunta.
+- [BOE-A-1995-15075](<https://boe.es/buscar/doc.php?id=BOE-A-1995-15075>) · 1 pregunta.
+- [BOE-A-2020-1651](<https://boe.es/buscar/doc.php?id=BOE-A-2020-1651>) · 3 preguntas.
+- [BOE-A-2023-25764](<https://boe.es/buscar/doc.php?id=BOE-A-2023-25764>) · 6 preguntas.
+- [BOE-A-1978-27525](<https://boe.es/diario_boe/txt.php?id=BOE-A-1978-27525>) · 3 preguntas.
+- [BOE-A-1997-4604](<https://boe.es/diario_boe/txt.php?id=BOE-A-1997-4604>) · 1 pregunta.
+- [BOE-A-2018-282](<https://boe.es/diario_boe/txt.php?id=BOE-A-2018-282>) · 1 pregunta.
+- [BOE-A-2025-15426](<https://boe.es/diario_boe/txt.php?id=BOE-A-2025-15426>) · 2 preguntas.
+- [dof](<https://boe.es/eli/es/l/2015/10/01/40/dof>) · 2 preguntas.
+- [6abf9dd850e55128790611b8](<https://canal.uned.es/video/6abf9dd850e55128790611b8>) · 1 pregunta.
+- [STS_1959_2026.pdf](<https://ccoo.app/fsc-administracio-local/wp-content/blogs.dir/6/files/sites/219/2026/05/STS_1959_2026.pdf>) · 1 pregunta.
+- [STS_3017_2021.pdf](<https://cemical.diba.cat/sites/cemical.diba.cat/files/public/adjunts/publicacions/butlleti/rel/STS_3017_2021.pdf>) · 1 pregunta.
+- [infringement-procedure_en](<https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en?prefLang=es>) · 2 preguntas.
+- [cbp-10986](<https://commonslibrary.parliament.uk/research-briefings/cbp-10986/>) · 1 pregunta.
+- [ponencia-constitucional](<https://constitucion.congreso.es/constitucion-1978/elaboraci%C3%B3n/ponencia-constitucional>) · 8 preguntas.
+- [cortesconstituyentes](<https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes>) · 4 preguntas.
+- [detalle-articulo](<https://constitucion.congreso.es/detalle-articulo?numero=135>) · 1 pregunta.
+- [cons_1931.pdf](<https://constitucion.congreso.es/estaticos/pdf/historicas/cons_1931.pdf>) · 1 pregunta.
+- [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=167>) · 3 preguntas.
+- [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=54>) · 1 pregunta.
+- [plenos-congreso-senado](<https://constitucion.congreso.es/plenos-congreso-senado>) · 2 preguntas.
+- [GetDocumentByIdServlet](<https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=itSY260XTdpwdKFJbzX0qHbGTFRmxUUA5wIKCPPDJGlBfZ5CPcbQYAa%2BNl3UnYqvE8tgklG0EX7JvcEpFXvhUMid0SoCEtn4p%2BlHwJCETGxJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D>) · 1 pregunta.
+- [docAccCmpnt](<https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=ccf6651f-ae34-42e5-99b4-cd3ad98186da&cmpntname=GetDocumentsById&source=library&srv=cmpnt>) · 3 preguntas.
+- [TFG__Garca_Daz_David.pdf](<https://crea.ujaen.es/bitstream/10953.1/6815/1/TFG__Garca_Daz_David.pdf>) · 7 preguntas.
+- [20-presupuesto-base-cero.html](<https://cuadrodemando.unizar.es/TemasCG/Presupuestos_TIPO/20-presupuesto-base-cero.html>) · 1 pregunta.
+- [historia](<https://curia.europa.eu/site/jcms/d2_5100/es/historia>) · 1 pregunta.
+- [el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza](<https://curia.europa.eu/site/jcms/p1_1000085936/en/el-tribunal-supremo-en-una-situacion-de-abuso-de-la-temporalidad-de-una-administracion-publica-declara-la-fijeza-de-una-trabajadora-que-supero-un-proceso-de-seleccion-de-personal-laboral-fijo-pero-no-obtuvo-plaza>) · 1 pregunta.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-16830-2025-INIT/es/pdf>) · 5 preguntas.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-17271-2008-INIT/es/pdf>) · 1 pregunta.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-17271-2008-REV-1/es/pdf>) · 1 pregunta.
+- [pdf](<https://data.consilium.europa.eu/doc/document/ST-30-2010-INIT/es/pdf>) · 1 pregunta.
+- [16614793.pdf](<https://digibug.ugr.es/bitstream/handle/10481/1450/16614793.pdf>) · 9 preguntas.
+- [registro-central-personal](<https://digital.gob.es/funcion-publica/dgfp/registro-central-personal>) · 4 preguntas.
+- [registro-central-personal.html](<https://digital.gob.es/funcion-publica/dgfp/registro-central-personal.html>) · 5 preguntas.
+- [2021_6261.pdf](<https://dogv.gva.es/datos/2021/06/04/pdf/2021_6261.pdf>) · 3 preguntas.
+- [HP1-Tema-9-nov2010rev.pdf](<https://e-publica.unizar.es/wp-content/uploads/2021/02/HP1-Tema-9-nov2010rev.pdf>) · 1 pregunta.
+- [history](<https://eca.europa.eu/es/history>) · 1 pregunta.
+- [kosovo_en](<https://enlargement.ec.europa.eu/countries/kosovo_en>) · 2 preguntas.
+- [720834fe-fac1-48a7-a266-67e7c0cbc695_en](<https://enlargement.ec.europa.eu/document/download/720834fe-fac1-48a7-a266-67e7c0cbc695_en?filename=EP2026_State_of_play.pdf>) · 2 preguntas.
+- [iceland_en](<https://enlargement.ec.europa.eu/enlargement-policy/negotiations-status/iceland_en>) · 1 pregunta.
+- [ADM-GF-GUIA-TEMA-1-1-Febrero-15-pdf](<https://es.scribd.com/document/389867595/ADM-GF-GUIA-TEMA-1-1-Febrero-15-pdf>) · 3 preguntas.
+- [Cef-El-Presupuesto](<https://es.scribd.com/document/668851310/Cef-El-Presupuesto>) · 9 preguntas.
+- [about-oj.html](<https://eur-lex.europa.eu/content/help/oj/about-oj.html?locale=es>) · 1 pregunta.
+- [treaty_rome.html](<https://eur-lex.europa.eu/content/news/treaty_rome.html?locale=es>) · 3 preguntas.
+- [EUR-Lex, dec 1973 101%281%29 oj](<https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf>) · 2 preguntas.
+- [EUR-Lex, dec 1988 591 oj](<https://eur-lex.europa.eu/eli/dec/1988/591/oj/spa/pdf>) · 1 pregunta.
+- [EUR-Lex, dec 2009 882 oj](<https://eur-lex.europa.eu/eli/dec/2009/882/oj/spa>) · 17 preguntas.
+- [EUR-Lex, dec 2009 937 2022-07-18](<https://eur-lex.europa.eu/eli/dec/2009/937/2022-07-18/spa>) · 2 preguntas.
+- [EUR-Lex, dec 2009 937 2025-01-01](<https://eur-lex.europa.eu/eli/dec/2009/937/2025-01-01/spa/pdf>) · 11 preguntas.
+- [EUR-Lex, dec 2011 167 oj](<https://eur-lex.europa.eu/eli/dec/2011/167/oj/spa>) · 1 pregunta.
+- [EUR-Lex, dec 2013 272 oj](<https://eur-lex.europa.eu/eli/dec/2013/272/oj/spa/pdf>) · 4 preguntas.
+- [EUR-Lex, dec 2024 3080 oj](<https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa>) · 7 preguntas.
+- [EUR-Lex, dec 2024 3080 oj](<https://eur-lex.europa.eu/eli/dec/2024/3080/oj/spa/pdf>) · 6 preguntas.
+- [EUR-Lex, reg_del 2025 2152 oj](<https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa>) · 2 preguntas.
+- [EUR-Lex, reg 2002 2195 2022-07-10](<https://eur-lex.europa.eu/eli/reg/2002/2195/2022-07-10?locale=es>) · 2 preguntas.
+- [EUR-Lex, reg 2013 549 2024-09-01](<https://eur-lex.europa.eu/eli/reg/2013/549/2024-09-01/spa/pdf>) · 1 pregunta.
+- [EUR-Lex, reg 2017 1939 oj](<https://eur-lex.europa.eu/eli/reg/2017/1939/oj?locale=es>) · 2 preguntas.
+- [EUR-Lex, reg 2024 1263 oj](<https://eur-lex.europa.eu/eli/reg/2024/1263/oj>) · 1 pregunta.
+- [EUR-Lex, treaty acc_1972 act_1 exl_1](<https://eur-lex.europa.eu/eli/treaty/acc_1972/act_1/exl_1/sign/eng>) · 2 preguntas.
+- [EUR-Lex, treaty acc_1972 art_2 sign](<https://eur-lex.europa.eu/eli/treaty/acc_1972/art_2/sign/eng>) · 2 preguntas.
+- [EUR-Lex, treaty acc_1979 fna_1 sign](<https://eur-lex.europa.eu/eli/treaty/acc_1979/fna_1/sign/eng>) · 2 preguntas.
+- [EUR-Lex, treaty acc_1994 fna_1 sign](<https://eur-lex.europa.eu/eli/treaty/acc_1994/fna_1/sign>) · 3 preguntas.
+- [EUR-Lex, treaty euratom_2016 2024-09-01 spa](<https://eur-lex.europa.eu/eli/treaty/euratom_2016/2024-09-01/spa/pdf>) · 1 pregunta.
+- [EUR-Lex, treaty fusion art_2 sign](<https://eur-lex.europa.eu/eli/treaty/fusion/art_2/sign/eng>) · 1 pregunta.
+- [EUR-Lex, treaty fusion art_9 sign](<https://eur-lex.europa.eu/eli/treaty/fusion/art_9/sign/eng>) · 1 pregunta.
+- [EUR-Lex, treaty nice sign mlt](<https://eur-lex.europa.eu/eli/treaty/nice/sign/mlt>) · 1 pregunta.
+- [EUR-Lex, treaty sea art_2 sign](<https://eur-lex.europa.eu/eli/treaty/sea/art_2/sign>) · 1 pregunta.
+- [EUR-Lex, treaty tec_2006 oj](<https://eur-lex.europa.eu/eli/treaty/tec_2006/oj>) · 1 pregunta.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/2015-12-25/spa/pdf>) · 22 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa>) · 5 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa/pdf>) · 2 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_14/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_15/oj/spa>) · 18 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa>) · 10 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_17/oj/spa>) · 14 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_18/oj/spa>) · 11 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa>) · 7 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_27/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es>) · 81 preguntas.
+- [EUR-Lex, treaty tfeu_2012 pro_36 oj](<https://eur-lex.europa.eu/eli/treaty/tfeu_2012/pro_36/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2015-12-25/spa/pdf>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2020-02-01/spa/pdf>) · 15 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2025-03-15/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_218/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_234/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_235/oj/spa>) · 7 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_236/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_241/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_246/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_249/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_250/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_283/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_285/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_287/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_288/oj/spa>) · 3 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_289/oj/spa>) · 7 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_290/oj/spa>) · 2 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_293/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_294/oj/spa>) · 3 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_314/oj/spa>) · 1 pregunta.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_45/oj/spa>) · 3 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es>) · 18 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/spa>) · 9 preguntas.
+- [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa>) · 10 preguntas.
+- [member-states.html](<https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html>) · 2 preguntas.
+- [1_enhanced-cooperation.html](<https://eur-lex.europa.eu/ES/legal-content/summary/1_enhanced-cooperation.html>) · 1 pregunta.
+- [the-treaty-of-lisbon.html](<https://eur-lex.europa.eu/ES/legal-content/summary/the-treaty-of-lisbon.html?fromSummary=01>) · 2 preguntas.
+- [treaty-of-brussels-merger-treaty.html](<https://eur-lex.europa.eu/ES/legal-content/summary/treaty-of-brussels-merger-treaty.html>) · 2 preguntas.
+- [treaty-of-maastricht-on-european-union.html](<https://eur-lex.europa.eu/ES/legal-content/summary/treaty-of-maastricht-on-european-union.html>) · 3 preguntas.
+- [treaty-on-the-european-atomic-energy-community-euratom.html](<https://eur-lex.europa.eu/ES/legal-content/summary/treaty-on-the-european-atomic-energy-community-euratom.html>) · 1 pregunta.
+- [EUR-Lex, CELEX:11979H/TXT](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11979H%2FTXT>) · 4 preguntas.
+- [EUR-Lex, CELEX:52003DC0346](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52003DC0346>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E238](<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016E238>) · 1 pregunta.
+- [EUR-Lex, CELEX:52026DC0690](<https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026DC0690>) · 1 pregunta.
+- [EUR-Lex, OJ:C:2007:306:FULL](<https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC%3A2007%3A306%3AFULL>) · 1 pregunta.
+- [EUR-Lex, CELEX:01958R0001-20130701](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A01958R0001-20130701>) · 1 pregunta.
+- [EUR-Lex, CELEX:02019R0788-20240502](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A02019R0788-20240502>) · 2 preguntas.
+- [EUR-Lex, CELEX:11957E/CNV/COM/05](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11957E%2FCNV%2FCOM%2F05>) · 2 preguntas.
+- [EUR-Lex, CELEX:11970F/MOD/13](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11970F%2FMOD%2F13>) · 1 pregunta.
+- [EUR-Lex, CELEX:11970F/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11970F%2FTXT>) · 2 preguntas.
+- [EUR-Lex, CELEX:11975R/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11975R%2FTXT>) · 2 preguntas.
+- [EUR-Lex, CELEX:11985I/TTE/02](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11985I%2FTTE%2F02>) · 4 preguntas.
+- [EUR-Lex, CELEX:11997D/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11997D%2FTXT>) · 2 preguntas.
+- [EUR-Lex, CELEX:11997M/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11997M%2FTXT>) · 1 pregunta.
+- [EUR-Lex, celex:12003T/ACT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12003T%2FACT>) · 1 pregunta.
+- [EUR-Lex, CELEX:12004V447](<https://eur-lex.europa.eu/legal-content/es/ALL/?uri=CELEX%3A12004V447>) · 1 pregunta.
+- [EUR-Lex, CELEX:12012J/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12012J%2FTXT>) · 5 preguntas.
+- [EUR-Lex, celex:12016E/TXT](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12016E%2FTXT>) · 3 preguntas.
+- [EUR-Lex, CELEX:12016E238](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12016E238>) · 2 preguntas.
+- [EUR-Lex, celex:32006R1085](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32006R1085>) · 1 pregunta.
+- [EUR-Lex, CELEX:32013D0272](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A32013D0272>) · 3 preguntas.
+- [EUR-Lex, CELEX:41976X1008(01)](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A41976X1008%2801%29>) · 1 pregunta.
+- [EUR-Lex, CELEX:52002XC0626(02)](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A52002XC0626%2802%29>) · 1 pregunta.
+- [EUR-Lex, CELEX:61991CV0001](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A61991CV0001>) · 1 pregunta.
+- [EUR-Lex, uriserv:OJ.C_.1997.340.01.0001.01.SPA](<https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.1997.340.01.0001.01.SPA>) · 1 pregunta.
+- [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/HTML/?uri=CELEX%3A31995D0001>) · 3 preguntas.
+- [EUR-Lex, CELEX:01958R0001-20130701](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A01958R0001-20130701>) · 1 pregunta.
+- [EUR-Lex, CELEX:02002R2195-20220710](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02002R2195-20220710>) · 2 preguntas.
+- [EUR-Lex, CELEX:02004L0038-20110616](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02004L0038-20110616>) · 2 preguntas.
+- [EUR-Lex, CELEX:02010D0405-20100712](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02010D0405-20100712>) · 2 preguntas.
+- [EUR-Lex, CELEX:02016A/TXT-20240901](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016A%2FTXT-20240901>) · 1 pregunta.
+- [EUR-Lex, CELEX:02020W/TXT-20240517](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02020W%2FTXT-20240517>) · 1 pregunta.
+- [EUR-Lex, CELEX:11951K097](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11951K097>) · 2 preguntas.
+- [EUR-Lex, CELEX:11957A052](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11957A052>) · 1 pregunta.
+- [EUR-Lex, CELEX:11985I/AFI](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11985I%2FAFI>) · 2 preguntas.
+- [EUR-Lex, CELEX:11986U](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11986U>) · 1 pregunta.
+- [EUR-Lex, CELEX:11986U/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11986U%2FTXT>) · 1 pregunta.
+- [EUR-Lex, CELEX:11986U013](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11986U013>) · 1 pregunta.
+- [EUR-Lex, CELEX:11992E198A](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11992E198A>) · 1 pregunta.
+- [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
+- [EUR-Lex, CELEX:11997M026](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11997M026>) · 1 pregunta.
+- [EUR-Lex, CELEX:12001C002](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12001C002>) · 1 pregunta.
+- [EUR-Lex, CELEX:12002E252](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12002E252>) · 1 pregunta.
+- [EUR-Lex, CELEX:12003T/TTE](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE>) · 14 preguntas.
+- [EUR-Lex, CELEX:12004V/AFI](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12004V%2FAFI>) · 2 preguntas.
+- [EUR-Lex, CELEX:12005S/TTE](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12005S%2FTTE>) · 4 preguntas.
+- [EUR-Lex, CELEX:12007L002](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12007L002>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E/TXT](<https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12016E%2FTXT>) · 3 preguntas.
+- [EUR-Lex, CELEX:12016E026](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E026>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E197](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E197>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E198](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E198>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E227](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E227>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E238](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E238>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E245](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E245>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E246](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E246>) · 5 preguntas.
+- [EUR-Lex, CELEX:12016E248](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E248>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E289](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E289>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E294](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E294>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016E329](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329>) · 6 preguntas.
+- [EUR-Lex, CELEX:12016E331](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E331>) · 2 preguntas.
+- [EUR-Lex, CELEX:12016E354](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354>) · 5 preguntas.
+- [EUR-Lex, CELEX:12016E358](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E358>) · 2 preguntas.
+- [EUR-Lex, CELEX:12016M007](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007>) · 10 preguntas.
+- [EUR-Lex, CELEX:12016M010](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M010>) · 2 preguntas.
+- [EUR-Lex, CELEX:12016M011](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M011>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016M013](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M013>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016M015](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M015>) · 4 preguntas.
+- [EUR-Lex, CELEX:12016M017](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M017>) · 21 preguntas.
+- [EUR-Lex, CELEX:12016M018](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M018>) · 2 preguntas.
+- [EUR-Lex, CELEX:12016M048](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048>) · 24 preguntas.
+- [EUR-Lex, CELEX:12016M049](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049>) · 9 preguntas.
+- [EUR-Lex, CELEX:12016M050](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050>) · 8 preguntas.
+- [EUR-Lex, CELEX:12020W/TXT](<https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12020W%2FTXT>) · 2 preguntas.
+- [EUR-Lex, CELEX:32000X1218(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32000X1218%2801%29>) · 1 pregunta.
+- [EUR-Lex, CELEX:32002D0596](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32002D0596>) · 1 pregunta.
+- [EUR-Lex, CELEX:32002R2195](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32002R2195>) · 2 preguntas.
+- [EUR-Lex, CELEX:32006R1085](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32006R1085>) · 1 pregunta.
+- [EUR-Lex, CELEX:32007R1370](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32007R1370>) · 1 pregunta.
+- [EUR-Lex, CELEX:32010R1259](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32010R1259>) · 2 preguntas.
+- [EUR-Lex, CELEX:32014L0025](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32014L0025>) · 2 preguntas.
+- [EUR-Lex, CELEX:32014L0055](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32014L0055>) · 2 preguntas.
+- [EUR-Lex, CELEX:32016R1103](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R1103>) · 1 pregunta.
+- [EUR-Lex, CELEX:32016R1104](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R1104>) · 1 pregunta.
+- [EUR-Lex, CELEX:32017R1939](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32017R1939>) · 4 preguntas.
+- [EUR-Lex, CELEX:32020D1308](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32020D1308>) · 1 pregunta.
+- [EUR-Lex, CELEX:32021R1529](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32021R1529>) · 2 preguntas.
+- [EUR-Lex, CELEX:52003XG0131(02)](<https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A52003XG0131%2802%29>) · 1 pregunta.
+- [EUR-Lex, CELEX:52006XG1229(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29>) · 11 preguntas.
+- [EUR-Lex, CELEX:52009DC0699](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52009DC0699>) · 1 pregunta.
+- [EUR-Lex, CELEX:52020XG0131(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52020XG0131%2801%29>) · 2 preguntas.
+- [EUR-Lex, CELEX:61998CJ0380](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A61998CJ0380>) · 3 preguntas.
+- [EUR-Lex, CELEX:62003CJ0208](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62003CJ0208>) · 1 pregunta.
+- [EUR-Lex, CELEX:62006CJ0393](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62006CJ0393>) · 3 preguntas.
+- [EUR-Lex, CELEX:62024CA0418](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CA0418>) · 1 pregunta.
+- [EUR-Lex, CELEX:62024CJ0418](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CJ0418>) · 3 preguntas.
+- [EUR-Lex, ecli:ECLI:EU:C:2010:642](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642>) · 6 preguntas.
+- [EUR-Lex, legissum:4301863](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=legissum%3A4301863>) · 2 preguntas.
+- [EUR-Lex, LEGISSUM:eu_agencies](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=LEGISSUM%3Aeu_agencies>) · 1 pregunta.
+- [EUR-Lex, oj:JOL_2011_091_R_0001_01](<https://eur-lex.europa.eu/legal-content/es/TXT/?uri=oj%3AJOL_2011_091_R_0001_01>) · 1 pregunta.
+- [EUR-Lex, oj:JOL_2013_300_R_NS0003](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003>) · 7 preguntas.
+- [EUR-Lex, ecli:ECLI:EU:C:1998:525](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?anchor=&uri=ecli%3AECLI%3AEU%3AC%3A1998%3A525>) · 1 pregunta.
+- [EUR-Lex, CELEX:11992E008](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A11992E008>) · 1 pregunta.
+- [EUR-Lex, CELEX:12016M006](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A12016M006>) · 1 pregunta.
+- [EUR-Lex, CELEX:31995D0001](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001>) · 6 preguntas.
+- [EUR-Lex, CELEX:62022CJ0266](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0266>) · 4 preguntas.
+- [EUR-Lex, CELEX:62022CJ0652](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0652>) · 4 preguntas.
+- [EUR-Lex, LEGISSUM:consultation_procedure](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=LEGISSUM%3Aconsultation_procedure>) · 1 pregunta.
+- [EUR-Lex, CELEX:02013R0549-20250901](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901>) · 1 pregunta.
+- [EUR-Lex, CELEX:02014L0024-20240101](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02014L0024-20240101>) · 12 preguntas.
+- [EUR-Lex, CELEX:02016ME/TXT-20250315](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315>) · 80 preguntas.
+- [EUR-Lex, celex:11986U](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=celex%3A11986U>) · 3 preguntas.
+- [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
+- [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
+- [EUR-Lex, CELEX:12002M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A12002M%2FTXT>) · 1 pregunta.
+- [EUR-Lex, CELEX:32002R2195](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32002R2195>) · 3 preguntas.
+- [EUR-Lex, CELEX:32009D0878](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32009D0878>) · 4 preguntas.
+- [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
+- [EUR-Lex, CELEX:32021D0856](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32021D0856>) · 1 pregunta.
+- [EUR-Lex, CELEX:52011XP0804(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A52011XP0804%2801%29>) · 1 pregunta.
+- [EUR-Lex, celex:61979CJ0138](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=celex%3A61979CJ0138>) · 1 pregunta.
+- [EUR-Lex, CELEX:61979CJ0149_SUM](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61979CJ0149_SUM>) · 3 preguntas.
+- [EUR-Lex, CELEX:61996CJ0360_SUM](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61996CJ0360_SUM>) · 20 preguntas.
+- [EUR-Lex, CELEX:61998CJ0380](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61998CJ0380>) · 3 preguntas.
+- [EUR-Lex, CELEX:61999CJ0470](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A61999CJ0470>) · 4 preguntas.
+- [EUR-Lex, CELEX:62015CC0643](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A62015CC0643>) · 1 pregunta.
+- [EUR-Lex, ecli:ECLI:EU:C:2003:300](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2003%3A300>) · 5 preguntas.
+- [EUR-Lex, OJ:L_202502152](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=OJ%3AL_202502152>) · 2 preguntas.
+- [EUR-Lex, OJ:L_202601665](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=OJ%3AL_202601665>) · 1 pregunta.
+- [EUR-Lex, CELEX:11957E004](<https://eur-lex.europa.eu/legal-content/ET/TXT/?uri=CELEX%3A11957E004>) · 1 pregunta.
+- [EUR-Lex, OJ:C:2010:009E:0067:0068:ES:PDF](<https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2010%3A009E%3A0067%3A0068%3AES%3APDF>) · 1 pregunta.
+- [EUR-Lex, cellar:9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01/DOC_4](<https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0023.01%2FDOC_4>) · 6 preguntas.
+- [4301863](<https://eur-lex.europa.eu/summary/ES/4301863>) · 1 pregunta.
+- [legissum:l33501](<https://eur-lex.europa.eu/summary/ES/legissum%3Al33501>) · 1 pregunta.
+- [european-council_es](<https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-council_es>) · 1 pregunta.
+- [types-institutions-and-bodies_es](<https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_es>) · 2 preguntas.
+- [eu-enlargement_es](<https://european-union.europa.eu/principles-countries-history/eu-enlargement_es>) · 10 preguntas.
+- [eu-enlargement_es](<https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es>) · 10 preguntas.
+- [facts-and-figures-european-union_es](<https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_es>) · 2 preguntas.
+- [schuman-declaration-may-1950_es](<https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_es>) · 1 pregunta.
+- [1970-79_es](<https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_es>) · 4 preguntas.
+- [1980-89_es](<https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es>) · 6 preguntas.
+- [2010-19_es](<https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_es>) · 1 pregunta.
+- [founding-agreements_es](<https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es>) · 5 preguntas.
+- [Unidad 3-Normativa_presupuestaria_y_gestión  _administrativa_y_económica.pdf](<https://formacion.intef.es/tutorizados_2013_2019/pluginfile.php/44065/mod_folder/content/0/Unidad%203-Normativa_presupuestaria_y_gesti%C3%B3n%20%20_administrativa_y_econ%C3%B3mica.pdf?forcedownload=1>) · 2 preguntas.
+- [T.-1.1-Tema-1.pdf](<https://gestiondeestado.com/wp-content/uploads/T.-1.1-Tema-1.pdf>) · 1 pregunta.
+- [fuentes-derecho-administrativo.md](<https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/blob/v7-auditoria-integral-calidad/hoy-estudiamos/fuentes-derecho-administrativo.md>) · 2 preguntas.
+- [Tribunal Constitucional, resolución 6670](<https://hj.tribunalconstitucional.es/ca/Resolucion/Show/6670>) · 2 preguntas.
+- [Tribunal Constitucional, resolución 1963](<https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/1963>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 25221](<https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/25221>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 23437](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23437>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 23557](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/23557>) · 2 preguntas.
+- [Tribunal Constitucional, resolución 25602](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/25602>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 26367](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/26367>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 29821](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/29821>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 4632](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/4632>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 6214](<https://hj.tribunalconstitucional.es/es/resolucion/show/6214>) · 4 preguntas.
+- [Tribunal Constitucional, resolución 71](<https://hj.tribunalconstitucional.es/es/Resolucion/Show/71>) · 2 preguntas.
+- [Tribunal Constitucional, resolución 4](<https://hj.tribunalconstitucional.es/HJ/es-ES/Resolucion/Show/SENTENCIA/1981/4>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 76](<https://hj.tribunalconstitucional.es/HJ/es-ES/Resolucion/Show/SENTENCIA/1992/76>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 31455](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/31455>) · 1 pregunta.
+- [Tribunal Constitucional, resolución 32080](<https://hj.tribunalconstitucional.es/HJ/es/Resolucion/Show/32080>) · 1 pregunta.
+- [index.html](<https://infoelectoral.interior.gob.es/es/elecciones-celebradas/procesos-electorales/index.html?page=1&sort=date_asc>) · 1 pregunta.
+- [document.jsf](<https://juris.curia.europa.eu/juris/document/document.jsf?cid=509853&dir=&docid=310627&doclang=ES&mode=req&occ=first&pageIndex=0&part=1&text=>) · 1 pregunta.
+- [PID_00258345.html](<https://materials.campus.uoc.edu/daisy/Materials/PID_00258345/html5/PID_00258345.html>) · 7 preguntas.
+- [content](<https://oai.e-spacio.uned.es/server/api/core/bitstreams/35e3ae8f-7449-47b3-b930-6317ffb09e4e/content>) · 9 preguntas.
+- [pdf](<https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29>) · 2 preguntas.
+- [es](<https://op.europa.eu/webpub/com/abc-of-eu-law/es/>) · 3 preguntas.
+- [PyC16_Diaz_Retos.pdf](<https://parlamentoyconstitucion.cortesclm.es/recursos/articulos/PyC16_Diaz_Retos.pdf>) · 4 preguntas.
+- [pdf.jsp](<https://portal.uned.es/Publicaciones/htdocs/pdf.jsp?articulo=6501203CP01A01>) · 2 preguntas.
+- [st11218.es07.pdf](<https://register.consilium.europa.eu/pdf/es/07/st11/st11218.es07.pdf>) · 1 pregunta.
+- [3110](<https://revistas.mjusticia.gob.es/index.php/ADC/article/download/3110/3110>) · 2 preguntas.
+- [4948](<https://revistasonline.inap.es/index.php/DA/article/download/4894/4948>) · 4 preguntas.
+- [5126](<https://revistasonline.inap.es/index.php/DA/article/download/4894/4948/5126>) · 2 preguntas.
+- [4949](<https://revistasonline.inap.es/index.php/DA/article/download/4895/4949>) · 3 preguntas.
+- [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 8 preguntas.
+- [12170](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/12170>) · 2 preguntas.
+- [boc-a-2026-008-142.pdf](<https://sede.gobiernodecanarias.org/boc/boc-a-2026-008-142.pdf>) · 1 pregunta.
+- [political-security-committee](<https://skribi.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/political-security-committee/>) · 2 preguntas.
+- [0683048.pdf](<https://tesiunamdocumentos.dgb.unam.mx/ptd2012/agosto/0683048/0683048.pdf>) · 1 pregunta.
+- [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
+- [showDetails.aspx](<https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164b5f>) · 1 pregunta.
+- [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
+- [007057.html](<https://verdragenbank.overheid.nl/en/Treaty/Details/007057.html>) · 1 pregunta.
+- [ANU-L-2026-00000003540](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540>) · 3 preguntas.
+- [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
+- [ANU-M-2004-10036900576.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/M/2004/ANU-M-2004-10036900576.pdf>) · 1 pregunta.
+- [341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf](<https://www.boe.es/biblioteca_juridica/codigos/pdf/341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf>) · 30 preguntas.
+- [PUB-PB-2022-259.pdf](<https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf>) · 3 preguntas.
+- [A00329-00335.pdf](<https://www.boe.es/boe/dias/1971/01/09/pdfs/A00329-00335.pdf>) · 2 preguntas.
+- [A11098-11166.pdf](<https://www.boe.es/boe/dias/1977/05/20/pdfs/A11098-11166.pdf>) · 1 pregunta.
+- [A28934-28934.pdf](<https://www.boe.es/boe/dias/1978/12/22/pdfs/A28934-28934.pdf>) · 1 pregunta.
+- [BOE-S-1978-311](<https://www.boe.es/boe/dias/1978/12/29/pdfs/BOE-S-1978-311.pdf>) · 1 pregunta.
+- [A17623-17624.pdf](<https://www.boe.es/boe/dias/1983/06/23/pdfs/A17623-17624.pdf>) · 1 pregunta.
+- [R24628-24896.pdf](<https://www.boe.es/boe/dias/1989/08/01/pdfs/R24628-24896.pdf>) · 1 pregunta.
+- [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
+- [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
+- [BOE-A-1870-4759](<https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759>) · 1 pregunta.
+- [BOE-A-1885-6627](<https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627>) · 5 preguntas.
+- [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 27 preguntas.
+- [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 1014 preguntas.
+- [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
+- [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
+- [BOE-A-1980-8648](<https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648>) · 1 pregunta.
+- [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
+- [BOE-A-1981-12774](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774>) · 6 preguntas.
+- [BOE-A-1982-11584](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584>) · 2 preguntas.
+- [BOE-A-1982-13818](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-13818>) · 2 preguntas.
+- [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 26 preguntas.
+- [BOE-A-1982-837](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-837>) · 1 pregunta.
+- [BOE-A-1983-10613](<https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613>) · 7 preguntas.
+- [BOE-A-1984-17387.](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387.>) · 1 pregunta.
+- [BOE-A-1984-26864](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864>) · 6 preguntas.
+- [BOE-A-1985-11672](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672>) · 11 preguntas.
+- [BOE-A-1985-12666](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666>) · 4 preguntas.
+- [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
+- [BOE-A-1985-5392](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392>) · 10 preguntas.
+- [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 4 preguntas.
+- [BOE-A-1987-12636](<https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636>) · 1 pregunta.
+- [BOE-A-1987-25284](<https://www.boe.es/buscar/act.php?id=BOE-A-1987-25284>) · 1 pregunta.
+- [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
+- [BOE-A-1989-10767](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767>) · 1 pregunta.
+- [BOE-A-1989-8508](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508>) · 1 pregunta.
+- [BOE-A-1994-10830](<https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830>) · 9 preguntas.
+- [BOE-A-1995-24292](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292>) · 10 preguntas.
+- [BOE-A-1995-25444](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444>) · 1 pregunta.
+- [BOE-A-1995-25714](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714>) · 1 pregunta.
+- [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 101 preguntas.
+- [BOE-A-1997-28053](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053>) · 2 preguntas.
+- [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
+- [BOE-A-1998-19580](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-19580>) · 1 pregunta.
+- [BOE-A-1998-29722](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-29722>) · 4 preguntas.
+- [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 36 preguntas.
+- [BOE-A-2000-12140](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140>) · 1 pregunta.
+- [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
+- [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
+- [BOE-A-2001-24963](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-24963>) · 1 pregunta.
+- [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 11 preguntas.
+- [BOE-A-2003-20254](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254>) · 2 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 220 preguntas.
+- [BOE-A-2004-21221](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221>) · 9 preguntas.
+- [BOE-A-2004-4214](<https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214>) · 1 pregunta.
+- [BOE-A-2005-18933](<https://www.boe.es/buscar/act.php?id=BOE-A-2005-18933>) · 1 pregunta.
+- [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
+- [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
+- [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
+- [BOE-A-2011-6872](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-6872>) · 3 preguntas.
+- [BOE-A-2011-8282](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-8282>) · 1 pregunta.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 144 preguntas.
+- [BOE-A-2013-12632](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632>) · 2 preguntas.
+- [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 3 preguntas.
+- [BOE-A-2013-13756](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-13756>) · 1 pregunta.
+- [BOE-A-2013-5940](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-5940>) · 1 pregunta.
+- [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
+- [BOE-A-2014-3372](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-3372>) · 1 pregunta.
+- [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
+- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 36 preguntas.
+- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 52 preguntas.
+- [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
+- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 17 preguntas.
+- [BOE-A-2015-5677](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-5677>) · 3 preguntas.
+- [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 927 preguntas.
+- [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
+- [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
+- [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
+- [BOE-A-2020-7794](<https://www.boe.es/buscar/act.php?id=BOE-A-2020-7794>) · 1 pregunta.
+- [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
+- [BOE-A-2021-8447](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447>) · 1 pregunta.
+- [BOE-A-2022-8161](<https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161>) · 3 preguntas.
+- [BOE-A-2023-23537](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-23537>) · 2 preguntas.
+- [BOE-A-2023-7053](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053>) · 4 preguntas.
+- [BOE-A-2023-7409](<https://www.boe.es/buscar/act.php?id=BOE-A-2023-7409>) · 9 preguntas.
+- [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 4 preguntas.
+- [BOE-A-2024-3790](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3790>) · 2 preguntas.
+- [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
+- [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 9 preguntas.
+- [BOE-A-2024-8610](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610>) · 13 preguntas.
+- [BOE-A-2026-11848](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-11848>) · 5 preguntas.
+- [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 73 preguntas.
+- [BOE-A-2026-12037.](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037.>) · 1 pregunta.
+- [BOE-A-2026-12711](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12711>) · 2 preguntas.
+- [BOE-A-2026-8287](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-8287>) · 1 pregunta.
+- [BOE-A-1918-3941](<https://www.boe.es/buscar/doc.php?id=BOE-A-1918-3941>) · 1 pregunta.
+- [BOE-A-1965-16228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1965-16228>) · 1 pregunta.
+- [BOE-A-1979-2570](<https://www.boe.es/buscar/doc.php?id=BOE-A-1979-2570>) · 1 pregunta.
+- [BOE-A-1980-10270](<https://www.boe.es/buscar/doc.php?id=BOE-A-1980-10270>) · 3 preguntas.
+- [BOE-A-1983-17577](<https://www.boe.es/buscar/doc.php?id=BOE-A-1983-17577>) · 1 pregunta.
+- [BOE-A-1983-34167](<https://www.boe.es/buscar/doc.php?id=BOE-A-1983-34167>) · 1 pregunta.
+- [BOE-A-1984-17387](<https://www.boe.es/buscar/doc.php?id=BOE-A-1984-17387>) · 22 preguntas.
+- [BOE-A-1985-151](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-151>) · 15 preguntas.
+- [BOE-A-1985-16660](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-16660>) · 6 preguntas.
+- [BOE-A-1986-1216](<https://www.boe.es/buscar/doc.php?id=BOE-A-1986-1216>) · 6 preguntas.
+- [BOE-A-1986-6859](<https://www.boe.es/buscar/doc.php?id=BOE-A-1986-6859>) · 11 preguntas.
+- [BOE-A-1986-7512](<https://www.boe.es/buscar/doc.php?id=BOE-A-1986-7512>) · 2 preguntas.
+- [BOE-A-1987-15279](<https://www.boe.es/buscar/doc.php?id=BOE-A-1987-15279>) · 3 preguntas.
+- [BOE-A-1989-15618](<https://www.boe.es/buscar/doc.php?id=BOE-A-1989-15618>) · 2 preguntas.
+- [BOE-A-1990-18696](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696>) · 4 preguntas.
+- [BOE-A-1990-18696.](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696.>) · 1 pregunta.
+- [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 6 preguntas.
+- [BOE-A-1994-28970](<https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970>) · 2 preguntas.
+- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 106 preguntas.
+- [BOE-A-1995-8730](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8730>) · 10 preguntas.
+- [BOE-A-1999-10228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-10228>) · 1 pregunta.
+- [BOE-A-1999-8927](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8927>) · 1 pregunta.
+- [BOE-A-2001-20731](<https://www.boe.es/buscar/doc.php?id=BOE-A-2001-20731>) · 1 pregunta.
+- [BOE-A-2001-7425](<https://www.boe.es/buscar/doc.php?id=BOE-A-2001-7425>) · 19 preguntas.
+- [BOE-A-2002-10337](<https://www.boe.es/buscar/doc.php?id=BOE-A-2002-10337>) · 1 pregunta.
+- [BOE-A-2002-11709](<https://www.boe.es/buscar/doc.php?id=BOE-A-2002-11709>) · 11 preguntas.
+- [BOE-A-2002-18328](<https://www.boe.es/buscar/doc.php?id=BOE-A-2002-18328>) · 1 pregunta.
+- [BOE-A-2003-22861](<https://www.boe.es/buscar/doc.php?id=BOE-A-2003-22861>) · 2 preguntas.
+- [BOE-A-2005-21099](<https://www.boe.es/buscar/doc.php?id=BOE-A-2005-21099>) · 2 preguntas.
+- [BOE-A-2006-11128](<https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128>) · 2 preguntas.
+- [BOE-A-2007-1111](<https://www.boe.es/buscar/doc.php?id=BOE-A-2007-1111>) · 1 pregunta.
+- [BOE-A-2007-20367](<https://www.boe.es/buscar/doc.php?id=BOE-A-2007-20367>) · 2 preguntas.
+- [BOE-A-2007-6115](<https://www.boe.es/buscar/doc.php?id=BOE-A-2007-6115>) · 6 preguntas.
+- [BOE-A-2007-7788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2007-7788>) · 5 preguntas.
+- [BOE-A-2010-11409](<https://www.boe.es/buscar/doc.php?id=BOE-A-2010-11409>) · 4 preguntas.
+- [BOE-A-2010-8115](<https://www.boe.es/buscar/doc.php?id=BOE-A-2010-8115>) · 2 preguntas.
+- [BOE-A-2013-10539](<https://www.boe.es/buscar/doc.php?id=BOE-A-2013-10539>) · 2 preguntas.
+- [BOE-A-2013-5126](<https://www.boe.es/buscar/doc.php?id=BOE-A-2013-5126>) · 1 pregunta.
+- [BOE-A-2013-7094](<https://www.boe.es/buscar/doc.php?id=BOE-A-2013-7094>) · 2 preguntas.
+- [BOE-A-2014-11064](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-11064>) · 1 pregunta.
+- [BOE-A-2014-2709](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-2709>) · 1 pregunta.
+- [BOE-A-2014-5395](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5395>) · 1 pregunta.
+- [BOE-A-2014-6476](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-6476>) · 2 preguntas.
+- [BOE-A-2014-7368](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-7368>) · 1 pregunta.
+- [BOE-A-2014-9467](<https://www.boe.es/buscar/doc.php?id=BOE-A-2014-9467>) · 1 pregunta.
+- [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
+- [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
+- [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 415 preguntas.
+- [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
+- [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
+- [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
+- [BOE-A-2017-3258](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3258>) · 1 pregunta.
+- [BOE-A-2017-8652](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-8652>) · 4 preguntas.
+- [BOE-A-2019-11910](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11910>) · 2 preguntas.
+- [BOE-A-2019-13558](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-13558>) · 1 pregunta.
+- [BOE-A-2019-8644](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-8644>) · 1 pregunta.
+- [BOE-A-2021-13032](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-13032>) · 1 pregunta.
+- [BOE-A-2021-21651](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-21651>) · 10 preguntas.
+- [BOE-A-2021-6614](<https://www.boe.es/buscar/doc.php?id=BOE-A-2021-6614>) · 6 preguntas.
+- [BOE-A-2022-10557](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-10557>) · 2 preguntas.
+- [BOE-A-2022-4972](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-4972>) · 2 preguntas.
+- [BOE-A-2023-12663](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12663>) · 1 pregunta.
+- [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
+- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 136 preguntas.
+- [BOE-A-2023-26452](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26452>) · 2 preguntas.
+- [BOE-A-2024-665](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-665>) · 1 pregunta.
+- [BOE-A-2024-8609](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609>) · 1 pregunta.
+- [BOE-A-2025-12282](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-12282>) · 1 pregunta.
+- [BOE-A-2025-15844](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-15844>) · 2 preguntas.
+- [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
+- [BOE-A-2025-26605](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605>) · 33 preguntas.
+- [BOE-A-2026-14329](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329>) · 1 pregunta.
+- [BOE-A-2026-19135](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19135>) · 1 pregunta.
+- [BOE-A-2026-24839](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839>) · 18 preguntas.
+- [BOE-A-2026-5715](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5715>) · 1 pregunta.
+- [BOE-T-1981-4525](<https://www.boe.es/buscar/doc.php?id=BOE-T-1981-4525>) · 1 pregunta.
+- [BOE-T-1982-16307](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-16307>) · 1 pregunta.
+- [BOE-T-1982-4748](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-4748>) · 1 pregunta.
+- [BOE-T-1989-4943](<https://www.boe.es/buscar/doc.php?id=BOE-T-1989-4943>) · 1 pregunta.
+- [BOE-T-1993-28441](<https://www.boe.es/buscar/doc.php?id=BOE-T-1993-28441>) · 2 preguntas.
+- [BOE-T-1993-5111](<https://www.boe.es/buscar/doc.php?id=BOE-T-1993-5111>) · 1 pregunta.
+- [BOE-T-1996-24338](<https://www.boe.es/buscar/doc.php?id=BOE-T-1996-24338>) · 1 pregunta.
+- [BOE-T-1997-1181](<https://www.boe.es/buscar/doc.php?id=BOE-T-1997-1181>) · 3 preguntas.
+- [BOE-T-2005-111](<https://www.boe.es/buscar/doc.php?id=BOE-T-2005-111>) · 1 pregunta.
+- [BOE-T-2008-638](<https://www.boe.es/buscar/doc.php?id=BOE-T-2008-638>) · 2 preguntas.
+- [CE-D-2015-1116](<https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116>) · 3 preguntas.
+- [CE-D-2019-195](<https://www.boe.es/buscar/doc.php?id=CE-D-2019-195>) · 1 pregunta.
+- [DOUE-L-1988-81332](<https://www.boe.es/buscar/doc.php?id=DOUE-L-1988-81332>) · 1 pregunta.
+- [DOUE-L-2008-80475](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2008-80475>) · 1 pregunta.
+- [DOUE-L-2009-82343](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82343>) · 6 preguntas.
+- [DOUE-L-2009-82406](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82406>) · 2 preguntas.
+- [DOUE-L-2011-80736](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736>) · 1 pregunta.
+- [DOUE-L-2013-81189](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-81189>) · 4 preguntas.
+- [DOUE-L-2014-80598](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80598>) · 3 preguntas.
+- [DOUE-L-2014-80922](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2014-80922>) · 1 pregunta.
+- [DOUE-L-2017-82123](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82123>) · 1 pregunta.
+- [DOUE-L-2020-80111](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80111>) · 3 preguntas.
+- [DOUE-L-2022-80766](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-80766>) · 1 pregunta.
+- [DOUE-Z-2001-70001](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2001-70001>) · 2 preguntas.
+- [DOUE-Z-2007-70005](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005>) · 5 preguntas.
+- [DOUE-Z-2016-70015](<https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015>) · 110 preguntas.
+- [BOE-A-2018-10655](<https://www.boe.es/buscar/pdf/2018/BOE-A-2018-10655-consolidado.pdf>) · 6 preguntas.
+- [BOE-A-2025-17504](<https://www.boe.es/buscar/pdf/2025/BOE-A-2025-17504-consolidado.pdf>) · 34 preguntas.
+- [BOE-A-1975-23879](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1975-23879>) · 1 pregunta.
+- [BOE-A-1976-12872](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1976-12872>) · 1 pregunta.
+- [BOE-A-1977-165](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-165>) · 2 preguntas.
+- [BOE-A-1977-25701](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-25701>) · 2 preguntas.
+- [BOE-A-1977-9545](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1977-9545>) · 3 preguntas.
+- [BOE-A-1978-30906](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1978-30906>) · 1 pregunta.
+- [BOE-A-1979-1](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1979-1>) · 1 pregunta.
+- [BOE-A-1980-1564](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1980-1564>) · 3 preguntas.
+- [BOE-A-1994-626](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-626>) · 7 preguntas.
+- [BOE-A-2009-17492](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-17492>) · 1 pregunta.
+- [BOE-A-2009-18898](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-18898>) · 16 preguntas.
+- [BOE-A-2010-5208](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-5208>) · 1 pregunta.
+- [BOE-A-2011-15210](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-15210>) · 5 preguntas.
+- [BOE-A-2012-2143](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-2143>) · 1 pregunta.
+- [BOE-A-2015-3439](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-3439>) · 1 pregunta.
+- [BOE-A-2018-9585](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9585>) · 4 preguntas.
+- [BOE-A-2020-3346](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-3346>) · 2 preguntas.
+- [BOE-A-2022-17967](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17967>) · 1 pregunta.
+- [BOE-A-2022-7380](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-7380>) · 1 pregunta.
+- [BOE-A-2023-14930](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14930>) · 2 preguntas.
+- [BOE-A-2023-6656](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-6656>) · 3 preguntas.
+- [BOE-A-2024-3099](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099>) · 12 preguntas.
+- [BOE-A-2025-12404](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12404>) · 1 pregunta.
+- [BOE-A-2025-22784](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22784>) · 1 pregunta.
+- [BOE-A-2025-294](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-294>) · 1 pregunta.
+- [BOE-A-2025-7429](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429>) · 1 pregunta.
+- [BOE-A-2026-10881](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881>) · 14 preguntas.
+- [BOE-A-2026-11837](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11837>) · 1 pregunta.
+- [BOE-A-2026-14448](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14448>) · 4 preguntas.
+- [BOE-A-2026-20528](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20528>) · 2 preguntas.
+- [BOE-A-2026-9946](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946>) · 27 preguntas.
+- [BOE-B-2026-29314](<https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29314>) · 1 pregunta.
+- [BOE-T-1981-4524](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524>) · 2 preguntas.
+- [BOE-T-1992-17448](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448>) · 1 pregunta.
+- [L00001-00002.pdf](<https://www.boe.es/doue/2025/2427/L00001-00002.pdf>) · 1 pregunta.
+- [20260312](<https://www.boe.es/eli/es-an/l/2023/06/07/5/con/20260312>) · 2 preguntas.
+- [(1](<https://www.boe.es/eli/es/a/1982/07/14/(1>) · 1 pregunta.
+- [(1)](<https://www.boe.es/eli/es/ai/2011/03/25/%281%29>) · 1 pregunta.
+- [pdf](<https://www.boe.es/eli/es/c/1978/12/27/%281%29/dof/mul/pdf>) · 1 pregunta.
+- [con](<https://www.boe.es/eli/es/d/1964/02/07/315/con>) · 1 pregunta.
+- [con](<https://www.boe.es/eli/es/l/2007/04/12/7/con>) · 3 preguntas.
+- [20140917](<https://www.boe.es/eli/es/l/2007/04/12/7/con/20140917>) · 3 preguntas.
+- [con](<https://www.boe.es/eli/es/l/2021/12/28/20/con>) · 12 preguntas.
+- [3](<https://www.boe.es/eli/es/lo/1979/12/18/3>) · 1 pregunta.
+- [4](<https://www.boe.es/eli/es/lo/1979/12/18/4>) · 1 pregunta.
+- [3](<https://www.boe.es/eli/es/lo/1981/04/06/3>) · 1 pregunta.
+- [con](<https://www.boe.es/eli/es/lo/1985/01/18/1/con>) · 1 pregunta.
+- [6](<https://www.boe.es/eli/es/lo/1985/07/01/6>) · 1 pregunta.
+- [3](<https://www.boe.es/eli/es/lo/2014/06/18/3>) · 2 preguntas.
+- [con](<https://www.boe.es/eli/es/lo/2015/07/28/9/con>) · 2 preguntas.
+- [con](<https://www.boe.es/eli/es/o/2002/06/06/apu1461/con>) · 3 preguntas.
+- [snd196](<https://www.boe.es/eli/es/o/2025/02/25/snd196>) · 2 preguntas.
+- [33](<https://www.boe.es/eli/es/rd/1986/01/10/33>) · 2 preguntas.
+- [20240228](<https://www.boe.es/eli/es/rd/2001/04/04/349/con/20240228>) · 2 preguntas.
+- [(2)](<https://www.boe.es/eli/es/res/2018/07/20/%282%29>) · 9 preguntas.
+- [GMD-1918-251.pdf](<https://www.boe.es/gazeta/dias/1918/09/08/pdfs/GMD-1918-251.pdf>) · 1 pregunta.
+- [flyer_ley_fundamental_pdf.pdf](<https://www.bundestag.de/resource/blob/658022/160ce346b7f4d14f05fcbf8080a60fc0/flyer_ley_fundamental_pdf.pdf>) · 2 preguntas.
+- [biografia.aspx](<https://www.casareal.es/ES/FamiliaReal/PrincesaLeonor/Paginas/biografia.aspx>) · 1 pregunta.
+- [italia-y-españa-influencias-y-dinámica-constitucional](<https://www.cepc.gob.es/blog/italia-y-espa%C3%B1a-influencias-y-din%C3%A1mica-constitucional>) · 2 preguntas.
+- [constituciones-flexibles-y-constituciones-rigidas-14](<https://www.cepc.gob.es/publicaciones/monografias/constituciones-flexibles-y-constituciones-rigidas-14>) · 2 preguntas.
+- [15777repne009073.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15777repne009073.pdf>) · 1 pregunta.
+- [15827repne013021.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/15827repne013021.pdf>) · 4 preguntas.
+- [25072redc035097.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25072redc035097.pdf>) · 2 preguntas.
+- [25382redc052015.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25382redc052015.pdf>) · 1 pregunta.
+- [25689redc069137.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/25689redc069137.pdf>) · 1 pregunta.
+- [35267rcec01237.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/35267rcec01237.pdf>) · 1 pregunta.
+- [3822906mateos-y-de-cabo.html](<https://www.cepc.gob.es/sites/default/files/2021-12/3822906mateos-y-de-cabo.html>) · 1 pregunta.
+- [40077redc12705fernandez-sanchez.html](<https://www.cepc.gob.es/sites/default/files/2023-04/40077redc12705fernandez-sanchez.html>) · 1 pregunta.
+- [2024_Cuentas anuales.pdf](<https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/2024_Cuentas%20anuales.pdf>) · 1 pregunta.
+- [count-richard-n.-coudenhove-kalergi-and-the-council-of-europe](<https://www.coe.int/en/web/documents-records-archives-information/count-richard-n.-coudenhove-kalergi-and-the-council-of-europe>) · 1 pregunta.
+- [timeline-1948](<https://www.coe.int/en/web/documents-records-archives-information/timeline-1948>) · 2 preguntas.
+- [busqueda-de-iniciativas](<https://www.congreso.es/ca/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
+- [actas.pdf](<https://www.congreso.es/constitucion/ficheros/actas/actas.pdf>) · 7 preguntas.
+- [cons_1869.pdf](<https://www.congreso.es/constitucion/ficheros/historicas/cons_1869.pdf>) · 1 pregunta.
+- [ce1812.pdf](<https://www.congreso.es/docu/constituciones/1812/ce1812.pdf>) · 1 pregunta.
+- [1876_cd.pdf](<https://www.congreso.es/docu/constituciones/1876/1876_cd.pdf>) · 1 pregunta.
+- [1931_cd.pdf](<https://www.congreso.es/docu/constituciones/1931/1931_cd.pdf>) · 1 pregunta.
+- [tramit_pleno20260210_157.pdf](<https://www.congreso.es/docu/tramit/LegXV/tramit_pleno20260210_157.pdf>) · 1 pregunta.
+- [notas-de-prensa](<https://www.congreso.es/en/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=50893&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
+- [busqueda-de-iniciativas](<https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
+- [busqueda-de-iniciativas](<https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=101%2F000002&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
+- [busqueda-de-publicaciones](<https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28BOCG_D_15_55_860.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
+- [const1978](<https://www.congreso.es/es/cem/const1978>) · 7 preguntas.
+- [legcons-firmacons](<https://www.congreso.es/es/cem/legcons-firmacons>) · 1 pregunta.
+- [tit5](<https://www.congreso.es/es/cem/tit5>) · 1 pregunta.
+- [presidentes-del-congreso-de-los-diputados](<https://www.congreso.es/es/presidentes-del-congreso-de-los-diputados?_diputadomodule_codigo=200003&_diputadomodule_tipoHistorico=0&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
+- [BOC_044.PDF](<https://www.congreso.es/public_oficiales/L0/CONG/BOCG/BOC_044.PDF>) · 1 pregunta.
+- [S_1978_067.PDF](<https://www.congreso.es/public_oficiales/L0/SEN/DS/S_1978_067.PDF>) · 1 pregunta.
+- [S_1978_068.PDF](<https://www.congreso.es/public_oficiales/L0/SEN/DS/S_1978_068.PDF>) · 1 pregunta.
+- [BOCG-14-A-54-2.PDF](<https://www.congreso.es/public_oficiales/L14/CONG/BOCG/A/BOCG-14-A-54-2.PDF>) · 1 pregunta.
+- [BOCG-15-B-6-5.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-5.PDF>) · 1 pregunta.
+- [BOCG-15-B-6-8.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-6-8.PDF>) · 3 preguntas.
+- [DSCD-15-PL-175.PDF](<https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-175.PDF>) · 1 pregunta.
+- [IIIB024F.PDF](<https://www.congreso.es/public_oficiales/L4/SEN/BOCG/IIIB/IIIB024F.PDF>) · 1 pregunta.
+- [lasconstituyentes_Filmar.pdf](<https://www.congreso.es/webpublica/estudios/lasconstituyentes_Filmar.pdf>) · 3 preguntas.
+- [1972004](<https://www.consilium.europa.eu/cs/documents/treaties-agreements/agreement/?id=1972004>) · 2 preguntas.
+- [1979012](<https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=1979012>) · 2 preguntas.
+- [euro-summit](<https://www.consilium.europa.eu/en/european-council/euro-summit/>) · 1 pregunta.
+- [how-the-european-council-works](<https://www.consilium.europa.eu/en/european-council/how-the-european-council-works/>) · 1 pregunta.
+- [language-policy](<https://www.consilium.europa.eu/es/about-site/language-policy/>) · 1 pregunta.
+- [ecofin](<https://www.consilium.europa.eu/es/council-eu/configurations/ecofin/>) · 1 pregunta.
+- [council-meetings-explained](<https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/>) · 3 preguntas.
+- [agrifish](<https://www.consilium.europa.eu/es/council-eu/council-meetings-explained/agrifish/>) · 1 pregunta.
+- [european-council-and-council-of-the-eu-what-s-the-difference](<https://www.consilium.europa.eu/es/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/>) · 1 pregunta.
+- [qualified-majority](<https://www.consilium.europa.eu/es/council-eu/how-does-the-council-vote/qualified-majority/>) · 4 preguntas.
+- [what-is-coreper](<https://www.consilium.europa.eu/es/council-eu/how-the-work-in-the-council-is-organised/what-is-coreper/>) · 16 preguntas.
+- [presidency-council-eu](<https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/>) · 2 preguntas.
+- [list-of-presidencies-of-the-council-of-the-european-union](<https://www.consilium.europa.eu/es/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/>) · 3 preguntas.
+- [coreper-i](<https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-i/>) · 14 preguntas.
+- [coreper-ii](<https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/coreper-ii/>) · 14 preguntas.
+- [working-party-on-fisheries-policy](<https://www.consilium.europa.eu/es/council-eu/search-the-list-of-council-preparatory-bodies/working-party-on-fisheries-policy/>) · 1 pregunta.
+- [1985005](<https://www.consilium.europa.eu/es/documents/treaties-agreements/agreement/?docLanguage=en&id=1985005>) · 1 pregunta.
+- [how-the-eurogroup-works](<https://www.consilium.europa.eu/es/eurogroup/how-the-eurogroup-works/>) · 2 preguntas.
+- [history](<https://www.consilium.europa.eu/es/history/>) · 6 preguntas.
+- [history](<https://www.consilium.europa.eu/es/history/?taxonomyId=6b7901c5-1094-4713-add8-3364400eee98>) · 1 pregunta.
+- [16](<https://www.consilium.europa.eu/es/meetings/gac/2026/06/16/>) · 4 preguntas.
+- [moldova](<https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/moldova/>) · 1 pregunta.
+- [ukraine](<https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/ukraine/>) · 1 pregunta.
+- [albania](<https://www.consilium.europa.eu/es/policies/albania/>) · 2 preguntas.
+- [bosnia-herzegovina](<https://www.consilium.europa.eu/es/policies/bosnia-herzegovina/>) · 1 pregunta.
+- [georgia](<https://www.consilium.europa.eu/es/policies/georgia/>) · 1 pregunta.
+- [how-enlargement-works](<https://www.consilium.europa.eu/es/policies/how-enlargement-works/>) · 1 pregunta.
+- [timeline-accession-eu-member-states](<https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/>) · 27 preguntas.
+- [how-eu-treaties-shaped-the-council-of-the-eu-and-the-european-council](<https://www.consilium.europa.eu/es/policies/how-eu-treaties-shaped-the-council-of-the-eu-and-the-european-council/>) · 20 preguntas.
+- [iceland](<https://www.consilium.europa.eu/es/policies/iceland/>) · 1 pregunta.
+- [montenegro](<https://www.consilium.europa.eu/es/policies/montenegro/>) · 2 preguntas.
+- [timeline-post-brexit-agreements](<https://www.consilium.europa.eu/es/policies/post-brexit-agreements/timeline-post-brexit-agreements/>) · 1 pregunta.
+- [republic-north-macedonia](<https://www.consilium.europa.eu/es/policies/republic-north-macedonia/>) · 1 pregunta.
+- [serbia](<https://www.consilium.europa.eu/es/policies/serbia/>) · 5 preguntas.
+- [the-eu-uk-withdrawal-agreement](<https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/>) · 2 preguntas.
+- [timeline-eu-uk-withdrawal-agreement](<https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/timeline-eu-uk-withdrawal-agreement/>) · 3 preguntas.
+- [turkey-enlargement](<https://www.consilium.europa.eu/es/policies/turkey-enlargement/>) · 3 preguntas.
+- [turkiye](<https://www.consilium.europa.eu/es/policies/turkiye/>) · 3 preguntas.
+- [european-council-conclusions-on-ukraine-the-membership-applications-of-ukraine-the-republic-of-moldova-and-georgia-western-balkans-and-external-relations-23-june-2022](<https://www.consilium.europa.eu/es/press/press-releases/2022/06/23/european-council-conclusions-on-ukraine-the-membership-applications-of-ukraine-the-republic-of-moldova-and-georgia-western-balkans-and-external-relations-23-june-2022/>) · 1 pregunta.
+- [european-council-conclusions-on-ukraine-enlargement-and-reforms](<https://www.consilium.europa.eu/es/press/press-releases/2023/12/14/european-council-conclusions-on-ukraine-enlargement-and-reforms/>) · 3 preguntas.
+- [schuman-declaration](<https://www.consilium.europa.eu/es/schuman-declaration/>) · 2 preguntas.
+- [eu-enlargement](<https://www.consilium.europa.eu/es/topics/eu-enlargement/>) · 2 preguntas.
+- [1985_june_-_milan__eng_.pdf](<https://www.consilium.europa.eu/media/20646/1985_june_-_milan__eng_.pdf>) · 1 pregunta.
+- [72921.pdf](<https://www.consilium.europa.eu/media/21225/72921.pdf>) · 1 pregunta.
+- [qc3112311esc.pdf](<https://www.consilium.europa.eu/media/30542/qc3112311esc.pdf>) · 1 pregunta.
+- [qc0418220esn.pdf](<https://www.consilium.europa.eu/media/33262/qc0418220esn.pdf>) · 1 pregunta.
+- [2022-06-2324-euco-conclusions-es.pdf](<https://www.consilium.europa.eu/media/57473/2022-06-2324-euco-conclusions-es.pdf>) · 1 pregunta.
+- [20213371_pdf_qc0221838esn_002.pdf](<https://www.consilium.europa.eu/media/63470/20213371_pdf_qc0221838esn_002.pdf>) · 2 preguntas.
+- [brussels-declaration-2026-es.pdf](<https://www.consilium.europa.eu/media/o3flrg4x/brussels-declaration-2026-es.pdf>) · 1 pregunta.
+- [50-years-of-working-together](<https://www.consilium.europa.eu/mt/50-years-of-working-together/>) · 2 preguntas.
+- [como-te-podemos-ayudar](<https://www.defensordelpueblo.es/el-defensor/como-te-podemos-ayudar/>) · 1 pregunta.
+- [relaciones-institucionales-3](<https://www.defensordelpueblo.es/noticias/relaciones-institucionales-3/>) · 1 pregunta.
+- [LDP_I_origen.pdf](<https://www.defensordelpueblo.es/wp-content/uploads/2015/06/LDP_I_origen.pdf>) · 2 preguntas.
+- [influencia-monarquias-nordicas-en-la-constitucion-de-1978.html](<https://www.derechoconstitucional.es/2012/10/influencia-monarquias-nordicas-en-la-constitucion-de-1978.html>) · 1 pregunta.
+- [i-l-idee-europeenne](<https://www.diplomatie.gouv.fr/fr/archives-bibliotheque/archives-remarquables/naissance-de-l-europe-le-traite-instituant-la-communaute-europeenne-du-charbon-et-de-l-acier/i-l-idee-europeenne>) · 2 preguntas.
+- [archives_guide_2007_en.pdf](<https://www.eca.europa.eu/other%20publications/archives_guide_2007/archives_guide_2007_en.pdf>) · 1 pregunta.
+- [PPROGRAMME FINAL_MOIS DE L'EUROPE_MAI 2025_0.pdf](<https://www.eeas.europa.eu/sites/default/files/documents/2025/PPROGRAMME%20FINAL_MOIS%20DE%20L%27EUROPE_MAI%202025_0.pdf>) · 1 pregunta.
+- [slikvirkereu15-16.pdf](<https://www.eeas.europa.eu/sites/default/files/slikvirkereu15-16.pdf>) · 1 pregunta.
+- [98956](<https://www.eesc.europa.eu/es/node/98956>) · 1 pregunta.
+- [muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf](<https://www.euroinnova.com/pdfs-oposiciones/muestra-temario-personal-servicios-generales-xunta-de-galicia.pdf>) · 3 preguntas.
+- [paneuropa-1922-1966](<https://www.europarl.europa.eu/100books/en/detail/18/paneuropa-1922-1966?info=en>) · 1 pregunta.
+- [14](<https://www.europarl.europa.eu/100books/en/downloadPDF?details=true&id=14>) · 1 pregunta.
+- [maastricht-treaty](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/maastricht-treaty>) · 2 preguntas.
+- [merger-treaty](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/merger-treaty>) · 3 preguntas.
+- [single-european-act](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/single-european-act>) · 1 pregunta.
+- [treaty-of-brussels](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-brussels>) · 1 pregunta.
+- [treaty-of-paris](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-paris>) · 3 preguntas.
+- [treaty-of-rome](<https://www.europarl.europa.eu/about-parliament/es/in-the-past/the-parliament-and-the-treaties/treaty-of-rome>) · 4 preguntas.
+- [legislative-powers](<https://www.europarl.europa.eu/about-parliament/es/parliaments-powers/legislative-powers>) · 1 pregunta.
+- [cop_es.htm](<https://www.europarl.europa.eu/enlargement/ec/cop_es.htm>) · 1 pregunta.
+- [FTU_1.3.2.pdf](<https://www.europarl.europa.eu/erpl-app-public/factsheets/pdf/es/FTU_1.3.2.pdf>) · 4 preguntas.
+- [euroopan-historia](<https://www.europarl.europa.eu/factsheets/es/sheet/1/euroopan-historia>) · 4 preguntas.
+- [the-european-union-s-external-relations](<https://www.europarl.europa.eu/factsheets/es/sheet/11/the-european-union-s-external-relations>) · 1 pregunta.
+- [le-comite-des-regions](<https://www.europarl.europa.eu/factsheets/es/sheet/16/le-comite-des-regions>) · 1 pregunta.
+- [the-court-of-justice-of-the-european-union](<https://www.europarl.europa.eu/factsheets/es/sheet/18/the-court-of-justice-of-the-european-union>) · 1 pregunta.
+- [le-parlement-europeen-pouvoirsLe](<https://www.europarl.europa.eu/factsheets/es/sheet/19/le-parlement-europeen-pouvoirsLe>) · 2 preguntas.
+- [europos-vadovu-taryba](<https://www.europarl.europa.eu/factsheets/es/sheet/23/europos-vadovu-taryba>) · 3 preguntas.
+- [el-consejo-de-la-union-europea](<https://www.europarl.europa.eu/factsheets/es/sheet/24/el-consejo-de-la-union-europea>) · 1 pregunta.
+- [los-tratados-de-maastricht](<https://www.europarl.europa.eu/factsheets/es/sheet/3/los-tratados-de-maastricht>) · 2 preguntas.
+- [los-tratados-de-maastricht-y-amsterdam](<https://www.europarl.europa.eu/factsheets/es/sheet/3/los-tratados-de-maastricht-y-amsterdam>) · 2 preguntas.
+- [supranational-decision-making-procedures](<https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures>) · 2 preguntas.
+- [the-institutions-of-economic-and-monetary-](<https://www.europarl.europa.eu/factsheets/es/sheet/85/the-institutions-of-economic-and-monetary->) · 1 pregunta.
+- [08-historical_overview_20160309_en.pdf](<https://www.europarl.europa.eu/meetdocs/2014_2019/documents/deea/dv/08-historical_overview_20160309_/08-historical_overview_20160309_en.pdf>) · 1 pregunta.
+- [EPRS_BRI(2025)767207_EN.pdf](<https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/767207/EPRS_BRI%282025%29767207_EN.pdf>) · 1 pregunta.
+- [IPOL_STU(2022)738331_EN.pdf](<https://www.europarl.europa.eu/RegData/etudes/STUD/2022/738331/IPOL_STU%282022%29738331_EN.pdf>) · 1 pregunta.
+- [EPRS_BRI(2015)563513](<https://www.europarl.europa.eu/thinktank/es/document/EPRS_BRI%282015%29563513>) · 1 pregunta.
+- [a233977.html](<https://www.gao.gov/assets/a233977.html>) · 1 pregunta.
+- [pad-81-27.pdf](<https://www.gao.gov/assets/pad-81-27.pdf>) · 4 preguntas.
+- [planning_programming_budgeting.pdf](<https://www.gao.gov/assets/planning_programming_budgeting.pdf>) · 3 preguntas.
+- [pad-79-45](<https://www.gao.gov/products/pad-79-45>) · 2 preguntas.
+- [art_67.html](<https://www.gesetze-im-internet.de/gg/art_67.html>) · 1 pregunta.
+- [2018-58interpretaciónartículo9lcsp.pdf](<https://www.hacienda.gob.es/DGPatrimonio/junta%20consultiva/informes/informes2019/2018-58interpretaci%C3%B3nart%C3%ADculo9lcsp.pdf>) · 2 preguntas.
+- [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
+- [23127.htm](<https://www.hacienda.gob.es/DocLeyes/aduanas/23127.htm>) · 1 pregunta.
+- [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
+- [recurso 0880-2024 (res 1192) 03-10-2024.pdf](<https://www.hacienda.gob.es/tacrc/resoluciones/a%C3%91o%202024/recurso%200880-2024%20%28res%201192%29%2003-10-2024.pdf>) · 3 preguntas.
+- [Recurso 1802-2024 (Res 165) 07-02-2025.pdf](<https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202025/Recurso%201802-2024%20%28Res%20165%29%2007-02-2025.pdf>) · 3 preguntas.
+- [sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100](<https://www.iberley.es/jurisprudencia/sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100>) · 1 pregunta.
+- [2014_01.pdf](<https://www.ief.es/docs/destacados/publicaciones/documentos_trabajo/2014_01.pdf>) · 17 preguntas.
+- [2013_10.pdf](<https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2013_10.pdf>) · 4 preguntas.
+- [2022_04.pdf](<https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2022_04.pdf>) · 3 preguntas.
+- [13_01.pdf](<https://www.ief.es/docs/destacados/publicaciones/revistas/cf/13_01.pdf>) · 1 pregunta.
+- [RegladegastoCCAA_Edición2015_DEF_ 30deoctubre.pdf](<https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/InformacionGeneral/Documents/Manual_AATT/RegladegastoCCAA_Edici%C3%B3n2015_DEF_%2030deoctubre.pdf>) · 1 pregunta.
+- [fiscal-spa.pdf](<https://www.imf.org/-/media/files/publications/reo/whd/2020/oct/spanish/fiscal-spa.pdf>) · 1 pregunta.
+- [paneurope-the-parent-idea-of-a-united-europe](<https://www.international-paneuropean-union.eu/index.php/en/pan-european-union/paneurope-the-parent-idea-of-a-united-europe>) · 1 pregunta.
+- [acuerdos](<https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=1978&idacuerdoinstruccion=25378&idsesion=608&template=Doctrina%2FJEC_Detalle>) · 1 pregunta.
+- [20260721-referencia-rueda-de-prensa-ministros.aspx](<https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20260721-referencia-rueda-de-prensa-ministros.aspx>) · 1 pregunta.
+- [the-organisation-for-european-economic-co-operation-oeec.html](<https://www.oecd.org/es/about/history/the-organisation-for-european-economic-co-operation-oeec.html>) · 1 pregunta.
+- [text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html](<https://www.oecd.org/es/about/legal/text-of-the-convention-on-the-organisation-for-economic-co-operation-and-development.html>) · 1 pregunta.
+- [constitution](<https://www.parliament.uk/site-information/glossary/constitution/>) · 1 pregunta.
+- [3AF70.HTML](<https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/1990-1999/1995-1999/1999/3AF70.HTML>) · 4 preguntas.
+- [20260709](<https://www.poderjudicial.es/search/openDocument/e6f058cc1dac3558a0a8778d75e36f0d/20260709>) · 2 preguntas.
+- [20230907 CGPJ_Memoria 2023_04 Organos gobierno.pdf](<https://www.poderjudicial.es/stfls/CGPJ/SECRETAR%C3%8DA%20GENERAL/MEMORIA%20ANUAL/FICHERO/20230907%20CGPJ_Memoria%202023_04%20Organos%20gobierno.pdf>) · 1 pregunta.
+- [TS Sala Social 28 marzo 2017.pdf](<https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/TS%20Sala%20Social%2028%20marzo%202017.pdf>) · 1 pregunta.
+- [iura11239-386_fedhav.pdf](<https://www.revistaiuravasconiae.eus/sites/default/files/revista/iura11%5B239-386%5D_fedhav.pdf>) · 1 pregunta.
+- [the-instrument-of-government-50-years](<https://www.riksdagen.se/en/how-the-riksdag-works/the-history-of-the-riksdag/the-instrument-of-government-50-years/>) · 1 pregunta.
+- [T52-Tipo+de+Relación+Laboral.pdf](<https://www.seg-social.es/wps/wcm/connect/wss/23627250-475b-4516-811f-2781422efcdb/T52-Tipo%2Bde%2BRelaci%C3%B3n%2BLaboral.pdf?CVID=&MOD=AJPERES>) · 1 pregunta.
+- [2026_04_22_PLENO](<https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_04_22_PLENO>) · 1 pregunta.
+- [CONFPTESPARLUEYPE](<https://www.senado.es/web/actividadparlamentaria/relacionesinternacionales/conferenciasasambleasinternacionales/detalleRI/index.html?id=CONFPTESPARLUEYPE>) · 1 pregunta.
+- [index.html](<https://www.senado.es/web/conocersenado/normas/constitucion/index.html>) · 3 preguntas.
+- [index.html](<https://www.senado.es/web/conocersenado/normas/reglamentootrasnormassenado/detallesreglamentosenado/index.html>) · 1 pregunta.
+- [18690607_constitucion](<https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/Constitucion1869/detalle/index.html?id=18690607_constitucion>) · 1 pregunta.
+- [18760630_constitucion](<https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/Constitucion1876/detalle/index.html?id=18760630_constitucion>) · 1 pregunta.
+- [docestaticodirectrices.pdf](<https://www.senado.es/web/wcm/idc/groups/public/%40cta_rrii/documents/document/mdaw/mdix/~edisp/docestaticodirectrices.pdf>) · 1 pregunta.
+- [Costituzione_novembre_2021.pdf](<https://www.senato.it/sites/default/files/media-documents/Costituzione_novembre_2021.pdf>) · 1 pregunta.
+- [N_23_E_R_2_101_1_2_198_1_2.HTM](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2023Ley/MaestroDocumentos/PGE-ROM/doc/HTM/N_23_E_R_2_101_1_2_198_1_2.HTM>) · 1 pregunta.
+- [N_25P_E_R_31_107_1_1_2_1_1.HTM](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/doc/HTM/N_25P_E_R_31_107_1_1_2_1_1.HTM>) · 1 pregunta.
+- [Indice.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm>) · 38 preguntas.
+- [N_25P_E_R_31.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm>) · 38 preguntas.
+- [TOMO Informe de alineamiento con la Transición Ecológica.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf>) · 18 preguntas.
+- [PGE2025Prorroga.aspx](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx>) · 32 preguntas.
+- [LIBRO AZUL 2005 v2.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202005/PROYECTO%202005/LIBRO%20AZUL%202005%20v2.pdf>) · 3 preguntas.
+- [LIBROAMARILLO2009_3.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202009/PROYECTO%202009/LIBROAMARILLO2009_3.pdf>) · 2 preguntas.
+- [STS_3549_2025.pdf](<https://www.stepv.upv.es/wp-content/uploads/2026/02/STS_3549_2025.pdf>) · 4 preguntas.
+- [149337129](<https://www.studocu.com/es/document/centro-de-estudios-financieros/gestion-financiera/ciclo-presupuestario-fases-de-elaboracion-y-ejecucion/149337129>) · 1 pregunta.
+- [117970012](<https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012>) · 2 preguntas.
+- [Tribunal Constitucional. Estructura y funcionamiento.pdf](<https://www.tribunalconstitucional.es/es/jurisprudencia/InformacionRelevante/Tribunal%20Constitucional.%20Estructura%20y%20funcionamiento.pdf>) · 1 pregunta.
+- [default.aspx](<https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/organizacion/Paginas/default.aspx>) · 1 pregunta.
+- [Default.aspx](<https://www.tribunalconstitucional.es/es/tribunal/normativa/Paginas/Default.aspx>) · 1 pregunta.
