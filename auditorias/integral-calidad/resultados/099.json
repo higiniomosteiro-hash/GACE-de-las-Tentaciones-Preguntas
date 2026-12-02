@@ -1,0 +1,402 @@
+[
+  {
+    "id": 4666,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la comparación a los casos de procedimiento especial del artículo 289.2.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 289.1–2 | TFUE art. 289.2 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El 289.2 prevé adopción por Consejo o Parlamento con participación del otro según base jurídica. No hay adopción conjunta ordinaria, adopción por Comisión o por Consejo Europeo en este procedimiento.",
+    "revision2": "La tercera identifica el modelo del art. 289.2. La adopción conjunta ordinaria pertenece al apartado 1 y las combinaciones Comisión-BCE y Consejo Europeo-TJUE son ajenas. El presupuesto es un especial singular en que intervienen ambos como adoptantes conforme al art. 314.",
+    "huella": "731fb5f2dba56122b662e6acdcbe542cb0b23e40bc3dc7b84a1a22f28f07c70c"
+  },
+  {
+    "id": 4667,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la modalidad habitual con ejemplos de consulta y aprobación en el Tratado.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, arts. 113, 289.2 y 352.1 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?from=EN&uri=CELEX%3A62015CC0643#page=10 conclusiones del abogado general en C-643/15 y C-647/15 | https://op.europa.eu/webpub/com/abc-of-eu-law/es/ Oficina de Publicaciones, El ABC del Derecho de la Unión Europea, procedimientos especiales | TFUE art. 289.2 y PE, Special legislative procedures in the Treaties, § 1.3, p. 17 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 | https://www.europarl.europa.eu/RegData/etudes/STUD/2022/738331/IPOL_STU%282022%29738331_EN.pdf#page=17",
+    "revision1": "El Consejo suele adoptar con participación parlamentaria, que puede consistir en consulta o aprobación. Las otras opciones añaden a la Comisión o al Consejo Europeo como legisladores o confunden adopción conjunta propia del ordinario.",
+    "revision2": "La segunda es la modalidad mayoritaria según el estudio del Parlamento. Las otras atribuyen la adopción al Parlamento con el BCE, a la Comisión sin Consejo o al Consejo Europeo por consenso, fórmulas ajenas a esa modalidad.",
+    "huella": "64c6bbf07ad132e242ce1ef799d9f44f1dffe24533470692c3c906b73f0f0732"
+  },
+  {
+    "id": 4668,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro listas de sujetos y se distinguen iniciativa, recomendación y petición.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, arts. 225, 241 y 289.4; TUE, art. 17.2 | TFUE art. 289.4 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Art. 289.4 admite grupo de Estados o Parlamento, BCE con recomendación y TJUE o BEI con petición. Las demás listas sustituyen uno o más grupos o instituciones por órganos con atribuciones distintas.",
+    "revision2": "La primera corresponde a la relación taxativa. Consejo Europeo, Tribunal de Cuentas, Comité de las Regiones, Defensor, CESE, parlamentos regionales y Eurogrupo no desplazan la propuesta de la Comisión conforme a este apartado.",
+    "huella": "1d734321973e270a71627eff9a6321ff1906a42784b0c074f06c18ed6385bcdd"
+  },
+  {
+    "id": 4669,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara la adopción inmediata con fases que solo se abren al existir desacuerdo.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.3–5 | TFUE art. 294.3–4 y 8–13 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Si Consejo acepta primera posición de Parlamento, acto adoptado en esa formulación. Segunda lectura, conciliación y tercera requieren otras hipótesis.",
+    "revision2": "La cuarta es el efecto directo y el acto se adopta en la formulación de la posición parlamentaria. Conciliación y tercera lectura presuponen otras fases y el dictamen negativo versa sobre enmiendas en segunda lectura.",
+    "huella": "903413f1a9216e336a3cb6d9564767a3efedee01835f45a9ccc46211c1f647c5"
+  },
+  {
+    "id": 4670,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue adoptar y transmitir una posición propia de otros documentos o actos de la tramitación.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.5–6 | TFUE art. 294.5–6 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El Consejo que no aprueba la posición parlamentaria adopta la suya y la transmite con información de motivos. No basta remitir motivos, elevar una propuesta del Comité de Conciliación ni pedir dictamen al BCE.",
+    "revision2": "La tercera es la posición propia del Consejo. No procede transmitir un tratado ni una moción ni exige un dictamen del BCE. El Consejo informa además acerca de las razones de la posición.",
+    "huella": "a3803f88e577eb6d8b4bd523113fa9764c1122db9c4fd5abd009c3744f367e78"
+  },
+  {
+    "id": 4671,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica el comienzo del cómputo y se comparan plazos de distintas fases.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.7, 10, 13–14 | TFUE art. 294.7 y 14 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El Parlamento dispone de tres meses desde transmisión de la posición del Consejo, con máximo adicional de un mes. Seis semanas corresponden a conciliación/tercera, ocho es ampliación de esa fase, un mes es ampliación de segunda.",
+    "revision2": "La segunda es el plazo ordinario de tres meses desde la transmisión de la posición del Consejo. Seis semanas corresponden a conciliación o tercera lectura, ocho a una posible ampliación de conciliación o tercera lectura y un mes a la ampliación máxima del plazo aquí preguntado.",
+    "huella": "59e0ede1495e86035f37676dca0589d3a1f3fa0d9dfa356a89a13c1b27725a29"
+  },
+  {
+    "id": 4672,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la mayoría de los miembros del Parlamento exigida para rechazar y se distinguen aprobar y enmendar.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.7–8 | TFUE art. 294.7.b y 8.b | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Rechazo por mayoría de miembros implica no adopción. Aprobar o guardar silencio lleva al texto del Consejo; las enmiendas pueden conducir a conciliación y no hay remisión al Consejo Europeo.",
+    "revision2": "La primera es el efecto del rechazo. La conciliación puede seguir al desacuerdo del Consejo con enmiendas; el texto del Consejo resultaría adoptado con aprobación parlamentaria o inacción; no se remite el expediente al Consejo Europeo.",
+    "huella": "5a70992c3f25f8b3614b0104c5aab3cfea50d46dd472c8c6e3ff59dbad5cb172"
+  },
+  {
+    "id": 4673,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara con los efectos de rechazo, enmienda o ausencia de pronunciamiento.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.7.a–c | TFUE art. 294.7.a, 7.c y 13 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Aprobación de posición del Consejo adopta su formulación. Rechazo no adopta, enmiendas remiten al Consejo y Comisión; no procede tercera lectura, ratificación ni nueva propuesta.",
+    "revision2": "La cuarta es el efecto al aprobarse la posición, que también se produce por inacción dentro del plazo. No se requiere ratificación, no se abre tercera lectura y no se devuelve la propuesta para que la Comisión formule una nueva.",
+    "huella": "5869430ebc0600d9f1e703906e549bd4a460cf660d8f82aa53e6e62c850caaba"
+  },
+  {
+    "id": 4674,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue elaborar enmiendas, emitir dictamen y adoptar una posición sobre ellas.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.7.c y 8–9 | TFUE art. 294.7.c y 15 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El Parlamento propone las enmiendas y se remiten a Consejo y Comisión. La Comisión dictamina y el Consejo vota. Consejo Europeo, TJUE y Tribunal de Cuentas no dictaminan en esa fase.",
+    "revision2": "La tercera corresponde al art. 294.7.c. Consejo Europeo, TJUE y Tribunal de Cuentas no dictaminan sobre las enmiendas; el Consejo sí recibe el texto y sería distractor más cercano. El régimen de iniciativa distinta de la Comisión contiene una regla particular de solicitud o iniciativa propia para el dictamen.",
+    "huella": "98959a0dfb53b2c68b7243ed1b7a95381401b4b5a2b194dc9bb76bc3dc337fa6"
+  },
+  {
+    "id": 4675,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la regla al procedimiento en el que interviene la Comisión y ya ha emitido su dictamen negativo.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.8–9 y 15 | TFUE art. 294.8–9 y 15 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "La enmienda con dictamen negativo requiere unanimidad en Consejo. Mayoría cualificada es regla ordinaria de segunda lectura y simple o dos tercios no encajan.",
+    "revision2": "La segunda se impone para enmiendas con dictamen negativo. La cualificada rige el supuesto general del apartado 8, mientras que simple y dos tercios no son las reglas del apartado 9. El 294.15 excluye expresamente el 294.9 para determinados actos sin propuesta de la Comisión.",
+    "huella": "7c8e51617f05451cc40a3102f3b6af53b4067ae0d2c6b924410f16886b93761d"
+  },
+  {
+    "id": 4676,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica el inicio del plazo desde la recepción de las enmiendas.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.8–9, 10 y 14 | TFUE art. 294.8 y 14 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El 294.8 fija tres meses para el Consejo y el 14 admite un mes adicional. Seis semanas corresponden a conciliación o tercera lectura, ocho a extensión de esa fase y un mes no es el ordinario.",
+    "revision2": "La primera es el plazo ordinario desde que el Consejo recibe las enmiendas. Seis y ocho semanas corresponden a plazos ordinarios y ampliados de otras fases; un mes es la ampliación máxima de períodos de tres meses.",
+    "huella": "4f3545ce89b775312dce5c3bef815f547bddfdb5123eb3f930a0ef1436e6bd7f"
+  },
+  {
+    "id": 4677,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan fases consecutivas del mismo procedimiento como alternativas.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.8.b, 10 y 13 | TFUE art. 294.8.b, 10 y 14 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Si Consejo no aprueba todas las enmiendas, se convoca conciliación. Tercera lectura solo tras texto conjunto, y no se repiten ni primera ni segunda de modo automático.",
+    "revision2": "La cuarta procede cuando el Consejo no aprueba todas las enmiendas. La revisión de Tratados, censura y ratificación nacional no son fases previstas. La conciliación puede ser convocada por el presidente del Consejo de acuerdo con el del Parlamento en el plazo aplicable.",
+    "huella": "116397471fc1be8fe847dce59f3aa6b6e2178648874b6e57e197f24c5746c3c6"
+  },
+  {
+    "id": 4678,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la composición paritaria y la participación de la Comisión en los trabajos.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.10–11 | TFUE art. 294.10–11 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Miembros del Consejo o representantes y número igual de miembros del PE componen Comité. La Comisión participa pero no designa un bloque integrante, y parlamentos nacionales no componen el Comité.",
+    "revision2": "La tercera mantiene la paridad entre el Consejo o representantes y quienes representan al Parlamento. No lo componen comisarios y jueces, solo representantes permanentes o cada parlamento nacional. La Comisión participa en los trabajos pero no integra una delegación paritaria.",
+    "huella": "656317e5509abf842494e2068293fff2c436a10cab5302c22230068e406309fe"
+  },
+  {
+    "id": 4679,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el plazo desde la convocatoria y el máximo de ampliación.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.8.b y 10–14 | TFUE art. 294.8.b, 10 y 14 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El Comité dispone seis semanas desde la convocatoria, ampliables dos. Ocho semanas es total ampliado y tres meses segunda lectura. Quince días no es plazo de conciliación.",
+    "revision2": "La segunda es el plazo ordinario de seis semanas desde la convocatoria. Ocho semanas pueden resultar de la extensión máxima, tres meses se usa en la segunda lectura y quince días no es este plazo.",
+    "huella": "3093f403fd311c8ac6d571d56139fcfb78be90c846227fe73c64ca9537ff125d"
+  },
+  {
+    "id": 4680,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que la falta de texto conjunto se produce al vencer el plazo aplicable.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.10–13 | TFUE art. 294.12 y 13 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El 294.12 determina no adopción si no hay texto conjunto. No prevalece la posición de Consejo ni PE y la Comisión carece de poder para adoptar el acto en ese caso.",
+    "revision2": "La primera es el efecto de que el comité no apruebe texto conjunto a tiempo. No prevalece la posición inicial de uno u otro colegislador ni la Comisión puede adoptar unilateralmente el acto.",
+    "huella": "389a8d4517dd6ca91b254d5c27b976a78b5b73f525d7734eb3ecab38d2512b8f"
+  },
+  {
+    "id": 4681,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el cómputo de tercera lectura comienza con la aprobación del texto conjunto.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.10 y 13–14 | TFUE art. 294.13–14 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El 294.13 concede seis semanas desde aprobación del texto conjunto y 14 máximo dos adicionales. Tres meses segunda, ocho semanas solo con ampliación y dos meses no es ordinario.",
+    "revision2": "La cuarta es el plazo normal de seis semanas desde la aprobación del texto conjunto. Ocho semanas es la extensión máxima, tres meses pertenece a segunda lectura y dos meses, como plazo en meses naturales, no es la regla.",
+    "huella": "c522d56fb5ba6dcf5e139a330bd0d953081b2e1a6d8dded6db527905855bf521"
+  },
+  {
+    "id": 4682,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el efecto de que falte la aprobación de uno de los dos al terminar el plazo.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 294.13–14 | TFUE art. 294.13 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "La falta de aprobación por uno impide adoptar el acto. No cabe decisión unilateral, cambio automático de forma jurídica ni intervención decisoria del Consejo Europeo.",
+    "revision2": "La tercera expresa el efecto cuando falta aprobación de uno de los dos. No se suple con aprobación unilateral, recomendación ni decisión del Consejo Europeo.",
+    "huella": "0b4233ada0998d8860351b48f47cd596420ad807c868bd5901f07ec3b415011f"
+  },
+  {
+    "id": 4683,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el procedimiento presupuestario especial del procedimiento legislativo ordinario.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, arts. 289.1–2, 294, 312 y 314 | TFUE arts. 289.2 y 314, párrafo inicial | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El 314 califica expresamente como procedimiento legislativo especial el presupuesto anual. Tampoco es revisión de tratados ni cooperación reforzada.",
+    "revision2": "La segunda es la calificación expresa del procedimiento de aprobación del presupuesto anual. El procedimiento ordinario, la revisión de Tratados y la cooperación reforzada no se aplican. El artículo 314 atribuye la aprobación al Parlamento y al Consejo.",
+    "huella": "d92a859930cb6c2da9ab0340deaa9bb8f2ebe195e9a3ba0c219349a3eeb88a99"
+  },
+  {
+    "id": 4684,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa la institución que adopta las disposiciones de las que deben dar su aprobación.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 226, párrafo tercero | TFUE art. 226, párrafo tercero | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El Parlamento determina por reglamento modalidades de investigación. Consejo y Comisión prestan aprobación previa sin adoptar por sí mismos. Consejo Europeo carece de función en esta regla.",
+    "revision2": "La primera es el titular de la adopción reglamentaria. La Comisión debe aprobar previamente junto con el Consejo de la Unión Europea, pero la Comisión no adopta y ni Consejo Europeo ni TJUE lo hacen.",
+    "huella": "e11a08d972d5faf8d87f2a1986b4a22d67a1a1f3ee4aab87d171ac8060a25d4a"
+  },
+  {
+    "id": 4685,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica quién adopta el Estatuto y se distingue el dictamen de la aprobación previa.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 228.4 | TFUE art. 228.4 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El PE adopta reglamentos por iniciativa propia. Consejo aprueba, Comisión emite dictamen y Consejo Europeo no interviene.",
+    "revision2": "La cuarta adopta el reglamento a iniciativa propia. La Comisión emite dictamen, el Consejo de la Unión Europea debe aprobar y el Consejo Europeo y el Tribunal de Cuentas no adoptan el Estatuto.",
+    "huella": "9c31233dcfa0e6a3dbeb8871b9af61015a42d67cd6e75a3ecc5b32ddcd3b7b83"
+  },
+  {
+    "id": 4686,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la mayoría aplicable solo a la solicitud dirigida a la Comisión.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, arts. 241, 238 y 293.1 | TFUE arts. 238.1 y 241 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "La solicitud se acuerda por mayoría simple conforme al 241. Cualificada es ordinaria en otros supuestos y unanimidad se exige como regla para modificar propuestas según 293. No se piden dos tercios.",
+    "revision2": "La tercera es la mayoría simple. El 241 no exige cualificada, unanimidad ni dos tercios para solicitar estudios y propuestas. En virtud del art. 238.1 esa regla remite a la mayoría de los miembros.",
+    "huella": "8bb182f1e4b37caab941a7cb8d9e8289692bcff418a1a971d25bc432b1eea93f"
+  },
+  {
+    "id": 4687,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen opciones que no son mayorías habituales por reglas próximas al funcionamiento del Consejo.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, arts. 238 y 293.1–2 | TFUE art. 293.1–2 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "La modificación por el Consejo exige unanimidad salvo excepciones expresas. No basta mayoría simple, cualificada ordinaria ni cualificada reforzada general.",
+    "revision2": "La segunda es la regla cuando se pronuncia a propuesta de la Comisión fuera de los supuestos exceptuados. No aplica mayoría simple, consenso informal ni cuatro quintos. Cuatro quintos es una regla de otro contexto, art. 7.1 TUE.",
+    "huella": "38755e8bd95c4cd16315f91ed273d8ee81654a08f9f2f6bab1f1b7ce47049fa4"
+  },
+  {
+    "id": 4688,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el inicio del procedimiento formal de los contactos informales previos.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 258 | https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en?prefLang=es Comisión Europea, procedimiento formal | TFUE art. 258, párrafo primero, y Comisión Europea, Infringement procedure, Formal procedure, paso 1 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 | https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en?prefLang=es",
+    "revision1": "El emplazamiento solicita observaciones al Estado; siguen, si procede, el dictamen y la demanda. Ni la sentencia ni esos otros actos inician la fase.",
+    "revision2": "La primera inicia la fase formal al permitir observaciones al Estado. La sentencia pertenece a la fase judicial y ni la moción ni el dictamen del Tribunal de Cuentas abren el trámite. La Comisión puede investigar o dialogar antes de iniciar formalmente el procedimiento.",
+    "huella": "627fc76eb576358aba384cd4ef665555f0ce4841ec55e6dc9542522e76e38d9b"
+  },
+  {
+    "id": 4689,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores se sitúan en fases próximas y se excluye que la Comisión pueda dictar sentencia.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 258 | TFUE art. 258, párrafo primero, y Comisión Europea, Infringement procedure, Formal procedure, paso 2 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 | https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en?prefLang=es",
+    "revision1": "La Comisión emite el dictamen luego de dar oportunidad de observaciones; puede acudir después al Tribunal si el Estado no se ajusta al dictamen en plazo.",
+    "revision2": "La cuarta es el acto de la Comisión después de ofrecer observaciones. Una sentencia corresponde al Tribunal y las decisiones de expulsión y disolución no son trámites contemplados.",
+    "huella": "ac6990e78b4f402ee3b15468782927ca7481af43a7c069b63b2a6655e64bf444"
+  },
+  {
+    "id": 4690,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la institución que puede imponer la sanción pecuniaria de la que señala su cuantía.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TFUE, art. 260.2–3 | TFUE art. 260.2–3 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El Tribunal puede imponer suma a tanto alzado o multa coercitiva en los supuestos del 260.2 y 3. La Comisión indica la cuantía y el Consejo y el Tribunal de Cuentas no tienen esa competencia.",
+    "revision2": "La tercera es el órgano judicial que puede imponer la sanción. La Comisión indica importes, sin imponerlos directamente, y el Consejo Europeo y el Eurogrupo carecen de esta potestad.",
+    "huella": "12f7b01dad1b70508337ed4b1ae965e8826c5e5ff7fabcbcf33cf2727471c78d"
+  },
+  {
+    "id": 4691,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplean principios jurídicos próximos como alternativas.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, arts. 5.3–4 y 12.b; Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, arts. 6–7 | TUE arts. 5.3 y 12.b y Protocolo n.º 2, arts. 6–7 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "TUE 12.b y protocolo 2 circunscriben el control por dictamen motivado a subsidiariedad. La atribución, la proporcionalidad y la primacía no son objeto de ese mecanismo.",
+    "revision2": "La segunda es el criterio de los dictámenes motivados. Primacía, jerarquía entre Estados y rotación institucional no son objeto del control parlamentario descrito.",
+    "huella": "1cd70e7368fd981e2693c09c71a56c789c6cdd4a00c9d5732b31ce4b8d5d6437"
+  },
+  {
+    "id": 4692,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas distinguen proyectos propios y remitidos según su autor.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, arts. 3–4 | Protocolo n.º 2, arts. 3–4, y Protocolo n.º 1, art. 2 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Comisión y Parlamento transmiten sus proyectos y modificaciones; Consejo los de grupo de Estados, TJUE, BCE o BEI. Las otras opciones asignan al Consejo solo todos los propios, reservan todo a Comisión o confunden Consejo con Consejo Europeo.",
+    "revision2": "La primera identifica bien a las tres instituciones transmisoras. Comisión y Parlamento remiten sus propios proyectos; el Consejo transmite los de un grupo de Estados miembros, Tribunal de Justicia, BCE o BEI. Las opciones de remisión exclusiva por Comisión, gobiernos o Consejo Europeo son falsas.",
+    "huella": "d90839632730a0d192b40ecde091ccb05f574e8e8b0ec9f6f71f24e3b99ed34e"
+  },
+  {
+    "id": 4693,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija el comienzo del plazo y se mantienen cuatro alternativas cuantitativas.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 6 | Protocolo n.º 2, art. 6, párrafo primero | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Son ocho semanas desde la transmisión en lenguas oficiales; seis semanas, tres meses y seis meses quedan descartados por el artículo 6.",
+    "revision2": "La cuarta es el plazo de ocho semanas desde la transmisión en las lenguas oficiales de la Unión. Seis semanas y tres o seis meses no son de aplicación.",
+    "huella": "d1d1d39bfb7dd152519145735d14e84baa2ff4aef16edf7c7965d3950f76cd03"
+  },
+  {
+    "id": 4694,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el total por parlamento nacional antes del reparto entre cámaras.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 7.1 | Protocolo n.º 2, art. 7.1, párrafo segundo | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Cada parlamento dispone de dos votos. Uno solo corresponde a cada cámara en los bicamerales; tres y cuatro carecen de base normativa.",
+    "revision2": "La tercera asigna dos votos a cada parlamento nacional. Un voto corresponde a cada cámara en un sistema bicameral; tres y cuatro nunca se asignan por esta regla.",
+    "huella": "1349cd48ff06e2c86de282137a04a8acf2c70880a08a00d422ec76ffbec615e2"
+  },
+  {
+    "id": 4695,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el umbral mínimo general y se identifica la excepción.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 7.2; TFUE, art. 76 | Protocolo n.º 2, art. 7.2–3 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El artículo 7.2 fija un tercio con carácter general. Un cuarto se reserva a la base del artículo 76, una quinta parte es inferior y dos tercios superan el mínimo.",
+    "revision2": "La segunda es el umbral mínimo general de un tercio. Un quinto, dos tercios y unanimidad no son umbrales de esa figura; hay un cuarto en las iniciativas del art. 76 TFUE y mayoría simple en el mecanismo adicional del ordinario.",
+    "huella": "844186d5ea9a57449315fd0d1724995075c06fcefde38510b2268a689002686d"
+  },
+  {
+    "id": 4696,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pide el número exacto de votos, con 27 Estados como premisa.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, arts. 7.1 y 7.2 | Protocolo n.º 2, art. 7.1–3 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "27 por dos son 54, un tercio son 18. Catorce serían el mínimo de un cuarto, 27 la mitad y 28 la mayoría simple.",
+    "revision2": "La primera es exacta: 27 por 2 da 54 y 54 entre 3 da 18. Catorce es el entero mínimo para alcanzar un cuarto, 27 representa la mitad y 28 la mayoría simple. Los tres distractores evalúan errores cercanos.",
+    "huella": "5a761399efe4aca3c9cea6a3cdd14287a8bc933e4753b6382f08d39e30fc35d4"
+  },
+  {
+    "id": 4697,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrasta el reexamen obligatorio con el contenido de la decisión tras reexaminar.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 7.2 | Protocolo n.º 2, art. 7.2, párrafo tercero | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El autor puede mantener, modificar o retirar con motivación. Ni el retiro es obligatorio ni la modificación necesita que se abra un procedimiento distinto, y mantener sin motivación incumple el Protocolo.",
+    "revision2": "La cuarta enumera las tres decisiones motivadas disponibles para el autor. No se impone el retiro, no se produce la aprobación automática ni procede convertir el proyecto en tratado.",
+    "huella": "d40d45e68ddf7999d83f10344bfd0040f28ab298ad96ac404fb3473ff6f45414"
+  },
+  {
+    "id": 4698,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen los umbrales de reexamen general y de reexamen reforzado.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 7.2–3 | Protocolo n.º 2, art. 7.3, párrafo primero | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "La mayoría simple de votos atribuidos es el mínimo del art. 7.3; un tercio y un cuarto provienen de 7.2 y dos tercios no son el umbral mínimo.",
+    "revision2": "La tercera identifica el mínimo como mayoría simple de los votos atribuidos. El tercio es el umbral general del apartado 2 y no el adicional del 3. Dos tercios de los Estados emplea una base distinta y no se exige unanimidad.",
+    "huella": "64264d595e68ca90ad4803c576cea94046b39d278d208cb8d214323c0ac38d56"
+  },
+  {
+    "id": 4699,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado original permite tanto 28 como 36, pues ambas cifras superan la mitad de los 54 votos. Propuesta: «¿Cuál es el número mínimo de votos necesario para alcanzar la mayoría simple, si los parlamentos nacionales disponen en total de 54 votos?» Conserva la clave «28» y su posición.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 7.3 | Protocolo n.º 2, art. 7.1 y 3 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El artículo 7.3 fija al menos mayoría simple de todos los votos atribuidos. Veintiocho es el mínimo y treinta y seis también constituye mayoría; veintisiete es la mitad y dieciocho es un tercio.",
+    "revision2": "La segunda es el mínimo, 28, frente a una mitad de 27, un tercio de 18 y dos tercios de 36. En términos matemáticos 36 también constituye una mayoría simple por superar 27, por lo que la pregunta original, sin «mínimo», permite otra interpretación razonable.",
+    "huella": "28056d43707378d653d35d3b5e90f07be187dca8c2042cd7a3435f0ebb989ce1"
+  },
+  {
+    "id": 4700,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica cuándo y con qué mayoría puede detenerse el examen.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 2 | https://eur-lex.europa.eu/eli/treaty/tfeu_2016/pro_2/oj/spa EUR-Lex | https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18898 BOE, ratificación del Tratado de Lisboa, art. 7.3, letra b | Protocolo n.º 2, art. 7.3, párrafo segundo, letras a y b | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "Antes de finalizar primera lectura, si 55 % de miembros de Consejo o mayoría de votos emitidos en PE estima infracción, el examen no continúa. Adopción, devolución automática y consulta adicional no son efectos del 7.3.b.",
+    "revision2": "La primera equivale al efecto jurídico de desestimar la propuesta. Ni resulta aprobación automática, ni acto delegado, ni ratificación nacional. La decisión debe producirse antes de concluir primera lectura con el 55 % de los miembros del Consejo o mayoría de votos emitidos en el Parlamento.",
+    "huella": "66a6f5cd5c5572e2b69931530214c3d7d0a3fab13421fa367f46af613bc16e39"
+  },
+  {
+    "id": 4701,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen ámbitos materiales de la Unión.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, art. 12.c; TFUE, art. 70 | TUE art. 12.c y TFUE art. 70 | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El artículo 12.c remite a los mecanismos del artículo 70 en el espacio de libertad, seguridad y justicia. La política monetaria, política comercial y mercado interior no son ese ámbito.",
+    "revision2": "La cuarta es el ámbito al que remite el art. 12.c. Las políticas monetaria y comercial y la unión aduanera no son el objeto de esos mecanismos de evaluación.",
+    "huella": "37b82823db88c42006269cca935a23c1a937dd3706a20058da0d9d15e731b5a7"
+  },
+  {
+    "id": 4702,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el control político de Europol de la evaluación de Eurojust.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, art. 12.c; TFUE, arts. 85 y 88.2 | TUE art. 12.c y TFUE art. 88.2, párrafo segundo | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El control político conjunto con el Parlamento Europeo se refiere a Europol. Eurojust se evalúa; Frontex y la Fiscalía Europea no son los organismos citados en el art. 12.c.",
+    "revision2": "La tercera es la agencia sometida al control político mencionado. Eurojust se asocia a evaluación de actividades; BCE es institución y Euratom es una comunidad, por lo que son distractores alejados para una pregunta por una agencia.",
+    "huella": "bb16f1340052cd9558aeafab979beae3e5d29a22b97a94b0aa1f9a23e1a83d4d"
+  },
+  {
+    "id": 4703,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrasta con otras entidades del ámbito de cooperación judicial y policial.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, TUE, art. 12.c; TFUE, arts. 85.1 y 88.2 | TUE art. 12.c y TFUE art. 85.1, párrafo tercero | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015",
+    "revision1": "El art. 85.1 prevé participar en la evaluación de actividades de Eurojust. Europol está sujeto al control político, mientras que Fiscalía Europea y Frontex no son objeto de la evaluación citada en 12.c.",
+    "revision2": "La segunda designa el organismo cuyas actividades evalúan con participación parlamentaria. Eurogrupo, COREPER II y Tribunal de Cuentas no son objeto de esa previsión.",
+    "huella": "ed0a83e55cbd8c939da0be21d6819a5cda89bc5a8f5235b182f178d207e9c87f"
+  },
+  {
+    "id": 4704,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la conferencia y la periodicidad ordinaria conforme a sus directrices.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 1, art. 9 | https://www.senado.es/web/wcm/idc/groups/public/%40cta_rrii/documents/document/mdaw/mdix/~edisp/docestaticodirectrices.pdf#page=2 Senado, Directrices de Estocolmo, arts. 1 y 3 | TUE art. 12.f, Protocolo n.º 1, art. 9, y Senado de España, Conferencia de Presidentes de Parlamentos de la Unión Europea y del Parlamento Europeo | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 | https://www.senado.es/web/actividadparlamentaria/relacionesinternacionales/conferenciasasambleasinternacionales/detalleRI/index.html?id=CONFPTESPARLUEYPE",
+    "revision1": "El art. 3.1 establece una vez al año. La reunión ordinaria no es semestral, bienal ni se convoca por legislatura europea.",
+    "revision2": "La primera coincide con la periodicidad anual ordinaria descrita por el Senado desde 1999. Las demás frecuencias semanal, semestral obligatoria y quinquenal no corresponden. Ni el art. 12.f ni el protocolo fijan esa cadencia concreta.",
+    "huella": "9b69a663126036b523a27fe71a47453ea33a9060f2f7e6a262626b3a9302100d"
+  },
+  {
+    "id": 4705,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan como alternativas otros foros interparlamentarios de composición o ámbito distinto.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315#page=40 EUR-Lex, Protocolo n.º 1, arts. 9–10 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A52011XP0804%2801%29#page=3 EUR-Lex, Reglamento de la COSAC, apartados 2.1 y 3 | Protocolo n.º 1, art. 10, y Reglamento COSAC, apdos. 2.1, 2.3 y 3.1 (DOUE C 229, 4.8.2011) | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2016-70015 | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A52011XP0804%2801%29#page=2",
+    "revision1": "En COSAC participan los órganos especializados en asuntos de la Unión de parlamentos nacionales y la delegación del Parlamento Europeo. La de Presidentes reúne presidencias de cámaras; la PCSD y la de gobernanza tienen ámbitos específicos.",
+    "revision2": "La cuarta corresponde a la Conferencia de órganos especializados de los Parlamentos de la Unión. COREPER reúne representantes permanentes, ECOFIN es formación del Consejo y Eurogrupo reunión ministerial informal. Ninguna de las tres es conferencia interparlamentaria.",
+    "huella": "da91604401c306294e62a4dcf978f7358201a2f943490ca08937c9e2779c79d5"
+  }
+]
