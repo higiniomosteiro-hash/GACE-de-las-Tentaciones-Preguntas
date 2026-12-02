@@ -1,0 +1,402 @@
+[
+  {
+    "id": 4095,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula el criterio objetivo de onerosidad como contenido que el opositor debe localizar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2 (Ley 9/2017, art. 2)",
+    "revision1": "El art. 2 identifica los contratos onerosos sujetos y la remisión a subvencionados. El art. 1 establece la finalidad de la ley, el 3 delimita sujetos y el 4 establece el régimen de los excluidos.",
+    "revision2": "El art. 2 identifica los contratos onerosos celebrados por las entidades del art. 3 y los contratos subvencionados del art. 23. El 1 regula objeto y finalidad; el 3 los entes contratantes; el 4 los negocios excluidos.",
+    "huella": "ad922ad15c79dd1f381d382c2f9150ad43491463a0a4f48d03c5bf36af782bcc"
+  },
+  {
+    "id": 4096,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las tres categorías subjetivas y se evita confundir el ámbito de las entidades con el de los contratos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (Ley 9/2017, art. 3)",
+    "revision1": "El art. 3 define sector público, Administraciones Públicas y poderes adjudicadores. El 2 se refiere a contratos sujetos, el 4 a los negocios excluidos y el 1 al objeto y la finalidad.",
+    "revision2": "El art. 3 identifica los sujetos del sector público, las Administraciones públicas y los poderes adjudicadores. El 2 define el ámbito de los contratos; el 4 el régimen de los excluidos y el 1 el objeto y finalidad de la ley.",
+    "huella": "e11e4a6490b077f97cbf91c4645fd9afc788312a277865871c9709c4fdcf90fa"
+  },
+  {
+    "id": 4097,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la regla aplicable a negocios excluidos de la delimitación del ámbito objetivo y subjetivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4 (Ley 9/2017, art. 4)",
+    "revision1": "El art. 4 aplica normas especiales y usa los principios de la LCSP para dudas y lagunas. El 3 clasifica entidades, el 2 define contratos incluidos y el 1 formula el objeto y la finalidad.",
+    "revision2": "El art. 4 dispone que los negocios excluidos se rijan por sus normas especiales, con los principios de la ley como criterio para resolver dudas y lagunas. Los arts. 1, 2 y 3 regulan finalidad, alcance contractual y sujetos.",
+    "huella": "a505bce042afd402c8b1c6a1cd3c76c351ae1a15d09f010c2935f917976381f7"
+  },
+  {
+    "id": 4100,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se pregunta por la norma general de calificación de los cinco tipos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-4 (Ley 9/2017, art. 12)",
+    "revision1": "El art. 12 enuncia los tipos de la sección y remite los demás contratos al derecho aplicable. El 11 contiene exclusiones y el 13 y el 14 definen obras y concesión de obras.",
+    "revision2": "El art. 12 remite la calificación de los cinco tipos expresamente enumerados a las normas de la sección y los demás contratos a su régimen administrativo o privado. El 11 regula exclusiones; el 13 define obras y el 14 concesión de obras.",
+    "huella": "bb0c32c73f131263bb4ebae07470cb8b33d5f2698c9586dcc106b1505a75d0d8"
+  },
+  {
+    "id": 4101,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la posible redacción conjunta del proyecto para identificar el precepto de obras.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-5 (Ley 9/2017, art. 13)",
+    "revision1": "El art. 13.1.a) abarca ejecutar una obra con o sin redacción del proyecto y los trabajos del anexo I. El 12 es la regla de calificación, el 14 la concesión de obras y el 11 regula exclusiones.",
+    "revision2": "El art. 13 define la ejecución de obras, por sí sola o con redacción de proyecto, y remite al anexo I. El 12 fija la regla de calificación general; el 14 define la concesión de obras y el 11 negocios excluidos.",
+    "huella": "a99d804fc812b0ded3d5985b35a788bf5e0251fa3fe7b1c77546e1293765d3eb"
+  },
+  {
+    "id": 4102,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el derecho de explotación como elemento distintivo de la concesión de obras.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-6 (Ley 9/2017, art. 14)",
+    "revision1": "El art. 14 recoge el derecho a explotar la obra y la transferencia del riesgo operacional. El 13 define obras, el 15 concesión de servicios y el 12 la calificación general.",
+    "revision2": "El art. 14 distingue la concesión de obras por el derecho de explotación, eventualmente con precio, y por la transferencia del riesgo operacional. El 13 son obras, el 15 concesión de servicios y el 12 calificación general.",
+    "huella": "25b39b6b06af270f7ca9ec0fa9eb95464d4d5469bfee06510b7c7ab08932efaf"
+  },
+  {
+    "id": 4103,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica la gestión del servicio y la transferencia del riesgo que individualizan la figura.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-7 (Ley 9/2017, art. 15)",
+    "revision1": "El art. 15 atribuye la gestión onerosa de un servicio al concesionario y exige transferir el riesgo operacional. Los arts. 14, 16 y 13 definen concesión de obras, suministro y obras, respectivamente.",
+    "revision2": "El art. 15 define la encomienda onerosa de gestión de un servicio propio o de competencia del poder adjudicador, con el derecho a explotarlo y transferencia de riesgo operacional. El 14 trata concesión de obras, el 16 suministro y el 13 obras.",
+    "huella": "3afe6007c6f5f135ca01faeb083cb230c621869c4e2cde0b40954f91728b6ef0"
+  },
+  {
+    "id": 4104,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide localizar el precepto que incluye compra y arrendamiento financiero de bienes muebles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8 (Ley 9/2017, art. 16)",
+    "revision1": "El art. 16 define el suministro, el 15 la concesión de servicios, el 17 los servicios y el 14 la concesión de obras.",
+    "revision2": "El art. 16 define el suministro por adquisición, arrendamiento financiero o arrendamiento de productos o bienes muebles, entre otros. Los arts. 15, 17 y 14 regulan concesión de servicios, servicios y concesión de obras respectivamente.",
+    "huella": "3cab93a112c8114b5ba675b2fb965cd163bc9da5ebf7757cf90e4e3847b74a39"
+  },
+  {
+    "id": 4105,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la prestación de hacer que distingue el contrato de servicios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9 (Ley 9/2017, art. 17) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-7 (Ley 9/2017, art. 15.1 y 15.2)",
+    "revision1": "El art. 17 define servicios. Los arts. 16, 18 y 15 regulan suministro, contratos mixtos y concesión de servicios, respectivamente.",
+    "revision2": "El art. 17 define prestaciones de hacer para una actividad o resultado distinto de una obra o suministro. El 16 regula suministro, el 18 contratos mixtos y el 15 concesión de servicios. Debe conservarse la distinción con la concesión.",
+    "huella": "0b89b995301271d23f6d8ee1f4875f4c3c390a3882c660028769b81251ce55df"
+  },
+  {
+    "id": 4107,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa la delimitación general de los supuestos de regulación armonizada de los umbrales de cada tipo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19)",
+    "revision1": "El art. 19 determina las categorías y exclusiones generales. El art. 18 se refiere a los contratos mixtos, el 20 al umbral de obras y concesiones y el 17 a la definición de servicios.",
+    "revision2": "El art. 19 define en general la regulación armonizada, incluidas las exclusiones por objeto al margen del valor. El 20 sólo fija el umbral de obras y concesiones y los arts. 17 y 18 definen servicios y contratos mixtos.",
+    "huella": "d67319ebcdf4a171ad21107e88fef8f69aa5f6aa180f91f8e21f819a77f6be3f"
+  },
+  {
+    "id": 4108,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita la abreviatura SARA y se nombran explícitamente las dos concesiones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20)",
+    "revision1": "El art. 20 fija el umbral común de obras, concesión de obras y concesión de servicios. El 19 delimita en general, el 21 fija umbrales de suministro y el 18 define contratos mixtos.",
+    "revision2": "El art. 20 agrupa obras, concesión de obras y concesión de servicios con un umbral de valor estimado y regla para lotes. El 19 delimita en general; el 21 fija umbrales de suministro y el 18 define contratos mixtos.",
+    "huella": "f01e70973338860877d8117cbaaad0d7b6f8d291c00836161b8f668a114b62bc"
+  },
+  {
+    "id": 4109,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la singularidad de los suministros de defensa como dato jurídico relevante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21)",
+    "revision1": "El art. 21 regula el suministro con distintos umbrales según entidad y, en defensa, según productos del anexo II. El 20 se refiere a obras y concesiones, el 22 a servicios y el 19 a la delimitación general.",
+    "revision2": "El art. 21 fija los umbrales de suministro según el poder adjudicador y, para contratación de defensa, distingue productos. Los arts. 20 y 22 se refieren a obras y concesiones y a servicios, respectivamente. El 19 es general.",
+    "huella": "d8270ff5a63381cd36f86a98686d3c284935d3b0bb9ce4a8552e024aaed81fb5"
+  },
+  {
+    "id": 4110,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el umbral particular de los servicios del anexo IV sin introducir cuantías variables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22)",
+    "revision1": "El art. 22 establece los umbrales de servicios e incluye el de los del anexo IV. El 21 se refiere a suministros, el 23 a contratos subvencionados y el 20 a obras y concesiones.",
+    "revision2": "El art. 22 establece los umbrales de servicios e incluye uno específico para servicios sociales y otros servicios del anexo IV. El 21 trata suministro, el 23 los contratos subvencionados y el 20 obras y concesiones.",
+    "huella": "be60b683e882b991cff48adafdab4da2164c7c2f4dec3e1cb956dec871ad6a63"
+  },
+  {
+    "id": 4111,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se hace identificable el precepto por la subvención directa y su porcentaje, sin confundirlo con el umbral general de servicios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (Ley 9/2017, art. 23)",
+    "revision1": "El art. 23 exige subvención directa superior a la mitad y que se den las categorías y valores previstos. El 22 regula servicios, el 24 distingue los regímenes administrativo y privado y el 21 fija los umbrales de suministros.",
+    "revision2": "El art. 23 exige subvención directa superior al 50 % por un poder adjudicador, junto con la categoría y el umbral de obras o servicios. El 22 regula los umbrales de servicios, el 24 distingue régimen administrativo y privado y el 21 los suministros.",
+    "huella": "0b72c3fbf6baecd20b5e872c261ffb27dd4d845fd76503c810332db8119c2f2c"
+  },
+  {
+    "id": 4112,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el precepto común, que enuncia la dualidad de regímenes, de los artículos que desarrollan por separado los contratos administrativos y privados.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-6 (Ley 9/2017, art. 24) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26)",
+    "revision1": "El art. 24 establece que los contratos pueden someterse a derecho administrativo o privado. El 25 desarrolla los administrativos y los arts. 23 y 22 regulan contratos subvencionados y umbrales de servicios, respectivamente.",
+    "revision2": "El art. 24 enuncia que los contratos pueden regirse por Derecho administrativo o por Derecho privado. El 25 desarrolla el primer régimen en concreto, por lo que el enunciado general se puede hacer más preciso. El 22 trata umbrales de servicios y el 23 contratos subvencionados.",
+    "huella": "948b059f6e581c30ac4bfc862ea0dfbbba398c21947a7bcd56e75cdfd6d1a78d"
+  },
+  {
+    "id": 4113,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el carácter administrativo de contratos celebrados por Administraciones Públicas y su régimen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-6 (Ley 9/2017, art. 24) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26)",
+    "revision1": "El art. 25 delimita los contratos administrativos y el derecho aplicable. El 24 formula los dos regímenes en general, el 26 regula privados y el 23 los contratos subvencionados sujetos a regulación armonizada.",
+    "revision2": "El art. 25 enumera los contratos administrativos celebrados por Administración y regula sus fases. El 24 enuncia la dualidad general, el 26 define los privados y el 23 regula los subvencionados sujetos a regulación armonizada.",
+    "huella": "86494602b026538ae1bd74b891595aa9425dc84c9b23e033b2958ec221a6e822"
+  },
+  {
+    "id": 4114,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el régimen de contratos privados de su control jurisdiccional y de la categoría de administrativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1 a .4) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27)",
+    "revision1": "El art. 26 define los privados y diferencia su régimen por entidad y fase. El 25 regula administrativos, el 27 jurisdicción y el 24 distingue en general derecho administrativo y privado.",
+    "revision2": "El art. 26 define los contratos privados según el sujeto que contrata y establece normas por fase y tipo de entidad. El 25 define administrativos, el 27 distribuye jurisdicción y el 24 da regla general.",
+    "huella": "2f6d04fd7e1598ef623809ad3765a13ed3c05a337d56e1bd67decc2c721b8929"
+  },
+  {
+    "id": 4115,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se menciona la distribución entre los dos órdenes jurisdiccionales para distinguirla del régimen material.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27)",
+    "revision1": "El art. 27 distribuye competencia entre los órdenes contencioso-administrativo y civil. El 26 regula contratos privados, el 25 administrativos y el 29 su duración y ejecución.",
+    "revision2": "El art. 27 distribuye las cuestiones litigiosas entre contencioso-administrativo y civil. Ni el régimen de los contratos privados del 26 ni el de los administrativos del 25 sustituyen esa delimitación, y el 29 regula duración y prórrogas.",
+    "huella": "a4e7174f0e3b78f49a5fd53c0ea7139deeec8d7c2fffe74ccbef0b045ba8372e"
+  },
+  {
+    "id": 4116,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el requisito de prórroga expresa como contenido identificable del artículo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (Ley 9/2017, art. 29.1 y .2)",
+    "revision1": "El art. 29 regula duración y prórrogas e impide la prórroga por consentimiento tácito. El 27 distribuye jurisdicción, el 26 regula privados y el 25 administrativos.",
+    "revision2": "El art. 29 fija las reglas generales de duración, prórroga y ejecución y los límites por tipo. El 27 distribuye jurisdicción, el 26 se ocupa de contratos privados y el 25 de los administrativos.",
+    "huella": "56996a86c299a17644ce3983171d6b64013b90d49d72be011a04297e02f9c0ee"
+  },
+  {
+    "id": 4117,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el contenido mínimo del documento formalizado, salvo que las menciones ya consten en los pliegos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-7 (Ley 9/2017, art. 35.1)",
+    "revision1": "El art. 35 enumera menciones mínimas como identificación de las partes, objeto y tipo. El 37 regula el carácter formal, el 39 la nulidad y el 29 duración y prórroga.",
+    "revision2": "El art. 35 enumera menciones mínimas del documento que formaliza el contrato si no están en los pliegos. El 37 recoge carácter formal, el 39 nulidad y el 29 duración.",
+    "huella": "8bc7bf452d05d1308f8a6de5703a5d6dc4831e7d4de80f1d18e3266927fa4e5d"
+  },
+  {
+    "id": 4118,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conecta el carácter formal con la prohibición de contratar verbalmente y con la salvedad de emergencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-9 (Ley 9/2017, art. 37.1)",
+    "revision1": "El art. 37 prohíbe contratar verbalmente salvo si el contrato tiene carácter de emergencia. El 35 contiene menciones mínimas, el 39 causas de nulidad y el 44 recurso especial.",
+    "revision2": "El art. 37 prohíbe los contratos verbales salvo emergencia y regula formalización. El 35 se refiere a menciones mínimas, el 39 a nulidad y el 44 al recurso especial.",
+    "huella": "76d05f24360e8baf4c27c2c38567512f162d89685393e40dca803dfb9681508f"
+  },
+  {
+    "id": 4119,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el precepto de nulidad mediante su remisión a la Ley 39/2015 y sus causas contractuales propias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-11 (Ley 9/2017, art. 39.1 y .2)",
+    "revision1": "El art. 39 contiene la remisión general y enumera causas adicionales de nulidad. El 37 regula carácter formal, el 35 menciones mínimas y el 44 recurso especial.",
+    "revision2": "El art. 39 añade causas específicas de nulidad de derecho administrativo a las de la Ley 39/2015. El art. 37 regula forma, el 35 contenido mínimo y el 44 recurso especial, aunque este último permita impugnar ciertos actos por nulidad.",
+    "huella": "18c18c69e6f217b0e916412af71ead5169b06a3831d9768df83f2177906d58bf"
+  },
+  {
+    "id": 4120,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el alcance del recurso especial en determinados contratos, actos y documentos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-6 (Ley 9/2017, art. 44.1 y .2)",
+    "revision1": "El art. 44 enumera actos del recurso especial, entre ellos pliegos y acuerdos de adjudicación. El 39 regula nulidad, el 37 forma y el 35 contenido mínimo.",
+    "revision2": "El art. 44 precisa los contratos cubiertos y qué actos y decisiones pueden impugnarse por recurso especial. El art. 39 trata causas de nulidad, mientras 35 y 37 ordenan contenido y forma.",
+    "huella": "1bbf3fa0e94d61bd80568fe44bf476475b0e715135e493b366197d13eeb31347"
+  },
+  {
+    "id": 4121,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La rúbrica se pide de manera expresa y las cuatro opciones identifican artículos completos de la misma sección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-3 (Ley 9/2017, art. 61.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-4 (Ley 9/2017, art. 62) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5 (Ley 9/2017, art. 63) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-6 (Ley 9/2017, art. 64)",
+    "revision1": "El artículo 61 tiene por rúbrica «Competencia para contratar». El 64 previene corrupción y conflictos de intereses, el 62 trata del responsable y el 63 del perfil de contratante.",
+    "revision2": "La rúbrica «Competencia para contratar» corresponde al art. 61, que atribuye representación a los órganos de contratación y regula su delegación o desconcentración. Los arts. 62 a 64 se ocupan de responsable, perfil y conflictos de intereses.",
+    "huella": "4b14527a243e30b2c2753e12ee3f86e3ad9d678daa00bb983b73d2a1a78a8011"
+  },
+  {
+    "id": 4122,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores pasan a identificar apartados concretos, como la clave, para que el formato no resuelva la pregunta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-3 (Ley 9/2017, art. 61.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-4 (Ley 9/2017, art. 62.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5 (Ley 9/2017, art. 63.1)",
+    "revision1": "El art. 61.2 regula delegación y desconcentración. El 61.1 atribuye la representación, el 62.1 designa al responsable y el 63.1 regula la difusión del perfil.",
+    "revision2": "La delegación o desconcentración está en el 61.2. El 61.1 atribuye la representación, el 62 trata del responsable, el 63 del perfil y el 64 de conflictos. El formato revela la respuesta porque es la única alternativa presentada como apartado.",
+    "huella": "3318410c10f6e29f2138ad5afb4efd2e7973f3373d092676bda44ae6e3a4d0aa"
+  },
+  {
+    "id": 4123,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones ofrecen cuatro artículos completos y el enunciado se refiere a la función de supervisar la ejecución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-4 (Ley 9/2017, art. 62.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-3 (Ley 9/2017, art. 61) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5 (Ley 9/2017, art. 63) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-6 (Ley 9/2017, art. 64)",
+    "revision1": "El 62 exige designar al responsable y describe sus funciones. El 61 trata de competencia, el 63 del perfil y el 64 de integridad en la licitación.",
+    "revision2": "El art. 62 exige designar responsable y atribuye supervisión, decisiones e instrucciones dentro de sus facultades. El 61 y su apartado 2 regulan competencia y delegación y el 63 el perfil. El distractor 61.2 tiene nivel distinto y duplica el alcance del 61.",
+    "huella": "0e12d087c72eb59acf7f754e4ac19a468df33817cf6d69e255ca40a61a3b4078"
+  },
+  {
+    "id": 4125,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la obligación activa de integridad de la publicidad y del control de ejecución.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-6 (Ley 9/2017, art. 64.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5 (Ley 9/2017, art. 63) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-7 (Ley 9/2017, art. 65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-4 (Ley 9/2017, art. 62)",
+    "revision1": "El art. 64 exige combatir fraude, favoritismo y corrupción y prevenir, detectar y resolver conflictos. El 63 regula perfil, el 65 aptitud y el 62 al responsable.",
+    "revision2": "El art. 64 exige medidas contra fraude, favoritismo y corrupción y para prevenir, detectar y resolver conflictos de intereses. El 63 regula perfil, el 65 aptitud y el 62 responsable.",
+    "huella": "1c0a6f4fea7d04e02704872f09dcc2b6a6d2083f8d1db838cabc2d46032e1165"
+  },
+  {
+    "id": 4126,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan los criterios generales de aptitud para diferenciarlos de las reglas específicas sobre personas jurídicas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-7 (Ley 9/2017, art. 65.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-8 (Ley 9/2017, art. 66) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-6 (Ley 9/2017, art. 64) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5 (Ley 9/2017, art. 63)",
+    "revision1": "El artículo 65 establece capacidad, ausencia de prohibiciones y solvencia o clasificación cuando proceda. El 64 trata de conflictos de intereses, el 66 de personas jurídicas y el 63 del perfil.",
+    "revision2": "El art. 65 exige plena capacidad, ausencia de prohibiciones y solvencia o clasificación cuando proceda. El 66 trata requisitos de personas jurídicas, el 64 conflictos y el 63 perfil de contratante.",
+    "huella": "a3c80437912fba034d70e2f8c8cf2f6c1adaf4c0eaa9c9ca81d6b8f86ad990ce"
+  },
+  {
+    "id": 4127,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la correspondencia entre la prestación y el objeto propio de una persona jurídica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-8 (Ley 9/2017, art. 66.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-7 (Ley 9/2017, art. 65) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-6 (Ley 9/2017, art. 64) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5 (Ley 9/2017, art. 63)",
+    "revision1": "El art. 66 exige que las prestaciones comprendan fines, objeto o ámbito de actividad de la persona jurídica. El 65 regula las condiciones generales y los artículos 64 y 63 regulan integridad y perfil.",
+    "revision2": "El art. 66 vincula la adjudicación a fines, objeto o ámbito estatutario de la persona jurídica y contempla la sociedad futura para concesiones. El 65 regula aptitud general, el 64 conflictos y el 63 perfil.",
+    "huella": "0c80f39fed07b065f372df33135ffc7d691c64e53f7e6bb27aa61265d372a780"
+  },
+  {
+    "id": 4128,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la participación de uniones temporales antes de la formalización en escritura pública.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (Ley 9/2017, art. 69.1 y .3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-3 (Ley 9/2017, art. 71) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-8 (Ley 9/2017, art. 66) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-4 (Ley 9/2017, art. 72)",
+    "revision1": "El art. 69 regula las uniones de empresarios y permite licitar sin escritura pública previa. Los arts. 71, 66 y 72 regulan prohibiciones, personas jurídicas y apreciación y procedimiento, respectivamente.",
+    "revision2": "El art. 69 permite contratar a uniones constituidas temporalmente sin escritura pública previa a resultarle adjudicado el contrato, y fija solidaridad y representación. 71 y 72 tratan prohibiciones y apreciación y el 66 personas jurídicas.",
+    "huella": "e1a4d371433fed55e6693714bd52b400d3e039dc997bb9be4257e4c0c58100d0"
+  },
+  {
+    "id": 4129,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La rúbrica «Prohibiciones de contratar» corresponde al artículo 71, pero el enunciado no pregunta por la rúbrica ni por la enumeración de las causas. El artículo 72 también regula las prohibiciones al establecer cómo se aprecian y declaran. Como ambos figuran entre las alternativas, el verbo «regula» no identifica una única respuesta. Propuesta: «¿Qué artículo de la LCSP enumera las circunstancias que impiden contratar con las entidades del sector público previstas en su artículo 3?». Conservar la clave literal «Artículo 71» y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-3 (Ley 9/2017, art. 71) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-4 (Ley 9/2017, art. 72)",
+    "revision1": "El 71 es la rúbrica y la enumeración de prohibiciones. El 72 también las regula al determinar la apreciación, la competencia y el procedimiento. La pregunta no especifica ninguno de esos objetos. El 69 y el 74 pertenecen a uniones y solvencia.",
+    "revision2": "El art. 71 enumera los supuestos que impiden contratar. El 72 regula cómo se aprecian y declaran, el 69 las uniones y el 74 la solvencia. El verbo «regula» podía confundirse con el artículo procedimental contiguo.",
+    "huella": "af9486cbe1a0bca2217dc22a649d475cb18db02a77b7e541a5e30406430a9b2e"
+  },
+  {
+    "id": 4130,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por el modo de apreciar prohibiciones y por el procedimiento, no por el listado de causas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-4 (Ley 9/2017, art. 72.1 a .3) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-3 (Ley 9/2017, art. 71) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-6 (Ley 9/2017, art. 74) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-11 (Ley 9/2017, art. 69)",
+    "revision1": "El art. 72 regula la apreciación directa, la competencia y el procedimiento. El 71 enuncia circunstancias, el 74 regula exigencia de solvencia y el 69 la unión temporal.",
+    "revision2": "El art. 72 regula apreciación, competencia y procedimiento de las prohibiciones de contratar. El 71 enumera causas, el 74 exige solvencia y el 69 regula uniones de empresarios.",
+    "huella": "24f5b88d41202e1396314225341d04a414443147b4dc38195c8ebb0ae6e0f2fb"
+  },
+  {
+    "id": 4131,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisan la vinculación al objeto y la proporcionalidad de los requisitos de solvencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-6 (Ley 9/2017, art. 74.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-4 (Ley 9/2017, art. 72) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-3 (Ley 9/2017, art. 71) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (Ley 9/2017, art. 77)",
+    "revision1": "El art. 74 fija requisitos mínimos vinculados al contrato y proporcionales. El 72 trata de apreciación de prohibiciones, el 71 de sus causas y el 77 de clasificación.",
+    "revision2": "El art. 74 establece requisitos mínimos de solvencia y exige su vínculo y proporción con el objeto. El 77 regula cuándo se exige clasificación y su eficacia, el 72 apreciación de prohibiciones y el 71 sus causas.",
+    "huella": "fb50d0c974b99845299f3a4e42c0e880165882fe0de112c99eba3bf90ff8171c"
+  },
+  {
+    "id": 4132,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue cuándo es exigible la clasificación empresarial y cuándo acredita la solvencia de los criterios y de las decisiones de clasificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (Ley 9/2017, art. 77.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-11 (Ley 9/2017, art. 79) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-6 (Ley 9/2017, art. 74) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-2 (Ley 9/2017, art. 80)",
+    "revision1": "El art. 77 fija exigencia y efectos acreditativos. El 79 desarrolla criterios y condiciones, el 74 exigencia de solvencia y el 80 decisiones de clasificación.",
+    "revision2": "El art. 77 fija cuándo es obligatoria la clasificación y sus efectos de acreditación. El 79 contiene criterios y condiciones de clasificación, el 74 la exigencia general de solvencia y el 80 decisiones de clasificación.",
+    "huella": "741e3424d91dc48bbed8de55d398c3d4aea36f3b6838eb37fb419d11e865677f"
+  },
+  {
+    "id": 4133,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantean los datos que permiten localizar los criterios de solvencia y los grupos, subgrupos y categorías.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-11 (Ley 9/2017, art. 79.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-2 (Ley 9/2017, art. 80) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (Ley 9/2017, art. 77) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-4 (Ley 9/2017, art. 82)",
+    "revision1": "El art. 79 relaciona clasificación y solvencia, grupos por naturaleza y categorías por cuantía. El 80 trata de acuerdos, el 77 de exigencia y efectos y el 82 de vigencia y revisión.",
+    "revision2": "El art. 79 basa la clasificación en solvencia y distingue grupos y subgrupos por naturaleza y categorías por cuantía. El 80 trata acuerdos, el 77 exigencia y efectos y el 82 mantenimiento y revisión.",
+    "huella": "3314441b9c984e2d72e4542be353f66295f3d33e53ef6a7ee2c02086f2d8f05d"
+  },
+  {
+    "id": 4134,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se pregunta por la competencia para adoptar decisiones de clasificación y su eficacia general.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-2 (Ley 9/2017, art. 80.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-11 (Ley 9/2017, art. 79) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-4 (Ley 9/2017, art. 82) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9 (Ley 9/2017, art. 77)",
+    "revision1": "El art. 80 atribuye los acuerdos a las comisiones estatales y órganos autonómicos equivalentes. El 79 regula criterios, el 82 vigencia y revisión y el 77 exigencia y efectos acreditativos.",
+    "revision2": "El art. 80 regula quién adopta las decisiones, su eficacia, sus recursos y las clasificaciones divergentes. El 79 fija criterios y condiciones, el 82 vigencia y revisión, y el 77 exigencia y efectos.",
+    "huella": "dfee2bdde57d32a944959e1cd4fead277e6a9b75d3465f9fbd6d88f57fcdc47a"
+  },
+  {
+    "id": 4135,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el requisito de mantenimiento de las condiciones que dieron lugar a la clasificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-4 (Ley 9/2017, art. 82.1 y .2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-2 (Ley 9/2017, art. 80) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-11 (Ley 9/2017, art. 79) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-8 (Ley 9/2017, art. 86)",
+    "revision1": "El art. 82 regula la vigencia indefinida y la revisión. El 80 trata de acuerdos, el 79 criterios y el 86 medios de solvencia.",
+    "revision2": "El art. 82 prevé vigencia indefinida mientras se mantengan condiciones, con justificación anual de la solvencia económica y financiera y trienal de la técnica y profesional. El 80 regula decisiones, el 79 criterios y el 86 acreditación general de solvencia.",
+    "huella": "1b1d270832d73d03892b41cb8d013cb56ef288ee75e8b04936205e3a2d088602"
+  },
+  {
+    "id": 4136,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La rúbrica del artículo 86 identifica la regla común de acreditación de la solvencia. Los artículos 87, 88 y 89, también ofrecidos, regulan directamente medios para acreditar tipos concretos de solvencia. El enunciado pregunta qué artículo los regula, sin indicar que busca el régimen común ni pedir la rúbrica. Propuesta: «¿Qué artículo de la LCSP contiene la regla común para acreditar tanto la solvencia económica y financiera como la técnica o profesional mediante los documentos que determine el órgano de contratación?». Conservar la clave literal «Artículo 86» y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-8 (Ley 9/2017, art. 86.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-9 (Ley 9/2017, art. 87.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (Ley 9/2017, art. 88.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-11 (Ley 9/2017, art. 89.1)",
+    "revision1": "El art. 86 formula la regla general y remite a los medios de los arts. 87 a 91. El 87 regula medios económicos y financieros, el 88 los técnicos de obras y el 89 los técnicos de suministro. Las cuatro opciones pueden describirse como normas sobre medios de solvencia.",
+    "revision2": "El art. 86 contiene la regla común que remite a la documentación de los arts. 87 a 91. El 87 desarrolla solvencia económica y financiera y los arts. 88 y 89 técnica de obras y de suministro. La clave coincide con la rúbrica general, pero el alcance debe hacerse explícito porque los demás artículos también regulan medios específicos.",
+    "huella": "19ef7a04aa344561986340db89d5a4ec246b9c18c6a910c5a5284a61828721cb"
+  },
+  {
+    "id": 4137,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifican los medios específicos de solvencia económica y financiera, frente a la regla general y la solvencia técnica.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-9 (Ley 9/2017, art. 87.1.a) a c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-8 (Ley 9/2017, art. 86) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (Ley 9/2017, art. 88) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-11 (Ley 9/2017, art. 89)",
+    "revision1": "El art. 87 enumera los medios económicos y financieros. El 86 formula la regla general y los arts. 88 y 89 regulan solvencia técnica de obras y suministros.",
+    "revision2": "El art. 87 regula acreditación de solvencia económica y financiera mediante volumen de negocios, seguro profesional o patrimonio neto, entre otros. El 86 contiene las reglas comunes y los arts. 88 y 89 los medios técnicos de obras y de suministros.",
+    "huella": "a1bdd5b837686b65f1d06bc08b8e7076ebf1fa14b6cbc5e4f2e083f8407329c6"
+  },
+  {
+    "id": 4138,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la acreditación de obras anteriores como indicio específico de la solvencia técnica en este tipo contractual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-10 (Ley 9/2017, art. 88.1.a)) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-9 (Ley 9/2017, art. 87) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-11 (Ley 9/2017, art. 89) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a8-8 (Ley 9/2017, art. 86)",
+    "revision1": "El art. 88 permite acreditar solvencia técnica con relación de obras previas y certificados de buena ejecución. El 87 regula la financiera, el 89 técnica de suministro y el 86 los medios en general.",
+    "revision2": "El art. 88 recoge medios de solvencia técnica de obras, incluida relación de obras previas y certificados de buena ejecución. El 87 trata solvencia económica y financiera, el 89 técnica de suministro y el 86 la clase general de acreditación.",
+    "huella": "90be9f3b5fbeff48be78b9e8c458a09a2af0412f2990488ef567100f8587faf8"
+  }
+]

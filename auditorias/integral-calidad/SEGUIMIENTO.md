@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3314 de 4104** preguntas activas. Se han aprobado **3168**, bloqueado **146** y reescrito **2880**. Quedan **790** sin doble revisión consolidada.
+Doble revisión consolidada de **3354 de 4104** preguntas activas. Se han aprobado **3206**, bloqueado **148** y reescrito **2917**. Quedan **750** sin doble revisión consolidada.
 
-El registro contiene **88 lotes consolidados**. El último según la cola es el **088**, hasta el ID **3722**.
+El registro contiene **89 lotes consolidados**. El último según la cola es el **089**, hasta el ID **4138**.
 
-El primer lote pendiente de consolidación es el **089** (Identifica el artículo, Contratos del Sector Público) y comienza en el ID **4095**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **090** (Identifica el artículo, Contratos del Sector Público) y comienza en el ID **4139**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -20,7 +20,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [089](en-curso/089-segunda-lectura.json) | Segunda | 40 de 40 | 4138 | Lectura completa |
 | [090](en-curso/090-primera-lectura.json) | Primera | 30 de 30 | 4172 | Lectura completa |
 | [090](en-curso/090-segunda-lectura.json) | Segunda | 30 de 30 | 4172 | Lectura completa |
 | [091](en-curso/091-primera-lectura.json) | Primera | 10 de 40 | 4183 | ID 4184 |
@@ -45,7 +44,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 81 | 26 | 0 | 81 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 111 | 4 | 0 | 111 |
-| Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
+| Identifica el artículo · Contratos del Sector Público | 70 | 38 | 2 | 30 | 37 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
 | Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
 | Identifica el artículo · Global · Todas las normas | 33 | 0 | 0 | 33 | 0 |
@@ -143,6 +142,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [086](resultados/086.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 3608, 3609, 3610, 3611, 3612, 3613, 3614, 3615, 3616, 3617, 3619, 3620, 3621, 3622, 3623, 3625, 3626, 3627, 3628, 3629, 3630, 3631, 3632, 3633, 3634, 3635, 3636, 3637, 3638, 3639, 3640, 3641, 3642, 3643, 3644, 3645, 3646, 3647.
 - [087](resultados/087.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 3648, 3649, 3650, 3651, 3652, 3653, 3654, 3655, 3656, 3657, 3658, 3659, 3660, 3661, 3662, 3663, 3664, 3665, 3666, 3667, 3668, 3669, 3670, 3671, 3672, 3673, 3674, 3675, 3676, 3677, 3678, 3679, 3680, 3681, 3682, 3683, 3685, 3686, 3687.
 - [088](resultados/088.json) · 34 aprobadas, 1 bloqueadas, 34 reescritas. IDs reescritos 3688, 3689, 3690, 3691, 3692, 3693, 3694, 3695, 3696, 3697, 3698, 3699, 3700, 3701, 3702, 3703, 3704, 3705, 3706, 3707, 3708, 3709, 3710, 3711, 3712, 3713, 3714, 3715, 3716, 3717, 3718, 3720, 3721, 3722.
+- [089](resultados/089.json) · 38 aprobadas, 2 bloqueadas, 37 reescritas. IDs reescritos 4095, 4096, 4097, 4100, 4101, 4102, 4103, 4104, 4105, 4107, 4108, 4109, 4110, 4111, 4112, 4113, 4114, 4115, 4116, 4117, 4118, 4119, 4120, 4122, 4123, 4125, 4126, 4127, 4128, 4130, 4131, 4132, 4133, 4134, 4135, 4137, 4138.
 
 ## Preguntas bloqueadas
 
@@ -292,6 +292,8 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 3624. El enunciado acredita carácter administrativo por declaración legal. El fundamento 6 de la Resolución DGSJFP de 11/04/2022 incluye entre los especiales los declarados expresamente «así» por una ley. El Dictamen del Consejo de Estado 1116/2015 enumera por separado los declarados administrativos por ley y los que tienen naturaleza especial por el giro o la finalidad específica, sobre la misma fórmula después aprobada. La ley hipotética no declara el carácter especial y el enunciado no aporta otro criterio para afirmarlo con rigor. Propuesta conservando clave e índice: «Una Administración Pública celebra un contrato sujeto a la LCSP cuyo objeto no corresponde a los tipos del art. 25.1.a. Una ley sectorial lo declara administrativo y lo vincula al giro específico de la Administración contratante. ¿En qué categoría se encuadra?». Explicar la conexión con el giro específico y la aplicación preferente de las normas específicas. [Lote 086](resultados/086.json)
 - ID 3684. La frase «sin ejercicio de potestades públicas» solo descarta una parte de la excepción. Todavía puede discutirse una actuación de la concedente en ejercicio de una obligación administrativa derivada de la LCSP, supuesto contencioso. Por ejemplo, el artículo 274.2 prevé la audiencia del acreedor hipotecario antes de resolver por incumplimiento y el 276.a impone recabar certificación registral cuando haya cargas inscritas. Propuesta: «El concesionario de una obra y su banco litigan únicamente sobre las cuotas de un préstamo privado y no se impugna ninguna actuación de la Administración concedente». Mantener literal y posición de la clave. [Lote 087](resultados/087.json)
 - ID 3719. Bloqueo. La clave acierta en la naturaleza privada, pero atribuye conjuntamente los artículos 321 y 322 a la preparación y adjudicación. El artículo 321 regula la adjudicación y el 322 los efectos, la modificación y la extinción, además de la responsabilidad por defectos o errores en el supuesto específico del apartado 2. Propongo en la misma posición «Porque su contrato es privado y se rige por el artículo 321 para la adjudicación y el artículo 322 para los efectos, la modificación y la extinción». Cambiar el literal de la clave requiere autorización. [Lote 088](resultados/088.json)
+- ID 4129. La rúbrica «Prohibiciones de contratar» corresponde al artículo 71, pero el enunciado no pregunta por la rúbrica ni por la enumeración de las causas. El artículo 72 también regula las prohibiciones al establecer cómo se aprecian y declaran. Como ambos figuran entre las alternativas, el verbo «regula» no identifica una única respuesta. Propuesta: «¿Qué artículo de la LCSP enumera las circunstancias que impiden contratar con las entidades del sector público previstas en su artículo 3?». Conservar la clave literal «Artículo 71» y su posición. [Lote 089](resultados/089.json)
+- ID 4136. La rúbrica del artículo 86 identifica la regla común de acreditación de la solvencia. Los artículos 87, 88 y 89, también ofrecidos, regulan directamente medios para acreditar tipos concretos de solvencia. El enunciado pregunta qué artículo los regula, sin indicar que busca el régimen común ni pedir la rúbrica. Propuesta: «¿Qué artículo de la LCSP contiene la regla común para acreditar tanto la solvencia económica y financiera como la técnica o profesional mediante los documentos que determine el órgano de contratación?». Conservar la clave literal «Artículo 86» y su posición. [Lote 089](resultados/089.json)
 
 ## Fuentes consultadas
 
@@ -586,7 +588,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 857 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 897 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
 - [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
