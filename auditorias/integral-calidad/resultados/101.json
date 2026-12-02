@@ -1,0 +1,402 @@
+[
+  {
+    "id": 900074,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el límite emana de la Constitución y se comprueba la admisibilidad de los restantes tipos.",
+    "fuente": "BOE, Constitución Española, art. 62.i, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229; BOE, Ley de 18 de junio de 1870, arts. 1, 4 y 16, https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759",
+    "revision1": "La prohibición se limita al indulto general. La ley contempla el indulto de personas condenadas, el parcial y el sujeto a condiciones.",
+    "revision2": "Contrastadas las cuatro opciones. La prohibición de autorizar indultos generales se recoge en el art. 62.i. La ley de indulto contempla concesiones parciales, puede imponer condiciones y regula la gracia individual, que no está prohibida por este inciso.",
+    "huella": "a65ae76337ce2fba029902def03e22c9a670169622416f2d03f50a82ab12bc57"
+  },
+  {
+    "id": 900075,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el Alto Patronazgo constitucional y se mantienen cuatro categorías institucionales comparables.",
+    "fuente": "BOE, Constitución Española, art. 62.j, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+    "revision1": "El alto patronazgo expresamente atribuido al Rey recae sobre las Reales Academias. El apartado no lo atribuye sobre Cortes Generales, universidades ni colegios profesionales.",
+    "revision2": "Contrastadas las cuatro opciones. El Alto Patronazgo constitucional corresponde a las Reales Academias por 62.j. El texto no atribuye ese patronazgo sobre Cortes Generales, universidades públicas ni colegios profesionales.",
+    "huella": "b24f8a43116ebe2889abc7c0ec8368e847531cb17abc3fe0454890cbbea91756"
+  },
+  {
+    "id": 900076,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el órgano que otorga la autorización previa.",
+    "fuente": "BOE, Constitución Española, art. 63.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63",
+    "revision1": "La autorización corresponde a las Cortes Generales. El Congreso por sí solo, el Consejo de Defensa Nacional y el Consejo de Ministros no sustituyen esa intervención.",
+    "revision2": "Contrastadas las cuatro opciones. Las Cortes Generales deben autorizar previamente que el Rey declare la guerra o haga la paz, conforme a 63.3. No se asigna esa autorización al Congreso en exclusiva, al Consejo de Defensa Nacional ni al Consejo de Ministros.",
+    "huella": "6d16a515f5da80f70a5d95f54f6a2ea5aea73113021cdae2aa613f22fe46376d"
+  },
+  {
+    "id": 900077,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el supuesto a los representantes diplomáticos extranjeros en España.",
+    "fuente": "BOE, Constitución Española, art. 63.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63",
+    "revision1": "Los representantes foráneos están acreditados ante el Rey. El Presidente del Senado, el ministro competente y el Presidente del Gobierno no ocupan esa posición.",
+    "revision2": "Contrastadas las cuatro opciones. Los representantes extranjeros en España se acreditan ante el Rey por 63.1, no ante el Presidente del Senado, el ministro de Asuntos Exteriores ni el Presidente del Gobierno.",
+    "huella": "7ae7e1a777265809de209438b630adf94ae2ce15e9d6de4bf9219ff61dd0847f"
+  },
+  {
+    "id": 900078,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la atribución especial del refrendo, con un supuesto de investidura inequívoco.",
+    "fuente": "BOE, Constitución Española, arts. 64.1 y 99.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+    "revision1": "La propuesta de candidato corresponde al Rey con refrendo del Presidente del Congreso. Ni el ministro competente ni el Presidente del Gobierno saliente ni el Presidente del Senado sustituyen ese refrendo.",
+    "revision2": "Contrastadas las cuatro opciones. El Presidente del Congreso refrenda la propuesta de candidato presidencial conforme a 64.1. El ministro y el Presidente del Gobierno serían refrendantes ordinarios en sus casos, y el Presidente del Senado no recibe esta función.",
+    "huella": "e98b53fbdf8cf7953a4f1dfd63951d208c8e4a2c89fdd49e31c49bea872d456e"
+  },
+  {
+    "id": 900079,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el supuesto constitucional preciso de falta de investidura.",
+    "fuente": "BOE, Constitución Española, arts. 64.1 y 99.5, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+    "revision1": "A los dos meses desde la primera votación sin candidato que obtenga confianza, el refrendo es del Presidente del Congreso. El Consejo de Ministros y los presidentes del Senado y del Gobierno no refrendan esta disolución.",
+    "revision2": "Contrastadas las cuatro opciones. La disolución de ambas Cámaras del 99.5 se refrenda por el Presidente del Congreso conforme a 64.1. El Consejo de Ministros, el Presidente del Senado y el Presidente del Gobierno no sustituyen ese refrendo.",
+    "huella": "4390b9437a8992590eee5e972caaff7bf37801ed908ba2c3256f0100b2a3602c"
+  },
+  {
+    "id": 900080,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que la excepción constitucional abarca el nombramiento y relevo de personal civil y militar de la Casa.",
+    "fuente": "BOE, Constitución Española, arts. 56.3, 62.a, 62.b, 62.e y 65.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65",
+    "revision1": "El art. 65.2 exceptúa a los miembros de su Casa. Nombrar ministros, sancionar leyes y convocar elecciones requieren refrendo.",
+    "revision2": "Contrastadas las cuatro opciones. El único acto de las cuatro opciones expresamente exceptuado del refrendo es nombrar y relevar miembros civiles y militares de la Casa del Rey. Los nombramientos ministeriales, la sanción y la convocatoria electoral quedan bajo el régimen de refrendo del 56.3 y 64.",
+    "huella": "b10ff4b49718aba6dffb87e35560650ec36976171ab66a46598be1edf5f1cc08"
+  },
+  {
+    "id": 900081,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la pregunta sobre el origen de la cantidad global y se aclara su destino.",
+    "fuente": "BOE, Constitución Española, art. 65.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65",
+    "revision1": "Los Presupuestos del Estado soportan la cantidad global. Ni el Consejo de Estado ni el patrimonio del Congreso ni el presupuesto de la Unión Europea son el origen previsto.",
+    "revision2": "Contrastadas las cuatro opciones. La cantidad global procede de los Presupuestos del Estado por 65.1. Consejo de Estado, patrimonio del Congreso y presupuestos de la Unión Europea no son la fuente señalada.",
+    "huella": "d6e2b651c6c378e0f77b151dd117eeb982b78b575566837a322eeba91d7ab259"
+  },
+  {
+    "id": 900082,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la representación internacional de las competencias gubernamentales y presupuestarias.",
+    "fuente": "BOE, Constitución Española, arts. 56.1, 97 y 134.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134",
+    "revision1": "La representación internacional corresponde al Rey. El Gobierno dirige la Administración civil y militar y la política interior y exterior. Las Cortes Generales aprueban los Presupuestos.",
+    "revision2": "Contrastadas las cuatro opciones. El 56.1 atribuye la más alta representación estatal internacional al Rey. La dirección administrativa civil y militar y la política interior y exterior quedan en el art. 97 para el Gobierno, y el 134.1 reserva la aprobación presupuestaria a las Cortes Generales.",
+    "huella": "3edd1279efa3c46920e450f5d74ffcdaa4418472a4d2ff34a977d1d1b5e3f1bb"
+  },
+  {
+    "id": 900083,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presentan cuatro atribuciones paralelas de responsabilidad para el supuesto de un acto refrendado por un ministro.",
+    "fuente": "BOE, Constitución Española, arts. 56.3 y 64, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64",
+    "revision1": "La responsabilidad corresponde al ministro que refrenda. La inviolabilidad no elimina el refrendo, las Cortes no son responsables del acto y el Rey no responde solidariamente.",
+    "revision2": "Contrastadas las cuatro opciones. La responsabilidad del acto corresponde a la persona que lo refrenda, aquí el ministro competente. No la asumen siempre las Cortes, la inviolabilidad no elimina en general el refrendo y no genera responsabilidad solidaria del Rey.",
+    "huella": "f48f3d0770dddc440e730dcd9f36214c4f7a310e9d5dacfc89ad5b9f0b7e836d"
+  },
+  {
+    "id": 900084,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ajusta la interrogación a las opciones y se hace explícito el orden de los criterios.",
+    "fuente": "BOE, Constitución Española, arts. 57.1 y 57.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+    "revision1": "La hija del primogénito conserva la prioridad de su línea por representación. El grado del segundo hijo y su sexo no desplazan esa línea, y la provisión por las Cortes presupone la extinción de las líneas llamadas.",
+    "revision2": "Contrastadas las cuatro opciones. La hija del primogénito fallecido conserva preferencia por la línea anterior. La proximidad de grado y el sexo se comparan después del criterio de línea. La designación parlamentaria opera si se extinguen todas las líneas llamadas en Derecho, no en este supuesto.",
+    "huella": "6088907998031951423ff829fdbc6ee35308a46d4052b7b2570c4c95c28355d6"
+  },
+  {
+    "id": 900085,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se mantienen un caso de aplicación y distractores con reglas sucesorias alternativas.",
+    "fuente": "BOE, Constitución Española, arts. 57.1 y 57.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+    "revision1": "En la misma línea y grado se prefiere al hijo por ser varón. La edad solo se aplica dentro del mismo sexo, y las Cortes no eligen si subsisten líneas sucesorias.",
+    "revision2": "Contrastadas las cuatro opciones. En el mismo grado y dentro de la comparación prevista, el varón precede a la mujer; el hijo menor resulta preferente. No existe prioridad de edad entre sexos distintos ni se requiere elección de las Cortes.",
+    "huella": "29569f3887002647eec3893479507a5c9a9ee59c35369e991db7ad667a7a7422"
+  },
+  {
+    "id": 900086,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se igualan las opciones con criterios comparables para evaluar el orden en que deben aplicarse.",
+    "fuente": "BOE, Constitución Española, art. 57.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+    "revision1": "La prioridad se determina por línea, grado, sexo y edad. Los distractores anteponen el grado a la línea, anteponen el sexo al grado o anteponen la edad al sexo.",
+    "revision2": "Contrastadas las cuatro opciones. El orden constitucional es línea anterior, grado más próximo dentro de la línea, varón en el mismo grado y mayor edad a igualdad de sexo. Las tres alternativas invierten criterios, eligen líneas o grados menos próximos o anteponen el sexo a la línea.",
+    "huella": "e4c8ef0af1ebadd141b9de95983bb80c5db9171064501edfa6c1273dca413c24"
+  },
+  {
+    "id": 900087,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la titularidad de la dignidad, el juramento y el eventual ejercicio de la Regencia.",
+    "fuente": "BOE, Constitución Española, arts. 57.2, 59 y 61.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61",
+    "revision1": "La dignidad nace con el nacimiento o el llamamiento. El juramento tiene lugar al llegar a la mayoría de edad y ni la ley orgánica de nombramiento ni un reconocimiento de capacidad por las Cortes son condiciones del título.",
+    "revision2": "Contrastadas las cuatro opciones. La dignidad de Príncipe de Asturias corresponde desde el nacimiento o desde el hecho del llamamiento. El juramento de mayoría de edad es del art. 61.2, y no exige ley orgánica individual ni reconocimiento de capacidad para la Regencia.",
+    "huella": "0e565f1d070242a785d7487e083227904bb5d2d0e8c36fd6597c4fbf8bcf2c59"
+  },
+  {
+    "id": 900088,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula de modo directo qué afirmación contradice el artículo 57 y se explica el ámbito de la reserva de ley orgánica y de la intervención de las Cortes.",
+    "fuente": "BOE, Constitución Española, arts. 57.3 y 57.5, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+    "revision1": "Las Cortes proveen a la sucesión al extinguirse las líneas llamadas. Renuncias y abdicaciones se resuelven por ley orgánica, como las dudas de hecho y de derecho, de modo que el decreto del Rey es el único error.",
+    "revision2": "Contrastadas las cuatro opciones. Solo la afirmación que encomienda las dudas de hecho a un decreto del Rey contradice la Constitución. La sucesión agotadas las líneas corresponde a las Cortes, y las renuncias y abdicaciones a ley orgánica, como las dudas de hecho y de derecho.",
+    "huella": "59f5bce67b86062d1c5aa6a5745ce53d4e4e581d2474efb94ddd254af9a1937a"
+  },
+  {
+    "id": 900089,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen dos respuestas afirmativas y dos negativas. Las alternativas distinguen la reserva de ley orgánica de la exigencia de prohibición expresa de ambas instituciones.",
+    "fuente": "BOE, Constitución Española, art. 57.4, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+    "revision1": "Solo la doble prohibición expresa produce la exclusión de la persona y sus descendientes. Comunicar el acto al Congreso no sustituye la segunda prohibición y tampoco basta el veto del Rey.",
+    "revision2": "Contrastadas las cuatro opciones. La exclusión requiere prohibición expresa tanto del Rey como de las Cortes Generales. Comunicar la del Rey al Congreso no la suple y tampoco basta la prohibición unilateral. Si se cumple el supuesto, quedan excluidos la persona y sus descendientes, no solo estos.",
+    "huella": "814218e6c083e73cb48cbdb2f07a8a01b3ca713ef700a3ada81ebc785fe5b33c"
+  },
+  {
+    "id": 900090,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige el sujeto de la exigencia y se conserva la referencia a la votación final.",
+    "fuente": "BOE, Constitución Española, arts. 57.5 y 81.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81",
+    "revision1": "Resolver la renuncia requiere ley orgánica y el Congreso la aprueba en votación final por mayoría absoluta. No bastan la simple ni procede exigir tres quintos o dos tercios.",
+    "revision2": "Contrastadas las cuatro opciones. La renuncia se resuelve por ley orgánica conforme a 57.5. La aprobación exige mayoría absoluta del Congreso en la votación final sobre el conjunto, no tres quintos, mayoría simple ni dos tercios.",
+    "huella": "ee1ff65a62841be7c95213cd9297ca6da1a1a5819a4664c01b0811fb8f54b005"
+  },
+  {
+    "id": 900091,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene un supuesto delimitado y se explica el alcance común a los dos tipos de consorte.",
+    "fuente": "BOE, Constitución Española, arts. 58 y 59, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a58 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59",
+    "revision1": "El art. 58 solo permite asumir funciones constitucionales conforme a las normas de Regencia. No bastan refrendo ministerial, ausencia territorial o delegación regia.",
+    "revision2": "Contrastadas las cuatro opciones. Por 58 la consorte no asume funciones constitucionales por esa condición, sin perjuicio de la Regencia. No bastan el refrendo de un ministro, cualquier ausencia del Rey del país ni delegación regia.",
+    "huella": "fe438749aecfcd5211611ba48860f543443a8daa1355d75c2814c10699ccf2b6"
+  },
+  {
+    "id": 900092,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la prioridad de sucesión de la mera edad y se incorpora el requisito de nacionalidad de la Regencia.",
+    "fuente": "BOE, Constitución Española, arts. 59.1 y 60.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60",
+    "revision1": "Entra inmediatamente el pariente adulto más próximo a la sucesión. El tutor testamentario no lo es por su cargo, el Gobierno no designa al regente y la mayor edad relativa no modifica el orden de sucesión.",
+    "revision2": "Contrastadas las cuatro opciones. A falta de padre y madre, asume la Regencia el pariente mayor de edad más próximo a suceder con arreglo al orden constitucional. No corresponde necesariamente al tutor testamentario, al Gobierno por real decreto o al pariente de mayor edad cualquiera que sea su posición.",
+    "huella": "04509c11c577ec3982ea3416552d5281917ad3e1c2882aa7ce99ee4df16098eb"
+  },
+  {
+    "id": 900093,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplea la denominación completa del órgano que reconoce la imposibilidad del Rey.",
+    "fuente": "BOE, Constitución Española, arts. 59.1 a 59.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59",
+    "revision1": "El apartado 2 remite al 1 hasta la mayoría de edad del heredero. Ni el heredero menor ni el Presidente del Congreso asumen la función, y la regencia de tres personas no resulta obligatoria.",
+    "revision2": "Contrastadas las cuatro opciones. Reconocida la inhabilitación del Rey por las Cortes y siendo menor el Príncipe heredero, procede la regla supletoria del 59.1 hasta su mayoría. No se impone regencia de tres personas hasta el fallecimiento, no se atribuye al Presidente del Congreso ni puede asumirla el heredero menor.",
+    "huella": "9e6e4ebfff54a285dd8ee1610e1258777ebdaa25984255038b1ac96d0f38331b"
+  },
+  {
+    "id": 900094,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva un supuesto de composición subsidiaria con un único nombramiento válido.",
+    "fuente": "BOE, Constitución Española, art. 59.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59",
+    "revision1": "Las Cortes Generales pueden nombrar una Regencia de una, tres o cinco personas. Cuatro no es válido y ni el Gobierno ni el Congreso por sí solo son el órgano competente.",
+    "revision2": "Contrastadas las cuatro opciones. Si falta regente constitucional, las Cortes Generales pueden nombrar una Regencia de cinco personas. Una de cuatro no es válida; el Gobierno carece de competencia y dos miembros no son número permitido, además de no corresponder al Congreso por sí solo.",
+    "huella": "4a51df170a005cd706e5961b8ef90fb6beba7fba959c97bbfe9368c78017c251"
+  },
+  {
+    "id": 900095,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La consigna incluye expresamente tanto los requisitos personales como la forma de ejercer la Regencia.",
+    "fuente": "BOE, Constitución Española, arts. 59.4, 59.5 y 60.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60",
+    "revision1": "La Regencia requiere nacionalidad española y mayoría de edad y se ejerce en nombre del Rey. La nacionalidad española de nacimiento se exige para la tutela testamentaria.",
+    "revision2": "Contrastadas las cuatro opciones. Se exige nacionalidad española y mayoría de edad por 59.4, y que se actúe siempre en nombre del Rey por 59.5. La nacionalidad española de nacimiento no es requisito para la Regencia, aunque sí para el tutor testamentario.",
+    "huella": "631c7888e7df8c62bcec54be0cc6ad3981dd36c01660d9e21ecfd523aec6bb97"
+  },
+  {
+    "id": 900096,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se mantiene un caso que distingue las exigencias de la tutela testamentaria y la Regencia.",
+    "fuente": "BOE, Constitución Española, arts. 59.4 y 60.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229; BOE, Código Civil, arts. 17 y 21.2, https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60",
+    "revision1": "La nacionalidad adquirida por residencia no es de nacimiento. La mera nacionalidad basta para la Regencia, pero no para el tutor testamentario. El reconocimiento parlamentario no subsana el requisito ni se exige parentesco al designado en testamento.",
+    "revision2": "Contrastadas las cuatro opciones. La adquisición de nacionalidad por residencia del supuesto no satisface la exigencia de ser español de nacimiento del tutor testamentario. Ser solo español y mayor no basta, el reconocimiento parlamentario no dispensa el requisito y la tutela testamentaria no se limita a ascendientes.",
+    "huella": "ba36c22c9fcac3d261bd2ef12ac362749f22fbb341bce9d8a9767c194c7dab6e"
+  },
+  {
+    "id": 900097,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita la falta de nombramiento testamentario para situar la tutela del progenitor viudo.",
+    "fuente": "BOE, Constitución Española, arts. 59.1 y 60.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60",
+    "revision1": "La viudedad condiciona la tutela del progenitor a falta de tutor testamentario. No condiciona la Regencia y se descartan las opciones que igualan los requisitos o los atribuyen en sentido inverso.",
+    "revision2": "Contrastadas las cuatro opciones. El 60.1 exige que el padre o la madre permanezcan viudos para la tutela legítima. El 59.1 no exige viudedad para la Regencia, por lo que las alternativas que equiparan la regla o la invierten son falsas.",
+    "huella": "3a226e9b3f69c64fd15621ad33dbde3bd0533c490c70fca3844a6f9672af8fbc"
+  },
+  {
+    "id": 900098,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado separa la habilitación para acumular cargos de los requisitos de cada uno de ellos.",
+    "fuente": "BOE, Constitución Española, art. 60.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60",
+    "revision1": "La abuela es ascendiente directa y entra en la excepción. Hermano y tío son parientes en línea colateral y el nombramiento por las Cortes no habilita a cualquier persona para acumular los cargos.",
+    "revision2": "Contrastadas las cuatro opciones. La abuela es ascendiente directa y puede acumular los cargos si reúne los restantes requisitos. Ni hermano ni tío son ascendientes directos, y el nombramiento por las Cortes no amplía la excepción a cualquier persona.",
+    "huella": "89fd7acc88859f207e0ca1f067fb76cc51b94fc0fbc04d9441f13f01d6cbbd4d"
+  },
+  {
+    "id": 900099,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conservan los contrastes con Regencia, parentesco y mandato parlamentario.",
+    "fuente": "BOE, Constitución Española, arts. 59 y 60, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60",
+    "revision1": "El art. 60.2 impide cualquier cargo o representación política, incluido el mandato de diputado; las Cortes no pueden dispensarlo. La tutela no termina por cesar la Regencia ni queda reservada a familiares reales.",
+    "revision2": "Contrastadas las cuatro opciones. La tutela es incompatible con cualquier cargo o representación política conforme a 60.2. Su cese no depende necesariamente de la Regencia, la autorización parlamentaria no habilita simultanearla con ser diputado y no se exige siempre pertenecer a la Familia Real.",
+    "huella": "4ff70ba274e9a1b84694f9dec7ae9bf952b15ff9be37636af21d7f4bdb58b1ed"
+  },
+  {
+    "id": 900100,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formulan alternativas con dos titulares para evitar que la opción correcta destaque por su estructura.",
+    "fuente": "BOE, Constitución Española, art. 61.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61",
+    "revision1": "El juramento incluye los derechos de ciudadanos y Comunidades Autónomas. No sustituye a estas por Cortes ni municipios ni restringe los ciudadanos a residentes en España.",
+    "revision2": "Contrastadas las cuatro opciones. El Rey jura respetar los derechos de los ciudadanos y de las comunidades autónomas, conforme a 61.1. La fórmula no se limita a determinados artículos, a nacionales residentes ni a derechos exclusivos de las Cortes.",
+    "huella": "b17a6540e66b02a38e48d5aaf52793896e651bf0e88836bfa804d5cb8073402f"
+  },
+  {
+    "id": 900101,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones relacionan la dignidad, la edad o la Regencia con el momento del juramento.",
+    "fuente": "BOE, Constitución Española, arts. 57.2, 59.2 y 61.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61",
+    "revision1": "La dignidad nace con el nacimiento o llamamiento y el juramento se presta a la mayoría de edad. Ni asumir la Regencia ni prestar juramento son requisitos de adquisición del título.",
+    "revision2": "Contrastadas las cuatro opciones. La dignidad puede corresponder antes de la mayoría por 57.2, y el heredero jura al alcanzarla por 61.2. No es un juramento desde el nacimiento, no se limita al acceso a la Regencia y no constituye la dignidad.",
+    "huella": "e651052a08319c52da46c508c4b2a174a1806473f0b15b21fba6332e2f939a29"
+  },
+  {
+    "id": 900102,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan plazos y actuaciones del mismo trámite constitucional.",
+    "fuente": "BOE, Constitución Española, arts. 62.a y 91, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91",
+    "revision1": "El Rey sanciona en quince días, promulga y ordena publicación inmediata. No dispone de veinte o treinta días ni devuelve la ley a las Cortes u omite la promulgación.",
+    "revision2": "Contrastadas las cuatro opciones. El Rey debe sancionar en quince días, promulgar y ordenar publicación inmediata, por los arts. 62.a y 91. No se dispone nueva votación por discrepancia, publicación de leyes orgánicas sin sanción ni plazo de treinta días o devolución.",
+    "huella": "609ac7eac6177a23a409a264088e1c39067d677729fa9ad41393d72b8adbba49"
+  },
+  {
+    "id": 900103,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones comparan de manera homogénea titulares del refrendo en los dos supuestos.",
+    "fuente": "BOE, Constitución Española, arts. 64.1, 99.5 y 115.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115 | https://www.boe.es/buscar/doc.php?id=BOE-A-2019-13558 | https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12663",
+    "revision1": "La disolución por falta de investidura la refrenda el Presidente del Congreso. La propuesta de disolución anticipada se hace bajo responsabilidad del Presidente del Gobierno y el refrendo sigue la regla general.",
+    "revision2": "Contrastadas las cuatro opciones. El 99.5 se refrenda por el Presidente del Congreso, conforme a 64.1 y el propio 99.5. La disolución del 115.1 se propone bajo la responsabilidad del Presidente del Gobierno y la refrenda este. Se descartan inversión y atribución de ambos refrendos a uno de ellos.",
+    "huella": "f5f03d3525a5b7a55e59f27cb10a94520d5250d614c355e467ace93951b95c11"
+  },
+  {
+    "id": 900104,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva un supuesto de iniciativa con cuatro titulares alternativos.",
+    "fuente": "BOE, Constitución Española, art. 115.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115",
+    "revision1": "La iniciativa es del Presidente del Gobierno bajo su exclusiva responsabilidad y previa deliberación del Consejo de Ministros. El Rey decreta la disolución y no la propone. Ni la unanimidad del Consejo ni una autorización del Senado atribuyen iniciativa a los demás órganos.",
+    "revision2": "Contrastadas las cuatro opciones. Propone la disolución el Presidente del Gobierno, previa deliberación del Consejo de Ministros y bajo su exclusiva responsabilidad. No la propone el Rey, el Consejo por unanimidad ni el Presidente del Congreso.",
+    "huella": "421749603e6bffe194d87d5a14b5cbd9f99c4cd32b3b212b116e0d75eff29294"
+  },
+  {
+    "id": 900105,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equipara la estructura de las alternativas para que todas indiquen quién consulta, a quién y por qué cauce propone.",
+    "fuente": "BOE, Constitución Española, arts. 64.1 y 99.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+    "revision1": "La consulta corresponde al Rey, se realiza con representantes designados por los grupos con representación parlamentaria y la propuesta se canaliza a través del Presidente del Congreso. Son erróneos la consulta reservada a senadores, el cauce gubernamental y la iniciativa del Presidente del Congreso.",
+    "revision2": "Contrastadas las cuatro opciones. El Rey consulta a representantes designados por los grupos políticos con representación parlamentaria y propone por conducto del Presidente del Congreso. Ni el Consejo de Ministros propone, ni se consultan solo grupos del Senado, ni el Presidente del Congreso elige sin intervención del Rey.",
+    "huella": "82537ecae1d1d03778483d20869179d45e0c27f5e3af652e60fde161150b3e6c"
+  },
+  {
+    "id": 900106,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la secuencia del artículo 92.2 CE de la mayoría establecida por el artículo 6 de la Ley Orgánica 2/1980 y se comparan las mismas fases en las cuatro opciones.",
+    "fuente": "BOE, Constitución Española, arts. 62.c y 92.1 a 92.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229; BOE, Ley Orgánica 2/1980, art. 6.1, https://www.boe.es/buscar/act.php?id=BOE-A-1980-1564 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 | https://www.boe.es/buscar/act.php?id=BOE-A-1980-1564#asexto",
+    "revision1": "La propuesta parte del Presidente del Gobierno, el Congreso la autoriza por mayoría absoluta y convoca el Rey. El Senado no autoriza, el Presidente del Congreso no propone y la mayoría simple no basta.",
+    "revision2": "Contrastadas las cuatro opciones. El Rey convoca a propuesta del Presidente del Gobierno, y el Congreso autoriza por mayoría absoluta. Las otras opciones asignan al Congreso, al Senado, a las Cortes o al Consejo de Ministros funciones que no encajan en esa secuencia.",
+    "huella": "8b58288393dc0135641ff05d1ab44981ae791d7cd55f25260be8b0b5f642cf8f"
+  },
+  {
+    "id": 900107,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta individualiza el cometido del Rey en los decretos y lo distingue de competencias próximas.",
+    "fuente": "BOE, Constitución Española, arts. 62.f, 72.1, 88 y 97, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97",
+    "revision1": "El Rey expide los decretos ya acordados. Los proyectos gubernamentales se aprueban en Consejo de Ministros, los reglamentos de las Cámaras los establecen ellas y el artículo 62.f no permite aprobar decretos por iniciativa del Rey.",
+    "revision2": "Contrastadas las cuatro opciones. El 62.f atribuye al Rey la expedición de los decretos acordados en Consejo de Ministros. No le atribuye elaborar proyectos del Gobierno, dictar reglamentos parlamentarios ni aprobar decretos gubernamentales por iniciativa propia.",
+    "huella": "82c21bb218b9403839b11ade60f65648ee24b7969e12786c785ecfad663b49ab"
+  },
+  {
+    "id": 900108,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva la condición de petición gubernamental, con opciones que ofrecen otras intervenciones institucionales.",
+    "fuente": "BOE, Constitución Española, art. 62.g, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+    "revision1": "El Rey puede presidir la sesión a efectos informativos cuando lo estime oportuno y a petición del Presidente del Gobierno. No se requiere autorización del Congreso, votación ministerial ni solicitud del Presidente del Senado.",
+    "revision2": "Contrastadas las cuatro opciones. El 62.g contempla la presidencia regia de sesiones del Consejo de Ministros con finalidad informativa cuando el Rey lo estime oportuno, a petición del Presidente del Gobierno. No requiere votación del Congreso, mayoría ministerial ni solicitud del Senado.",
+    "huella": "92c8babf0dc002ce9cc624e320a25418be9f222339c12b9e1905fe1461f2065e"
+  },
+  {
+    "id": 900109,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se simplifica la pregunta y se mantienen cuatro atribuciones constitucionales expresas.",
+    "fuente": "BOE, Constitución Española, arts. 62.h y 97, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97",
+    "revision1": "El mando supremo de las Fuerzas Armadas corresponde al Rey. La potestad reglamentaria, la dirección de la Administración militar y la de la defensa del Estado son del Gobierno.",
+    "revision2": "Contrastadas las cuatro opciones. El mando supremo de las Fuerzas Armadas se atribuye al Rey por 62.h. Las otras opciones, potestad reglamentaria, dirección de la Administración militar y dirección de la defensa del Estado, corresponden al Gobierno por 97.",
+    "huella": "db5764daf6ccd3fd65fcad05028ad7aecf3a26ea425236c9ffac4b680fcbff5e"
+  },
+  {
+    "id": 900110,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores plantean diferentes alcances del límite a la gracia en el mismo supuesto.",
+    "fuente": "BOE, Constitución Española, arts. 62.i y 102.1 a 102.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102",
+    "revision1": "El art. 102.3 excluye toda la responsabilidad criminal del artículo. La exclusión no se limita a la traición, no diferencia entre Presidente y ministros y no admite autorización parlamentaria.",
+    "revision2": "Contrastadas las cuatro opciones. El 102.3 impide aplicar la prerrogativa de gracia a cualquiera de los supuestos del artículo 102, sin restringir la regla a traición. El 62.i sujeta el ejercicio a la ley y prohíbe que se autoricen indultos generales; el Senado no levanta esas restricciones.",
+    "huella": "1b86ac96a4200ce98cdc9d1f9d122f97bda69b8ff402797bc7fa4193fdd7a07f"
+  },
+  {
+    "id": 900111,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la manifestación del consentimiento y las autorizaciones y controles previstos para ciertos tratados.",
+    "fuente": "BOE, Constitución Española, arts. 63.2, 81.2 y 93 a 95, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95",
+    "revision1": "El Rey manifiesta el consentimiento del Estado. El control de contradicción corresponde al Tribunal Constitucional, la atribución de competencias se autoriza por ley orgánica y el Rey no aprueba esa ley por sí solo.",
+    "revision2": "Contrastadas las cuatro opciones. El Rey manifiesta el consentimiento del Estado para obligarse por tratados según el 63.2. La atribución del ejercicio de competencias requiere ley orgánica conforme al 93, ciertos tratados requieren autorización parlamentaria por 94 y la contradicción constitucional se trata en 95, no se resuelve en exclusiva por el Rey.",
+    "huella": "76a78e0a3b3afc2c3ad5bbed9cdc6c081bc8dac71803b4f5c1810b4599bade10"
+  },
+  {
+    "id": 900112,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado identifica el carácter militar y centra las opciones en el requisito previo al consentimiento.",
+    "fuente": "BOE, Constitución Española, arts. 63.2, 94.1.b y 95.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94",
+    "revision1": "La autorización previa de las Cortes se exige en los tratados de carácter militar. No la sustituyen un decreto legislativo ni la autorización ministerial. El Tribunal Constitucional no autoriza todos esos tratados.",
+    "revision2": "Contrastadas las cuatro opciones. Los tratados militares requieren autorización previa de las Cortes Generales por 94.1.b. No se exige decreto legislativo regio, autorización exclusiva del Ministro de Defensa ni autorización del Tribunal Constitucional en todos los casos.",
+    "huella": "e00d6ada6cd849cb24bcf80f6bc3724f634a154e8a9e83d14637decff7c0ba09"
+  },
+  {
+    "id": 900113,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue esta pregunta, que pide identificar al titular del acto y a quien lo autoriza, de la que solo pregunta por la autorización.",
+    "fuente": "BOE, Constitución Española, art. 63.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63",
+    "revision1": "El Rey declara la guerra y hace la paz con autorización previa de las Cortes Generales. El Congreso o el Senado por sí solos no conceden esa autorización y el Gobierno no ostenta la atribución regia.",
+    "revision2": "Contrastadas las cuatro opciones. La declaración de guerra y conclusión de paz corresponden al Rey previa autorización de las Cortes Generales conforme a 63.3. No corresponden al Rey con autorización solo del Congreso, al Gobierno sin autorización o al Senado por mayoría absoluta.",
+    "huella": "d4920a3739281749bda82386973156bff415dd1fe2f9cc0ce1ac3a99447499ce"
+  }
+]
