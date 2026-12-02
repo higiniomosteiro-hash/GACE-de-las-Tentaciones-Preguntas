@@ -2,9 +2,9 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **2484 de 4104** preguntas activas. Se han aprobado **2393**, bloqueado **91** y reescrito **2120**. Quedan **1620** sin revisar.
+Avance parcial de **2524 de 4104** preguntas activas. Se han aprobado **2432**, bloqueado **92** y reescrito **2159**. Quedan **1580** sin revisar.
 
-El primer lote pendiente es el **067** (Gestión Financiera, Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado), desde el ID **1649**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **068** (Gestión Financiera, Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado), desde el ID **1785**. La [cola](cola.json) conserva el orden para reanudar.
 
 En el lote 062 las 24 claves ocupan la primera posición en el banco de partida. Se conservó su posición según el encargo. En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` conserva la cita original.
 
@@ -22,7 +22,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 326 | 21 | 0 | 310 |
 | RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
 | Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 135 | 8 | 0 | 132 |
-| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 0 | 0 | 268 | 0 |
+| Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 39 | 1 | 228 | 39 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 0 | 0 | 240 | 0 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
 | Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
@@ -103,6 +103,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - [064](resultados/064.json) · 35 aprobadas, 5 bloqueadas, 35 reescritas. IDs reescritos 1949, 1951, 1953, 1955, 1957, 1959, 1961, 1963, 1965, 1969, 1971, 1973, 1975, 1985, 1987, 1989, 1991, 1993, 1995, 1997, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2013, 2016, 2017.
 - [065](resultados/065.json) · 37 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2039, 2040, 2041, 2042, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2056, 2057.
 - [066](resultados/066.json) · 23 aprobadas, 0 bloqueadas, 21 reescritas. IDs reescritos 2058, 2059, 2060, 2061, 2062, 2063, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 2619, 2621, 2622, 2623, 2624, 2625, 2626.
+- [067](resultados/067.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 1649, 1655, 1657, 1659, 1661, 1663, 1665, 1667, 1669, 1671, 1673, 1675, 1677, 1679, 1681, 1699, 1701, 1703, 1705, 1707, 1709, 1713, 1715, 1717, 1719, 1721, 1723, 1725, 1727, 1729, 1731, 1733, 1737, 1771, 1775, 1777, 1779, 1781, 1783.
 
 ## Preguntas bloqueadas
 
@@ -197,6 +198,7 @@ En el lote 062 las 24 claves ocupan la primera posición en el banco de partida.
 - ID 2024. La Orden de 17 de junio de 1983 se dirigió a elaborar los PGE de 1984 y a orientar el presupuesto hacia programas. El Tribunal de Cuentas constató carencias sustanciales de objetivos, indicadores y seguimiento que impiden afirmar que se aplicó plenamente. Propuesta: «¿Para qué ejercicio dictó la Orden de 17 de junio de 1983 las normas de elaboración de los PGE y orientó el proceso hacia la presupuestación por programas?». Conservar «Para los PGE de 1984» en su posición original. [Lote 065](resultados/065.json)
 - ID 2043. El Poder Ejecutivo es un poder del Estado y el original pide identificar un único órgano competente para toda la ejecución presupuestaria estatal. El artículo 74 distribuye los actos de gestión entre los ministros, titulares de otros órganos estatales con dotación diferenciada y responsables de determinadas entidades. Propuesta: «¿A qué poder del Estado corresponde con carácter general dirigir la ejecución presupuestaria de la Administración General del Estado?». Conservar «El Poder Ejecutivo» en su posición original y explicar las atribuciones del artículo 74. [Lote 065](resultados/065.json)
 - ID 2055. El artículo 12.2 excluye expresamente los intereses. La amortización contable de equipos tampoco es por sí misma un empleo no financiero adicional en términos SEC; se utiliza como ajuste para reconstruir la formación bruta de capital a partir de los saldos contables. La formulación general permite escoger esa opción al interpretar «excluye» como «no se computa». Propuesta: «¿Cuál de estos conceptos excluye expresamente el artículo 12.2 de la Ley Orgánica 2/2012 del gasto computable?». Mantener «Intereses de la deuda» y su posición, sustituyendo el distractor de amortización por «Adquisición de equipos informáticos financiada con recursos ordinarios». [Lote 065](resultados/065.json)
+- ID 1773. El índice del presupuesto prorrogado acredita los códigos, pero no la agrupación completa de la clave. En el informe de alineamiento de 2023, Hacienda separa las secciones 34, 36, 37 y 38 y trata la 10 de forma diferenciada. Propuesta: recuperar y citar el cuadro exacto del Tema 2, p. 31, o autorizar una clave ajustada a la agrupación del informe, 06, 07, 09 y 35. [Lote 067](resultados/067.json)
 
 ## Fuentes consultadas
 
@@ -417,11 +419,11 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 72 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 92 preguntas.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
-- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 47 preguntas.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 62 preguntas.
 - [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 1 pregunta.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 24 preguntas.
@@ -434,7 +436,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
 - [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 6 preguntas.
-- [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 2 preguntas.
+- [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 3 preguntas.
 - [BOE-A-2026-8287](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-8287>) · 1 pregunta.
 - [BOE-A-1918-3941](<https://www.boe.es/buscar/doc.php?id=BOE-A-1918-3941>) · 1 pregunta.
 - [BOE-A-1965-16228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1965-16228>) · 1 pregunta.
@@ -632,6 +634,10 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [TS Sala Social 28 marzo 2017.pdf](<https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/TS%20Sala%20Social%2028%20marzo%202017.pdf>) · 1 pregunta.
 - [T52-Tipo+de+Relación+Laboral.pdf](<https://www.seg-social.es/wps/wcm/connect/wss/23627250-475b-4516-811f-2781422efcdb/T52-Tipo%2Bde%2BRelaci%C3%B3n%2BLaboral.pdf?CVID=&MOD=AJPERES>) · 1 pregunta.
 - [index.html](<https://www.senado.es/web/conocersenado/normas/reglamentootrasnormassenado/detallesreglamentosenado/index.html>) · 1 pregunta.
+- [Indice.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/Indice.htm>) · 7 preguntas.
+- [N_25P_E_R_31.htm](<https://www.sepg.pap.hacienda.gob.es/Presup/PGE2025Prorroga/MaestroDocumentos/PGE-ROM/N_25P_E_R_31.htm>) · 6 preguntas.
+- [TOMO Informe de alineamiento con la Transición Ecológica.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/InformesImpacto/IAPGETE2023/Documents/TOMO%20Informe%20de%20alineamiento%20con%20la%20Transici%C3%B3n%20Ecol%C3%B3gica.pdf>) · 4 preguntas.
+- [PGE2025Prorroga.aspx](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PGE2025Prorroga/Paginas/PGE2025Prorroga.aspx>) · 2 preguntas.
 - [LIBROAMARILLO2009_3.pdf](<https://www.sepg.pap.hacienda.gob.es/sitios/sepg/es-ES/Presupuestos/PGE/PresupuestosEjerciciosAnteriores/Documents/EJERCICIO%202009/PROYECTO%202009/LIBROAMARILLO2009_3.pdf>) · 2 preguntas.
 - [117970012](<https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012>) · 2 preguntas.
 - [Tribunal Constitucional. Estructura y funcionamiento.pdf](<https://www.tribunalconstitucional.es/es/jurisprudencia/InformacionRelevante/Tribunal%20Constitucional.%20Estructura%20y%20funcionamiento.pdf>) · 1 pregunta.
