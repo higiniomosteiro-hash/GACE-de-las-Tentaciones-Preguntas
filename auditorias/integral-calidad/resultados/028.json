@@ -1,0 +1,232 @@
+[
+  {
+    "id": 855,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Quita distractores que contradicen requisitos ya mencionados y hace competir interpretaciones del encargo concreto.",
+    "fuente": "Constitución Española, art. 82.1–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 art. 82.1–3 CE",
+    "revision1": "Las Cortes pueden delegar en el Gobierno para materia concreta y plazo fijo, pero no permitir subdelegación a un ministro. La orgánica está excluida y el Senado no recibe la delegación.",
+    "revision2": "La delegación al Gobierno no puede permitir que un ministro la ejerza por subdelegación. Ha de ser expresa, de materia concreta y con plazo, y las materias orgánicas están excluidas. El Senado no es destinatario de legislación delegada.",
+    "huella": "28eb82fcbbac684bd98e060acca4ed9633548c8e8043c3fda2e04ece9b1821c8"
+  },
+  {
+    "id": 856,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta posibles clases de retroactividad y su supuesto aval parlamentario.",
+    "fuente": "Constitución Española, art. 83.a–b (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83 art. 83.a–b CE",
+    "revision1": "El artículo 83 prohíbe tanto autorizar modificar la propia ley de bases como habilitar normas retroactivas. Mayoría o acuerdo del Senado no dispensan la prohibición.",
+    "revision2": "La prohibición de autorizar retroactividad es incondicionada, al igual que autorizar la modificación de la propia ley de bases. No se salva mediante mayoría simple o intervención del Senado.",
+    "huella": "8c2ceda45d53feefe95d563aa3cb452c0b6e8509129b0217cd15cacc9a4f781b"
+  },
+  {
+    "id": 857,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el supuesto con el Congreso constituido y las alternativas en el ámbito parlamentario.",
+    "fuente": "Constitución Española, art. 86.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86) | Constitución Española, art. 78.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 art. 86.2–3 CE; #a78 art. 78.2 CE",
+    "revision1": "El Congreso se pronuncia sobre convalidación o derogación dentro de treinta días desde promulgación. No lo hace el Senado, las dos Cámaras conjuntamente ni el Tribunal. En disolución o expiración, asume las facultades la Diputación Permanente.",
+    "revision2": "Debate y votación de totalidad sobre convalidación o derogación corresponden al Congreso dentro de los treinta días posteriores a la promulgación. Tramitación posterior como proyecto urgente no equivale a ese control. Senado, comisión mixta y TC no convalidan.",
+    "huella": "394c1d4ae32463d4e782c12afc4ec77f7641a7b1b12c0f86e1f0515ed111837d"
+  },
+  {
+    "id": 858,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece cuatro respuestas que aplican un requisito o una exclusión al mismo supuesto.",
+    "fuente": "Constitución Española, art. 87.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87 art. 87.3 CE",
+    "revision1": "El mínimo de firmas acreditadas es 500.000, pero la materia tributaria está expresamente excluida. Mayor número de firmas o un trámite del Senado no subsanan la exclusión.",
+    "revision2": "Tener 600.000 firmas acreditadas supera las 500.000, pero no levanta la exclusión tributaria. Ni obtener otras firmas o aprobarlo solo en Senado habilita la iniciativa popular en materia excluida.",
+    "huella": "f3ab6943e2ee64f472edb9eb3b206c93b31f546d93fa8a25928d7b6a5fb956e6"
+  },
+  {
+    "id": 859,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide el umbral mínimo en un supuesto con un proyecto recibido del Congreso.",
+    "fuente": "Constitución Española, art. 90.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 art. 90.2 CE | Reglamento del Congreso, arts. 122.2 y 132.1.ª (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art132)",
+    "revision1": "El veto del Senado requiere mayoría absoluta. Simple, dos tercios y unanimidad son umbrales distintos; las dos últimas serían suficientes pero no son la mayoría exigida.",
+    "revision2": "El Senado requiere mayoría absoluta para vetar, distinta del pronunciamiento del Congreso sobre enmiendas. La mayoría simple no alcanza el requisito. Dos tercios y unanimidad lo exceden, pero no son la mayoría que necesita el Senado.",
+    "huella": "36224f6408ab0b969b24605893d0c9316929d6459138a553ece556c6f459fe74"
+  },
+  {
+    "id": 860,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta admite cualquier mayoría superior a la simple porque pregunta cuál se puede utilizar. Además, el Reglamento exige en todo caso mayoría absoluta para levantar un veto sobre una ley orgánica. Propuesta: preguntar por la mayoría mínima que basta para ratificar el texto inicial de un proyecto de ley ordinaria tras dos meses desde la interposición del veto.",
+    "fuente": "Constitución Española, art. 90.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) | Reglamento del Congreso, arts. 122.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art122) y 132.1.ª (https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art132)",
+    "revision1": "Después de dos meses desde el veto, el Congreso puede ratificar por mayoría simple. La absoluta permite hacerlo sin espera, pero no es necesaria pasado el plazo.",
+    "revision2": "En el procedimiento común, el umbral tras dos meses es mayoría simple, pero tres quintos y dos tercios también permiten ratificar. Además, el enunciado no excluye una ley orgánica, que exige mayoría absoluta para levantar el veto en todo caso conforme al art. 132.1.ª del Reglamento.",
+    "huella": "c9aeb9422c8ec1a44bd6c4a5076d7729a430b6abedeab672471313e6ae98a4ff"
+  },
+  {
+    "id": 861,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica la recepción del proyecto y mantiene un contraste tanto de duración como de unidad.",
+    "fuente": "Constitución Española, art. 90.2–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 art. 90.2–3 CE",
+    "revision1": "La declaración de urgencia del Gobierno o Congreso reduce a veinte días naturales el plazo senatorial. Dos meses rige ordinariamente, y quince o treinta hábiles no son el plazo del 90.3.",
+    "revision2": "La urgencia reduce el ordinario de dos meses a veinte días naturales. Quince o treinta días hábiles no reproducen la cifra ni la forma de cómputo. El punto de partida es la recepción del texto por el Senado.",
+    "huella": "80ec3096b8ac58e757a175f62587a6810bcc9db8de3cb24fcb8a943ef041faa0"
+  },
+  {
+    "id": 862,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene la unidad en todos los plazos y separa sanción de publicación.",
+    "fuente": "Constitución Española, art. 91 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91 art. 91 CE",
+    "revision1": "El Rey sanciona dentro de quince días, promulga y ordena la publicación inmediata. Diez, treinta y dos meses no corresponden a esa fase.",
+    "revision2": "La sanción se produce en quince días desde que las Cortes aprueban la ley y se distingue de la promulgación y de ordenar su inmediata publicación. Las otras opciones son plazos homogéneos que no coinciden con el máximo fijado.",
+    "huella": "307ef81fb178181b725d8db75f1d56ec0ac1420b9383888762cc384cc322392c"
+  },
+  {
+    "id": 863,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Enfrenta a decisores de procedimientos constitucionales próximos y distingue autorización de convocatoria.",
+    "fuente": "Constitución Española, art. 92.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 art. 92.1–2 CE",
+    "revision1": "La propuesta es de la presidencia del Gobierno, la autorización previa del Congreso y la convocatoria del Rey. Senado, CGPJ y TC no ejercen la autorización.",
+    "revision2": "La autorización previa de la propuesta corresponde al Congreso. El Presidente del Gobierno propone y el Rey convoca; ni Senado ni órganos de gobierno judicial o de justicia constitucional autorizan esta propuesta.",
+    "huella": "2a5b35b186aff98bee2a2878d62f0e7c9491e89df8f4f37abc13e68dd3f55060"
+  },
+  {
+    "id": 864,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Homogeneiza redacción, letras y puntuación en las cuatro parejas de plazo y mayoría.",
+    "fuente": "Constitución Española, art. 99.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 art. 99.3 CE",
+    "revision1": "Si no se alcanza la mayoría absoluta, la misma propuesta se somete a nueva votación 48 horas después y basta mayoría simple. Ni la mayoría absoluta ni otras esperas rigen en la segunda.",
+    "revision2": "Se repite la misma propuesta cuarenta y ocho horas después y basta mayoría simple. La absoluta corresponde a la primera votación. Ni un día ni tres son el intervalo previsto.",
+    "huella": "b66a273e64ae0c82ee53988d16af2fbfa2c72552edbeab6087969e28711badeb"
+  },
+  {
+    "id": 865,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara órgano que actúa, alcance de la disolución y refrendo en frases paralelas.",
+    "fuente": "Constitución Española, art. 99.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99) | Constitución Española, art. 64.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 art. 99.5 CE; #a64 art. 64.1 y #a115 art. 115.1",
+    "revision1": "A los dos meses de la primera votación sin confianza de ningún candidato, el Rey disuelve las dos Cámaras y convoca elecciones con refrendo de la presidencia del Congreso. Ninguna otra autoridad sustituye ese refrendo.",
+    "revision2": "El plazo parte de la primera votación. Si nadie obtiene la confianza, el Rey disuelve las dos Cámaras y convoca elecciones con refrendo de la Presidencia del Congreso. La propuesta del Presidente del Gobierno en funciones no integra este procedimiento.",
+    "huella": "f358d1850eed7aa8f8babb97a473a5933f5df53d775c2a24fd3cca6fc6f698dd"
+  },
+  {
+    "id": 866,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara cuatro mayorías de la cámara competente.",
+    "fuente": "Constitución Española, art. 112 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a112) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a112 art. 112 CE",
+    "revision1": "La confianza se otorga por mayoría simple del Congreso. Ni el Senado ni las mayorías cualificadas del propio Congreso son exigibles.",
+    "revision2": "La mayoría simple es de los diputados y se obtiene en el Congreso. El Senado no interviene mediante ratificación ni existe mayoría reforzada de ambas Cámaras. La deliberación previa no equivale a autorización de Consejo de Ministros.",
+    "huella": "3fef6eae7684f66eb54235bb5495c7b7ff2dd8154c4e4279c4dc33f0c0d9455f"
+  },
+  {
+    "id": 867,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Separa el umbral de firma de los votos de aprobación y exige identificar el candidato.",
+    "fuente": "Constitución Española, art. 113.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 art. 113.1–2 CE",
+    "revision1": "Para presentarla se exige un mínimo de una décima parte de los diputados y un candidato. Una quinta parte puede superar el mínimo pero no es la exigencia y no se suman senadores.",
+    "revision2": "El mínimo de propuesta es un décimo de diputados y ha de incluirse un candidato a la Presidencia. Un quinto podría reunir suficientes firmas, pero no constituye el requisito, y contar senadores o excluir al candidato incumple la regla.",
+    "huella": "c21f94514fcb7c01781dc6be035a6fc34d4684281ed9aa124ed8148c8f70f08b"
+  },
+  {
+    "id": 868,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las respuestas indican el primer momento de votación y el plazo para alternativas.",
+    "fuente": "Constitución Española, art. 113.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 art. 113.3 CE",
+    "revision1": "La primera votación no puede celebrarse antes de cinco días desde la presentación, y se admiten alternativas en los dos primeros. Las demás combinaciones cambian al menos uno de ambos plazos.",
+    "revision2": "La votación se difiere hasta que transcurran cinco días desde la presentación y las alternativas se presentan en los dos primeros. La Constitución no fija fecha de treinta días ni permite votar el mismo día o a las cuarenta y ocho horas.",
+    "huella": "5fc02e0edfd90fc89485a8bb22957e728ca05b0fd1f8f85969c2370e6a6aaaf4"
+  },
+  {
+    "id": 869,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Plantea un caso de disolución y compara con requisitos ordinarios de la propuesta.",
+    "fuente": "Constitución Española, art. 115.1–2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115 art. 115.2–3 CE; #a99 art. 99.5",
+    "revision1": "La propuesta de disolución está prohibida mientras se tramita la moción. Ni petición parlamentaria, ni deliberación del Consejo de Ministros, ni invocación de normalidad procedimental alteran esa prohibición.",
+    "revision2": "La prohibición recae en la propuesta presidencial de disolución durante la tramitación de la moción. No existe dispensa por Consejo de Estado o Senado. La disolución por investidura fallida tiene su regulación propia y no exige tal propuesta.",
+    "huella": "90e96f01eaed6fbe2108646737a5bc7f874ac2331f9d47a0010512e26d57c792"
+  },
+  {
+    "id": 870,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Pide el máximo inicial y distingue la autorización posterior para prorrogar.",
+    "fuente": "Constitución Española, art. 116.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 art. 116.2 CE",
+    "revision1": "La declaración gubernamental de alarma puede durar hasta quince días sin prórroga. Cinco cabe dentro del máximo pero no lo representa; treinta y sesenta lo superan.",
+    "revision2": "Quince días es el tope de la declaración inicial. Un plazo de cinco días es posible, pero no es el máximo preguntado. Treinta y sesenta no son el límite de la declaración de alarma y la prórroga requiere autorización del Congreso.",
+    "huella": "710d6f2f7467f1dd6da3ab52ac22a1c51055fb77cee840d857bdb3765c287129"
+  },
+  {
+    "id": 871,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara cuatro combinaciones de autoridad, intervención del Congreso y máximo inicial.",
+    "fuente": "Constitución Española, art. 116.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | LO 4/1981, arts. 13 y 15 (https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 art. 116.2–4 CE",
+    "revision1": "Declara el Gobierno con autorización previa del Congreso y máximo de treinta días, prorrogable en iguales términos por otro plazo igual. Ninguna Cámara distinta ni el TC lo declara.",
+    "revision2": "El Gobierno declara excepción por decreto acordado en Consejo de Ministros previa autorización del Congreso, hasta treinta días prorrogables por otro plazo igual con los mismos requisitos. Ni TC ni Senado lo declaran, ni el Gobierno sin autorización.",
+    "huella": "8b340ccf1f2c74946e2760bfd79f51026ebcc6fb60d7a06712420b1d0ae325b8"
+  },
+  {
+    "id": 872,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa cuatro tríos de órgano, umbral e iniciativa y pide valorar los tres.",
+    "fuente": "Constitución Española, art. 116.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 art. 116.2–4 CE",
+    "revision1": "El sitio lo declara el Congreso por mayoría absoluta a propuesta exclusiva gubernamental. El Gobierno no declara, el Senado no tiene esa atribución y el Rey no actúa a instancias del Defensor.",
+    "revision2": "La declaración es del Congreso por mayoría absoluta y a propuesta exclusivamente gubernamental. Alarma y excepción sí son declaraciones del Gobierno. El Senado, el Rey y el Defensor no declaran el sitio.",
+    "huella": "4ca542580a44da80f33f25872bfc0a0e65119a0f9832b4c1e5676e03071e0790"
+  },
+  {
+    "id": 873,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa tres instrumentos próximos del reparto territorial además de la clave.",
+    "fuente": "Constitución Española, art. 150.1–3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 art. 150.1–3 CE",
+    "revision1": "La ley marco confiere potestad legislativa autonómica para materias estatales, delimitada por bases, principios y directrices. La orgánica de transferencia y la ley de armonización son figuras distintas.",
+    "revision2": "La ley marco habilita normas legislativas autonómicas en materia estatal sujetas a principios, bases y directrices de ley estatal. La armonización atiende a otro fin, el decreto-ley autonómico no es instrumento de habilitación de Cortes y un reglamento no sirve de ley habilitante.",
+    "huella": "ea09abc9250afa86a82fd88e2c6c374c1bf01081490f7e997194b0d5e5a57d2d"
+  },
+  {
+    "id": 2640,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide a la vez decisión y umbral para que las dos respuestas negativas se distingan por fundamento.",
+    "fuente": "Constitución Española, art. 81.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 art. 81.2 CE",
+    "revision1": "La aprobación requiere mayoría absoluta del Congreso en la votación final sobre el conjunto. Mayoría del Senado o de votaciones parciales no la sustituye, y tres quintos excede la exigida.",
+    "revision2": "La mayoría absoluta se exige del Congreso en la votación final de conjunto. No se sustituye por mayoría del Senado ni por votos artículo por artículo. Tres quintos del Congreso excede la mayoría necesaria, sin ser el requisito constitucional.",
+    "huella": "1312e52530e91f1671912f52334a6e9403c162d5b1730f87457bedac5bdbdfe7"
+  },
+  {
+    "id": 2641,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa la confusión en una discusión constitucional sin hablar de acertar un examen.",
+    "fuente": "Constitución Española, art. 1.2 y 66.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 art. 1.2 CE; #a66 art. 66.1 CE",
+    "revision1": "La soberanía reside en el pueblo español, origen de los poderes estatales. Las Cortes representan al pueblo, sin ser titulares, y el Rey no la comparte.",
+    "revision2": "El titular es el pueblo español, origen de los poderes estatales. Las Cortes lo representan, pero ni ellas ni las Cámaras por separado o conjuntamente son titulares. El Rey no comparte titularidad.",
+    "huella": "c7caf2f3aac3152a8b934dc2861cb31069fc63021ad70563e594f8b0ba866df9"
+  },
+  {
+    "id": 2642,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pide aplicar el principio a una decisión sin razón objetiva y usa distractores próximos.",
+    "fuente": "Constitución Española, art. 9.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 art. 9.3 CE",
+    "revision1": "La prohibición de arbitrariedad alcanza a todos los poderes públicos. No se restringe a Administraciones ni se garantiza retroactividad general o irretroactividad de toda sanción incluso favorable.",
+    "revision2": "La interdicción alcanza a todos los poderes públicos, no solo a las Administraciones. El artículo no proclama retroactividad favorable a la Administración ni impide toda retroactividad sancionadora con independencia de su carácter favorable.",
+    "huella": "8ede043af9449d515ee736a2ddd3e6edcdb2675fbd85f35fc53589a91449caed"
+  },
+  {
+    "id": 2643,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Hace aplicar la diferencia entre autorización previa y comunicación posterior de una declaración.",
+    "fuente": "Constitución Española, art. 116.2–4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 art. 116.2–4 CE",
+    "revision1": "Excepción es la única declaración gubernamental que necesita autorización previa del Congreso. Alarma requiere dar cuenta y autorización para prórroga. Sitio lo declara el propio Congreso.",
+    "revision2": "Solo en excepción autoriza previamente el Congreso la declaración del Gobierno. En alarma se da cuenta y se autoriza la prórroga, mientras que en sitio declara el Congreso directamente. Las tres alternativas restantes confunden esos trámites.",
+    "huella": "792bc2132ab3805d16c7cb516b21a46c40739de06ea91e514f555dd9eb9f3c62"
+  }
+]
