@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1121,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fecha el supuesto para fijar el umbral aplicable. La adjudicación privada encaja en el apartado 2. Dos opciones afirmativas obligan a distinguir la adjudicación por el particular de la subvención por el poder adjudicador.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (art. 23.1.a y 23.2 LCSP); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único.1)",
+    "revision1": "Desde el 1 de enero de 2026 el umbral de las obras subvencionadas es 5.404.000 €. Un hospital es una de las obras enumeradas, el valor de 5.500.000 € alcanza el umbral y el 60 % supera el 50 % requerido. El 75 % no es el porcentaje de la ley y 5.538.000 € era el umbral anterior.",
+    "revision2": "La subvención directa del 60 % supera el 50 % y la construcción de hospitales es objeto incluido. El valor supera el umbral vigente de 5.404.000 €, y el artículo 23.2 contempla expresamente al particular. El 75 % y 5.538.000 € son umbrales incorrectos.",
+    "huella": "82370193249df5ea7c9932746dfdd1db31b3683e8f26be8951a19380eb3896f6"
+  },
+  {
+    "id": 1122,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija la duración inicial y se pregunta por el límite ordinario para la modalidad descrita.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (art. 29.6, letras a a c LCSP)",
+    "revision1": "La concesión no sanitaria sin ejecución de obras queda en la letra b), con tope de 25 años incluidas eventuales prórrogas. Cuarenta años son propios de la letra a), diez del supuesto sanitario sin obras y treinta no es un umbral legal para este caso.",
+    "revision2": "La concesión no sanitaria sin obras queda en la letra b y 30 años excede el límite ordinario de 25. Cuarenta es el tope de la letra a, diez el de servicios sanitarios de la letra c y treinta no es un umbral general.",
+    "huella": "a6a3cedca9eca9647f621eeedb598897486ab0dda8886ed586483fa7c1c61c00"
+  },
+  {
+    "id": 1123,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita la pista del distractor absoluto y se les da a los cuatro umbrales propuestos una estructura similar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (art. 29.6, letras a a c LCSP)",
+    "revision1": "La concesión sanitaria sin obras encaja en el 29.6.c. Los máximos de 25 y 40 años corresponden a otros supuestos y los cinco años activan el criterio de recuperación de inversiones en concesiones, sin ser su tope máximo.",
+    "revision2": "La concesión sanitaria sin obras de la letra a queda en la c. Quince años exceden los diez ordinarios. Ni el carácter público del hospital impone cuarenta, ni se aplican los veinticinco de la letra b o un máximo de cinco.",
+    "huella": "2d0f0c4a8b75c6faf06c97e8873d540a6bddda83d2b8d2b8a0e9847b6ac7a15c"
+  },
+  {
+    "id": 1124,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el servicio de limpieza es de prestación sucesiva y se contrastan distintos cómputos del plazo y de su prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (art. 29.4 LCSP)",
+    "revision1": "El límite general de cinco años suma duración inicial y prórrogas. Cuatro más dos son seis. La regla no tiene máximo general de seis años, ni prohíbe toda prórroga, ni excluye del cálculo las prórrogas.",
+    "revision2": "El servicio continuado de limpieza se rige por el máximo ordinario de cinco años con prórrogas. Cuatro más dos son seis. La existencia de prórrogas es admisible en la clase de contrato, dentro de su límite.",
+    "huella": "6a99004a0a8c2c0cc7bc6a0a78fcff0184ff1f91b557fcf192d52316ac572531"
+  },
+  {
+    "id": 1125,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ajusta el supuesto a una duración total inferior al año, tal como plantea el literal de la clave. Los distractores presentan tres justificaciones posibles para la prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11 (art. 29.8 LCSP)",
+    "revision1": "El artículo 29.8 fija dos reglas separadas para el contrato menor del 118.1: hasta un año de duración y prohibición de prórroga. La duración acumulada, la previsión expresa y la conservación del objeto no excepcionan la segunda regla.",
+    "revision2": "La prohibición de prórroga de los contratos menores se aplica aunque el plazo inicial sea inferior al año. No hay excepción por previsión inicial ni mantenimiento del valor u objeto. Ocho más cuatro alcanzaría exactamente un año.",
+    "huella": "ca0bf6a3de81aa64723ceb41fc88b4668e5f6376d095b3654f8f5222c1bac39f"
+  },
+  {
+    "id": 1126,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa el cálculo del umbral de la posibilidad posterior de exceptuar algún lote. Se evita usar la sigla VE en la pregunta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (art. 21.1.b y 21.2 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (art. 101.12 LCSP); https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, art. único.1)",
+    "revision1": "Se suman 250.000 € y se compara con el umbral municipal de 216.000 € de 2026. Tomar el lote mayor, analizar por separado cada lote o sumar solo los que alcanzan el umbral individual omite el valor agregado. Como cada lote tiene un valor de 50.000 €, cabe exceptuar uno si el órgano aplica la excepción del 20 %.",
+    "revision2": "La base es el valor estimado de la totalidad de los lotes. La suma de 250.000 € supera el umbral municipal de 216.000 €. Los 50.000 € de un único lote equivalen al 20 % del total y son inferiores a 80.000 €, por lo que ese lote puede ser exceptuado potestativamente.",
+    "huella": "053f6cdebedbb0dc31487c1feaaa2cc319f53d8a98c07cc37ed4e6a1ee630176"
+  },
+  {
+    "id": 2661,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la premisa que adelantaba la conclusión. El supuesto parte de una fundación pública y exige inferir su clasificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.e, 3.2 y 3.3.b LCSP)",
+    "revision1": "Las fundaciones públicas forman parte del sector público y son poderes adjudicadores. El listado de Administraciones Públicas no integra a las fundaciones por serlo. Las tres alternativas originales repetían la misma equiparación en términos absolutos.",
+    "revision2": "El artículo 3.1.e integra la fundación pública en el sector público y el 3.3.b la incluye como poder adjudicador. No está en el 3.2 como Administración Pública. Las otras opciones afirman una equivalencia universal incompatible con esa clasificación. El enunciado afirma literalmente el resultado.",
+    "huella": "f077fba56c5c287269379c25985c024b7369fa08df162bb21237204c90d3ebb8"
+  },
+  {
+    "id": 2662,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la mención directa a una concesión por un supuesto que exige identificar el elemento decisivo. Se acortan los tres distractores para que la clave no destaque.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-7 (art. 15.2 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-6 (art. 14.4 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9 (art. 17 LCSP)",
+    "revision1": "La concesión de servicios exige exposición real al riesgo de demanda, de suministro o a ambos. La carga de las obras, el pago de un canon y la duración no sustituyen esa exposición.",
+    "revision2": "El artículo 15.2 remite a la transferencia del riesgo operacional. Canon y duración pueden concurrir, pero no sustituyen la exposición a incertidumbres del mercado. El riesgo de construcción sin riesgo operacional tampoco identifica la figura.",
+    "huella": "e878cc672366db8cac1998d1bc167e7eb21a46f080f7e29504a490b934f42ec6"
+  },
+  {
+    "id": 2663,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la alusión a compra directa y se dan a las cuatro figuras formas nominales breves, manteniendo el nivel del supuesto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8 (art. 16.1 y 16.3.b LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-5 (art. 13 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9 (art. 17 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-10 (art. 18 LCSP)",
+    "revision1": "Se compran bienes muebles. No aparece obligación de ejecutar una obra, prestar un servicio ni combinar prestaciones de varios tipos contractuales.",
+    "revision2": "La adquisición de los equipos informáticos es un supuesto expreso de suministro. No se encarga una actividad autónoma, una obra ni un conjunto mixto de prestaciones. «Directamente» puede sugerir un procedimiento de adjudicación que no se pregunta.",
+    "huella": "f90f4b8cdf7f2a48e2fb9eafb9153af7c40a920557e87e6e660f793561e8f8d2"
+  },
+  {
+    "id": 2664,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se convierte la definición en un supuesto breve sobre criterios medioambientales y sociales y se homogeneizan las cuatro condiciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1 (art. 1.3 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-57 (art. 145.2 y 145.6 LCSP)",
+    "revision1": "El apartado 1.3 condiciona esos criterios a su relación con el objeto. Inscribirlos en el pliego o limitarse a indicadores generales de la empresa no garantiza esa relación. Tampoco rigen con independencia de la naturaleza contractual.",
+    "revision2": "La vinculación al objeto es la condición del artículo 1.3. La inclusión en pliegos y la capacidad general de la empresa no la sustituyen. Su incorporación transversal y preceptiva se condiciona a esa relación. Los tres distractores contienen fórmulas que delatan su alcance excesivo.",
+    "huella": "f7f7c8cad4ea498cb71c7095684a03b8eaf12f4081f254a66ab8b98c72f97102"
+  },
+  {
+    "id": 2665,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mejora la explicación sobre el objeto inmediato y el eventual contrato posterior. Las cuatro alternativas mantienen un régimen y su posible fundamento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a9 (art. 9.2 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-5 (art. 13.1 LCSP)",
+    "revision1": "El 9.2 excluye la compraventa de inmuebles y remite a la legislación patrimonial. El destino futuro no transforma la adquisición del solar en contrato de obras. El negocio no pasa a estar sujeto a la LCSP como contrato privado ni como administrativo especial.",
+    "revision2": "La compraventa aislada del solar es un negocio privado excluido del ámbito de la LCSP y regido por la legislación patrimonial. El destino público y la construcción futura no alteran su objeto. Llamarlo contrato privado sujeto a la LCSP confunde dos regímenes.",
+    "huella": "2c20a2417bca525ec6363dd6eb24c609f0305e0a9dfb6f7c5f245686a5df9f8b"
+  },
+  {
+    "id": 3201,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro alternativas y se ofrecen materias concretas reguladas en otras disposiciones del título preliminar.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1 (art. 1 LCSP)",
+    "revision1": "El artículo 1 se titula objeto y finalidad y contiene los principios. Clasificación, revisión de precios y garantía definitiva tienen sus regulaciones en partes distintas de la LCSP.",
+    "revision2": "El artículo 1 regula objeto y finalidad y enumera los principios aplicables. Clasificación, revisión de precios y garantía definitiva son materias de otros artículos. La clave acierta, aunque su redacción no reproduce literalmente la rúbrica.",
+    "huella": "59222f2dbb08df14c51466cea42f18c059c96afaf1519f43f03dfcc33710907b"
+  },
+  {
+    "id": 3202,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantean alternativas referidas a principios y fines del propio artículo, en vez de figuras fáciles de excluir por pertenecer a otras materias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1 (art. 1.1 LCSP)",
+    "revision1": "Una condición sin justificación que favorece a un operador compromete con más inmediatez la competencia y la igualdad. La publicidad, la definición previa de necesidades y el control del gasto responden a otros elementos del precepto.",
+    "revision2": "Favorecer sin justificación a un operador compromete de modo directo igualdad, no discriminación y libre competencia. No se describen decisiones sobre clasificación, revisión ni garantía.",
+    "huella": "cef5e7554d8c1bd5324b6e79fbe2ab8a64a4b4bdcf5276f95aab8084f09f4586"
+  },
+  {
+    "id": 3203,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se homogeneizan las alternativas con dos directivas de 2014 en cada una. Se mantiene la pregunta sobre el objeto de transposición que identifica la Ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (título y preámbulo LCSP, apartado I); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32014L0025 (título de la Directiva 2014/25/UE); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32014L0055 (título de la Directiva 2014/55/UE)",
+    "revision1": "El título y el preámbulo recogen 2014/23 y 2014/24. Las otras parejas combinan normas ajenas a esa transposición, como la de sectores especiales o la de facturación electrónica.",
+    "revision2": "La ley identifica las Directivas 2014/23/UE y 2014/24/UE. Los pares con 2014/25/UE sustituyen una de ellas por la de sectores especiales. El par de 2004 se descarta solo con la fecha del enunciado.",
+    "huella": "562323902a2ca763e7bcd0f44adf1ef9912d99d17298f7c2a85fc88f412958a3"
+  },
+  {
+    "id": 3204,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la opción que agrupaba números por una directiva diferenciada y se formula un supuesto de identificación por ámbito de aplicación.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32014L0025 (Directiva 2014/25/UE, título y art. 1); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32014L0055 (Directiva 2014/55/UE, título y art. 1); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (título de la LCSP)",
+    "revision1": "La 2014/25/UE es la directiva sobre contratación de entidades en los cuatro sectores citados. La 2014/23/UE trata las concesiones, la 2014/24/UE la contratación pública general y la 2014/55/UE la facturación electrónica.",
+    "revision2": "El título identifica 2014/23 y 2014/24. La Directiva 2014/25/UE regula la contratación de los sectores enumerados y no aparece entre esas dos. La alternativa con «Tanto ... como ...» no tiene la misma forma que las restantes.",
+    "huella": "3d8f88848c284ceec0aba1e5796b044f89ad3d3c54c3f1dd0ddd5262c50dc87f"
+  },
+  {
+    "id": 3205,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la denominación de la rúbrica del libro, manteniendo las cuatro opciones en formato uniforme.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#lc (Libro cuarto de la LCSP y preámbulo, estructura de la Ley)",
+    "revision1": "El Libro IV trata la organización administrativa. Los libros I, II y III regulan la configuración general, los contratos de las Administraciones Públicas y los contratos de otros entes, respectivamente.",
+    "revision2": "La organización administrativa para la gestión de la contratación se encuentra en el libro IV. El I versa sobre configuración y elementos, el II sobre contratos de las Administraciones Públicas y el III sobre otros entes.",
+    "huella": "d2bb88af16541e8f6c90a36d1d3d7b8d94b1da54bcbd78ba71b7acf4825b365c"
+  },
+  {
+    "id": 3206,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se redacta un supuesto de consulta jurídica en torno a las juntas y el registro, adecuado al formato INAP.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-35 (art. 323.4 LCSP, Libro IV, título I); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-58 (art. 346 LCSP, Libro IV, título II)",
+    "revision1": "La organización de las juntas y los registros figura en el Libro IV. Los otros tres libros tienen por objeto disposiciones generales, contratos de Administraciones Públicas o contratos de otras entidades del sector público.",
+    "revision2": "La Junta Consultiva se regula en el art. 328 y el Registro Oficial de Licitadores y Empresas Clasificadas en el 337, ambos en el libro IV. Los otros libros tienen objetos distintos.",
+    "huella": "c0f65b503188ca9ac45a6fef0f4c88d41f775b9d164cf6e782521a8786bd0f0d"
+  },
+  {
+    "id": 3207,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se igualan las opciones nominales y se distingue la regla general de posibles supuestos de un único criterio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#pr (preámbulo LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-57 (art. 145.1 y 145.2 LCSP)",
+    "revision1": "La mejor relación calidad-precio es el objetivo destacado. Obtener el precio menor, maximizar la calidad con independencia del coste o seleccionar por solvencia no describen la finalidad general de la adjudicación.",
+    "revision2": "El preámbulo incluye lograr una mejor relación calidad-precio. El artículo 145 evalúa criterios económicos y cualitativos. El precio exclusivo y obligatorio, la calidad con independencia del coste y la solvencia como único criterio no son ese objetivo general.",
+    "huella": "a2b7d78736a544119eae98151af182a4d8e1c8d033fabc0139c0fdd841bdc58d"
+  },
+  {
+    "id": 3208,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se transforma el paralelismo con la pregunta de memoria en una decisión de contratación con un criterio de calidad vinculado al objeto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#pr (preámbulo LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-57 (art. 145.1 y 145.2 LCSP)",
+    "revision1": "La durabilidad es un elemento de calidad económica y técnicamente ponderable. El mero menor precio, privilegiar cualquier calidad sin coste o volver a examinar solvencia no expresan el objetivo de ponderar precio y calidad.",
+    "revision2": "El preámbulo fija la mejor relación calidad-precio. El escenario copia el distractor del menor precio y señala que la premisa de ese distractor es errónea. Los otros absolutismos tampoco son finalidades legales.",
+    "huella": "1cc5b94c5845174696d906bbeacf720cd7892fccbebb77a503d2a504591ab5d9"
+  },
+  {
+    "id": 3209,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen las frases largas y los absolutos por cuatro criterios de vinculación o aplicación de extensión parecida.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1 (art. 1.3 LCSP)",
+    "revision1": "El artículo 1.3 exige relación con el objeto. La estrategia general de la empresa, la solvencia y la sujeción a regulación armonizada no son la condición establecida.",
+    "revision2": "El vínculo con el objeto es condición de la incorporación de criterios sociales y ambientales. Información corporativa ajena, solvencia financiera y régimen armonizado no constituyen el vínculo. La clave es la única opción breve sin frase introducida por «Que».",
+    "huella": "7e5eed1e1fc8c45258470f2a745aa68dd4e66d652d8bd0e382da415310be5b7e"
+  },
+  {
+    "id": 3210,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la pregunta a una decisión de ejecución concreta y se da a cada distractor una condición plausible del procedimiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1 (art. 1.3 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-57 (art. 145.2 y 145.6 LCSP)",
+    "revision1": "Las emisiones de la maquinaria que se utilizará para prestar el servicio pueden guardar relación con su ejecución. Las políticas generales, la solvencia y la sujeción a regulación armonizada no son el requisito del artículo 1.3.",
+    "revision2": "Las emisiones de equipos utilizados para ejecutar la prestación pueden relacionarse con el objeto. Un indicador corporativo desvinculado, la solvencia financiera o el carácter SARA no son la condición del artículo 1.3.",
+    "huella": "82f05829b85f51650137010582eacfe7b11b677c34fbabd301e367d7c35348a3"
+  },
+  {
+    "id": 3211,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado pide el alcance de la definición completa y distingue la regla general de casos particulares incluidos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2 (art. 2.1 LCSP)",
+    "revision1": "La Ley atiende al beneficio económico que obtiene el contratista, que puede ser directo o indirecto. No exige una percepción directa, no reserva el beneficio indirecto a concesiones y no adopta la perspectiva económica exclusiva de la entidad.",
+    "revision2": "La definición general recoge beneficios económicos del contratista tanto directos como indirectos. Un beneficio exclusivamente directo es un caso incluido, no el alcance de la definición. El beneficio del órgano y el confinamiento del indirecto a concesiones no reproducen la regla.",
+    "huella": "67c92cbf75e402198c08ceaf9f8dcb458341df460dbe0e97d9f87e9a856ce413"
+  },
+  {
+    "id": 3212,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la ventaja económica en el derecho a cobrar tarifas a los usuarios. Las cuatro alternativas permiten distinguir esa ventaja del pago directo de la entidad y del riesgo de explotación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2 (art. 2.1 LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-101 (art. 289.1 LCSP)",
+    "revision1": "El contratista obtiene una ventaja económica del derecho a cobrar a los usuarios. El artículo 2.1 no exige que la Administración pague directamente. La transferencia total de riesgos y el beneficio exclusivo de la entidad no son criterios de onerosidad.",
+    "revision2": "El beneficio indirecto puede hacer oneroso un contrato aunque no exista pago directo del órgano. Las tres alternativas lo excluyen como regla, lo circunscriben a concesiones o lo atribuyen al sujeto equivocado.",
+    "huella": "11418961606e7b1614d728e8699c78d032ebd7a5059c46dbd4b03e44a453937b"
+  },
+  {
+    "id": 3213,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene una pregunta de denominación con siglas vecinas plausibles de clasificación económica o estadística.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2 (art. 2.4 LCSP); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32002R2195 (Reglamento (CE) n.º 2195/2002, título y art. 1)",
+    "revision1": "El CPV es el Vocabulario común de contratos públicos, que identifica prestaciones. Las otras opciones designan la CPA, la CNAE y la NACE, con funciones de clasificación diferentes.",
+    "revision2": "El artículo 2.4 expande CPV como Vocabulario común de contratos públicos. Las otras opciones corresponden a clasificaciones de productos y actividades, que no identifican el nomenclátor contractual de ese artículo.",
+    "huella": "e782a260dcf807de047f03f2c5fa636069fa25e17e71f32f12b569dd1cca8edc"
+  },
+  {
+    "id": 3214,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ajusta el supuesto a una consulta en un expediente y se corrige la denominación oficial de uno de los reglamentos ofrecidos como distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2 (art. 2.4 LCSP); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32002R2195 (Reglamento (CE) n.º 2195/2002, título y art. 1); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32007R1370 (Reglamento (CE) n.º 1370/2007, título y art. 1)",
+    "revision1": "El Reglamento (CE) n.º 2195/2002 aprueba el CPV. Las directivas de contratación y concesiones no lo aprueban. El Reglamento (CE) n.º 1370/2007 regula los servicios públicos de transporte de viajeros por ferrocarril y carretera.",
+    "revision2": "El Reglamento (CE) 2195/2002 aprueba el CPV. Las Directivas 2014/23 y 2014/24 tienen otros objetos. El Reglamento 1370/2007 versa sobre transporte público de viajeros y su denominación oficial es Reglamento (CE), no (UE).",
+    "huella": "1272662a23687a16b0b92be33c6ecba5a78af59604d04e670498fcce84c9e0f9"
+  },
+  {
+    "id": 3215,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se preservan las cuatro relaciones de inclusión como objeto de la pregunta y se describe la relación que afirma la clave a partir de los listados legales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1 a 3.3 LCSP)",
+    "revision1": "El 3.2 parte de entidades del sector público y el 3.3.a incluye a las Administraciones Públicas entre los poderes adjudicadores. Las fundaciones públicas demuestran que la primera inclusión no es recíproca. Las sociedades puramente mercantiles de capital estatal mayoritario pueden integrar el sector público sin ser poder adjudicador.",
+    "revision2": "El 3.2 coloca a las Administraciones Públicas dentro del sector público y el 3.3.a las considera poderes adjudicadores. No se verifican las inclusiones inversas y las categorías no son excluyentes. Solo la respuesta correcta relaciona los tres ámbitos expresamente.",
+    "huella": "0170706044c9e146b9aef4d14662d37f7594aca9e28c4d6b2c22a8c9a3b31c08"
+  },
+  {
+    "id": 3216,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la anotación de las categorías concurrentes de un organismo autónomo en el supuesto de revisión de un expediente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c, 3.2.a y 3.3.a LCSP)",
+    "revision1": "El organismo autónomo figura en el sector público por 3.1.c, es Administración Pública por 3.2.a y, por ello, poder adjudicador por 3.3.a. Los distractores omiten uno o ambos ámbitos o los presentan como excluyentes.",
+    "revision2": "El organismo autónomo está en el sector público por el 3.1.c y es Administración Pública por el 3.2.a. Por ello, es poder adjudicador conforme al 3.3.a. Las opciones de exclusión total o parcial contradicen alguno de esos apartados.",
+    "huella": "46c1eeaaebf901107a6843cf0880cd63418bfb5c0407c5d5b012aa4359a8820e"
+  },
+  {
+    "id": 3217,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta expresamente por la clasificación del apartado 2 y se aclaran las inclusiones en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c, 3.2.a y 3.3.a LCSP)",
+    "revision1": "El 3.2.a remite al 3.1.c, donde están los organismos autónomos. Las otras opciones excluyen, respectivamente, la calidad de Administración Pública, la de poder adjudicador o la pertenencia al sector público.",
+    "revision2": "El organismo autónomo se incluye en el sector público por el 3.1.c y en Administraciones Públicas por remisión del 3.2.a. Las alternativas de menor encuadre excluyen categorías que sí reúne.",
+    "huella": "b4073867c1a3faa35f6075e0a22c2c5366e33e2d894c09b6a22839f7bf08b273"
+  },
+  {
+    "id": 3218,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica al Instituto Nacional de Estadística la clasificación del organismo autónomo para diferenciar el caso de la definición de memoria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c, 3.2.a y 3.3.a LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767#a24 (art. 24.1 de la Ley 12/1989)",
+    "revision1": "El organismo autónomo es Administración Pública aunque tenga personalidad jurídica diferenciada. También es poder adjudicador y entidad del sector público, por lo que las opciones que excluyen esas condiciones son falsas.",
+    "revision2": "Licitar no altera la condición de un organismo autónomo. Sus calificaciones están definidas por los apartados 1.c, 2.a y 3.a del artículo 3, de modo que no puede quedar en categorías que excluyen Administración Pública, poder adjudicador o sector público.",
+    "huella": "33ac4de03c05a61ce9846b5159844f752e77a6c2b5d4454bdcee9023cb47d0d1"
+  },
+  {
+    "id": 3219,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se adapta la pregunta a la categoría prevista en el apartado 2 y se sustituye la explicación genérica por la remisión concreta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.b, 3.2.a y 3.3.a LCSP)",
+    "revision1": "Las entidades gestoras se enumeran en el 3.1.b. El 3.2.a las califica como Administraciones Públicas y el 3.3.a como poderes adjudicadores. Los tres distractores eliminan alguna de esas condiciones.",
+    "revision2": "Las entidades gestoras están en el apartado 1.b, al que remite 3.2.a. Como Administración Pública, también son poder adjudicador. Las demás opciones las excluyen de una categoría a la que sí pertenecen.",
+    "huella": "31e49c0263a630821e96e1d5d64b4ca9c15d8ed144f1f2a17901aeb420aae755"
+  },
+  {
+    "id": 3220,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica a un organismo identificado la clasificación de las entidades gestoras y se explica la remisión legal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.b, 3.2.a y 3.3.a LCSP); https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a66 (art. 66.1.a del texto refundido de la Ley General de la Seguridad Social)",
+    "revision1": "La entidad gestora pertenece al sector público, es Administración Pública y por ello poder adjudicador. Las demás opciones excluyen uno o varios de esos efectos.",
+    "revision2": "Una entidad gestora sigue siendo Administración Pública al contratar un servicio. Las categorías de poder adjudicador no Administración Pública, sector público sin poder adjudicador y entidad ajena son falsas.",
+    "huella": "30183598e51735087fef5c0bf9cebb733bf50032b1b85350bb207a3daea942f5"
+  },
+  {
+    "id": 3221,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se iguala la extensión de las posibles categorías y se utiliza una explicación específica para las mutuas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.f, 3.2 y 3.3.c LCSP)",
+    "revision1": "Una mutua colaboradora aparece en 3.1.f y 3.3.c, pero 3.2.a no remite a esa letra y la mutua no es la entidad pública del 3.2.b. Es una entidad del sector público con condición de poder adjudicador sin ser Administración Pública.",
+    "revision2": "Las mutuas son sector público por el 3.1.f y poder adjudicador por el 3.3.c. El 3.2 no las clasifica como Administraciones Públicas. Los otros encuadres o sobrerrepresentan su naturaleza o niegan una condición expresa.",
+    "huella": "b7552533a349f539d17484d5c2231fb70faa4d5c6656107316adfac7f250851d"
+  },
+  {
+    "id": 3222,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aporta un supuesto de licitación de una mutua y se usan categorías de extensión comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.f, 3.2 y 3.3.c LCSP)",
+    "revision1": "La ley incluye a la mutua como poder adjudicador en el artículo 3.3.c. Declararla Administración Pública, denegarle la condición de poder adjudicador o excluirla del ámbito subjetivo contraviene el artículo 3.",
+    "revision2": "Una mutua colaboradora continúa siendo poder adjudicador fuera de las Administraciones Públicas por su condición legal, aunque adjudique servicios. Las alternativas de Administración Pública, no poder adjudicador y entidad ajena contradicen la enumeración.",
+    "huella": "1446b1a5a81aa40f134ac4a98f3db08e7aac447f8c327365e7b59754d3605779"
+  },
+  {
+    "id": 3223,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se limita la explicación a las fundaciones públicas y se hacen homogéneas las cuatro opciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.e, 3.2 y 3.3.b LCSP)",
+    "revision1": "El artículo 3.3.b incluye expresamente a las fundaciones públicas. Estas pertenecen al sector público por el 3.1.e y carecen de la condición de Administración Pública del 3.2.",
+    "revision2": "La fundación pública forma parte del sector público y la ley la enumera como poder adjudicador. No se incluye entre las Administraciones Públicas. Las restantes opciones alteran alguna de esas tres conclusiones.",
+    "huella": "1e4a8cc625b2eb67e46453d62123d05b1e3d3999670cd5d1e43499b4e51cf655"
+  },
+  {
+    "id": 3224,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la premisa que adelantaba la solución. El caso usa una aportación inicial mayoritaria que permite inferir el carácter público.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.e, 3.2 y 3.3.b LCSP)",
+    "revision1": "El 3.1.e.3.º considera pública a la fundación si la mayoría de los derechos de voto en su patronato corresponde a representantes del sector público. De ahí se sigue que es poder adjudicador por el 3.3.b y que las otras tres clasificaciones no se corresponden con la ley.",
+    "revision2": "Una fundación pública se incluye como poder adjudicador por el 3.3.b y queda fuera de las Administraciones Públicas por el 3.2. El enunciado ya indica la segunda mitad de la respuesta y elimina directamente una alternativa.",
+    "huella": "5db6880cabd8d35e6070786992255b1886a3da479beb04c08b94d66b14e1fcc7"
+  },
+  {
+    "id": 3225,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica al propietario público y se diferencia la pertenencia al sector público de los criterios de poder adjudicador.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h, 3.2 y 3.3.d LCSP)",
+    "revision1": "Una participación directa de la AGE superior al 50 % incluye a la sociedad conforme al 3.1.h. La actividad mercantil sin los requisitos del 3.3.d impide clasificarla como poder adjudicador. Su forma societaria tampoco es una de las del 3.2.",
+    "revision2": "La sociedad con capital público mayoritario correspondiente a los sujetos del 3.1.h integra el sector público. Al tratarse de una sociedad de mercado que no cumple 3.3.d, no es poder adjudicador, y la forma mercantil no cabe en el 3.2.",
+    "huella": "bb675f4b3e2c04d08e0d8f8b542cfdf72974ff034ca930580e21b9409a9b7a77"
+  },
+  {
+    "id": 3226,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Con el 60 % de capital municipal concurre el artículo 3.1.h. La mención a necesidades generales no mercantiles deja abiertos el carácter industrial, el interés general y el alcance del control municipal a efectos del 3.3.d. Según esos hechos omitidos, puede ser poder adjudicador o entidad del sector público sin esa condición. Propuesta: especificar que se creó para atender necesidades de interés general sin carácter industrial ni mercantil y que el ayuntamiento controla su gestión o nombra a más de la mitad del órgano de administración. Conservar la clave literal y su posición.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h, 3.2 y 3.3.d LCSP)",
+    "revision1": "La sociedad es sector público por la participación municipal. Las necesidades son de interés general, sin carácter industrial ni mercantil, y un poder adjudicador nombra a más de la mitad del órgano de administración. La forma societaria impide que sea Administración Pública.",
+    "revision2": "El 60 % de capital municipal prueba inclusión en el sector público. La calificación adicional exige creación específica para necesidades de interés general que carezcan de carácter industrial o mercantil y un vínculo de control, financiación o nombramiento. «Necesidades generales no mercantiles» no descarta carácter industrial ni precisa el interés general. Según esa circunstancia omitida, el supuesto admite la clave o sector público sin poder adjudicador.",
+    "huella": "250d5ae97be135a4b1f0ecb865a91c0402d593fe4d763d2d88bf59f174c8f84f"
+  },
+  {
+    "id": 3227,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica por medio de ejemplos la diferencia entre pertenencia al sector público y condición de poder adjudicador.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h, 3.2 y 3.3 LCSP)",
+    "revision1": "La participación pública mayoritaria puede situar a una sociedad mercantil en el sector público sin que satisfaga el 3.3.d. Por el contrario, la Administración Pública del artículo 3.2 integra el sector público y es poder adjudicador. La condición de fundación pública no confiere por sí sola el carácter de Administración Pública.",
+    "revision2": "El artículo 3 distingue sector público y poder adjudicador. Permite, por ejemplo, sociedades públicas sin condición de poder adjudicador. Las Administraciones no agotan los poderes adjudicadores y una fundación pública integra el sector público por previsión expresa.",
+    "huella": "5d6f1805f313f17dd97dab8aaf52958e07caa18ceb083e9ca9edf1a21741c5d6"
+  },
+  {
+    "id": 3228,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se corrige quién ostenta la participación del 75 % y se mantienen cuatro conclusiones cercanas sobre la pertenencia al sector público.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.h, 3.2 y 3.3.d LCSP)",
+    "revision1": "La AGE tiene el 75 % del capital social, lo que basta para la inclusión del 3.1.h. La ausencia de las condiciones del 3.3.d excluye la calidad de poder adjudicador y la forma mercantil no está entre las Administraciones Públicas.",
+    "revision2": "La AGE posee un 75 % de capital y supera el umbral de participación para el sector público. La forma societaria y la actividad mercantil sin requisitos del 3.3.d excluyen las afirmaciones de Administración Pública o de poder adjudicador necesario.",
+    "huella": "17182b2064df57dd30a91edf71988f2eb3face2fe72d95d0f3af688be7593b35"
+  },
+  {
+    "id": 3229,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la clasificación a la remisión que se debe recordar y se mantienen tres categorías cercanas como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3 (art. 3.1.c, 3.2.a y 3.3.a LCSP)",
+    "revision1": "El artículo 3.2.a remite a la letra c) del apartado 1, que incluye expresamente las universidades públicas. También son poderes adjudicadores y forman parte del sector público, de modo que las otras tres opciones no encajan.",
+    "revision2": "La universidad pública está expresamente incluida en el artículo 3.1.c y por remisión tiene carácter de Administración Pública en el 3.2.a. Por ello es poder adjudicador. Cada alternativa restante niega una de esas calificaciones.",
+    "huella": "e0846d060f81423fdadab268e986c185015e0145002a4c2e36c110349baf1f9c"
+  }
+]
