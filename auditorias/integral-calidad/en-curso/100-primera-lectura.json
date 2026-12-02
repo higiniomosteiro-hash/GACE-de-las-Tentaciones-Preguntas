@@ -1,0 +1,354 @@
+{
+  "lote": "100",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 900054,
+  "pendientes": [
+    900054,
+    900055,
+    900056,
+    900057,
+    900058,
+    900059,
+    900060,
+    900061,
+    900062,
+    900063,
+    900064,
+    900065,
+    900066,
+    900067,
+    900068,
+    900069,
+    900070,
+    900071,
+    900072,
+    900073
+  ],
+  "registros": [
+    {
+      "id": 900034,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservo el reconocimiento de la denominación constitucional exacta y empleo otros títulos o fórmulas nominales próximas.",
+      "fuente": "Constitución Española, art. 56.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56)",
+      "revision1": "El artículo 56.2 emplea «Rey de España». Las otras fórmulas no son el título que fija el artículo. Se mantiene la posibilidad de usar otros títulos de la Corona.",
+      "changes": {
+        "question": "¿Qué título atribuye expresamente la Constitución al monarca español en su artículo 56.2?",
+        "options": [
+          "Rey del Estado español",
+          "Rey de España",
+          "Príncipe de España",
+          "Rey de las Españas"
+        ],
+        "explanation": "El título constitucional es Rey de España. El artículo 56.2 permite además utilizar los demás títulos que correspondan a la Corona."
+      }
+    },
+    {
+      "id": 900035,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aclaro que su comunidad histórica remite a España. Conservo categorías de países de formato comparable.",
+      "fuente": "Constitución Española, art. 56.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56)",
+      "revision1": "El artículo 56.1 menciona expresamente las naciones de la comunidad histórica de España. No identifica al grupo destacado mediante su pertenencia a la UE, al Consejo de Europa o a la OTAN.",
+      "changes": {
+        "question": "¿Qué grupo de naciones destaca el artículo 56.1 al encomendar al Rey la más alta representación internacional del Estado español?",
+        "explanation": "El Rey asume la más alta representación del Estado español en las relaciones internacionales. El artículo 56.1 destaca especialmente las relaciones con las naciones de la comunidad histórica de España."
+      }
+    },
+    {
+      "id": 900036,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Acoto a la persona nombrada literalmente en el artículo y conservo cuatro monarcas españoles de la dinastía.",
+      "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "El texto menciona a Juan Carlos I de Borbón y lo identifica como legítimo heredero de la dinastía histórica. Felipe VI, Alfonso XII y Alfonso XIII no son el monarca designado en el precepto.",
+      "changes": {
+        "question": "¿En los sucesores de qué monarca declara hereditaria la Corona el artículo 57.1 de la Constitución?",
+        "explanation": "El artículo 57.1 declara hereditaria la Corona de España en los sucesores de Juan Carlos I de Borbón, a quien identifica como legítimo heredero de la dinastía histórica."
+      }
+    },
+    {
+      "id": 900037,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Preciso que la comparación se produce entre líneas y que el grado se examina después. Reúno factores reales del orden sucesorio.",
+      "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "La línea anterior prevalece sobre las posteriores. Proximidad de grado, sexo y edad solo operan después, en la secuencia del artículo.",
+      "changes": {
+        "question": "En la sucesión a la Corona, ¿qué factor tiene prioridad antes de comparar el grado de parentesco?",
+        "options": [
+          "La proximidad del grado",
+          "La línea anterior",
+          "La mayor edad",
+          "El sexo masculino"
+        ],
+        "explanation": "El artículo 57.1 da preferencia a la línea anterior. Dentro de una misma línea se compara la proximidad del grado, y después operan los criterios de sexo y edad en los supuestos previstos."
+      }
+    },
+    {
+      "id": 900038,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo la pregunta dentro de una misma línea y convierto los distractores en otros criterios comparables para elegir el grado.",
+      "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "Dentro de la línea se prefiere el grado más próximo. Lejanía, edad o sexo no sustituyen ese criterio cuando los grados difieren.",
+      "changes": {
+        "question": "¿Qué grado de parentesco tiene preferencia entre personas de una misma línea en la sucesión a la Corona?",
+        "options": [
+          "El de la persona de mayor edad",
+          "El más remoto",
+          "El más próximo",
+          "El del varón, aunque su grado sea más remoto"
+        ],
+        "explanation": "Dentro de una misma línea, el artículo 57.1 prefiere el grado más próximo. La preferencia por sexo solo puede aplicarse si el grado también coincide."
+      }
+    },
+    {
+      "id": 900039,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Indico las dos condiciones que preceden a la comparación por sexo. Enfrento reglas de preferencia comparables en vez de un órgano que no decide en este supuesto.",
+      "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "Dentro de la misma línea y grado, el artículo prefiere al varón. Anteponer a la mujer, la edad o la mayoría de edad no refleja ese criterio.",
+      "changes": {
+        "question": "Si dos personas están en la misma línea sucesoria y en el mismo grado, ¿qué preferencia aplica el artículo 57.1 de la Constitución?",
+        "options": [
+          "La mujer al varón",
+          "El varón a la mujer",
+          "La persona de más edad, con independencia del sexo",
+          "La persona mayor de edad frente a la menor, con independencia del sexo"
+        ],
+        "explanation": "En la misma línea y grado, el artículo 57.1 prefiere al varón frente a la mujer. La edad decide entre personas del mismo sexo una vez que coinciden línea y grado."
+      }
+    },
+    {
+      "id": 900040,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aclaro los tres criterios previos a la edad. Sustituyo designaciones de órganos sin papel en el supuesto por otras reglas de elección plausibles.",
+      "fuente": "Constitución Española, art. 57.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "La mayor edad es el último criterio, después de línea, grado y sexo. Ni se prefiere la menor edad ni se remite el desempate al Rey o a las Cortes.",
+      "changes": {
+        "question": "Si dos personas llamadas a suceder en la Corona coinciden en línea, grado y sexo, ¿cuál tiene preferencia?",
+        "options": [
+          "La designada por las Cortes Generales",
+          "La designada por el Rey",
+          "La de menos edad",
+          "La de más edad"
+        ],
+        "explanation": "El artículo 57.1 otorga preferencia a la persona de más edad cuando ya coinciden la línea, el grado y el sexo."
+      }
+    },
+    {
+      "id": 900041,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Pregunto por la denominación expresamente recogida en la Constitución y suprimo adverbios que delataban los distractores. La explicación recoge la forma femenina del régimen de títulos.",
+      "fuente": "Constitución Española, art. 57.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) y Real Decreto 1368/1987, art. 2 (https://www.boe.es/buscar/act.php?id=BOE-A-1987-25284#a2)",
+      "revision1": "El artículo 57.2 cita Príncipe de Asturias. Las dignidades de Infante de España, Príncipe de Viana y Príncipe de Girona no son la denominación que el artículo menciona expresamente.",
+      "changes": {
+        "question": "¿Qué dignidad menciona expresamente el artículo 57.2 de la Constitución para la persona heredera de la Corona?",
+        "options": [
+          "Infante de España",
+          "Príncipe de Viana",
+          "Príncipe de Asturias",
+          "Príncipe de Girona"
+        ],
+        "explanation": "El artículo 57.2 utiliza la denominación Príncipe de Asturias y prevé también los títulos vinculados tradicionalmente a la persona sucesora. El artículo 2 del Real Decreto 1368/1987 recoge la fórmula Príncipe o Princesa de Asturias."
+      }
+    },
+    {
+      "id": 900042,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo la hipótesis de que se extingan todas las líneas sucesorias. Las cuatro alternativas son órganos constitucionales reales.",
+      "fuente": "Constitución Española, art. 57.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "La competencia corresponde a las Cortes Generales. Ni el Tribunal Constitucional, ni el Consejo de Estado, ni el Consejo de Ministros proveen la sucesión en ese supuesto.",
+      "changes": {
+        "question": "Si se extinguen todas las líneas llamadas en Derecho a suceder en la Corona, ¿qué órgano debe proveer a la sucesión?",
+        "explanation": "Las Cortes Generales proveen a la sucesión en la forma que más convenga a los intereses de España."
+      }
+    },
+    {
+      "id": 900043,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Identifico que la prohibición ha de proceder de los dos sujetos constitucionales. Sustituyo tres opciones asimétricas por pares de autoridades.",
+      "fuente": "Constitución Española, art. 57.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "El artículo exige prohibición expresa del Rey y de las Cortes Generales. Ni solo una Cámara ni el Gobierno reemplazan a alguno de los dos titulares requeridos.",
+      "changes": {
+        "question": "¿De qué dos autoridades debe proceder la prohibición expresa de matrimonio para que pueda dar lugar a exclusión en la sucesión a la Corona?",
+        "options": [
+          "Del Rey y del Consejo de Ministros",
+          "Del Rey y del Congreso de los Diputados",
+          "Del Rey y de las Cortes Generales",
+          "Del Gobierno y de las Cortes Generales"
+        ],
+        "explanation": "La exclusión requiere que el matrimonio se contraiga contra la prohibición expresa del Rey y de las Cortes Generales. La regla se aplica a quien tiene derecho a la sucesión."
+      }
+    },
+    {
+      "id": 900044,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Incluyo las condiciones de la exclusión y ofrezco perímetros sucesorios alternativos. Mantengo la diferencia entre descendientes y otros familiares.",
+      "fuente": "Constitución Española, art. 57.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "Quedan fuera la persona con derecho a suceder y sus descendientes. No se limita a la persona, a hijos mayores de edad o a una línea ascendente o colateral.",
+      "changes": {
+        "question": "Una persona con derecho a suceder contrae matrimonio pese a la prohibición expresa del Rey y de las Cortes Generales. ¿A quién afecta la exclusión sucesoria?",
+        "options": [
+          "A la persona y sus descendientes",
+          "A la persona y sus parientes colaterales",
+          "Solo a la persona que contrajo matrimonio",
+          "A la persona y solo a sus hijos mayores de edad"
+        ],
+        "explanation": "El artículo 57.4 excluye de la sucesión a quien contrajo matrimonio contra la prohibición expresa y a sus descendientes, sin distinguir por edad."
+      }
+    },
+    {
+      "id": 900045,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aclaro que se busca la clase de norma exigida por la Constitución. Mantengo cuatro tipos normativos comparables y fundamento el alcance de la reserva.",
+      "fuente": "Constitución Española, art. 57.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57)",
+      "revision1": "El artículo 57.5 reserva la materia a ley orgánica. Reales decretos, decretos legislativos y leyes ordinarias no tienen el rango específico requerido.",
+      "changes": {
+        "question": "¿Qué tipo de norma exige la Constitución para resolver las abdicaciones y las renuncias en la sucesión a la Corona?",
+        "explanation": "El artículo 57.5 reserva a la ley orgánica las abdicaciones, las renuncias y las dudas de hecho o de derecho que surjan en el orden sucesorio."
+      }
+    },
+    {
+      "id": 900046,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo cuatro citas próximas de ley orgánica y distingo la fecha de la disposición de la fecha en la que produjo efectos.",
+      "fuente": "Constitución Española, art. 57.5 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) y Ley Orgánica 3/2014, artículo único y disposición final única, BOE del 19 de junio de 2014 (https://www.boe.es/eli/es/lo/2014/06/18/3)",
+      "revision1": "La disposición aprobada fue la LO 3/2014, de 18 de junio. La publicación el 19 de junio determinó su entrada en vigor y la eficacia de la abdicación. Los demás números, fechas y años no identifican esa ley.",
+      "changes": {
+        "question": "¿Qué ley orgánica hizo efectiva la abdicación del rey Juan Carlos I de Borbón?",
+        "explanation": "La Ley Orgánica 3/2014 lleva fecha de 18 de junio. Se publicó en el BOE el 19 de junio de 2014 y la abdicación fue efectiva desde su entrada en vigor, en el momento de la publicación."
+      }
+    },
+    {
+      "id": 900047,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso fechas del expediente que compiten con la publicación y entrada en vigor. Separo la comunicación de la voluntad, la fecha de la ley y la eficacia.",
+      "fuente": "Ley Orgánica 3/2014, artículo único y disposición final única, BOE del 19 de junio de 2014 (https://www.boe.es/eli/es/lo/2014/06/18/3)",
+      "revision1": "La abdicación tuvo efecto el 19 de junio de 2014. La ley está fechada el día 18 y Juan Carlos I comunicó su voluntad el 2 de junio. El día 20 es posterior.",
+      "changes": {
+        "question": "¿En qué fecha entró en vigor la ley orgánica que hizo efectiva la abdicación de Juan Carlos I?",
+        "options": [
+          "18 de junio de 2014",
+          "20 de junio de 2014",
+          "19 de junio de 2014",
+          "2 de junio de 2014"
+        ],
+        "explanation": "La ley hizo efectiva la abdicación en el momento de su publicación en el BOE, el 19 de junio de 2014. La disposición lleva fecha del día 18."
+      }
+    },
+    {
+      "id": 900048,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso la terminología constitucional para la pareja de la persona titular y comparo la Regencia con otras funciones constitucionales de la Corona.",
+      "fuente": "Constitución Española, art. 58 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a58) y Constitución Española, art. 59 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59)",
+      "revision1": "El artículo 58 contempla la Regencia como única excepción. Sancionar leyes, acreditar representantes o presidir sesiones del Consejo de Ministros no son excepciones autónomas por la condición de consorte.",
+      "changes": {
+        "question": "¿En qué supuesto prevé el artículo 58 de la Constitución que la Reina consorte o el consorte de la Reina puedan asumir funciones constitucionales?",
+        "options": [
+          "La presidencia del Consejo de Ministros",
+          "La acreditación de representantes diplomáticos",
+          "La sanción de las leyes",
+          "La Regencia"
+        ],
+        "explanation": "El artículo 58 contempla la Regencia como excepción a la regla sobre las funciones constitucionales de la Reina consorte o del consorte de la Reina."
+      }
+    },
+    {
+      "id": 900049,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Diferencio la prioridad de los progenitores de la llamada subsidiaria al pariente adulto y de la tutela testamentaria.",
+      "fuente": "Constitución Española, art. 59.1 y 59.4 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59)",
+      "revision1": "El padre o la madre ejerce la Regencia con prioridad si reúne los requisitos. El pariente adulto más próximo solo actúa en defecto de progenitor habilitado. El tutor y el presidente del Congreso no son titulares prioritarios.",
+      "changes": {
+        "question": "Cuando el Rey es menor de edad, ¿quién está llamado en primer lugar a ejercer la Regencia si reúne los requisitos constitucionales?",
+        "options": [
+          "El tutor testamentario",
+          "Su padre o su madre",
+          "El pariente mayor de edad más próximo en el orden sucesorio",
+          "El presidente del Congreso"
+        ],
+        "explanation": "La Regencia corresponde primero al padre o la madre del Rey. En su defecto, corresponde al pariente mayor de edad más próximo a suceder en la Corona según el orden constitucional."
+      }
+    },
+    {
+      "id": 900050,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Enuncio la actuación necesaria para abrir la Regencia por inhabilitación sin presentar la decisión como una declaración judicial. Comparo órganos constitucionales.",
+      "fuente": "Constitución Española, art. 59.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59)",
+      "revision1": "Las Cortes Generales reconocen la imposibilidad del Rey de ejercer su autoridad. El Congreso por sí solo, el Gobierno o el Tribunal Constitucional no tienen esta atribución.",
+      "changes": {
+        "question": "Si el Rey se inhabilita para ejercer su autoridad, ¿qué órgano debe reconocer esa imposibilidad a efectos de constituir la Regencia?",
+        "explanation": "El artículo 59.2 atribuye el reconocimiento de la imposibilidad a las Cortes Generales. A partir de ese reconocimiento se aplica la regla constitucional de sustitución."
+      }
+    },
+    {
+      "id": 900051,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Explicito la premisa parlamentaria y la mayoría de edad del heredero. Uso como alternativas personas que desempeñan otros papeles en la Regencia o la tutela.",
+      "fuente": "Constitución Española, art. 59.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59)",
+      "revision1": "El Príncipe heredero adulto asume inmediatamente la Regencia una vez reconocida la imposibilidad. El progenitor o el pariente adulto se consideran en el supuesto subsidiario previsto para un heredero menor. La tutela tiene otra finalidad.",
+      "changes": {
+        "question": "Las Cortes Generales reconocen que el Rey no puede ejercer su autoridad y el Príncipe heredero es mayor de edad. ¿Quién asume inmediatamente la Regencia?",
+        "options": [
+          "El pariente mayor de edad más próximo designado por las Cortes",
+          "El Príncipe heredero",
+          "El padre o la madre del Rey con preferencia sobre el heredero",
+          "El tutor de la persona titular de la Corona"
+        ],
+        "explanation": "Una vez reconocida la imposibilidad, el Príncipe heredero mayor de edad entra inmediatamente a ejercer la Regencia. Si es menor, se aplica provisionalmente el orden del artículo 59.1."
+      }
+    },
+    {
+      "id": 900052,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Pregunto por la lista completa de composiciones permitidas y hago homogéneas las cuatro listas numéricas.",
+      "fuente": "Constitución Española, art. 59.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59)",
+      "revision1": "El artículo 59.3 permite una, tres o cinco personas. Las restantes series contienen cifras no previstas, como dos o siete, u omiten una composición permitida.",
+      "changes": {
+        "question": "¿Qué lista recoge todas las composiciones permitidas para la Regencia nombrada por las Cortes Generales?",
+        "options": [
+          "Una, dos o tres",
+          "Una, tres o siete",
+          "Tres, cinco o siete",
+          "Una, tres o cinco"
+        ],
+        "explanation": "Si no hay ninguna persona a la que corresponda la Regencia, las Cortes Generales la nombran. Debe componerse de una, tres o cinco personas."
+      }
+    },
+    {
+      "id": 900053,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservo el carácter subsidiario del nombramiento y acerco los distractores a sus órganos constitucionales, incluido el Congreso por sí solo.",
+      "fuente": "Constitución Española, art. 59.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59)",
+      "revision1": "Las Cortes Generales nombran la Regencia cuando nadie está llamado a ejercerla. No corresponde al Congreso por sí solo, al Rey ni al Gobierno.",
+      "changes": {
+        "question": "Cuando no hay ninguna persona llamada por la Constitución a ejercer la Regencia, ¿qué órgano debe nombrarla?",
+        "options": [
+          "El Rey",
+          "Las Cortes Generales",
+          "El Congreso de los Diputados",
+          "El Gobierno"
+        ],
+        "explanation": "El artículo 59.3 atribuye el nombramiento a las Cortes Generales si no existe una persona a la que corresponda la Regencia por las reglas anteriores."
+      }
+    }
+  ]
+}

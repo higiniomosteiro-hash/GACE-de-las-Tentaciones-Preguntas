@@ -1,0 +1,51 @@
+{
+  "lote": "102",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": null,
+  "pendientes": [],
+  "registros": [
+    {
+      "id": 900114,
+      "revision2": "La tercera opción reparte correctamente nombramiento, propuesta y audiencia. El Congreso puede disponer una comparecencia a efectos de idoneidad, pero no nombra. El CGPJ es oído y ni formula propuesta vinculante ni nombra. El Senado no cumple la función de audiencia y el Rey no formula la propuesta.",
+      "estado": "aprobada",
+      "fuente": "CE art. 124.4 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a124 | Ley 50/1981 art. 29.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-1982-837#a29",
+      "propuesta": "Acotar el enunciado al artículo 124.4 CE para distinguir sus tres funciones de la comparecencia eventual ante el Congreso en el Estatuto Orgánico. Desarrollar «Consejo General del Poder Judicial» en las opciones. Mantener el sentido de la clave."
+    },
+    {
+      "id": 900115,
+      "revision2": "La segunda coincide con la elección por la Asamblea de entre sus miembros y el nombramiento por el Rey. El Rey no propone a la Asamblea ni decide libremente. Ni el Consejo de Gobierno elige ni el Presidente del Gobierno de España nombra. La remisión al sistema institucional del art. 152.1 evita una generalización sobre todos los Estatutos.",
+      "estado": "aprobada",
+      "fuente": "CE art. 152.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152",
+      "propuesta": "Mantener enunciado, clave y orden. Para aumentar la proximidad del cuarto distractor, formular «Es elegido por la Asamblea entre cualquier persona que cumpla los requisitos de elegibilidad y nombrado por el Rey»."
+    },
+    {
+      "id": 900116,
+      "revision2": "La tercera identifica uno de los tres supuestos del art. 64.1. El nombramiento de los demás miembros se produce a propuesta del Presidente del Gobierno y el referéndum consultivo lo refrenda el Presidente del Gobierno según la LO 2/1980. La expedición de decretos acordados en Consejo de Ministros sigue la regla general de refrendo y no es una de las tres excepciones de la presidencia del Congreso.",
+      "estado": "aprobada",
+      "fuente": "CE arts. 62.e–f, 64.1, 92.2 y 100 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a100 | LO 2/1980 art. 2.3 | https://www.boe.es/buscar/act.php?id=BOE-A-1980-1564#a2",
+      "propuesta": "Eliminar «ordinaria» de «convocatoria ordinaria de un referéndum consultivo» por innecesario. Citar el art. 2.3 LO 2/1980 en el fundamento del distractor y explicitar propuesta de candidato, nombramiento y disolución del art. 99 como actos del Presidente del Congreso."
+    },
+    {
+      "id": 900117,
+      "revision2": "La tercera reproduce la consecuencia de invalidez. La primera presume validez a pesar del defecto. La segunda contradice validez y ausencia de responsabilidad regia. La cuarta inventa una convalidación por quince días. El supuesto ya excluye los nombramientos y relevos del art. 65.2 al partir de un acto que sí requiere refrendo.",
+      "estado": "aprobada",
+      "fuente": "CE arts. 56.3, 64.2 y 65.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65",
+      "propuesta": "Sustituir el transcurso arbitrario de quince días por un distractor de eficacia más cercano, por ejemplo «El acto adquiere validez con su publicación oficial»."
+    },
+    {
+      "id": 900118,
+      "revision2": "La primera es la disolución por falta de investidura que exige refrendo del Presidente del Congreso. El nombramiento de miembros de la Casa del Rey está exceptuado de refrendo por los arts. 56.3 y 65.2. La propuesta de candidato y el nombramiento de Presidente del Gobierno también corresponden al Presidente del Congreso, nunca para esos supuestos al Ministro de la Presidencia o al Presidente del Senado.",
+      "estado": "aprobada",
+      "fuente": "CE arts. 56.3, 64.1, 65.2 y 99.1, 99.3 y 99.5 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+      "propuesta": "Identificar «Disolución de ambas Cámaras conforme al artículo 99.5» en la primera opción y eliminar «necesariamente» en el distractor sobre la Casa para mantener el paralelismo."
+    },
+    {
+      "id": 900119,
+      "revision2": "La tercera es la regla de distribución libre de la dotación global prevista para el sostenimiento de la Familia y Casa. El Congreso no individualiza gastos mediante el art. 65.1. El Rey nombra y releva libremente a los miembros militares y civiles, de modo que Consejo de Ministros y Senado no intervienen en los términos propuestos.",
+      "estado": "aprobada",
+      "fuente": "CE art. 65.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65",
+      "propuesta": "Mantener los tres distractores, que cambian el órgano o el grado de libertad. Si se amplía la clave, indicar que la dotación se destina al sostenimiento de su Familia y Casa."
+    }
+  ]
+}

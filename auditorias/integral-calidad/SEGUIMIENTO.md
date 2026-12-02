@@ -18,6 +18,19 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 
 En los 200 IDs de organización de la Unión Europea de los lotes 095 a 099, la posición original de la clave repite el ciclo 3, 2, 1, 4. El patrón se conserva por la misma restricción del encargo.
 
+## Lecturas guardadas para reanudar
+
+Estas fichas permiten continuar desde el ID indicado. El total consolidado se actualiza al cotejar las dos lecturas de cada lote.
+
+| Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
+| --- | --- | ---: | ---: | --- |
+| [099](en-curso/099-primera-lectura.json) | Primera | 22 de 40 | 4687 | ID 4688 |
+| [099](en-curso/099-segunda-lectura.json) | Segunda | 40 de 40 | 4705 | Lectura completa |
+| [100](en-curso/100-primera-lectura.json) | Primera | 20 de 40 | 900053 | ID 900054 |
+| [100](en-curso/100-segunda-lectura.json) | Segunda | 14 de 40 | 900047 | ID 900048 |
+| [101](en-curso/101-primera-lectura.json) | Primera | 20 de 40 | 900093 | ID 900094 |
+| [102](en-curso/102-segunda-lectura.json) | Segunda | 6 de 6 | 900119 | Lectura completa |
+
 
 ## Cobertura por tema
 
