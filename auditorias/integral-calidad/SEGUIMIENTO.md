@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3884 de 4104** preguntas activas. Se han aprobado **3724**, bloqueado **160** y reescrito **3424**. Quedan **220** sin doble revisión consolidada.
+Doble revisión consolidada de **3924 de 4104** preguntas activas. Se han aprobado **3763**, bloqueado **161** y reescrito **3455**. Quedan **180** sin doble revisión consolidada.
 
-El registro contiene **104 lotes consolidados**. El último según la cola es el **104**, hasta el ID **900199**.
+El registro contiene **105 lotes consolidados**. El último según la cola es el **105**, hasta el ID **900239**.
 
-El primer lote pendiente de consolidación es el **105** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900200**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **106** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900240**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -24,8 +24,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [105](en-curso/105-primera-lectura.json) | Primera | 40 de 40 | 900239 | Lectura completa |
-| [105](en-curso/105-segunda-lectura.json) | Segunda | 30 de 40 | 900229 | ID 900230 |
 | [106](en-curso/106-primera-lectura.json) | Primera | 40 de 40 | 900279 | Lectura completa |
 | [106](en-curso/106-segunda-lectura.json) | Segunda | 30 de 40 | 900269 | ID 900270 |
 | [107](en-curso/107-primera-lectura.json) | Primera | 20 de 40 | 900299 | ID 900300 |
@@ -56,7 +54,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 196 | 4 | 0 | 194 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 85 | 1 | 0 | 76 |
-| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 76 | 4 | 220 | 76 |
+| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 115 | 5 | 180 | 107 |
 
 ## Registro por lote
 
@@ -164,6 +162,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [102](resultados/102.json) · 6 aprobadas, 0 bloqueadas, 6 reescritas. IDs reescritos 900114, 900115, 900116, 900117, 900118, 900119.
 - [103](resultados/103.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 900120, 900121, 900122, 900123, 900124, 900125, 900126, 900127, 900128, 900130, 900131, 900132, 900133, 900134, 900135, 900136, 900137, 900138, 900139, 900140, 900141, 900142, 900143, 900144, 900145, 900146, 900147, 900148, 900149, 900150, 900151, 900152, 900153, 900154, 900155, 900156, 900157, 900158, 900159.
 - [104](resultados/104.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 900160, 900161, 900162, 900163, 900164, 900165, 900166, 900167, 900168, 900169, 900170, 900172, 900173, 900174, 900175, 900176, 900177, 900178, 900179, 900182, 900183, 900184, 900185, 900186, 900187, 900188, 900189, 900190, 900191, 900192, 900193, 900194, 900195, 900196, 900197, 900198, 900199.
+- [105](resultados/105.json) · 39 aprobadas, 1 bloqueadas, 31 reescritas. IDs reescritos 900200, 900201, 900202, 900203, 900207, 900208, 900210, 900212, 900213, 900214, 900215, 900216, 900217, 900218, 900219, 900220, 900221, 900222, 900223, 900224, 900225, 900226, 900227, 900228, 900229, 900230, 900231, 900234, 900236, 900237, 900239.
 
 ## Preguntas bloqueadas
 
@@ -327,6 +326,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 900171. El artículo 70.1 TREBEP fija tres años y el 70.2 exige publicar la oferta. La segunda lectura vincula publicación y eficacia por el artículo 39.2 de la Ley 39/2015 y aporta una aplicación autonómica publicada en el DOGV. El artículo 39.2 regula la demora de eficacia cuando el acto esté supeditado a su publicación. No fija expresamente el inicio del plazo trienal del TREBEP. La STS 930/2025, FJ quinto, apartados 3 y 15 a 17, acota la cuestión casacional al alcance de la ejecución, excluye el cómputo y se refiere a la aprobación en su razonamiento. El artículo 48.4 de la Ley 2/2015 de Galicia sí fija expresamente el inicio al día siguiente de la publicación. La clave acierta en la duración básica de tres años y el máximo estatal de dos años desde la publicación de la convocatoria. El enunciado afirma una combinación general del marco básico y estatal que también incluye el inicio en la publicación de la OEP. Propuesta: preguntar conjuntamente por la ejecución de una OEP sujeta al artículo 48.4 gallego y la de una convocatoria estatal del artículo 108.2, explicando los hitos de publicación y el cómputo gallego desde el día siguiente. Se preservan literal e índice. [Lote 104](resultados/104.json)
 - ID 900180. El artículo 70.1 TREBEP fija tres años y el 70.2 exige publicar la oferta. La segunda lectura vincula publicación y eficacia por el artículo 39.2 de la Ley 39/2015 y aporta una aplicación autonómica publicada en el DOGV. El artículo 39.2 regula la demora de eficacia cuando el acto esté supeditado a su publicación. No fija expresamente el inicio del plazo trienal del TREBEP. La STS 930/2025, FJ quinto, apartados 3 y 15 a 17, acota la cuestión casacional al alcance de la ejecución, excluye el cómputo y se refiere a la aprobación en su razonamiento. El artículo 48.4 de la Ley 2/2015 de Galicia sí fija expresamente el inicio al día siguiente de la publicación. El enunciado pregunta directamente por el inicio del «plazo básico» sin otro ámbito. Convocatoria, lista y primer ejercicio son hitos posteriores y no aportan otra respuesta plausible. Propuesta: «Según el artículo 48.4 de la Ley de empleo público de Galicia, ¿qué acto marca el inicio del cómputo del plazo para ejecutar la OEP?». La explicación indicaría el día siguiente a la publicación. Se preservan literal e índice. [Lote 104](resultados/104.json)
 - ID 900181. El artículo 70.1 TREBEP fija tres años y el 70.2 exige publicar la oferta. La segunda lectura vincula publicación y eficacia por el artículo 39.2 de la Ley 39/2015 y aporta una aplicación autonómica publicada en el DOGV. El artículo 39.2 regula la demora de eficacia cuando el acto esté supeditado a su publicación. No fija expresamente el inicio del plazo trienal del TREBEP. La STS 930/2025, FJ quinto, apartados 3 y 15 a 17, acota la cuestión casacional al alcance de la ejecución, excluye el cómputo y se refiere a la aprobación en su razonamiento. El artículo 48.4 de la Ley 2/2015 de Galicia sí fija expresamente el inicio al día siguiente de la publicación. El supuesto aporta febrero y octubre pero no sitúa la oferta en una Administración sujeta a una regla expresa sobre el inicio; la cronología por sí sola no determina la solución normativa del plazo básico. Propuesta: situar la OEP hipotética publicada en febrero de 2026 en el ámbito de la Ley 2/2015 de Galicia y preguntar qué publicación desencadena el cómputo de su artículo 48.4. La explicación indicaría el día siguiente a la publicación de febrero. Se preservan literal e índice. [Lote 104](resultados/104.json)
+- ID 900233. El enunciado original dice que el aspirante «obtiene la titulación exigida» después del cierre, sin determinar si entonces completó los requisitos académicos o si solo recibió el título. La base 3.7 de la convocatoria estatal de 24 de noviembre de 2026 permite concurrir cuando se está en condiciones de obtenerlo al cierre: se acreditan las asignaturas o créditos superados y, en su caso, el abono de tasas. Si los requisitos ya se cumplían, la clave que afirma que falta la titulación no es correcta. Propuesta: «En un proceso de ingreso en la AGE, un aspirante cumple dieciséis años durante el plazo para presentar solicitudes y supera la última asignatura necesaria para obtener la titulación exigida después del cierre. ¿Qué requisito no reúne en la fecha exigida?». Conservar la respuesta literal y su posición. [Lote 105](resultados/105.json)
 
 ## Fuentes consultadas
 
@@ -742,7 +742,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1990-18696.](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696.>) · 1 pregunta.
 - [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 6 preguntas.
 - [BOE-A-1994-28970](<https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970>) · 2 preguntas.
-- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 28 preguntas.
+- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 41 preguntas.
 - [BOE-A-1995-8730](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8730>) · 10 preguntas.
 - [BOE-A-1999-10228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-10228>) · 1 pregunta.
 - [BOE-A-1999-8927](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8927>) · 1 pregunta.
@@ -772,12 +772,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 299 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 322 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
 - [BOE-A-2017-3258](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3258>) · 1 pregunta.
-- [BOE-A-2017-8652](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-8652>) · 2 preguntas.
+- [BOE-A-2017-8652](<https://www.boe.es/buscar/doc.php?id=BOE-A-2017-8652>) · 4 preguntas.
 - [BOE-A-2019-11910](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-11910>) · 2 preguntas.
 - [BOE-A-2019-13558](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-13558>) · 1 pregunta.
 - [BOE-A-2019-8644](<https://www.boe.es/buscar/doc.php?id=BOE-A-2019-8644>) · 1 pregunta.
@@ -788,7 +788,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2022-4972](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-4972>) · 2 preguntas.
 - [BOE-A-2023-12663](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12663>) · 1 pregunta.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
-- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 77 preguntas.
+- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 92 preguntas.
 - [BOE-A-2023-26452](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26452>) · 2 preguntas.
 - [BOE-A-2024-665](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-665>) · 1 pregunta.
 - [BOE-A-2024-8609](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609>) · 1 pregunta.
@@ -797,6 +797,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
 - [BOE-A-2025-26605](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605>) · 33 preguntas.
 - [BOE-A-2026-14329](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329>) · 1 pregunta.
+- [BOE-A-2026-24839](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839>) · 2 preguntas.
 - [BOE-A-2026-5715](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5715>) · 1 pregunta.
 - [BOE-T-1981-4525](<https://www.boe.es/buscar/doc.php?id=BOE-T-1981-4525>) · 1 pregunta.
 - [BOE-T-1982-16307](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-16307>) · 1 pregunta.
@@ -854,7 +855,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2025-7429](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429>) · 1 pregunta.
 - [BOE-A-2026-10881](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881>) · 14 preguntas.
 - [BOE-A-2026-11837](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11837>) · 1 pregunta.
-- [BOE-A-2026-9946](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946>) · 13 preguntas.
+- [BOE-A-2026-9946](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946>) · 18 preguntas.
 - [BOE-B-2026-29314](<https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29314>) · 1 pregunta.
 - [BOE-T-1981-4524](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524>) · 2 preguntas.
 - [BOE-T-1992-17448](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448>) · 1 pregunta.
