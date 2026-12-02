@@ -1,0 +1,402 @@
+[
+  {
+    "id": 300,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro números son comparables y permiten distinguir Estados firmantes de ingresos efectivos. Se sustituye la remisión al resumen por la relación de países.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 1995); https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001 (Decisión 95/1, considerando sobre Noruega y art. 1) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y EUR-Lex, Decisión 95/1/CE, Euratom, CECA, https://eur-lex.europa.eu/legal-content/ES/HTML/?uri=CELEX%3A31995D0001",
+    "revision1": "Ingresaron Austria, Finlandia y Suecia en 1995. Noruega estaba en el tratado firmado pero no ingresó, por lo que contar cuatro confunde firma y efecto.",
+    "revision2": "Austria, Finlandia y Suecia ingresaron el 1 de enero de 1995. El cuatro puede atraer por la lista de firmantes del tratado, que incluía a Noruega. Dos corresponde a otras oleadas y cinco sobrecuenta el grupo.",
+    "huella": "a6d44f4cc908f310c1bf116a278a7806a88f4ca03fdaf038a055191789be3224"
+  },
+  {
+    "id": 301,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro totales son contiguos. La explicación documenta cómo los tres ingresos elevaron el número de miembros.",
+    "fuente": "https://www.consilium.europa.eu/es/history/ (entrada «Cuarta ampliación de la UE», 1995); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 1995); https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001 (Decisión 95/1, considerando sobre Noruega y art. 1) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y EUR-Lex, Decisión 95/1/CE, Euratom, CECA, https://eur-lex.europa.eu/legal-content/ES/HTML/?uri=CELEX%3A31995D0001",
+    "revision1": "La cronología oficial cifra en quince el total de 1995. Antes había doce y la cuarta ampliación sumó tres; por tanto, ni 13, ni 14 ni 16 son el resultado.",
+    "revision2": "La UE tenía doce miembros tras las adhesiones de España y Portugal. Las tres incorporaciones de 1995 elevaron el total a quince. Trece y catorce omiten incorporaciones y dieciséis cuenta una más.",
+    "huella": "439d343fbe1c0b8239448303302f9c0f32418a31004c9a652ede9a0310ed9629"
+  },
+  {
+    "id": 302,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la firma en Corfú, la entrada en vigor del mismo tratado y las firmas en Atenas y Luxemburgo. Los distractores se apoyan en hitos reales de ampliación.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970 (instrumento de ratificación, encabezado y firma); https://eur-lex.europa.eu/eli/treaty/acc_1994/fna_1/sign (Acta final, fecha y lugar de firma) | BOE, Instrumento de Ratificación del Tratado de 1994, encabezado y nota de vigencia, https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007)",
+    "revision1": "El tratado firmado por Austria, Finlandia, Suecia y Noruega se hizo en Corfú el 24 de junio de 1994. El 1 de enero de 1995 es el ingreso de tres de ellos y las otras fechas son firmas de tratados distintos.",
+    "revision2": "El instrumento de ratificación acredita la firma del 24 de junio de 1994. Enero de 1995 corresponde a la entrada en vigor. Las otras opciones son fechas de firma de los tratados de las ampliaciones de 1986 y 2004.",
+    "huella": "32e058a8db01d2a3a3d78fbff1024429f923ff53c8c480b7205894bc3fb88529"
+  },
+  {
+    "id": 303,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por la ampliación efectiva. Se sustituyen fechas inventadas por la firma del tratado de Atenas y dos fechas reales de otras ampliaciones.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004) | EUR-Lex, Tratado de adhesión de 2003, arts. 1 y 2 y cláusula final, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE y TJUE, sentencia C-350/08, apdo. 2, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642 | https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 1995); https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001 (Decisión 95/1, considerando sobre Noruega y art. 1)",
+    "revision1": "La ampliación tuvo efecto el 1 de mayo de 2004, fecha del art. 2 del Tratado. Atenas 2003 es la firma; 1995 y 2007 corresponden a otros ingresos.",
+    "revision2": "El 1 de mayo de 2004 fue la fecha efectiva de las diez adhesiones. Abril de 2003 es la firma propia. Enero de 1995 y de 2007 son la cuarta y la sexta ampliación.",
+    "huella": "52f049494fd79103b6b7e634abfe2c436430712fc2714e616a53271cd69bebb6"
+  },
+  {
+    "id": 304,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro localidades son sedes de firmas de tratados de adhesión y no se distingue la respuesta por su forma.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004) | EUR-Lex, Tratado de adhesión de 2003, arts. 1 y 2 y cláusula final, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE y TJUE, sentencia C-350/08, apdo. 2, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642",
+    "revision1": "Atenas consta en la fórmula de firma del Tratado de 2003. Corfú corresponde al Tratado de 1994, Luxemburgo al de 2005 y Bruselas al de Croacia.",
+    "revision2": "La cláusula de firma y el TJUE coinciden en Atenas. Bruselas, Corfú y Luxemburgo son sedes de otras firmas de tratados de adhesión.",
+    "huella": "8088054ff09a9cb88aefc4630b8cdac1f0fd43c83d1831d177c90e4c11712a2b"
+  },
+  {
+    "id": 306,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son totales cercanos. Se explicita el paso de 15 a 25 y el número de adhesiones confirmado por el Consejo.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://www.consilium.europa.eu/es/history/ (entradas «Cuarta ampliación de la UE» y «La mayor ampliación de la UE») | EUR-Lex, Acta de adhesión de 2003, metadatos de los Estados partes, https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12003T%2FACT y TJUE, sentencia C-350/08, apdo. 2, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642",
+    "revision1": "La UE tenía quince miembros y se incorporaron diez en 2004. Los totales 23, 24 y 26 corresponderían a un número de ingresos diferente.",
+    "revision2": "El tratado identifica quince miembros anteriores y la sentencia confirma diez incorporaciones. Los totales 23 y 24 cuentan menos adhesiones, y 26 cuenta una de más.",
+    "huella": "da891bcca9f18b7dc98473be824a82e692096fa88f729423226ed6db0c610fc3"
+  },
+  {
+    "id": 307,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplean la fecha de entrada en vigor del tratado de Atenas y las firmas de los tratados de Corfú y Luxemburgo como distractores plausibles.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004) | EUR-Lex, Tratado de adhesión de 2003, arts. 1 y 2 y cláusula final, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE y TJUE, sentencia C-350/08, apdo. 2, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642 | https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970 (instrumento de ratificación, encabezado y firma); https://eur-lex.europa.eu/eli/treaty/acc_1994/fna_1/sign (Acta final, fecha y lugar de firma) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007)",
+    "revision1": "La firma de Atenas se celebró el 16 de abril de 2003. El 1 de mayo de 2004 se hizo efectiva la adhesión y las firmas de 1994 y 2005 son de otros tratados.",
+    "revision2": "La firma fue el 16 de abril de 2003. El 1 de mayo de 2004 fue la vigencia. Las otras dos fechas son las firmas de los tratados de Corfú y Luxemburgo.",
+    "huella": "61ad7c109b48850c7cd96a5c12b8e8840a22329410879f2c28711d432839c2dc"
+  },
+  {
+    "id": 308,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se emplea como distractor la fecha de firma del mismo tratado, además de las fechas efectivas de la quinta y de la séptima ampliación.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | EUR-Lex, Tratado de adhesión de Bulgaria y Rumanía, arts. 1 y 4 y cláusula de firma, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12005S%2FTTE y Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ | https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 1995); https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001 (Decisión 95/1, considerando sobre Noruega y art. 1)",
+    "revision1": "El Tratado de Bulgaria y Rumanía entró en vigor el 1 de enero de 2007. El 25 de abril de 2005 es su firma; el 1 de mayo de 2004 y el 1 de julio de 2013 corresponden a ampliaciones distintas.",
+    "revision2": "Bulgaria y Rumanía ingresaron el 1 de enero de 2007. Las alternativas son la firma del tratado propio y las fechas efectivas de las ampliaciones de 2004 y 2013.",
+    "huella": "292e07cd8c088e75e280b8c16c3fc9465ae9ee989af84cd2a3e0df095563d916"
+  },
+  {
+    "id": 309,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones son lugares de firma de tratados de adhesión. La explicación vincula la sede con los países y la fecha.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | BOE, Ley Orgánica 6/2005, exposición de motivos y artículo único, https://www.boe.es/buscar/doc.php?id=BOE-A-2005-21099 y EUR-Lex, Tratado de adhesión de Bulgaria y Rumanía, art. 4, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12005S%2FTTE",
+    "revision1": "El anuncio oficial identifica Luxemburgo como lugar de firma. Corfú corresponde al Tratado de 1994, Atenas al de 2003 y Bruselas al de Croacia.",
+    "revision2": "El BOE da Luxemburgo como sede. Corfú, Atenas y Bruselas identifican otras firmas de adhesión. Las cuatro son ciudades europeas plausibles.",
+    "huella": "78ee1d28fbfc5cc0cfa301a5be0f51823c7d5ef620c98e30f8c16890d0b36c1c"
+  },
+  {
+    "id": 310,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas numéricas se expresan del mismo modo. La explicación identifica los Estados que ingresaron en la correspondiente fecha.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | EUR-Lex, Tratado de adhesión de Bulgaria y Rumanía, arts. 1 y 4 y cláusula de firma, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12005S%2FTTE y Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/",
+    "revision1": "La ampliación de 2007 incorporó dos Estados: Bulgaria y Rumanía. Uno corresponde al ingreso de Croacia y tres al de 1995; cuatro no fue el número de nuevos miembros.",
+    "revision2": "La sexta ampliación solo incluyó a Bulgaria y Rumanía. Una adhesión ocurrió en la siguiente, tres en 1995 y cuatro puede confundirse con los firmantes de la ampliación de 1995.",
+    "huella": "19c3d30e6740e74a95e2f63a72afc28c42d03bb148eb92b5beb203d6871c6f97"
+  },
+  {
+    "id": 311,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores se sitúan alrededor del total, incluidos el total anterior y el de la ampliación siguiente.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007); https://www.consilium.europa.eu/es/history/ (entradas de 1995, 2004 y 2007) | BOE, Instrumento de ratificación del Tratado de adhesión de Bulgaria y Rumanía, Estados partes y art. 1, https://www.boe.es/buscar/doc.php?id=BOE-A-2007-1111 y Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/",
+    "revision1": "Los 25 Estados de 2004 pasan a 27 con Bulgaria y Rumanía. Veintiséis contaría solo a uno y 28 es el total tras el ingreso de Croacia.",
+    "revision2": "Las firmas identifican los veinticinco miembros previos y los dos nuevos. Veinticinco es el número anterior, veintiséis suma solo un Estado y veintiocho corresponde al total alcanzado en 2013.",
+    "huella": "606514325a026005cc5ccc30065cf14622250eade810c49a31d556a7ca218193"
+  },
+  {
+    "id": 312,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la firma de la adhesión de Bulgaria y Rumanía, su entrada en vigor y las firmas de los tratados de Atenas y de Bruselas.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | BOE, Ley Orgánica 6/2005, exposición de motivos y artículo único, https://www.boe.es/buscar/doc.php?id=BOE-A-2005-21099 y EUR-Lex, Tratado de adhesión de Bulgaria y Rumanía, art. 4, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12005S%2FTTE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013)",
+    "revision1": "El 25 de abril de 2005 se firma en Luxemburgo. En enero de 2007 entró en vigor, y las firmas de abril de 2003 y diciembre de 2011 pertenecen a otros tratados.",
+    "revision2": "El 25 de abril de 2005 es la firma. La opción de enero de 2007 es la entrada en vigor. En 2003 y 2011 se firmaron otros tratados de adhesión.",
+    "huella": "38a150ac6374ea9b3c9bff35c5f8f9b2b7bbe6626629faf63029a888b5feaae9"
+  },
+  {
+    "id": 313,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta delimita el ingreso de Croacia y se acerca el distractor más lejano a la cronología de 2004–2013.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004) | EUR-Lex, Tratado de adhesión de Croacia, arts. 1 y 3.3 y ficha de vigencia, https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12012J%2FTXT y Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/",
+    "revision1": "El Tratado de Croacia entró en vigor el 1 de julio de 2013. El 9 de diciembre de 2011 se firmó y las otras dos fechas son las ampliaciones precedentes.",
+    "revision2": "El 1 de julio de 2013 es la fecha efectiva de ingreso de Croacia. Diciembre de 2011 es la firma. Enero de 2007 y de 1973 identifican otras ampliaciones, aunque 1973 está muy alejada.",
+    "huella": "5fe97d55341d1cd6ae339098687bfc504a1bfb401d1f74944d1742536a2c9f27"
+  },
+  {
+    "id": 314,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones son lugares de firma de tratados de adhesión comparables. La explicación identifica el Tratado croata.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013) | BOE, Instrumento de Ratificación del Tratado de adhesión de Croacia, encabezado y cláusula de firma, https://www.boe.es/buscar/doc.php?id=BOE-A-2013-7094 y EUR-Lex, Tratado de adhesión de Croacia, art. 3.3, https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12012J%2FTXT",
+    "revision1": "Bruselas figura como lugar de firma en el anuncio de efectos de julio de 2013. Atenas, Luxemburgo y Corfú corresponden a otras ampliaciones.",
+    "revision2": "Se firmó en Bruselas. Atenas, Luxemburgo y Corfú son las ciudades de firma de otros tres tratados de adhesión ya presentes en el tema.",
+    "huella": "0703ee0e481e21bdb8c5f7e2e3b103c7595587932d4e778ee4294193c5f73aef"
+  },
+  {
+    "id": 315,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro cifras son plausibles como tamaños de ampliaciones. El Tratado identifica a Croacia como único nuevo miembro.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013) | EUR-Lex, Tratado de adhesión de Croacia, arts. 1 y 3.3 y ficha de vigencia, https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12012J%2FTXT y Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/",
+    "revision1": "Croacia fue el único Estado que ingresó en 2013. Dos y tres son cifras de ampliaciones anteriores y cuatro no corresponde al instrumento croata.",
+    "revision2": "Croacia fue el único Estado en ingresar el 1 de julio de 2013. Dos y tres son tamaños de otras rondas, y cuatro es un distractor numérico homogéneo.",
+    "huella": "848a4f20669d15f1d32b83b7a5c642a42bd51c69671738ba7b54e5c2818c9f05"
+  },
+  {
+    "id": 316,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro totales cercanos exigen distinguir el número anterior y posterior a la incorporación de Croacia.",
+    "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_es (entrada «1 de julio de 2013 – Croacia se convierte en el 28.º Estado miembro de la UE»); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013) | EUR-Lex, Tratado de adhesión de Croacia, arts. 1 y 3.3 y ficha de vigencia, https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12012J%2FTXT y Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/",
+    "revision1": "La cronología identifica a Croacia como el vigesimoctavo miembro. Eran 27 antes de su ingreso y los valores 29 y 30 requerirían otros ingresos simultáneos.",
+    "revision2": "Con Croacia se pasó de veintisiete a veintiocho miembros. Veintisiete corresponde al número previo y al total tras el Brexit. Veintinueve y treinta exceden en una o dos incorporaciones.",
+    "huella": "c40e99ca389cc1adae61758b63cfb12fdd2ddc283737e650a885340bcd97ed8e"
+  },
+  {
+    "id": 317,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las fechas comparan firma y entrada en vigor del Tratado propio. Se sustituye 1972 por la firma de la ampliación de 2004, más próxima.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | BOE, Instrumento de Ratificación del Tratado de adhesión de Croacia, encabezado y cláusula de firma, https://www.boe.es/buscar/doc.php?id=BOE-A-2013-7094 y EUR-Lex, Tratado de adhesión de Croacia, art. 3.3, https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A12012J%2FTXT",
+    "revision1": "El Tratado de Croacia se firmó el 9 de diciembre de 2011. El 1 de julio de 2013 marca su vigencia y las otras fechas son las firmas de Atenas y Luxemburgo.",
+    "revision2": "La firma en Bruselas fue el 9 de diciembre de 2011. Julio de 2013 es la entrada en vigor. Abril de 2005 y enero de 1972 son firmas de otros tratados de adhesión, con 1972 como opción alejada.",
+    "huella": "b60fa24cd175e73d5e30a117cef043bf49292967b73adbf6df668b1a52a24237"
+  },
+  {
+    "id": 318,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro parejas son países que ingresaron en alguna ampliación. Se identifica el marco de las Comunidades Europeas en 1986.",
+    "fuente": "https://www.consilium.europa.eu/es/documents/treaties-agreements/agreement/?docLanguage=en&id=1985005 (Tratado de Adhesión de España y Portugal, ficha y vigencia); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1973, 1986, 1995 y 2007) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Ingresaron España y Portugal el 1 de enero de 1986. Las parejas de Austria y Suecia, Bulgaria y Rumanía, y Dinamarca e Irlanda corresponden a ampliaciones distintas.",
+    "revision2": "España y Portugal ingresaron el mismo día de 1986. Austria y Suecia pertenecen a 1995, Bulgaria y Rumanía a 2007 y Dinamarca e Irlanda a 1973. Todas las alternativas contienen dos países.",
+    "huella": "ab537a3ca4caed9bf8b08686881af447f636ad38186845c282585a641cfb7002"
+  },
+  {
+    "id": 319,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas se refieren a países que ingresaron en años distintos. Se añade la fecha precisa en la explicación.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1981, 1986, 2007 y 2013) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Grecia ingresó en 1981. Portugal entró en 1986, Rumanía en 2007 y Croacia en 2013.",
+    "revision2": "Grecia es el único Estado que ingresó en 1981. Rumanía entró en 2007, Portugal en 1986 y Croacia en 2013.",
+    "huella": "35254a4cc7d9648d1d33d6888ee6cf4eab469cb341990574430c1ca0581a979d"
+  },
+  {
+    "id": 320,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cambia Islandia por Eslovenia, un Estado miembro de otra ampliación y de contexto histórico más próximo a Croacia.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=oj%3AJOL_2013_300_R_NS0003 (anuncio de entrada en vigor del Tratado de Adhesión de Croacia, art. 3.3, firma y efectos); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de julio de 2013); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1981, 2004 y 2007) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Croacia es el único Estado que ingresó en 2013. Bulgaria entró en 2007, Eslovenia en 2004 y Grecia en 1981.",
+    "revision2": "Croacia se incorporó en 2013. Bulgaria ingresó en 2007 y Grecia en 1981. Islandia llegó a negociar pero nunca se adhirió, lo cual la hace un distractor distinto.",
+    "huella": "6af7d0fac3fa5cb0f024bfeb0565d6ff1bed064de53c437331bdb98e29b69be2"
+  },
+  {
+    "id": 321,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las otras parejas pertenecen a ampliaciones reales, con extensión comparable. Se explica la fecha efectiva.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1986, 1995 y 2004) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Bulgaria y Rumanía ingresaron en 2007. Estonia y Letonia entraron en 2004; Austria y Finlandia en 1995; España y Portugal en 1986.",
+    "revision2": "Bulgaria y Rumanía se incorporaron juntas en 2007. Estonia y Letonia entraron en 2004, Austria y Finlandia en 1995 y España y Portugal en 1986.",
+    "huella": "9beb74a9fec8a93db7579827f6d8a43722c53371bf534b1953f034000602b355"
+  },
+  {
+    "id": 322,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas contienen tres Estados. Se elimina la pista que daba la única pareja y se emplean países de otras ampliaciones sin replicar dos nombres de la clave en otro distractor.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 1995); https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001 (Decisión 95/1, considerando sobre Noruega y art. 1); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1981, 1986 y 2004) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y EUR-Lex, Decisión 95/1/CE, Euratom, CECA, https://eur-lex.europa.eu/legal-content/ES/HTML/?uri=CELEX%3A31995D0001",
+    "revision1": "En 1995 ingresaron Austria, Finlandia y Suecia. Polonia, Hungría y Malta ingresaron en 2004; España, Portugal y Grecia ingresaron en los años ochenta y Noruega quedó fuera.",
+    "revision2": "El grupo de 1995 fue Austria, Finlandia y Suecia. Polonia, Hungría y Malta ingresaron en 2004. España, Portugal y Grecia agrupa dos oleadas. La alternativa Bulgaria y Rumanía es la única pareja e introduce una pista formal.",
+    "huella": "638b5a3baba94ef8700e59705c2fd97612f12d05ef1f29c399689911def6362c"
+  },
+  {
+    "id": 323,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones son Estados que ingresaron en alguna fecha. La explicación identifica el grupo de Malta y la fecha exacta.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1986, 1995, 2004 y 2013) | EUR-Lex, Tratado de adhesión de 2003, arts. 1 y 2 y cláusula final, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE y TJUE, sentencia C-350/08, apdo. 2, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642",
+    "revision1": "Malta entró en 2004. España entró en 1986, Suecia en 1995 y Croacia en 2013.",
+    "revision2": "Malta fue una de las diez incorporaciones de 2004. España pertenece a 1986, Croacia a 2013 y Suecia a 1995.",
+    "huella": "77db32793e450a9fca035e07f291f14daa1bd1138d6ff3906b0e461503a62462"
+  },
+  {
+    "id": 324,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la pregunta en positivo y se conserva la comparación entre los grupos de 2004 y 2007.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Estonia, Eslovenia y Polonia ingresaron en mayo de 2004. Rumanía fue parte del grupo que ingresó en enero de 2007.",
+    "revision2": "Estonia, Eslovenia y Polonia aparecen en el grupo de 2004. Rumanía ingresó en 2007. La formulación en negativo queda clara con su negación destacada.",
+    "huella": "7cc269ba7de30e314295c9ce3065ebd21f2a87b4155045930faae349d0ef147c"
+  },
+  {
+    "id": 325,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Austria y Portugal se sustituyen por países con costa mediterránea. Para que solo una opción sea válida, no se introduce Malta.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1981, 1986, 2004 y 2013) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Chipre ingresó en 2004. Los otros países mediterráneos ofrecidos son Grecia, que ingresó en 1981, España en 1986 y Croacia en 2013.",
+    "revision2": "Chipre ingresó en 2004. Grecia entró en 1981, Portugal en 1986 y Austria en 1995. Austria carece de litoral y Portugal tiene costa atlántica, así que el filtro mediterráneo reduce artificialmente las alternativas.",
+    "huella": "165b299b66fd3ad468375624b7aabcbc53d88f2b1c22f33c5d2c2a549f480756"
+  },
+  {
+    "id": 326,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la doble condición innecesaria. Los tres distractores son países de la ampliación inmediatamente anterior.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52006XG1229%2801%29 (anuncio oficial de entrada en vigor del Tratado de Adhesión, fecha y lugar de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de enero de 2007) | Consejo de la UE, Cronología de adhesión de los Estados miembros, https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ y Unión Europea, Historia de la ampliación, https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es",
+    "revision1": "Bulgaria ingresó en 2007, mientras que Chequia, Lituania y Letonia lo hicieron en 2004.",
+    "revision2": "Bulgaria se adhirió en 2007. Chequia, Lituania y Letonia pertenecen al grupo de 2004. La negación añade una segunda formulación del mismo criterio temporal.",
+    "huella": "f6c4dd36cd6448462756969709af5daabd3dfb9b105a89e9ff0d8d96a3437694"
+  },
+  {
+    "id": 327,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro cifras son contiguas y comparables. La explicación distingue el número de nuevos miembros del total posterior.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE (Tratado de Adhesión de 2003, arts. 1 y 2 y fórmula de firma); https://www.consilium.europa.eu/es/policies/how-enlargement-works/timeline-accession-eu-member-states/ (1 de mayo de 2004); https://www.consilium.europa.eu/es/history/ (entrada «La mayor ampliación de la UE») | EUR-Lex, Tratado de adhesión de 2003, arts. 1 y 2 y cláusula final, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12003T%2FTTE y TJUE, sentencia C-350/08, apdo. 2, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642",
+    "revision1": "En mayo de 2004 ingresaron diez nuevos Estados. El total pasó de quince a veinticinco, lo que excluye ocho, nueve u once ingresos.",
+    "revision2": "El tratado y la sentencia identifican diez Estados. Ocho y nueve infracuentan y once añade uno. Las cuatro cifras son homogéneas y cercanas.",
+    "huella": "d0999ce47ae09223417d05974b9a7c05bcf7a9fe50fe278d7ef9c04e74f979e9"
+  },
+  {
+    "id": 328,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la referencia no identificada al resumen. La denominación oficial «socio de los Balcanes Occidentales» puede aplicarse a las cuatro alternativas y la condición de candidato potencial identifica a Kosovo.",
+    "fuente": "Comisión Europea, ficha de Kosovo, apartado Membership status, https://enlargement.ec.europa.eu/countries/kosovo_en | Comisión Europea, State of play, noviembre de 2026, clasificación de países en la primera página, https://enlargement.ec.europa.eu/document/download/720834fe-fac1-48a7-a266-67e7c0cbc695_en?filename=EP2026_State_of_play.pdf#page=1 | Consejo de la UE, lista de países candidatos, https://www.consilium.europa.eu/es/topics/eu-enlargement/ | Declaración de Bruselas de 25 de noviembre de 2026, apartado 3, https://www.consilium.europa.eu/media/o3flrg4x/brussels-declaration-2026-es.pdf",
+    "revision1": "Kosovo figura como candidato potencial. Albania, Montenegro y Serbia figuran en la lista de candidatos del Consejo. La formulación y la explicación respetan la nota sobre el estatuto de Kosovo.",
+    "revision2": "La Comisión denomina a Kosovo candidato potencial. Albania, Montenegro y Serbia figuran en la lista de candidatos del Consejo. «Territorio» anticipa por su denominación política la única opción que encaja, y el temario carece de identificación verificable.",
+    "huella": "b3a69f916faca0bd3b3bfdc55973d4587a01429dd7b47a8f801e6f8358d1ef17"
+  },
+  {
+    "id": 329,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija un mes respaldado por la ficha contemporánea de la Comisión y por la lista oficial del Consejo. Las cuatro cifras son comparables y el recuento excluye a Kosovo por su condición de candidato potencial.",
+    "fuente": "Comisión Europea, State of play, noviembre de 2026, clasificación de países en la primera página, https://enlargement.ec.europa.eu/document/download/720834fe-fac1-48a7-a266-67e7c0cbc695_en?filename=EP2026_State_of_play.pdf#page=1 | Consejo de la UE, Ampliación, apartado ¿Cuáles son los países candidatos?, https://www.consilium.europa.eu/es/topics/eu-enlargement/ | Comisión Europea, ficha de Kosovo, apartado Membership status, https://enlargement.ec.europa.eu/countries/kosovo_en | Comisión Europea, COM(2026) 690, situación de Georgia, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026DC0690",
+    "revision1": "La lista consultada en la auditoría contiene los mismos nueve Estados del corte del temario. Un décimo implicaría sumar a Kosovo como candidato formal, mientras ocho o siete omitirían países listados.",
+    "revision2": "La lista oficial consultada indica nueve países y enumera los nueve que figuran en la explicación. Kosovo es candidato potencial. Los totales 8, 10 y 7 cambian el recuento en una o dos unidades. La fecha exacta de consulta original no consta como una publicación del Consejo.",
+    "huella": "b91bf43b10f50f04836615dc42d69b119ce8f0e271e47c6d22093b687fb26880"
+  },
+  {
+    "id": 330,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta identifica la Comunidad destinataria de la solicitud original. Las alternativas siguen siendo candidatos formales de la UE.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/turkiye/ (secciones «Solicitud de adhesión a la UE» y «Negociaciones de adhesión») | Consejo de la UE, Turquía, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/turkey-enlargement/",
+    "revision1": "La solicitud de 1987 se dirigió a la entonces CEE y la candidatura se reconoció en Helsinki en diciembre de 1999. Serbia, Albania y Georgia no comparten esos dos hitos.",
+    "revision2": "La ficha del Consejo atribuye a Turquía la solicitud de 1987 y la candidatura de 1999. Serbia y Albania solicitaron en 2009, y Georgia en 2022. Las cuatro alternativas son candidaturas del listado actual.",
+    "huella": "69772294202564531fb43f93d0f6c3b3c9fda000b9dce0c9b5174d1bd5626398"
+  },
+  {
+    "id": 331,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores incluyen solicitud y apertura de negociaciones. La explicación identifica el lugar y la fase de reconocimiento.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/turkiye/ (secciones «Solicitud de adhesión a la UE» y «Negociaciones de adhesión») | Consejo de la UE, Turquía, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/turkey-enlargement/",
+    "revision1": "Turquía adquirió la condición de candidato en diciembre de 1999. 1987 fue la solicitud y 2005 el inicio de negociaciones; 2012 no designa la concesión del estatuto.",
+    "revision2": "La candidatura se concedió en 1999. 1987 es la solicitud y 2005 el inicio de negociaciones. 2012 no designa un hito de la candidatura turca y puede recordar otros procesos.",
+    "huella": "85da17a161765b79a6e89a03efafeed4cee53f4a38bb79ee073729a4432814c0"
+  },
+  {
+    "id": 332,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye un año sin relación directa por la solicitud de Turquía. Las alternativas se contrastan con los hitos de su procedimiento y con la apertura de Serbia.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/turkiye/ (secciones «Solicitud de adhesión a la UE» y «Negociaciones de adhesión»); https://www.consilium.europa.eu/es/policies/serbia/ (secciones sobre solicitud, estatuto y apertura de negociaciones) | Consejo de la UE, Turquía, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/turkey-enlargement/",
+    "revision1": "La conferencia intergubernamental abrió las negociaciones el 3 de octubre de 2005. 1987 fue solicitud, 1999 candidatura y 2014 apertura de Serbia.",
+    "revision2": "Las negociaciones comenzaron en 2005. 1999 corresponde al estatuto de país candidato. 2014 y 2010 no corresponden a su apertura, y uno puede sustituirse por su solicitud de 1987.",
+    "huella": "6b4e37a772fadeedf5a220d9cfdf248bc0d83489b2583bda59d9d89db7e209f8"
+  },
+  {
+    "id": 333,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el nombre actual del país y se incorpora la cronología oficial para respaldar ambos años.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/republic-north-macedonia/ (secciones sobre solicitud y estatuto de candidato); https://www.consilium.europa.eu/es/policies/serbia/ (secciones sobre solicitud, estatuto y apertura de negociaciones); https://www.consilium.europa.eu/es/policies/montenegro/ (secciones sobre solicitud, estatuto y apertura de negociaciones); https://www.consilium.europa.eu/es/policies/albania/ (secciones sobre solicitud, estatuto y negociaciones) | Consejo de la UE, Macedonia del Norte, apartado Solicitud de adhesión a la UE, https://www.consilium.europa.eu/es/policies/republic-north-macedonia/",
+    "revision1": "Macedonia del Norte solicitó adhesión en marzo de 2004 y obtuvo el estatuto en diciembre de 2005. Serbia, Montenegro y Albania obtuvieron ese estatuto en otros años.",
+    "revision2": "La solicitud de marzo de 2004 y la candidatura de diciembre de 2005 identifican a Macedonia del Norte. Los otros países balcánicos alcanzaron la candidatura en 2012, 2010 y 2014, respectivamente.",
+    "huella": "038cd378a4f10bb2008683f419833111ec5a25ac47769c0644c5d1336315f6ab"
+  },
+  {
+    "id": 334,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones incluyen la solicitud y la candidatura, además de otra negociación regional. Se explica la fecha de la primera conferencia.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/montenegro/ (secciones sobre solicitud, estatuto y apertura de negociaciones); https://www.consilium.europa.eu/es/policies/serbia/ (secciones sobre solicitud, estatuto y apertura de negociaciones) | Consejo de la UE, Montenegro, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/montenegro/",
+    "revision1": "Las negociaciones de Montenegro comenzaron el 29 de junio de 2012. 2008 y 2010 corresponden a solicitud y candidatura, y 2014 al comienzo en el caso de Serbia.",
+    "revision2": "La primera conferencia ministerial se celebró en junio de 2012. 2008 y 2010 identifican solicitud y candidatura. La opción 2014 corresponde al comienzo de las negociaciones con Serbia.",
+    "huella": "c512cad06b30270f752b76ea09437ecec8d1f0e8117932d24bb54f11cb799f00"
+  },
+  {
+    "id": 335,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conservan años verificables de fases del procedimiento. La explicación identifica el acto y su fecha precisa.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/serbia/ (secciones sobre solicitud, estatuto y apertura de negociaciones) | Consejo de la UE, Serbia, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/serbia/",
+    "revision1": "El Consejo Europeo concedió la candidatura el 1 de marzo de 2012. La solicitud se presentó en 2009, en 2010 se solicitó dictamen a la Comisión y las negociaciones comenzaron en 2014.",
+    "revision2": "El Consejo Europeo concedió el estatuto en marzo de 2012. En 2009 se presentó la solicitud, en 2010 se pidió el dictamen de la Comisión y en 2014 se abrieron formalmente las negociaciones.",
+    "huella": "1c0a19dcda611f90cd22f01c05826ee11c23b5a0fefc8b90dc80afad195bdc15"
+  },
+  {
+    "id": 336,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta acota la apertura formal y se añade como distractor el acuerdo político del año anterior.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/serbia/ (secciones sobre solicitud, estatuto y apertura de negociaciones) | Consejo de la UE, Serbia, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/serbia/",
+    "revision1": "El Consejo Europeo acordó iniciar las negociaciones en 2013. La primera conferencia se celebró el 21 de enero de 2014. La solicitud y el estatuto son de 2009 y 2012.",
+    "revision2": "La apertura efectiva tuvo lugar en enero de 2014. 2009 es la solicitud, 2012 la candidatura y 2020 no es un hito inicial de Serbia. El acuerdo político de 2013 es un distractor del mismo proceso.",
+    "huella": "c9a56dd293842ff4de912ec605b435e8b975fbd0f2e9c5e0aa848519a5a13fb1"
+  },
+  {
+    "id": 337,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro años remiten a hitos del mismo procedimiento. La explicación distingue candidatura, solicitud y acuerdo sobre negociaciones.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/albania/ (secciones sobre solicitud, estatuto y negociaciones) | Consejo de la UE, Albania, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/albania/",
+    "revision1": "Albania obtuvo el estatuto en junio de 2014. Solicitó la adhesión en 2009, en 2012 se recomendó concederlo con condiciones y en 2020 se acordó iniciar negociaciones.",
+    "revision2": "Albania pasó a ser país candidato en junio de 2014. 2009 fue la solicitud y 2020 el acuerdo político para abrir negociaciones. La opción 2012 puede asociarse a otros hitos de la candidatura regional.",
+    "huella": "7152f7e980a20a22e75449d810c0e4a281a82d9f41c5c12b8368b56d50b75163"
+  },
+  {
+    "id": 338,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorpora el año de la decisión sobre las negociaciones como distractor relacionado con el mismo país. Se explica la diferencia con la candidatura.",
+    "fuente": "https://www.consilium.europa.eu/es/policies/bosnia-herzegovina/ (cronología de la candidatura) | Consejo de la UE, Bosnia y Herzegovina, apartados Solicitud de adhesión y Negociaciones de adhesión, https://www.consilium.europa.eu/es/policies/bosnia-herzegovina/",
+    "revision1": "La candidatura es de diciembre de 2022. La solicitud es de 2016, en 2023 se expresó disposición a entablar negociaciones si se cumplían condiciones y en 2024 se acordó su apertura.",
+    "revision2": "El estatuto se otorgó en diciembre de 2022. La solicitud es de 2016, y ninguna decisión posterior cambia el año en que se concedió la candidatura. Los distractores 2020 y 2023 son menos precisos que el hito de 2024.",
+    "huella": "6a225d61a6ca800da41f07a3adf04e606c1a374afd530358254b1eaaaf20b99a"
+  },
+  {
+    "id": 339,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la fecha de concesión del estatuto por el Consejo Europeo. La explicación remite al acuerdo recogido en sus conclusiones de junio de 2022.",
+    "fuente": "https://www.consilium.europa.eu/es/press/press-releases/2022/06/23/european-council-conclusions-on-ukraine-the-membership-applications-of-ukraine-the-republic-of-moldova-and-georgia-western-balkans-and-external-relations-23-june-2022/ (conclusiones del Consejo Europeo de 23 de junio de 2022, punto 11); https://www.consilium.europa.eu/es/press/press-releases/2023/12/14/european-council-conclusions-on-ukraine-enlargement-and-reforms/ (conclusiones de diciembre de 2023, punto 15) | Consejo Europeo, conclusiones de 23–24 de junio de 2022, apdo. 11, https://www.consilium.europa.eu/media/57473/2022-06-2324-euco-conclusions-es.pdf#page=5",
+    "revision1": "El punto 11 de las conclusiones de 23 de junio de 2022 concede el estatuto. En diciembre de 2023 se decidió iniciar negociaciones; las otras dos opciones no corresponden a la candidatura.",
+    "revision2": "El punto 11 de las conclusiones de junio de 2022 concede el estatuto a ambos. Diciembre de 2023 corresponde al acuerdo sobre negociaciones. Las otras dos opciones alternan los mismos meses y años sin identificar la decisión preguntada.",
+    "huella": "2c7471055812f7b175463a06f64f38290db6ac3baeca326c2217cc8723db89fd"
+  },
+  {
+    "id": 340,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el órgano y se distingue la decisión de diciembre de 2023 de la apertura formal de las conferencias en junio de 2024.",
+    "fuente": "https://www.consilium.europa.eu/es/press/press-releases/2023/12/14/european-council-conclusions-on-ukraine-enlargement-and-reforms/ (conclusiones del Consejo Europeo de 14 de diciembre de 2023, punto 15); https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/ukraine/ (primera conferencia con Ucrania); https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/moldova/ (primera conferencia con Moldavia) | Consejo Europeo, conclusiones de 14–15 de diciembre de 2023, apdo. 15, https://www.consilium.europa.eu/es/press/press-releases/2023/12/14/european-council-conclusions-on-ukraine-enlargement-and-reforms/ y Consejo de la UE, primeras conferencias de adhesión de 25 de junio de 2024, https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/ukraine/ y https://www.consilium.europa.eu/es/meetings/international-ministerial-meetings/2024/06/25/moldova/",
+    "revision1": "El Consejo Europeo tomó la decisión en diciembre de 2023. Junio de 2022 fue la candidatura y junio de 2024 la apertura en conferencias; diciembre de 2022 no es el acuerdo preguntado.",
+    "revision2": "El Consejo Europeo adoptó la decisión en diciembre de 2023. Junio de 2024 fue la apertura formal de las conferencias. Junio de 2022 es la candidatura y diciembre de 2022 no identifica la misma decisión.",
+    "huella": "095d91ad0924cd01c882ac417d09c79062ef856065276b88109aa6923aef4c18"
+  }
+]
