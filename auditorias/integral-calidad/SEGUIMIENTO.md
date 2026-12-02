@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3485 de 4104** preguntas activas. Se han aprobado **3334**, bloqueado **151** y reescrito **3045**. Quedan **619** sin doble revisión consolidada.
+Doble revisión consolidada de **3518 de 4104** preguntas activas. Se han aprobado **3367**, bloqueado **151** y reescrito **3078**. Quedan **586** sin doble revisión consolidada.
 
-El registro contiene **93 lotes consolidados**. El último según la cola es el **093**, hasta el ID **4274**.
+El registro contiene **94 lotes consolidados**. El último según la cola es el **094**, hasta el ID **4504**.
 
-El primer lote pendiente de consolidación es el **094** (Identifica el artículo, Global · Todas las normas) y comienza en el ID **4457**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **095** (Unión Europea, Tema 2 · La organización de la Unión Europea (I)) y comienza en el ID **4506**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -39,7 +39,7 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 | Identifica el artículo · Contratos del Sector Público | 70 | 68 | 2 | 0 | 67 |
 | Identifica el artículo · Gestión financiera | 62 | 62 | 0 | 0 | 62 |
 | Identifica el artículo · Recursos humanos | 39 | 36 | 3 | 0 | 36 |
-| Identifica el artículo · Global · Todas las normas | 33 | 0 | 0 | 33 | 0 |
+| Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 0 | 0 | 200 | 0 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 0 | 0 | 86 | 0 |
 | RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 0 | 0 | 300 | 0 |
@@ -139,6 +139,7 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 - [091](resultados/091.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4174, 4175, 4176, 4177, 4178, 4179, 4180, 4181, 4182, 4183, 4184, 4185, 4186, 4187, 4188, 4189, 4190, 4191, 4192, 4193, 4194, 4195, 4196, 4197, 4198, 4199, 4200, 4201, 4202, 4203, 4204, 4205, 4206, 4207, 4208, 4209, 4210, 4211, 4212, 4213.
 - [092](resultados/092.json) · 22 aprobadas, 0 bloqueadas, 22 reescritas. IDs reescritos 4214, 4215, 4216, 4217, 4218, 4219, 4220, 4221, 4222, 4223, 4224, 4225, 4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235.
 - [093](resultados/093.json) · 36 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 4236, 4237, 4238, 4239, 4240, 4241, 4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249, 4250, 4251, 4252, 4255, 4256, 4257, 4258, 4259, 4260, 4261, 4262, 4263, 4264, 4266, 4267, 4268, 4269, 4270, 4271, 4272, 4273, 4274.
+- [094](resultados/094.json) · 33 aprobadas, 0 bloqueadas, 33 reescritas. IDs reescritos 4457, 4458, 4460, 4461, 4463, 4467, 4468, 4469, 4470, 4471, 4472, 4474, 4476, 4477, 4478, 4483, 4484, 4485, 4486, 4487, 4489, 4490, 4491, 4495, 4496, 4497, 4498, 4499, 4500, 4501, 4502, 4503, 4504.
 
 ## Preguntas bloqueadas
 
@@ -363,7 +364,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, treaty nice sign mlt](<https://eur-lex.europa.eu/eli/treaty/nice/sign/mlt>) · 1 pregunta.
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_13/oj/spa/pdf>) · 2 preguntas.
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_16/oj/spa>) · 4 preguntas.
-- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa>) · 5 preguntas.
+- [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa>) · 7 preguntas.
 - [EUR-Lex, Tratado de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es>) · 81 preguntas.
 - [EUR-Lex, treaty tfeu_2012 pro_36 oj](<https://eur-lex.europa.eu/eli/treaty/tfeu_2012/pro_36/oj/spa>) · 2 preguntas.
 - [EUR-Lex, Tratado de Funcionamiento de la Unión Europea](<https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2015-12-25/spa/pdf>) · 2 preguntas.
@@ -422,7 +423,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:12016E331](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E331>) · 2 preguntas.
 - [EUR-Lex, CELEX:12016E354](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354>) · 5 preguntas.
 - [EUR-Lex, CELEX:12016E358](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E358>) · 2 preguntas.
-- [EUR-Lex, CELEX:12016M007](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007>) · 8 preguntas.
+- [EUR-Lex, CELEX:12016M007](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007>) · 10 preguntas.
 - [EUR-Lex, CELEX:12016M010](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M010>) · 2 preguntas.
 - [EUR-Lex, CELEX:12016M011](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M011>) · 1 pregunta.
 - [EUR-Lex, CELEX:12016M013](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M013>) · 1 pregunta.
@@ -465,6 +466,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:62022CJ0652](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0652>) · 4 preguntas.
 - [EUR-Lex, CELEX:02013R0549-20250901](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901>) · 1 pregunta.
 - [EUR-Lex, CELEX:02014L0024-20240101](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02014L0024-20240101>) · 12 preguntas.
+- [EUR-Lex, CELEX:02016ME/TXT-20250315](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02016ME%2FTXT-20250315>) · 6 preguntas.
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32002R2195](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32002R2195>) · 3 preguntas.
@@ -523,6 +525,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [ANU-L-2026-00000003540](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-L-2026-00000003540>) · 3 preguntas.
 - [ANU-F-1955-10017100220.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/F/1955/ANU-F-1955-10017100220.pdf>) · 1 pregunta.
 - [ANU-M-2004-10036900576.pdf](<https://www.boe.es/biblioteca_juridica/anuarios_derecho/pdf/M/2004/ANU-M-2004-10036900576.pdf>) · 1 pregunta.
+- [341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf](<https://www.boe.es/biblioteca_juridica/codigos/pdf/341_Codigo_Universitario_Repertorio_de_Derecho_de_la_Union_Europea.pdf>) · 6 preguntas.
 - [PUB-PB-2022-259.pdf](<https://www.boe.es/biblioteca_juridica/pdf/PUB-PB-2022-259.pdf>) · 3 preguntas.
 - [A00329-00335.pdf](<https://www.boe.es/boe/dias/1971/01/09/pdfs/A00329-00335.pdf>) · 2 preguntas.
 - [A11098-11166.pdf](<https://www.boe.es/boe/dias/1977/05/20/pdfs/A11098-11166.pdf>) · 1 pregunta.
@@ -533,9 +536,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2017-3245](<https://www.boe.es/boe/dias/2017/03/25/pdfs/BOE-A-2017-3245.pdf>) · 2 preguntas.
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
 - [BOE-A-1885-6627](<https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627>) · 5 preguntas.
-- [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 25 preguntas.
+- [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 26 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 905 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 929 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [BOE-A-1980-8648](<https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648>) · 1 pregunta.
@@ -559,7 +562,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1995-24292](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292>) · 10 preguntas.
 - [BOE-A-1995-25444](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444>) · 1 pregunta.
 - [BOE-A-1995-25714](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714>) · 1 pregunta.
-- [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 100 preguntas.
+- [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 101 preguntas.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
 - [BOE-A-1998-19580](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-19580>) · 1 pregunta.
 - [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 36 preguntas.
@@ -582,7 +585,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2014-3372](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-3372>) · 1 pregunta.
 - [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
-- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 26 preguntas.
+- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 27 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 51 preguntas.
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
