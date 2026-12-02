@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1287,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro opciones con cuatro atributos comparables y se identifica el perfil de contratante.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 138.1 y 138.2",
+    "revision1": "En la regla general no se exige registro previo ni pago ni se aplaza la consulta a una fase posterior. La documentación se ofrece completa desde el anuncio o la invitación pertinente.",
+    "revision2": "El acceso por el perfil se ofrece libre, directo, completo y gratuito. Exigir identificación previa, cobrar por descarga o esperar al cierre de ofertas niega alguna condición legal.",
+    "huella": "e6faff83655fb5926b2dee0ae0f44faf584501ac137b9a98cce2f4d6fe4e8f7f"
+  },
+  {
+    "id": 1288,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso distingue condiciones de acceso inicial a documentos y requisitos posteriores de participación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 138.1 y 138.2",
+    "revision1": "La lectura de pliegos es abierta aun para quien todavía no opta al contrato. La gratuidad, integridad, acceso directo y libre son cumulativos. Son falsos el registro previo, la tasa y el acceso parcial.",
+    "revision2": "La publicación de los pliegos exige acceso libre, directo, completo y gratuito. La identificación previa, el pago de una tasa y el acceso parcial hasta el cierre contradicen esa regla.",
+    "huella": "36ec264998230cdbb05ee25d1b8b9dad155855ab5162eb5da3d5e29f8f285a0a"
+  },
+  {
+    "id": 1289,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la negación destacada por un supuesto de tramitación ordinaria y acceso no electrónico justificado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 119 y 138.2.a",
+    "revision1": "El acceso no electrónico legítimo se anuncia y añade cinco días al plazo de proposiciones o solicitudes, salvo urgencia. Cuatro, seis y siete no son la ampliación legal.",
+    "revision2": "En el caso excepcional justificado y sin urgencia se añaden cinco días. Cuatro, seis y siete no son la ampliación prevista. Los cuatro y seis días del art. 138.3 tienen otro objeto.",
+    "huella": "d2f3eb3ba2925601e8362f157bf70aea6cec539d965d64e1b704511855dca045"
+  },
+  {
+    "id": 1290,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La variante conserva la causa de confidencialidad, distinta de la limitación técnica, y fija la tramitación ordinaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 119, 133 y 138.2.b",
+    "revision1": "Si la confidencialidad justifica usar medios no electrónicos, se amplía el plazo cinco días. Cuatro y seis aparecen en otro contexto del 138.3, el de responder peticiones de información adicional.",
+    "revision2": "La confidencialidad conforme al art. 133 permite excepcionalmente acceso no electrónico y, sin tramitación urgente, se añaden cinco días. Las otras tres cantidades no son la prórroga.",
+    "huella": "8616423797829175c14ee1bc78c5ae056a72dc60ed2a94198192cd989e7fa749"
+  },
+  {
+    "id": 1291,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija un precio total inicial y una prórroga cuantificada. Se amplía la sigla de la magnitud solicitada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a, 101.2.a y 101.11.d",
+    "revision1": "El valor reúne 300.000 € iniciales y 100.000 € eventuales sin IVA. 363.000 grava solo el período inicial y 484.000 grava ambos. 300.000 omite la ampliación.",
+    "revision2": "Con tres años iniciales y uno opcional a 100.000 € anuales se obtienen 400.000 €. 300.000 omite la prórroga, 363.000 omite la prórroga y añade IVA, y 484.000 incluye IVA en los cuatro años.",
+    "huella": "6601b5afad69efb09bea3fed7ba8d35bcac6edc1cc0088556e52321a1afe469f"
+  },
+  {
+    "id": 1292,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara que existen dos prórrogas de un año y se indica el precio total de la fase inicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a, 101.2.a y 101.11.d",
+    "revision1": "El valor incluye 160.000 € por dos años iniciales y 160.000 € de prórrogas previstas, sin IVA. 193.600 y 387.200 agregan un 21 % a la fase inicial o al total. 160.000 omite ambas prórrogas.",
+    "revision2": "Cuatro anualidades de 80.000 € producen 320.000 € sin IVA. 160.000 omite prórrogas, 193.600 es ese subtotal con IVA y 387.200 agrega IVA al total.",
+    "huella": "49de9aab53bac42237399114bd57420a585b48180289c35e91e745e6d560e6bc"
+  },
+  {
+    "id": 1293,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto fija los importes del período inicial y de la prórroga sin usar siglas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a y 101.2.a",
+    "revision1": "Al sumar 250.000 € y 125.000 € sin IVA se obtiene 375.000 €. 250.000 deja fuera la prórroga, y 453.750 y 302.500 incorporan el IVA al total o a la fase inicial.",
+    "revision2": "La base se calcula sobre los tres años a 125.000 € sin IVA: 375.000 €. 250.000 omite el año de prórroga, 302.500 agrega IVA al bienio y 453.750 a los tres años.",
+    "huella": "ebc82a905214547dcdae43e6704bd18760d6f46278d3580e4d7bdb9aff209b69"
+  },
+  {
+    "id": 1294,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado proporciona un importe anual, sin aclarar si el contrato especifica un precio total. Propuesta: indicar precio total de 240.000 € sin IVA para la fase inicial y 60.000 € sin IVA por la prórroga.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a, 101.2.a y 101.11.d",
+    "revision1": "Con precio total especificado se obtienen 300.000 €. En un servicio de duración superior a 48 meses sin precio total, la regla del artículo 101.11.d da 240.000 €, que también figura entre las opciones.",
+    "revision2": "Con precio total especificado, cuatro años iniciales más la prórroga dan 300.000 € sin IVA. Pero si no se especifica precio total, cinco años exceden cuarenta y ocho meses y el art. 101.11.d permite leer 240.000 € a razón de 5.000 € por 48 meses. Ambas cifras están ofrecidas. Las opciones 363.000 y 290.400 agregan IVA.",
+    "huella": "db57bf4cc14a667396d11ea6b27502c23f39923f3c96ffad9dbebee274701327"
+  },
+  {
+    "id": 1295,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa el precio inicial y el total de los tres años de posible prórroga, sin hacer depender la respuesta de la sigla.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a, 101.2.a y 101.11.d",
+    "revision1": "El contrato de un año por 130.000 € con tres años adicionales a 390.000 € da 520.000 €. 130.000 omite la prórroga, 157.300 agrega IVA al inicial y 629.200 al total.",
+    "revision2": "Un año más tres prórrogas anuales a 130.000 € alcanza 520.000 € sin IVA. 130.000 cuenta solo la inicial, 157.300 añade IVA a esa anualidad y 629.200 añade IVA a los cuatro años.",
+    "huella": "a42008ce0f96fd67ab24e82f277b3f69d985d62ce7a068f8d672d255d6a120aa"
+  },
+  {
+    "id": 1296,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La duración posible supera 48 meses y únicamente se indica un importe anual. Propuesta: precisar precio total de 225.000 € sin IVA para tres años y dos prórrogas anuales de 75.000 € sin IVA cada una.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 101.1.a, 101.2.a y 101.11.d",
+    "revision1": "Con precio total especificado se obtiene 375.000 €. Si no se especifica, la regla de 48 meses da 300.000 €, cantidad que no figura entre las opciones. Los importes de 272.250 y 453.750 añaden IVA indebidamente.",
+    "revision2": "Tres años iniciales y dos de prórroga darían 375.000 € a 75.000 € anuales si existe precio total. 225.000 cuenta solo el plazo inicial; 272.250 y 453.750 agregan IVA. Sin precio total, el art. 101.11.d introduce un cálculo especial para la duración superior a cuarenta y ocho meses que puede producir 300.000 €.",
+    "huella": "9fad24a9469d0afaed04db14eb629d97e2909d6b3d83755a5b79941d58f39c6f"
+  },
+  {
+    "id": 1297,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula el presupuesto de tres años iniciales y se mejoran los distractores de cálculo del IVA.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.2.a",
+    "revision1": "La base son 300.000 €. Aplicar el tipo dado al total produce 363.000 €. 321.000 aplica el IVA a una sola anualidad, 330.000 equivale al 10 % y 300.000 omite el impuesto.",
+    "revision2": "El gasto máximo inicial sin IVA es 300.000 € y con IVA del 21 % es 363.000 €. 309.000 y 330.000 aplican otros porcentajes y 300.000 omite el impuesto.",
+    "huella": "b0aa0af0f4c8fbf0b22e4b5de9fe13486950539ea6568ab4f7124ac708be1799"
+  },
+  {
+    "id": 1298,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa el presupuesto inicial del importe anual y se incluyen alternativas derivadas de cálculos identificables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.2.a",
+    "revision1": "Dos anualidades suman 100.000 € antes de IVA. El 21 % lleva a 121.000 €. 110.000 aplica el 10 %, 110.500 grava solo una anualidad al 21 % y 100.000 omite IVA.",
+    "revision2": "50.000 € por dos años son 100.000 € netos; el 21 % suma 21.000 €, dando 121.000 €. 110.000 y 103.000 aplican porcentajes distintos y 100.000 omite IVA.",
+    "huella": "aa305c8198524d6d13148eb4e376a211495a33f2e96528ef5141a0100691cc62"
+  },
+  {
+    "id": 1299,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrece un cálculo con IVA que incluye la prórroga, otro con tipo incorrecto y otro que omite el impuesto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.2.a",
+    "revision1": "Para la base de 180.000 €, el 21 % da 217.800 €. 198.000 usa el 10 %, 326.700 incluye el año eventual y 180.000 deja fuera IVA.",
+    "revision2": "180.000 € sin IVA más 37.800 € de IVA dan 217.800 €. 198.000 corresponde al 10 %, 185.400 al 3 % y 180.000 excluye impuesto.",
+    "huella": "aada4618f278d1b6177d6cc43be022788600fe8c3858368dcc914c913a381161"
+  },
+  {
+    "id": 1300,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija la duración inicial y se incorpora una opción plausible que aplica el IVA a una sola anualidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.2.a",
+    "revision1": "Tres anualidades de 80.000 € suman 240.000 €. Con IVA son 290.400 €. 256.800 aplica el impuesto a una sola anualidad, 264.000 usa un 10 % y 240.000 omite el impuesto.",
+    "revision2": "El neto de tres años es 240.000 € y el IVA es 50.400 €. 290.400 es el PBL inicial, frente a la base neta y las cifras que aplican 3 % o 10 %.",
+    "huella": "6876c2ac078231d4cff5f11ae99e4bf0b23cf94300bb9b6decb843c7f52e796c"
+  },
+  {
+    "id": 1301,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza una posible prórroga para distinguir presupuesto inicial y valor estimado. Los importes reflejan errores de IVA o de período.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.2.a",
+    "revision1": "El presupuesto inicial es 60.000 € más el 21 %, igual a 72.600 €. 66.000 aplicaría 10 %, 120.000 sumaría la prórroga antes de IVA y 60.000 no sumaría el impuesto.",
+    "revision2": "60.000 € más 12.600 € de IVA dan 72.600 €. 66.000 aplicaría el 10 %, 61.800 el 3 % y 60.000 omitiría IVA.",
+    "huella": "3ff20d90f47adfff6b8a82a6128df65e3bfc357973fa7ba39a03b6725fb5ca8a"
+  },
+  {
+    "id": 1302,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen la base y el tipo y se sustituye el porcentaje arbitrario por un error de período.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1 y 101.2.a",
+    "revision1": "220.000 € de base de dos años más 46.200 € de IVA son 266.200 €. Aplicarlo solo a una anualidad da 243.100 €, usar un 10 % da 242.000 € y excluir IVA da 220.000 €.",
+    "revision2": "El plazo inicial suma 220.000 € sin IVA y 266.200 € con IVA del 21 %. 226.600 y 242.000 aplican el 3 % y el 10 %, y 220.000 excluye el impuesto.",
+    "huella": "08d1a79eccac54ad8d2c90ba7c8edd9520b0b4bceb8577aa07a1d3f038d2d3ab"
+  },
+  {
+    "id": 1303,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El precio global y la garantía ordinaria se identifican en el supuesto para descartar bases o porcentajes especiales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1, 107.2 y 107.3",
+    "revision1": "El precio final ofertado de 80.000 € se multiplica por 5 %. 8.000 implica un 10 %, 2.400 un 3 % y 6.400 un 8 %. La garantía complementaria no se incluye.",
+    "revision2": "La garantía definitiva ordinaria sobre 80.000 € sin IVA es 4.000 €. 8.000 € suma el máximo de complementaria, 2.400 aplica 3 % y 6.400 aplica 8 %. El supuesto invoca la regla ordinaria.",
+    "huella": "f7d1f83c74d6631e62681707dab1d3796010f889537547222d4518eed172df22"
+  },
+  {
+    "id": 1304,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La mención a un contrato ordinario no identifica de forma inequívoca que se pide la garantía ordinaria. Un 5 % complementario permitiría alcanzar también la alternativa de 24.000 €. Propuesta: especificar un contrato administrativo de obras a precio global y preguntar por el importe de la garantía definitiva ordinaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1, 107.2 y 107.3",
+    "revision1": "Para 240.000 € el 5 % es 12.000 €. 24.000 presupone otro 5 % complementario. 7.200 y 9.600 resultan de porcentajes que no corresponden a esta garantía.",
+    "revision2": "El 5 % de 240.000 € sin IVA da 12.000 € para la garantía definitiva ordinaria. La pregunta solo indica que no hay exención. Si el pliego exige la complementaria máxima, 24.000 € es un total posible, y con precios unitarios el 107.3 emplea el PBL. 7.200 y 9.600 no son el 5 % del precio.",
+    "huella": "48032b0f0f6a8dd93078533a76554bfc7a2431c9faf5f12642ca8cd1e3d5d19f"
+  },
+  {
+    "id": 1305,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina el énfasis en mayúsculas y se excluyen la división en lotes y las modalidades de garantía especial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 106.1 y 106.2",
+    "revision1": "Justificada la exigencia por interés público, el máximo ordinario es 3 % de 200.000 €. Las otras cuantías equivalen al 2, 4 y 5 %, ninguno el máximo.",
+    "revision2": "El máximo, si se exige excepcionalmente, es el 3 % de 200.000 € sin IVA, es decir 6.000 €. 4.000 sería admisible como importe inferior pero no máximo; 10.000 y 8.000 superan el límite.",
+    "huella": "225858f5338ce8ddaed59b235e53004a57b9fe20058ae05eb8907d273381bd22"
+  },
+  {
+    "id": 1306,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Plantea la misma regla con un presupuesto que incluye IVA para exigir identificar la base correcta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 106.1 y 106.2",
+    "revision1": "La base sin IVA es de 50.000 €. Su 3 % da 1.500 €, frente a 1.815 € si se usa la cifra con IVA. 1.000 y 2.500 equivalen al 2 y 5 % del importe sin IVA.",
+    "revision2": "El 3 % de la base sin IVA de 50.000 € son 1.500 €. 1.000 es inferior y 2.000 o 2.500 exceden el máximo. La garantía provisional es excepcional.",
+    "huella": "00dceff430295878a0bb7ed423f189cd75d62d23491c2a9e90fa14088908a81a"
+  },
+  {
+    "id": 1307,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "«Su importe total» puede referirse a la complementaria, de 5.000 €, o a ambas garantías, de 10.000 €. Propuesta: indicar precio global y pedir expresamente el importe conjunto de la garantía definitiva ordinaria y la complementaria máxima.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1, 107.2 y 107.3",
+    "revision1": "Se suman 5.000 € de ordinaria y 5.000 € de complementaria máxima. 5.000 considera una sola; 8.000 solo añade 3 %, y 15.000 excede el total máximo.",
+    "revision2": "La suma de garantía ordinaria y complementaria máxima alcanza 10.000 € sobre 100.000 € sin IVA. Si «su importe total» alude solo a la complementaria mencionada, son 5.000 €, que figura entre opciones. 8.000 y 15.000 no son la suma exigida con complementaria máxima.",
+    "huella": "db629c482308df2b4c69de3ddf0b12524a9c062be03fb2d3be149418413941e2"
+  },
+  {
+    "id": 1308,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva el supuesto que exige aplicar la base especial de los precios unitarios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 y 107.3",
+    "revision1": "El 5 % se calcula sobre el presupuesto base sin IVA, 90.000 €, lo que da 4.500 €. 3.600, 5.400 y 9.000 equivalen a porcentajes del 4, 6 y 10 %.",
+    "revision2": "Con precios unitarios el 5 % ordinario se calcula sobre el PBL sin IVA. Para 90.000 € son 4.500 €. 3.600 y 5.400 son porcentajes diferentes y 9.000 es el 10 %.",
+    "huella": "d743c3a692a812e8dbe61dc6c0e983c96647bbaf4aab8fd86e3e9264968dc9f5"
+  },
+  {
+    "id": 1309,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita el total con IVA y se reemplaza una alternativa incoherente sobre el tipo de contrato.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 102.1 y 335.1/3 | https://www.boe.es/eli/es/res/2018/07/20/%282%29 Resolución de 20 de julio de 2018 del Tribunal de Cuentas, Instrucción General de remisión estatal y autonómica, definición de precio de adjudicación",
+    "revision1": "El precio debe superar 600.000 €, de modo que igualar no obliga a enviar el expediente individual. Los quince días no son el plazo del 335.1 y el valor estimado corresponde a un acuerdo marco.",
+    "revision2": "600.000 € exactos no exceden el umbral de obras. La igualdad y un plazo de quince días no son la regla. «Solo se remiten obras» es además contradictorio como fundamento negativo en este supuesto.",
+    "huella": "9e549b4cba2f5d8b635ba55ec97ffe3812c5c187f71807221ccfea3bed89d549"
+  },
+  {
+    "id": 1310,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide la decisión y el plazo. Se distingue el precio de adjudicación, que determina la obligación, de la formalización, que da inicio al plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 102.1 y 335.1 | https://www.boe.es/eli/es/res/2018/07/20/%282%29 Resolución de 20 de julio de 2018 del Tribunal de Cuentas, Instrucción General de remisión estatal y autonómica, definición de precio de adjudicación",
+    "revision1": "600.001 € supera el umbral de obras. Se remite dentro de tres meses desde formalización. Ni seis meses ni el umbral SARA ni multiplicar el límite son aplicables.",
+    "revision2": "600.001 € excede el umbral de obras y se remite dentro de tres meses desde la formalización. No rigen plazo de seis meses, exigencia SARA ni multiplicación del umbral.",
+    "huella": "98ef71f4fdb7121e6f3ae08fa50ffa858a73cc11ef84c393256edd35f04c831d"
+  },
+  {
+    "id": 1311,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica el precio con IVA y se sustituye el distractor sobre remisión exclusiva de obras.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 102.1 y 335.1 | https://www.boe.es/eli/es/res/2018/07/20/%282%29 Resolución de 20 de julio de 2018 del Tribunal de Cuentas, Instrucción General de remisión estatal y autonómica, definición de precio de adjudicación",
+    "revision1": "La igualdad con 450.000 € no satisface el umbral de suministros. Ni el valor estimado se aplica al precio del contrato ni existe un plazo de quince días para esa remisión.",
+    "revision2": "450.000 € exactos no exceden el umbral del suministro. Es incorrecto que solo se remitan obras, que baste la igualdad o que el plazo sea de quince días.",
+    "huella": "a224ec6daef678b346a8247f386be5420a0a8dbcf0876fd6f10bfe52d574c0bd"
+  },
+  {
+    "id": 1312,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La variante supera por un euro el límite y pregunta expresamente por trámite y plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 102.1 y 335.1 | https://www.boe.es/eli/es/res/2018/07/20/%282%29 Resolución de 20 de julio de 2018 del Tribunal de Cuentas, Instrucción General de remisión estatal y autonómica, definición de precio de adjudicación",
+    "revision1": "450.001 € activa la remisión. Se cuenta desde la formalización y dura tres meses. No se piden seis meses, duplicar el umbral ni estar sujeto a regulación armonizada.",
+    "revision2": "450.001 € supera el umbral de suministro y la copia y el extracto deben remitirse dentro de tres meses desde la formalización. El contrato no tiene que ser SARA, duplicar el umbral ni esperar seis meses.",
+    "huella": "a24fcf3953e34d740a2c7795ca3bb75d31c2ae122edffae4fc97eb2effdd5e10"
+  },
+  {
+    "id": 1313,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el precio exacto y se elimina una opción que confundía todos los tipos contractuales con las obras.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 102.1 y 335.1/3 | https://www.boe.es/eli/es/res/2018/07/20/%282%29 Resolución de 20 de julio de 2018 del Tribunal de Cuentas, Instrucción General de remisión estatal y autonómica, definición de precio de adjudicación",
+    "revision1": "Un precio de 150.000 € no activa por sí solo la copia individual de un servicio. Debe exceder el límite, que no se calcula por valor estimado ni se asocia a quince días.",
+    "revision2": "150.000 € exactos no exceden el límite de servicios, por lo que la remisión individual no se activa por esa cifra. Igualar no basta; las obras no son el único tipo cubierto y quince días no es el plazo.",
+    "huella": "b03645b57b2339dfce9713d36ce6bdfada7ebb1919a7de0fc2c6038f700c7898"
+  },
+  {
+    "id": 1314,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso utiliza un importe que supera el límite y pide tanto resultado como plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 102.1 y 335.1 | https://www.boe.es/eli/es/res/2018/07/20/%282%29 Resolución de 20 de julio de 2018 del Tribunal de Cuentas, Instrucción General de remisión estatal y autonómica, definición de precio de adjudicación",
+    "revision1": "El precio de 150.001 € excede el límite. Corresponde copia y extracto dentro de tres meses desde formalizar. Las demás opciones aplazan indebidamente o exigen condiciones que el artículo no contempla.",
+    "revision2": "150.001 € supera el umbral de servicios y la obligación vence dentro de tres meses desde la formalización. No hay requisito de duplicar la cuantía ni de que el servicio sea SARA, y seis meses es incorrecto.",
+    "huella": "ccf4944400a5f380565e327e90b4f50ee53198a3bf2568a435fccb65d62554bf"
+  },
+  {
+    "id": 1315,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el poder adjudicador y se desarrolla la magnitud de comparación. Se explica la clasificación como medio alternativo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 77.1.a y 77.5",
+    "revision1": "499.999 € queda por debajo de 500.000 € de valor estimado. No se usa PBL con IVA, el umbral de 300.000 € es incorrecto y la clasificación no se restringe a contratos armonizados.",
+    "revision2": "Con valor estimado inferior a 500.000 € no se exige clasificación en el régimen general de obras. Puede servir para acreditar solvencia o esta demostrarse por otros medios. El PBL con IVA, el supuesto umbral de 300.000 y el límite armonizado no deciden la clasificación.",
+    "huella": "5e4d4e3e83afdf0b5e2469c81bc18d765114d44c735fc555acdf3fa8594f479f"
+  },
+  {
+    "id": 1316,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica un poder adjudicador y se presenta la igualdad con el importe como supuesto general, admitiendo excepciones legales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 77.1.a, 77.4 y 78",
+    "revision1": "500.000 € exactos activan la regla general. La prueba ordinaria de solvencia no sustituye la clasificación en este supuesto, el presupuesto con IVA no es el parámetro y no hace falta sobrepasar el umbral.",
+    "revision2": "500.000 € de valor estimado marca el inicio inclusivo del requisito general para obras de poderes adjudicadores. No se usa PBL con IVA ni se admite sustituirlo sin excepción por solvencia. El ámbito subjetivo y las exenciones importan.",
+    "huella": "63eb6c9f81981159231c4f6311329bf2c63f0fa041556d627580dd6475631036"
+  },
+  {
+    "id": 1318,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "España también pertenece a la Unión Europea. La exención se aplica a empresarios no españoles de la UE o el EEE. Propuesta: identificar a la licitadora como empresa francesa y formular los distractores con el umbral, la clasificación y la obligación de solvencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 77.1.a y 78.1",
+    "revision1": "Una empresa francesa debe acreditar solvencia sin clasificación obligatoria. Una empresa española en una obra de 900.000 € sí está sometida en principio a clasificación. La clave generaliza a ambas.",
+    "revision2": "El art. 78.1 exime de clasificación a empresarios no españoles de la UE o de Estados signatarios del EEE y exige solvencia. «Empresa de la UE/EEE» también incluye las españolas, que en obras de 900.000 € sí requieren clasificación en general. No se exige clasificación solo en servicios ni es siempre obligatoria.",
+    "huella": "8e2d8fc732b23bd47ce16c2ce21991215654bfb383e360c87a794ea674f4c638"
+  },
+  {
+    "id": 1321,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija que el órgano retiene el riesgo operacional y se toma una prestación de hacer.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 14.4, 15.2 y 17",
+    "revision1": "El contrato de mantenimiento fijo sin traslado de riesgo se califica como servicio. La duración, que atienda a usuarios o que la prestadora sea privada no convierten un servicio en concesión.",
+    "revision2": "El mantenimiento ordinario sin riesgo operacional es servicio. Usuarios, continuidad temporal y ejecución privada no acreditan por sí mismos una concesión.",
+    "huella": "53886d5a1742fdcea12afccd18d38ff06f077a0d98ca315e5b16d9f0bb975c35"
+  },
+  {
+    "id": 1322,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conserva la distinción entre capacidad profesional habilitante y medios de solvencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 65.1 y 65.2",
+    "revision1": "El volumen de negocio puede acreditar solvencia económica, pero no sustituye una habilitación exigible para vigilar. Que el contrato no sea armonizado no permite suplirla ni reservarla a las obras.",
+    "revision2": "Si la habilitación es exigible para realizar la actividad de vigilancia, la solvencia económica no la sustituye. No depende de ser SARA o de que la prestación sea obra, y la adjudicación no cura la falta de una condición exigible.",
+    "huella": "8d495262b680407f803c82aa50bc708540acb11617cf643455788f5bc1ff63e2"
+  },
+  {
+    "id": 1323,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se define UTE como unión temporal y se comprueba que la clave no implica poder concurrir con un pacto informal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 69.1 y 69.3",
+    "revision1": "Se exige indicar participantes, porcentajes y compromiso de constitución si son adjudicatarios. La escritura no es exigible antes de adjudicar, ni al presentar ni al evaluar las ofertas.",
+    "revision2": "No se exige escritura pública antes de la adjudicación. Durante la licitación se declara identidad, participación y compromiso de constitución. Ni valoración previa ni presentación requieren escritura, y un acuerdo verbal sin compromiso no cumple.",
+    "huella": "7c669714f9465d7387cfe47ab4263458ec362a6f3905ade33e369fd953cd64f4"
+  },
+  {
+    "id": 1324,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso indica que se ha elegido la modalidad abreviada. Los distractores distinguen tipos de garantía y criterios de adjudicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 107.1 y 159.6.f",
+    "revision1": "La letra f no requiere garantía definitiva. No se sustituye por provisional, no queda limitada al método de adjudicar por precio y tampoco es una dispensa solo de provisional.",
+    "revision2": "El art. 159.6.f dispensa constitución de definitiva en esta modalidad. No se exige incondicionalmente el 5 %, no se sustituye por provisional y la dispensa no queda limitada a provisional.",
+    "huella": "21623b4f6c3433db05537bb7ac07fcc4841564abdb8123e277427a52364bbc83"
+  },
+  {
+    "id": 1325,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que la cifra incorrecta proviene de una suma, sin alterar los precios unitarios ni los criterios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 122.1 y 124 | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 136.2, ampliación de plazo por modificaciones significativas",
+    "revision1": "Rectificar una suma que no coincide con los sumandos es corrección aritmética. Retrotraer por toda errata, variar las reglas de adjudicación o diferir la rectificación hasta formalizar confunde supuestos.",
+    "revision2": "Una operación aritmética que corrige un resultado patente sin alterar reglas sustantivas puede rectificarse. No siempre exige retroacción, no autoriza cambiar criterios y puede corregirse antes de formalizar. Cambiar un importe sustantivo sería otra cuestión.",
+    "huella": "e43a359e2f970d00313db49c194dc63139c969441f6192562a65e7406ab896aa"
+  },
+  {
+    "id": 1326,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que el órgano quiere añadir una nueva prestación al pliego técnico ya publicado, lo que excede una rectificación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 124 y art. 122.1",
+    "revision1": "Incorporar una prestación nueva cambia el objeto técnico y exige retroacción. Publicar una nota, invocar interés público o corregir antes de terminar el plazo no convierten una modificación sustantiva en errata.",
+    "revision2": "Una prestación nueva altera el contenido del PPT. No cabe tratarla como errata por nota, interés público o mera fecha anterior al cierre. El art. 124 exige retroacción al modificar algo distinto de un error material, de hecho o aritmético.",
+    "huella": "d7c36120951ebedb56679824c954542e910014e19aa79d3d03213eb75b6908ac"
+  },
+  {
+    "id": 2666,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la distinción entre lotes legítimos y fraccionar para eludir publicidad. Se desarrolla el fundamento en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 99.2 y 99.3",
+    "revision1": "Está prohibido trocear para rebajar cuantías y eludir publicidad o el procedimiento. La ley prevé lotes, no impone adjudicación unitaria universal y no prohíbe las prestaciones sucesivas plurianuales.",
+    "revision2": "Reducir artificialmente la cuantía para eludir publicidad infringe el art. 99.2. Dividir en lotes es posible bajo reglas propias, no hay deber de adjudicación conjunta universal y las prestaciones sucesivas no están prohibidas por ese motivo.",
+    "huella": "d5bf4bbc14a233bc9789d9bb84954d0bc805eebf649ec0703c915e66ed3b04c0"
+  },
+  {
+    "id": 2667,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen cuatro magnitudes distintas y se deja el IVA para la explicación, ya que el precio de adjudicación también puede incluirlo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 100.1, 101.1.a y 102.1",
+    "revision1": "El presupuesto base fija el gasto máximo que puede comprometerse. Valor estimado, precio de adjudicación y garantía definitiva son magnitudes diferentes usadas en otras fases o con otras finalidades.",
+    "revision2": "El límite máximo de gasto es el presupuesto base, con IVA como regla general. El valor estimado excluye IVA, y el precio de adjudicación no se define como límite previo del gasto.",
+    "huella": "6f27344be42e0eef47a88cbb1dfe42717931c7ed75e4c1c15808d7e7023b030f"
+  },
+  {
+    "id": 2668,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las longitudes y se contraponen reglas de IVA, prórroga y precio de adjudicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 100.1 y 101.1/2",
+    "revision1": "El valor estimado se calcula sin IVA y comprende partidas como prórrogas previstas. El presupuesto base es el límite de gasto con IVA como regla general. No se invierten esas reglas ni se identifica el valor con el precio final.",
+    "revision2": "Se excluye el IVA del valor estimado y se computan prórrogas y otros conceptos exigibles. El PBL lo incluye por regla general. Las otras opciones invierten el IVA o confunden estimación con precio final.",
+    "huella": "d02a4f99d909e2020de6da42ad3d3ade2ae8182564d1eacf1d26bf821f833f7a"
+  }
+]
