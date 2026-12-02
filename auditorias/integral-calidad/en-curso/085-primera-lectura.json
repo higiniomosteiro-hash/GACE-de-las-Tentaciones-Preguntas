@@ -1,0 +1,132 @@
+{
+  "lote": "085",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 3591,
+  "pendientes": [
+    3591,
+    3592,
+    3593,
+    3594,
+    3595,
+    3596,
+    3597,
+    3598,
+    3599,
+    3600,
+    3601,
+    3602,
+    3603,
+    3604,
+    3605,
+    3606,
+    3607
+  ],
+  "registros": [
+    {
+      "id": 3581,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Sustituyo «PA» por hechos que muestran la naturaleza mercantil y aclaro que la forma es de derecho público. La vinculación autonómica permite distinguir la pertenencia al sector público de las otras dos categorías.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.g, 3.2.b y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "La personalidad propia y la vinculación permiten aplicar 3.1.g. El supuesto excluye los requisitos de poder adjudicador del 3.3.d y, por tanto, los de Administración Pública del 3.2.b.",
+      "changes": {
+        "question": "Una entidad de derecho público con personalidad jurídica propia, vinculada a una comunidad autónoma, se creó para comercializar bienes a precios de mercado y asume las pérdidas de su actividad. ¿Cómo se clasifica a efectos de la LCSP?",
+        "explanation": "La entidad pertenece al sector público por su forma de derecho público, su personalidad propia y su vinculación a la comunidad autónoma. La finalidad mercantil del supuesto no cumple el requisito material del artículo 3.3.d. Tampoco reúne los requisitos del artículo 3.2.b para ser Administración Pública."
+      }
+    },
+    {
+      "id": 3582,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "Bloqueo. Conocer que las dos sociedades fundadoras no son poderes adjudicadores permite excluir la condición de la asociación por el artículo 3.3.e. Falta precisar, sin embargo, para qué se creó la asociación y si algún poder adjudicador financia mayoritariamente su actividad, controla su gestión o designa la mayoría de su órgano de gobierno. Si concurriese una finalidad de interés general no mercantil y alguno de estos vínculos, podría ser poder adjudicador por la letra d. Propongo añadir que se creó solo para comercializar excedentes de las socias a precios de mercado y que ningún poder adjudicador ejerce esos vínculos. La clave y su posición se pueden conservar.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.k y 3.3.d–e (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "La condición de sector público sí se deduce de los miembros conforme al apartado 1.k. Ser Administración Pública o estar fuera del sector público no encaja en el supuesto. Entre las dos opciones de sector público, la ausencia del supuesto de asociación de poderes adjudicadores no excluye la vía de calificación propia del 3.3.d.",
+      "changes": {}
+    },
+    {
+      "id": 3583,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "Bloqueo. La asociación cumple el artículo 3.1.k y la naturaleza de sus fundadoras excluye el 3.3.e. La expresión «promoción mercantil» es insuficiente para saber si la asociación se creó para satisfacer necesidades generales no industriales o mercantiles y quién la financia o controla. Propongo describir una asociación que solo presta servicios de promoción comercial a sus miembros a precios de mercado, financiada por sus cuotas y sin control ni nombramientos de un poder adjudicador. Se conservarían el literal y la posición de la clave.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.g y 3.1.k, 3.3.d–e (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "La propia finalidad y dependencia de la asociación, además de la condición de las tres EPE, son decisivas en el supuesto residual del artículo 3.3.d. Las opciones de poder adjudicador sin ser Administración y sector público sin ser poder adjudicador no se distinguen con seguridad.",
+      "changes": {}
+    },
+    {
+      "id": 3584,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "Bloqueo. Las dos diputaciones aportan en conjunto el 60 % del capital; la pertenencia al sector público es inequívoca. Vender exclusivamente mercancías de consumo en competencia describe la actividad, pero no indica la finalidad constitutiva ni si opera con precios de mercado, finalidad lucrativa y asunción del riesgo económico. Podría haberse creado para asegurar un aprovisionamiento de interés general en condiciones no mercantiles pese a competir con otros operadores. Propongo especificar que se constituyó únicamente para vender al por menor con ánimo de lucro, fija sus precios en el mercado y asume pérdidas sin garantía pública. La clave se mantendría.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "La actividad descrita puede ser mercantil ordinaria o instrumentar una necesidad de interés general no mercantil con control público. Quedar fuera del sector público y ser Administración Pública no procede para esta sociedad. Las dos clasificaciones restantes dependen de la finalidad y condiciones que faltan.",
+      "changes": {}
+    },
+    {
+      "id": 3585,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "Bloqueo. El 55 % público da pertenencia al sector público y el organismo autónomo satisface el vínculo de control, pero desarrollar una actividad industrial ordinaria no excluye que la entidad haya sido creada además para una necesidad general no industrial o mercantil. Propongo especificar que se constituyó para comercializar exclusivamente los productos de su propia actividad industrial con ánimo de lucro, a precios de mercado y asumiendo las pérdidas. Literal y posición de la clave quedarían intactos.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h, 3.2 y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "La respuesta depende del requisito material del artículo 3.3.d, que la actividad industrial por sí sola no desmiente. Las dos opciones plausibles son poder adjudicador sin condición de Administración o sector público sin ser poder adjudicador.",
+      "changes": {}
+    },
+    {
+      "id": 3586,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservo el tipo de caso y sustituyo la conclusión «no satisface requisitos» por características que permiten aplicar la ley. Identifico la personalidad propia y el carácter mercantil de la actividad.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.g, 3.2.b y 3.3.d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "El supuesto de derecho público y dependencia local cumple 3.1.g. Las ventas a precios de mercado con riesgo propio, como única finalidad constitutiva, excluyen el requisito material del 3.3.d y la condición del 3.2.b.",
+      "changes": {
+        "question": "Una entidad de derecho público con personalidad jurídica propia depende de una diputación. Se constituyó exclusivamente para vender material de oficina a precios de mercado y asume el riesgo de sus ventas. ¿Cómo se clasifica a efectos de la LCSP?",
+        "explanation": "La entidad integra el sector público por su forma de derecho público y su dependencia de la diputación. Su finalidad es mercantil y no cumple el requisito de creación para satisfacer necesidades de interés general no industriales o mercantiles. Por ello no adquiere la condición de poder adjudicador ni la de Administración Pública del artículo 3.2.b."
+      }
+    },
+    {
+      "id": 3587,
+      "estado": "bloqueada",
+      "accion": "sin_cambio",
+      "motivo": "Bloqueo. El artículo 3.1.k incorpora la asociación al sector público y el 3.3.e no se aplica si todos sus miembros quedan fuera de los poderes adjudicadores. La asociación podría reunir sin embargo los requisitos por sí misma conforme al 3.3.d; no se describe su objeto ni la financiación, gestión o nombramientos. Propongo precisar que sirve sólo para realizar compras comerciales conjuntas de sus socios y que ningún poder adjudicador financia mayoritariamente su actividad, controla su gestión o nombra a más de la mitad del órgano correspondiente.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.k y 3.3.d–e (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "La identificación de las sociedades miembro permite descartar que sea una asociación de poderes adjudicadores, pero no elimina una posible calificación individual conforme a la letra d. Por ello podrían proceder dos de las opciones originales.",
+      "changes": {}
+    },
+    {
+      "id": 3588,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo la pregunta de clasificación y sitúo el dato de capital y control en un caso empresarial concreto. Expreso la ausencia de vínculos relevantes en la explicación.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.h y 3.1.j (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "Capital privado, actividad mercantil y ausencia de financiación, control y nombramientos públicos excluyen las vías previstas de integración. Por ello no puede ubicarse en ninguna de las tres alternativas de sector público.",
+      "changes": {
+        "question": "Una sociedad mercantil distribuye recambios. Todos sus accionistas son particulares, se financia con ventas y ninguna entidad pública controla su gestión ni designa a sus administradores. ¿Cómo se clasifica a efectos de la LCSP?",
+        "explanation": "La sociedad no entra en el artículo 3.1.h porque no existe participación ni control públicos. Tampoco satisface los requisitos del artículo 3.1.j de finalidad de interés general no mercantil y relación de dependencia con el sector público."
+      }
+    },
+    {
+      "id": 3589,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Sustituyo una descripción genérica por hechos sobre fundadores, financiación y gestión que permiten comparar los apartados j y k.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.j–k (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "No la constituyen entidades públicas y no existe financiación mayoritaria, control o nombramientos públicos. Por tanto no encajan las categorías de sector público, poder adjudicador o Administración Pública.",
+      "changes": {
+        "question": "Varios particulares constituyen una asociación cultural que se financia con cuotas privadas. Los socios eligen a toda la junta directiva y ninguna entidad del sector público controla la actividad de la asociación. ¿Cómo se clasifica a efectos de la LCSP?",
+        "explanation": "La asociación no está constituida por entidades del sector público y carece de financiación pública mayoritaria, control y nombramientos públicos. Una finalidad cultural no basta por sí sola para integrarla en el sector público."
+      }
+    },
+    {
+      "id": 3590,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingo en el enunciado la constitución, el patrimonio, los votos y el control para aplicar el test de fundaciones públicas y el supuesto residual.",
+      "fuente": "Ley 9/2017 de Contratos del Sector Público, art. 3.1.e y 3.1.j, 3.3.b y d (https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3)",
+      "revision1": "Una fundación puede ser pública por cualquiera de los requisitos alternativos del artículo 3.1.e. Ninguno concurre y tampoco hay dependencia pública por el 3.1.j.",
+      "changes": {
+        "question": "Una fundación se constituyó con aportaciones de particulares, conserva un patrimonio íntegramente privado y su patronato es designado por entidades privadas. Se financia sin ayudas públicas y ninguna entidad pública controla su gestión. ¿Cómo se clasifica a efectos de la LCSP?",
+        "explanation": "La fundación no recibió aportación pública mayoritaria, su patrimonio no está integrado por bienes o derechos públicos aportados o cedidos permanentemente y el sector público no dispone de la mayoría de votos del patronato. Tampoco concurre la dependencia del artículo 3.1.j."
+      }
+    }
+  ]
+}
