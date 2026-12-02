@@ -1,0 +1,202 @@
+[
+  {
+    "id": 2758,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se utiliza la denominación oficial de la Oficina y se comparan actuaciones alternativas con forma gramatical homogénea.",
+    "fuente": "BOE, Real Decreto 1081/2017, de 29 de diciembre, Oficina de Coordinación y Calidad Normativa, art. 7.6 y 7, https://www.boe.es/buscar/act.php?id=BOE-A-2018-50",
+    "revision1": "El informe no vincula, pero la MAIN debe justificar específicamente el rechazo. Aceptación necesaria, rechazo inmotivado y simple comunicación externa no satisfacen el apartado 7.",
+    "revision2": "Las observaciones de la Oficina no vinculan, pero su rechazo se justifica específicamente en la MAIN y el informe acompaña la iniciativa al Consejo. Rechazarlas sin explicar, aceptarlas siempre o comunicar el rechazo fuera de la memoria no satisfacen la regla.",
+    "huella": "6749e64bd762efb1087b6e2e8ba4df3445cbd4fb0a0735262a26463094c68726"
+  },
+  {
+    "id": 2759,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el plazo ordinario de un proyecto de real decreto reglamentario y se distingue la continuación de una presunción de conformidad.",
+    "fuente": "BOE, Real Decreto 1081/2017, arts. 2.1 y 7.5 y 7, https://www.boe.es/buscar/act.php?id=BOE-A-2018-50",
+    "revision1": "Sin informe en quince días puede continuar el expediente y, si llega, se incorpora y considera. No queda suspendido necesariamente ni se presume informe favorable o vinculante.",
+    "revision2": "Cuando vence el plazo ordinario de quince días sin informe, puede continuarse y valorar su incorporación posterior. La falta de informe no bloquea la tramitación, no genera recomendaciones vinculantes ni implica aprobación por silencio. El ámbito de los reglamentos se refiere a proyectos de real decreto de carácter reglamentario.",
+    "huella": "3cfab7205b1d01c22018d7ad2e50e76880036a255a0814e2c496324b7c67af67"
+  },
+  {
+    "id": 2760,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan controles materiales verosímiles y se identifica el alcance específico del análisis de la Oficina.",
+    "fuente": "BOE, Ley 50/1997, art. 26.9, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336 | BOE, Real Decreto 1081/2017, art. 2.1 y 2, https://www.boe.es/buscar/act.php?id=BOE-A-2018-50",
+    "revision1": "La Oficina examina si la iniciativa excede el contenido de la norma europea transpuesta. La coherencia interna, la constitucionalidad y el impacto presupuestario son cuestiones distintas y no explican el supuesto.",
+    "revision2": "Es control del posible exceso sobre el contenido de la norma europea transpuesta. Calidad técnica y estimaciones presupuestarias pueden ser parte del informe, pero no describen el examen de transposición y no sustituyen al análisis europeo. La Oficina no decide la constitucionalidad de la ley.",
+    "huella": "494a4aac1a38743290b512e6f1859460fb3bc1a4fbd4f83faed2d0f4040c0f83"
+  },
+  {
+    "id": 2761,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantienen diferencias institucionales plausibles sobre quién propone y quién adopta el acuerdo.",
+    "fuente": "BOE, Ley 50/1997, arts. 26.5 y 27.1, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "La decisión es del Consejo de Ministros a propuesta del titular del departamento competente. Ni propuesta ministerial por sí sola, secretaría técnica u Oficina pueden sustituir el acuerdo.",
+    "revision2": "La propuesta ministerial no basta: la urgencia del procedimiento se acuerda en Consejo de Ministros. La SGT y la Oficina no pueden sustituir a ese órgano por delegación verbal o por retraso. La expresión «artículo 27» debe identificar la ley.",
+    "huella": "a0a6c4c4de05ba8ca3ca6351539b3fc355d1642479476061232d75812348f453"
+  },
+  {
+    "id": 2762,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el objetivo temporal es la entrada en vigor y se comparan las dos causas legales.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 27.1.a y b, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "La necesidad de cumplir el plazo de transposición es causa autónoma. No exige, además, imprevisibilidad, y cabe urgencia en proyectos de real decreto.",
+    "revision2": "Cumplir el plazo de transposición para que el real decreto entre en vigor es causa de urgencia independiente de la imprevisibilidad. La vía también se aplica a reales decretos y no requiere acumular la causa del apartado b).",
+    "huella": "65c59c4b5392fce15daac60737ed5987a5783ed87734dcccd12eb63ca14c6846"
+  },
+  {
+    "id": 2763,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se descartan expresamente ambos presupuestos legales y los distractores describen justificaciones alternativas de un retraso.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 27.1.a y b, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "El retraso ordinario de planificación no es por sí mismo causa extraordinaria imprevisible ni cumplimiento de un plazo normativo. El plan o una consulta extensa tampoco acreditan esas causas.",
+    "revision2": "Un retraso ordinario de gestión no basta. Faltan, según el supuesto, circunstancias extraordinarias imprevisibles o necesidad de cumplir un plazo normativo. Ni el Plan Anual ni la duración de la consulta sustituyen las causas tasadas.",
+    "huella": "e2f117de07cd1824e0964787d015bf33d0a825389d122890101035e26f9729e2"
+  },
+  {
+    "id": 2764,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el caso a un texto sujeto a audiencia y se contrastan por separado consulta previa y audiencia.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, arts. 26.2, 26.6 y 27.2.b, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "La vía urgente dispensa de consulta previa y mantiene la audiencia o información que proceda, con siete días. La audiencia no se elimina automáticamente ni se reserva a leyes orgánicas.",
+    "revision2": "La urgencia dispensa la consulta previa y reduce a siete días hábiles la audiencia e información cuando proceden. No autoriza por sí sola omitirlas. Son falsas la supresión conjunta, la obligatoriedad de consulta previa y la limitación a leyes orgánicas. El art. 26.6 contiene excepciones separadas.",
+    "huella": "1a3775c4e6333a65c31195666f0dd75d3f8a0ecdcefcbaaa65ac173a574202c4"
+  },
+  {
+    "id": 2765,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa el supuesto legal de informe preceptivo y se distingue el transcurso del plazo de los efectos sobre el expediente.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 27.2.a y c, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "La falta de informe en plazo no impide continuar. Si llega, cabe incorporarlo y considerarlo. No se presume favorable, no se abre automáticamente plazo nuevo ni se requiere pronunciamiento judicial.",
+    "revision2": "El vencimiento del plazo de informe no impide continuar y la ley contempla incorporarlo y considerarlo si se recibe. No exige declaración judicial, no convierte en favorable el informe tardío y no reinicia automáticamente el plazo.",
+    "huella": "69be9f3126bca64fbfdf4dca9851fd5a3d82dbaae12439bbe0fd18099b7b0ba7"
+  },
+  {
+    "id": 2766,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El distractor «El Consejo de Ministros puede imponer el plazo reducido sin acuerdo formal adicional» admite que, siendo competente el Consejo, basta documentar el acuerdo específico dentro del acuerdo de urgencia, como dispone la ley. Esa lectura lo hace compatible con la clave. Propuesta conservando clave e índice: sustituir ese distractor por «Aplicar el plazo reducido por la mera urgencia, sin adoptar el acuerdo específico requerido». Explicar que el órgano competente adopta el acuerdo y que, si es el Consejo de Ministros, lo hace constar en el acuerdo de urgencia.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 27.1 y 2.a, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "El acuerdo lo adopta el órgano competente. Si es el Consejo de Ministros, se recoge en el acuerdo de urgencia. La urgencia no elimina el dictamen ni permite prescindir de un acuerdo exigible.",
+    "revision2": "Si la norma del órgano consultivo exige acuerdo para el plazo reducido, debe adoptarlo el órgano competente. Cuando ese órgano es el Consejo de Ministros, puede integrarse en el propio acuerdo de urgencia. «Sin acuerdo formal adicional» admite la lectura de que no hace falta un acuerdo separado y, con el Consejo como órgano competente, coincide en parte con la clave. Los otros distractores contradicen el artículo.",
+    "huella": "f913a098f69f05f8bb6e96e7d51922e8933a2a4415fdd5071b38888d136ace05"
+  },
+  {
+    "id": 2767,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica la exclusión general con sus excepciones, sin equiparar el decreto-ley a un proyecto tramitado por urgencia.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, arts. 26.11 y 27, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "El art. 26.11 excluye generalmente los arts. 26 y 27. Mantiene apartados 1, 8, 9 y 10 y MAIN abreviada del 3. No exige toda la vía urgente, no elimina todos los pasos ni conserva 2 y 6.",
+    "revision2": "El procedimiento común y la tramitación urgente del 27 quedan excluidos para decretos-leyes, con salvedades de trámites del 26 expresamente enumeradas. No se aplica el 27 íntegramente, no desaparece todo el 26 y los apartados 2 y 6 se excluyen.",
+    "huella": "6cc498555914cce0f1bb9e1e4f6b175275974309dcb513151c4de0ef73f36123"
+  },
+  {
+    "id": 2768,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la obligación propia de los reales decretos-leyes de la regla de abreviación por falta de impactos significativos.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.11, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336 | BOE, Real Decreto 931/2017, de 27 de octubre, Memoria del Análisis de Impacto Normativo, art. 3.1 y 2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065",
+    "revision1": "La MAIN abreviada es preceptiva aunque haya impactos importantes. No procede omitirla ni sustituirla por un informe. Justificar urgencia en el preámbulo no suple la memoria.",
+    "revision2": "La elaboración de MAIN abreviada en proyectos de reales decretos-leyes es preceptiva. Los impactos reducidos constituyen otra causa de elaboración abreviada en la regla general, así que el distractor es próximo. Un informe SGT y una exposición de urgencia no sustituyen a la memoria.",
+    "huella": "3444810b8eecbb9064d25086f0dd3dcaeec768920e748748bb31c61b843a7ea5"
+  },
+  {
+    "id": 2769,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica por qué la identificación no se sustituye por una referencia material genérica o un documento de planificación.",
+    "fuente": "BOE, Real Decreto 931/2017, de 27 de octubre, Memoria del Análisis de Impacto Normativo, art. 3.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065 | BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.11, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "El título competencial prevalente es un contenido mínimo. No se reserva a la MAIN ordinaria ni se suple con describir competencias generales del Gobierno o indicar el Plan Anual Normativo.",
+    "revision2": "El título competencial prevalente es parte del contenido mínimo. No bastan las competencias generales del Gobierno ni la mención del Plan Anual Normativo, y la exigencia no se limita a la MAIN ordinaria. «¿Es válido?» podría preguntar por validez de la norma en lugar de suficiencia documental.",
+    "huella": "4dbf91e0b8861042d733eed0d4d26da18e4cf8ce3b96582ff318ae40e712a53d"
+  },
+  {
+    "id": 2770,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta específicamente por la omisión de dos impactos sin sugerir que son los únicos elementos ausentes.",
+    "fuente": "BOE, Real Decreto 931/2017, de 27 de octubre, Memoria del Análisis de Impacto Normativo, art. 3.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065 | BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.11, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "Presupuestario y de género son impactos mínimos aun en la memoria abreviada. No basta estimación económica genérica, la urgencia no los dispensa y el impacto de género no se reserva a memoria ordinaria.",
+    "revision2": "Presupuesto y género forman parte del contenido mínimo. Una referencia genérica a impacto económico no equivale al impacto presupuestario. Ni el género se excluye por usar memoria abreviada ni la urgencia permite omitir ambos apartados. La expresión «solo menciona» deja abiertos otros defectos no preguntados.",
+    "huella": "ef9c4546c72d170d972c3e68df0220db01a76f2ac4b3edf8299654e3365f2e9a"
+  },
+  {
+    "id": 2771,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el deber general de motivar la modalidad y el lugar donde debe figurar la justificación.",
+    "fuente": "BOE, Real Decreto 931/2017, de 27 de octubre, Memoria del Análisis de Impacto Normativo, art. 3.1 y 3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065",
+    "revision1": "El órgano proponente justifica en la propia memoria la elaboración abreviada. El art. 3.3 no limita esa carga a reglamentos, ni a petición consultiva, ni prevé dispensa general para real decreto-ley.",
+    "revision2": "El órgano proponente debe justificar en la propia memoria la elaboración abreviada. También para decretos-leyes puede fundarla en el carácter preceptivo de la modalidad. No se restringe a reglamentos ni depende de solicitud del órgano consultivo.",
+    "huella": "457743315f2bf869e5b6e2819cf0fcdeb03ed8b7ed5fa9b0284c834e36d21b51"
+  },
+  {
+    "id": 2772,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa qué debe añadirse para planificar la evaluación posterior y se diferencia de los efectos esperados inicialmente.",
+    "fuente": "BOE, Real Decreto 931/2017, de 27 de octubre, Memoria del Análisis de Impacto Normativo, arts. 2.1.j y 3.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065 | BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, arts. 25.2 y 28.2, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "La MAIN identifica objetivos, sistemática, plazos y órgano idóneo para evaluar. Un test Pyme repetido, la mención del plan o una referencia indeterminada a revisión no sustituyen ese contenido.",
+    "revision2": "Al prever evaluación ex post, la MAIN indica método, objetivos, términos y plazos, además del órgano idóneo. Repetir test Pyme no es regla de evaluación, la inclusión en el Plan no excusa y una referencia vaga carece de los elementos exigidos.",
+    "huella": "383d4986990c0cd1cd89bdb98d26461bb1c6ba11ec46a0057c47e3547d1fb7af"
+  },
+  {
+    "id": 2773,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el alcance de la obligación de conservación electrónica e incorpora la MAIN abreviada.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.10 y 11, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "El art. 26.10 sigue aplicándose a los decretos-leyes por el apartado 11. No se limita a proyectos de ley ni se satisface mediante publicación en BOE. Comprende también la memoria abreviada.",
+    "revision2": "La documentación de la elaboración se conserva electrónicamente en el expediente. El apartado 11 mantiene el 10 para decretos-leyes. La regla no se limita a proyectos de ley, la publicación no reemplaza al expediente y también comprende la memoria abreviada.",
+    "huella": "dc8634ad69a1fbea88dfa57bf800897998019240bea99a3f42acca4b4e5bfb95"
+  },
+  {
+    "id": 2774,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el control que subsiste en los decretos-leyes y su plazo específico.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.9 y 11, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336 | BOE, Real Decreto 1081/2017, de 29 de diciembre, Oficina de Coordinación y Calidad Normativa, arts. 2.1 y 7.5, https://www.boe.es/buscar/act.php?id=BOE-A-2018-50",
+    "revision1": "El art. 26.9 permanece aplicable. La Oficina informa sobre proyectos de real decreto-ley; no se limita a decretos legislativos ni depende de consulta previa.",
+    "revision2": "El control de coordinación y calidad del apartado 9 sigue aplicándose al decreto-ley. La Oficina informa este tipo de proyecto y tiene un plazo de cinco días. El 11 no excluye los números 8 y 9. Ni la consulta previa ni el rango de decreto legislativo son condiciones de aplicación.",
+    "huella": "89d16f2ec5fee8912d441e13b5412729c5cac7f973926c7860d77f788786e136"
+  },
+  {
+    "id": 2775,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen los dos informes y se explica el orden de intervención.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.5, párrafo cuarto, y 26.9, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336 | BOE, Real Decreto 1081/2017, de 29 de diciembre, Oficina de Coordinación y Calidad Normativa, art. 7.2, https://www.boe.es/buscar/act.php?id=BOE-A-2018-50",
+    "revision1": "La SGT del ministerio proponente debe informar el reglamento. Ni el informe favorable de la Oficina ni cuál se emita primero sustituyen ese trámite. La SGT no se limita a leyes.",
+    "revision2": "La SGT informa preceptivamente los proyectos de disposiciones reglamentarias. La Oficina cumple otra función y su informe antecede en principio a la solicitud de la SGT. Ni son alternativos ni exime un informe favorable, y la SGT no se limita a anteproyectos de ley.",
+    "huella": "d3ac26d44745dfc9dfcf30fa68ab03a5282511d01eaa70a06f25c90704769cb7"
+  },
+  {
+    "id": 2776,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la aprobación previa de personal del informe territorial y se alinea el supuesto con el régimen de personal de la Administración General del Estado.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, art. 26.5, párrafos quinto y séptimo, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+    "revision1": "Si concurren ambos presupuestos son exigibles ambos trámites. No hay absorción, dependencia de solicitud de la Oficina ni sustitución por urgencia.",
+    "revision2": "Afectar al régimen de personal de AGE exige aprobación previa. Si además puede afectarse el reparto Estado-CCAA, se recaba informe previo de Política Territorial. No se absorben, no dependen de solicitud de la Oficina ni se sustituyen por urgencia. Un decreto-ley tiene un cauce especial que conviene excluir del caso.",
+    "huella": "d2b6be69d5632f6c026db82259468978767d91eb09674a9ec9f445b88329f11b"
+  },
+  {
+    "id": 2777,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el proyecto ha superado la preparación gubernamental y se compara la remisión con actos de fases diferentes.",
+    "fuente": "BOE, Ley 50/1997, de 27 de noviembre, del Gobierno, arts. 5.1.a y 26.8, https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336 | BOE, Ley 19/2013, art. 7.b y d, https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+    "revision1": "El Consejo aprueba y remite el proyecto con exposición y documentación. La aprobación gubernamental no promulga, la MAIN no basta y la convalidación corresponde a los decretos-leyes.",
+    "revision2": "Se remite el proyecto a Congreso o en su caso al Senado con exposición de motivos y documentación de elaboración. Aprobación gubernamental no promulga, la MAIN sola no es suficiente y la convalidación corresponde al decreto-ley. Los distractores actuales no ofrecen vías parlamentarias próximas.",
+    "huella": "2b6607f871d137976f6856ff38397dc2d31688698316f4967791193d6cdeead9"
+  }
+]
