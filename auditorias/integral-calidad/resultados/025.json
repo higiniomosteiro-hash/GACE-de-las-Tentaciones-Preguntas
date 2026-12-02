@@ -1,0 +1,402 @@
+[
+  {
+    "id": 541,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas son artículos próximos de iniciativa y tramitación de leyes. La explicación incorpora el envío al Congreso y la documentación preceptiva.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a88 (art. 88 CE)",
+    "revision1": "El 88 dispone aprobación en Consejo de Ministros y remisión al Congreso con exposición de motivos y antecedentes. El 87 es iniciativa, el 89 proposiciones y el 90 deliberación en Senado.",
+    "revision2": "La aprobación en Consejo de Ministros y el envío al Congreso con exposición de motivos y antecedentes están en el art. 88. El 87 señala los titulares de iniciativa, el 89 se ocupa de proposiciones y el 90 de la fase en el Senado.",
+    "huella": "2c83540ea8d13320335cee937e305b24c12bb847c02acf3c561254a5d0da09e7"
+  },
+  {
+    "id": 543,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores cercanos distinguen proyectos, proposiciones y trámite en el Senado. Preciso que solo se remiten las proposiciones tomadas en consideración por el Senado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a89 (art. 89 CE)",
+    "revision1": "El 89 remite la tramitación a los reglamentos de las Cámaras y regula el traslado al Congreso tras la toma en consideración. Los arts. 87, 88 y 90 regulan iniciativa, proyectos del Gobierno y veto o enmiendas.",
+    "revision2": "El 89 remite la tramitación de proposiciones a los reglamentos de las Cámaras. El 87 trata la iniciativa, el 88 los proyectos aprobados por el Consejo de Ministros y el 90 el veto y las enmiendas en el Senado.",
+    "huella": "6fe3d3d476036e08245fe1f14996ba6be3152462a19fb0fa67ac7a69cd5b0ff1"
+  },
+  {
+    "id": 545,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El Senado actúa sobre proyectos antes de la sanción. Sustituyo el artículo 81, más distante, por el 88 para que los cuatro preceptos sean consecutivos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90 CE)",
+    "revision1": "El 90 permite al Senado vetar o enmendar el proyecto aprobado por el Congreso. El 88 se ocupa de la aprobación gubernamental de proyectos, el 89 de proposiciones y el 91 de sanción y promulgación.",
+    "revision2": "Solo el art. 90 atribuye al Senado veto motivado o enmiendas sobre el texto recibido tras la aprobación por el Congreso. El 81 es sobre leyes orgánicas, el 89 sobre proposiciones y el 91 sobre la sanción, promulgación y orden de publicación.",
+    "huella": "94ae6a468a8aac31b2686b604e4fce72fed41e51b2f7aeb2d747288c8b545ad9"
+  },
+  {
+    "id": 547,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingo el acto de ordenar la publicación de la publicación material. Las opciones cercanas conservan la dificultad de memoria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91 (art. 91 CE)",
+    "revision1": "El 91 atribuye al Rey sanción en quince días, promulgación y orden de publicación inmediata. El 90 es tramitación bicameral, el 92 referéndum y el 93 tratados de atribución de competencias.",
+    "revision2": "El artículo 91 une sanción en quince días, promulgación y orden de publicación inmediata. El 90 es tramitación senatorial, el 92 referéndum consultivo y el 93 tratados de atribución del ejercicio de competencias.",
+    "huella": "8123b81af6766a50b9406d6be0680c73703d878283d8ab3eddcf92fb09f273c4"
+  },
+  {
+    "id": 549,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las referencias vecinas mantienen el mismo formato y distinguen consulta popular de tramitación legislativa y tratados. Preciso qué tiene especial trascendencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92 (art. 92 CE)",
+    "revision1": "El 92 permite someter decisiones políticas de especial trascendencia a referéndum consultivo. El 91 corresponde a sanción de leyes, el 93 a cesión de ejercicio de competencias y el 94 a autorización de tratados.",
+    "revision2": "La consulta de decisiones políticas de especial trascendencia y su convocatoria regia a propuesta del Presidente del Gobierno con autorización del Congreso están en el 92. Los demás artículos se ocupan de leyes o tratados.",
+    "huella": "965463fe2bbd2759d2cfcb6aaf552e3930d00cf94607ea1f4fb9a9073090b07d"
+  },
+  {
+    "id": 551,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado explicita que la ley orgánica autoriza la celebración del tratado y alude tanto a organización como a institución internacional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93 (art. 93 CE)",
+    "revision1": "El 93 exige ley orgánica para autorizar tratados que atribuyan el ejercicio de competencias derivadas de la Constitución. Los arts. 92, 94 y 95 tratan referéndum, autorización parlamentaria de categorías de tratados y revisión previa.",
+    "revision2": "El 93 autoriza mediante ley orgánica celebrar un tratado de atribución del ejercicio de competencias constitucionales. El 92 se ocupa del referéndum, el 94 de autorización previa para categorías de tratados y el 95 de contradicción con la Constitución.",
+    "huella": "c7e7fefb624d7f48d11826dc17248bb435d55e3ba761340bf6f2e491897687db"
+  },
+  {
+    "id": 553,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado original pide identificar qué artículo regula la autorización de las Cortes para celebrar determinados tratados. El artículo 94 exige autorización previa de las Cortes para determinadas categorías y el artículo 93 autoriza mediante ley orgánica los tratados de atribución del ejercicio de competencias. Ambas opciones responden a la redacción original. Propuesta de enunciado: «¿Qué artículo de la Constitución exige autorización previa de las Cortes Generales para que el Estado preste su consentimiento a tratados por su carácter militar o por implicar obligaciones financieras para la Hacienda Pública?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94 (art. 94.1.b y d y art. 94.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93 (art. 93 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (art. 66.2 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (art. 81.2 CE); falta identificar en el enunciado alguna categoría propia del art. 94.1 CE | Ley 25/2014, art. 17.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a17)",
+    "revision1": "El 94.1 exige autorización previa de las Cortes en los supuestos enumerados y el 94.2 exige informar a las Cámaras de la conclusión de los restantes. Los arts. 93, 95 y 96 regulan cesión de ejercicio, contradicción constitucional y publicación.",
+    "revision2": "El 94 exige autorización previa de las Cortes para varias categorías. Con el enunciado genérico, también encaja el 93, que prevé la autorización mediante ley orgánica de tratados que atribuyen el ejercicio de competencias constitucionales. El 95 trata la revisión previa y el 96 la incorporación y denuncia.",
+    "huella": "aea8374ad11f12538aea66b1a3197bd1267aa799a2e153146eb0fb81a711aa4f"
+  },
+  {
+    "id": 555,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantengo los cuatro artículos sobre tratados. La explicación identifica el pronunciamiento del Tribunal Constitucional como declaración sobre la contradicción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95 (art. 95 CE)",
+    "revision1": "El 95.1 exige revisión previa para celebrar un tratado con estipulaciones contrarias y el Gobierno o cualquiera de las Cámaras puede requerir la declaración del Tribunal Constitucional. El 93 es atribución de competencias, el 94 autorización y el 96 incorporación.",
+    "revision2": "La revisión constitucional previa ante estipulaciones contrarias se exige en el 95. Autorización ordinaria de determinadas categorías, autorización orgánica por cesión del ejercicio e incorporación al Derecho interno corresponden a otros preceptos.",
+    "huella": "de1e3579f7310d871db287ee07915695bfd21c11351b67711bd9aadce6dd8103"
+  },
+  {
+    "id": 557,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclaro que se trata de tratados válidamente celebrados y oficialmente publicados en España. Las alternativas siguen siendo preceptos del mismo capítulo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96 (art. 96 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94 (art. 94 CE)",
+    "revision1": "El 96.1 incorpora al ordenamiento los tratados válidamente celebrados una vez publicados oficialmente en España. El 93 trata atribución de competencias, el 94 autorización y el 95 revisión constitucional previa.",
+    "revision2": "La incorporación deriva del tratado válidamente celebrado y de su publicación oficial en España, según el 96. Los arts. 93 y 94 regulan formas de autorización y el 95 la incompatibilidad constitucional.",
+    "huella": "c0270c087f10c80e183204694345b529334206eb1aee731793c2881525543344"
+  },
+  {
+    "id": 559,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro referencias están en el mismo título y presentan idéntico formato. La explicación precisa el ámbito civil y militar de la Administración y la sujeción de las funciones del Gobierno a la Constitución y a la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (art. 97 CE)",
+    "revision1": "El 97 atribuye al Gobierno la política interior y exterior, Administración civil y militar, defensa, función ejecutiva y potestad reglamentaria. Los arts. 98, 99 y 100 se ocupan de composición, investidura y nombramiento de otros miembros.",
+    "revision2": "El 97 reúne dirección política y administrativa, función ejecutiva y potestad reglamentaria. Los arts. 98, 99 y 100 se centran en composición, investidura o nombramientos, respectivamente.",
+    "huella": "f4b0a0d33ebb3da83776087be3ff96c9dc225c030afb307c4a43737df01c388c"
+  },
+  {
+    "id": 561,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado distingue la composición fijada por la Constitución de la regulación legal del estatuto. Los artículos próximos siguen siendo distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a98 (art. 98 CE)",
+    "revision1": "El 98 dispone composición y dirección presidencial, fija incompatibilidades y remite el estatuto a la ley. El 97 enuncia funciones, el 99 investidura y el 100 el nombramiento y separación de los demás miembros.",
+    "revision2": "El 98 enumera componentes, define la dirección del Presidente y establece incompatibilidades y remisión legal del estatuto. El 97 enumera funciones del Gobierno, el 99 es su investidura presidencial y el 100 regula nombramiento y separación de los demás miembros.",
+    "huella": "2ab245436fed69f967a2754d8d32b1c4b36b76f1a40f8409bfe3ae52deb89553"
+  },
+  {
+    "id": 563,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituyo el referéndum consultivo por un artículo sobre la composición y la dirección del Gobierno. La explicación precisa el cómputo de los dos meses y la secuencia de votación y nombramiento.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (art. 99.1–5 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a98 (art. 98 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a112 (art. 112 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (art. 113 CE)",
+    "revision1": "El 99 articula propuesta del Rey, confianza del Congreso y nombramiento. El 98 regula la composición y dirección del Gobierno, el 112 la cuestión de confianza y el 113 la moción de censura.",
+    "revision2": "La propuesta regia, la solicitud de confianza y el nombramiento tras la investidura ordinaria están en el 99. La cuestión de confianza del 112 y la censura del 113 son otros mecanismos de relación con el Congreso y el 92 regula el referéndum.",
+    "huella": "7c9a8140d71b6f3aa5eb5e183634f6bcb1127c93c5a53b552d16825aaf9b3d6a"
+  },
+  {
+    "id": 565,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones cercanas presentan reglas distintas sobre composición, nombramientos y cese, sin pistas visuales. La explicación separa propuesta y decisión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a100 (art. 100 CE)",
+    "revision1": "El 100 atribuye al Rey nombramiento y separación de los demás miembros a propuesta del presidente. El 98 regula composición, el 99 nombramiento del presidente y el 101 cese del Gobierno.",
+    "revision2": "El Rey nombra y separa a los demás miembros a propuesta de la Presidencia, según el 100. El 99 se refiere al propio Presidente, el 98 a composición y el 101 al cese del Gobierno como conjunto.",
+    "huella": "127f1a62d10da79db28a7f2899459c4fa580f766dcf15992ca405d2d4e41be55"
+  },
+  {
+    "id": 567,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro referencias próximas comparan nombramientos, cese y responsabilidad y conservan el nivel de memoria. Completo los supuestos de cese.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101 (art. 101 CE)",
+    "revision1": "El 101 une los supuestos de cese del Gobierno y la continuación en funciones hasta la toma de posesión del nuevo. El 99 y el 100 tratan nombramientos, y el 102 responsabilidad criminal.",
+    "revision2": "Solo el 101 establece causas de cese del Gobierno y la continuación hasta la toma de posesión de su sucesor. El 100 atañe a miembros individualmente, el 99 a investidura y el 102 a responsabilidad criminal.",
+    "huella": "058b7a86074110e4393d29d7f7091c1bdb5ed2cb0ce03977de2a30a3a3c9354d"
+  },
+  {
+    "id": 569,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son artículos cercanos relativos a cese y Administración. Incluyo las condiciones de la acusación especial en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102 (art. 102 CE)",
+    "revision1": "El 102 atribuye la responsabilidad criminal del presidente y el resto del Gobierno a la Sala de lo Penal del Tribunal Supremo. El 101 es cese, el 103 principios administrativos y el 104 fuerzas de seguridad.",
+    "revision2": "El aforamiento penal de la Presidencia y los demás miembros ante la Sala de lo Penal del Supremo corresponde al 102. El 101 es cese, el 103 Administración y el 104 fuerzas de seguridad.",
+    "huella": "03c4fbfe21db07d70b1b5e546c1ac52ae457096b230b5eba23cad370a30ae3e4"
+  },
+  {
+    "id": 571,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los artículos contiguos son formalmente iguales. La explicación enumera los principios de actuación y la vinculación a la ley y al Derecho.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103 (art. 103 CE)",
+    "revision1": "El 103 enumera eficacia, jerarquía, descentralización, desconcentración y coordinación. El 101 trata cese, el 102 responsabilidad criminal y el 104 las Fuerzas y Cuerpos de Seguridad.",
+    "revision2": "Objetividad al servicio de intereses generales y los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación son del 103. Los preceptos próximos tratan cese, responsabilidad penal o régimen de seguridad.",
+    "huella": "09ce92bd958de18bf2761f9c2e8bb13f3f7190ca83b83c7d0dcb126ed31ef810"
+  },
+  {
+    "id": 573,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se conservan cuatro referencias cercanas a la Administración. La misión de proteger derechos y seguridad ciudadana identifica el precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a104 (art. 104 CE)",
+    "revision1": "El 104 regula la misión de las Fuerzas y Cuerpos de Seguridad y su dependencia del Gobierno. El 103 trata principios administrativos, el 105 audiencia y acceso y el 106 control judicial.",
+    "revision2": "El 104 concreta la dependencia gubernamental y la misión de proteger el ejercicio de derechos y garantizar seguridad ciudadana. El 103 se refiere a Administración en general, el 105 a audiencia y procedimiento y el 106 a control judicial e indemnización.",
+    "huella": "1eaf316ee5342009ce2d7bd94751e7dadc746669c4a41ae5a0b4b3529b386729"
+  },
+  {
+    "id": 575,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado conserva los tres temas. La explicación distingue la audiencia ciudadana en la elaboración de disposiciones de la audiencia del interesado al producir actos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a105 (art. 105 CE)",
+    "revision1": "El 105 remite a la ley las tres materias. Los artículos 103 y 104 regulan principios administrativos y fuerzas de seguridad y el 106, control judicial y responsabilidad.",
+    "revision2": "La triple remisión legal sobre participación en disposiciones, archivos y registros y procedimiento de actos administrativos está en el 105. El 103 se refiere a principios, el 104 a seguridad y el 106 a control e indemnización.",
+    "huella": "2b838337a0c0951386c515712e150975d404956834e11afd617068d9fba46218"
+  },
+  {
+    "id": 577,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas vecinas examinan si se distingue control judicial de procedimiento y asesoramiento. Completo los rasgos de responsabilidad administrativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a106 (art. 106 CE)",
+    "revision1": "El 106.1 atribuye a los tribunales el control de la potestad reglamentaria y la legalidad administrativa. El 106.2 reconoce la indemnización por lesiones derivadas del funcionamiento de servicios públicos. El 104 es seguridad, el 105 procedimiento y el 107 Consejo de Estado.",
+    "revision2": "El 106 dispone el control jurisdiccional de reglamentos y de legalidad y finalidad de la actuación administrativa, y prevé indemnización por lesión derivada de servicios públicos. Ningún otro distractor reúne estos dos ámbitos.",
+    "huella": "211dc7fb2a9e266f321d96934b9c292054e63337a4aede8478c9d4dc6dba0005"
+  },
+  {
+    "id": 579,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son artículos cercanos sobre órganos y actuación administrativa. La referencia a su regulación por ley orgánica es conforme al precepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107 (art. 107 CE)",
+    "revision1": "El 107 define el Consejo de Estado como supremo órgano consultivo del Gobierno. El 104 regula fuerzas de seguridad, el 105 el procedimiento y el 106 el control jurisdiccional.",
+    "revision2": "La definición del Consejo de Estado como supremo órgano consultivo del Gobierno es del 107, que remite composición y competencia a ley orgánica. Los arts. 104–106 regulan seguridad, audiencia y control administrativo.",
+    "huella": "2b64f2cefed7cc042b036f98f45c731c3b7834b7dc160fe413f9c3c99638e996"
+  },
+  {
+    "id": 581,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias son consecutivas del título sobre relaciones Gobierno-Cortes. La combinación de responsabilidad solidaria y Congreso delimita la pregunta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 (art. 108 CE)",
+    "revision1": "El 108 dice que el Gobierno responde solidariamente en su gestión política ante el Congreso. Los artículos 109, 110 y 111 regulan información, comparecencia e interpelaciones y preguntas.",
+    "revision2": "La responsabilidad solidaria de la gestión política se exige ante el Congreso en el 108. Información, comparecencia y preguntas o interpelaciones son mecanismos concretos de los tres artículos inmediatos.",
+    "huella": "828927c67955b530305ff5437f4e219e222be0d1ecc33554b9b3a9e93b7ca251"
+  },
+  {
+    "id": 583,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones son preceptos vecinos sobre control parlamentario. La explicación incorpora la intervención de las presidencias y las autoridades que pueden ser requeridas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a109 (art. 109 CE)",
+    "revision1": "El 109 habilita a Cámaras y comisiones para recabar información y ayuda. Los arts. 108, 110 y 111 tratan responsabilidad solidaria, presencia gubernamental e interpelaciones.",
+    "revision2": "El 109 atribuye a Cámaras y comisiones la facultad de recabar información y ayuda a través de sus presidencias. El 110 se centra en presencia, el 111 en preguntas e interpelaciones y el 108 en responsabilidad política.",
+    "huella": "e794d9142033caef9387b6d23983f22ebdc15635c8d6781b43a642a6e42d7236"
+  },
+  {
+    "id": 585,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las referencias contiguas contraponen información, presencia y preguntas. La explicación recoge tanto la comparecencia solicitada como el derecho de acceso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a110 (art. 110 CE)",
+    "revision1": "El 110 permite reclamar la presencia de miembros del Gobierno y que estos accedan a las sesiones y se hagan oír. El 108 regula responsabilidad, el 109 información y el 111 interpelaciones.",
+    "revision2": "El 110 permite reclamar presencia de miembros del Gobierno y les reconoce acceso y derecho a hacerse oír. El 109 se refiere a información y ayuda, el 111 a preguntas e interpelaciones y el 108 a responsabilidad solidaria.",
+    "huella": "7ae045d4fdb07aa706d065299d0f11fd6947efed79229171716a35172d8fe538"
+  },
+  {
+    "id": 587,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones remiten a mecanismos próximos de relación con el Ejecutivo. La explicación distingue el tiempo mínimo semanal y la posible moción derivada de una interpelación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a111 (art. 111 CE)",
+    "revision1": "El 111 somete al Gobierno y sus miembros a preguntas e interpelaciones. El 110 regula su presencia, el 112 la cuestión de confianza y el 113 la moción de censura.",
+    "revision2": "Interpelaciones y preguntas y posible moción a partir de una interpelación figuran en el 111. Son distintos de la comparecencia del 110, la confianza del 112 y la censura del 113.",
+    "huella": "d764704fb1d583af10e51d7fbfff948d7e0908de3485312f4ead716676a1526e"
+  },
+  {
+    "id": 589,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas 99, 113 y 114 son plausibles por su relación con la confianza parlamentaria. La explicación identifica la deliberación y la mayoría simple.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a112 (art. 112 CE)",
+    "revision1": "El 112 permite al presidente plantear confianza sobre su programa o una declaración de política general y fija mayoría simple. El 99 regula investidura, el 113 censura y el 114 sus efectos.",
+    "revision2": "El 112 atribuye al Presidente plantear ante el Congreso la cuestión sobre programa o declaración de política general y prevé mayoría simple. El 99 se refiere a la confianza para investidura, el 113 a la censura y el 114 a los efectos de la confianza denegada o la moción aprobada.",
+    "huella": "6614272c419a50365ff1230b745534ddc52a08f7802392945a57a7dbe194b22d"
+  },
+  {
+    "id": 591,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conservo tres preceptos de investidura, confianza y disolución como distractores. La explicación precisa el plazo mínimo de espera antes de la votación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113 (art. 113 CE)",
+    "revision1": "El 113 regula la censura por mayoría absoluta, con propuesta de al menos una décima parte y candidato. Los arts. 99, 112 y 115 regulan investidura, confianza y disolución.",
+    "revision2": "El 113 fija propuesta mínima de una décima parte de diputados, candidato incluido y mayoría absoluta. El 99 es investidura ordinaria y el 112 cuestión de confianza. El 115 menciona una moción en trámite como límite a proponer disolución, sin regular sus requisitos.",
+    "huella": "be2cf9c8843cc1d0ba4670e2d63f8c7a1bd7409dbdc397daac546ced9310948a"
+  },
+  {
+    "id": 593,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores vecinos distinguen moción de censura, disolución y estados excepcionales. La explicación diferencia los efectos de denegar la confianza y de aprobar la moción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a114 (art. 114 CE)",
+    "revision1": "El 114 exige dimisión en ambos casos y da por investido al candidato de la censura aprobada. El 113 regula cómo tramitarla, el 115 la disolución propuesta y el 116 los estados de crisis.",
+    "revision2": "El 114 establece la dimisión del Gobierno en ambos casos. Denegada confianza, se designa nuevo Presidente por el art. 99; aprobada censura, el candidato de la moción se entiende investido y es nombrado por el Rey. El 113 regula la moción, el 115 disolución y el 116 estados excepcionales.",
+    "huella": "e3ca3c885634726106c222b6e288b31574cfc1338f0bba47f2df307bee86e8c7"
+  },
+  {
+    "id": 595,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El presidente propone la disolución y el Rey la decreta. Corrijo el sujeto en la pregunta y explicito la salvedad al límite anual.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115 (art. 115 CE); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99 (art. 99 CE)",
+    "revision1": "El 115 exige deliberación previa del Consejo de Ministros, propuesta del presidente y decreto del Rey. Los arts. 113, 114 y 116 se refieren a censura, pérdida de confianza y estados excepcionales.",
+    "revision2": "El procedimiento de disolución voluntaria se encuentra en el 115; la iniciativa es del Presidente del Gobierno bajo su responsabilidad y la formalización se hace por decreto del Rey. Los arts. 113, 114 y 116 regulan censura, consecuencias y estados excepcionales, respectivamente.",
+    "huella": "e723c30ad0bb008a062f98941f87f62edaefcf009dc80b44267a1e215a15e5f9"
+  },
+  {
+    "id": 597,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro referencias son artículos contiguos del mismo título. La explicación sitúa las distintas declaraciones y el control parlamentario.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (art. 116 CE)",
+    "revision1": "El 116 regula alarma, excepción y sitio y preserva la continuidad institucional. Los arts. 113 a 115 tratan censura, efectos de pérdida de confianza y disolución.",
+    "revision2": "Declaración de alarma, excepción y sitio, continuidad institucional y control parlamentario se reúnen en el 116. Los artículos vecinos regulan censura, efectos de pérdida de confianza y disolución ordinaria. La excepción de no disolver el Congreso durante estos estados pertenece al propio 116.",
+    "huella": "b93bf75daef6bcbd92b094fc5556a814b0ed91f2e10682384ee7ba47e9817c61"
+  },
+  {
+    "id": 599,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los artículos próximos se refieren al Poder Judicial. Completo la relación entre independencia de jueces y competencia exclusiva de juzgados y tribunales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (art. 117 CE)",
+    "revision1": "El 117 reconoce la independencia de jueces y magistrados y reserva a juzgados y tribunales juzgar y ejecutar lo juzgado. El 118 trata cumplimiento, el 119 gratuidad y el 120 publicidad.",
+    "revision2": "La independencia, inamovilidad y responsabilidad judicial y la exclusividad de juzgar y ejecutar lo juzgado figuran en el 117. Cumplimiento de resoluciones, gratuidad y publicidad procesal están en los preceptos siguientes.",
+    "huella": "e8611d140337c5eafce772401ea01d520dab712aabd01d1cf9aaa071c3ffb258"
+  },
+  {
+    "id": 601,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones tienen el mismo formato y son materias judiciales contiguas. La explicación distingue cumplimiento y colaboración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a118 (art. 118 CE)",
+    "revision1": "El 118 impone el cumplimiento de sentencias y otras resoluciones firmes y la colaboración requerida. El 117 regula jurisdicción e independencia, el 119 asistencia gratuita y el 120 publicidad.",
+    "revision2": "Cumplir resoluciones firmes y colaborar con los órganos jurisdiccionales es obligación del 118. El 117 atribuye la potestad de juzgar y hacer ejecutar; el 119 trata gratuidad y el 120 publicidad y motivación.",
+    "huella": "2134db3d48315ea39ae99107764d659d507bc306286f1b95e8665866d358bf75"
+  },
+  {
+    "id": 603,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La clave y las alternativas son preceptos del mismo título. La explicación conserva los dos supuestos constitucionales de gratuidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a119 (art. 119 CE)",
+    "revision1": "El 119 reconoce gratuidad cuando lo disponga la ley y en todo caso si se acredita insuficiencia de recursos para litigar. El 117 es jurisdicción, el 118 cumplimiento y el 120 publicidad.",
+    "revision2": "La gratuidad se aplica cuando la ley lo disponga y en todo caso si se acredita insuficiencia de recursos para litigar. El 117 organiza la potestad jurisdiccional, el 118 obliga a cumplir resoluciones y el 120 regula publicidad.",
+    "huella": "68c0208334d9e23d3ef88930f1fcf30561eebaae5385c584935df1c0200d334c"
+  },
+  {
+    "id": 605,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las referencias próximas son homogéneas. Añado las excepciones legales a la publicidad y separo la regla de oralidad de la motivación de sentencias.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a120 (art. 120 CE)",
+    "revision1": "El 120 reúne publicidad, oralidad predominante y sentencias motivadas en audiencia pública. El 119 trata gratuidad, el 121 indemnización y el 122 gobierno y organización judicial.",
+    "revision2": "Se garantizan publicidad con excepciones procesales, predominio de oralidad y motivación de sentencias con pronunciamiento en audiencia pública. Gratuidad, indemnización y gobierno judicial no contienen ese binomio.",
+    "huella": "246dcab32bab3959ad7a1882c0364b4bdce6cb4f69df09fe3646289554f371fa"
+  },
+  {
+    "id": 607,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas conservan números próximos del Poder Judicial. La explicación identifica el daño indemnizable y la sujeción a lo previsto por la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a121 (art. 121 CE)",
+    "revision1": "El 121 atribuye indemnización por error judicial y por funcionamiento anormal de la Administración de Justicia. El 120 se ocupa de publicidad, el 122 del CGPJ y el 123 del Tribunal Supremo.",
+    "revision2": "Ante daños por error judicial o funcionamiento anormal, el derecho a indemnización a cargo del Estado se reconoce en el 121. El 120 se ocupa de publicidad y motivación, el 122 de organización judicial y el 123 del Supremo.",
+    "huella": "b1f9dc25f976ce8dd0b415fd66b205a81d4356d3a1500be7cad39dcdb528fa0e"
+  },
+  {
+    "id": 609,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La Constitución determina qué debe regular la ley orgánica y define el Consejo. El nuevo enunciado evita atribuir al artículo el contenido de la legislación de desarrollo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a122 (art. 122 CE)",
+    "revision1": "El 122 remite a la ley orgánica la organización judicial y define al CGPJ como órgano de gobierno. El 121 trata indemnización, el 123 Tribunal Supremo y el 124 Ministerio Fiscal.",
+    "revision2": "El 122 remite a la ley orgánica la regulación organizativa y estatutaria, define al Consejo como órgano de gobierno judicial y fija su composición. No es el precepto de indemnización por error, ni el de estatuto del Tribunal Supremo o del Ministerio Fiscal.",
+    "huella": "03c9019a90980dc416f235f4cb126f7df7cf83bfe18b5c11f1f140581cfa4d31"
+  },
+  {
+    "id": 611,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las referencias judiciales vecinas se presentan de forma equivalente. El enunciado precisa la posición jurisdiccional del Tribunal Supremo para distinguirla de la mención a su presidente al regular el CGPJ.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a123 (art. 123 CE)",
+    "revision1": "El 123 define el Tribunal Supremo como órgano jurisdiccional superior en todos los órdenes, con la salvedad de garantías constitucionales. Los arts. 121, 122 y 124 tratan indemnización, CGPJ y Ministerio Fiscal.",
+    "revision2": "El 123 fija jurisdicción nacional, supremacía en todos los órdenes salvo garantías constitucionales y nombramiento de su Presidente. El 122 menciona a ese Presidente en la composición del CGPJ, con objeto distinto.",
+    "huella": "a6c5901268ceefa9ce94eea2b809828804f70901e1d005c014775fc62a6994a5"
+  },
+  {
+    "id": 613,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las referencias judiciales cercanas son homogéneas. La explicación separa la misión del Ministerio Fiscal de los principios que rigen su actuación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a124 (art. 124 CE)",
+    "revision1": "El 124 regula la misión, los principios y el nombramiento del fiscal general. El 122 define el CGPJ, el 123 el Tribunal Supremo y el 125 la acción popular y el jurado.",
+    "revision2": "El 124 establece misión, principios, estatuto y nombramiento del Fiscal General. El 122 regula gobierno judicial, el 123 Tribunal Supremo y el 125 participación ciudadana en la Justicia.",
+    "huella": "4bb08bb1fbb386e64cc8d1fc77029a2a5303a416ada8ef7b0e389a61dc9999d7"
+  },
+  {
+    "id": 615,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son artículos contiguos del Poder Judicial. La explicación delimita la participación mediante jurado a los procesos penales que determine la ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a125 (art. 125 CE)",
+    "revision1": "El 125 reúne acción popular, jurado y tribunales consuetudinarios y tradicionales. Los arts. 123, 124 y 126 se ocupan del Tribunal Supremo, del Ministerio Fiscal y de la policía judicial.",
+    "revision2": "Acción popular y participación mediante jurado y tribunales tradicionales aparecen conjuntamente en el 125. El jurado se prevé para los procesos penales que determine la ley. Supremo, Fiscalía y Policía Judicial se regulan en otros artículos.",
+    "huella": "97da27b7c7d99437c253d0a6d5fb22574bd9082dda5ba6e9b7f5d593bc07f96b"
+  },
+  {
+    "id": 617,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conservan las referencias contiguas. La explicación especifica la dependencia funcional de la policía judicial y su alcance.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a126 (art. 126 CE)",
+    "revision1": "El 126 establece la dependencia de jueces, tribunales y Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente. El 124 regula al Fiscal, el 125 participación ciudadana en Justicia y el 127 incompatibilidades.",
+    "revision2": "El 126 establece la dependencia funcional de la policía judicial respecto de jueces, tribunales y Ministerio Fiscal en la averiguación del delito y el descubrimiento y aseguramiento del delincuente. El 124 regula al Fiscal y los otros dos artículos, participación e incompatibilidades.",
+    "huella": "5e3ede0ba08d8b40e4e1044f84b4578471e61f91938c8bff64f86695f6a72165"
+  },
+  {
+    "id": 619,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro referencias judiciales conservan la dificultad. La explicación precisa que la prohibición se refiere a otros cargos públicos mientras se esté en activo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a127 (art. 127 CE)",
+    "revision1": "El 127 prohíbe a jueces, magistrados y fiscales en activo ejercer otros cargos públicos o pertenecer a partidos o sindicatos. El 124 trata del Ministerio Fiscal, el 125 de participación ciudadana y el 126 de policía judicial.",
+    "revision2": "El 127 prohíbe otros cargos públicos y afiliación política o sindical a jueces, magistrados y fiscales en activo. El 124 define el Ministerio Fiscal y los arts. 125 y 126 se refieren a participación y policía judicial.",
+    "huella": "5b81a96ed996c4cca546dd659e4ed730c562c66159624a99b2a9521358d34cb6"
+  }
+]
