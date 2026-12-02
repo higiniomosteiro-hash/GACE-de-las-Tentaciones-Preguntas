@@ -1,0 +1,272 @@
+[
+  {
+    "id": 3474,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que es una concesión de obras y se eliminan absolutos que delataban todas las opciones incorrectas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.4, en relación con 107.1 y 106.2",
+    "revision1": "La cuantía se fija en el pliego de cláusulas administrativas particulares con arreglo a las características de la concesión. Los porcentajes de la garantía ordinaria y provisional no se trasladan a este caso.",
+    "revision2": "En la concesión de obras el órgano fija la cuantía de la garantía definitiva en el PCAP atendiendo a naturaleza, importancia y duración. No se aplica el 5 % del valor estimado ni del precio ofertado como regla fija. El 3 % del PBL es el máximo general de garantía provisional.",
+    "huella": "e32aa38edbd41f5e9f2ddd2531119f011a84cf1b272da1626d5fe45f642fbe57"
+  },
+  {
+    "id": 3475,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retira del enunciado la referencia que anticipaba el tipo de procedimiento y se precisan las cuatro modalidades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 107.1, 150.2, 159.4.f.4.º y 159.6.f",
+    "revision1": "Solo el abierto simplificado abreviado excluye específicamente la garantía definitiva por trámite. El abierto simplificado ordinario la contempla tras el requerimiento y el abierto ordinario y el restringido siguen el régimen general con sus posibles exenciones.",
+    "revision2": "El abierto simplificado del apartado 6 no requiere garantía definitiva. En el simplificado ordinario el apartado 4 prevé requerirla, y abierto ordinario y restringido no son el procedimiento del apartado 6.",
+    "huella": "a06d8257fab78739544556a13504629cf72d696458988c8a83dd6a6b6d0e17c0"
+  },
+  {
+    "id": 3476,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta se aplica a un suministro concreto y se usan distractores relativos al régimen general, al pliego y a la oferta.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 106.1, 107.1, 159.4.b y 159.6.f",
+    "revision1": "La modalidad abreviada del 159.6 dispensa la garantía definitiva. No se aplica el 5 % general, ni se impone solo porque el pliego la mencione ni se exige a todos al presentar ofertas.",
+    "revision2": "No se requiere constituir garantía definitiva en la tramitación abreviada. Los porcentajes de cinco o diez no se exigen aquí y tampoco la aporta cada licitador cuando oferta.",
+    "huella": "0e4deb5b94f92d5acb2a37c2e0355d060b9495b12e26b8970eb797d0d702e919"
+  },
+  {
+    "id": 3477,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el máximo adicional en la regla general de garantías y se iguala la forma de expresar base y porcentaje.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 y 107.2",
+    "revision1": "La complementaria añade hasta otro 5 % del precio final sin IVA. El 10 % corresponde al máximo conjunto, el 3 % recuerda la provisional y el 5 % con IVA cambiaría la base.",
+    "revision2": "En el caso especial del art. 107.2, la complementaria puede llegar al 5 % adicional del precio final sin IVA. Quince y veinte por ciento lo exceden, y tres por ciento del valor estimado no es esta regla.",
+    "huella": "4dc9c094ceed8055e6c394d33e9ef78e4ea5166c5bb2178ff546b82aee72221a"
+  },
+  {
+    "id": 3478,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La variante incorpora la anormalidad inicial como un caso que puede contemplar el pliego y pregunta por el máximo adicional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.2",
+    "revision1": "Puede preverse motivadamente garantía complementaria para una oferta inicialmente incursa en presunción de anormalidad. La base sigue siendo el precio final sin IVA y la parte adicional no puede superar el 5 %.",
+    "revision2": "La complementaria motivada y prevista en PCAP tiene tope de otro 5 % del precio final ofertado sin IVA. Los otros porcentajes no corresponden a esa garantía y el valor estimado no es su base ordinaria.",
+    "huella": "80e7acda101da93a7d1b16014cfef8b38799c27f7e731167536c452b425dd2a8"
+  },
+  {
+    "id": 3479,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la garantía ordinaria de la suma máxima en casos especiales y se introduce la base sin IVA.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 y 107.2",
+    "revision1": "Cinco por ciento ordinario más hasta cinco complementario alcanzan el 10 % conjunto. Tres, cinco y quince no son el máximo de la combinación.",
+    "revision2": "La definitiva ordinaria de 5 % y la complementaria máxima de hasta otro 5 % pueden sumar 10 % del precio sin IVA. El cinco es solo la ordinaria, el tres no alcanza su importe y quince rebasa el límite del caso.",
+    "huella": "b5d0783b2c0ada92cd71d714b87c1e516f04206555946229f46d10d509ac5756"
+  },
+  {
+    "id": 3480,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto deja de dar los dos sumandos. Se aplica el precepto a un contrato con riesgo especial motivado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 107.1 y 107.2",
+    "revision1": "El pliego puede prever hasta cinco puntos adicionales sobre el precio final sin IVA por el riesgo contractual. Solo sumándolos a la garantía ordinaria se alcanza el máximo del 10 %.",
+    "revision2": "Cinco por ciento de ordinaria y cinco adicionales totalizan diez. Cinco omite uno de los sumandos, tres es inferior y quince se excede. La pregunta proporciona ambos porcentajes y puede resolverse sin consultar la regla.",
+    "huella": "bfb67b5272eb256d5999293c4b13b92305e017eeb05e63025e32d324851c6435"
+  },
+  {
+    "id": 3481,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclaran el momento inicial del cómputo y la aplicación del régimen general. Las duraciones se expresan en días hábiles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 109.1 y 150.2 y 159.4.f.4.º",
+    "revision1": "El requerimiento ordinario da diez días hábiles desde el siguiente a la recepción. Los siete días corresponden al simplificado desde el envío. Cinco y quince no son el plazo del 150.2.",
+    "revision2": "Para el requerimiento general de constitución se cuentan diez días hábiles desde el siguiente a la recepción. Ningún plazo de siete o quince días naturales ni un mes corresponde a este trámite.",
+    "huella": "dc0b1ed9301ae4bdd609e8842da3b525079da8e955426763f925400da5c8f6b0"
+  },
+  {
+    "id": 3482,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La variante identifica el acto recibido por el licitador y la documentación que debe aportar junto con la garantía.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 109.1, 150.2 y 159.4.f.4.º",
+    "revision1": "En una licitación ordinaria la recepción del requerimiento del 150.2 inicia el cómputo el día siguiente. El plazo es de diez días hábiles, que no coincide con los siete del simplificado.",
+    "revision2": "Rigen diez días hábiles contados como señala el art. 150.2. Siete o quince naturales y un mes no son el plazo para la documentación ni para la garantía.",
+    "huella": "e51671a7dbe9c240f5fe60067d02d27c38f0d6814841191001ca22317b1a4507"
+  },
+  {
+    "id": 3483,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el procedimiento abierto y el envío como inicio especial del cómputo. Las cuatro alternativas emplean la misma unidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 150.2 y 159.4.f.4.º",
+    "revision1": "El abierto simplificado ordinario fija siete días hábiles desde el envío electrónico. Diez es el régimen general desde la recepción. Cinco y quince no son el plazo de este requerimiento.",
+    "revision2": "En el abierto simplificado ordinario el plazo especial es siete días hábiles desde el envío de la comunicación electrónica. No es diez naturales, quince hábiles ni un mes.",
+    "huella": "01947d76513f721d3295759e9bd43270408faabde3ee6f420c84c210c4e3c051"
+  },
+  {
+    "id": 3484,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el requerimiento es para constituir garantía, con opciones homogéneas en días hábiles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 159.4.f.4.º",
+    "revision1": "El plazo de siete días hábiles corresponde a constituir garantía y remitir documentos de medios. El de cinco días hábiles se refiere a justificar una oferta presuntamente anormal.",
+    "revision2": "El art. 159.4.f).4.º fija siete días hábiles desde el envío de la comunicación. Quince hábiles, diez naturales y un mes no pertenecen a la constitución de la garantía en este procedimiento.",
+    "huella": "fd28f133b8039dc2531deda1ba3598424325b4cacdd4698d3407f35e799f5650"
+  },
+  {
+    "id": 3485,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La garantía no se identifica como definitiva. Una garantía provisional también puede ejecutarse por penalidad cuando el licitador incumple el requerimiento del artículo 150.2, sin que de ello se desprenda la reposición del artículo 109.2. Propuesta: especificar que se ha hecho efectiva la penalidad sobre parte de la garantía definitiva.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 106.1, 109.2, 110.b y 150.2",
+    "revision1": "Al hacerse efectiva una penalidad sobre la garantía definitiva, se repone o amplía la parte correspondiente dentro de quince días desde la ejecución. Diez, un mes y el final del plazo no rigen.",
+    "revision2": "El art. 109.2 obliga a reponer en quince días desde la ejecución por penalidad cuando es definitiva. El art. 150.2 permite hacer efectiva otra penalidad contra la provisional, sin esa regla de reposición. El enunciado no identifica la garantía. Diez días, un mes o esperar al vencimiento no son plazos de reposición del 109.2.",
+    "huella": "f3be4495b842dc1fab9989ccc707f52d943c444de16149a6d97faa5caf280136"
+  },
+  {
+    "id": 3486,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La detracción de 1.000 € no identifica ni el tipo de garantía ni el fundamento de la ejecución. Propuesta de enunciado: «Se hacen efectivos 1.000 € de una indemnización sobre la garantía definitiva de 5.000 €. ¿Qué debe hacer el contratista?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 106.1, 109.2, 110.b y 150.2",
+    "revision1": "Si una indemnización se cobra con 1.000 € de la garantía constituida, se repone esa cuantía en quince días desde ejecución. No se espera a la finalización ni se concede un mes.",
+    "revision2": "Detraer una cantidad de una garantía sin precisar clase ni causa no acredita la ejecución de la definitiva por penalidad o indemnización. Por ejemplo, la penalidad del 150.2 puede hacerse contra la provisional. Si se aplica el 109.2, ni diez días, ni un mes ni esperar al vencimiento son correctos.",
+    "huella": "5dd9ceb3b6e066af388d3ed07c946d60048347c8a7a2e4366e6499f48c844b29"
+  },
+  {
+    "id": 3487,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el contrato modificado como supuesto de reajuste y se comparan el plazo y el acto inicial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 109.3",
+    "revision1": "La garantía debe mantener proporción con el precio modificado. El plazo son quince días desde la notificación del acuerdo, no desde la formalización ni diez días. La exclusión por revisión se refiere a otro supuesto.",
+    "revision2": "Si la modificación del contrato varía el precio se reajusta la garantía con el nuevo precio en quince días desde la notificación del acuerdo. No se cuentan desde la formalización inicial ni son diez. La revisión de precios tiene una salvedad distinta.",
+    "huella": "030f7760b045d46ca7d200eba451c3c563b2b5499da1785d015d25db8a604aac"
+  },
+  {
+    "id": 3488,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presenta un supuesto de aumento por ampliación de prestaciones. Se mantiene la distinción con la revisión de precios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 109.3",
+    "revision1": "Si un acuerdo modifica las prestaciones y eleva el precio, el contratista reajusta en quince días desde la notificación. Ni formalización inicial ni un plazo de diez días rigen.",
+    "revision2": "El incremento de precio por modificación requiere reajustar proporcionalmente en quince días desde que se notifique el acuerdo al empresario. Formalización inicial y diez días son incorrectos, y modificación no equivale por ello a revisión de precios.",
+    "huella": "95c0dc854a4cb0699518b5f144b061405c7dbf1302f20f8f95a573cfd52c6fdc"
+  },
+  {
+    "id": 3489,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicitan los requisitos de la devolución ordinaria y se conserva la comparación entre plazos de este bloque.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 111.2",
+    "revision1": "Si liquidación aprobada y ausencia de responsabilidades permiten devolver la garantía, el acuerdo se adopta y notifica dentro de dos meses desde el fin de su plazo. Seis meses y un año pertenecen al supuesto excepcional del apartado 5.",
+    "revision2": "Aprobada la liquidación y sin responsabilidades, el acuerdo de devolución se adopta y notifica en dos meses desde fin del plazo de garantía. Quince días no es el plazo y un año o seis meses corresponden a otra situación, sin recepción y liquidación.",
+    "huella": "958c2495334592b82c7d758447a625f0b76ea40ff7d4dc5e2f51fbc318ab29c1"
+  },
+  {
+    "id": 3490,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La variante aplica el plazo a una fecha de vencimiento, previa liquidación y ausencia de responsabilidades.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 111.2",
+    "revision1": "Se computan dos meses desde el vencimiento del plazo de garantía, aun si el contrato se liquidó antes. Quince días no es el plazo y los de seis meses o un año corresponden a otra vía.",
+    "revision2": "La regla ordinaria es adoptar y notificar el acuerdo en dos meses desde que acaba el período de garantía, previa liquidación aprobada. Quince días no es el plazo. Seis meses y un año pertenecen a la devolución excepcional con otros requisitos.",
+    "huella": "3240d5a6313f918ce93345c790af32684661b05baff778d9b264e21258ed47cb"
+  },
+  {
+    "id": 3491,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el supuesto excepcional y se indican los requisitos de la reducción por cuantía o condición de pyme.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 111.5",
+    "revision1": "Si venció la garantía y no hubo recepción formal ni liquidación por causa ajena al contratista, puede reducirse a seis meses desde la terminación. Un año es la regla excepcional sin reducción; quince días y dos años no corresponden.",
+    "revision2": "Se reduce a seis meses desde la terminación en los casos del segundo párrafo. Un año es la regla excepcional sin reducción, mientras dos años y quince días no son el plazo. El valor estimado por debajo de los umbrales o la condición de pyme elegible son supuestos alternativos.",
+    "huella": "5b894de1fea4a1e652ec1768740682ef0867a97324c75a321b386345748911e3"
+  },
+  {
+    "id": 3492,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso explicita que venció la garantía y que faltan recepción y liquidación por causa ajena a una pyme elegible.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 111.5",
+    "revision1": "El plazo reducido es de seis meses desde la terminación. La falta de recepción y liquidación se debe a causa no imputable al contratista, y deben depurarse responsabilidades.",
+    "revision2": "Para una pyme que cumple los requisitos el plazo reducido es seis meses. Un año es el ordinario de este caso excepcional y dos años o quince días no corresponden. El plazo se cuenta desde terminación, condicionado además al vencimiento de la garantía.",
+    "huella": "785d92d349a2db8694ef0e18d67100650f11f5a787a2d2166125c3f77b332b1d"
+  },
+  {
+    "id": 3493,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por derechos y obligaciones de un contrato individual, que distinguen el pliego administrativo particular.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 121.1, 122.2, 123 y 124",
+    "revision1": "Los pactos jurídicos de las partes se incorporan al PCAP. El pliego técnico particular concreta la prestación y los dos generales se aplican con alcance diferente.",
+    "revision2": "El PCAP incorpora cláusulas jurídicas del contrato concreto, criterios y pactos de las partes. Los pliegos administrativos generales no son el particular, y los técnicos generales o particulares tienen por objeto especificaciones técnicas.",
+    "huella": "9aac31b5279c6ccd2f8ee0d3a8e1fbac76ab3f6092352d2d32a6b24d0e87cc17"
+  },
+  {
+    "id": 3494,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso evita el solapamiento entre definir la solvencia y formular especificaciones técnicas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 122.2, en relación con 121, 123 y 124",
+    "revision1": "El PCAP incorpora las cláusulas sobre derechos y obligaciones y, conforme a la LCSP, los criterios de solvencia y adjudicación. El pliego técnico describe prestaciones y los generales no individualizan el contrato.",
+    "revision2": "Criterios de solvencia y adjudicación, así como derechos y obligaciones de las partes, van en PCAP. Los pliegos técnicos no sustituyen esa previsión y el pliego administrativo general no es el específico aquí pedido.",
+    "huella": "9ea51473d6bb05bcab8c892f7e8538d16079f1cf9d2d92d2e0f2dc002ccd16ae"
+  },
+  {
+    "id": 3495,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el objeto técnico del régimen administrativo por el cometido documental.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 121, 122, 123 y 124",
+    "revision1": "El PPT particular concreta prescripciones de prestación, calidades y condiciones para ese contrato. El PCAP contiene las cláusulas administrativas y los pliegos generales sirven para ámbitos más amplios.",
+    "revision2": "Las prescripciones técnicas de la prestación concreta se fijan en el pliego técnico particular. Los generales no establecen los datos concretos y las cláusulas administrativas son de otro tipo.",
+    "huella": "3d3ca851adb3b5eb0836d31e8727d9b08fa135d13c2ad272a3158c5f0d3d03f0"
+  },
+  {
+    "id": 3496,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La variante aplica la distinción a las especificaciones de un suministro concreto, sin sugerir requisitos discriminatorios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 124 y 126.1",
+    "revision1": "Potencia y equipamiento funcional mínimo describen la prestación técnica y se consignan en el PPT particular. No son pactos administrativos ni una norma general para toda compra.",
+    "revision2": "Potencia y equipamiento exigidos como características técnicas del vehículo pertenecen al PPT particular. El PCAP contiene criterios y cláusulas jurídico-administrativas, y los generales no concretan ese suministro.",
+    "huella": "b07dde3046e74861a780d902f4c0a3d24424d1e6e00cb48804df4aba80e5c286"
+  },
+  {
+    "id": 3497,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las cuatro opciones como instituciones y se aclara que se pregunta por pliegos administrativos generales estatales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 121.1",
+    "revision1": "El Consejo de Ministros puede aprobar los pliegos. Hacienda propone y el Consejo de Estado dictamina previamente. La Junta Consultiva no tiene la competencia de aprobarlos.",
+    "revision2": "En el sector público estatal puede aprobar el Consejo de Ministros. El ministro competente en Hacienda propone, el Consejo de Estado dictamina previamente y la JCCPE no aprueba este pliego.",
+    "huella": "c929b25bdb770958d4d42dcecb7de058a282e86bfe92fea9235ba15b242159ce"
+  },
+  {
+    "id": 3498,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El dictamen del Consejo de Estado no identifica por sí mismo el ámbito estatal. El artículo 121.2 también admite dictamen de este órgano en el ámbito autonómico y local. Propuesta: precisar que el pliego general se utilizará en contratos de la Administración General del Estado y preguntar qué órgano puede aprobarlo a propuesta de Hacienda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, arts. 121.1 y 121.2",
+    "revision1": "El dictamen del Consejo de Estado es previo y la propuesta corresponde a Hacienda. La aprobación es del Consejo de Ministros, sin que recaiga en la Junta Consultiva.",
+    "revision2": "El Consejo de Ministros aprueba los estatales. El solo dictamen del Consejo de Estado no establece ese ámbito, porque las entidades locales y las comunidades autónomas también pueden solicitarlo y aprobar conforme a sus normas. Ninguna de las otras tres opciones resuelve esa indeterminación.",
+    "huella": "29511aa7a945fb3c3889d9eecfa61a4ee861e39fcf153fde3912ae942ebc10a1"
+  },
+  {
+    "id": 3499,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el órgano con potestad de establecer el pliego técnico general en el ámbito de las Administraciones Públicas estatales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 123",
+    "revision1": "El Consejo de Ministros lo establece a propuesta del ministro correspondiente y previo informe de la Junta Consultiva. Ninguno de esos dos intervinientes ni la Dirección General del Patrimonio lo aprueban.",
+    "revision2": "El Consejo de Ministros puede establecer los pliegos técnicos generales estatales. El ministro correspondiente propone y la JCCPE emite informe previo. Patrimonio no tiene la competencia de aprobar.",
+    "huella": "34ff10f26b8ab5bb98b4ed62a82420dfbf99a8fc81020e8b6533985c5d1d73a4"
+  },
+  {
+    "id": 3500,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta la aplicación al Estado y el informe de la Junta Consultiva como trámite previo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 Ley 9/2017, art. 123",
+    "revision1": "Con la propuesta del ministro y el informe de la Junta, la aprobación corresponde al Consejo de Ministros. El ministerio proponente, la Junta y la Dirección General no sustituyen esa decisión.",
+    "revision2": "El órgano competente para los pliegos técnicos generales del art. 123 es el Consejo de Ministros. El ministro propone, la JCCPE informa y Patrimonio no aprueba.",
+    "huella": "63990929c68ba3e4d8b1ed45176f4bc51c862dd1141502177c5e9391054aabf2"
+  }
+]
