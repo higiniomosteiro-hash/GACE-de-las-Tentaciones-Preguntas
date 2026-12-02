@@ -2,28 +2,8 @@
   "lote": "108",
   "fase": "segunda_lectura",
   "conciliado": false,
-  "siguiente_id": 900330,
+  "siguiente_id": 900350,
   "pendientes": [
-    900330,
-    900331,
-    900332,
-    900333,
-    900334,
-    900335,
-    900336,
-    900337,
-    900338,
-    900339,
-    900340,
-    900341,
-    900342,
-    900343,
-    900344,
-    900345,
-    900346,
-    900347,
-    900348,
-    900349,
     900350,
     900351,
     900352,
@@ -105,6 +85,146 @@
       "estado": "aprobada",
       "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
       "observaciones": "Aclarar que se pregunta qué debe constar sobre las plazas, y que además el inciso a requiere clasificación y cuerpo, escala o categoría. Diferenciar la autorización por oferta de la convocatoria."
+    },
+    {
+      "id": 900330,
+      "revision2": "Contrastadas las cuatro opciones. La Secretaría de Estado competente en función pública determina el orden mediante sorteo. No se asigna a cada tribunal, Dirección del INAP o Consejo de Ministros.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 | https://boe.es/diario_boe/txt.php?id=BOE-A-2026-14448",
+      "observaciones": "La denominación literal de 1995 es Secretaría de Estado para la Administración Pública. La Resolución de 29/06/2026 confirma la denominación y actuación contemporáneas."
+    },
+    {
+      "id": 900331,
+      "revision2": "Contrastadas las cuatro opciones. La Secretaría de Estado competente en función pública determina el orden. Cada tribunal puede aplicar el resultado, pero no celebra sorteos propios; tampoco se atribuye a Dirección General de Función Pública ni Dirección del INAP.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 | https://boe.es/diario_boe/txt.php?id=BOE-A-2026-14448",
+      "observaciones": "Diferenciar esta pregunta de 900330 con la idea de que el sorteo es previo al inicio de las pruebas, sin sugerir que se celebra por cada proceso."
+    },
+    {
+      "id": 900332,
+      "revision2": "Contrastadas las cuatro opciones. Es un único sorteo público para las pruebas de ingreso durante el año, y su resultado se publica en el BOE. No hay uno por convocatoria, uno por cuerpo ni uno por ejercicio.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 | https://boe.es/diario_boe/txt.php?id=BOE-A-2026-14448",
+      "observaciones": "Igualar formato y capitalización de las cuatro opciones para conservar el literal de la respuesta en minúscula."
+    },
+    {
+      "id": 900333,
+      "revision2": "Contrastadas las cuatro opciones. El art. 17 prevé un único sorteo para todas las pruebas de ingreso del año. No hay sorteos separados por convocatoria, OEP ni cuerpo o escala.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a17 | https://boe.es/diario_boe/txt.php?id=BOE-A-2026-14448",
+      "observaciones": "La convocatoria estatal concreta cómo se aplica el resultado vigente. Para distinguirla de 900332, utilizar un caso de varias convocatorias sucesivas."
+    },
+    {
+      "id": 900334,
+      "revision2": "Contrastadas las cuatro opciones. El art. 18.1 dice literalmente veinte días naturales. No fija diez hábiles, un mes ni veinte hábiles. La convocatoria estatal de 2026 sí establece veinte días hábiles en la base 4.6.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "Mantener referencia explícita al tenor literal. Puede citarse la base 4.6 de 2026 para distinguir las reglas aplicadas por la convocatoria."
+    },
+    {
+      "id": 900335,
+      "revision2": "Contrastadas las cuatro opciones. El 18.1 establece veinte días naturales desde el siguiente al de publicación de la convocatoria, y el 23.1 veinte días naturales desde la publicación en el BOE de relaciones definitivas de aprobados. No corresponden las alternativas con días hábiles o plazos menores al literal reglamentario.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "Conservar la delimitación al tenor literal y nombrar los dos hitos. La convocatoria estatal de 2026 fija veinte hábiles para ambos trámites en bases 4.6 y 10.2."
+    },
+    {
+      "id": 900336,
+      "revision2": "Contrastadas las cuatro opciones. El art. 18.1 cuenta a partir del día siguiente a la publicación de la convocatoria en el BOE. No comienza el mismo día, al siguiente de la aprobación ni tras la publicación de la oferta.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18",
+      "observaciones": "Citar que lo que activa el plazo es publicar la convocatoria y mantener la distinción con la oferta de empleo público."
+    },
+    {
+      "id": 900337,
+      "revision2": "Contrastadas las cuatro opciones. El cómputo se inicia al día siguiente de publicación de la convocatoria. No se inicia el mismo día, después de aprobarse la oferta o cuando se publique la lista provisional.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18",
+      "observaciones": "Cabe diferenciarla de 900336 con un supuesto en que se aprueba y publica en días diferentes."
+    },
+    {
+      "id": 900338,
+      "revision2": "Contrastadas las cuatro opciones. El art. 18.2 exige referir el cumplimiento a la fecha de expiración del plazo de solicitudes. Fecha de nombramiento, publicación de aprobados y primer ejercicio son posteriores y no sustituyen ese corte.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "Distinguir la fecha en que deben cumplirse de la acreditación posterior. La base 3 de la convocatoria estatal de 2026 ilustra la misma fecha."
+    },
+    {
+      "id": 900339,
+      "revision2": "Contrastadas las cuatro opciones. El original dice que la persona obtiene la titulación tras el cierre, sin determinar si entonces termina de reunir los requisitos para obtenerla o se expide el título que ya podía obtener. El 18.2 fija el cierre y la base 3.7 de la convocatoria estatal de 2026 acepta estar en condiciones de obtenerlo a esa fecha. En la segunda lectura factual plausible, la respuesta negativa es falsa. Las alternativas que permiten adquirir requisitos al pasar la lista provisional, antes del ejercicio o durante la subsanación tampoco reflejan la regla.",
+      "estado": "bloqueada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&p=20261125&tn=1#a56",
+      "observaciones": "Precisar que la persona supera la última asignatura exigida para obtener el título después del cierre. Puede mantener la referencia temporal a la lista provisional para distinguir el cierre de un hito posterior, conservando el literal y la posición de la clave."
+    },
+    {
+      "id": 900340,
+      "revision2": "Contrastadas las cuatro opciones. Basta manifestar en la solicitud que se reúnen todas las condiciones exigidas referidas al final del plazo. No se declaran con referencia a publicación de oferta o primer ejercicio, y no se exige para esa admisión inicial aportar todos los documentos definitivos.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18",
+      "observaciones": "Añadir en la explicación la fecha de expiración del plazo de presentación, pues la clave abrevia el contenido de la declaración."
+    },
+    {
+      "id": 900341,
+      "revision2": "Contrastadas las cuatro opciones. La declaración de reunir todas las condiciones al expirar el plazo basta para admisión inicial según 18.2. Ni acreditar todo al inicio, ni cumplir antes del primer ejercicio ni adquirir requisitos más tarde satisfacen la regla.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "Explicar cuándo se reúnen los requisitos y distinguir el plazo posterior para aportar su documentación. Las bases de 2026 también separan ambos hitos."
+    },
+    {
+      "id": 900342,
+      "revision2": "Contrastadas las cuatro opciones. La Ley 66/1997, art. 18.Cinco.b, exige figurar como demandante durante al menos un mes antes de la fecha de la convocatoria. No se prevén año, seis meses o diez días para esa antigüedad.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053#a18",
+      "observaciones": "Añadir que se trata de la tasa por derechos de examen para convocatorias estatales y que se exigen otros requisitos. Usar mes como unidad legal."
+    },
+    {
+      "id": 900343,
+      "revision2": "Contrastadas las cuatro opciones. El mes mínimo se mide con referencia a la fecha de la convocatoria, no al cierre de solicitudes ni al primer ejercicio. Quince días antes de convocatoria no alcanzan el mínimo.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053#a18 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "Conservar la literalidad de la Ley 66/1997. La base 4.12.b de la convocatoria estatal de 2026 precisa como referencia la publicación en el BOE."
+    },
+    {
+      "id": 900344,
+      "revision2": "Contrastadas las cuatro opciones. El art. 20.1 RD 364/1995 fija un mes para dictar la resolución. El enunciado no menciona ese precepto ni la ausencia de ampliación, y dos meses es posible si se acuerda excepcionalmente ampliar un mes el plazo, como prevé la base 5.1 de la convocatoria estatal de 2026 de acuerdo con el art. 23 de la Ley 39/2015. Diez hábiles es plazo de subsanación y veinte naturales no es el plazo de la resolución.",
+      "estado": "bloqueada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a23 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "Acotar al plazo máximo ordinario que establece el artículo 20.1 del Real Decreto 364/1995, sin ampliación, y mantener clave y posición."
+    },
+    {
+      "id": 900345,
+      "revision2": "Contrastadas las cuatro opciones. La subsanación permite remediar defectos o aportar prueba de un requisito existente, no adquirir después un requisito que se debía cumplir al finalizar las solicitudes. No amplía automáticamente el plazo, no lo traslada al primer ejercicio y no se dispensa por votación.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a18 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "observaciones": "El enunciado afirma falta material de titulación y la clave expresa una regla general. Para evitar confundir obtención y expedición, indicar que tampoco reunía las condiciones de obtener el título y después supera el último requisito académico."
+    },
+    {
+      "id": 900346,
+      "revision2": "Contrastadas las cuatro opciones. El 20.1 fija diez días hábiles para subsanar. No son diez naturales, veinte hábiles ni quince naturales.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20",
+      "observaciones": "Citar que el plazo se indica junto con la resolución sobre admisión y exclusión. Homogeneizar las alternativas como número y tipo de día."
+    },
+    {
+      "id": 900347,
+      "revision2": "Contrastadas las cuatro opciones. A la persona excluida por defecto subsanable le corresponden diez días hábiles. Diez naturales, veinte hábiles y quince hábiles no reproducen el 20.1.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20",
+      "observaciones": "Mantener explícito que se pregunta por subsanación y no por impugnación o nueva presentación de solicitudes."
+    },
+    {
+      "id": 900348,
+      "revision2": "Contrastadas las cuatro opciones. Para omitir la exposición de admitidos deben concurrir posibilidad según procedimiento y previsión en convocatoria. No basta decisión del órgano, no se autoriza omitir la relación de excluidos y no basta la convocatoria cuando el procedimiento no lo permita.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20",
+      "observaciones": "Reformular para que todas las opciones enumeren dos condiciones y la clave literal no destaque por carecer de «Si». En explicación, incluir las menciones que mantiene la resolución publicada en BOE."
+    },
+    {
+      "id": 900349,
+      "revision2": "Contrastadas las cuatro opciones. Se puede omitir si el procedimiento lo permite y la convocatoria lo prevé. El artículo no fija umbral de cien, no habilita al tribunal a omitir sin previsión y obliga a incluir relación de excluidos y causas en el supuesto.",
+      "estado": "aprobada",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20",
+      "observaciones": "Distinguirla de 900348 con un supuesto de publicación que omite admitidos, pero mantiene relación de excluidos, causas y plazo de subsanación."
     }
   ]
 }

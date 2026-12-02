@@ -2,19 +2,8 @@
   "lote": "108",
   "fase": "primera_lectura",
   "conciliado": false,
-  "siguiente_id": 900350,
-  "pendientes": [
-    900350,
-    900351,
-    900352,
-    900353,
-    900354,
-    900355,
-    900356,
-    900357,
-    900358,
-    900359
-  ],
+  "siguiente_id": null,
+  "pendientes": [],
   "registros": [
     {
       "id": 900320,
@@ -367,7 +356,7 @@
       "revision1": "El mínimo legal es un mes anterior a la fecha de la convocatoria estatal. Un año y seis meses pueden satisfacer la condición pero no son su mínimo. Diez días quedan por debajo. El requisito temporal no activa la exención sin las demás condiciones.",
       "changes": {
         "question": "¿Qué mínimo de inscripción como demandante de empleo exige la Ley 66/1997 antes de la fecha de la convocatoria estatal para la exención de la tasa por derechos de examen?",
-        "explanation": "La Ley 66/1997 exige figurar como demandante de empleo durante al menos el mes anterior a la convocatoria. Ese período debe cumplir además las condiciones relativas a ofertas de empleo adecuado y a acciones de promoción, formación o reconversión. Las rentas mensuales tampoco pueden superar el salario mínimo interprofesional."
+        "explanation": "La Ley 66/1997 exige figurar como demandante de empleo durante al menos el mes anterior a la convocatoria. Durante ese período no se debe haber rechazado una oferta de empleo adecuado ni haberse negado a participar, salvo causa justificada, en acciones de promoción, formación o reconversión profesionales. Las rentas mensuales no pueden superar el salario mínimo interprofesional."
       }
     },
     {
@@ -416,7 +405,7 @@
       "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a20 (Real Decreto 364/1995, art. 20.1)",
       "revision1": "El plazo de subsanación es diez días hábiles. La coincidencia del número con diez naturales no salva la clase de días. Veinte hábiles y quince naturales tampoco figuran como plazo de subsanación en el apartado.",
       "changes": {
-        "question": "¿Qué plazo señala la resolución de admisión para subsanar defectos de las solicitudes según el artículo 20.1 del Real Decreto 364/1995?"
+        "question": "Según el artículo 20.1 del Real Decreto 364/1995, ¿qué plazo para subsanar defectos señala la resolución que aprueba la lista de admitidos y excluidos?"
       }
     },
     {
@@ -455,6 +444,132 @@
       "revision1": "El artículo exige que el procedimiento lo permita y que la convocatoria lo especifique. Carece de umbral de cien aspirantes y no autoriza a decidirlo al margen de las bases. La relación de excluidos con causas sí debe publicarse.",
       "changes": {
         "explanation": "La lista de personas admitidas puede dejar de exponerse si lo permite el procedimiento y lo prevé la convocatoria. En ese caso, la resolución en el BOE recoge la relación de personas excluidas, sus causas y el plazo de subsanación."
+      }
+    },
+    {
+      "id": 900350,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisar que se pregunta por el anuncio de una sesión y que el artículo 21 rige una vez iniciado el proceso.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a21 (Real Decreto 364/1995, art. 21) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 8.3)",
+      "revision1": "El órgano de selección anuncia otra sesión del mismo ejercicio al menos doce horas antes. Veinticuatro se refiere a un nuevo ejercicio, setenta y dos a un intervalo reglamentario entre ejercicios, y cuarenta y ocho no es el mínimo de anuncio.",
+      "changes": {
+        "question": "Una vez iniciado el proceso selectivo, ¿con qué antelación mínima debe anunciarse otra sesión del mismo ejercicio conforme al artículo 21 del Real Decreto 364/1995?",
+        "explanation": "El artículo 21 fija un mínimo de doce horas de antelación para el anuncio de la continuación del mismo ejercicio. Para un ejercicio nuevo fija veinticuatro horas."
+      }
+    },
+    {
+      "id": 900351,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Presentar el supuesto de una prueba oral en varias sesiones para distinguirlo de 900350.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a21 (Real Decreto 364/1995, art. 21) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 8.3)",
+      "revision1": "El anuncio de la continuación del mismo ejercicio requiere doce horas. Veinticuatro corresponde al anuncio de otro ejercicio. Cuarenta y ocho y setenta y dos no son el mínimo de anuncio del artículo 21.",
+      "changes": {
+        "question": "En un proceso selectivo ya iniciado, una prueba oral continúa en una segunda sesión. Según el artículo 21 del Real Decreto 364/1995, ¿cuál es la antelación mínima del anuncio de esa sesión?"
+      }
+    },
+    {
+      "id": 900352,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Aclarar en la explicación la diferencia entre plazo de anuncio e intervalo entre ejercicios.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a21 (Real Decreto 364/1995, art. 21) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 8.3)",
+      "revision1": "Veinticuatro horas es el mínimo para anunciar un ejercicio distinto. Doce horas corresponden al mismo ejercicio. Setenta y dos horas son el intervalo entre ejercicios del artículo 16.j), y cuarenta y ocho horas no es el mínimo de anuncio.",
+      "changes": {
+        "explanation": "Una vez comenzado el proceso, el artículo 21 exige anunciar un nuevo ejercicio con al menos veinticuatro horas de antelación. El intervalo desde la conclusión del ejercicio anterior responde a otra regla."
+      }
+    },
+    {
+      "id": 900353,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Fijar expresamente los preceptos cuyo tenor se pregunta y dar a todas las combinaciones las mismas unidades.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a16 (Real Decreto 364/1995, art. 16.j)) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a21 (Real Decreto 364/1995, art. 21) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 8.3–8.6)",
+      "revision1": "Los anuncios del mismo y de un nuevo ejercicio requieren doce y veinticuatro horas respectivamente. El mínimo literal del intervalo entre ejercicios es setenta y dos horas. La primera alternativa invierte los avisos, la tercera cambia el aviso del nuevo y el intervalo, y la cuarta usa como mínimo los cuarenta y cinco días que el reglamento fija como máximo. La convocatoria estatal de 2026 permite ejercicios de GACE en el mismo día, por lo que conviene anclar la pregunta al tenor de los dos preceptos.",
+      "changes": {
+        "question": "Según el tenor de los artículos 16.j) y 21 del Real Decreto 364/1995, ¿qué combinación distingue el aviso de otra sesión del mismo ejercicio, el aviso de un nuevo ejercicio y el intervalo mínimo entre ejercicios consecutivos?",
+        "options": [
+          "Mismo ejercicio: 24 horas; nuevo: 12 horas; intervalo mínimo: 72 horas.",
+          "Mismo ejercicio: 12 horas; nuevo: 24 horas; intervalo mínimo: 72 horas.",
+          "Mismo ejercicio: 12 horas; nuevo: 72 horas; intervalo mínimo: 24 horas.",
+          "Mismo ejercicio: 24 horas; nuevo: 72 horas; intervalo mínimo: 48 horas."
+        ],
+        "explanation": "El artículo 21 regula el aviso de celebración y distingue doce horas para el mismo ejercicio de veinticuatro para uno nuevo. El artículo 16.j) fija literalmente un mínimo de setenta y dos horas desde la conclusión total de un ejercicio hasta el comienzo del siguiente."
+      }
+    },
+    {
+      "id": 900354,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Precisar que se pregunta por la literalidad del artículo 16.j) y añadir el contraste con las bases concretas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a16 (Real Decreto 364/1995, art. 16.j)) | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a21 (Real Decreto 364/1995, art. 21) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (Resolución de 24 de noviembre de 2026, norma común 8.4–8.6)",
+      "revision1": "El plazo mínimo textual es setenta y dos horas entre conclusión total e inicio del siguiente. Doce y veinticuatro son antelaciones de anuncios. Cuarenta y ocho tampoco satisface el mínimo reglamentario. El dato literal no debe extenderse sin matices a las bases actuales de GACE que prevén dos ejercicios el mismo día.",
+      "changes": {
+        "question": "Según el tenor literal del artículo 16.j) del Real Decreto 364/1995, ¿qué intervalo mínimo debe transcurrir entre la conclusión total de un ejercicio y el comienzo del siguiente?",
+        "explanation": "El artículo 16.j) fija un mínimo de setenta y dos horas entre ambos hitos. Al preparar un proceso concreto se deben comprobar sus bases, porque algunas prevén que varios ejercicios se celebren el mismo día."
+      }
+    },
+    {
+      "id": 900355,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Expresar la aplicabilidad del intervalo como premisa del caso y mantener las opciones cercanas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a16 (Real Decreto 364/1995, art. 16.j))",
+      "revision1": "El supuesto fija como conclusión total el lunes a las 10:00. El martes a esa hora han pasado 24 horas, el miércoles 48 y el jueves a las 08:00, 70. El jueves a las 10:00 cumple las setenta y dos del artículo.",
+      "changes": {
+        "question": "En un proceso al que se aplica el intervalo mínimo del artículo 16.j) del Real Decreto 364/1995, el último aspirante termina el primer ejercicio el lunes a las 10:00. ¿Cuándo puede comenzar el segundo como pronto?"
+      }
+    },
+    {
+      "id": 900356,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservar el alcance literal y completar el enunciado con los hitos de la medición.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a16 (Real Decreto 364/1995, art. 16.j)) | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9946 (Real Decreto 387/2026, art. 3.4)",
+      "revision1": "El máximo literal es de cuarenta y cinco días naturales, no hábiles. Sesenta días hábiles y treinta naturales tampoco son el máximo. El decreto de oferta estatal para 2026 cita el mismo máximo.",
+      "changes": {
+        "question": "Según el tenor literal del artículo 16.j) del Real Decreto 364/1995, ¿cuál es el máximo entre la conclusión total de un ejercicio y el inicio del siguiente?"
+      }
+    },
+    {
+      "id": 900357,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Diferenciarla de 900356 mediante el supuesto de planificación de los ejercicios de la convocatoria.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a16 (Real Decreto 364/1995, art. 16.j))",
+      "revision1": "Cuarenta y cinco días naturales es el máximo. La alternativa de días hábiles modifica el cómputo y treinta o sesenta alteran la duración.",
+      "changes": {
+        "question": "La autoridad convocante programa dos ejercicios consecutivos en días distintos. Según el tenor del artículo 16.j) del Real Decreto 364/1995, ¿qué intervalo máximo debe respetar desde la conclusión total del primero?"
+      }
+    },
+    {
+      "id": 900358,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Identificar la norma, retirar «necesariamente» en el distractor y distinguir el orden para aprobar del de actuación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a22 (Real Decreto 364/1995, art. 22.1)",
+      "revision1": "Terminada la calificación, el órgano seleccionador publica la lista por puntuación. Ni el orden de inscripción, ni el alfabético ni el del sorteo se usan como orden de la relación de aprobados en este apartado.",
+      "changes": {
+        "question": "¿En qué orden hace pública el tribunal la relación de personas aprobadas tras terminar la calificación, según el artículo 22.1 del Real Decreto 364/1995?",
+        "options": [
+          "orden de inscripción",
+          "orden alfabético",
+          "orden de puntuación",
+          "orden del sorteo anual"
+        ],
+        "explanation": "El tribunal o la Comisión Permanente de Selección publica la relación por orden de puntuación. Después la eleva a la autoridad competente para publicarla en el BOE."
+      }
+    },
+    {
+      "id": 900359,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservar las alternativas homogéneas y explicar la función del orden del sorteo.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a22 (Real Decreto 364/1995, art. 22.1)",
+      "revision1": "El tribunal ordena por puntuación tras terminar la calificación. Apellidos, orden de sorteo y orden de entrada de solicitudes designan otros criterios ajenos a esta relación.",
+      "changes": {
+        "explanation": "La relación de aprobados se ordena por puntuación. El sorteo anual del artículo 17 determina el orden de actuación de los aspirantes durante las pruebas."
       }
     }
   ]

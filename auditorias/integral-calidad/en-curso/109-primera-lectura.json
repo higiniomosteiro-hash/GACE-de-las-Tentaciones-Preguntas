@@ -2,39 +2,8 @@
   "lote": "109",
   "fase": "primera_lectura",
   "conciliado": false,
-  "siguiente_id": 900370,
-  "pendientes": [
-    900370,
-    900371,
-    900372,
-    900373,
-    900374,
-    900375,
-    900376,
-    900377,
-    900378,
-    900379,
-    900380,
-    900381,
-    900382,
-    900383,
-    900384,
-    900385,
-    900386,
-    900387,
-    900388,
-    900389,
-    900390,
-    900391,
-    900392,
-    900393,
-    900394,
-    900395,
-    900396,
-    900397,
-    900398,
-    900399
-  ],
+  "siguiente_id": null,
+  "pendientes": [],
   "registros": [
     {
       "id": 900360,
@@ -46,9 +15,9 @@
       "changes": {
         "options": [
           "el órgano de selección",
-          "la autoridad competente para nombrar",
+          "la autoridad que nombra en todo caso",
           "el órgano convocante",
-          "la Dirección General de la Función Pública"
+          "la Dirección General de la Función Pública en todo caso"
         ],
         "explanation": "El artículo 61.8 atribuye el requerimiento al órgano convocante si inicialmente se propusieron tantas personas como plazas y se producen renuncias antes del nombramiento o de la toma de posesión."
       }
@@ -186,10 +155,408 @@
         "options": [
           "El órgano responsable de la evaluación, a propuesta de la autoridad convocante.",
           "La autoridad convocante, a propuesta del órgano responsable de la evaluación.",
-          "La autoridad convocante, a propuesta del órgano de selección que evaluó la oposición.",
+          "La autoridad convocante, a propuesta del órgano que solo evaluó la oposición.",
           "El órgano responsable de la evaluación, a propuesta de la Dirección General de la Función Pública."
         ],
         "explanation": "Si el aspirante no supera el curso selectivo, pierde el derecho al nombramiento mediante resolución motivada de la autoridad convocante, previa propuesta del órgano que evalúa el curso."
+      }
+    },
+    {
+      "id": 900370,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Todas las alternativas dan una secuencia y permiten detectar cuál sustituye u omite requisitos.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 62.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La secuencia es superar el proceso, nombramiento competente publicado, acatamiento y posesión en plazo. La publicación de notas, la elección de destino y el alta en nómina no sustituyen esos requisitos.",
+      "changes": {
+        "options": [
+          "superación, nombramiento publicado, acatamiento y toma de posesión",
+          "superación, publicación de notas, acatamiento y toma de posesión",
+          "superación, nombramiento publicado, elección de destino y alta en nómina",
+          "superación, toma de posesión, nombramiento publicado y acatamiento"
+        ],
+        "explanation": "Se requiere, por orden, superar el proceso, contar con nombramiento de la autoridad competente publicado en el diario oficial, acatar el ordenamiento y tomar posesión en plazo."
+      }
+    },
+    {
+      "id": 900371,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se plantea la falta del último requisito tras cumplir los anteriores y se mejoran los distractores de momento de adquisición.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 62.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La toma de posesión dentro del plazo completa la condición. Superar la oposición, publicar el nombramiento o acatar el ordenamiento por sí solos no la confieren.",
+      "changes": {
+        "question": "Una persona supera el proceso selectivo, su nombramiento se publica y acata el ordenamiento, pero deja transcurrir el plazo de toma de posesión sin causa justificada. ¿Adquiere la condición de funcionario de carrera?",
+        "options": [
+          "Adquiere la condición al acatar el ordenamiento y la posesión solo afecta a la nómina.",
+          "Adquiere la condición al publicarse el nombramiento, aunque no tome posesión.",
+          "Adquiere la condición al superar el proceso y puede tomar posesión fuera de plazo sin causa.",
+          "No adquiere la condición de funcionario de carrera, al faltar el último requisito legal."
+        ],
+        "explanation": "El artículo 62.1 del TREBEP exige tomar posesión dentro del plazo previsto. El cumplimiento de los tres requisitos anteriores no suple ese acto."
+      }
+    },
+    {
+      "id": 900372,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Las cuatro alternativas abarcan distintos órdenes normativos y se expresan del mismo modo.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 62.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Debe acatarse la Constitución, el Estatuto correspondiente cuando proceda y el resto del ordenamiento. Restringirlo a normas de ingreso, a un estatuto en todos los casos o a normas de organización ministerial altera su alcance.",
+      "changes": {
+        "options": [
+          "Constitución, estatuto de autonomía en todos los casos y normas del cuerpo de ingreso",
+          "Constitución, estatuto de autonomía en su caso y reglamento de ingreso exclusivamente",
+          "Constitución, normas de organización del departamento y bases del procedimiento",
+          "Constitución, estatuto de autonomía en su caso y resto del ordenamiento"
+        ]
+      }
+    },
+    {
+      "id": 900373,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se mantienen un requisito claro y opciones comparables en extensión y estructura.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 62.1.c, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Incluye la Constitución, el Estatuto cuando proceda y el resto del Derecho aplicable. La obligación no se restringe al TREBEP o al cuerpo y no excluye la Constitución.",
+      "changes": {
+        "options": [
+          "La Constitución, el estatuto de autonomía correspondiente en su caso y el resto del ordenamiento jurídico.",
+          "La Constitución, el estatuto de autonomía correspondiente en su caso y únicamente las normas de ingreso.",
+          "La Constitución, el TREBEP y las normas del cuerpo de ingreso, con exclusión del estatuto de autonomía.",
+          "La Constitución, el estatuto de la comunidad del primer destino en todos los casos y las normas del cuerpo."
+        ]
+      }
+    },
+    {
+      "id": 900374,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se comparan efectos sobre la condición de funcionario y las actuaciones de nombramiento, con el supuesto anclado al artículo.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 62.2, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Sin acreditar los requisitos después de superar la selección no se adquiere la condición y el nombramiento queda sin efecto. No lo subsanan un nombramiento condicionado o provisional ni la ratificación del tribunal.",
+      "changes": {
+        "question": "Según el artículo 62.2 del TREBEP, ¿qué ocurre si un aspirante supera el proceso selectivo pero no acredita que reúne los requisitos de la convocatoria?",
+        "options": [
+          "que se adquiere la condición y el nombramiento queda condicionado",
+          "que se adquiere la condición provisional y se difiere la toma de posesión",
+          "que no se adquiere la condición y quedan sin efecto las actuaciones de nombramiento",
+          "que no se adquiere la condición hasta que el tribunal ratifique el nombramiento"
+        ],
+        "explanation": "Si el aspirante no acredita los requisitos y condiciones de la convocatoria tras superar el proceso, el artículo 62.2 impide adquirir la condición y deja sin efecto las actuaciones de nombramiento."
+      }
+    },
+    {
+      "id": 900375,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se relaciona la falta efectiva del requisito con la obligación de acreditarlo antes de adquirir la condición.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 62.2, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "El aspirante no puede ser funcionario y las actuaciones relativas a su nombramiento quedan sin efecto. No cabe nombrarlo de forma provisional, someter el requisito a evaluación posterior o aplazarlo hasta el periodo de prueba.",
+      "changes": {
+        "explanation": "Una vez superado el proceso, debe acreditarse que se reúnen los requisitos y condiciones de la convocatoria. Si falta un requisito, no puede adquirirse la condición y quedan sin efecto las actuaciones relativas al nombramiento."
+      }
+    },
+    {
+      "id": 900376,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se conserva un supuesto de memoria en que no se produce cambio de localidad.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.12, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "Son quince días naturales a partir de la publicación. Un mes se reserva al cambio de localidad. Quince hábiles y veinte naturales no son los plazos del supuesto.",
+      "changes": {}
+    },
+    {
+      "id": 900377,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se precisa que el nombramiento es de carrera y se distingue el hecho de referencia del inicio del cómputo.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.12, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758; BOE, Ley 39/2015, art. 30.3, https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "revision1": "Sin cambio de localidad corresponden quince días naturales y se cuentan desde el día siguiente a publicar el nombramiento. Quince hábiles, veinte naturales y un mes no son el plazo del caso.",
+      "changes": {
+        "question": "Conforme al artículo 114.12 del Real Decreto-ley 6/2023, ¿qué plazo tiene el personal funcionario de carrera de nuevo ingreso para tomar posesión cuando el nombramiento no implica cambio de localidad de residencia?",
+        "explanation": "El plazo es de quince días naturales a partir de la publicación del nombramiento. El cómputo por días se inicia al día siguiente de la publicación, conforme al artículo 30.3 de la Ley 39/2015."
+      }
+    },
+    {
+      "id": 900378,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se mantiene la condición de que el nombramiento suponga cambio de localidad de residencia.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.12, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "Con el cambio de localidad el plazo es de un mes. Quince días naturales son la regla sin cambio. No se aplica el plazo de dos meses ni veinte días hábiles.",
+      "changes": {}
+    },
+    {
+      "id": 900379,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se explicita el acto del que deriva el cambio y el hecho que fija el inicio del plazo.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.12, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "Si el nombramiento implica cambio de localidad, se toma posesión en un mes a partir de la publicación. Los otros plazos no cumplen el supuesto, incluido el ordinario de quince días naturales.",
+      "changes": {
+        "explanation": "Cuando el nombramiento implica cambio de localidad de residencia, el plazo para tomar posesión es de un mes a partir de su publicación. Sin cambio, es de quince días naturales."
+      }
+    },
+    {
+      "id": 900380,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se conserva una pregunta de memoria centrada en el personal interino.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.12, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "La posesión se produce al día siguiente del nombramiento. Quince días naturales y un mes corresponden a carrera, según el caso, y veinte días hábiles no es el plazo de posesión.",
+      "changes": {}
+    },
+    {
+      "id": 900381,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Todas las combinaciones especifican el plazo ordinario de carrera, el cambio de localidad y el de interinos y eventuales.",
+      "fuente": "BOE, Real Decreto-ley 6/2023, art. 114.12, https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758",
+      "revision1": "Carrera tiene quince días naturales o un mes si hay cambio de localidad. Interinos y eventuales toman posesión al día siguiente del nombramiento. Las demás opciones cambian alguno de esos términos.",
+      "changes": {
+        "question": "¿Qué combinación de plazos de toma de posesión fija el artículo 114.12 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Carrera: 15 días hábiles, o un mes con cambio de localidad de residencia; interinos y eventuales: día siguiente al nombramiento.",
+          "Carrera: 15 días naturales, o dos meses con cambio de localidad de residencia; interinos y eventuales: día siguiente al nombramiento.",
+          "Carrera: 15 días naturales, o un mes con cambio de localidad de residencia; interinos y eventuales: día siguiente al nombramiento.",
+          "Carrera: 15 días naturales, o un mes con cambio de localidad de residencia; interinos y eventuales: 10 días desde el nombramiento."
+        ],
+        "explanation": "Para el personal de carrera se cuentan quince días naturales desde la publicación del nombramiento, o un mes si implica cambio de localidad de residencia. Interinos y eventuales toman posesión al día siguiente del nombramiento."
+      }
+    },
+    {
+      "id": 900382,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se delimita el primer destino al que se adjudica por el procedimiento del artículo 26.1.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 26.1, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "Es definitivo y equivale al obtenido por concurso. La comisión de servicios, la asignación eventual y la provisionalidad durante dos años no son el carácter previsto.",
+      "changes": {
+        "question": "Según el artículo 26.1 del Real Decreto 364/1995, ¿qué carácter tiene el primer destino adjudicado a un funcionario de nuevo ingreso?",
+        "explanation": "El artículo 26.1 atribuye a ese destino carácter definitivo, equivalente a todos los efectos al del obtenido por concurso."
+      }
+    },
+    {
+      "id": 900383,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se conserva la comparación entre carácter definitivo y efectos propios de otros procedimientos.",
+      "fuente": "BOE, Real Decreto 364/1995, art. 26.1, https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729",
+      "revision1": "Los destinos son definitivos como los obtenidos por concurso. Ni la libre designación ni la provisionalidad hasta el primer concurso o durante dos años se ajustan al artículo.",
+      "changes": {}
+    },
+    {
+      "id": 900384,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se mantiene la pregunta de recuento y se enumeran las cinco causas como explicación.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 63, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "El artículo 63 contiene cinco letras. Jubilación total, renuncia, pérdida de nacionalidad, separación firme e inhabilitación penal firme suman cinco, frente a los demás recuentos.",
+      "changes": {
+        "explanation": "El artículo 63 enumera cinco causas. Son renuncia, pérdida de nacionalidad, jubilación total, separación del servicio firme e inhabilitación penal firme para cargo público."
+      }
+    },
+    {
+      "id": 900385,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se conserva el cotejo de conjuntos y se detalla el alcance de la inhabilitación penal firme.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 63 y 96.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La tercera relación contiene las cinco causas. La jubilación parcial y la suspensión invalidan la primera. La excedencia y suspensión invalidan la segunda. El traslado y la suspensión invalidan la cuarta.",
+      "changes": {
+        "explanation": "El artículo 63 enumera renuncia, pérdida de nacionalidad, jubilación total, separación disciplinaria firme y pena firme de inhabilitación absoluta o especial para cargo público, sea principal o accesoria."
+      }
+    },
+    {
+      "id": 900386,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se formula la cuestión sobre el alcance de la jubilación en vez de pedir una modalidad ajena al objeto.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 63.c y 67, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Tiene que ser total. La jubilación parcial, una reducción de jornada o solicitar prolongación del servicio no producen la pérdida por esta causa.",
+      "changes": {
+        "question": "¿Qué alcance debe tener la jubilación para que sea causa de pérdida de la condición de funcionario de carrera conforme al artículo 63 del TREBEP?",
+        "options": [
+          "parcial",
+          "parcial o total, indistintamente",
+          "parcial si es voluntaria",
+          "total"
+        ],
+        "explanation": "El artículo 63.c identifica la jubilación total como causa de pérdida de la condición de funcionario de carrera."
+      }
+    },
+    {
+      "id": 900387,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se pregunta por situaciones vinculadas a la jubilación, ya que las alternativas no son todas modalidades.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 63.c y 67, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "El artículo 63.c incluye solo la jubilación total. Ni la parcial ni la mera reducción de jornada ni una solicitud de prolongación del servicio activo equivalen a ella.",
+      "changes": {
+        "question": "¿Qué situación relacionada con la jubilación identifica el artículo 63 del TREBEP como causa de pérdida de la condición de funcionario de carrera?",
+        "explanation": "La causa del artículo 63.c es la jubilación total. La mera reducción de jornada o la solicitud de prolongar el servicio no producen esa consecuencia."
+      }
+    },
+    {
+      "id": 900388,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se conserva un conjunto homogéneo de sanciones disciplinarias con una única causa de pérdida.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 63.d y 96.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La separación del servicio, una vez firme, causa la pérdida. Demérito, suspensión firme y traslado forzoso son sanciones distintas y no tienen ese efecto.",
+      "changes": {
+        "explanation": "El artículo 63.d exige la sanción disciplinaria de separación del servicio con carácter firme."
+      }
+    },
+    {
+      "id": 900389,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se mantiene el contraste entre pérdida del vínculo y otras sanciones disciplinarias.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 63.d y 96.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Solo la separación firme es causa de pérdida de la condición. La suspensión firme, el traslado forzoso y el demérito no producen esa pérdida.",
+      "changes": {}
+    },
+    {
+      "id": 900390,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Todas las respuestas combinan el modo de formalizar la renuncia y el requisito de aceptación.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 64.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "El TREBEP exige escrito y aceptación expresa. La forma verbal, omitir la aceptación o limitarse a un acuerdo de tribunal no cumplen el artículo.",
+      "changes": {
+        "options": [
+          "por escrito y requiere aceptación tácita",
+          "verbalmente y requiere aceptación expresa",
+          "por escrito y surte efecto sin aceptación",
+          "por escrito y requiere aceptación expresa"
+        ],
+        "explanation": "El artículo 64.1 exige que la persona manifieste la renuncia por escrito y que la Administración la acepte expresamente, con los impedimentos del apartado 2."
+      }
+    },
+    {
+      "id": 900391,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se conserva un supuesto de manifestación verbal que permite comparar los dos requisitos.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 64.1, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La mera comunicación verbal no satisface la forma escrita. El escrito por sí solo no cumple la aceptación expresa y la intervención del superior inmediato no sustituye los requisitos.",
+      "changes": {
+        "question": "Un funcionario comunica verbalmente a su superior que quiere renunciar a su condición. ¿Qué exige el artículo 64.1 del TREBEP para formalizar y aceptar esa renuncia?",
+        "explanation": "El artículo 64.1 exige manifestar la renuncia por escrito y que la Administración la acepte expresamente."
+      }
+    },
+    {
+      "id": 900392,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se elimina la pista que identificaba el único expediente disciplinario y se pregunta por procedimientos administrativos en general.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 64.2, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Estar sujeto a expediente disciplinario impide aceptar. Evaluación del desempeño, provisión y movilidad no son impedimentos del apartado.",
+      "changes": {
+        "question": "¿Qué procedimiento administrativo en curso impide aceptar la renuncia voluntaria a la condición de funcionario según el artículo 64.2 del TREBEP?",
+        "options": [
+          "expediente de evaluación del desempeño",
+          "expediente disciplinario contra el funcionario",
+          "procedimiento de provisión del puesto ocupado",
+          "procedimiento de movilidad forzosa del funcionario"
+        ],
+        "explanation": "El artículo 64.2 impide aceptar la renuncia mientras el funcionario esté sujeto a expediente disciplinario."
+      }
+    },
+    {
+      "id": 900393,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se conserva un supuesto en el que el escrito cumple la forma, pero concurre impedimento de aceptación.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 63.a, 63.d y 64, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "El expediente disciplinario en curso impide aceptar. La escritura no causa pérdida inmediata, la renuncia y la separación no equivalen y no se exige sentencia penal para que opere este impedimento.",
+      "changes": {}
+    },
+    {
+      "id": 900394,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se iguala el formato de las actuaciones y se delimita el supuesto a un procedimiento penal contra el funcionario.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 64.2, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Impiden aceptar el auto de procesamiento o el de apertura del juicio oral. Denuncia y diligencias previas sin esos autos no bastan. Una sentencia firme no es requisito de este impedimento.",
+      "changes": {
+        "question": "En un procedimiento penal contra un funcionario, ¿qué resolución judicial impide aceptar su renuncia conforme al artículo 64.2 del TREBEP?",
+        "options": [
+          "auto de admisión de una denuncia",
+          "auto de procesamiento o de apertura de juicio oral",
+          "auto de incoación de diligencias previas por sí solo",
+          "auto que ordena citar al funcionario como testigo"
+        ],
+        "explanation": "El artículo 64.2 impide aceptar la renuncia cuando se haya dictado contra el funcionario auto de procesamiento o de apertura de juicio oral por un delito."
+      }
+    },
+    {
+      "id": 900395,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se comparan cuatro hitos del proceso penal y se elimina una opción ajena a esa jurisdicción.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), art. 64.2, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "Solo un auto de procesamiento o de apertura de juicio oral activa el impedimento penal indicado. Una denuncia, diligencias preliminares y la mera solicitud de apertura no equivalen al auto.",
+      "changes": {
+        "options": [
+          "Que se haya presentado una denuncia y aún no haya resolución judicial.",
+          "Que se hayan incoado diligencias previas sin ninguno de los autos exigidos.",
+          "Que se haya dictado auto de procesamiento o de apertura de juicio oral.",
+          "Que se haya solicitado la apertura del juicio oral, sin auto de apertura ni de procesamiento."
+        ],
+        "explanation": "El artículo 64.2 exige, a estos efectos, que se haya dictado contra el funcionario auto de procesamiento o de apertura de juicio oral."
+      }
+    },
+    {
+      "id": 900396,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se mantiene un contraste de efectos sobre el nuevo ingreso y se precisa el procedimiento para acceder otra vez.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 64.3 y 68, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La renuncia no inhabilita para participar en la selección. No crea una prohibición permanente ni temporal ni obliga a rehabilitación por inhabilitación penal.",
+      "changes": {
+        "explanation": "El artículo 64.3 permite volver a ingresar por el procedimiento selectivo establecido, sin que la renuncia constituya una inhabilitación."
+      }
+    },
+    {
+      "id": 900397,
+      "estado": "aprobada",
+      "accion": "sin_cambio",
+      "motivo": "Se conserva un supuesto que distingue un nuevo ingreso de la recuperación automática de la condición.",
+      "fuente": "BOE, Real Decreto Legislativo 5/2015 (TREBEP), arts. 64.3 y 68, https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+      "revision1": "La renuncia no impide el nuevo ingreso tras el procedimiento de selección. No exige rehabilitación, no prohíbe el acceso al mismo cuerpo y no permite retornar por una simple solicitud.",
+      "changes": {}
+    },
+    {
+      "id": 900398,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se concreta que es una antelación mínima referida a la fecha de efectos solicitada.",
+      "fuente": "BOE, Resolución de 9 de mayo de 2022 de la Secretaría de Estado de Función Pública, apartado Segundo, https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161",
+      "revision1": "El plazo ordinario de antelación es al menos tres meses. Dos, seis y uno no son ese mínimo. La excepción exige razones extraordinarias relacionadas con el ejercicio de derechos contemplados en la legislación laboral.",
+      "changes": {
+        "question": "En la AGE, ¿con qué antelación mínima a la fecha de efectos deseada debe solicitarse ordinariamente la renuncia a la condición de funcionario de carrera según la Resolución de 9 de mayo de 2022?",
+        "explanation": "El apartado Segundo exige presentar la solicitud al menos tres meses antes de la fecha de efectos deseada. El plazo puede exceptuarse por razones extraordinarias vinculadas a derechos de la legislación laboral cuyo ejercicio pudiera verse limitado."
+      }
+    },
+    {
+      "id": 900399,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Se identifica el procedimiento aplicable y se distinguen la antelación de la solicitud, el plazo para resolver y el sentido del silencio.",
+      "fuente": "BOE, Resolución de 9 de mayo de 2022 de la Secretaría de Estado de Función Pública, apartados Segundo y Cuarto, https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161",
+      "revision1": "La antelación ordinaria es al menos de tres meses, la resolución debe dictarse en dos meses y el silencio es estimatorio. Las opciones de uno o dos meses de antelación, de tres para resolver o de silencio desestimatorio no coinciden con la resolución.",
+      "changes": {
+        "question": "En la AGE, según la Resolución de 9 de mayo de 2022, ¿qué combinación de antelación ordinaria de la solicitud de renuncia, plazo para resolver y sentido del silencio es correcta?",
+        "options": [
+          "Solicitud ordinariamente con 2 meses de antelación, resolución en 2 meses y silencio estimatorio.",
+          "Solicitud ordinariamente con 3 meses de antelación, resolución en 3 meses y silencio estimatorio.",
+          "Solicitud ordinariamente con 3 meses de antelación, resolución en 2 meses y silencio estimatorio.",
+          "Solicitud ordinariamente con 3 meses de antelación, resolución en 2 meses y silencio desestimatorio."
+        ],
+        "explanation": "El apartado Segundo exige de forma ordinaria un mínimo de tres meses antes de la fecha de efectos solicitada. El Cuarto fija dos meses para resolver, contados desde el día siguiente a la entrada de la solicitud en el órgano competente. Si no se dicta resolución expresa en ese plazo, la solicitud se entiende estimada."
       }
     }
   ]

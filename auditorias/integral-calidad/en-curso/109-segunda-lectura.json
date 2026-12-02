@@ -2,29 +2,8 @@
   "lote": "109",
   "fase": "segunda_lectura",
   "conciliado": false,
-  "siguiente_id": 900380,
-  "pendientes": [
-    900380,
-    900381,
-    900382,
-    900383,
-    900384,
-    900385,
-    900386,
-    900387,
-    900388,
-    900389,
-    900390,
-    900391,
-    900392,
-    900393,
-    900394,
-    900395,
-    900396,
-    900397,
-    900398,
-    900399
-  ],
+  "siguiente_id": null,
+  "pendientes": [],
   "registros": [
     {
       "id": 900360,
@@ -58,8 +37,8 @@
       "id": 900364,
       "revision2": "La cuarta reproduce el tenor literal de veinte días naturales. Quince naturales y diez hábiles tienen distinta duración, y veinte hábiles no es el cómputo que dice ese artículo. El acotamiento a «literal» resuelve la diferencia con plazos de bases concretas.",
       "estado": "aprobada",
-      "fuente": "RD 364/1995 art. 23.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23",
-      "propuesta": "Eliminar de la explicación «convocatorias citadas en los apuntes» si no se identifica una convocatoria oficial. Si se indica un ejemplo, citar las bases concretas y mantener explícito el objetivo de literalidad."
+      "fuente": "RD 364/1995 art. 23.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a23 | Resolución AEAT de 8 de septiembre de 2026, apartado Cuarto, ejemplo de cómputo hábil | https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19135",
+      "propuesta": "Eliminar la mención a apuntes. Si se ilustra el cómputo aplicado en convocatorias, puede citarse la Resolución AEAT de 8 de septiembre de 2026, apartado Cuarto, que aplica el art. 23 del RD 364/1995 en relación con el art. 30 de la Ley 39/2015 y señala veinte días hábiles. La pregunta debe seguir delimitada al tenor literal."
     },
     {
       "id": 900365,
@@ -165,6 +144,146 @@
       "estado": "aprobada",
       "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
       "propuesta": "Diferenciar de 900378 con un caso de cambio de localidad por nombramiento y usar explicación con fecha inicial de la publicación."
+    },
+    {
+      "id": 900380,
+      "revision2": "La primera es la regla expresa del día siguiente al nombramiento, también para eventual. Quince naturales y un mes son las reglas de carrera; veinte hábiles no es este plazo.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Conservar. En explicación distinguir nombramiento de su publicación, que es el hito en la modalidad de carrera."
+    },
+    {
+      "id": 900381,
+      "revision2": "La tercera conserva ambas reglas de carrera y el día siguiente para interinos y eventuales. La primera convierte días en hábiles y asigna quince a interinos; segunda y cuarta ajustan mal categorías y plazos, y omiten cambio de localidad.",
+      "estado": "aprobada",
+      "fuente": "RDL 6/2023 art. 114.12, párrafo segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-26",
+      "propuesta": "Hacer que las cuatro opciones tengan dos plazos de carrera y otro de interinos/eventuales. La explicación puede incluir la distinta fecha inicial."
+    },
+    {
+      "id": 900382,
+      "revision2": "La segunda es el carácter definitivo equivalente al concurso. No es comisión de servicios, cobertura eventual ni situación provisional de dos años. El plazo de permanencia para concursar en otros supuestos no cambia naturaleza del destino.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 art. 26.1 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a26",
+      "propuesta": "Acotar a destino adjudicado conforme al art. 26.1 y mantener los distractores de tipos de provisión en paralelo."
+    },
+    {
+      "id": 900383,
+      "revision2": "La segunda reproduce equivalencia a todos los efectos con concurso. No se convierte en provisional hasta el primer concurso ni en libre designación. Dos años se confunden con requisito de permanencia en destino definitivo para participar en concursos, con excepciones.",
+      "estado": "aprobada",
+      "fuente": "RD 364/1995 arts. 26.1 y 41.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a26 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a41",
+      "propuesta": "Transformar en caso de aspirante al que se adjudica destino por su orden y reúne requisitos de RPT. Explicar distinción de naturaleza del destino y plazo mínimo para concursar."
+    },
+    {
+      "id": 900384,
+      "revision2": "La tercera cuenta correctamente las cinco causas. Ni cuatro, seis ni siete coinciden con la relación del artículo. Las referencias a inhabilitación absoluta o especial pertenecen a la misma letra.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 63, letras a–e | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63",
+      "propuesta": "Mantener si se conserva el objetivo de memoria. Explicar que las cinco causas corresponden a las letras a–e."
+    },
+    {
+      "id": 900385,
+      "revision2": "La tercera identifica las cinco clases. La primera incluye jubilación parcial y suspensión firme, la segunda excedencia y suspensión, y la cuarta traslado y suspensión. Pérdida de nacionalidad se aplica bajo el art. 65 e inhabilitación puede ser principal o accesoria, absoluta o especial y firme.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 63, 65–66, 89–90 y 96.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a65 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a66 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96",
+      "propuesta": "Permutar una causa por distractor para que los conjuntos tengan dificultad homogénea. En explicación nombrar la firmeza y detalles del art. 63.e."
+    },
+    {
+      "id": 900386,
+      "revision2": "La cuarta recupera la jubilación total del 63.c. Jubilación parcial, reducción de jornada y solicitud de prolongación no producen la pérdida por sí. Tres distractores con mayúscula y el cuarto único término en minúscula delatan la clave, dos ni son modalidades.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 63.c y 67 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67",
+      "propuesta": "Cambiar a «¿Qué grado de jubilación identifica expresamente el art. 63.c como causa ...?» y homogeneizar minúsculas o preguntar por la situación relativa a la jubilación. Evitar contraponer tipos de causa de jubilación, como voluntaria y forzosa, porque ambas pueden ser totales."
+    },
+    {
+      "id": 900387,
+      "revision2": "La primera es la jubilación total. La parcial no figura en art. 63 y una reducción de jornada o solicitud de prolongación no son modalidades de jubilación ni causan pérdida. El enunciado filtra dos distractores por forma.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 63.c y 67.1–3 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a67",
+      "propuesta": "Usar «¿Qué situación ...?» o un caso de cuándo se extingue la relación funcionarial en torno a la jubilación. Mantener opciones emparejadas entre retiro parcial, total, reducción y prolongación."
+    },
+    {
+      "id": 900388,
+      "revision2": "La tercera es la sanción firme de separación. Demérito, suspensión y traslado son sanciones distintas y no extinguen la condición. La suspensión firme puede causar pérdida del puesto bajo el art. 90.1, cuestión distinta.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 63.d y 96.1.a y c–e | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96 | TREBEP art. 90.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a90",
+      "propuesta": "Precisar «según art. 63.d» y explicar diferencia con pérdida del puesto por suspensión superior a seis meses si se cita el art. 90.1."
+    },
+    {
+      "id": 900389,
+      "revision2": "La segunda corresponde a extinción de la condición. Suspensión firme, traslado con cambio de localidad y demérito son sanciones que no causan pérdida de la condición. El puesto, a diferencia de la condición, sí puede perderse tras suspensión de más de seis meses.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 63.d, 90.1 y 96.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a90 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96",
+      "propuesta": "Puede aplicar a un caso comparando separación y suspensión firme superior a seis meses. Conservar «firme» en el enunciado y evitar citar únicamente el catálogo sancionador como regla de pérdida."
+    },
+    {
+      "id": 900390,
+      "revision2": "La cuarta conserva forma escrita y aceptación expresa. La primera elimina aceptación, la segunda sustituye ambos elementos por oralidad y aceptación tácita y la tercera atribuye efecto a órgano ajeno. Las excepciones del 64.2 impiden aceptar.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 64.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Dar a los cuatro distractores combinación de forma y aceptación, sin referirse a tribunal. Especificar «expresa por la Administración» en explicación."
+    },
+    {
+      "id": 900391,
+      "revision2": "La segunda es la exigencia. Constancia registral de expresión verbal, escrito sin aceptación y aceptación del superior sin escrito omiten por lo menos uno de los requisitos.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 64.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Conservar el caso. Si se mejora, los distractores pueden indicar que se documenta a posteriori o que la comunicación oral basta cuando hay aceptación expresa."
+    },
+    {
+      "id": 900392,
+      "revision2": "La segunda es el expediente disciplinario dirigido contra el funcionario. Evaluación, provisión y movilidad no se citan entre impedimentos. El enunciado ya dice «procedimiento disciplinario» y solo la clave tiene esa naturaleza; también destaca su inicial minúscula.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 64.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Preguntar «¿Qué procedimiento administrativo en curso impide ...?» y homogeneizar minúsculas. Se puede usar una información reservada previa sin expediente formal para un distractor cercano."
+    },
+    {
+      "id": 900393,
+      "revision2": "La cuarta aplica prohibición de aceptar mientras está sujeto a expediente. La forma escrita sola no extingue, la renuncia no equivale por ello a separación y no hace falta sentencia penal firme para que opere el impedimento disciplinario.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 63.a y 64.1–2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Mantener supuesto. Usar alternativas sobre momento y alcance de aceptación y no confundir renuncia con sanción firme."
+    },
+    {
+      "id": 900394,
+      "revision2": "La segunda recoge auto de procesamiento o apertura de juicio oral por algún delito. Denuncia y diligencias previas sin esos autos no bastan. Una inhabilitación firme puede producir pérdida por otra causa, sin ser este impedimento específico. Capitalización da pista.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 64.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Cambiar todos a sintagmas en minúsculas y usar «auto de incoación de diligencias previas» o «admisión de querella» sin confundirse con supuestos que incluyan los autos legales."
+    },
+    {
+      "id": 900395,
+      "revision2": "La tercera coincide con los autos exigidos. Denuncia e investigación preliminar, sin auto de procesamiento o de apertura, no bastan. Un recurso contencioso no es actuación penal, de modo que se descarta sin conocer el precepto.",
+      "estado": "aprobada",
+      "fuente": "TREBEP art. 64.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Usar un caso de renuncia antes de sentencia y reemplazar recurso contencioso por diligencias penales de investigación o admisión de querella, con condiciones claras."
+    },
+    {
+      "id": 900396,
+      "revision2": "La cuarta refleja que la renuncia no inhabilita para participar en la selección establecida. No hay inhabilitación perpetua o quinquenal ni rehabilitación por condena aplicable por esa sola circunstancia.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 64.3 y 68 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68",
+      "propuesta": "Mantener el acotamiento a volver a ingresar por selección. Explicar que no permite reingreso automático y ponderar alternativas del mismo registro."
+    },
+    {
+      "id": 900397,
+      "revision2": "La primera corresponde a entrar de nuevo mediante procedimiento selectivo. Rehabilitación no constituye requisito por renuncia, no hay veto al mismo cuerpo y no existe recuperación por mera solicitud.",
+      "estado": "aprobada",
+      "fuente": "TREBEP arts. 64.3 y 68 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a68 | Resolución de 9 de mayo de 2022, apartado quinto | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#qu",
+      "propuesta": "Mantener el caso y distinguir participación de adquirir la condición tras cumplir todos los requisitos."
+    },
+    {
+      "id": 900398,
+      "revision2": "La primera recoge el mínimo ordinario de tres meses antes de la fecha de efectos solicitada. Dos meses es el plazo resolutorio, seis supera el mínimo sin ser el mínimo y uno queda por debajo. La excepción exige razones extraordinarias relacionadas con derechos contemplados en la legislación laboral cuyo ejercicio pueda verse limitado.",
+      "estado": "aprobada",
+      "fuente": "Resolución de 9 de mayo de 2022, SEFP, apartados primero y segundo | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#se",
+      "propuesta": "Añadir «antelación mínima ordinaria» y «respecto de la fecha de efectos solicitada». No resumir la excepción como cualquier razón extraordinaria."
+    },
+    {
+      "id": 900399,
+      "revision2": "La tercera reúne antelación mínima ordinaria de tres meses, decisión en dos y estimación si no se dicta resolución expresa. La primera permuta los plazos, la segunda falla en ambos y en silencio, y la cuarta solo en silencio. El cómputo resolutorio se inicia al día siguiente de la entrada de la solicitud en el órgano competente para resolver.",
+      "estado": "aprobada",
+      "fuente": "Resolución de 9 de mayo de 2022, SEFP, apartados segundo y cuarto | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#se | https://www.boe.es/buscar/act.php?id=BOE-A-2022-8161#cu | TREBEP art. 64 | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a64",
+      "propuesta": "Sustituir «procedimiento estatal ... estudiado» por identificación de la Resolución. Igualar «ordinariamente» en las cuatro opciones y desglosar inicio de los dos cómputos."
     }
   ]
 }
