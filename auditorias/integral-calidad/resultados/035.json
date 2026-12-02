@@ -1,0 +1,382 @@
+[
+  {
+    "id": 705,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide un precepto, en consonancia con las cuatro opciones, y se distingue la enumeración de las reglas de interpretación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art3 (Código Civil, art. 3) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.3) y https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a1 (Ley 39/2015, art. 1)",
+    "revision1": "La enumeración está en el art. 1 CC. El 3 trata la interpretación y la equidad, el 9.3 CE garantiza principios del ordenamiento y el art. 1 de la Ley 39/2015 delimita el objeto de esa ley.",
+    "revision2": "El art. 1 CC contiene la enumeración y regula cada fuente. El art. 3 CC trata de interpretación; el art. 9.3 CE de garantías y el art. 1 de la Ley 39/2015 de su objeto.",
+    "huella": "db533dbf4ddf855d39d9d8783185c653d80c4166ec5666ae8ae8560dc8590cd8"
+  },
+  {
+    "id": 706,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son combinaciones de categorías plausibles y distinguen la enumeración legal de la función jurisprudencial.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.1 y 6)",
+    "revision1": "Las fuentes enumeradas son ley, costumbre y principios generales. Los reglamentos no aparecen como elemento separado en esa lista y la jurisprudencia del Supremo desempeña la función complementaria del apartado 6.",
+    "revision2": "La lista del apartado 1 incluye ley, costumbre y principios generales. Incluir jurisprudencia desatiende la distinción con el apartado 6, y los reglamentos no aparecen como elemento autónomo de la enumeración.",
+    "huella": "4155075754b9eb848b8055a465faa065115636488a349767ea89ee775dd9b7d6"
+  },
+  {
+    "id": 707,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores contraponen remisión expresa, prueba y conflicto con ley a la condición subsidiaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.3)",
+    "revision1": "La falta de ley aplicable es el presupuesto para que rija la costumbre. Acreditarla no permite anteponerla a la ley y no se exige una remisión expresa.",
+    "revision2": "El presupuesto es que falte ley aplicable. La costumbre probada no desplaza ley y el precepto no exige remisión expresa. La ausencia de reglamento no permite prescindir de una ley aplicable.",
+    "huella": "ba4224746535f5165c6d6ca02b1298ff8740b360cee8326ae2c171e916ea24c5"
+  },
+  {
+    "id": 708,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas comparan requisitos de prueba, escritura y compatibilidad y requieren identificar el conjunto aplicable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.3)",
+    "revision1": "Además de la falta de ley aplicable, la costumbre ha de resultar probada y no contradecir la moral ni el orden público. El Código no exige que conste por escrito y su notoriedad no sustituye la carga de acreditarla conforme al precepto.",
+    "revision2": "Se requieren prueba y compatibilidad con moral y orden público. El Código no autoriza contradecir la moral, prescindir de la prueba por notoriedad ni exige constancia escrita como regla del art. 1.3.",
+    "huella": "0e7621fbce58b4af654037504a1cf8ecd59fc103f8dc40267ae377af6e4e6bf9"
+  },
+  {
+    "id": 709,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituye la repetición literal de «meramente interpretativo» por una categoría normativa plausible.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.3, párrafo segundo)",
+    "revision1": "Los usos que exceden la mera interpretación de la declaración se consideran costumbre. No adquieren por ello la consideración de norma dispositiva, fuente jurisprudencial ni principio general.",
+    "revision2": "Los usos jurídicos no meramente interpretativos se consideran costumbre. La calificación de meramente interpretativos repite la categoría expresamente excluida y principio general o jurisprudencia son figuras distintas.",
+    "huella": "c9c6404045291403fdc6d53f3284f41cf82b12c07b799ddd733e00f8ca8e02e4"
+  },
+  {
+    "id": 710,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se pregunta por la regla de subsidiariedad y se distingue de la función informadora.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.4)",
+    "revision1": "El precepto enuncia «en defecto de ley o costumbre». La aplicación subsidiaria procede cuando ninguna de las dos fuentes resuelve el caso, y no exige una remisión expresa de la ley.",
+    "revision2": "El art. 1.4 da aplicación subsidiaria a los principios sin ley ni costumbre aplicable. La falta de una sola fuente no basta si existe la otra. Tampoco hace falta que una ley incorpore expresamente el principio.",
+    "huella": "c3acfcc1189730ce7c42d6f8e114aa27f15e60e8fb2f417aac1a82ca33243e7b"
+  },
+  {
+    "id": 711,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones se expresan como atributos comparables y se evita que solo la clave complete el enunciado de forma breve.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.4)",
+    "revision1": "La función informadora permanece aunque haya ley aplicable. La aplicación subsidiaria en defecto de ley y costumbre, la prioridad sobre la ley y la aplicación exclusiva a lagunas no describen ese carácter.",
+    "revision2": "Su función informadora permanece cuando se aplica una ley. La aplicación supletoria y la función informadora coexisten; no se restringe la segunda a ausencia de ley ni existe preferencia general sobre leyes posteriores.",
+    "huella": "6794e0681f0368e69c2112ed0e133fb4fa84298e2610b7ff6d167a6ea9c09e44"
+  },
+  {
+    "id": 712,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el requisito de incorporación en España y se aclara la relación entre publicación, integración y aplicación directa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.5) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96 (CE, art. 96.1) y https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a23 (Ley 25/2014, art. 23) y https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a30 (art. 30.1)",
+    "revision1": "La publicación íntegra en el BOE integra las normas del tratado en el ordenamiento interno, requisito de su aplicación directa. Ratificación o publicación parcial no sustituyen esa incorporación. Si el tratado exige normas de ejecución, la publicación no dispensa de ellas.",
+    "revision2": "El art. 1.5 exige incorporar las normas del tratado por publicación íntegra en el BOE. Ratificación sola, publicación en DOUE en sustitución del BOE y publicación parcial no satisfacen ese requisito del Código Civil.",
+    "huella": "95edbd8dc7e38fc2fb681ba38b406f2e54a952748f8b9d3f69fd7515ae257d22"
+  },
+  {
+    "id": 713,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores son órganos jurisdiccionales plausibles y el artículo citado identifica la función específica de la doctrina del Supremo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.6)",
+    "revision1": "La doctrina reiterada del Tribunal Supremo complementa al interpretar y aplicar las tres fuentes. Las resoluciones del Tribunal Constitucional, Audiencia Nacional o tribunales superiores tienen sus propios efectos y no son la jurisprudencia identificada en el art. 1.6.",
+    "revision2": "Este precepto atribuye la doctrina reiterada con función complementaria al Tribunal Supremo. Tribunal Constitucional, Audiencia Nacional y tribunales superiores tienen funciones propias sin sustituir el órgano mencionado.",
+    "huella": "561ec55213f5e6e1828a5b4c1d6ff1858830ceebcaa36a3dfc455eb3248e5080"
+  },
+  {
+    "id": 714,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas responden a la inclusión en la enumeración y al papel de la jurisprudencia, con funciones distintas en los dos distractores afirmativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.1 y 6)",
+    "revision1": "La jurisprudencia no es una de las tres fuentes del art. 1.1. La doctrina reiterada del Supremo complementa el ordenamiento por el apartado 6, sin crear una fuente subsidiaria autónoma.",
+    "revision2": "La jurisprudencia no está enumerada en el art. 1.1 y cumple la función complementaria del apartado 6. Ambas alternativas afirmativas contradicen la enumeración. La opción negativa que niega la función complementaria contradice el apartado 6.",
+    "huella": "3ae8b47da057a27ccaf1675dc1e638ec06a8a1eef3f01ece31e9a0ab897e579f"
+  },
+  {
+    "id": 715,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se confrontan cuatro formas de proceder del órgano judicial frente a un vacío normativo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.7) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art3 (Código Civil, art. 3.2)",
+    "revision1": "El juez debe resolver todo asunto del que conoce conforme al sistema de fuentes. La falta de ley escrita no justifica suspender el fallo ni limitarlo a la jurisprudencia o a la equidad sin habilitación legal.",
+    "revision2": "Los jueces y tribunales deben resolver todos los asuntos de los que conozcan conforme al sistema de fuentes. No pueden limitarse a casos con ley escrita, preferir jurisprudencia contraria a la ley ni suspender por falta de ley y costumbre.",
+    "huella": "860ae0fa1bc3b187b9b723896e90252dd9d90d71c285d749ed72fed17191db72"
+  },
+  {
+    "id": 716,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El enunciado pide un apartado y la explicación separa las tres disposiciones constitucionales más próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, arts. 9.1 a 3) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (art. 53.1)",
+    "revision1": "La garantía explícita está en el apartado 3. El apartado 1 ordena sujeción y el 2 impone deberes de promoción a los poderes públicos. El 53.1 regula vinculación y reserva de ley para los derechos de su capítulo.",
+    "revision2": "El art. 9.3 recoge la garantía. El 9.1 sujeta a la Constitución y al ordenamiento, el 9.2 encomienda promover condiciones y el 53.1 trata garantías de derechos y reserva de ley.",
+    "huella": "74bd109b23de8e518f200a0dd32aa0826b5f5e4c79a1fe6a7d7bd572fd97f4e4"
+  },
+  {
+    "id": 717,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fija la formulación legal de falta de validez y se distingue de la anulabilidad, la prevalencia y la suspensión.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.2)",
+    "revision1": "Las disposiciones contrarias a otras de rango superior carecen de validez. El apartado no las declara solo anulables, no las suspende provisionalmente ni les reconoce prevalencia por posterioridad.",
+    "revision2": "El art. 1.2 priva de validez a la disposición inferior contraria. La fecha posterior o una derogación expresa no son condiciones de esa falta de validez, y una regla general de anulabilidad no es la formulación legal.",
+    "huella": "ed3c59cbd9f14dc24d3535703175ad2321176d83d32807ac91893c7235e3daef"
+  },
+  {
+    "id": 718,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Falta leer el epígrafe del editor que define el bloque llamado «normación formal». Propuesta si se obtiene: identificar el Tema 1 del CEF, preguntar por el bloque que agrupa Constitución, leyes y reglamentos publicados oficialmente y quitar «formalmente» del enunciado.",
+    "fuente": "Falta acceso directo al Tema 1, «Las fuentes del Derecho Administrativo», CEF. El catálogo del editor identifica el tema sin publicar los apartados pertinentes: https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html. Material de contraste consultado: https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012 (CEF, Tema 1 «Las fuentes del Derecho Administrativo», epígrafe sobre los bloques de normación formal y difusa) y https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/blob/v7-auditoria-integral-calidad/hoy-estudiamos/fuentes-derecho-administrativo.md (documento de estudio, §§ 2–3). La copia alojada por Studocu y, cuando se cita, el resumen del repositorio permiten orientar la revisión, pero no documentan el acceso al original del editor. | Falta fuente editorial oficial del Tema 1 CEF, apartado 1.2. La reproducción no oficial consultada está en https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 art. 9 CE",
+    "revision1": "El CEF denomina normación formal al conjunto de normas escritas dictadas por poderes habilitados, con publicación oficial. No la identifica con prácticas consuetudinarias, jurisprudencia o normación difusa.",
+    "revision2": "El art. 9.3 CE garantiza publicidad y el material del CEF hallado en una reproducción clasifica las normas escritas en el bloque formal. El rótulo exacto no se recuperó de una publicación oficial del CEF. «Formalmente» junto a «formal» delata la clave. Los otros tres rótulos nombran la categoría opuesta o subconjuntos ajenos al grupo completo.",
+    "huella": "c871e512021a82347a52ac0b68bba610074f5acc7531bf7b68128456b11f38e3"
+  },
+  {
+    "id": 719,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "Falta leer el epígrafe del editor que incluye costumbre y principios generales en la «normación difusa». Propuesta si se obtiene: identificar en el enunciado la clasificación del Tema 1 del CEF.",
+    "fuente": "Falta acceso directo al Tema 1, «Las fuentes del Derecho Administrativo», CEF. El catálogo del editor identifica el tema sin publicar los apartados pertinentes: https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html. Material de contraste consultado: https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012 (CEF, Tema 1 «Las fuentes del Derecho Administrativo», epígrafe sobre los bloques de normación formal y difusa) y https://github.com/higiniomosteiro-hash/GACE-de-las-Tentaciones-Preguntas/blob/v7-auditoria-integral-calidad/hoy-estudiamos/fuentes-derecho-administrativo.md (documento de estudio, § 3). La copia alojada por Studocu y, cuando se cita, el resumen del repositorio permiten orientar la revisión, pero no documentan el acceso al original del editor. | Falta fuente editorial oficial del Tema 1 CEF, apartado 1.2. La reproducción no oficial consultada está en https://www.studocu.com/es/document/centro-estudios-delta/derecho-romano/1-las-fuentes-del-derecho-administrativo/117970012 | https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 art. 1, apdos. 3–4 CC",
+    "revision1": "El Tema 1 sitúa costumbre y principios en el bloque difuso. El bloque formal comprende normas escritas, mientras que reglamentario y jurisprudencial no identifican el conjunto preguntado.",
+    "revision2": "El art. 1.3 y 1.4 confirma el régimen de costumbre y principios, pero no usa la expresión «normación difusa». Una reproducción identificada del CEF usa la etiqueta para ambos. No se halló fuente oficial del editor para el rótulo. Las otras opciones describen formas escritas o jurisprudencia.",
+    "huella": "ff2b7258cbc0bcc84c3ea873c191c2502f131ee8c54ae0d246815d8378ee98b5"
+  },
+  {
+    "id": 720,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la dimensión vertical al autor cuya clasificación reproduce la opinión OJ-076-1999 y se iguala la forma de los cuatro principios.",
+    "fuente": "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/1990-1999/1995-1999/1999/3AF70.HTML (Procuraduría General de la República de Costa Rica, opinión OJ-076-1999, § 3.1, exposición de la clasificación de Juan Alfonso Santamaría Pastor, Apuntes de Derecho Administrativo, tomo I, 1987, p. 236) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.3) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.2)",
+    "revision1": "La opinión oficial consultada identifica la dimensión vertical con la subordinación por rango en la exposición de Santamaría Pastor. Competencia, especialidad y sucesión atienden al origen, a la elaboración y a la vigencia, respectivamente. El Derecho español reconoce el criterio jerárquico.",
+    "revision2": "La subordinación por rango activa la jerarquía garantizada por el art. 9.3 CE y aplicada en el art. 1.2 CC. El origen competencial, el procedimiento y la fecha son criterios distintos. El documento oficial consultado documenta la nomenclatura doctrinal.",
+    "huella": "7b33dc044219bb1361f75613b019157208e84e2d662afcdd4a3becdc0b2e2402"
+  },
+  {
+    "id": 721,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la dimensión horizontal al autor consultado y se explica el principio mediante el reparto normativo español.",
+    "fuente": "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/1990-1999/1995-1999/1999/3AF70.HTML (Procuraduría General de la República de Costa Rica, opinión OJ-076-1999, § 3.1, exposición de la clasificación de Juan Alfonso Santamaría Pastor, Apuntes de Derecho Administrativo, tomo I, 1987, p. 236) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 (CE, art. 147.2.d) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149 (CE, art. 149.1 y 3)",
+    "revision1": "El apartado 3.1 vincula expresamente horizontalidad con la diversidad de entes productores y el principio de competencia. La jerarquía, los procedimientos de aprobación y el tiempo desempeñan funciones distintas.",
+    "revision2": "El reparto de potestades normativas entre distintos entes determina la competencia. Jerarquía, procedimiento y prioridad temporal no resuelven por sí solos esa atribución. El documento oficial consultado expone la denominación doctrinal.",
+    "huella": "f79ecc2cd0ef417a7b80f653b28c4156e3abb9483965f9983d2e284842785f1c"
+  },
+  {
+    "id": 722,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la dimensión de profundidad al autor consultado y se usa un ejemplo español en la explicación.",
+    "fuente": "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/1990-1999/1995-1999/1999/3AF70.HTML (Procuraduría General de la República de Costa Rica, opinión OJ-076-1999, § 3.1, exposición de la clasificación de Juan Alfonso Santamaría Pastor, Apuntes de Derecho Administrativo, tomo I, 1987, p. 236) | https://boe.es/diario_boe/txt.php?id=BOE-A-2018-282 (STC 139/2017, FJ 3.a)",
+    "revision1": "El apartado 3.1 vincula profundidad con las diferencias en el procedimiento exigido para elaborar y aprobar las normas. Las alternativas remiten a rango, potestad y vigencia, que son los otros criterios. El TC identifica la lectura única como especialidad procedimental.",
+    "revision2": "La distinción entre procedimientos de elaboración y aprobación corresponde a especialidad procedimental. Jerarquía ordena por rango, competencia por atribución y posterioridad por fecha. El documento oficial atribuye la clasificación de dimensiones a Santamaría Pastor; el Tribunal Constitucional usa especialidad procedimental para la lectura única.",
+    "huella": "fff8fb3cf566c980814a6bbb1d3501348d2f25e9436cfce31d3910a95eafd432"
+  },
+  {
+    "id": 723,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se atribuye la dimensión temporal al autor consultado y se presentan cuatro principios de longitud comparable.",
+    "fuente": "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/1990-1999/1995-1999/1999/3AF70.HTML (Procuraduría General de la República de Costa Rica, opinión OJ-076-1999, § 3.1, exposición de la clasificación de Juan Alfonso Santamaría Pastor, Apuntes de Derecho Administrativo, tomo I, 1987, p. 236) | https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art2 (Código Civil, art. 2.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (art. 1.2)",
+    "revision1": "La opinión OJ-076-1999 atribuye a Santamaría Pastor la asociación de la dimensión temporal con sucesión y posterioridad. Jerarquía, competencia y procedimiento responden a criterios diferentes. El Código Civil ofrece un ejemplo en la derogación por una ley posterior.",
+    "revision2": "En la clasificación consultada la diferencia por el momento de vigencia se relaciona con sucesión y posterioridad. Jerarquía, competencia y especialidad procedimental atienden factores diferentes. El art. 2.2 CC expresa la sucesión por ley posterior.",
+    "huella": "ca5fb8c3b52b2a063804577783efd5afd66f9f67f22818ff3d16f7b97bf7ea87"
+  },
+  {
+    "id": 724,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el ordenamiento interno y se explica la relación con las tres figuras ofrecidas como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.1 y 3) y https://www.boe.es/buscar/doc.php?id=BOE-T-2005-111 (DTC 1/2004, FJ 4)",
+    "revision1": "La Constitución es norma suprema del ordenamiento español. Ley orgánica, ley ordinaria y Estatuto están sujetos a ella, aunque cada uno tenga régimen material o procedimental propio.",
+    "revision2": "La Constitución tiene supremacía en el ordenamiento interno; ley orgánica, estatuto y ley ordinaria tienen que respetarla. La DTC 1/2004 distingue supremacía jerárquica y primacía aplicativa.",
+    "huella": "6069b87c7e95e33a6c9b3017257ec5ec1d0aaad4835acd24c669d15940a5f603"
+  },
+  {
+    "id": 725,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la reserva material y la mayoría para la aprobación de la ley orgánica y se mantienen las alternativas de forma comparable.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (CE, art. 81.1 y 2) y https://www.boe.es/buscar/doc.php?id=BOE-T-1997-1181 (STC 213/1996, FJ 2)",
+    "revision1": "La relación se explica por competencias normativas, reserva de materias y requisitos de aprobación. No existe una superioridad jerárquica general por ser orgánica ni se desplaza la reserva por aprobar después una ley ordinaria.",
+    "revision2": "La ley orgánica tiene materias reservadas y un requisito específico de mayoría en votación final de conjunto. La STC 213/1996 descarta planos jerárquicos distintos como regla general. La ley ordinaria posterior no desplaza por fecha la reserva y tampoco existe prevalencia general por la mayoría alcanzada.",
+    "huella": "e751def106c188af8bd2a6bb67612791e531974a376d4f6ec9d4b81647e5ebfa"
+  },
+  {
+    "id": 726,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se circunscribe la comparación a disposiciones reglamentarias estatales y se armoniza la formulación de los distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24 (Ley 50/1997, art. 24.2)",
+    "revision1": "El real decreto reglamentario del Gobierno precede a la orden ministerial en la jerarquía. Ni desarrollar la misma ley ni la fecha posterior igualan o invierten ese rango.",
+    "revision2": "El art. 24.2 de la Ley del Gobierno ordena primero los reglamentos aprobados por real decreto y después las órdenes ministeriales. Coincidencia de ley ejecutada o fecha posterior no igualan ni invierten ese rango.",
+    "huella": "69c4b8ccad253afd3ddc53a8a0485b9e7d55fc2efb640869820b135d2031c882"
+  },
+  {
+    "id": 727,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el apartado que establece expresamente la nulidad de pleno derecho y se distingue de los preceptos de revisión y jerarquía reglamentaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47 (Ley 39/2015, art. 47.1 y 2) y https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106 (Ley 39/2015, art. 106.2) y https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a128 (Ley 39/2015, art. 128.3)",
+    "revision1": "La nulidad de pleno derecho de disposiciones contrarias a normas superiores figura en 47.2. El 47.1 trata actos, el 106.2 revisión de oficio de disposiciones y el 128.3 impone subordinación reglamentaria.",
+    "revision2": "El art. 47.2 dispone la nulidad de pleno derecho de disposiciones ilegales. El 47.1 enumera supuestos de actos, el 106.2 regula revisión de disposiciones y el 128.3 prohíbe vulnerar normas superiores sin ser la disposición que establece la nulidad.",
+    "huella": "6e32c10b4e9bc44d9ad8c8bb4119ff7bd8d0437187a964be27d28223081babcf"
+  },
+  {
+    "id": 728,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la comparación a normas de igual rango y se distingue la distribución de competencias de la regla de prevalencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 (CE, art. 147.2.d) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149 (CE, art. 149.1 y 3)",
+    "revision1": "El reparto de competencias determina si Estado o comunidad pueden dictar la disposición. El art. 149.3 contiene reglas de prevalencia y supletoriedad, sin establecer una superioridad jerárquica estatal universal.",
+    "revision2": "El reparto constitucional y estatutario de competencias ordena las potestades estatal y autonómica. Una ley estatal no tiene superioridad general por origen, y ni fecha ni especialidad temática sustituyen el título competencial.",
+    "huella": "0cfa668ef090603a6ca4f6dbf714ca8b4c315368c93d00e2066b79d19b6b82fc"
+  },
+  {
+    "id": 729,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica la potestad legislativa propia mediante un ejemplo de la distinción entre bases estatales y legislación autonómica de desarrollo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148 (CE, art. 148.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149 (CE, art. 149.3) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152 (CE, art. 152.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a153 (CE, art. 153.a)",
+    "revision1": "Las comunidades pueden aprobar normas con rango de ley en sus ámbitos de competencia. La Constitución prevé expresamente su control constitucional. La potestad no se reduce a delegación expresa, no se hace estatal ni consiste solo en desarrollo reglamentario.",
+    "revision2": "Las comunidades pueden aprobar normas con rango de ley en sus ámbitos de competencia, reconocidos constitucional y estatutariamente. No necesitan una delegación general de las Cortes, no aprueban leyes estatales y su potestad no se reduce a desarrollar reglamentos estatales.",
+    "huella": "b862454cc5e1b9c6f5a13251560a7648238ddcf426f7fd868cb3b2a71cce820f"
+  },
+  {
+    "id": 730,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El supuesto distingue un conflicto de rango dentro de un subsistema de uno de competencia entre entes, y las opciones presentan consecuencias comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47 (Ley 39/2015, art. 47.2) y https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a128 (art. 128.2 y 3) | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.3)",
+    "revision1": "El reglamento que contradice una ley autonómica vigente incurre en nulidad de pleno derecho. La fecha posterior, el carácter de desarrollo o la coincidencia del ámbito material no le permiten desplazar la ley.",
+    "revision2": "Un reglamento autonómico que vulnera una ley autonómica incurre en nulidad de pleno derecho. La fecha posterior y el título de desarrollo no subsanan la infracción de rango; el criterio de competencia no preserva su validez.",
+    "huella": "dfee59b2f2ce9762f6253f29af9d3bef56c4047ceff729d5a067192877cd77d6"
+  },
+  {
+    "id": 731,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presenta un supuesto compartido y se pregunta por el título que habilita cada regulación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147 (CE, art. 147.2.d) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149 (CE, art. 149.1 y 3)",
+    "revision1": "La distribución competencial condiciona la validez y aplicación de ambas normas. Ni la fecha, ni el origen estatal ni comparar de forma aislada su grado de detalle resuelven el conflicto.",
+    "revision2": "La atribución competencial decide si cada ley puede regular la materia. No hay preferencia automática por origen, fecha o rango formal si la norma invade la competencia ajena.",
+    "huella": "668cf9987f5d5855ec11c073c9a25fe9199297b6dd8f5945b6120261d7c54f22"
+  },
+  {
+    "id": 732,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la ausencia de cobertura legal y se comparan formas de decidir el litigio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.4 y 7) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art4 (Código Civil, art. 4.1)",
+    "revision1": "El juez debe resolver conforme a los principios generales si no hay ley aplicable, ni siquiera por analogía cuando proceda, ni costumbre aplicable. La jurisprudencia complementa y la interpretación extensiva no convierte en aplicable una ley ajena.",
+    "revision2": "Sin ley ni costumbre aplicable, los principios generales sirven de fuente subsidiaria y se mantiene el deber judicial de resolver. La jurisprudencia complementa, carecer de rango legal no impide acudir a principios y extender la interpretación de una ley declarada inaplicable no es una respuesta válida.",
+    "huella": "ac91d63a13690b7052b3aad0beb9ba12f6197506b0548b2f5da3edece07db131"
+  },
+  {
+    "id": 733,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia el paso de ratificación del requisito de publicación del tratado en España.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.5) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96 (CE, art. 96.1) y https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a23 (Ley 25/2014, art. 23.1 y 3)",
+    "revision1": "Ni ratificación, ni extracto oficial, ni publicación por la otra parte cumplen el requisito de publicación íntegra en el BOE exigido para la aplicación directa conforme al Código Civil.",
+    "revision2": "La incorporación del tratado requiere publicación oficial íntegra en el BOE. La ratificación, un extracto o el diario oficial extranjero no satisfacen esa exigencia española.",
+    "huella": "a5e226251b9948f108cbe3e880a30d79e0a32c50cb604d9add73399a55f22cd9"
+  },
+  {
+    "id": 734,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones combinan principios y efectos de forma paralela y se distingue la contradicción de rango de la relación entre normas del mismo nivel.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.3) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.2)",
+    "revision1": "Una disposición de rango inferior que contradice una superior carece de validez. Posterioridad y especialidad no permiten derogar una disposición de rango superior, y la competencia no valida automáticamente un reglamento.",
+    "revision2": "Garantía de jerarquía y falta de validez de la disposición inferior se desprenden de ambos preceptos. Posterioridad y especialidad no permiten desconocer el rango y la competencia no valida automáticamente un reglamento.",
+    "huella": "555f870875b4ffaf98030dfc6b07c4b58edb55d7b01b6067a130d58c30486c9b"
+  },
+  {
+    "id": 735,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan instrumentos normativos próximos y se explica el procedimiento especial de cada Cámara.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72 (CE, art. 72.1 a 3)",
+    "revision1": "Cada Cámara establece y reforma su propio reglamento mediante votación final de totalidad por mayoría absoluta. La ley ordinaria no sustituye esa potestad, ni se limita al Senado ni requiere ley orgánica.",
+    "revision2": "El art. 72.1 reconoce a ambas Cámaras autonomía para establecer sus reglamentos y prevé mayoría absoluta en votación final de totalidad. No es atribución exclusiva del Senado, materia para ley orgánica ni derogable sin más por ley ordinaria.",
+    "huella": "47c7e402f02bbdefb28a544a126ffa4329c1999865755ea2b4e7ff0e434cef46"
+  },
+  {
+    "id": 736,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ajusta la longitud de los cuatro efectos posibles, sin presentar la clave como la única formulación breve.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.1, 4 y 6)",
+    "revision1": "La jurisprudencia complementa el ordenamiento mediante doctrina reiterada del Supremo. No crea una fuente enumerada más, no sustituye la ley ni se convierte en fuente subsidiaria preferente.",
+    "revision2": "La doctrina reiterada del Tribunal Supremo complementa el ordenamiento. No es la cuarta fuente de la lista, ni desplaza la ley, ni pasa a ser fuente subsidiaria de aplicación anterior a los principios.",
+    "huella": "1fe1682e97e8a14e4799153f829c325e31302afc30e2b959f356ddff7b4cdb44"
+  },
+  {
+    "id": 737,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota a la modificación del articulado mediante la propia orden y se comparan dos respuestas afirmativas y dos negativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24 (Ley 50/1997, art. 24.2) y https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47 (Ley 39/2015, art. 47.2)",
+    "revision1": "Una orden ministerial no puede modificar un real decreto reglamentario superior. Tampoco es preciso que cualquier reforma reglamentaria se haga por ley y la coincidencia de sector o forma ejecutiva no invierte el rango.",
+    "revision2": "La orden ministerial tiene rango reglamentario inferior al real decreto y no puede modificarlo por su propia fuerza. Posterioridad, naturaleza reglamentaria común y conexión sectorial no alteran ese rango.",
+    "huella": "e58e70cd3a9b51331edc6cae70708e4d5b9009d1cb01829cf4e6fa6b7cc2c0d2"
+  },
+  {
+    "id": 2650,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica que la ley ya resuelve el supuesto y se distingue el intento de desplazar la ley del uso que cubre una laguna.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.3)",
+    "revision1": "La costumbre es subsidiaria. No prevalece sobre la ley aplicable por ser posterior, estar probada, haber sido utilizada por tribunales o complementar una materia en la que la ley ya resuelve el supuesto.",
+    "revision2": "La costumbre rige en defecto de ley aplicable. La posterioridad o reiteración judicial no desplazan esa ley. Un uso puede actuar para cubrir una laguna, pero aquí la ley expresa regula el supuesto.",
+    "huella": "11ac30412ad6755aad2c34fa8843926c5ab6aef63641e8c2f67467834c802b16"
+  },
+  {
+    "id": 2651,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equilibran las respuestas negativas y afirmativas y se pide la razón jurídica para elegir entre ellas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.3)",
+    "revision1": "La prueba de la costumbre no basta cuando contradice el orden público. Ni la compatibilidad con la moral ni su carácter de uso jurídico no interpretativo eliminan el requisito, y no se exige una remisión legal expresa.",
+    "revision2": "El orden público es condición autónoma aunque la costumbre esté probada y no contradiga la moral. El uso jurídico no meramente interpretativo tiene consideración de costumbre, por lo que tampoco salva la incompatibilidad.",
+    "huella": "157ac2fd2a4477fcb1d36842605d6871f8481e2518b81e1ddc1a4c17623de690"
+  },
+  {
+    "id": 2652,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se descarta la analogía en el supuesto y se sustituye ese distractor por una regla próxima sobre el uso de la equidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.3, 4 y 6) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art3 (art. 3.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art4 (art. 4.1)",
+    "revision1": "Si ley y costumbre no resuelven la controversia, el art. 1.4 permite aplicar los principios generales. Jurisprudencia complementaria, costumbre no acreditada y analogía sin una norma pertinente no constituyen alternativas aplicables.",
+    "revision2": "Los principios se aplican subsidiariamente si falta ley o costumbre aplicable. La jurisprudencia no es fuente autónoma y la costumbre debe probarse. Aplicar una ley por analogía exige caso semejante e identidad de razón, presupuesto que el enunciado no menciona.",
+    "huella": "a356f04b62c39db11146d27ea62968f1aba356ef4a48c04d3126ccf465858b38"
+  },
+  {
+    "id": 2653,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la incorporación por publicación oficial de la fecha en que se producen los efectos del tratado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.5) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96 (CE, art. 96.1) y https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a23 (Ley 25/2014, art. 23.1 y 3)",
+    "revision1": "La publicación íntegra en el BOE es el presupuesto de integración. La ratificación, la publicación del instrumento sin el texto o la publicidad extranjera no sustituyen el requisito.",
+    "revision2": "El art. 1.5 CC exige publicación íntegra en el BOE y el art. 96.1 se refiere a tratados válidamente celebrados. Ni ratificación sin texto publicado, instrumento aislado ni diario extranjero incorporan el tratado.",
+    "huella": "750201efa3963ab852255074b6d3e7be9669b921813609557a65a8fe640ece07"
+  },
+  {
+    "id": 2654,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La explicación identifica los tres ámbitos en los que la doctrina reiterada desempeña la función complementaria.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1 (Código Civil, art. 1.1 y 6)",
+    "revision1": "La doctrina reiterada del Supremo complementa el ordenamiento cuando interpreta o aplica ley, costumbre o principios generales. No añade una fuente a la enumeración, no sustituye la ley y no le atribuye un rango superior frente a las demás fuentes.",
+    "revision2": "Se trata de complemento del ordenamiento, no de una fuente nueva, regla que sustituya a la ley o doctrina con rango superior a las demás fuentes. Los cuatro efectos son distinguibles.",
+    "huella": "05c76ee05d229b731bc4f36c27e7976444508ce520792f5b4f9133a3b543fb00"
+  }
+]
