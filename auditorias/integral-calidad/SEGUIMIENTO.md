@@ -2,9 +2,13 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Avance parcial de **2277 de 4104** preguntas activas. Se han aprobado **2195**, bloqueado **82** y reescrito **1926**. Quedan **1827** sin revisar.
+Avance parcial de **2381 de 4104** preguntas activas. Se han aprobado **2298**, bloqueado **83** y reescrito **2028**. Quedan **1723** sin revisar.
 
-El primer lote pendiente es el **061** (RRHH, Tema 1 · Normativa y personal al servicio de las AAPP), desde el ID **1612**. La [cola](cola.json) conserva el orden para reanudar.
+El primer lote pendiente es el **064** (Gestión Financiera, Tema 1 · Presupuesto y principios presupuestarios), desde el ID **1949**. La [cola](cola.json) conserva el orden para reanudar.
+
+La [primera lectura parcial del lote 064](en-curso/064-primera-lectura.json) guarda 21 juicios y sus propuestas. Para terminar esa lectura, retomar desde el ID **1999**. La segunda lectura independiente abarca los 40 IDs del lote. Estas 21 fichas todavía forman parte del total pendiente.
+
+En el lote 062 las 24 claves ocupan la primera posición en el banco de partida. Se conservó su posición según el encargo. En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` conserva la cita original.
 
 ## Cobertura por tema
 
@@ -18,8 +22,8 @@ El primer lote pendiente es el **061** (RRHH, Tema 1 · Normativa y personal al 
 | Derecho Administrativo · Tema 2 · La ley | 58 | 54 | 4 | 0 | 51 |
 | Contratos del Sector Público · Tema 1 · Título preliminar | 279 | 269 | 10 | 0 | 251 |
 | Contratos del Sector Público · Tema 2 · Libros I y IV | 347 | 326 | 21 | 0 | 310 |
-| RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 265 | 15 | 64 | 253 |
-| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 0 | 0 | 143 | 0 |
+| RRHH · Tema 1 · Normativa y personal al servicio de las AAPP | 344 | 328 | 16 | 0 | 315 |
+| Gestión Financiera · Tema 1 · Presupuesto y principios presupuestarios | 143 | 40 | 0 | 103 | 40 |
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 0 | 0 | 268 | 0 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 0 | 0 | 240 | 0 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 0 | 0 | 100 | 0 |
@@ -95,6 +99,9 @@ El primer lote pendiente es el **061** (RRHH, Tema 1 · Normativa y personal al 
 - [058](resultados/058.json) · 35 aprobadas, 5 bloqueadas, 33 reescritas. IDs reescritos 1489, 1490, 1491, 1492, 1493, 1494, 1495, 1496, 1497, 1498, 1501, 1502, 1503, 1504, 1505, 1506, 1508, 1509, 1510, 1511, 1512, 1514, 1515, 1517, 1518, 1519, 1520, 1521, 1522, 1523, 1524, 1525, 1528.
 - [059](resultados/059.json) · 36 aprobadas, 4 bloqueadas, 36 reescritas. IDs reescritos 1529, 1530, 1531, 1532, 1533, 1534, 1535, 1536, 1537, 1538, 1539, 1540, 1541, 1542, 1543, 1544, 1547, 1549, 1550, 1551, 1552, 1553, 1554, 1555, 1556, 1558, 1559, 1560, 1561, 1562, 1563, 1564, 1565, 1566, 1567, 1568.
 - [060](resultados/060.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 1571, 1572, 1573, 1574, 1575, 1577, 1578, 1579, 1580, 1581, 1582, 1583, 1584, 1585, 1586, 1587, 1588, 1589, 1590, 1591, 1592, 1593, 1594, 1595, 1596, 1597, 1598, 1599, 1600, 1602, 1603, 1604, 1605, 1606, 1608, 1609, 1610, 1611.
+- [061](resultados/061.json) · 39 aprobadas, 1 bloqueadas, 38 reescritas. IDs reescritos 1612, 1613, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 2671, 2672, 2673, 2674, 2675, 2676, 2677, 2778, 2779, 2780, 2781, 2782, 2783, 2784, 2785, 2786, 2788, 2789, 2790, 2791, 2792, 2793, 2794, 2795.
+- [062](resultados/062.json) · 24 aprobadas, 0 bloqueadas, 24 reescritas. IDs reescritos 2796, 2797, 2798, 2799, 2800, 2801, 2802, 2803, 2804, 2805, 2806, 2807, 2808, 2809, 2810, 2811, 2812, 2813, 2814, 2815, 2816, 2817, 2818, 2819.
+- [063](resultados/063.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 1627, 1629, 1631, 1633, 1635, 1637, 1639, 1641, 1643, 1645, 1647, 1651, 1653, 1683, 1685, 1687, 1689, 1691, 1693, 1695, 1697, 1711, 1735, 1739, 1741, 1743, 1745, 1747, 1749, 1751, 1753, 1755, 1757, 1759, 1761, 1763, 1941, 1943, 1945, 1947.
 
 ## Preguntas bloqueadas
 
@@ -180,6 +187,7 @@ El primer lote pendiente es el **061** (RRHH, Tema 1 · Normativa y personal al 
 - ID 1569. El mero asesoramiento basado en confianza no identifica por sí solo la clase de empleado: no se indica un nombramiento no permanente, exclusividad de funciones, ni su calificación expresa. Un funcionario de carrera o un empleado laboral también puede prestar asesoramiento en el ejercicio de sus tareas. Propuesta: «Una persona es nombrada sin carácter permanente para desempeñar únicamente funciones expresamente calificadas de asesoramiento especial al titular de un órgano. ¿Qué clase de empleado público es?». Conservar «Personal eventual» en la posición original. [Lote 059](resultados/059.json)
 - ID 1570. El enunciado describe que un aspirante pretende acceder por amistad con un examinador. No hay un acto del órgano ni una ventaja concedida, por lo que la mera intención no acredita que el procedimiento vulnere la igualdad. Propuesta: «Un órgano de selección exime a un aspirante, por amistad con uno de sus miembros, de un requisito que aplica a todos los demás. ¿Qué principio del acceso al empleo público vulnera ese trato?». Conservar «Igualdad en el acceso» en la posición original. [Lote 059](resultados/059.json)
 - ID 1601. El enunciado no distingue la irregularidad interna del abuso de temporalidad ni identifica la doctrina histórica. La clave acierta al negar la fijeza automática, pero la STJUE Obadal excluye la transformación en indefinido no fijo como sanción suficiente frente al abuso y las sentencias sociales de 2026 tratan ambos supuestos de forma distinta. El enlace oficial de CENDOJ a la STS 578/2026 devolvió HTTP 403. Se contrastaron la sentencia del TJUE en EUR-Lex, la ficha judicial de la STS 475/2026 en Curia, la reproducción íntegra de las sentencias y el comentario del BOE. Propuesta con la clave actual: «Según la doctrina del Tribunal Supremo anterior al giro de 2026 tras Obadal, ¿la contratación laboral temporal irregular por una Administración daba por sí sola plaza laboral fija a quien no había superado un proceso selectivo de acceso como personal fijo?». Mantener «No; puede plantearse indefinido no fijo» y señalar que la pregunta es histórica. Para examinar el régimen vigente, se requiere una redacción y una clave autorizadas que distingan la contratación temporal irregular del abuso de temporalidad y recojan la doctrina de 2026. [Lote 060](resultados/060.json)
+- ID 1614. «Convocar plazas» admite tanto convocar un proceso de ingreso como convocar un concurso de provisión de puestos. Los artículos 9 y 40.1 atribuyen esas competencias al departamento de adscripción del cuerpo y al de adscripción de los puestos, respectivamente. Propuesta: especificar que se convoca un proceso selectivo de ingreso tras aprobarse la oferta de empleo público y preguntar por el ministerio competente. [Lote 061](resultados/061.json)
 
 ## Fuentes consultadas
 
@@ -192,6 +200,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2018-282](<https://boe.es/diario_boe/txt.php?id=BOE-A-2018-282>) · 1 pregunta.
 - [dof](<https://boe.es/eli/es/l/2015/10/01/40/dof>) · 2 preguntas.
 - [STS_1959_2026.pdf](<https://ccoo.app/fsc-administracio-local/wp-content/blogs.dir/6/files/sites/219/2026/05/STS_1959_2026.pdf>) · 1 pregunta.
+- [STS_3017_2021.pdf](<https://cemical.diba.cat/sites/cemical.diba.cat/files/public/adjunts/publicacions/butlleti/rel/STS_3017_2021.pdf>) · 1 pregunta.
 - [detalle-articulo](<https://constitucion.congreso.es/detalle-articulo?numero=135>) · 1 pregunta.
 - [imprimir-articulo](<https://constitucion.congreso.es/imprimir-articulo?numero=167>) · 3 preguntas.
 - [GetDocumentByIdServlet](<https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=itSY260XTdpwdKFJbzX0qHbGTFRmxUUA5wIKCPPDJGlBfZ5CPcbQYAa%2BNl3UnYqvE8tgklG0EX7JvcEpFXvhUMid0SoCEtn4p%2BlHwJCETGxJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D>) · 1 pregunta.
@@ -342,6 +351,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [pdf](<https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29>) · 2 preguntas.
 - [es](<https://op.europa.eu/webpub/com/abc-of-eu-law/es/>) · 2 preguntas.
 - [st11218.es07.pdf](<https://register.consilium.europa.eu/pdf/es/07/st11/st11218.es07.pdf>) · 1 pregunta.
+- [9756](<https://revistasonline.inap.es/index.php/REALA/article/download/9679/9756/>) · 4 preguntas.
 - [GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.](<https://tienda.cef.com/temario-oposiciones/GESTION-DE-ESTADO-TURNO-LIBRE-TEMARIO-COMPLETO-ID7874.html.>) · 2 preguntas.
 - [showDetails.aspx](<https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164b5f>) · 1 pregunta.
 - [008237.html](<https://treatydatabase.overheid.nl/en/Treaty/Details/008237.html>) · 1 pregunta.
@@ -353,7 +363,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2018-2794](<https://www.boe.es/boe/dias/2018/02/28/pdfs/BOE-A-2018-2794.pdf>) · 3 preguntas.
 - [BOE-A-1889-4763](<https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763>) · 24 preguntas.
 - [BOE-A-1964-2140](<https://www.boe.es/buscar/act.php?id=BOE-A-1964-2140>) · 1 pregunta.
-- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 671 preguntas.
+- [Constitución Española](<https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229>) · 676 preguntas.
 - [BOE-A-1979-23708](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23708>) · 1 pregunta.
 - [Ley Orgánica 2/1979, del Tribunal Constitucional](<https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709>) · 429 preguntas.
 - [Ley Orgánica 3/1981, del Defensor del Pueblo](<https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325>) · 133 preguntas.
@@ -363,11 +373,11 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1982-5196](<https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196>) · 10 preguntas.
 - [BOE-A-1983-10613](<https://www.boe.es/buscar/act.php?id=BOE-A-1983-10613>) · 7 preguntas.
 - [BOE-A-1984-17387.](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387.>) · 1 pregunta.
-- [BOE-A-1984-26864](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864>) · 4 preguntas.
+- [BOE-A-1984-26864](<https://www.boe.es/buscar/act.php?id=BOE-A-1984-26864>) · 6 preguntas.
 - [BOE-A-1985-11672](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672>) · 11 preguntas.
 - [BOE-A-1985-12666](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666>) · 4 preguntas.
 - [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
-- [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 3 preguntas.
+- [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 4 preguntas.
 - [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
 - [BOE-A-1989-10767](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767>) · 1 pregunta.
 - [BOE-A-1994-10830](<https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830>) · 3 preguntas.
@@ -377,19 +387,19 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 11 preguntas.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
 - [BOE-A-1998-19580](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-19580>) · 1 pregunta.
-- [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 26 preguntas.
+- [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 36 preguntas.
 - [BOE-A-2000-12140](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140>) · 1 pregunta.
 - [BOE-A-2000-1479](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1479>) · 1 pregunta.
 - [BOE-A-2001-19995](<https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995>) · 4 preguntas.
 - [BOE-A-2002-5852](<https://www.boe.es/buscar/act.php?id=BOE-A-2002-5852>) · 6 preguntas.
-- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 4 preguntas.
+- [BOE-A-2003-21614](<https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614>) · 25 preguntas.
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
-- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 1 pregunta.
+- [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 16 preguntas.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 24 preguntas.
-- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 30 preguntas.
+- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 34 preguntas.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 6 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
 - [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 635 preguntas.
@@ -397,10 +407,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
 - [BOE-A-2024-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-15936>) · 3 preguntas.
 - [BOE-A-2024-3792](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792>) · 1 pregunta.
-- [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 5 preguntas.
+- [BOE-A-2024-3796](<https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796>) · 6 preguntas.
+- [BOE-A-2026-12037](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037>) · 1 pregunta.
 - [BOE-A-2026-8287](<https://www.boe.es/buscar/act.php?id=BOE-A-2026-8287>) · 1 pregunta.
 - [BOE-A-1918-3941](<https://www.boe.es/buscar/doc.php?id=BOE-A-1918-3941>) · 1 pregunta.
 - [BOE-A-1965-16228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1965-16228>) · 1 pregunta.
+- [BOE-A-1980-10270](<https://www.boe.es/buscar/doc.php?id=BOE-A-1980-10270>) · 3 preguntas.
 - [BOE-A-1984-17387](<https://www.boe.es/buscar/doc.php?id=BOE-A-1984-17387>) · 13 preguntas.
 - [BOE-A-1985-151](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-151>) · 15 preguntas.
 - [BOE-A-1985-16660](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-16660>) · 6 preguntas.
@@ -413,7 +425,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1990-18696.](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696.>) · 1 pregunta.
 - [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 1 pregunta.
 - [BOE-A-1994-28970](<https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970>) · 2 preguntas.
-- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 17 preguntas.
+- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 18 preguntas.
 - [BOE-A-1995-8730](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8730>) · 10 preguntas.
 - [BOE-A-1999-10228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-10228>) · 1 pregunta.
 - [BOE-A-1999-8927](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8927>) · 1 pregunta.
@@ -421,6 +433,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2001-7425](<https://www.boe.es/buscar/doc.php?id=BOE-A-2001-7425>) · 19 preguntas.
 - [BOE-A-2002-10337](<https://www.boe.es/buscar/doc.php?id=BOE-A-2002-10337>) · 1 pregunta.
 - [BOE-A-2002-11709](<https://www.boe.es/buscar/doc.php?id=BOE-A-2002-11709>) · 11 preguntas.
+- [BOE-A-2002-18328](<https://www.boe.es/buscar/doc.php?id=BOE-A-2002-18328>) · 1 pregunta.
 - [BOE-A-2003-22861](<https://www.boe.es/buscar/doc.php?id=BOE-A-2003-22861>) · 2 preguntas.
 - [BOE-A-2005-21099](<https://www.boe.es/buscar/doc.php?id=BOE-A-2005-21099>) · 2 preguntas.
 - [BOE-A-2006-11128](<https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128>) · 2 preguntas.
@@ -437,7 +450,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 166 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 216 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
@@ -450,7 +463,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2022-10557](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-10557>) · 2 preguntas.
 - [BOE-A-2022-4972](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-4972>) · 2 preguntas.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
-- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 30 preguntas.
+- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 31 preguntas.
 - [BOE-A-2023-26452](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26452>) · 2 preguntas.
 - [BOE-A-2024-665](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-665>) · 1 pregunta.
 - [BOE-A-2024-8609](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609>) · 1 pregunta.
@@ -569,6 +582,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [supranational-decision-making-procedures](<https://www.europarl.europa.eu/factsheets/es/sheet/8/supranational-decision-making-procedures>) · 2 preguntas.
 - [08-historical_overview_20160309_en.pdf](<https://www.europarl.europa.eu/meetdocs/2014_2019/documents/deea/dv/08-historical_overview_20160309_/08-historical_overview_20160309_en.pdf>) · 1 pregunta.
 - [EPRS_BRI(2015)563513](<https://www.europarl.europa.eu/thinktank/es/document/EPRS_BRI%282015%29563513>) · 1 pregunta.
+- [planning_programming_budgeting.pdf](<https://www.gao.gov/assets/planning_programming_budgeting.pdf>) · 3 preguntas.
 - [RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf](<https://www.hacienda.gob.es/DGPatrimonio/Junta%20Consultiva/informes/informes2025/RecomendacionJCCPEinterpretacionarticulo68LCSP.pdf>) · 4 preguntas.
 - [2021-13racionalizacion.pdf](<https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/informes/Informes2021/2021-13racionalizacion.pdf>) · 2 preguntas.
 - [sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100](<https://www.iberley.es/jurisprudencia/sentencia-social-tribunal-supremo-sala-lo-social-30-6-26-1840754100>) · 1 pregunta.
