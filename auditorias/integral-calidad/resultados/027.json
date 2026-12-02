@@ -1,0 +1,402 @@
+[
+  {
+    "id": 701,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son artículos contiguos que regulan otras partes de la reforma y se precisa el ámbito del procedimiento agravado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (CE, art. 168) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (CE, Título X, arts. 166–169) | BOE, CE art. 168, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 y BOE, CE art. 167, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167",
+    "revision1": "El 168 regula las fases de revisión total o reforma parcial de los ámbitos enumerados. El 166 se refiere a iniciativa, el 167 al procedimiento ordinario y el 169 a los límites al inicio.",
+    "revision2": "El art. 168 reserva la secuencia de disolución y doble mayoría de dos tercios a la revisión total y ciertas revisiones parciales. El 167 regula la vía ordinaria, el 166 la iniciativa y el 169 cuándo no puede abrirse el procedimiento.",
+    "huella": "9cdda808eab458cc60e0bef601ebe372eb5a0cf06e5ee2857af91162f1354b7c"
+  },
+  {
+    "id": 703,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta distingue los límites al inicio de las reglas de iniciativa y votación, con opciones próximas del mismo título.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (CE, art. 169) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, art. 116.1) | BOE, CE art. 169, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 y BOE, CE art. 116, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116",
+    "revision1": "El 169 prohíbe iniciar la reforma durante la guerra o la vigencia de un estado del art. 116. Los artículos 166, 167 y 168 regulan iniciativa y cauces de aprobación, no los períodos de prohibición.",
+    "revision2": "Se impide iniciar la reforma en guerra o durante la vigencia de los estados del art. 116. Los artículos inmediatamente anteriores regulan vías de aprobación o iniciativa, no esa prohibición temporal.",
+    "huella": "8d46e1b91d053c6fde7596464d7ffa2a1bd2ab294148d8e7d2cf688e21071bb9"
+  },
+  {
+    "id": 791,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones son rangos del tramo inicial y permiten confundir el último artículo preliminar con el primero del Título I.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, Título Preliminar, arts. 1–9) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 (CE, art. 10) | BOE, CE título preliminar, arts. 1 a 9, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 y BOE, CE art. 10, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10",
+    "revision1": "El Título Preliminar termina en el 9 y el Título I empieza con el 10. Los intervalos que prolongan el tramo hasta el 10 o 14 traspasan el límite, y 10–55 es otro título.",
+    "revision2": "El artículo 9 cierra el título preliminar y el 10 ya se sitúa tras el encabezado del título I. Las alternativas que incluyen 10 o 14 traspasan el límite y 10 a 55 identifica el título siguiente.",
+    "huella": "4a4b86b2c89b1b15fe6c884e2b8e8a346adccb8440aff4d4409e350519d9bc2b"
+  },
+  {
+    "id": 792,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los intervalos alternativos reutilizan límites de secciones o del conjunto de títulos constitucionales iniciales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE, Título I, arts. 10–55) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (CE, art. 56) | BOE, CE título I, arts. 10 a 55, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 y BOE, CE art. 56, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56",
+    "revision1": "El 10 abre el Título I antes de su primer capítulo. El 55 cierra el título y el 56 pertenece a la Corona. 14–53 y 15–29 son intervalos internos y 1–55 incorpora además el Título Preliminar.",
+    "revision2": "El 10 forma parte del título I aunque se sitúa antes de su capítulo primero. El 55 cierra el título con la suspensión. Las opciones 14–53 y 15–29 excluyen capítulos, y empezar en 1 incorpora el título preliminar.",
+    "huella": "4d0aa9880b2714f41d2dca7b7965a9bb48dd80c0edd656eabaeb7ed4e455f985"
+  },
+  {
+    "id": 793,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los intervalos se expresan del mismo modo y se contrastan límites de capítulos y secciones próximas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 (CE, Título I, Capítulo primero, arts. 11–13) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 (CE, art. 10) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (CE, art. 14) | BOE, CE título I, capítulo primero, arts. 11 a 13, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13 y BOE, CE art. 10, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10 y BOE, CE art. 14, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14",
+    "revision1": "El capítulo comienza con nacionalidad en el 11 y termina con el régimen de los extranjeros en el 13. El 10 lo precede, el 14 abre el capítulo siguiente y 15–29 delimitan la primera sección del segundo capítulo.",
+    "revision2": "El capítulo de los españoles y los extranjeros empieza con la nacionalidad y termina con el régimen constitucional de los extranjeros. El 10 lo precede y el 14 abre otro capítulo. El intervalo 15–29 corresponde a la sección primera de otro capítulo.",
+    "huella": "a338358986d0ba88018d63751fd566c69e4be5178bbf7d61131807b21f59ac77"
+  },
+  {
+    "id": 794,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se detallan de forma paralela cuatro ubicaciones del artículo y se distingue capítulo de sección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (CE, art. 14) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 (CE, Título I, Capítulo segundo, sección primera, arts. 15–29) | BOE, CE art. 14, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 y BOE, CE título I, capítulo segundo, sección primera, arts. 15 a 29, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29",
+    "revision1": "La igualdad del 14 abre el Capítulo segundo antes de las dos secciones. El 15 abre la primera y el 30 la segunda. El Capítulo primero termina en el 13. El régimen de amparo no altera la posición de este artículo.",
+    "revision2": "El artículo 14 aparece después del encabezado del capítulo II y antes del de la sección primera. Su amparo propio no modifica esa ubicación. Los distractores actuales no comparten extensión ni nivel de desglose.",
+    "huella": "beec46142aaafd130fd8d2caa710113b52b870efce7de60e8ff207a40233635d"
+  },
+  {
+    "id": 795,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los límites vecinos son distractores plausibles y se evita confundir la cobertura de amparo con la pertenencia a la sección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 (CE, Título I, Capítulo segundo, sección primera, arts. 15–29) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (CE, art. 14) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, art. 53.2) | BOE, CE título I, capítulo segundo, sección primera, arts. 15 a 29, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29 y BOE, CE art. 14, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14",
+    "revision1": "La primera sección empieza en el 15 y acaba en el 29. El 14, aunque cubierto por amparo, la precede. 11–29 añade otro capítulo y el 30–38 pertenece a la segunda sección.",
+    "revision2": "La sección primera comienza con vida e integridad y acaba con petición. El 14 queda antes de ella pese a gozar de amparo. Los artículos 30–38 forman la sección segunda y el arco desde el 11 mezcla capítulos.",
+    "huella": "64ae090180c08ff83279c752f48e6761709a07b0bbb44f99a2e5426ce1eed49f"
+  },
+  {
+    "id": 796,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las alternativas remiten a tramos próximos del mismo título y prueban ambos límites de la sección.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38 (CE, Título I, Capítulo segundo, sección segunda, arts. 30–38) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 (CE, art. 39) | BOE, CE título I, capítulo segundo, sección segunda, arts. 30 a 38, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38 y BOE, CE art. 39, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39",
+    "revision1": "La segunda sección abarca del 30 al 38. El 39 da comienzo a los principios rectores y 15–29 es la sección primera. El intervalo 31–40 omite el primer artículo y supera el final.",
+    "revision2": "La sección segunda se abre con el derecho y deber de defensa y termina con la libertad de empresa. Las opciones de 15–29 y 39–52 son intervalos vecinos y 31–40 omite el inicio e invade el capítulo posterior.",
+    "huella": "bb421078573e264b9cfdbe5a1a744778e5af5c32fe553aeb7096829fb6ee1ee0"
+  },
+  {
+    "id": 797,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los intervalos distinguen el capítulo de principios rectores de los derechos y las garantías próximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a52 (CE, Título I, Capítulo tercero, arts. 39–52) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, art. 53) | BOE, CE título I, capítulo tercero, arts. 39 a 52, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a39 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a52 y BOE, CE art. 53, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "revision1": "El capítulo tercero va del 39 al 52. El 53 abre las garantías, por lo que 39–55 prolonga indebidamente el capítulo y 53–55 reúne los capítulos siguientes. 30–38 es la sección anterior.",
+    "revision2": "Los principios rectores empiezan con protección de la familia y terminan con organizaciones profesionales. El 53 abre garantías y el 55 suspensión, así que los rangos que los incluyen rebasan el capítulo.",
+    "huella": "bde1bb255fe2c726299424110f90d8540c36a3b00584576ee83799cd7bd42d89"
+  },
+  {
+    "id": 798,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las parejas ofrecen artículos vecinos de forma homogénea.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (CE, Título I, Capítulo cuarto, arts. 53–54) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE, art. 55) | BOE, CE título I, capítulo cuarto, arts. 53 a 54, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 y BOE, CE art. 55, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55",
+    "revision1": "El 53 regula las garantías y el 54 al Defensor del Pueblo. El 52 pertenece a los principios rectores, el 55 a la suspensión de derechos y el 56 a la Corona.",
+    "revision2": "El capítulo de garantías abre con la tutela de derechos y finaliza con el Defensor del Pueblo. El 52 aún pertenece a principios rectores y 55 y 56 están en la suspensión y la Corona, respectivamente.",
+    "huella": "008e3318fc9559d0be979f3ba1e9283dad72beb1598b7c6abf52a933be31b797"
+  },
+  {
+    "id": 799,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones son artículos correlativos y se identifica un capítulo integrado por un único artículo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE, art. 55) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 (CE, art. 54) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 (CE, art. 56) | BOE, CE art. 55, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 y BOE, CE art. 54, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54 y BOE, CE art. 56, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56",
+    "revision1": "El 55 integra el Capítulo quinto y regula la suspensión. El 53 y el 54 pertenecen a garantías y el 56 inaugura el Título II.",
+    "revision2": "El capítulo quinto tiene un solo artículo, dedicado a la suspensión. Los artículos 53 y 54 pertenecen a garantías y el 56 está bajo el encabezado del título II.",
+    "huella": "b80f38002c0f89043799932a9b72beecf82487073d776494d7eff7c6bda3f068"
+  },
+  {
+    "id": 800,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las opciones rivalizan en los límites inmediatos o reproducen la extensión del título siguiente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65 (CE, Título II, De la Corona, arts. 56–65) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (CE, art. 66) | BOE, CE título II, arts. 56 a 65, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65 y BOE, CE art. 66, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66",
+    "revision1": "La Corona comienza en el 56 y acaba en el 65. Incluir el 55 o el 66 añade un artículo de otro título, y 66–96 corresponde a las Cortes.",
+    "revision2": "La Corona se abre con la posición constitucional del Rey y termina con la dotación y los miembros de su Casa. Incluir 55 incorpora suspensión y extenderse al 66 entra en las Cortes. El intervalo 66–96 corresponde ya al título III.",
+    "huella": "ff9ece4449c8e0e915bc3e2a5cf727b8d82233563fe752050f7ddcc19c8df350"
+  },
+  {
+    "id": 801,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro alternativas son extensiones próximas de la Constitución y los finales parciales son plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96 (CE, Título III, De las Cortes Generales, arts. 66–96) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 (CE, art. 97) | BOE, CE título III, arts. 66 a 96, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a96 y BOE, CE art. 97, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97",
+    "revision1": "El 66 inicia el título y el 96 cierra el capítulo de tratados. Empezar por el 68 omite los dos primeros artículos, acabar en el 91 omite otros preceptos de leyes y tratados, y 97–107 es el título siguiente.",
+    "revision2": "El artículo 66 abre el título presentando las Cortes y el 96 lo cierra dentro del capítulo de tratados. Empezar por el 68 dejaría fuera sus bases institucionales y terminar en 91 eliminaría referéndum y tratados.",
+    "huella": "6f57df709828054d6692047a6fe0c4ae7ee0dfd5961feac8a2b41b289796df9f"
+  },
+  {
+    "id": 802,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los rangos distinguen Gobierno y Administración de sus relaciones con las Cortes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107 (CE, Título IV, Del Gobierno y de la Administración, arts. 97–107) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 (CE, art. 108) | BOE, CE título IV, arts. 97 a 107, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107 y BOE, CE art. 108, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108",
+    "revision1": "El título va del artículo 97 al 107. 108–116 cubre relaciones con las Cortes y 97–116 une ambos títulos. Comenzar en el 90 añade preceptos del título anterior.",
+    "revision2": "El Gobierno aparece ya en el 97 y el Consejo de Estado cierra el título en el 107. A partir del 108 se regulan las relaciones con las Cortes, y comenzar en 90 incorpora materias del título tercero.",
+    "huella": "6579aff784ed5abcee0e2df0a6edda93267d6355e2f98ff938da2fa299283002"
+  },
+  {
+    "id": 803,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Todos los intervalos son plausibles y se contrastan los títulos vecinos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, Título V, De las relaciones entre el Gobierno y las Cortes Generales, arts. 108–116) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (CE, art. 117) | BOE, CE título V, arts. 108 a 116, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 y BOE, CE art. 117, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117",
+    "revision1": "El 108 abre el Título V y el 116 lo cierra. 117–127 es Poder Judicial, mientras que 97–107 regula Gobierno y Administración. 108–127 suma el título judicial.",
+    "revision2": "La responsabilidad política ante el Congreso en el 108 abre este título, que termina con los estados del 116. El 117 inicia el Poder Judicial y 97–107 son normas del título IV.",
+    "huella": "86c6c17a4d8d3aa1fc8284c3661fecc0f9493bf345fe1f9f52af04e098e22fb3"
+  },
+  {
+    "id": 804,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se combinan límites exactos con el título contiguo y errores de inicio o cierre.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a127 (CE, Título VI, Del Poder Judicial, arts. 117–127) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a128 (CE, art. 128) | BOE, CE título VI, arts. 117 a 127, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a127 y BOE, CE art. 128, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a128",
+    "revision1": "El 117 inaugura el Poder Judicial y el 127 termina el título. 116–127 incorpora el último artículo del título anterior, 117–136 une dos títulos y 128–136 es Economía y Hacienda.",
+    "revision2": "La justicia se enuncia en el 117 y el 127 contiene incompatibilidades y asociación profesional. El 116 todavía pertenece a las relaciones Gobierno-Cortes y los rangos que alcanzan 136 incluyen Economía y Hacienda.",
+    "huella": "eb4031678165b074baecb368c29eee1c8d98690dcb3841f9e7781d3da4390b0a"
+  },
+  {
+    "id": 805,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los distractores usan los límites de los títulos colindantes y rangos de formato idéntico.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a128 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136 (CE, Título VII, Economía y Hacienda, arts. 128–136) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 (CE, art. 137) | BOE, CE título VII, arts. 128 a 136, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a128 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136 y BOE, CE art. 137, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
+    "revision1": "Los artículos 128 a 136 integran Economía y Hacienda, con el Tribunal de Cuentas al final. El 127 cierra el Poder Judicial y el 137 inicia la organización territorial.",
+    "revision2": "El 128 inicia Economía y Hacienda con la subordinación de la riqueza al interés general. El Tribunal de Cuentas del 136 cierra el título. 127 y 137 se sitúan en títulos distintos y 137–158 es el intervalo territorial.",
+    "huella": "dd86aa2d8ddeb796d0ccd7a50ee055f9d0a5d3e9891a37a0678fa3df7f9fdf57"
+  },
+  {
+    "id": 806,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Se prueban el inicio de principios generales y el final del capítulo autonómico frente al inicio del Tribunal Constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a158 (CE, Título VIII, De la Organización Territorial del Estado, arts. 137–158) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, art. 159) | BOE, CE título VIII, arts. 137 a 158, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a158 y BOE, CE art. 159, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159",
+    "revision1": "El Título VIII va del 137 al 158. 138–155 omite el inicio y los últimos preceptos, y el 159 abre el título del Tribunal Constitucional, que se extiende hasta el 165.",
+    "revision2": "El 137 introduce los entes territoriales y el 158 cierra el título con los recursos de solidaridad y asignación autonómica. El 159 ya presenta la composición del Tribunal Constitucional. Empezar en 138 excluiría la norma general de organización.",
+    "huella": "ede24164cd3a86e6eb496e4138a3e05a813e57ef05a02909d4fed81926ae31d3"
+  },
+  {
+    "id": 807,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro intervalos son próximos e incluyen la frontera con la reforma constitucional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a165 (CE, Título IX, Del Tribunal Constitucional, arts. 159–165) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 (CE, art. 166) | BOE, CE título IX, arts. 159 a 165, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a165 y BOE, CE art. 166, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166",
+    "revision1": "El 159 abre el título del Tribunal Constitucional y el 165 lo cierra. 159–169 incorpora la reforma, 160–166 altera ambos límites y 158–165 incluye el último artículo territorial.",
+    "revision2": "La composición del Tribunal abre el título en el 159, y el 165 remite su desarrollo a una ley orgánica. 158 aún trata financiación autonómica y 166 traslada ya a la reforma constitucional.",
+    "huella": "c2d71d0eec65ac0e4bb5c56af00d60fa9959e68aa6a31a3ca8020fc348875f77"
+  },
+  {
+    "id": 808,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Todas las opciones comparten el final e invitan a distinguir dónde comienza la reforma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (CE, Título X, De la reforma constitucional, arts. 166–169) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a165 (CE, art. 165) | BOE, CE título X, arts. 166 a 169, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 y BOE, CE art. 165, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a165",
+    "revision1": "La reforma comienza con la iniciativa del 166 y termina en el 169. Empezar en el 167 omite la iniciativa, y los inicios en 159 o 165 incorporan artículos del Tribunal Constitucional.",
+    "revision2": "La iniciativa del artículo 166 forma parte del título de la reforma. Empezar por 167 la omite y empezar por 165 o 159 añade preceptos del Tribunal Constitucional. El 169 cierra el articulado.",
+    "huella": "054e103dad3ee5912c19b0d45adb252a9cbfc9009b9252192d4ba41eb40a82f2"
+  },
+  {
+    "id": 809,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los otros títulos son reales y pertenecen a materias institucionales distintas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169 (CE, Título X, De la reforma constitucional, arts. 166–169), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (CE, art. 66), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 (CE, art. 137) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159 (CE, art. 159) | BOE, CE título X, de la reforma constitucional, arts. 166 a 169, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166 y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169",
+    "revision1": "La reforma se recoge en el Título X. El III trata las Cortes, el VIII la organización territorial y el IX el Tribunal Constitucional.",
+    "revision2": "La reforma tiene título propio, con iniciativa, dos vías y límite temporal. El título IX contiene el Tribunal Constitucional, el VIII la organización territorial y el III las Cortes, aunque estas intervengan en la reforma.",
+    "huella": "3dfe524fd2153e4cb27c414681fdaec91f72bd7b35a553a6c91f24827eacc745"
+  },
+  {
+    "id": 811,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Los cuatro sujetos tienen una relación plausible con el Estado y se distingue titularidad de representación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (CE, art. 1.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (CE, art. 66.1) | BOE, CE art. 1.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 y BOE, CE art. 66.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66",
+    "revision1": "El artículo 1.2 atribuye la soberanía nacional al pueblo español. Las Cortes representan al pueblo, pero no son su titular. Ni el Congreso ni el Estado completan el texto.",
+    "revision2": "La soberanía reside en el pueblo español. Las Cortes representan al pueblo pero esa atribución no se confunde con que sean titulares de la soberanía. Estado y Congreso son por ello distractores distintos.",
+    "huella": "14c8b4d8a33a07984b5bfe106b80f7b3fc0e259944882d8d7947527e9d5c6714"
+  },
+  {
+    "id": 812,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen fórmulas extravagantes por modalidades constitucionales plausibles manteniendo una opción republicana.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 (CE, art. 1.3) | BOE, CE art. 1.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1 y BOE, CE art. 1.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1",
+    "revision1": "El apartado 3 denomina la forma política Monarquía parlamentaria. La denominación constitucional no es monarquía representativa, monarquía constitucional a secas ni república parlamentaria.",
+    "revision2": "La forma política recibe la denominación Monarquía parlamentaria. La república cambia la jefatura del Estado y los adjetivos federal y presidencial alteran una fórmula que la Constitución enuncia de modo literal.",
+    "huella": "efa9aa35e78d5a55a51cd5da3ed329a96ba2db6a818263c02d2e4cc4f62d497d"
+  },
+  {
+    "id": 813,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen afirmaciones incompatibles con principios constitucionales básicos por reglas reales formuladas en otros artículos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9 (CE, art. 9.3), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103 (CE, art. 103.1), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (CE, art. 117.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108 (CE, art. 108) | BOE, CE art. 9.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+    "revision1": "La interdicción de la arbitrariedad de los poderes públicos figura en el 9.3. La objetividad de la Administración, la independencia judicial y la responsabilidad solidaria del Gobierno tienen otros enunciados constitucionales.",
+    "revision2": "La interdicción de la arbitrariedad limita a todos los poderes públicos. No aparecen en la relación la primacía genérica de órdenes ministeriales, la prioridad de toda norma posterior ni la subordinación judicial. Los tres extremos pueden descartarse sin recordar la redacción.",
+    "huella": "9e23d6a51a90698154eaa512287ee95da0f6c3605274abdb05f69a0fb34d699a"
+  },
+  {
+    "id": 814,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas completan la frase con ámbitos de igualdad plausibles y retirando expresiones que se descartan por estilo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 (CE, art. 14) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, art. 53.2) | BOE, CE art. 14, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14 y BOE, CE art. 53.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "revision1": "La expresión literal es igualdad ante la ley. La aplicación de esta garantía por los poderes públicos y su relación con el ejercicio de derechos no alteran las palabras del artículo.",
+    "revision2": "El inicio exacto es «iguales ante la ley». La igualdad ante reglamentos exclusivamente restringe la garantía, la identidad de todos los derechos no es la fórmula y las instituciones extranjeras no forman parte del enunciado.",
+    "huella": "04991fe9c01258e58212863a7045f145948813bdce55b16564b239d4d165c030"
+  },
+  {
+    "id": 815,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro expresiones mantienen la forma de derecho y se relacionan con el ámbito educativo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 (CE, art. 27.1 y 3) | BOE, CE art. 27.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27",
+    "revision1": "La primera frase reconoce el derecho a la educación. La libertad de enseñanza aparece en la segunda frase y la formación religiosa y moral conforme a las convicciones de los padres en el apartado 3. La elección de centro no completa la primera frase.",
+    "revision2": "La primera frase termina con el derecho a la educación y la segunda introduce libertad de enseñanza. Petición, tutela y libertad sindical son garantías constitucionales reales que aparecen en otros artículos.",
+    "huella": "4608062e02e063b4269728e508cfcddf6171ee1e825c8f6a6a931b0cd27ff2c5"
+  },
+  {
+    "id": 816,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan cuatro libertades reconocibles y se introduce la libertad de cátedra como distractor cercano al ámbito docente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27 (CE, arts. 27.1 y 27.6) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20 (CE, arts. 20.1.a y c)",
+    "revision1": "La segunda frase del 27.1 reconoce la libertad de enseñanza. El 27.6 reconoce la creación de centros docentes y el 20.1 regula la expresión y la libertad de cátedra.",
+    "revision2": "La segunda frase reconoce libertad de enseñanza. Empresa y establecimiento tratan otras libertades, y «libertad académica de los padres» no es un término constitucional. El artículo distingue la enseñanza de la formación de los hijos según convicciones familiares.",
+    "huella": "364b3ceff319b8ebb65f60b217fc0a970190cf349d09dcfc352b05189e4b0f92"
+  },
+  {
+    "id": 817,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ofrecen cuatro adjetivos breves como formas de representación, sin una precisión exclusiva en un distractor.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 (CE, art. 69.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66 (CE, art. 66.1) | BOE, CE art. 69.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69 y BOE, CE art. 66.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66",
+    "revision1": "El Senado se define como Cámara de representación territorial. Popular describe la representación conjunta de las Cortes en los términos del art. 66.1. La provincia y la comunidad autónoma intervienen en la composición, pero no son el adjetivo del 69.1.",
+    "revision2": "El calificativo literal es territorial. La representación del pueblo corresponde a las Cortes Generales en conjunto. Provincia es una circunscripción del Senado, pero no sustituye la palabra usada en la definición constitucional.",
+    "huella": "76da7c51f15bc72b3f0b98f69596f6926fcd305a4e609adfce2711740c3a6b95"
+  },
+  {
+    "id": 818,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se expresan las alternativas con umbrales parlamentarios del mismo formato y para una sola Cámara.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (CE, art. 81.2) | BOE, CE art. 81.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81",
+    "revision1": "La fórmula del artículo es mayoría absoluta del Congreso en la votación final de conjunto. El Senado no la sustituye y la mayoría simple o de tres quintos del Congreso no reproduce el requisito.",
+    "revision2": "La mayoría absoluta se exige al Congreso en la votación final del conjunto, tanto para aprobar como para modificar o derogar. Las otras opciones enseñan la diferencia de Cámara o de umbral.",
+    "huella": "ab9adbccaad143363d2e43e0a0e87864aba3bdad513134b46680801b8809a038"
+  },
+  {
+    "id": 819,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores pasan a formular tipos de necesidad en lugar de mezclar la habilitación con una intervención del Senado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (CE, art. 86.1) | BOE, CE art. 86.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86",
+    "revision1": "La fórmula constitucional une extraordinaria y urgente mediante la conjunción y. El carácter grave o imprevisible por sí solo no reproduce la fórmula y la conjunción o cambia su sentido.",
+    "revision2": "La conjunción y exige que concurran extraordinaria y urgente necesidad. La alternativa con o invierte ese sentido, mientras que la necesidad ordinaria y la intervención del Senado no forman parte de la expresión.",
+    "huella": "5d8d46238526a7c85ce77debdb270d960eb75809072c78c009eaa05497101d46"
+  },
+  {
+    "id": 820,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan cuatro sustantivos que podrían describir el modo de servir a los intereses generales, sin una opción manifiestamente contraria al servicio público.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103 (CE, art. 103.1) | BOE, CE art. 103.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103",
+    "revision1": "El artículo 103.1 emplea objetividad para describir cómo se sirven los intereses generales. Eficacia y coordinación se mencionan como principios de actuación en el mismo apartado.",
+    "revision2": "La frase utiliza objetividad. Eficacia y coordinación se mencionan inmediatamente después como principios de actuación y serían opciones próximas. Arbitrariedad y autonomía judicial se descartan con conocimientos generales sin recordar la literalidad.",
+    "huella": "00e0077508d5ae8fe055623036ab10a0ca688339a42263899f04d91bf95c8329"
+  },
+  {
+    "id": 821,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retira la aclaración exclusiva de una opción para presentar cuatro titulares de forma paralela.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117 (CE, art. 117.1) | BOE, CE art. 117.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117",
+    "revision1": "La justicia emana del pueblo y se administra en nombre del Rey. La segunda función no atribuye la fuente de la justicia al Rey, y tampoco se atribuye al Gobierno o al Congreso.",
+    "revision2": "El artículo distingue el origen popular de la justicia de su administración en nombre del Rey por jueces y magistrados. Rey es un distractor cercano si se confunden ambos incisos. Congreso y Gobierno no son el sujeto de la frase.",
+    "huella": "31f3c0e98580b3ba28c283a6ca516cf1acf9720ce463cf19fea383c4f1418607"
+  },
+  {
+    "id": 822,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones continúan el enunciado con denominaciones territoriales de extensión y forma semejantes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137 (CE, art. 137) | BOE, CE art. 137, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137",
+    "revision1": "El artículo enumera municipios, provincias y comunidades autónomas que se constituyan. Las ciudades autónomas, las comarcas y las áreas metropolitanas no son la tercera categoría de esa enumeración.",
+    "revision2": "El tercer nivel de la enumeración son las comunidades autónomas que se constituyan. Las provincias ya figuran en la frase y las delegaciones del Gobierno son órganos, no ese nivel territorial. El enunciado revela por repetición que una de las opciones es incorrecta.",
+    "huella": "7bef48835d5ba91204349e88f55e7269470d995661517e239f85827afebf61f3"
+  },
+  {
+    "id": 823,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cambian dos distractores incompatibles con «mayoría de» por fracciones que encajan en el enunciado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 (CE, art. 167.1 y 2) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168 (CE, art. 168.1) | BOE, CE art. 167.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 y BOE, CE art. 167.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167 y BOE, CE art. 168, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168",
+    "revision1": "La regla ordinaria es tres quintos de cada Cámara. Dos tercios es una mayoría que figura en el procedimiento agravado y en la vía alternativa del 167.2. Dos quintos y tres cuartos no completan el 167.1.",
+    "revision2": "La regla inicial es tres quintos en cada Cámara. Dos tercios es un umbral de otros supuestos y la mayoría absoluta senatorial puede servir en la vía alternativa. Las opciones que incluyen la palabra mayoría no completan gramaticalmente una frase que ya dice «una mayoría de».",
+    "huella": "cb8c89f549918a0f33dcd67e9a138d2ebc494168179186718347524264f42596"
+  },
+  {
+    "id": 849,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro respuestas comparan el ámbito de secciones y artículos y se elimina una opción mucho más genérica que el resto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, art. 53.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30 (CE, art. 30.2) | BOE, CE art. 53.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 y BOE, CE art. 30.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30",
+    "revision1": "El amparo cubre el art. 14, la sección primera del capítulo II y la objeción de conciencia. No se extiende a la sección segunda íntegra ni se excluyen la igualdad o la objeción.",
+    "revision2": "La cobertura comprende igualdad, los derechos de la sección primera y la objeción de conciencia al servicio militar. La sección segunda en su conjunto y los principios rectores amplían indebidamente el alcance. Excluir el art. 14 también lo reduce de forma incorrecta.",
+    "huella": "057099edace1e45c0a1805993b1d8488c4cbf7b6c7c85dd94e351f1471c0d1bb"
+  },
+  {
+    "id": 850,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula un supuesto ante un tribunal ordinario y las alternativas contrastan condiciones de aplicabilidad plausibles.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 (CE, art. 53.2 y 3) | BOE, CE art. 53.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53",
+    "revision1": "Los principios pueden alegarse en los términos de las leyes de desarrollo. Ni la invocación constitucional directa sin ley, ni un reglamento autónomo, ni la interposición previa de amparo sustituyen ese régimen.",
+    "revision2": "Los principios rectores informan legislación, práctica judicial y actuación pública. Su alegación en la vía ordinaria se rige por las leyes de desarrollo. Ni permiso del Supremo, ni exclusión absoluta, ni amparo directo constituyen ese régimen.",
+    "huella": "29c40614f24e3eb0b3402c4d8d1bb89edeae908c6f8888f25488661ef3110d71"
+  },
+  {
+    "id": 851,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se circunscriben las opciones a los tres estados previstos y se unifica la puntuación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 (CE, art. 55.1) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116 (CE, art. 116.2 a 4) | BOE, CE art. 55.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55 y BOE, CE art. 116.3, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116",
+    "revision1": "El art. 55.1 menciona excepción y sitio como contextos de suspensión general de los derechos enumerados. Alarma queda fuera. La excepción específica del 17.3 no elimina del precepto el estado de excepción.",
+    "revision2": "El 55.1 admite suspensiones limitadas en excepción y sitio, con la salvedad de las garantías del detenido durante excepción. Alarma no habilita suspensión. La clave es la única con punto y la opción conjunta no tiene forma de estado singular.",
+    "huella": "d3d00ef039c4475097074767a15aca5073b7e7ce7f3ca8443bce58bba3430e4e"
+  },
+  {
+    "id": 852,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el caso de reforma de una ley orgánica, con las cuatro mayorías próximas en la misma forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81 (CE, art. 81.2) | BOE, CE art. 81.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81",
+    "revision1": "La modificación de una ley orgánica exige mayoría absoluta del Congreso en la votación final del conjunto. La exigencia no se reduce a mayoría simple ni se eleva a tres quintos o dos tercios.",
+    "revision2": "En la votación final de conjunto, el Congreso debe alcanzar mayoría absoluta. Simple, dos tercios y tres quintos figuran en contextos distintos y tienen la misma presentación. La regla se aplica también a modificación y derogación.",
+    "huella": "cb63b4c54d5f0fcdf3783c4372979cdb3d68efe6b1c570a0b918d180bb4fbb6b"
+  },
+  {
+    "id": 853,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la distinción a un supuesto de delegación y se comparan tres mecanismos legislativos reales y un delegado distinto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (CE, art. 82.1, 2 y 4), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75 (CE, art. 75.2) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (CE, art. 150.2) | BOE, CE art. 82.1, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 y BOE, CE art. 82.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 y BOE, CE art. 82.4, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82",
+    "revision1": "La formación de un texto articulado por el Gobierno requiere ley de bases. Una ley de refundición cumple un objeto distinto, la transferencia orgánica se refiere a competencias hacia comunidades autónomas y el traslado de aprobación a una comisión no delega en el Gobierno.",
+    "revision2": "La ley de bases establece objeto, alcance, principios y criterios para formar un texto articulado. La ley ordinaria de refundición está reservada al otro objeto de delegación. Orden y real decreto reglamentario son normas del Gobierno y no confieren por sí mismos delegación legislativa.",
+    "huella": "aa9fdf2657252f838fa237550482db23921f4b1264ee37f0211ed52dce98057c"
+  },
+  {
+    "id": 854,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen instrumentos manifiestamente ajenos por mecanismos legislativos plausibles y se quita la pista de «necesariamente».",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 (CE, art. 82.2 y 5), https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86 (CE, art. 86.1 y 2) y https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150 (CE, art. 150.2) | BOE, CE art. 82.2, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82 y BOE, CE art. 82.5, https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82",
+    "revision1": "La autorización para refundir varios textos en uno solo se otorga por ley ordinaria, que fija el alcance de la refundición. La ley de bases se reserva a textos articulados y ni la ley orgánica de transferencia ni la convalidación de un decreto-ley cumplen la función.",
+    "revision2": "La refundición en una norma única requiere ley ordinaria de delegación. La ley de bases corresponde a formar un texto articulado. Orden ministerial y dictamen o acuerdo consultivo no habilitan la delegación.",
+    "huella": "8879f6e49553d34785c18c3bf30db716ddb08b058db5406c3a36cef77fafd255"
+  }
+]
