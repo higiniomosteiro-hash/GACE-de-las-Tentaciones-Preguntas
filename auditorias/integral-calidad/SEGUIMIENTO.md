@@ -2,15 +2,17 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3092 de 4104** preguntas activas. Se han aprobado **2976**, bloqueado **116** y reescrito **2688**. Quedan **1012** sin doble revisión consolidada.
+Doble revisión consolidada de **3132 de 4104** preguntas activas. Se han aprobado **3013**, bloqueado **119** y reescrito **2725**. Quedan **972** sin doble revisión consolidada.
 
-El registro contiene **82 lotes consolidados**. El último según la cola es el **082**, hasta el ID **2777**.
+El registro contiene **83 lotes consolidados**. El último según la cola es el **083**, hasta el ID **3540**.
 
-El primer lote pendiente de consolidación es el **083** (Contratos del Sector Público, Tema 1 · Especial · ¿Quién es quién en el sector público?) y comienza en el ID **3501**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **084** (Contratos del Sector Público, Tema 1 · Especial · ¿Quién es quién en el sector público?) y comienza en el ID **3541**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
 En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apartado vigente de la LCSP. El campo protegido `reference` mantiene la cita original.
+
+El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 3536–3565, 3566–3587 y 3588–3607. En esos 107 IDs la posición de la clave repite el ciclo 4, 3, 2, 1. El patrón permite anticipar respuestas al recorrer el banco en su orden original. El encargo exige conservar tanto el orden como el literal y la posición de las claves. Si se autoriza una actuación posterior, puede evaluarse un orden de presentación aleatorio que mantenga los identificadores y el progreso almacenado.
 
 
 ## Cobertura por tema
@@ -30,7 +32,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 | Gestión Financiera · Tema 2 · Ciclo presupuestario y Presupuestos Generales del Estado | 268 | 254 | 14 | 0 | 253 |
 | Organización del Estado · Tema 1 · Constitución: estructura, contenido y reforma | 240 | 233 | 7 | 0 | 222 |
 | Derecho Administrativo · Tema 2 · La ley · MAIN y elaboración de normas | 100 | 96 | 4 | 0 | 93 |
-| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 0 | 0 | 107 | 0 |
+| Contratos del Sector Público · Tema 1 · Especial · ¿Quién es quién en el sector público? | 107 | 37 | 3 | 67 | 37 |
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 0 | 0 | 115 | 0 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 0 | 0 | 70 | 0 |
 | Identifica el artículo · Gestión financiera | 62 | 0 | 0 | 62 | 0 |
@@ -124,6 +126,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 - [080](resultados/080.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 2678, 2679, 2681, 2682, 2683, 2684, 2685, 2686, 2687, 2688, 2689, 2690, 2691, 2692, 2693, 2694, 2695, 2696, 2697, 2701, 2702, 2703, 2704, 2705, 2706, 2707, 2709, 2710, 2711, 2712, 2713, 2714, 2715, 2716, 2717.
 - [081](resultados/081.json) · 39 aprobadas, 1 bloqueadas, 39 reescritas. IDs reescritos 2718, 2719, 2720, 2721, 2722, 2723, 2724, 2725, 2726, 2727, 2728, 2729, 2730, 2731, 2732, 2733, 2734, 2735, 2736, 2737, 2738, 2739, 2741, 2742, 2743, 2744, 2745, 2746, 2747, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756, 2757.
 - [082](resultados/082.json) · 19 aprobadas, 1 bloqueadas, 19 reescritas. IDs reescritos 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2767, 2768, 2769, 2770, 2771, 2772, 2773, 2774, 2775, 2776, 2777.
+- [083](resultados/083.json) · 37 aprobadas, 3 bloqueadas, 37 reescritas. IDs reescritos 3501, 3502, 3503, 3504, 3505, 3506, 3507, 3508, 3509, 3510, 3511, 3512, 3513, 3514, 3515, 3516, 3517, 3518, 3519, 3520, 3521, 3522, 3523, 3524, 3525, 3526, 3527, 3528, 3529, 3530, 3531, 3534, 3536, 3537, 3538, 3539, 3540.
 
 ## Preguntas bloqueadas
 
@@ -243,6 +246,9 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 - ID 2700. El art. 26.5 reserva el plazo de un mes al informe preceptivo que se solicita a un órgano u organismo dotado de especial independencia o autonomía. El enunciado no precisa esa naturaleza ni delimita el procedimiento aplicable, por lo que también permite considerar la regla general de diez días del art. 80.2 de la Ley 39/2015. Propuesta: «Según el artículo 26.5 de la Ley del Gobierno, ¿en qué plazo se emite un informe preceptivo que se solicita a un órgano u organismo dotado de especial independencia o autonomía si ninguna norma establece uno distinto?». Conservar la clave literal «1 mes» y su posición. [Lote 080](resultados/080.json)
 - ID 2740. La respuesta literal dice que el escaso impacto puede «justificar la consulta» aunque el artículo 26.2.c permite justificar su omisión. En el caso se han omitido dos trámites y ninguna alternativa expresa correctamente que esa causa solo permite motivar la dispensa de consulta. Propuesta de resolución separada del encargo: sustituir en la respuesta «justificar la consulta» por «justificar la omisión de la consulta previa», conservando el índice, y precisar que no se han acreditado razones graves de interés público ni una exclusión del artículo 26.6. [Lote 081](resultados/081.json)
 - ID 2766. El distractor «El Consejo de Ministros puede imponer el plazo reducido sin acuerdo formal adicional» admite que, siendo competente el Consejo, basta documentar el acuerdo específico dentro del acuerdo de urgencia, como dispone la ley. Esa lectura lo hace compatible con la clave. Propuesta conservando clave e índice: sustituir ese distractor por «Aplicar el plazo reducido por la mera urgencia, sin adoptar el acuerdo específico requerido». Explicar que el órgano competente adopta el acuerdo y que, si es el Consejo de Ministros, lo hace constar en el acuerdo de urgencia. [Lote 082](resultados/082.json)
+- ID 3532. El enunciado afirma fines no mercantiles y que el consorcio está «controlado», sin precisar que los fines tampoco son industriales ni que el control se ejerce sobre la gestión. Sin cumplir 3.3.d también cabe la opción de sector público sin poder adjudicador. Propuesta: especificar personalidad propia, vinculación administrativa, creación para necesidades de interés general sin carácter industrial ni mercantil, control de la gestión por un poder adjudicador y que el Sistema Europeo de Cuentas no lo considera productor de mercado. Conservar la clave y su índice. [Lote 083](resultados/083.json)
+- ID 3533. El supuesto excluye fines comerciales, pero aún admite fines industriales. La expresión «dirección designada» tampoco especifica la mayoría de nombramientos en un órgano de administración, dirección o vigilancia ni establece que se controle su gestión. Propuesta: precisar que el consorcio tiene personalidad propia y se creó para atender necesidades de interés general sin carácter industrial ni mercantil, que la diputación nombra a más de la mitad del órgano de dirección y que el SEC no lo considera productor de mercado. Mantener el literal y el índice de la clave. [Lote 083](resultados/083.json)
+- ID 3535. «Fines generales no mercantiles» no excluye que la entidad se haya creado para necesidades de carácter industrial y «controlado» no identifica control de su gestión. El distractor de sector público sin poder adjudicador sigue siendo posible. Propuesta: especificar personalidad propia, necesidades de interés general carentes de carácter industrial y mercantil, control efectivo de la gestión por las dos Administraciones y clasificación como productor no de mercado por el SEC. Conservar clave literal y posición. [Lote 083](resultados/083.json)
 
 ## Fuentes consultadas
 
@@ -259,7 +265,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [tramitacion-pge](<https://blog.congreso.es/tramitacion-pge/>) · 4 preguntas.
 - [estructura-y-contenidos-de-la-constitucion-espanola](<https://blogs.uned.es/derechoyconstitucion/estructura-y-contenidos-de-la-constitucion-espanola/>) · 4 preguntas.
 - [PUB-DH-2020-184.pdf](<https://boe.es/biblioteca_juridica/pdf/PUB-DH-2020-184.pdf>) · 1 pregunta.
+- [BOE-A-2013-11935](<https://boe.es/buscar/act.php?id=BOE-A-2013-11935>) · 1 pregunta.
 - [BOE-A-2019-18748](<https://boe.es/buscar/act.php?id=BOE-A-2019-18748>) · 1 pregunta.
+- [BOE-A-1995-15075](<https://boe.es/buscar/doc.php?id=BOE-A-1995-15075>) · 1 pregunta.
 - [BOE-A-2020-1651](<https://boe.es/buscar/doc.php?id=BOE-A-2020-1651>) · 3 preguntas.
 - [BOE-A-2023-25764](<https://boe.es/buscar/doc.php?id=BOE-A-2023-25764>) · 6 preguntas.
 - [BOE-A-1978-27525](<https://boe.es/diario_boe/txt.php?id=BOE-A-1978-27525>) · 3 preguntas.
@@ -396,6 +404,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:52009DC0699](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52009DC0699>) · 1 pregunta.
 - [EUR-Lex, CELEX:52020XG0131(01)](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52020XG0131%2801%29>) · 2 preguntas.
 - [EUR-Lex, CELEX:62003CJ0208](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62003CJ0208>) · 1 pregunta.
+- [EUR-Lex, CELEX:62006CJ0393](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62006CJ0393>) · 3 preguntas.
 - [EUR-Lex, CELEX:62024CA0418](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CA0418>) · 1 pregunta.
 - [EUR-Lex, CELEX:62024CJ0418](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62024CJ0418>) · 3 preguntas.
 - [EUR-Lex, ecli:ECLI:EU:C:2010:642](<https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=ecli%3AECLI%3AEU%3AC%3A2010%3A642>) · 6 preguntas.
@@ -407,6 +416,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [EUR-Lex, CELEX:62022CJ0266](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0266>) · 4 preguntas.
 - [EUR-Lex, CELEX:62022CJ0652](<https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A62022CJ0652>) · 4 preguntas.
 - [EUR-Lex, CELEX:02013R0549-20250901](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02013R0549-20250901>) · 1 pregunta.
+- [EUR-Lex, CELEX:02014L0024-20240101](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02014L0024-20240101>) · 6 preguntas.
 - [EUR-Lex, CELEX:11992M/TXT](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11992M%2FTXT>) · 2 preguntas.
 - [EUR-Lex, CELEX:11994N/TTE/00](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00>) · 1 pregunta.
 - [EUR-Lex, CELEX:32011D0167](<https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167>) · 2 preguntas.
@@ -484,6 +494,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1985-11672](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672>) · 11 preguntas.
 - [BOE-A-1985-12666](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666>) · 4 preguntas.
 - [BOE-A-1985-23210](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-23210>) · 3 preguntas.
+- [BOE-A-1985-5392](<https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392>) · 9 preguntas.
 - [BOE-A-1986-18101](<https://www.boe.es/buscar/act.php?id=BOE-A-1986-18101>) · 4 preguntas.
 - [BOE-A-1988-8678](<https://www.boe.es/buscar/act.php?id=BOE-A-1988-8678>) · 1 pregunta.
 - [BOE-A-1989-10767](<https://www.boe.es/buscar/act.php?id=BOE-A-1989-10767>) · 1 pregunta.
@@ -506,16 +517,22 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2008-13033](<https://www.boe.es/buscar/act.php?id=BOE-A-2008-13033>) · 1 pregunta.
 - [BOE-A-2009-17242](<https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242>) · 1 pregunta.
 - [BOE-A-2011-15936](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936>) · 3 preguntas.
+- [BOE-A-2011-8282](<https://www.boe.es/buscar/act.php?id=BOE-A-2011-8282>) · 1 pregunta.
 - [BOE-A-2012-5730](<https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730>) · 116 preguntas.
 - [BOE-A-2013-12887](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887>) · 3 preguntas.
+- [BOE-A-2013-13756](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-13756>) · 1 pregunta.
+- [BOE-A-2013-5940](<https://www.boe.es/buscar/act.php?id=BOE-A-2013-5940>) · 1 pregunta.
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
+- [BOE-A-2014-3372](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-3372>) · 1 pregunta.
 - [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
 - [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 26 preguntas.
-- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 34 preguntas.
-- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 6 preguntas.
+- [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 43 preguntas.
+- [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
+- [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 9 preguntas.
 - [BOE-A-2016-11054](<https://www.boe.es/buscar/act.php?id=BOE-A-2016-11054>) · 1 pregunta.
-- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 635 preguntas.
+- [BOE-A-2017-12902](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902>) · 675 preguntas.
 - [BOE-A-2017-13065](<https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065>) · 15 preguntas.
+- [BOE-A-2018-16673](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673>) · 1 pregunta.
 - [BOE-A-2018-50](<https://www.boe.es/buscar/act.php?id=BOE-A-2018-50>) · 17 preguntas.
 - [BOE-A-2020-7794](<https://www.boe.es/buscar/act.php?id=BOE-A-2020-7794>) · 1 pregunta.
 - [BOE-A-2021-21885](<https://www.boe.es/buscar/act.php?id=BOE-A-2021-21885>) · 1 pregunta.
@@ -591,10 +608,12 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2023-26452](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26452>) · 2 preguntas.
 - [BOE-A-2024-665](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-665>) · 1 pregunta.
 - [BOE-A-2024-8609](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609>) · 1 pregunta.
+- [BOE-A-2025-12282](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-12282>) · 1 pregunta.
 - [BOE-A-2025-15844](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-15844>) · 2 preguntas.
 - [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
 - [BOE-A-2025-26605](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605>) · 33 preguntas.
 - [BOE-A-2026-14329](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329>) · 1 pregunta.
+- [BOE-A-2026-5715](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5715>) · 1 pregunta.
 - [BOE-T-1981-4525](<https://www.boe.es/buscar/doc.php?id=BOE-T-1981-4525>) · 1 pregunta.
 - [BOE-T-1982-16307](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-16307>) · 1 pregunta.
 - [BOE-T-1982-4748](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-4748>) · 1 pregunta.
@@ -606,6 +625,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-T-2005-111](<https://www.boe.es/buscar/doc.php?id=BOE-T-2005-111>) · 1 pregunta.
 - [BOE-T-2008-638](<https://www.boe.es/buscar/doc.php?id=BOE-T-2008-638>) · 2 preguntas.
 - [CE-D-2015-1116](<https://www.boe.es/buscar/doc.php?id=CE-D-2015-1116>) · 2 preguntas.
+- [CE-D-2019-195](<https://www.boe.es/buscar/doc.php?id=CE-D-2019-195>) · 1 pregunta.
 - [DOUE-L-1988-81332](<https://www.boe.es/buscar/doc.php?id=DOUE-L-1988-81332>) · 1 pregunta.
 - [DOUE-L-2008-80475](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2008-80475>) · 1 pregunta.
 - [DOUE-L-2011-80736](<https://www.boe.es/buscar/doc.php?id=DOUE-L-2011-80736>) · 1 pregunta.
@@ -676,6 +696,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [35267rcec01237.pdf](<https://www.cepc.gob.es/sites/default/files/2021-12/35267rcec01237.pdf>) · 1 pregunta.
 - [3822906mateos-y-de-cabo.html](<https://www.cepc.gob.es/sites/default/files/2021-12/3822906mateos-y-de-cabo.html>) · 1 pregunta.
 - [40077redc12705fernandez-sanchez.html](<https://www.cepc.gob.es/sites/default/files/2023-04/40077redc12705fernandez-sanchez.html>) · 1 pregunta.
+- [2024_Cuentas anuales.pdf](<https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/2024_Cuentas%20anuales.pdf>) · 1 pregunta.
 - [count-richard-n.-coudenhove-kalergi-and-the-council-of-europe](<https://www.coe.int/en/web/documents-records-archives-information/count-richard-n.-coudenhove-kalergi-and-the-council-of-europe>) · 1 pregunta.
 - [timeline-1948](<https://www.coe.int/en/web/documents-records-archives-information/timeline-1948>) · 2 preguntas.
 - [busqueda-de-iniciativas](<https://www.congreso.es/ca/busqueda-de-iniciativas?_iniciativas_id=100%2F000001&_iniciativas_legislatura=IX&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal>) · 1 pregunta.
