@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1247,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta quién emite el informe y en qué supuesto se exige. La motivación en el expediente sigue siendo la regla para no dividir el servicio.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 99.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 99.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La no división debe justificarse con motivos válidos en el expediente del contrato de servicios. El anuncio solo, la falta de regulación armonizada y un informe obligatorio por cualquier motivo no sustituyen esa justificación.",
+    "revision2": "Un servicio divisible se licita en lotes como regla general. Si el órgano opta por un contrato único, los motivos válidos deben justificarse en el expediente. El anuncio no sustituye la justificación y no hay dispensa por no ser SARA. El informe previo de competencia se exige para el motivo específico del art. 99.3.a.",
+    "huella": "ac6aaf9ef9a3addc9d8d3091f730145e3efd69788de60fbb072221953cad363b"
+  },
+  {
+    "id": 1248,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones formulan actuaciones del órgano. La dificultad de coordinar prestaciones debe motivarse en el expediente, mientras que el informe de competencia responde a otro motivo.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 99.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 99.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Si una prestación permite lotes, la excepción exige motivos válidos documentados. Una declaración genérica o no superar umbrales armonizados no basta, y el informe de competencia se exige para la causa específica del apartado 3.a.",
+    "revision2": "La decisión de no dividir requiere justificación concreta y motivada en expediente. La conveniencia genérica, la falta de umbral SARA y un informe de competencia universal no cumplen el artículo 99.3. La clave es infinitiva y el enunciado pide algo que incorporar.",
+    "huella": "b4216ebdd1d475124ed68857ca95552c4fb7a4ab2f97daec68e161f5b2c9e19c"
+  },
+  {
+    "id": 1249,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la base del cálculo y se equilibran los cuatro sintagmas. El artículo 101.3 puede añadir otros conceptos al cálculo.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 101.1.b y 101.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 101.1.b y 101.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La referencia es la cifra de negocios neta, no el canon, solo los pagos presupuestados o solo la inversión inicial. El apartado 3 contempla otros conceptos cuando proceda.",
+    "revision2": "La base es la cifra de negocios neta, estimada y sin IVA durante la ejecución. El canon saliente, la inversión inicial o los pagos administrativos aislados no expresan toda esa magnitud. La clave es claramente más breve que los distractores.",
+    "huella": "bbb487f1569c268d3dd53ca5ac2b92389beeb2202c9a18c744d7df9fcc019c48"
+  },
+  {
+    "id": 1250,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica el cálculo a una concesión con ingresos de explotación y posibles pagos públicos. Las cuatro magnitudes son plausibles y solo una incorpora la facturación prevista sin IVA.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 101.1.b y 101.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 101.1.b y 101.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Se toma la cifra neta estimada de negocios durante la ejecución, sin IVA. No se restringe a pagos de la Administración ni a inversión inicial, ni depende del precio final ofertado con IVA.",
+    "revision2": "Los rendimientos de explotación forman parte de la cifra de negocios neta estimada sin IVA. No cabe limitarla a pagos administrativos, inversión inicial o precio final de una oferta con IVA.",
+    "huella": "e26f59649f0999d677a1378b96d15f2f0b64da06d877d5ff890af40b84af7f61"
+  },
+  {
+    "id": 1251,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica expresamente el tratamiento de todas las prórrogas previstas, con independencia de que lleguen a acordarse.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 101.1 y 101.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 101.1 y 101.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El valor estimado incorpora las prórrogas eventuales. Los distractores limitan el cálculo al plazo inicial, a prórrogas acordadas o a la primera, sin respaldo en el apartado 2.a.",
+    "revision2": "La estimación incluye la duración potencial y el importe de las eventuales prórrogas. No se restringe al plazo inicial, a prórrogas ya acordadas ni a la primera. El cálculo se realiza con carácter previo, sin exigir que se ejerciten.",
+    "huella": "d2e2e7d8bf50a8a50e7ec8554ef18bc29a8bf3c76336d66b340bd6bc0cbe24b0"
+  },
+  {
+    "id": 1252,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Lleva al cálculo de los períodos de una licitación y se sustituye una explicación general por la aplicación numérica concreta.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 101.1 y 101.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 101.1 y 101.2.a, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Tres años iniciales más dos de prórroga son cinco. Tres omite la ampliación; dos omite el tramo inicial, y cuatro solo incorpora una parte de la prórroga.",
+    "revision2": "Los tres años iniciales y los dos previstos de prórroga se computan en la estimación. Tres omite la prórroga, dos omite el plazo inicial y cuatro no suma la totalidad.",
+    "huella": "8595d490165fd07528f7264b4e90b1ca52eb215389d4db3c661d8975fa758457"
+  },
+  {
+    "id": 1253,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la salvedad de la regla general y se distingue el presupuesto base del valor estimado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 100.1 y 101.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 100.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y art. 101.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El IVA forma parte del PBL salvo disposición en contrario. No es una regla exclusiva de los suministros ni se difiere a la formalización. Es el valor estimado el que se calcula sin IVA.",
+    "revision2": "El artículo 100.1 incluye IVA en el presupuesto base, salvo disposición contraria. La incorporación no se aplaza a la formalización ni se restringe a suministros. La exclusión del IVA sí caracteriza al valor estimado.",
+    "huella": "0c0a02a8f0d42500cb4e171bd4e45aacc5406fde25ad13f0ed4c58a06005dce5"
+  },
+  {
+    "id": 1254,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la regla del IVA al límite de gasto en un supuesto de preparación, manteniendo el contraste con el valor estimado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 100.1 y 101.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 100.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y art. 101.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El límite máximo de gasto es el presupuesto base y computa el IVA salvo disposición contraria. La aplicación no depende de la regulación armonizada ni se retrasa hasta formalizar.",
+    "revision2": "Que el presupuesto base sea el límite máximo de gasto identifica el artículo 100.1. El IVA se incluye salvo disposición contraria, sea o no SARA. No se añade por primera vez al formalizar ni se excluye por analogía con valor estimado.",
+    "huella": "824d55b3b7a4a63d935fa5923e8f03b00d167f529ab7766a1826f3513c162c64"
+  },
+  {
+    "id": 1255,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula la regla general y se aclara que la adecuación al mercado sirve al efectivo cumplimiento del contrato.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.3, 102.4 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 102.1, 102.3, 102.4 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El precio debe ser cierto y su estimación ha de permitir ejecutar el contrato atendiendo al precio de mercado. Ni el presupuesto disponible por sí solo ni el valor estimado fijan el precio, y cabe formular precios unitarios.",
+    "revision2": "El precio debe ser cierto y su estimación atiende al mercado para permitir el efectivo cumplimiento. No debe igualar el valor estimado ni depender solo del crédito disponible, y puede formularse mediante precios unitarios o a tanto alzado.",
+    "huella": "9ee407504a59750dbaff642f534053ea40090373689a5c3e0c962d22bf95f124"
+  },
+  {
+    "id": 1256,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la concordancia de la contraprestación y qué significa que sea cierta. La certeza es compatible con los ajustes permitidos por ley.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 102.1, 102.3, 102.4 y 102.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 102.1, 102.3, 102.4 y 102.7, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La contraprestación pactada es cierta y adecuada al mercado. Certeza no implica inmutabilidad, igualdad con el valor estimado ni fijación obligatoria a tanto alzado.",
+    "revision2": "La contraprestación es cierta y se abona según la prestación ejecutada y lo pactado. Su estimación debe permitir un cumplimiento acorde con el mercado. No es absolutamente invariable, no coincide por definición con el valor estimado y no debe fijarse siempre a tanto alzado.",
+    "huella": "923a58bbf567ea0c6cc92dbf57736a957b0c3f16bd3c4b774f25cb54a942bd2f"
+  },
+  {
+    "id": 1257,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue revisión periódica y predeterminada de otras modalidades y se expresa que el veinte por ciento se calcula sobre el importe del contrato.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Se exige al menos el 20 % del importe y un año desde formalización cuando procede. Los umbrales del 5, 10 o 50 % no son el general. El suministro de energía está exceptuado y la concesión de servicios no exige avance mínimo.",
+    "revision2": "El veinte por ciento se mide sobre el importe del contrato y, como regla general, concurre con un año desde formalización. Cinco o diez no bastan y más de cincuenta no es el umbral. La concesión de servicios queda exenta del porcentaje.",
+    "huella": "8127ee166760eb5a515868ae566a4076d85fb865cca1387c92e6bf2e7348f4fd"
+  },
+  {
+    "id": 1258,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la regla a un contrato de obras y se distingue el porcentaje económico del avance físico.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El umbral legal para este contrato es el 20 % de su importe ejecutado. El 5 y 10 % quedarían por debajo y el 50 % no es el mínimo. También debe cumplirse un año desde formalización.",
+    "revision2": "La revisión de obras exige como regla general haber ejecutado al menos el 20 % del importe. No se exige avanzar más de la mitad y el cinco y el diez no alcanzan el mínimo. También debe cumplirse el requisito temporal.",
+    "huella": "cf454920ddfa8bbc651ddc77c4ca2d3af021eba0f4f7d533b956f5894e78af1a"
+  },
+  {
+    "id": 1259,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el requisito temporal, distinguiendo adjudicación de formalización y manteniendo las otras duraciones como distractores.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.4 y 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El año se cuenta desde la formalización conforme al 103.5. Ni dos años o seis meses ni computar desde la adjudicación corresponden a la regla general.",
+    "revision2": "El requisito temporal es un año desde formalización. Dos años y seis meses alteran la duración y un año desde la adjudicación utiliza un hito distinto.",
+    "huella": "aff4ffb94a88de04c36a24bb0a82ec3158b5cc1bad9f1e8683463939dfa5f74f"
+  },
+  {
+    "id": 1260,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica que el porcentaje ya se cumple y que falta alcanzar los doce meses desde la formalización.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El 30 % supera el mínimo del 20 %. Han transcurrido diez de los doce meses exigidos: solo faltan dos, no uno, tres o seis.",
+    "revision2": "El 30 % supera el umbral cuantitativo, pero diez meses no completan un año desde la formalización. Faltan dos meses. Uno es insuficiente y tres o seis superan lo que falta.",
+    "huella": "c97c3272c9ecf9f0502d5f50448afe83e7723fbdb95335498c63f59001c9aa6a"
+  },
+  {
+    "id": 1261,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota la excepción por recuperación inferior a cinco años y se pregunta por el umbral mínimo legal, evitando que varios porcentajes superiores parezcan suficientes.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.2, párrafos quinto y sexto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La participación conjunta debe superar el 20 % del PBL. Exactamente el 10 %, superar solo el 5 % o exigir más del 50 % no enuncian el umbral legal.",
+    "revision2": "Para la vía excepcional del art. 103.2, la participación conjunta de las tres partidas debe exceder el 20 % del presupuesto base. Superar el 50 % también cumple el requisito, pero no es el umbral exigido. Cinco y diez no lo alcanzan.",
+    "huella": "e9b88a4e1f2576fc2ce6f485173df81d36b8c89c42e98af0818275f486d0e26e"
+  },
+  {
+    "id": 1262,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica un contrato sujeto a la excepción y se pregunta por su límite legal, no por cualquier porcentaje que pudiera satisfacerlo.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.2, párrafos quinto y sexto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El 20 % es el umbral mínimo del PBL de materias primas, bienes intermedios y energía. Los otros valores no son el umbral, y la revisión solo puede alcanzar la fracción correspondiente.",
+    "revision2": "El umbral legal es superior al 20 % del presupuesto base para materias primas, bienes intermedios y energía conjuntamente. «Materiales y energía» no reproduce con precisión las partidas. Los porcentajes de cinco o diez no bastan y cincuenta no es el umbral exigido.",
+    "huella": "b948b62529d5cf75ca7069def2c30a2cefbc4e48597b305dd6c32cc3a1d13e6a"
+  },
+  {
+    "id": 1263,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por las partidas excluidas en todos los casos y se elimina la pista de puntuación de las alternativas.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.2, párrafos segundo a quinto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Amortizaciones, costes financieros, gastos generales o de estructura y beneficio industrial son no revisables. La mano de obra se somete a reglas específicas y las materias primas pueden entrar en fórmulas.",
+    "revision2": "La exclusión categórica alcanza amortizaciones, costes financieros, gastos generales o de estructura y beneficio industrial. Los costes directos de personal y materias primas no quedan excluidos en todos los contratos. La única opción sin punto final es la clave.",
+    "huella": "990d75e0123bf2960776e105e9694b39ab186e85aa34b48a472b5c3743e47ad8"
+  },
+  {
+    "id": 1264,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sitúa al lector ante la preparación de una fórmula y se elimina la diferencia de puntuación que identificaba la clave.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 103.2, párrafos segundo a quinto, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 103.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El artículo 103.2 excluye amortizaciones, costes financieros, gastos generales y beneficio industrial. Salarios, suministros y energía no figuran en esa exclusión absoluta.",
+    "revision2": "La ley excluye amortización, financiación, gastos generales o de estructura y beneficio industrial. Sustituir uno por costes salariales, suministros o energía no identifica el grupo de exclusión incondicionada. Solo la clave carece de punto.",
+    "huella": "fbe43adaaea735a2716a8744552bb327af961535c92e3b35ad261b593426f186"
+  },
+  {
+    "id": 1265,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la pregunta por el porcentaje máximo y se identifica la base de cálculo ordinaria y la especial.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El máximo es el 3 %. El 2 % es inferior al máximo y el 4 y 5 % lo superarían. En acuerdos marco y sistemas dinámicos el 3 % se aplica al valor estimado, no al presupuesto base.",
+    "revision2": "La garantía provisional solo se exige excepcionalmente por interés público motivado. El tope es 3 %. Dos puede fijarse pero no es el máximo, y cuatro y cinco exceden el tope. La base cambia en acuerdos marco y sistemas dinámicos.",
+    "huella": "7310b3c1349be94c43e89943c3da186df7d1a8a6d2c3b963f6e837ea15d88382"
+  },
+  {
+    "id": 1266,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta un contrato por el que se exige excepcionalmente garantía provisional por interés público.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 106.1 y 106.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La garantía provisional de una licitación ordinaria tiene un máximo del 3 % del PBL sin IVA. Los porcentajes 2, 4 y 5 no representan ese máximo.",
+    "revision2": "Cuando excepcionalmente se exige garantía provisional sobre el presupuesto base sin IVA, el máximo es 3 %. Dos es posible pero no el tope, y cuatro y cinco son superiores al máximo.",
+    "huella": "6edb67bfb16ada6dcbac31db466d704a017fda5c6ff220a194819bd4ecc7d1eb"
+  },
+  {
+    "id": 1267,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita que se pregunta por la regla general de las licitaciones de las Administraciones Públicas y se distingue de reglas especiales.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 107.1 y 107.3 a 107.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 107.1 a 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La base general es el precio final de la mejor oferta sin IVA y el porcentaje es 5 %. El 3 % evoca la provisional, el 4 % carece de encaje general y el 10 % puede ser el máximo total con complementaria.",
+    "revision2": "La garantía definitiva ordinaria de la mejor oferta en contratos de Administración Pública es 5 % del precio final ofertado sin IVA. Tres es el máximo de la provisional, diez puede ser el total con complementaria y cuatro no es el porcentaje general.",
+    "huella": "345abd26b821710aca491ec1400a7393e10e810b0b0b520baf703ba35f75ea90"
+  },
+  {
+    "id": 1268,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto excluye precios unitarios y posibles exenciones para comprobar la regla general sobre el precio final ofertado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 107.1 y 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 107.1 a 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El suministro ordinario queda en la regla del 5 % si no hay exención. El 3 % corresponde al máximo provisional, el 4 % no es el porcentaje general y el 10 % es un posible total con una complementaria.",
+    "revision2": "El suministro de una Administración Pública queda sujeto al 5 % general si no hay exención. Tres y cuatro no son la regla y diez puede ser el total con garantía complementaria. «Normal» debe leerse como la regla general, no como imposición en cualquier suministro.",
+    "huella": "58d5b2e445b2d41c5563ac980fe0f5371f51dd25be0e5b401b744b2111e70311"
+  },
+  {
+    "id": 1269,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el porcentaje adicional del total y se explicita la base sin IVA.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 107.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 107.1 y 107.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El límite complementario es otro 5 %. El 10 % puede ser la garantía total, no la adicional. El 3 % es el máximo de la provisional y el 20 % excede el permitido.",
+    "revision2": "La garantía complementaria puede llegar al 5 % adicional del precio final ofertado sin IVA. Diez es el total acumulado máximo, tres es inferior y veinte no corresponde.",
+    "huella": "86f313c30a593e07722b948537d5c47ddd26bce4ed26d9d01af364a2599d0ec3"
+  },
+  {
+    "id": 1270,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se ejemplifica un caso especial por riesgo contractual y se pide la parte complementaria.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 107.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 107.1 y 107.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La complementaria adicional puede ser de hasta un 5 % en el supuesto motivado. Ni 10 % como garantía adicional ni 3 o 20 % representan el máximo legal.",
+    "revision2": "La complementaria adicional al 5 % ordinario tiene un tope propio de 5 %. El total puede alcanzar el 10 %, pero no se pueden añadir diez o veinte. Añadir tres queda dentro del tope y no expresa el máximo.",
+    "huella": "469e532ad3836f1492660adc416d15511673db1f7d587f9d0d2610656f886f70"
+  },
+  {
+    "id": 1271,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro bases son comparables y la explicación distingue la regla específica de la general.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 107.1 y 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 107.1 y 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y art. 102.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Para precios unitarios el 107.3 se refiere al PBL sin IVA. El PBL con IVA incluye un impuesto que se excluye, el precio final ofertado corresponde a la pauta general y el valor estimado se usa en otros cálculos.",
+    "revision2": "Al formularse el precio mediante precios unitarios, la base es el presupuesto base de licitación sin IVA. El presupuesto con IVA, el valor estimado y el precio final ofertado no son esa base especial.",
+    "huella": "8a8e64dabf76dcb70bf2c60d3fb5af801d3d171048430a9eda347d066eeeb03c"
+  },
+  {
+    "id": 1272,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta un suministro cuyo precio se formula por unidad y se conserva la comparación entre bases.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 107.1 y 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 107.1 y 107.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y art. 102.4, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El PBL sin IVA es la base en precios unitarios. Su versión con IVA, el precio final ofertado y el valor estimado de las prórrogas no corresponden al supuesto.",
+    "revision2": "La regla especial de la base sin IVA se activa por la formulación contractual en precios unitarios. La expresión «suministro por unidades» es menos precisa, pues importa cómo se formule el precio. Las demás magnitudes son distractores de cálculo.",
+    "huella": "691b313b0178c327879435b06efb5f0a0843761f71c0fa78718420d01f6380ed"
+  },
+  {
+    "id": 1273,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separan los dos supuestos y se distinguen los momentos a partir de los cuales corre un plazo de igual duración.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 109.2 y 109.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 109.2 y 109.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La ejecución de penalidades o indemnizaciones y el reajuste debido a modificación contractual tienen plazo de quince días. Diez, veinte y treinta no encajan. La revisión de precios no genera reajuste.",
+    "revision2": "Reposición o ampliación por penalidades o indemnizaciones y reajuste por modificación contractual tienen un plazo de quince días con distintos puntos de inicio. Diez, veinte y treinta no son el plazo de los apartados 2 y 3.",
+    "huella": "1c563faefacc7f25fc5bcdc4e15d1e6eb01d23162cd9a2f54b4d0ae8f5dd98e4"
+  },
+  {
+    "id": 1274,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado afirma sin acotar que «se modifica el precio del contrato». La variación por revisión de precios está excluida del reajuste y otras variaciones pueden producirse sin un acuerdo de modificación. El enunciado no asegura que proceda plazo alguno en esa rama del supuesto. Enunciado propuesto: «Se notificó al contratista un acuerdo de modificación del contrato que aumenta su precio. ¿Qué plazo tiene para reajustar la garantía definitiva?». Mantener «15 días» en el mismo índice. La explicación debe indicar que el plazo se cuenta desde la notificación y distinguirlo de una revisión de precios.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 102.5, 102.6, 109.2 y 109.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 109.2 y 109.3, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Quince días corresponde a reponer tras ejecutar penalidades o indemnizaciones y a reajustar desde la notificación de un acuerdo de modificación que altere el precio. Diez, veinte y treinta no corresponden a esos supuestos. La mención genérica a modificación del precio no identifica la causa exigida por el artículo 109.3.",
+    "revision2": "El plazo de quince días es común si se hacen efectivas penalidades o indemnizaciones sobre la garantía o si una modificación del contrato varía su precio. El enunciado solo dice que se modifica el precio. Si la variación deriva de revisión, el artículo 109.3 excluye el reajuste y ninguna opción expresa esa solución.",
+    "huella": "a12257f4523c663f91debe422c54e99d6a41d7426f153e00c635e5613272c8e9"
+  },
+  {
+    "id": 1275,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa la previa aprobación de la liquidación y que el plazo abarca tanto acuerdo como notificación.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 111.1, 111.2 y 111.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 111.1 y 111.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Aprobada la liquidación y vencida la garantía sin responsabilidades, el acuerdo se adopta y notifica en dos meses desde su vencimiento. Uno, tres y cuatro meses no son el plazo del 111.2.",
+    "revision2": "El acuerdo se adopta y se notifica en dos meses desde el fin de la garantía. Un mes no agota el plazo y tres o cuatro lo exceden. Para la devolución ordinaria debe estar aprobada la liquidación y no deben resultar responsabilidades.",
+    "huella": "0f25cf444b51b63b7db9d80dd9120cb0e2b6feb3bcdfae2b02e3c5475cf4e122"
+  },
+  {
+    "id": 1276,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incluyen el hecho de liquidación aprobada y el hecho que inicia el cómputo, con un supuesto de cumplimiento ordinario.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, art. 111.1, 111.2 y 111.5, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 111.1 y 111.2, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El plazo general del artículo 111.2 es dos meses para acordar y notificar desde el fin del plazo de garantía si ya está aprobada la liquidación y no hay responsabilidades. Uno, tres y cuatro meses son ajenos a ese plazo.",
+    "revision2": "Una vez cumplidas las condiciones del artículo 111.2, hay dos meses desde que finaliza el plazo de garantía para adoptar y notificar el acuerdo. Los otros plazos no coinciden con la regla. El enunciado no menciona la liquidación aprobada.",
+    "huella": "99b490921f328be0674f6b00ddeb8a967f0c308918460adab74ce8ce5c2da73e"
+  },
+  {
+    "id": 1277,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la identificación del artículo por su rúbrica y se evita atribuir alcance básico íntegro al art. 122.2.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 121, 122.1, 122.2, 123 y 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, STC 68/2021, FJ 7 A) d) y fallo 4.º, https://www.boe.es/buscar/doc.php?id=BOE-A-2021-6614 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 121 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El 122 regula los pliegos administrativos particulares. El 121 corresponde a administrativos generales, el 123 a técnicos generales y el 124 a técnicos particulares.",
+    "revision2": "El artículo 122 regula los pliegos de cláusulas administrativas particulares. El 121 es de cláusulas administrativas generales y 123 y 124 son de prescripciones técnicas generales y particulares.",
+    "huella": "409fc1661334f1cfadd7163e0aa9d7c31d4f28b824f5a3358453c95eaad3db06"
+  },
+  {
+    "id": 1278,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sitúa en contratación estatal para mantener la mención a criterios de solvencia y adjudicación de acuerdo con la STC 68/2021.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 121, 122.1, 122.2, 123 y 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, STC 68/2021, FJ 7 A) d) y fallo 4.º, https://www.boe.es/buscar/doc.php?id=BOE-A-2021-6614 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 121 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Los pactos contractuales y los criterios identifican el PCAP estatal del artículo 122. Los preceptos 121 y 123 tratan pliegos generales y el 124 prescripciones técnicas particulares. La sentencia limita el carácter básico del art. 122.2, sin privarlo de aplicación estatal.",
+    "revision2": "Los criterios de solvencia y adjudicación y las cláusulas de derechos y obligaciones son contenido del pliego administrativo particular del 122. Las alternativas regulan pliego administrativo general o pliegos técnicos.",
+    "huella": "c01c235c397985c2b9b494ba079055a02f4876892db7e2206c66c665cf06351a"
+  },
+  {
+    "id": 1279,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas remiten a preceptos afines. La explicación concreta qué define el pliego técnico particular.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 122 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 121 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El artículo 124 regula las prescripciones técnicas particulares. El 122 contiene las cláusulas administrativas particulares, el 123 prescripciones técnicas generales y el 125 recoge definiciones.",
+    "revision2": "El 124 regula los pliegos de prescripciones técnicas particulares. 123 es el técnico general, 122 el administrativo particular y 125 define determinadas prescripciones técnicas. Los artículos vecinos homogéneos son distractores pertinentes.",
+    "huella": "d8f11ede3d00264ea69968cb13df25e2fb91e41120b94a175d0c3a10c20d77aa"
+  },
+  {
+    "id": 1280,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso concreto distingue prescripciones técnicas de cláusulas administrativas y de las especificaciones generales.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 122 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 121 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El pliego particular que fija características técnicas y calidades de un suministro se regula en el 124. Los otros artículos remiten a pliegos generales, pliegos administrativos particulares o definiciones.",
+    "revision2": "Definir técnicamente el suministro y sus calidades en un pliego particular es el supuesto del 124. 123 trata del pliego técnico general, 122 del administrativo particular y 125 de definiciones técnicas.",
+    "huella": "11d3d626b23e8eaa8b87ce4b4c07955664bb404c6af77542c2c9f5ab3af81cf7"
+  },
+  {
+    "id": 1281,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La explicación identifica los requisitos de aprobación de los pliegos administrativos generales estatales y distingue el régimen territorial.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 120, 121.1 y 121.2, 122 y 123, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 120 a 123, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El 121 regula pliegos de cláusulas administrativas generales. El 120 se ocupa de la emergencia, el 122 del PCAP y el 123 de prescripciones técnicas generales.",
+    "revision2": "La rúbrica del 121 es pliegos de cláusulas administrativas generales. El 122 regula los particulares, el 123 los técnicos generales y el 120 la tramitación de emergencia.",
+    "huella": "a58df7ffc5992d9de6ac8a91dbefbe9cf12d273811d3349b015cacf84d067100"
+  },
+  {
+    "id": 1282,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso identifica al órgano y el carácter general de las cláusulas y separa el supuesto de los pliegos técnicos.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 120, 121.1, 122 y 123, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 120 a 123, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Las cláusulas administrativas generales estatales se regulan en el 121. El 122 cubre las particulares, el 123 las prescripciones técnicas generales y el 120 la emergencia.",
+    "revision2": "El artículo 121 regula la aprobación de pliegos de cláusulas administrativas generales para la AGE. El 120 se refiere a emergencia, el 122 a cláusulas particulares y el 123 a prescripciones técnicas generales. El artículo regula el instrumento, en lugar de fijar cada condición jurídica general.",
+    "huella": "c1db7e5a875b6e79651935b0e78d1b4c1a8b43db45ea1216f5a5883b4d7d0653"
+  },
+  {
+    "id": 1283,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La rúbrica identifica el artículo y la explicación indica el órgano, la propuesta y el informe preceptivo previo.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 121 a 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 121 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "El 123 establece los pliegos de prescripciones técnicas generales. El 124 trata los técnicos particulares y 121 y 122 se ocupan de pliegos administrativos.",
+    "revision2": "El 123 habilita la aprobación de pliegos de prescripciones técnicas generales. 121 y 122 son administrativos y 124 regula el técnico particular. La Junta Consultiva emite informe previo.",
+    "huella": "83714e43be0f360fc6966608066c968dd4f1f3ab87cd29c23679bc17481d9f8d"
+  },
+  {
+    "id": 1284,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado afirma que las especificaciones técnicas de una clase de contratos se contienen en uno de los artículos. El artículo 123 regula la aprobación de los pliegos donde se consignan esas especificaciones. Ninguno de los cuatro artículos ofrecidos contiene esas especificaciones, por lo que la clave no responde literalmente a la pregunta. Enunciado propuesto: «¿Qué artículo de la LCSP regula la aprobación de los pliegos de prescripciones técnicas generales para la Administración General del Estado?». Mantener «Artículo 123» en su índice original y conservar las otras alternativas. La explicación debe indicar que el Consejo de Ministros puede establecer esos pliegos a propuesta del ministro correspondiente y previo informe de la Junta Consultiva de Contratación Pública del Estado.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 121 a 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, arts. 121 a 125, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Los pliegos de prescripciones técnicas generales estatales se contemplan en el 123. El 124 trata de prescripciones técnicas particulares y 121 y 122 de cláusulas administrativas.",
+    "revision2": "El artículo 123 habilita al Consejo de Ministros a establecer pliegos de prescripciones técnicas generales estatales. Las especificaciones se contienen en esos pliegos, no en el artículo, y ninguno de los artículos ofrecidos contiene las especificaciones de una clase de contratos.",
+    "huella": "e35dc54636a0e06c9b93bc9a5ec197f210ac18251a60ded2bf69acf448bb116e"
+  },
+  {
+    "id": 1285,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica con exactitud la excepción aplicable a la modificación posterior a la aprobación del pliego y se evita sugerir que solo los cambios sustanciales exigen retroacción.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 122.1 y 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 122.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y art. 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "Los errores materiales, de hecho o aritméticos son los tres recogidos en ambos preceptos. Los motivos de oportunidad, evaluación, legalidad o planificación no se incluyen en esta excepción.",
+    "revision2": "Los artículos 122.1 y 124 contemplan solo error material, de hecho o aritmético para modificar un pliego aprobado sin retroacción. Errores jurídicos, de oportunidad, planificación y cambios de valoración no integran ese conjunto.",
+    "huella": "4253d726cda6510686fbe22b8ec549af23dfe3d8eb1fa171958a88e45ed62982"
+  },
+  {
+    "id": 1286,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un supuesto de cálculo manifiestamente erróneo y se ofrecen tres cambios sustantivos como distractores.",
+    "fuente": "BOE, Ley 9/2017, texto consolidado de 21/11/2026, arts. 122.1 y 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0 | BOE, Ley 9/2017 de Contratos del Sector Público, consolidado de 21/11/2026, art. 122.1, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 y art. 124, https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+    "revision1": "La suma equivocada es rectificable como error aritmético. Modificar ponderaciones, solvencia mínima o especificaciones no es en sí una rectificación de error material, de hecho o aritmético.",
+    "revision2": "Corregir una suma equivocada que no altera condiciones sustantivas encaja en error aritmético. Ponderación, solvencia y nuevas especificaciones son cambios de contenido. «Suma aritmética» repite la palabra definitoria de la opción correcta.",
+    "huella": "fea0dc3e398781cb4b1e0de90f076d8f1fab76317bf5d88351646e3d7b0d7098"
+  }
+]
