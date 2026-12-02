@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2111,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica quién comunica, qué enmiendas se conservan para el Pleno y desde cuándo corre el plazo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196 Reglamento del Congreso, art. 117 | https://www.congreso.es/es/cem/tit5 (art. 117 y art. 133.1 del Reglamento del Congreso)",
+    "revision1": "La comunicación a la Presidencia se remite dentro de 48 horas desde que termina el dictamen. No rigen tres o cinco días ni el límite de 24 horas.",
+    "revision2": "El Reglamento da cuarenta y ocho horas desde que termina el dictamen para comunicar por escrito los votos particulares y enmiendas ya defendidos y votados en Comisión que no se incorporaron. Un día, tres días y cinco días son plazos distintos.",
+    "huella": "5784611347f33096cd8f02b287721e0d55d285e39bd4c8d5ab01e188210c2d5a"
+  },
+  {
+    "id": 2112,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por ambos plazos constitucionales y se distingue la urgencia por la unidad y el número de días.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 90.2 y 90.3 | https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830 Reglamento del Senado, arts. 106 y 135 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2 y 3)",
+    "revision1": "Para vetar o enmendar, dos meses desde la recepción es la regla y veinte días naturales el plazo urgente. Los demás combinan cifras o unidades distintas.",
+    "revision2": "El art. 90 dispone dos meses desde la recepción y veinte días naturales en proyectos urgentes. Quince días en urgencia, tres meses o un mes no son el régimen constitucional, y veinte días hábiles tampoco.",
+    "huella": "5f11c482d06a32915d54cd79f70dc31c60993ae3c85b8cc868df42b647a7fd5d"
+  },
+  {
+    "id": 2113,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el régimen ordinario y se distingue de posibles ampliaciones y de la urgencia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830 Reglamento del Senado, arts. 69.2, 107.1 y 148.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a107 (art. 107.1); https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a69 (art. 69.2); https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a148 (art. 148, tramitación de PGE)",
+    "revision1": "La presentación ordinaria se hace durante diez días desde el siguiente a la publicación. Se computan días hábiles, incluidos los sábados a efectos parlamentarios. Los demás plazos cambian duración o unidad.",
+    "revision2": "El art. 107.1 marca diez días desde el siguiente a la publicación y el 69.2 establece cómputo hábil con sábados hábiles parlamentarios. Los quince días requieren ampliación máxima, y diez o veinte naturales no son el régimen ordinario. El art. 148.2 remite en principio al procedimiento ordinario y el art. 148.1 prevé un calendario aprobado por la Mesa.",
+    "huella": "2cdc2542ca8c7e38289bab0f2162a51ebd89c87d9dc29494f74b6719e9625581"
+  },
+  {
+    "id": 2114,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado no pide el mínimo. Una solicitud respaldada por treinta senadores también supera el umbral. Propuesta: «¿Qué número mínimo de senadores exige el artículo 107.1 para pedir la ampliación del plazo de enmiendas por hasta cinco días?»",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830 Reglamento del Senado, arts. 107.1 y 148.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a107 (art. 107.1); https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a69 (art. 69.2)",
+    "revision1": "El artículo 107 permite la petición de veinticinco senadores. Quince y veinte no alcanzan ese número. Treinta incluye apoyos suficientes, por lo que la pregunta abierta admite otro resultado.",
+    "revision2": "Veinticinco senadores pueden pedir la ampliación por un máximo de cinco días. Quince, veinte y treinta no son el umbral reglamentario. El plazo ordinario incluye asimismo propuestas de veto.",
+    "huella": "02165a808cb46f8ad8835f12d809395252cbe76ccee63e65a6ca380d05d0e289"
+  },
+  {
+    "id": 2115,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia la votación de una propuesta de veto de la aceptación de enmiendas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 90.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2)",
+    "revision1": "La propuesta de veto presupuestario requiere mayoría absoluta del Senado. Ni simple, ni tres quintos ni dos tercios son el umbral exigido.",
+    "revision2": "La aprobación del veto requiere mayoría absoluta en el Senado. Mayoría simple es el umbral congresual para las enmiendas, y dos tercios o tres quintos son umbrales de otros procedimientos.",
+    "huella": "556fbf7594d20b19bdca4b1c825cbc960dfb0777019e929af3abc2405eea53b5"
+  },
+  {
+    "id": 2116,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que el Congreso ratifica el texto inicial antes de que transcurran dos meses.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 90.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2)",
+    "revision1": "En ese período solo la mayoría absoluta permite levantar el veto sin esperar. La simple requiere agotarlo y no se exigen mayorías de tres quintos ni de dos tercios.",
+    "revision2": "El Congreso puede ratificar el texto inicial por mayoría absoluta antes de que transcurran dos meses desde el veto. La simple requiere ese lapso y ni tres quintos ni dos tercios son el umbral aplicable.",
+    "huella": "e03f3cd9994df08b8871ecc052844d2013a557e0b59e80c933c5bda6788b640f"
+  },
+  {
+    "id": 2117,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa un proyecto de ley presupuestaria para delimitar el supuesto y se homogeneizan los momentos alternativos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 90.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2)",
+    "revision1": "Dos meses desde la interposición habilitan la ratificación por mayoría simple. Los otros plazos no son el plazo del Congreso y la ratificación inmediata exige mayoría absoluta.",
+    "revision2": "La mayoría simple basta una vez transcurridos dos meses desde la interposición del veto. Veinte días naturales es el plazo dado al Senado en la vía urgente, quince días desde recepción no intervienen e inmediatamente se necesita mayoría absoluta.",
+    "huella": "268e353e39f682866ee103a6c89022c30007691a4c90a0d9fd1a9fb515a2f165"
+  },
+  {
+    "id": 2118,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el caso de enmiendas al articulado y se mantiene la comparación entre mayorías.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 90.2 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90 (art. 90.2)",
+    "revision1": "El Congreso acepta o rechaza las enmiendas senatoriales por mayoría simple. La absoluta corresponde al levantamiento inmediato del veto y las demás no rigen.",
+    "revision2": "El Congreso aprueba o rechaza las enmiendas del Senado por mayoría simple. La absoluta tiene otro papel en el veto, y dos tercios y tres quintos no son umbrales aplicables.",
+    "huella": "f3aa101c46afa06696b621e65933f09a5e7105c65983fd88af048604a35ec9c5"
+  },
+  {
+    "id": 2119,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el presupuesto inicial del modificado y se explicita la falta de aprobación al comenzar el ejercicio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 134.4 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 38.1 a 38.3 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a38 (art. 38.1–3); https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134 (art. 134.4)",
+    "revision1": "Se prorrogan los presupuestos iniciales anteriores con salvedades. No todos los modificados, ni programas concluidos, ni solo créditos comprometidos.",
+    "revision2": "Se prorrogan los presupuestos iniciales del ejercicio anterior con las exclusiones de créditos legales. No los modificados íntegros, los iniciales incluyendo programas que terminan ni sólo créditos comprometidos y extraordinarios.",
+    "huella": "535a00dd7b52126feec5998a76255248f5c9e267532b5975fdf967922fb27288"
+  },
+  {
+    "id": 2120,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la causa de exclusión y se evitan distractores que trasladan la restricción a un capítulo completo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 38.2 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a38 (art. 38.2)",
+    "revision1": "El 38.2 excluye créditos de programas o actuaciones terminados y obligaciones extinguidas. Las categorías de personal, deuda y transferencias no son por sí causas de exclusión.",
+    "revision2": "Se excluyen los créditos de programas o actuaciones que terminen en el ejercicio cuyos presupuestos se prorrogan y de obligaciones que se extingan en él. No hay exclusión general de transferencias corrientes, personal o deuda.",
+    "huella": "a5b2707f3801faa1e4e9599daa3c9d724c89192918c041233e8266e28cb98619"
+  },
+  {
+    "id": 2121,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presentan alternativas del Ejecutivo y del Legislativo y se distingue proponer de establecer los criterios.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 38.4 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a38 (art. 38.4)",
+    "revision1": "El Consejo de Ministros establece los criterios a propuesta de Hacienda. Las Cámaras, una comisión y la Dirección General de Presupuestos no tienen esa competencia conforme al artículo.",
+    "revision2": "Los criterios los acuerda el Consejo de Ministros a propuesta del Ministerio de Hacienda. Ni Congreso y Senado, ni Comisión parlamentaria, ni la Dirección General de Presupuestos con AIReF intervienen como órgano competente.",
+    "huella": "68577950b0ff669b5cbcd5a1ad0b6f14489f4d3b512b9fd83c7e55d2fdac8edd"
+  },
+  {
+    "id": 2122,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se concreta que se pide el plazo constitucional para sancionar una ley estatal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 Constitución Española, art. 91 | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91 (art. 91)",
+    "revision1": "El Rey sanciona dentro de quince días. Diez no es el límite y veinte y treinta lo exceden. Promulga y ordena la inmediata publicación.",
+    "revision2": "El plazo de sanción es de quince días. Diez, veinte y treinta días no lo son. La misma norma prevé promulgación y orden de publicación inmediata.",
+    "huella": "1eec0f343dd1eff8fa925686503298803b4166f9e3bfa04a10137783aae3a11d"
+  },
+  {
+    "id": 2123,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se asocia la clasificación al responsable del gasto y se contrastan finalidad, naturaleza y localización.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 40.1.a a 40.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (art. 40.1.a); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 (art. 37.2.f, clasificación territorial)",
+    "revision1": "La orgánica agrupa créditos por centros gestores. Programas responden por objetivos, económica por naturaleza y la información territorial ubica inversiones.",
+    "revision2": "La clasificación orgánica identifica qué centro gestor administra el crédito. La finalidad corresponde a programas, la naturaleza a la económica y el lugar de inversión a información territorial.",
+    "huella": "e26233a7d180f5ed6f73ff2d7ef8a09ff61ab31838a7b50df905ea40a3e443e0"
+  },
+  {
+    "id": 2124,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se describe la estructura por objetivos y se equilibran las cuatro preguntas alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 40.1.a a 40.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (art. 40.1.b); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 (art. 37.2.f, clasificación territorial)",
+    "revision1": "Los programas agrupan créditos por objetivos y finalidades. Quién corresponde a la orgánica, en qué a la económica y dónde a la información territorial.",
+    "revision2": "La clasificación por programas agrupa créditos en torno a objetivos de la gestión. Quién, naturaleza del gasto y beneficiario del ingreso corresponden a otras perspectivas. El distractor de ingresos se descarta al leer el enunciado.",
+    "huella": "d51e1c9b31c407b4f51fb2a73e246046e9675adec2cb61f8b77934d345f29f20"
+  },
+  {
+    "id": 2125,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se vincula la clasificación a la naturaleza de las operaciones, manteniendo las otras dimensiones como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 40.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (art. 40.1.c); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 (art. 37.2.f, clasificación territorial)",
+    "revision1": "Capítulos, artículos, conceptos y subconceptos describen naturaleza. No identifican centro gestor, objetivos ni localización de la inversión.",
+    "revision2": "La clasificación económica agrupa créditos según su naturaleza; entidad, finalidad y lugar se distinguen respectivamente por clasificación orgánica, por programas e información territorial.",
+    "huella": "ba4d0798c98a772b0a12958acddcfc2e213297b391f044138de4953c1d191ab5"
+  },
+  {
+    "id": 2126,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen los tres componentes de la aplicación de la información territorial adicional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, arts. 37.2.f y 40.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (art. 40.1); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 (art. 37.2.f, clasificación territorial)",
+    "revision1": "La LGP organiza los estados de gastos por criterios orgánico, de programas y económico. No sustituye ninguna de estas dimensiones por territorial, financiera, tributaria o de tesorería.",
+    "revision2": "Los estados de gastos se estructuran mediante clasificaciones orgánica, por programas y económica. Lo territorial informa sobre inversiones, y ni tesorería ni tributaria constituyen clasificaciones estructurales del gasto. La opción con «exclusivamente» destaca.",
+    "huella": "6e0de16d93c14518dc71e870481fdf5d791c73dffa2db24bc1dd5f4689a3b035"
+  },
+  {
+    "id": 2127,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia el grupo numérico del programa que añade un carácter alfabético.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 Orden HAC/557/2026, art. 6.1.1.1 y anexo I, columna «Grupo de programas» | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai (Orden HAC/557/2026, anexo I, ejemplo 1 / 11 / 111 / 111 M)",
+    "revision1": "En los códigos del anexo, el grupo tiene tres cifras. Dos o una corresponden a niveles superiores, y tres más una letra identifican el programa individual.",
+    "revision2": "El anexo muestra 1 como área, 11 como política, 111 como grupo y 111M como programa. Una o dos cifras son niveles más amplios y tres cifras y una letra ya distinguen un programa.",
+    "huella": "166989b732941fd08742a79b3531311b994e7d2ab3c39e62115dc2ed29e99401"
+  },
+  {
+    "id": 2128,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el significado del cuarto carácter en un programa finalista, con opciones de interpretación comparables.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 Orden HAC/557/2026, art. 6.1.1.1 y anexo I | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai (Orden HAC/557/2026, anexo I, cuarto carácter); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a6 (art. 6.1.1.1)",
+    "revision1": "Para un finalista, el cuarto carácter usa A a L. M a Z identifica instrumentales o de gestión y ninguna letra identifica provincia ni capítulo económico.",
+    "revision2": "El cuarto carácter A–L señala programas finalistas, M–Z señala instrumentales o de gestión y ninguna letra indica provincia o capítulo económico. La opción heredada es suficiente si se pregunta por la distinción de tipo, pero «modalidad» es vaga. Los distractores actuales no pertenecen todos a la codificación de programas.",
+    "huella": "62fdb15997cb1ae2cfd92a1f15c4497fb1dbe2dd7e62e81ca0b8126ec60ee4b2"
+  },
+  {
+    "id": 2129,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el cuarto carácter y se expresan los intervalos con formato uniforme.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 Orden HAC/557/2026, art. 6.1.1.1 y anexo I | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai (Orden HAC/557/2026, anexo I, cuarto carácter)",
+    "revision1": "M a Z corresponde al grupo instrumental o de gestión. A a L es el intervalo finalista, y ni todas las letras ni los subintervalos reproducen el rango íntegro.",
+    "revision2": "El intervalo inclusivo para instrumentales y de gestión es M–Z. A–L corresponde a finalistas, A–Z incluye ambas familias y N–Y excluye los dos extremos válidos.",
+    "huella": "87c38fb96101715b819bd4c28771e51ffa70c8eb6c41dd638503bdbbedb6a603"
+  },
+  {
+    "id": 2130,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el código numérico base del concepto del código del artículo o del subconcepto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 Orden HAC/557/2026, anexo II, ejemplos de códigos 1, 12, 120 y 120.06 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 40.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (Orden HAC/557/2026, anexo II, 1 / 12 / 120 / 120.06); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (art. 40.1.c)",
+    "revision1": "El concepto 120 tiene tres cifras. Capítulo 1 tiene una, artículo 12 dos y subconcepto 120.06 cinco.",
+    "revision2": "El código de concepto 120 tiene tres cifras, frente a una del capítulo 1, dos del artículo 12 y cinco del subconcepto 120.06. La pregunta y las alternativas comparten escala y forma.",
+    "huella": "8a53d4fdd12c7a5be071e0a1acbf6091acef83f1c81b2df0d31d951d653b9bd0"
+  },
+  {
+    "id": 2131,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se compara el código completo con sus niveles superiores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037 Orden HAC/557/2026, anexo II, ejemplos de códigos 120 y 120.06 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, General Presupuestaria, art. 40.1.c | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (Orden HAC/557/2026, anexo II, 1 / 12 / 120 / 120.06)",
+    "revision1": "El subconcepto añade dos cifras a las tres del concepto. Artículo y concepto tienen dos y tres respectivamente, y sección pertenece a la orgánica.",
+    "revision2": "El subconcepto se representa con cinco cifras, tres del concepto más dos de desglose. Artículo y concepto tienen dos y tres respectivamente. Sección es una unidad de la clasificación orgánica y el único distractor de otro tipo.",
+    "huella": "ef5602acef8b273bd1c11a4b0dcecc471575e9a1a637b3430b45367cefd4efac"
+  },
+  {
+    "id": 2132,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comprueba el código y la denominación de cada nivel y se retira información ajena.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 1, artículo 12, concepto 120, subconcepto 06 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (Orden HAC/557/2026, anexo II, capítulo 1, código 120.06)",
+    "revision1": "120.06 es el subconcepto oficial de pagas extraordinarias. 120 es concepto retribuciones básicas, 12 artículo de funcionarios y 1 capítulo de personal.",
+    "revision2": "120.06 corresponde a pagas extraordinarias. 120, 12 y 1 son concepto, artículo y capítulo, pero se descartan con sólo reconocer que sólo la clave tiene cinco cifras. El nombre del artículo 12 es «Personal funcionario» en el anexo consultado.",
+    "huella": "acdf7e5c01220f2b990b30253fa71a743631fc7fab5f4017c48c05c72a8c125b"
+  },
+  {
+    "id": 2133,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que se trata de la información adicional sobre inversiones reales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614 Ley 47/2003, arts. 37.2.f y 40.1 | https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37 (art. 37.2.f); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#a6 (art. 6.1)",
+    "revision1": "La territorial informa de la localización de las inversiones. Los otros criterios identifican unidad gestora, finalidades y naturaleza del gasto.",
+    "revision2": "La clasificación territorial figura en el anexo de proyectos de inversión pública, y la orden distingue la información sobre distribución territorial de las inversiones reales. Orgánica, programas y económica identifican órganos, finalidades y naturaleza. La palabra «territorialmente» calca la clave.",
+    "huella": "0a5ad2af11938f843e02b2058e76059393d219f06ad382ce38f48cef78db8895"
+  },
+  {
+    "id": 2134,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el ejercicio y el cuadro oficial que acredita la correspondencia numérica.",
+    "fuente": "https://www.sepg.pap.hacienda.gob.es/Presup/PGE2023Ley/MaestroDocumentos/PGE-ROM/doc/HTM/N_23_E_R_2_101_1_2_198_1_2.HTM Presupuestos Generales del Estado de 2023, resumen general por servicios y artículos del presupuesto de ingresos, sección 98 y columna 98.01.",
+    "revision1": "La Ley General Presupuestaria describe la clasificación por secciones y servicios sin fijar este código. La consulta del cuadro presupuestario oficial de 2023 confirma la columna 98.01, que permite anclar la pregunta al ejercicio documentado.",
+    "revision2": "El documento oficial del ejercicio 2023 identifica los ingresos del Estado en sección 98 y columna/servicio 98.01. No consta 98.02, 01.98 invierte los códigos y 38.01 no figura como esa rúbrica. La denominación de la tabla es «Ingresos del Estado».",
+    "huella": "f7c00813a067f54afe6275dfda8946dc9a8163ba8971a5a5714ae9ec2f465819"
+  },
+  {
+    "id": 2135,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita que se trata de gastos de capital y se usan parejas próximas de capítulos.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, apartado C, capítulos 6 y 7 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (Orden HAC/557/2026, anexo II, capítulos 5–9); https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40 (art. 40.1.c)",
+    "revision1": "Las operaciones de capital de gasto abarcan inversiones reales y transferencias de capital, capítulos 6 y 7. El 5 es contingencia y 8 y 9 financieros.",
+    "revision2": "Las operaciones de capital de gastos son 6, inversiones reales, y 7, transferencias de capital. La opción 7–8 agrega activos financieros, 5–6 añade contingencia y 8–9 son operaciones financieras.",
+    "huella": "862a3e07494ddc79ff5fdb2a69abdf18fdebe1c56e0ef05d9c1f3899323ea96e"
+  },
+  {
+    "id": 2136,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa que la pareja coincide para ingresos y gastos.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexos III y IV, capítulos 8 y 9 | https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, gastos); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-3 (anexo III, ingresos); https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 (Anexo III, operaciones financieras)",
+    "revision1": "Los capítulos financieros son 8 y 9 en ambos estados. 6 y 7 son de capital y 5 no es financiero.",
+    "revision2": "En ingresos y gastos la numeración es 8 para activos financieros y 9 para pasivos financieros. El 7 es de capital, el 6 también es de capital y el 5 es ajeno al bloque financiero en ambos presupuestos aunque difiere su nombre.",
+    "huella": "0283362790486f6af247208a6245323c9898200dfad8bf1694dadcb365562d72"
+  },
+  {
+    "id": 2138,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica el origen de los ingresos para distinguir rendimientos de transmisión del activo.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo III, capítulo 5, arts. 53 y 54 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 (Resolución DGP de 20 de enero de 2014, Anexo III, capítulo 5, artículo 53); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-3 (anexo III, capítulos 4–8)",
+    "revision1": "Dividendos y rentas de inmuebles se imputan a ingresos patrimoniales. No son transferencias, enajenación de inversiones ni operaciones con activos financieros.",
+    "revision2": "Rentas de la propiedad y dividendos forman parte de ingresos patrimoniales del capítulo 5. El capítulo 4 son transferencias corrientes, 6 enajenación de inversiones reales y 8 activos financieros.",
+    "huella": "9eccf1618cb545cc19affd9f356115b752f8990e98e9dc0b8835b38518340b15"
+  },
+  {
+    "id": 2139,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa la amortización del principal del préstamo de sus intereses.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 9, arts. 91 y 93 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulo 9, amortización de deuda y préstamos); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II)",
+    "revision1": "Devolver principal recibido es amortizar un pasivo y se imputa al 9. El 3 recoge gastos financieros, 8 activos y 7 transferencias de capital.",
+    "revision2": "El principal de préstamos recibidos se amortiza en pasivos financieros, capítulo 9. El 3 representa intereses y otros gastos financieros, el 8 activos, y el 7 transferencias de capital.",
+    "huella": "d64cbd260313397157b4e701bfd3297105105be115f3be556a5215f6d710fa99"
+  },
+  {
+    "id": 2140,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se diferencia el interés de la deuda de la amortización del principal.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 3, art. 30 y capítulo 9 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulo 3, artículos 30–33); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, capítulo 3)",
+    "revision1": "Los intereses de deuda pública se clasifican en gastos financieros. El 9 devuelve deuda, el 8 recoge activos y el 4 transferencias corrientes.",
+    "revision2": "El coste en intereses de la deuda pública va al capítulo 3. El principal amortizado va al 9, los activos se imputan al 8 y el 4 se reserva a transferencias corrientes.",
+    "huella": "66631b6fc48c316813fac4c8617b75a2dd00edce674b69a2485affa36a02ffdc"
+  },
+  {
+    "id": 2141,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica que la Administración concede un préstamo reembolsable.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 8, arts. 82 y 83 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulo 8, arts. 82 y 83); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, capítulo 8)",
+    "revision1": "Conceder el préstamo crea un activo financiero y se imputa al 8. Recibirlo generaría pasivo, los intereses serían financieros y no hay adquisición de bien de capital.",
+    "revision2": "Los préstamos concedidos por el Estado son adquisición de activos financieros y van al capítulo 8. El 3 es gasto financiero, el 6 inversiones reales y el 9 obligaciones de pasivo financiero.",
+    "huella": "d7b263e6cb09a57918b359ec87020ca36a682bd8a8369ac5693c1e4113560d87"
+  },
+  {
+    "id": 2142,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene la comparación entre capítulos y se pregunta por la financiación obtenida, no por su coste.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo III, capítulo 9, arts. 90 a 93 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 (Anexo III, capítulo 9); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-3 (anexo III, capítulo 9)",
+    "revision1": "La emisión y los préstamos recibidos generan pasivos financieros. Patrimoniales, tasas y activos corresponden a otros ingresos.",
+    "revision2": "El Estado adquiere obligaciones financieras al endeudarse por préstamos o al emitir deuda, de modo que sus ingresos se imputan al 9. El 8 son activos; el 3 tasas y otros ingresos; el 5 rendimientos patrimoniales.",
+    "huella": "4a695bc9bfc369064ac80741e0bb7aa106785e870a0d4f88a4d0b55a193acb67"
+  },
+  {
+    "id": 2143,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica que el ingreso es la recuperación del principal de dinero prestado por la Administración.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo III, capítulo 8, arts. 82 y 83 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 (Anexo III, capítulo 8, arts. 82 y 83); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-3 (anexo III, capítulo 8)",
+    "revision1": "El reintegro de un préstamo concedido cancela un activo y se imputa al 8. Recibir una nueva financiación va al 9, rendimientos patrimoniales al 5 y transferencias de capital al 7.",
+    "revision2": "La devolución al Estado de capital prestado se registra en activos financieros, capítulo 8. El 9 agrupa financiación por pasivo, el 5 rendimiento patrimonial y el 7 transferencias de capital.",
+    "huella": "582a66b682d9f7a84a868bd9ea786d86d9936382147a0f8131883fe6bdc6f012"
+  },
+  {
+    "id": 2144,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea el coste de formación del personal en servicio con una partida concreta y se evita confundirlo con honorarios por impartir clases.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 1, concepto 162, subconcepto 00 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, 162.00 y 233); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, 162.00)",
+    "revision1": "La formación del personal del centro se registra en 162.00, capítulo 1. Inversión, transferencia y servicio corriente general no son la imputación específica de esta partida.",
+    "revision2": "El subconcepto 162.00 del capítulo 1 incluye formación del propio personal, como ayudas de estudio para cursos. Excluye determinados honorarios docentes, que podrían hacer plausible el capítulo 2 si el enunciado permanece genérico. Capital y transferencias no son la imputación de 162.00.",
+    "huella": "39440d4f360e28e2f0d1d015778b47b341a72cdb86ada4a63cba9616ff2e1890"
+  },
+  {
+    "id": 2145,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea la compra destinada a un fondo bibliotecario y se diferencia del material ordinario.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 2, subconcepto 220.01, y capítulo 6 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, 220.01, capítulo 6 y concepto 620); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, capítulos 2 y 6)",
+    "revision1": "La resolución excluye de 220.01 los libros adquiridos como fondos de bibliotecas y los imputa a capítulo 6. No constituyen personal ni transferencia.",
+    "revision2": "La regla del subconcepto 220.01 excluye expresamente los libros adquiridos como fondo de biblioteca y los remite al capítulo 6. El 2 corresponde a adquisiciones corrientes, el 4 a transferencias y el 1 a personal. «Material de oficina» es rótulo del concepto 220, no del capítulo 2.",
+    "huella": "7e0e4dad0adbbcf9ac994cfbe413413b15e30097d729eeec02408be320a9f85a"
+  },
+  {
+    "id": 2146,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave utiliza «cuota financiera» sin identificar la parte que recupera el coste del activo y puede confundirse con la carga financiera, que se imputa al concepto 359 del capítulo 3. Propuesta: preguntar por la parte de la cuota que recupera el coste del bien y, en una revisión que permita modificar la clave, explicitar ese alcance en la respuesta del capítulo 6.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 6 y concepto 359 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulo 6 y concepto 359 del capítulo 3); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, concepto 359)",
+    "revision1": "Si se transfieren sustancialmente riesgos y ventajas, la recuperación del coste del bien se imputa al 6. La carga financiera se imputa al 359. Las opciones sobre imputar toda la operación a otros capítulos no describen esa regla.",
+    "revision2": "La clave literal atribuye la cuota financiera correspondiente al capítulo 6. La norma sólo imputa allí la parte de la cuota que recupera el coste del bien. La carga financiera se imputa al concepto 359 del capítulo 3. Ningún distractor es íntegramente correcto: el 8 no recoge la adquisición íntegra, el 3 no recoge toda la inversión y el 2 no recoge todas las cuotas. La explicación histórica elude la distinción precisa.",
+    "huella": "8976d14210fd46e90f2d2725e39681484d1f49955e6250f8dc9c6323eb0e5639"
+  },
+  {
+    "id": 2147,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el vínculo causal con una inversión real para distinguirlo de los intereses de demora ordinarios.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 6, párrafo sobre costes de inversión | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulo 3, concepto 352, excepción por inversiones, y capítulo 6); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II)",
+    "revision1": "El capítulo 6 incluye los intereses de demora que ocasiona la realización de inversiones. No todos los intereses de demora se clasifican igual ni representan amortización o servicios corrientes.",
+    "revision2": "El concepto 352 excluye la demora ligada a realizar la inversión, que se integra en su coste y, por ello, en capítulo 6. El 3 es el tratamiento general de demora, el 9 amortiza pasivos y el 2 recoge gastos corrientes.",
+    "huella": "387443709cc64e5657efd863c59b39ba8d834f3795f2cf1bf8ef080a72da0f9a"
+  },
+  {
+    "id": 2148,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se contrasta arrendamiento ordinario con arrendamiento financiero y adquisición de capital.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulo 2, art. 20, y capítulo 6 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, artículo 20); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II, capítulo 2, artículo 20)",
+    "revision1": "Un arrendamiento ordinario no transmite riesgos y ventajas y se imputa al artículo 20. No genera una inversión, un activo financiero ni gastos financieros en el sentido del capítulo 3.",
+    "revision2": "El alquiler ordinario, como uso en arrendamiento de edificios, se lleva al artículo 20 del capítulo 2. Intereses, inversiones y activos financieros remiten a 3, 6 y 8 y no describen el arrendamiento ordinario.",
+    "huella": "2f50bc99bb37a215c5ac2efd02ca968c8da15e7487bc00afe02a2ebd0b2f36ae"
+  },
+  {
+    "id": 2149,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se indica la ausencia de contraprestación y la finalidad corriente de la beca.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulos 4 y 7 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulos 4 y 7, objeto y naturaleza de becas); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II)",
+    "revision1": "La beca que financia gastos corrientes de su perceptor es una transferencia corriente. La transferencia de capital financia inversión y la beca no es retribución ni compra directa.",
+    "revision2": "Las becas sin contraprestación directa para financiar operaciones corrientes del receptor corresponden al capítulo 4. El 7 sería correcto para operaciones de capital, el 6 para inversión propia y el 1 para gastos de personal.",
+    "huella": "7da98a068aa056ef50a55827efb5843bb6dc9b1a2bb36b98fbacc75e5d0c6dcb"
+  },
+  {
+    "id": 2150,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue financiar una inversión de otro sujeto de realizarla directamente.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo IV, capítulos 6, 7 y 8 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-4 (Anexo IV, capítulo 7); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2 (anexo II)",
+    "revision1": "Una subvención para operaciones de capital del receptor es una transferencia de capital. El 6 sería inversión propia, 8 activo financiero y 4 transferencia corriente.",
+    "revision2": "La subvención sin contraprestación que financia operaciones de capital del receptor se registra en capítulo 7. El 4 corresponde a operaciones corrientes, 6 a inversión de la entidad presupuestante y 8 a adquisición de activos financieros.",
+    "huella": "e1a47cea30ef63dde600ee9a53fb82cdf1ee1048bc5c31092494b3af8b558fef"
+  },
+  {
+    "id": 2151,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el estado de ingresos y se ofrecen orígenes económicos contrastables.",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-879 Resolución de la Dirección General de Presupuestos de 20 de enero de 2014, anexo III, capítulos 5, 6, 8 y 9 | https://www.boe.es/buscar/act.php?id=BOE-A-2014-879#ai-3 (Anexo III, capítulos 5, 6, 8 y 9); https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-3 (anexo III)",
+    "revision1": "La venta de inversiones reales se imputa al 6. Los reintegros se imputan a 8, emisión de deuda a 9 y rendimientos de inmuebles a 5.",
+    "revision2": "El capítulo 6 de ingresos recoge enajenaciones de inversiones reales, como venta de inmuebles. El reintegro de préstamos va al 8, la deuda emitida al 9 y el rendimiento inmobiliario sin venta al 5.",
+    "huella": "d471e76ec6f704a8408769ae41c43364e57810d31ebce2b6ca33827b57a5f2ca"
+  }
+]
