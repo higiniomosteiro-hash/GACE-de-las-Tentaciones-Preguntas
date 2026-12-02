@@ -1,0 +1,402 @@
+[
+  {
+    "id": 259,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Concreta el objeto de la revisión y da un fundamento autosuficiente.",
+    "fuente": "TUE, arts. 48.2, 48.6, 48.7 y 31.3 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es)",
+    "revision1": "La revisión ordinaria puede aumentar o reducir competencias. La simplificada de la parte tercera no puede aumentarlas, y la pasarela y cooperación refieren a procedimiento o ejercicio.",
+    "revision2": "El art. 48.2 permite ampliar o reducir las competencias mediante revisión ordinaria. La revisión de la tercera parte del TFUE prohíbe aumentarlas. La pasarela cambia procedimientos y la cooperación reforzada ejerce competencias ya atribuidas.",
+    "huella": "2acb0d459f533496c527f3ce9ab86fe2331a1253a48d0fc1360630e6f41978fb"
+  },
+  {
+    "id": 260,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece cuatro actores con funciones relacionadas con el proceso.",
+    "fuente": "Tratado de la Unión Europea, art. 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "El Estado dirige la solicitud al Consejo. Se informa al Parlamento y parlamentos nacionales; Comisión se consulta y Consejo Europeo fija criterios, sin recibir la solicitud formal.",
+    "revision2": "El Estado dirige la solicitud al Consejo de la UE. La Comisión es consultada, el Consejo Europeo acuerda criterios de elegibilidad y el Tribunal de Justicia no recibe la solicitud.",
+    "huella": "b1a84d576e98142e6356d2ccad784c989a1af1039faa5b385820f3cca9264adb"
+  },
+  {
+    "id": 261,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituye órganos alejados por participantes reales con funciones distintas.",
+    "fuente": "Tratado de la Unión Europea, art. 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "La Comisión recibe consulta. El Parlamento Europeo da aprobación, mientras los criterios corresponden al Consejo Europeo. BCE y otros órganos no son la consulta del art.49.",
+    "revision2": "La Comisión Europea es consultada por el Consejo. El BCE, el Defensor del Pueblo Europeo y el Tribunal de Cuentas no tienen esa intervención en el art. 49.",
+    "huella": "c87f746542925c2261d8d13b28d73d806a595fdd6f41546f5486bc73f8d6c8a5"
+  },
+  {
+    "id": 262,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa cuatro denominaciones de voto equivalentes en formato.",
+    "fuente": "Tratado de la Unión Europea, art. 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "El Consejo se pronuncia por unanimidad tras consulta y aprobación previa. Mayorías simple, absoluta o cualificada no satisfacen esa regla.",
+    "revision2": "El Consejo se pronuncia por unanimidad tras consultar a la Comisión y con aprobación previa del Parlamento Europeo. No es aplicable la mayoría simple, la cualificada ni el umbral de tres quintos.",
+    "huella": "ac49884f677a0a4c5155a49070438995c52017145aab5b1ca4017e3bcad46722"
+  },
+  {
+    "id": 263,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el contraste en la base de cómputo y el umbral.",
+    "fuente": "Tratado de la Unión Europea, art. 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "El Parlamento aprueba por mayoría de todos sus miembros, no solo de presentes o votos emitidos. Unanimidad y cuatro quintos serían magnitudes más altas que la exigida.",
+    "revision2": "El Parlamento Europeo aprueba por mayoría de sus miembros. La mayoría simple de presentes puede quedarse corta y ni la unanimidad ni cuatro quintos son la regla exigida.",
+    "huella": "295d23818b558839966137b69956c669af4edca0e14ca3bb3edd6302a26070da"
+  },
+  {
+    "id": 264,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue quien acuerda los criterios de quien decide la solicitud.",
+    "fuente": "Tratado de la Unión Europea, art. 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "El TUE remite a criterios de elegibilidad acordados por el Consejo Europeo. El Consejo decide sobre solicitud, la Comisión es consultada y el Tribunal no fija esos criterios.",
+    "revision2": "El Consejo Europeo acuerda los criterios de elegibilidad que se tienen en cuenta. Al Consejo corresponde recibir y resolver la solicitud, la Comisión es consultada y el Tribunal de Justicia no fija esos criterios.",
+    "huella": "8d6f15ecc9259dfbb274c70ca02d3de5e7dd7683154831838b0388b23650c980"
+  },
+  {
+    "id": 265,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Compara formas de manifestar el consentimiento en lugar de actuaciones institucionales remotas.",
+    "fuente": "Tratado de la Unión Europea, art. 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "El acuerdo entre los Estados miembros y el solicitante se ratifica por todos los contratantes conforme a sus normas constitucionales. Votar en el Consejo o remitirlo al TJUE o BCE no sustituye la ratificación.",
+    "revision2": "Los Estados miembros y el candidato, como Estados contratantes, ratifican el acuerdo conforme a sus normas constitucionales. Consulta del TJUE, aviso al BCE o mayoría simple del Consejo no sustituyen ese requisito.",
+    "huella": "a4f7102a95cad7123eb2932788e8aede33c836fbc12d94aaefe1600c2db8c612"
+  },
+  {
+    "id": 266,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Formula alternativas territoriales, con extensión similar.",
+    "fuente": "Tratado de la Unión Europea, art. 49 y 2 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "El Estado debe ser europeo y respetar los valores del artículo 2, comprometiéndose a promoverlos. Ni frontera terrestre ni pertenencia a Schengen o eurozona son requisitos geográficos del TUE.",
+    "revision2": "El candidato debe ser un Estado europeo. No se exige frontera terrestre con la UE, pertenencia a Schengen ni pertenencia a la zona euro. El art. 49 exige además respetar y promover los valores del art. 2.",
+    "huella": "67d8a4a2f679f332c89a688c788e023856a85acbd6210e9307f9921f774d6be1"
+  },
+  {
+    "id": 267,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencia la notificación de otros pasos de la retirada.",
+    "fuente": "Tratado de la Unión Europea, art. 50.1–2 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.2 TUE, versión consolidada",
+    "revision1": "La intención de retirarse se notifica al Consejo Europeo. Consejo celebra acuerdo, Parlamento aprueba y Comisión no es destinataria del aviso formal.",
+    "revision2": "El Estado notifica su decisión al Consejo Europeo. El Consejo concluye el eventual acuerdo, el Parlamento debe aprobarlo y la Comisión no es destinataria de la notificación.",
+    "huella": "70f0f29c76d6eaec0105878948eaa55e07eabc48bc4d28ec9051c1286437132c"
+  },
+  {
+    "id": 268,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene cuatro instituciones próximas y coloca al Parlamento en lugar del Tribunal.",
+    "fuente": "Tratado de la Unión Europea, art. 50.2 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.2 TUE, versión consolidada",
+    "revision1": "El Consejo celebra el acuerdo en nombre de la Unión. Consejo Europeo da orientaciones, Comisión negocia si es designada y TJUE no celebra el acuerdo.",
+    "revision2": "El Consejo de la UE celebra el acuerdo por la Unión. El Consejo Europeo fija orientaciones, el TJUE no lo celebra y la Comisión tampoco es el órgano de conclusión.",
+    "huella": "df337f5f0b205795cf93af42bda5b52894f592440108eed1ed584f1235bb4c51"
+  },
+  {
+    "id": 269,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son reglas de voto homogéneas y la explicación separa acuerdo y prórroga.",
+    "fuente": "Tratado de la Unión Europea, arts. 50.2 y 50.4 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | TFUE, art. 238.3.b (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016E238) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.2 y 50.4 TUE, versión consolidada | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E238 art. 238.3.b TFUE",
+    "revision1": "Mayoría cualificada según regla especial sobre Estados participantes. Unanimidad corresponde a la prórroga en Consejo Europeo; simple y cuatro quintos no son exigencias de celebración.",
+    "revision2": "El Consejo celebra el acuerdo por mayoría cualificada de los participantes según el art. 238.3.b TFUE. La unanimidad es la regla de la prórroga en el Consejo Europeo, no de esta celebración. Mayoría simple y cuatro quintos no son el umbral.",
+    "huella": "c5b2662abb69755f94c0fd38343f05338343e4e4bfc3a9ce7b0256b7bf12607a"
+  },
+  {
+    "id": 270,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones son papeles del Parlamento en ese procedimiento.",
+    "fuente": "Tratado de la Unión Europea, art. 50.2 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.2 TUE, versión consolidada",
+    "revision1": "El Parlamento debe aprobar antes de que el Consejo celebre el acuerdo. Ni consulta no vinculante ni pronunciamiento posterior satisfacen ese requisito.",
+    "revision2": "Se requiere aprobación previa del Parlamento Europeo. La consulta y la falta de intervención no cumplen el art. 50.2. «Veto de cada Estado» no describe una intervención parlamentaria.",
+    "huella": "287d922e949ad1c37d7274f2d5753630e65f0ff285023b0f41734be71a8b5c0a"
+  },
+  {
+    "id": 271,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones cuentan desde la notificación y varían solo la duración.",
+    "fuente": "Tratado de la Unión Europea, art. 50.3 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.3 TUE, versión consolidada",
+    "revision1": "El plazo es dos años desde la notificación a falta de acuerdo y prórroga. El distractor desde el acuerdo contradecía el supuesto y podía descartarse sin Derecho.",
+    "revision2": "Sin acuerdo ni prórroga el plazo es de dos años desde la notificación. Seis meses y tres años no corresponden a la regla. Computarlo desde el acuerdo contradice la hipótesis del enunciado.",
+    "huella": "7a32c787ad4c49e46a75e6b74a507919bdd7c6e8991582cdbe91b426f1e4d0c2"
+  },
+  {
+    "id": 272,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado singular identifica órgano, y la explicación cubre acuerdo del Estado y exclusión de la votación.",
+    "fuente": "Tratado de la Unión Europea, art. 50.3–4 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.3 y 50.4 TUE, versión consolidada",
+    "revision1": "El Consejo Europeo acuerda la prórroga por unanimidad y con el Estado que se retira, que no participa en deliberación o votación propia del órgano. Las otras instituciones no prorrogan.",
+    "revision2": "El Consejo Europeo decide por unanimidad, de acuerdo con el Estado que se retira, que no participa en las deliberaciones ni en la decisión. Parlamento, Consejo de la UE y Comisión no adoptan esa prórroga.",
+    "huella": "489ce8792d4a63c6eb37828de113b0194b90661925c86b63958b03631a638b0b"
+  },
+  {
+    "id": 273,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta remisión con retirada y sustituye la cita genérica por la regla.",
+    "fuente": "Tratado de la Unión Europea, art. 49 y 50.5 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 art. 50.5 TUE, versión consolidada | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 art. 49 TUE, versión consolidada",
+    "revision1": "La nueva adhesión sigue el artículo 49 por remisión explícita del 50.5. El 48 trata revisión y el 51 protocolos y anexos.",
+    "revision2": "Tras la retirada la nueva solicitud se tramita por el art. 49, por remisión expresa del art. 50.5. Ninguno de los otros números es el artículo al que se remite.",
+    "huella": "b7c26dd24d3fefce2a18091bf1ddc45882be768842296bc224c4f8135e3ca792"
+  },
+  {
+    "id": 274,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son países que pertenecían a la UE entonces.",
+    "fuente": "Cronología oficial del Consejo, 29 de marzo de 2017 (https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/timeline-eu-uk-withdrawal-agreement/) | https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/ Consejo de la UE, notificación y fecha de entrada en vigor",
+    "revision1": "Notificó Reino Unido. Islandia y Noruega no eran miembros y se descartaban sin conocer el hito; Croacia sí era miembro, pero no notificó retirada.",
+    "revision2": "El Consejo Europeo recibió el 29 de marzo de 2017 la notificación del Reino Unido. Croacia no la presentó, e Islandia y Noruega no eran miembros de la UE, por lo que constituyen pistas de descarte ajenas a la fecha.",
+    "huella": "1116995d04f0aebba5142339e8a0d853eefe4a9ee99f148d1e88f567653133f9"
+  },
+  {
+    "id": 276,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro fechas son hitos reales y el enunciado nombra el acto específico.",
+    "fuente": "Cronología oficial del Consejo, 24 de enero de 2020 (https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/timeline-eu-uk-withdrawal-agreement/) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52020XG0131%2801%29 DOUE L 29 de 31.1.2020, anuncio de firma y entrada en vigor",
+    "revision1": "La fecha de firma es 24 de enero de 2020. Marzo de 2017 fue la notificación, febrero de 2020 la vigencia y diciembre el fin de transición.",
+    "revision2": "El anuncio del Diario Oficial identifica la firma en Bruselas y Londres el 24 de enero de 2020. Las otras opciones son la notificación, la entrada en vigor y el término transitorio, hitos distintos y pertinentes.",
+    "huella": "f1dce1815324d74adb71632d3ec911ffae10f59da9797eb822144d8fb2e07be1"
+  },
+  {
+    "id": 277,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la entrada en vigor en hora central europea para distinguirla de las referencias al último día de pertenencia.",
+    "fuente": "Cronología oficial del Consejo, 31 de enero a medianoche y 1 de febrero de 2020 (https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/timeline-eu-uk-withdrawal-agreement/) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52020XG0131%2801%29 DOUE L 29 de 31.1.2020, anuncio de firma y entrada en vigor | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32020D1308 Decisión de Ejecución (UE) 2020/1308, fecha de conversión en tercer país | https://www.consilium.europa.eu/es/policies/the-eu-uk-withdrawal-agreement/ Consejo de la UE, notificación y fecha de entrada en vigor | https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html Glosario oficial, Estados miembros",
+    "revision1": "La vigencia comienza el 1 de febrero de 2020, en el cambio de día de la hora central europea. Enero 24 fue firma, marzo de 2017 la notificación y diciembre la transición.",
+    "revision2": "El acuerdo entró en vigor el 1 de febrero de 2020. La Decisión de Ejecución (UE) 2020/1308 indica que en esa fecha el Reino Unido se convirtió en tercer país. El Consejo fecha la salida a medianoche del 31 de enero, el mismo instante en hora centroeuropea. Notificación, firma y fin de la transición son otras fechas.",
+    "huella": "e548a138435f4f26d8909d65818f0240a0f6e341f12eb232cebdd68ab256eb37"
+  },
+  {
+    "id": 278,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las fechas corresponden a hitos comparables de la retirada.",
+    "fuente": "Acuerdo de Retirada, arts. 126 y 132 (https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80111) | Cronología del Consejo, fin de la transición (https://www.consilium.europa.eu/es/policies/post-brexit-agreements/timeline-post-brexit-agreements/) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02020W%2FTXT-20240517 art. 126 del Acuerdo de Retirada, EUR-Lex",
+    "revision1": "El período concluyó el 31 de diciembre de 2020. La entrada en vigor lo inicia; notificación y firma no son último día del período.",
+    "revision2": "El art. 126 fija el fin de la transición el 31 de diciembre de 2020. La notificación y la firma son anteriores y el 1 de febrero de 2020 comenzó la transición.",
+    "huella": "82ed91ea54b15f371ad4b3704a773259470d919289c24ea0d699bf1a42b2562e"
+  },
+  {
+    "id": 279,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explica la reducción y la diferencia entre retirada y transición.",
+    "fuente": "EUR-Lex, glosario «Member States» (https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html) | https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html Glosario oficial, Estados miembros",
+    "revision1": "Con la salida formal queda la UE-27. Veintiocho corresponde al período inmediatamente anterior; veinticinco y veintiséis no son el número tras la salida.",
+    "revision2": "EUR-Lex documenta 28 antes de la retirada y 27 después. Ni 26 ni 25 corresponden a la reducción de un solo Estado.",
+    "huella": "1fccacfd0f79a119df3ad94bdfa6016c54569ed6da720a0184c9019c10a72e35"
+  },
+  {
+    "id": 280,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sustituye el resumen por el texto oficial y distingue numeración de anexos y protocolos.",
+    "fuente": "Acuerdo de Retirada del Reino Unido, arts. 183 a 185 (https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80111) | https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12020W%2FTXT art. 185 y disposiciones finales del Acuerdo de Retirada, DOUE L 29 de 31.1.2020 | Observatorio Legislativo del Parlamento Europeo, expediente 2018/0427, p. 5 (https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29#page=5)",
+    "revision1": "El texto principal termina con el artículo 185, seguido de protocolos y anexos. Ciento ochenta y cuatro es un artículo penúltimo, ciento ochenta y tres anterior y ciento ochenta y seis no figura como artículo del texto principal.",
+    "revision2": "El texto publicado del Acuerdo llega al art. 185 antes de los protocolos. 183 y 184 son anteriores y no hay un art. 186 en el cuerpo principal. El resumen al que se refiere literalmente la pregunta no está identificado ni localizado. La redacción final remite al texto oficial. El Diario Oficial y el Observatorio Legislativo confirman los 185 artículos del cuerpo principal.",
+    "huella": "35f4995168c0fe41225342f772b69c65a63c3a6f600f43fb10c1c06bf977786e"
+  },
+  {
+    "id": 281,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Verifica la cifra en el Acuerdo y nombra los tres protocolos.",
+    "fuente": "Acuerdo de Retirada del Reino Unido, art. 182 (https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80111) | https://eur-lex.europa.eu/legal-content/es/TXT/?uri=CELEX%3A12020W%2FTXT art. 182 del Acuerdo de Retirada, DOUE L 29 de 31.1.2020 | Observatorio Legislativo del Parlamento Europeo, expediente 2018/0427, p. 5 (https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2018%2F0427%28NLE%29#page=5)",
+    "revision1": "El artículo 182 enumera los protocolos sobre Irlanda/Irlanda del Norte, zonas de soberanía británicas en Chipre y Gibraltar. Dos omite uno y cuatro o cinco añaden documentos que no son protocolos.",
+    "revision2": "El art. 182 menciona tres protocolos integrantes del texto original, sobre Irlanda/Irlanda del Norte, las zonas de soberanía británica en Chipre y Gibraltar. Dos, cuatro y cinco no corresponden a la publicación. El resumen pedido en el enunciado no está identificado ni localizado. La redacción final remite al artículo 182. El Diario Oficial y el Observatorio Legislativo confirman que hay tres protocolos.",
+    "huella": "28d8fb8bc6c4fbe8f84490871f24cacb865d3f2f2758246d1b97f6f87010ed65"
+  },
+  {
+    "id": 282,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas son países que entraron en ampliaciones diferentes.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1973 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_es Historia de la UE, 1 de enero de 1973 | https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf Decisión del Consejo de 1.1.1973 de adaptación a la adhesión, considerando sobre Noruega",
+    "revision1": "Irlanda se incorporó con Dinamarca y Reino Unido. Grecia ingresó en 1981, Portugal en 1986 y Austria en 1995.",
+    "revision2": "Irlanda se incorporó el 1 de enero de 1973 con Dinamarca y el Reino Unido. Grecia entró en 1981, Portugal en 1986 y Austria en 1995.",
+    "huella": "7413224aa29bb17cd720bf20d78869b617abdf62ff950b44353f423d5065ff12"
+  },
+  {
+    "id": 283,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue fecha de firma y fecha de incorporación efectiva.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1973 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_es Historia de la UE, 1 de enero de 1973 | https://eur-lex.europa.eu/eli/treaty/acc_1972/art_2/sign/eng art. 2 del Tratado de adhesión de 1972",
+    "revision1": "La adhesión efectiva se produjo el 1 de enero de 1973. El 22 de enero de 1972 se firmó el tratado, 1981 fue la segunda ampliación y 2013 la de Croacia.",
+    "revision2": "El Tratado fijó efectos de la ampliación el 1 de enero de 1973. El 22 de enero de 1972 se había firmado. El 1 de enero de 1981 corresponde a Grecia y el 1 de julio de 2013 a Croacia.",
+    "huella": "91d3b5edf5c8730ac8e1b4131408087e18d46edfa5fb0a6621bae0dce8a7260a"
+  },
+  {
+    "id": 284,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los lugares son verosímiles y el enunciado pregunta por firma, no por ratificación.",
+    "fuente": "Consejo de la UE, ficha del tratado de adhesión de 1972, firma (https://www.consilium.europa.eu/cs/documents/treaties-agreements/agreement/?id=1972004) | https://eur-lex.europa.eu/eli/treaty/acc_1972/act_1/exl_1/sign/eng Acta final de la firma del Tratado de adhesión de 1972",
+    "revision1": "La ficha registra Bruselas como lugar de firma. Atenas corresponde a Grecia y Corfú a la ampliación de 1995. Luxemburgo es sede de instituciones pero no de esta firma.",
+    "revision2": "El acta final sitúa la firma del Tratado de 1972 en Bruselas. Atenas y Corfú corresponden a otras ampliaciones y Luxemburgo no fue el lugar de esta firma.",
+    "huella": "6c6538cdbe2b19800dbf5ac8aa56c7ea482b004644d542748b298a11205ea41a"
+  },
+  {
+    "id": 285,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Aclara que se pregunta por adhesiones efectivas y da la lista en la explicación.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1973 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_es Historia de la UE, 1 de enero de 1973 | https://eur-lex.europa.eu/eli/dec/1973/101%281%29/oj/lit/pdf Decisión del Consejo de 1.1.1973 de adaptación a la adhesión, considerando sobre Noruega",
+    "revision1": "Entraron tres: Dinamarca, Irlanda y Reino Unido. Cuatro confunde los signatarios candidatos con las adhesiones que llegaron a hacerse efectivas, y dos o cinco no coinciden.",
+    "revision2": "Entraron tres, Dinamarca, Irlanda y Reino Unido. Cuatro cuenta a Noruega como miembro aunque no depositó los instrumentos de adhesión y ratificación. Dos y cinco tampoco coinciden con la relación efectiva.",
+    "huella": "cd7f4b39bad1af440174e8c1eedfe3d8573910c89e74fc60ae2c3a6594bc979c"
+  },
+  {
+    "id": 286,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta exige distinguir adhesiones de total y conserva cuatro cifras próximas.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1973 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_es Historia de la UE, 1 de enero de 1973",
+    "revision1": "Tres incorporaciones a seis miembros iniciales dan nueve. Diez corresponde a después de Grecia, y siete y ocho sumarían solo uno o dos.",
+    "revision2": "Los seis fundadores más los tres nuevos miembros sumaron nueve. Ocho y siete omiten incorporaciones y diez se alcanzó tras la adhesión griega.",
+    "huella": "612569fb3539a799c472466f9011e864e330071c86513638bb0b067cd2ba07f1"
+  },
+  {
+    "id": 287,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Utiliza fechas de firma y vigencia cercanas en contenido.",
+    "fuente": "Consejo de la UE, ficha del tratado de adhesión de 1972, firma (https://www.consilium.europa.eu/cs/documents/treaties-agreements/agreement/?id=1972004) | https://eur-lex.europa.eu/eli/treaty/acc_1972/act_1/exl_1/sign/eng Acta final de la firma del Tratado de adhesión de 1972 | https://eur-lex.europa.eu/eli/treaty/acc_1972/art_2/sign/eng art. 2 del Tratado de adhesión de 1972",
+    "revision1": "Se firmó el 22 de enero de 1972 en Bruselas. Enero de 1973 fue la adhesión, mayo de 1979 la firma griega y diciembre de 2011 no corresponde a una primera ampliación.",
+    "revision2": "El acta final fecha la firma en Bruselas el 22 de enero de 1972. El 1 de enero de 1973 fue la adhesión. El 28 de mayo de 1979 corresponde a la firma griega y el 9 de diciembre de 2011 queda fuera de esta ampliación.",
+    "huella": "88f051eacabf70b942d39400c85ef819940f8f8e5812877a4104c157b919ca35"
+  },
+  {
+    "id": 288,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencia fecha efectiva de las otras dos ampliaciones próximas.",
+    "fuente": "Portal de la Unión Europea, ampliación de 1.1.1981 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | Tratado de adhesión de Grecia, art. 2 (https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11979H%2FTXT) | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11979H%2FTXT art. 2 del Tratado de adhesión de Grecia y metadatos de entrada en vigor | https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es Historia de la UE, adhesiones de 1981 y 1986",
+    "revision1": "Grecia ingresó el 1 de enero de 1981. Mayo de 1979 es la firma, enero de 1973 la primera ampliación y enero de 1986 la tercera.",
+    "revision2": "Grecia ingresó el 1 de enero de 1981. El 28 de mayo de 1979 corresponde a su firma, y 1973 y 1986 son, respectivamente, la primera y la tercera ampliaciones.",
+    "huella": "3531b719ac97d26727682367309c4a17d8e6b4988b31b57ac35e6226d9aa0f01"
+  },
+  {
+    "id": 289,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene lugares de la misma clase y describe la firma exacta.",
+    "fuente": "Consejo de la UE, ficha del tratado de adhesión de Grecia, firma (https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=1979012) | https://eur-lex.europa.eu/eli/treaty/acc_1979/fna_1/sign/eng Acta final de la firma del Tratado de adhesión de Grecia",
+    "revision1": "La firma fue en Atenas. Bruselas corresponde a 1972, Corfú a 1994 y Luxemburgo no al tratado griego.",
+    "revision2": "El acta final sitúa la firma griega en Atenas. Bruselas y Corfú corresponden a otras ampliaciones y Luxemburgo no fue el lugar de esta firma.",
+    "huella": "9b9a79deea868347abcc1efc9264b9b87de940462b61eb9acccb580a9717f0b8"
+  },
+  {
+    "id": 290,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ofrece recuentos próximos y explica qué Estado se incorporó.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1981 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11979H%2FTXT art. 2 del Tratado de adhesión de Grecia y metadatos de entrada en vigor | https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es Historia de la UE, adhesiones de 1981 y 1986",
+    "revision1": "Grecia fue el único Estado incorporado. Dos corresponde a la tercera ampliación, tres a la primera y cuatro no fue el número de la segunda.",
+    "revision2": "Ingresó un Estado, Grecia. Dos, tres y cuatro se refieren a cifras incompatibles con la relación de Estados del tratado y la cronología de la adhesión.",
+    "huella": "76b0e3c624458c23adc0756efbd47c4ab55c9a568d8c81cf54cf72038c997467"
+  },
+  {
+    "id": 291,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Refuerza la secuencia de miembros antes y después.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1981 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11979H%2FTXT art. 2 del Tratado de adhesión de Grecia y metadatos de entrada en vigor | https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es Historia de la UE, adhesiones de 1981 y 1986",
+    "revision1": "Quedaron diez con Grecia. Nueve era el total previo y ocho u once no describen el resultado.",
+    "revision2": "La Grecia de la segunda ampliación fue el décimo miembro. Nueve era el total anterior, y ocho y once no son el total posterior.",
+    "huella": "f3d0797c211b00ec1ff56cb31efa705e8e9cd18f80cf96fd51f5b77d564b706c"
+  },
+  {
+    "id": 292,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas son fechas comparables de firma y adhesión.",
+    "fuente": "Consejo de la UE, ficha del tratado de adhesión de Grecia, firma (https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=1979012) | https://eur-lex.europa.eu/eli/treaty/acc_1979/fna_1/sign/eng Acta final de la firma del Tratado de adhesión de Grecia | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A11979H%2FTXT art. 2 del Tratado de adhesión de Grecia y metadatos de entrada en vigor",
+    "revision1": "Se firmó el 28 de mayo de 1979 en Atenas. Enero de 1981 fue entrada en vigor; 1972 y 1985 son otras firmas.",
+    "revision2": "La firma fue el 28 de mayo de 1979 en Atenas. El 1 de enero de 1981 fue el ingreso y las fechas de 1972 y 1985 corresponden a otras firmas.",
+    "huella": "cfbf7e67083eada27b224729a82b32f9e6f2d6872606ac05f3337d738815974e"
+  },
+  {
+    "id": 293,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la incorporación efectiva y mantiene fechas de otras ampliaciones.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1986 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11985I%2FTTE%2F02 art. 2 del Tratado de adhesión de España y Portugal | https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es Historia de la UE, adhesiones de 1981 y 1986",
+    "revision1": "España y Portugal ingresaron el 1 de enero de 1986. Junio de 1985 fue la firma; 1981 y 1995 corresponden a otras ampliaciones.",
+    "revision2": "España y Portugal ingresaron el 1 de enero de 1986. El 12 de junio de 1985 fue la firma, y el 1 de enero de 1981 y el de 1995 corresponden a otras ampliaciones.",
+    "huella": "86988844d0e61ec913fcd3fc6d7a143f5ef3e42cb36a9df5448cc4fffde38fbc"
+  },
+  {
+    "id": 294,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Usa cuatro pares de capitales o sedes plausibles.",
+    "fuente": "Acta final del Tratado de adhesión de España y Portugal, lugar de reunión y firma (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11985I%2FAFI) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11985I%2FAFI Acta final de la firma del Tratado de adhesión de España y Portugal",
+    "revision1": "Se firmó en Lisboa y Madrid. Corfú y Atenas son firmas de otras ampliaciones y Bruselas de la primera; el original delata la clave porque es la única pareja.",
+    "revision2": "El acta final recoge la reunión de los plenipotenciarios en Lisboa y Madrid con motivo de la firma del Tratado el 12 de junio de 1985. Corfú, Atenas y Bruselas corresponden a otras ampliaciones y son opciones de una sola ciudad, lo que delata la clave doble.",
+    "huella": "72797d2cb293469930698c7f60cc82257c45b02168292bce8521e76699870ec2"
+  },
+  {
+    "id": 295,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro cifras son comparables y se identifican ambos países.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1986 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11985I%2FTTE%2F02 art. 2 del Tratado de adhesión de España y Portugal | https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es Historia de la UE, adhesiones de 1981 y 1986",
+    "revision1": "Ingresaron dos Estados, España y Portugal. Uno y tres corresponden a ampliaciones próximas y cuatro no refleja esta ronda.",
+    "revision2": "Entraron España y Portugal, dos Estados. Uno corresponde a la ampliación griega, tres a otras ampliaciones y cuatro no refleja la relación efectiva de nuevos miembros de 1986.",
+    "huella": "2444468ec7352c166d474140a368884d9e9c81d60f1cb8b808386f5484a5cccf"
+  },
+  {
+    "id": 296,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explica el total de miembros a partir de las dos incorporaciones.",
+    "fuente": "Cronología oficial del Consejo, 1 de enero de 1986 (https://www.consilium.europa.eu/es/history/) | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11985I%2FTTE%2F02 art. 2 del Tratado de adhesión de España y Portugal | https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es Historia de la UE, adhesiones de 1981 y 1986",
+    "revision1": "La incorporación de España y Portugal elevó diez miembros a doce. Once contaría una sola adhesión y trece o catorce implicarían más de dos.",
+    "revision2": "Los diez Estados que figuraban como anteriores a la ampliación más España y Portugal sumaron doce. Once contaría una sola adhesión, y trece o catorce implicarían incorporaciones adicionales.",
+    "huella": "3d6cf04c81efb0a36e8043df7b8672871790d85601b825d7eb0ea7cf6b8442f9"
+  },
+  {
+    "id": 297,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen la firma y la entrada en vigor mediante hitos reales.",
+    "fuente": "Acta final del Tratado de adhesión de España y Portugal, fecha de firma (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11985I%2FAFI) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11985I%2FAFI Acta final de la firma del Tratado de adhesión de España y Portugal | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A11985I%2FTTE%2F02 art. 2 del Tratado de adhesión de España y Portugal",
+    "revision1": "Se firmó el 12 de junio de 1985. Enero de 1986 fue entrada en vigor; mayo de 1979 corresponde a Grecia y junio de 1994 a la cuarta ampliación.",
+    "revision2": "La firma en Lisboa y Madrid fue el 12 de junio de 1985. El 1 de enero de 1986 fue la entrada en vigor. Las fechas de 1979 y 1994 corresponden a las firmas de otros tratados de ampliación.",
+    "huella": "48e80df21a3afa5f8826944bf3dd12343108eb1f5b9bdd4950395b2270453249"
+  },
+  {
+    "id": 298,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por entrada efectiva y nombra a los Estados que ingresaron.",
+    "fuente": "Portal oficial de la Unión Europea, ampliación de 1.1.1995 (https://european-union.europa.eu/principles-countries-history/eu-enlargement_es) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A11994N%2FTTE%2F00#page=5 art. 2 del Tratado de la cuarta ampliación | https://european-union.europa.eu/principles-countries-history/eu-enlargement_es?prefLang=es Historia de la ampliación, 1.1.1995 | https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A31995D0001 Decisión del Consejo de 1.1.1995 de adaptación a la adhesión",
+    "revision1": "Austria, Finlandia y Suecia ingresaron el 1 de enero de 1995. Junio de 1994 fue la firma y 1986 y 2004 corresponden a otras ampliaciones.",
+    "revision2": "Austria, Finlandia y Suecia ingresaron el 1 de enero de 1995. El 24 de junio de 1994 fue la firma, y 1986 y 2004 corresponden a otras ampliaciones. Noruega no se incorporó.",
+    "huella": "4cf14ba567a5a363029d9641a0813784cbaae14df8c387e50f9a1f6570ebbbef"
+  },
+  {
+    "id": 299,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Conserva alternativas de lugares reales y explica el hito.",
+    "fuente": "Acta final del Tratado de adhesión de 1994, cláusula final (https://eur-lex.europa.eu/eli/treaty/acc_1994/fna_1/sign) | https://eur-lex.europa.eu/eli/treaty/acc_1994/fna_1/sign Acta final de la cuarta ampliación",
+    "revision1": "El acta final dice Corfú. Atenas y Bruselas se asocian a otros tratados y Luxemburgo no fue lugar de esta firma.",
+    "revision2": "El acta final y el instrumento sitúan la firma en Corfú el 24 de junio de 1994. Atenas y Bruselas fueron sedes de otras ampliaciones y Luxemburgo no fue el lugar de esta firma.",
+    "huella": "c4c91d22e3c38b7c33dc1a6d53bea091d8a11c69057a259aa5dc32c65ebe635e"
+  }
+]
