@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **4004 de 4104** preguntas activas. Se han aprobado **3839**, bloqueado **165** y reescrito **3525**. Quedan **100** sin doble revisión consolidada.
+Doble revisión consolidada de **4044 de 4104** preguntas activas. Se han aprobado **3877**, bloqueado **167** y reescrito **3560**. Quedan **60** sin doble revisión consolidada.
 
-El registro contiene **107 lotes consolidados**. El último según la cola es el **107**, hasta el ID **900319**.
+El registro contiene **108 lotes consolidados**. El último según la cola es el **108**, hasta el ID **900359**.
 
-El primer lote pendiente de consolidación es el **108** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900320**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **109** (RRHH, Tema 2 · Planificación, selección y condición funcionarial) y comienza en el ID **900360**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -24,8 +24,6 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 
 | Lote | Lectura | Fichas guardadas | Último ID guardado | Continuidad |
 | --- | --- | ---: | ---: | --- |
-| [108](en-curso/108-primera-lectura.json) | Primera | 40 de 40 | 900359 | Lectura completa |
-| [108](en-curso/108-segunda-lectura.json) | Segunda | 30 de 40 | 900349 | ID 900350 |
 | [109](en-curso/109-primera-lectura.json) | Primera | 40 de 40 | 900399 | Lectura completa |
 | [109](en-curso/109-segunda-lectura.json) | Segunda | 40 de 40 | 900399 | Lectura completa |
 | [110](en-curso/110-primera-lectura.json) | Primera | 20 de 20 | 900419 | Lectura completa |
@@ -57,7 +55,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 | Identifica el artículo · Global · Todas las normas | 33 | 33 | 0 | 0 | 33 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 196 | 4 | 0 | 194 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 85 | 1 | 0 | 76 |
-| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 191 | 9 | 100 | 177 |
+| RRHH · Tema 2 · Planificación, selección y condición funcionarial | 300 | 229 | 11 | 60 | 212 |
 
 ## Registro por lote
 
@@ -168,6 +166,7 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - [105](resultados/105.json) · 39 aprobadas, 1 bloqueadas, 31 reescritas. IDs reescritos 900200, 900201, 900202, 900203, 900207, 900208, 900210, 900212, 900213, 900214, 900215, 900216, 900217, 900218, 900219, 900220, 900221, 900222, 900223, 900224, 900225, 900226, 900227, 900228, 900229, 900230, 900231, 900234, 900236, 900237, 900239.
 - [106](resultados/106.json) · 38 aprobadas, 2 bloqueadas, 38 reescritas. IDs reescritos 900240, 900241, 900242, 900243, 900244, 900245, 900246, 900247, 900248, 900249, 900251, 900252, 900253, 900254, 900255, 900256, 900258, 900259, 900260, 900261, 900262, 900263, 900264, 900265, 900266, 900267, 900268, 900269, 900270, 900271, 900272, 900273, 900274, 900275, 900276, 900277, 900278, 900279.
 - [107](resultados/107.json) · 38 aprobadas, 2 bloqueadas, 32 reescritas. IDs reescritos 900280, 900281, 900282, 900283, 900284, 900285, 900287, 900288, 900289, 900290, 900292, 900293, 900294, 900295, 900296, 900298, 900300, 900302, 900304, 900305, 900306, 900308, 900309, 900310, 900311, 900312, 900313, 900314, 900316, 900317, 900318, 900319.
+- [108](resultados/108.json) · 38 aprobadas, 2 bloqueadas, 35 reescritas. IDs reescritos 900320, 900321, 900322, 900323, 900324, 900325, 900326, 900327, 900328, 900329, 900330, 900331, 900332, 900333, 900334, 900335, 900337, 900338, 900340, 900341, 900342, 900345, 900346, 900348, 900349, 900350, 900351, 900352, 900353, 900354, 900355, 900356, 900357, 900358, 900359.
 
 ## Preguntas bloqueadas
 
@@ -336,6 +335,8 @@ Estas fichas permiten continuar desde el ID indicado. El total consolidado se ac
 - ID 900257. La condición de estar sujeta a la regla básica no excluye que la Administración esté sujeta además al mínimo estatal del 10 %, por lo que 35 y 50 plazas pueden corresponder a mínimos aplicables en distintos ámbitos. Propuesta: preguntar cuántas plazas exige como mínimo el 7 % del artículo 59.1 en 500 vacantes, sin otras reglas de reserva. Mantiene «35 plazas.» y su posición. [Lote 106](resultados/106.json)
 - ID 900299. El enunciado dice «una persona» y no identifica si es funcionaria. El artículo 13.2 del Real Decreto 364/1995 excluye por preparación reciente al personal funcionario, circunstancia que confirma el artículo 3.15 del Real Decreto 387/2026. Como el supuesto no indica qué clase de órgano es, tampoco se puede inferir la condición funcionarial por las reglas de tribunales de acceso de los artículos 11 y 12. Propuesta de resolución tras autorización: «Una funcionaria de carrera propuesta como miembro de un tribunal de acceso funcionarial preparó aspirantes al cuerpo convocado cuatro años antes de publicarse la convocatoria. ¿Puede integrar el tribunal según el artículo 13.2 del Real Decreto 364/1995?». Se mantiene la clave literal en cuarta posición. [Lote 107](resultados/107.json)
 - ID 900301. El enunciado dice «un miembro» sin indicar si es funcionario. El artículo 13.2 del Real Decreto 364/1995 excluye por preparación reciente a funcionarios. La causa legal de abstención sí obliga a apartarse y permite recusación, pero no acredita por sí sola el otro fundamento que afirma la clave. Propuesta de resolución tras autorización: «Un funcionario de carrera propuesto para un tribunal de acceso funcionarial preparó aspirantes al cuerpo convocado cuatro años antes de publicarse la convocatoria y concurre además una causa de abstención del artículo 23 de la Ley 40/2015. ¿Qué regla se aplica?». Se mantiene la clave literal en tercera posición. [Lote 107](resultados/107.json)
+- ID 900339. El enunciado original puede referirse a completar la formación o a recibir materialmente un título que ya estaba en condiciones de obtener. El artículo 18.2 fija la fecha de cumplimiento en el cierre de solicitudes y la norma común 3.7 de la Resolución de 24 de noviembre de 2026 admite a quien está en condiciones de obtener el título entonces. Si ya estaba en condiciones, la clave negativa es jurídicamente incorrecta para ese supuesto. Propuesta de resolución tras autorización. Sustituir el enunciado por «Una persona supera la última asignatura exigida para obtener el título después del cierre de solicitudes, antes de publicarse la lista provisional. ¿Cumple el requisito de titulación a tiempo conforme al artículo 18.2 del Real Decreto 364/1995?». Mantener la clave literal y su tercera posición. [Lote 108](resultados/108.json)
+- ID 900344. El original pregunta por el plazo máximo sin acotarlo al plazo ordinario del artículo 20.1. La norma común 5.1 de la convocatoria estatal de 24 de noviembre de 2026 permite excepcionalmente ampliarlo por un mes si concurren las condiciones del artículo 23 de la Ley 39/2015. Así, la opción «dos meses» es defendible si se acuerda esa ampliación. Propuesta de resolución tras autorización. Preguntar «Según el artículo 20.1 del Real Decreto 364/1995, ¿qué plazo máximo ordinario, sin ampliación, tiene la autoridad convocante para dictar la resolución que aprueba la lista de personas admitidas y excluidas desde que expira el plazo de solicitudes?». Mantener la clave literal y su tercera posición. [Lote 108](resultados/108.json)
 
 ## Fuentes consultadas
 
@@ -690,6 +691,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1995-25444](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444>) · 1 pregunta.
 - [BOE-A-1995-25714](<https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714>) · 1 pregunta.
 - [BOE-A-1997-25336](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336>) · 101 preguntas.
+- [BOE-A-1997-28053](<https://www.boe.es/buscar/act.php?id=BOE-A-1997-28053>) · 2 preguntas.
 - [BOE-A-1998-16718](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718>) · 7 preguntas.
 - [BOE-A-1998-19580](<https://www.boe.es/buscar/act.php?id=BOE-A-1998-19580>) · 1 pregunta.
 - [BOE-A-2000-1007](<https://www.boe.es/buscar/act.php?id=BOE-A-2000-1007>) · 36 preguntas.
@@ -716,7 +718,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2014-12326](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326>) · 4 preguntas.
 - [BOE-A-2014-3372](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-3372>) · 1 pregunta.
 - [BOE-A-2014-879](<https://www.boe.es/buscar/act.php?id=BOE-A-2014-879>) · 31 preguntas.
-- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 32 preguntas.
+- [BOE-A-2015-10565](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565>) · 33 preguntas.
 - [BOE-A-2015-10566](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566>) · 52 preguntas.
 - [BOE-A-2015-11346](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11346>) · 1 pregunta.
 - [BOE-A-2015-11724](<https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724>) · 15 preguntas.
@@ -760,7 +762,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1990-18696.](<https://www.boe.es/buscar/doc.php?id=BOE-A-1990-18696.>) · 1 pregunta.
 - [BOE-A-1992-20403](<https://www.boe.es/buscar/doc.php?id=BOE-A-1992-20403>) · 6 preguntas.
 - [BOE-A-1994-28970](<https://www.boe.es/buscar/doc.php?id=BOE-A-1994-28970>) · 2 preguntas.
-- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 62 preguntas.
+- [BOE-A-1995-8729](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8729>) · 98 preguntas.
 - [BOE-A-1995-8730](<https://www.boe.es/buscar/doc.php?id=BOE-A-1995-8730>) · 10 preguntas.
 - [BOE-A-1999-10228](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-10228>) · 1 pregunta.
 - [BOE-A-1999-8927](<https://www.boe.es/buscar/doc.php?id=BOE-A-1999-8927>) · 1 pregunta.
@@ -790,7 +792,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 369 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 370 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
@@ -806,7 +808,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2022-4972](<https://www.boe.es/buscar/doc.php?id=BOE-A-2022-4972>) · 2 preguntas.
 - [BOE-A-2023-12663](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-12663>) · 1 pregunta.
 - [BOE-A-2023-24508](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24508>) · 1 pregunta.
-- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 121 preguntas.
+- [BOE-A-2023-25758](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758>) · 126 preguntas.
 - [BOE-A-2023-26452](<https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26452>) · 2 preguntas.
 - [BOE-A-2024-665](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-665>) · 1 pregunta.
 - [BOE-A-2024-8609](<https://www.boe.es/buscar/doc.php?id=BOE-A-2024-8609>) · 1 pregunta.
@@ -815,7 +817,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2025-22788](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-22788>) · 2 preguntas.
 - [BOE-A-2025-26605](<https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605>) · 33 preguntas.
 - [BOE-A-2026-14329](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329>) · 1 pregunta.
-- [BOE-A-2026-24839](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839>) · 2 preguntas.
+- [BOE-A-2026-24839](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839>) · 18 preguntas.
 - [BOE-A-2026-5715](<https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5715>) · 1 pregunta.
 - [BOE-T-1981-4525](<https://www.boe.es/buscar/doc.php?id=BOE-T-1981-4525>) · 1 pregunta.
 - [BOE-T-1982-16307](<https://www.boe.es/buscar/doc.php?id=BOE-T-1982-16307>) · 1 pregunta.
@@ -873,8 +875,9 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2025-7429](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7429>) · 1 pregunta.
 - [BOE-A-2026-10881](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10881>) · 14 preguntas.
 - [BOE-A-2026-11837](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11837>) · 1 pregunta.
+- [BOE-A-2026-14448](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14448>) · 4 preguntas.
 - [BOE-A-2026-20528](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20528>) · 2 preguntas.
-- [BOE-A-2026-9946](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946>) · 26 preguntas.
+- [BOE-A-2026-9946](<https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9946>) · 27 preguntas.
 - [BOE-B-2026-29314](<https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29314>) · 1 pregunta.
 - [BOE-T-1981-4524](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1981-4524>) · 2 preguntas.
 - [BOE-T-1992-17448](<https://www.boe.es/diario_boe/txt.php?id=BOE-T-1992-17448>) · 1 pregunta.
