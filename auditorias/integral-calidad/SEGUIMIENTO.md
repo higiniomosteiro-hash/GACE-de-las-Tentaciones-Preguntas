@@ -2,11 +2,11 @@
 
 Rama `v7-auditoria-integral-calidad`. Base de la cola `1b9f471ae0673956c5eccfc926b0fc2f969b0d9f`.
 
-Doble revisión consolidada de **3446 de 4104** preguntas activas. Se han aprobado **3298**, bloqueado **148** y reescrito **3009**. Quedan **658** sin doble revisión consolidada.
+Doble revisión consolidada de **3485 de 4104** preguntas activas. Se han aprobado **3334**, bloqueado **151** y reescrito **3045**. Quedan **619** sin doble revisión consolidada.
 
-El registro contiene **92 lotes consolidados**. El último según la cola es el **092**, hasta el ID **4235**.
+El registro contiene **93 lotes consolidados**. El último según la cola es el **093**, hasta el ID **4274**.
 
-El primer lote pendiente de consolidación es el **093** (Identifica el artículo, Recursos humanos) y comienza en el ID **4236**. La [cola](cola.json) conserva el orden.
+El primer lote pendiente de consolidación es el **094** (Identifica el artículo, Global · Todas las normas) y comienza en el ID **4457**. La [cola](cola.json) conserva el orden.
 
 En el lote 062 las 24 claves están en la primera posición del banco de partida. En el lote 073 las 28 claves ocupan también esa posición. Se conservaron las posiciones conforme al encargo.
 
@@ -14,7 +14,7 @@ En los IDs 3387 y 3388 la explicación y el registro de resultados citan el apar
 
 El banco de partida agrupa las claves por categoría en los IDs 3501–3535, 3536–3565, 3566–3587 y 3588–3607. En esos 107 IDs la posición de la clave repite el ciclo 4, 3, 2, 1. El patrón permite anticipar respuestas al recorrer el banco en su orden original. El encargo exige conservar tanto el orden como el literal y la posición de las claves. Si se autoriza una actuación posterior, puede evaluarse un orden de presentación aleatorio que mantenga los identificadores y el progreso almacenado.
 
-En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2 · lote 092, 3, 4, 1, 2. Las posiciones se conservaron.
+En los lotes de identificación de artículos el banco de partida repite ciclos de posición de la clave: lote 090, 4, 1, 2, 3 · lote 091, 3, 4, 1, 2 · lote 092, 3, 4, 1, 2 · lote 093, 1, 2, 3, 4. Las posiciones se conservaron.
 
 
 ## Cobertura por tema
@@ -38,7 +38,7 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 | Contratos del Sector Público · Tema 1 · Especial · Régimen jurídico y jurisdicción | 115 | 111 | 4 | 0 | 111 |
 | Identifica el artículo · Contratos del Sector Público | 70 | 68 | 2 | 0 | 67 |
 | Identifica el artículo · Gestión financiera | 62 | 62 | 0 | 0 | 62 |
-| Identifica el artículo · Recursos humanos | 39 | 0 | 0 | 39 | 0 |
+| Identifica el artículo · Recursos humanos | 39 | 36 | 3 | 0 | 36 |
 | Identifica el artículo · Global · Todas las normas | 33 | 0 | 0 | 33 | 0 |
 | Unión Europea · Tema 2 · La organización de la Unión Europea (I) | 200 | 0 | 0 | 200 | 0 |
 | Organización del Estado · Tema 4 · La Corona | 86 | 0 | 0 | 86 | 0 |
@@ -138,6 +138,7 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 - [090](resultados/090.json) · 30 aprobadas, 0 bloqueadas, 30 reescritas. IDs reescritos 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151, 4152, 4153, 4154, 4155, 4156, 4157, 4158, 4159, 4164, 4165, 4166, 4167, 4168, 4169, 4170, 4171, 4172.
 - [091](resultados/091.json) · 40 aprobadas, 0 bloqueadas, 40 reescritas. IDs reescritos 4174, 4175, 4176, 4177, 4178, 4179, 4180, 4181, 4182, 4183, 4184, 4185, 4186, 4187, 4188, 4189, 4190, 4191, 4192, 4193, 4194, 4195, 4196, 4197, 4198, 4199, 4200, 4201, 4202, 4203, 4204, 4205, 4206, 4207, 4208, 4209, 4210, 4211, 4212, 4213.
 - [092](resultados/092.json) · 22 aprobadas, 0 bloqueadas, 22 reescritas. IDs reescritos 4214, 4215, 4216, 4217, 4218, 4219, 4220, 4221, 4222, 4223, 4224, 4225, 4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235.
+- [093](resultados/093.json) · 36 aprobadas, 3 bloqueadas, 36 reescritas. IDs reescritos 4236, 4237, 4238, 4239, 4240, 4241, 4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249, 4250, 4251, 4252, 4255, 4256, 4257, 4258, 4259, 4260, 4261, 4262, 4263, 4264, 4266, 4267, 4268, 4269, 4270, 4271, 4272, 4273, 4274.
 
 ## Preguntas bloqueadas
 
@@ -289,6 +290,9 @@ En los lotes de identificación de artículos el banco de partida repite ciclos 
 - ID 3719. Bloqueo. La clave acierta en la naturaleza privada, pero atribuye conjuntamente los artículos 321 y 322 a la preparación y adjudicación. El artículo 321 regula la adjudicación y el 322 los efectos, la modificación y la extinción, además de la responsabilidad por defectos o errores en el supuesto específico del apartado 2. Propongo en la misma posición «Porque su contrato es privado y se rige por el artículo 321 para la adjudicación y el artículo 322 para los efectos, la modificación y la extinción». Cambiar el literal de la clave requiere autorización. [Lote 088](resultados/088.json)
 - ID 4129. La rúbrica «Prohibiciones de contratar» corresponde al artículo 71, pero el enunciado no pregunta por la rúbrica ni por la enumeración de las causas. El artículo 72 también regula las prohibiciones al establecer cómo se aprecian y declaran. Como ambos figuran entre las alternativas, el verbo «regula» no identifica una única respuesta. Propuesta: «¿Qué artículo de la LCSP enumera las circunstancias que impiden contratar con las entidades del sector público previstas en su artículo 3?». Conservar la clave literal «Artículo 71» y su posición. [Lote 089](resultados/089.json)
 - ID 4136. La rúbrica del artículo 86 identifica la regla común de acreditación de la solvencia. Los artículos 87, 88 y 89, también ofrecidos, regulan directamente medios para acreditar tipos concretos de solvencia. El enunciado pregunta qué artículo los regula, sin indicar que busca el régimen común ni pedir la rúbrica. Propuesta: «¿Qué artículo de la LCSP contiene la regla común para acreditar tanto la solvencia económica y financiera como la técnica o profesional mediante los documentos que determine el órgano de contratación?». Conservar la clave literal «Artículo 86» y su posición. [Lote 089](resultados/089.json)
+- ID 4253. El artículo 16.3.a también regula la carrera horizontal y es el que define de forma expresa la progresión sin cambio de puesto que invoca la explicación original. El artículo 17 concreta sus reglas de desarrollo. El enunciado genérico permite ambas respuestas. Propuesta: «¿Qué artículo del TREBEP prevé, al regular la carrera horizontal, un sistema de grados, categorías o escalones de ascenso generalmente consecutivo y la valoración de la trayectoria profesional?» Conservar la clave original y su posición. [Lote 093](resultados/093.json)
+- ID 4254. El artículo 16.3.c y d enumera y define las dos modalidades de promoción interna y el artículo 18 regula sus requisitos y selección. La pregunta original no distingue ambos aspectos, por lo que ambos artículos resultan defendibles. Propuesta: «¿Qué artículo del TREBEP exige, para la promoción interna, al menos dos años de servicio activo en el subgrupo inferior o en el grupo si no tiene subgrupos?» Conservar la clave original y su posición. [Lote 093](resultados/093.json)
+- ID 4265. El artículo 76 también regula los cuerpos y escalas al distribuirlos por grupos según titulación. El artículo 75 regula su agrupación, creación, modificación y supresión. La pregunta original no delimita cuál de esos elementos debe identificarse. Propuesta: «¿Qué artículo del TREBEP exige que los cuerpos y escalas de funcionarios se creen, modifiquen y supriman por ley de las Cortes Generales o de las asambleas autonómicas?» Conservar la clave original y su posición. [Lote 093](resultados/093.json)
 
 ## Fuentes consultadas
 
@@ -606,7 +610,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-1980-10270](<https://www.boe.es/buscar/doc.php?id=BOE-A-1980-10270>) · 3 preguntas.
 - [BOE-A-1983-17577](<https://www.boe.es/buscar/doc.php?id=BOE-A-1983-17577>) · 1 pregunta.
 - [BOE-A-1983-34167](<https://www.boe.es/buscar/doc.php?id=BOE-A-1983-34167>) · 1 pregunta.
-- [BOE-A-1984-17387](<https://www.boe.es/buscar/doc.php?id=BOE-A-1984-17387>) · 13 preguntas.
+- [BOE-A-1984-17387](<https://www.boe.es/buscar/doc.php?id=BOE-A-1984-17387>) · 14 preguntas.
 - [BOE-A-1985-151](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-151>) · 15 preguntas.
 - [BOE-A-1985-16660](<https://www.boe.es/buscar/doc.php?id=BOE-A-1985-16660>) · 6 preguntas.
 - [BOE-A-1986-1216](<https://www.boe.es/buscar/doc.php?id=BOE-A-1986-1216>) · 6 preguntas.
@@ -644,7 +648,7 @@ Los resultados por ID incluyen el artículo, el apartado o el fundamento aplicab
 - [BOE-A-2015-11430](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11430>) · 15 preguntas.
 - [BOE-A-2015-11431](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431>) · 4 preguntas.
 - [BOE-A-2015-11435](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11435>) · 1 pregunta.
-- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 218 preguntas.
+- [BOE-A-2015-11719](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11719>) · 257 preguntas.
 - [BOE-A-2015-3444](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3444>) · 4 preguntas.
 - [BOE-A-2015-8168](<https://www.boe.es/buscar/doc.php?id=BOE-A-2015-8168>) · 2 preguntas.
 - [BOE-A-2016-3914](<https://www.boe.es/buscar/doc.php?id=BOE-A-2016-3914>) · 1 pregunta.
