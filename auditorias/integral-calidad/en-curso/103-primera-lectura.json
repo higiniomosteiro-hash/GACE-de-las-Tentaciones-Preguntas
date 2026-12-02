@@ -1,0 +1,675 @@
+{
+  "lote": "103",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": null,
+  "pendientes": [],
+  "registros": [
+    {
+      "id": 900120,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Elimino la pista de capitalización y formulo resultados alternativos en el mismo registro.",
+      "fuente": "TREBEP art. 69.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La tercera conserva ambas finalidades. No persigue uniformar puestos, desvincular resultados y recursos ni limitarse al equilibrio presupuestario. Efectivos, distribución y formación son medios para esos fines.",
+      "changes": {
+        "options": [
+          "homogeneidad de los puestos y estabilidad de las dotaciones",
+          "eficacia de los servicios y uniformidad de los puestos",
+          "eficacia de los servicios y eficiencia de los recursos económicos",
+          "equilibrio presupuestario y contención del gasto de personal"
+        ]
+      }
+    },
+    {
+      "id": 900121,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Hago que la pregunta pida cómo se integran ambos instrumentos y que todas las alternativas relacionen sus funciones.",
+      "fuente": "TREBEP arts. 69.2.c y e, 70.1 y 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69); RDL 6/2023 arts. 107.3 y 108.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19)",
+      "revision1": "La segunda es la única que permite que la planificación use ambos instrumentos para fines distintos. La primera los invierte. La RPT ordena los puestos sin sustituir el instrumento de nuevo ingreso. El art. 107.3 vincula la planificación a movilidad y provisión.",
+      "changes": {
+        "question": "Un organismo estatal prevé redistribuir al personal que ya tiene y cubrir otras necesidades con personal de nuevo ingreso. ¿Cómo encajan la movilidad y la oferta de empleo público en su planificación?",
+        "options": [
+          "La movilidad sirve para el nuevo ingreso y la OEP redistribuye los efectivos disponibles.",
+          "La movilidad y la OEP pueden integrarse en la planificación, con finalidades distintas.",
+          "La movilidad se integra en la planificación y la RPT sustituye a la OEP si hay puestos vacantes.",
+          "La OEP se integra en la planificación y las medidas de movilidad quedan fuera del plan."
+        ],
+        "explanation": "La movilidad permite redistribuir al personal existente. La oferta de empleo público atiende las necesidades con asignación presupuestaria que deben cubrirse mediante personal de nuevo ingreso. La planificación estratégica establece criterios y medidas para ambos instrumentos."
+      }
+    },
+    {
+      "id": 900122,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Igualo la capitalización y el formato de las listas.",
+      "fuente": "TREBEP art. 69.2.a (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La primera incluye dimensión cuantitativa y cualitativa de disponibilidad y necesidad. Las otras prescinden de perfiles, omiten los efectivos de partida o sustituyen las necesidades por vacantes.",
+      "changes": {
+        "options": [
+          "disponibilidades, necesidades y perfiles profesionales",
+          "disponibilidades, necesidades y vacantes presupuestadas",
+          "necesidades, perfiles profesionales y previsiones de jubilación",
+          "disponibilidades, vacantes y sistemas de provisión"
+        ],
+        "explanation": "El análisis compara el personal disponible con el necesario tanto en número de efectivos como en perfiles profesionales o niveles de cualificación."
+      }
+    },
+    {
+      "id": 900123,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Formulo un caso de diagnóstico y quito las exclusiones sistemáticas que delataban la clave.",
+      "fuente": "TREBEP art. 69.2.a y e (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La primera describe el diagnóstico previsto en la letra a. Las vacantes y la libre designación no lo agotan. No se difiere el estudio de perfiles a una convocatoria ni se limita el análisis a jubilaciones.",
+      "changes": {
+        "question": "Una Administración prepara un plan de ordenación de recursos humanos para afrontar nuevas funciones y varias jubilaciones. ¿Qué análisis corresponde al artículo 69.2.a del TREBEP?",
+        "options": [
+          "Disponibilidades y necesidades de personal, tanto en número de efectivos como en perfiles profesionales.",
+          "Vacantes con dotación presupuestaria y procedimiento de provisión de cada una.",
+          "Número de plazas que se ofertarán y requisitos de acceso a los cuerpos convocados.",
+          "Jubilaciones previstas y crédito anual destinado a retribuciones."
+        ]
+      }
+    },
+    {
+      "id": 900124,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso distractores próximos que trasladan la respuesta a otras medidas del mismo apartado y armonizo mayúsculas.",
+      "fuente": "TREBEP art. 69.2.b–d (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La cuarta corresponde a la organización del trabajo y a los cambios en las estructuras de puestos. La letra no determina sistemas selectivos ni regula directamente retribuciones o carrera por norma legal.",
+      "changes": {
+        "options": [
+          "disponibilidades de efectivos y perfiles profesionales",
+          "implantación de itinerarios formativos y medidas de promoción interna",
+          "movilidad del personal y concursos limitados a determinados ámbitos",
+          "sistemas de organización del trabajo y estructuras de puestos"
+        ],
+        "explanation": "La letra b permite prever sistemas de organización del trabajo y modificaciones de las estructuras de puestos. El análisis de efectivos, la movilidad y la formación figuran en otras letras del mismo apartado."
+      }
+    },
+    {
+      "id": 900125,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierto la repetición literal en aplicación a un cambio de unidades y retiro la alusión irrelevante a convocar una OEP.",
+      "fuente": "TREBEP art. 69.2.b y arts. 55.2 y 61 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La cuarta es la medida de la letra b. Régimen selectivo, fijación de retribuciones básicas y lista de aprobados no son actuaciones de organización del trabajo o modificación estructural del plan.",
+      "changes": {
+        "question": "Una Administración quiere redefinir cómo distribuye el trabajo entre sus unidades y qué puestos necesita en cada una. ¿Qué medida puede prever en su plan conforme al artículo 69.2.b del TREBEP?",
+        "explanation": "La letra b permite prever cambios en los sistemas de organización del trabajo y en la estructura de puestos. Esas previsiones ordenan cómo se presta el servicio y qué puestos requiere la organización."
+      }
+    },
+    {
+      "id": 900126,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Especifico que se redistribuyen efectivos existentes y elimino la pista de capitalización.",
+      "fuente": "TREBEP art. 69.2.c–e (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69) y RD 364/1995 arts. 2.1 y 59 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2)",
+      "revision1": "La primera identifica la redistribución como movilidad de efectivos existentes. Nuevo ingreso incorpora personal, formación adquiere capacidades y promoción interna permite progresión profesional.",
+      "changes": {
+        "question": "En un plan de ordenación de recursos humanos, ¿en qué tipo de medidas se encuadra la redistribución de efectivos existentes?",
+        "options": [
+          "medidas de movilidad",
+          "medidas de incorporación de personal de nuevo ingreso",
+          "medidas de formación",
+          "medidas de promoción interna"
+        ]
+      }
+    },
+    {
+      "id": 900127,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Retiro del enunciado la letra que da la clave y la exclusión que delata las alternativas. Conservo el supuesto práctico.",
+      "fuente": "TREBEP art. 69.2.a y c–e (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69) y RD 364/1995 art. 2.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2)",
+      "revision1": "La cuarta atiende la redistribución. La OEP incorpora personal de nuevo ingreso y la promoción interna no cumple por sí sola el objetivo. Un diagnóstico sin medida de movilidad no redistribuye efectivos.",
+      "changes": {
+        "question": "Un organismo detecta que una unidad tiene más efectivos de los que necesita y otra requiere refuerzos. ¿Qué medida puede incluir en su plan para redistribuir el personal disponible?",
+        "options": [
+          "Previsión de incorporación de personal mediante la oferta de empleo público.",
+          "Medidas de promoción interna del personal.",
+          "Análisis de necesidades y de perfiles profesionales de las unidades.",
+          "Medidas de movilidad del personal."
+        ]
+      }
+    },
+    {
+      "id": 900128,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Retiro «solo» y equiparo extensión, forma y capitalización de las cuatro listas.",
+      "fuente": "TREBEP art. 69.2.c–e y capítulo III del título V (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La cuarta conserva las tres medidas de la letra d. La voluntaria no es la modalidad individualizada en esa letra. La libre designación es provisión y la selección externa se vincula al nuevo ingreso.",
+      "changes": {
+        "options": [
+          "promoción interna, formación y movilidad voluntaria",
+          "promoción interna, libre designación y movilidad forzosa",
+          "formación, selección externa y movilidad forzosa",
+          "promoción interna, formación y movilidad forzosa"
+        ]
+      }
+    },
+    {
+      "id": 900129,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Traslado la regla a un supuesto de cualificación y traslado necesario. Los distractores permutan una medida del conjunto.",
+      "fuente": "TREBEP art. 69.2.c–e (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La segunda recoge conjuntamente promoción interna, formación y movilidad forzosa. La primera sustituye la forzosa por voluntaria, la tercera la excluye y la cuarta incorpora selección externa y omite promoción.",
+      "changes": {
+        "question": "Un plan de ordenación busca facilitar el ascenso interno, adquirir nuevas competencias y trasladar obligatoriamente efectivos cuando corresponda. ¿Qué conjunto de medidas del artículo 69.2.d del TREBEP permite atender esos objetivos?",
+        "options": [
+          "Promoción interna, formación del personal y movilidad voluntaria.",
+          "Promoción interna, formación del personal y movilidad forzosa.",
+          "Promoción interna, selección externa y movilidad forzosa.",
+          "Formación del personal, libre designación y movilidad forzosa."
+        ]
+      }
+    },
+    {
+      "id": 900130,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Acoto al art. 69.2.e y uso siglas o nombres con el mismo formato y capitalización.",
+      "fuente": "TREBEP arts. 69.2.e, 70.1, 71 y 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La primera corresponde a la previsión de nuevo ingreso. El registro recoge datos del personal, la RPT ordena puestos y la evaluación del desempeño valora la conducta o rendimiento. El art. 70.1 admite otro instrumento similar para cubrir necesidades con dotación.",
+      "changes": {
+        "question": "En un plan de ordenación de recursos humanos, ¿mediante qué instrumento prevé el artículo 69.2.e del TREBEP la incorporación de personal de nuevo ingreso?",
+        "options": [
+          "la OEP",
+          "el registro de personal",
+          "la RPT",
+          "el plan de promoción interna"
+        ],
+        "explanation": "El artículo 69.2.e del TREBEP identifica la oferta de empleo público (OEP) al prever incorporaciones de nuevo ingreso. El registro de personal y la relación de puestos de trabajo cumplen funciones distintas."
+      }
+    },
+    {
+      "id": 900131,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierto la repetición de la letra e en un supuesto que exige distinguir movilidad y nuevo ingreso.",
+      "fuente": "TREBEP arts. 69.2.b–e y 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a69)",
+      "revision1": "La primera describe la letra e. Redistribución es movilidad; formación se dirige a personas ya empleadas y cambiar la estructura ordena puestos. Ninguna de las otras tres sirve por sí para el nuevo ingreso.",
+      "changes": {
+        "question": "Una Administración ha analizado los puestos que puede cubrir con personal propio. Su plan debe prever la cobertura de las necesidades restantes, dotadas presupuestariamente y que requieren personal de nuevo ingreso. ¿Qué previsión contempla el artículo 69.2.e del TREBEP?",
+        "options": [
+          "La incorporación a través de la oferta de empleo público.",
+          "La redistribución de efectivos existentes mediante movilidad.",
+          "La formación del personal que ya presta servicios.",
+          "La modificación de la estructura de puestos de trabajo."
+        ]
+      }
+    },
+    {
+      "id": 900132,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Sustituyo los tres marcadores de exclusividad por pares de instrumentos plausibles.",
+      "fuente": "RDL 6/2023 arts. 106 y 107.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-18)",
+      "revision1": "La primera corresponde a planes de actuación o equivalentes. Las relaciones de puestos son un instrumento técnico específico, los planes integrales de recursos humanos pertenecen al régimen reglamentario de planes de empleo y la OEP se articula dentro de la planificación.",
+      "changes": {
+        "options": [
+          "planes o instrumentos equivalentes de planificación estratégica",
+          "relaciones de puestos y registros de personal",
+          "ofertas de empleo público y convocatorias selectivas",
+          "catálogos de cuerpos y plantillas presupuestarias"
+        ],
+        "explanation": "El artículo 106 dispone que la Administración del Estado actúa conforme a planes de actuación o instrumentos de planificación estratégica equivalentes. La oferta de empleo público se articula dentro de esa planificación."
+      }
+    },
+    {
+      "id": 900133,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Sitúo la combinación en un caso de plan departamental y alineo las cuatro opciones en alcance, negociación y evaluación.",
+      "fuente": "RDL 6/2023 art. 107.4–5 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19) y Orden TDF/380/2024 art. 3 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a3)",
+      "revision1": "La cuarta conserva las clases general y específica y el orden negociación–adopción–evaluación. Los sectoriales tampoco quedan excluidos. No hay requisito de que sean solo específicos ni sustitución por informe de Hacienda. General obligatorio y negociación tardía no describen el sistema.",
+      "changes": {
+        "question": "Un ministerio quiere adoptar un plan estratégico propio de recursos humanos. ¿Qué regla sobre el alcance y la tramitación de estos planes resulta aplicable?",
+        "options": [
+          "Pueden ser generales o específicos; el trámite colectivo se realiza después de su adopción.",
+          "Los específicos sustituyen la negociación colectiva previa por un informe del Ministerio de Hacienda.",
+          "Los de ámbito general se negocian antes y los específicos se evalúan antes de su adopción.",
+          "Pueden ser generales o específicos, se negocian previamente y son objeto de evaluación posterior."
+        ],
+        "explanation": "Hay planes de ámbito general, planes específicos de departamentos u organismos y, además, planes de reestructuración de sectores concretos. Todos se someten a negociación colectiva previa en su ámbito y a evaluación posterior."
+      }
+    },
+    {
+      "id": 900134,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Preciso que se pregunta por el horizonte de la planificación. Los distractores permutan rasgos y no se limitan a repetir que no hay revisión.",
+      "fuente": "RDL 6/2023 art. 107.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19) y Orden TDF/380/2024 arts. 4.1 y 7.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a4)",
+      "revision1": "La primera corresponde al escenario de empleo público plurianual y a la revisión periódica. Anual inalterable, bienal sin revisión e indefinida no revisable no describen la planificación. El plan general concreto de la Orden tiene vigencia anual.",
+      "changes": {
+        "question": "Según el artículo 107.1 del Real Decreto-ley 6/2023, ¿qué horizonte y regla de revisión tiene la planificación estratégica de recursos humanos del Estado?",
+        "options": [
+          "plurianual y de revisión periódica",
+          "anual y de revisión periódica",
+          "plurianual y de revisión al vencimiento",
+          "bienal y de revisión al vencimiento"
+        ],
+        "explanation": "El artículo 107.1 establece un escenario plurianual de empleo público revisable periódicamente. La vigencia anual de los planes de ámbito general prevista en la Orden TDF/380/2024 se refiere a un instrumento concreto."
+      }
+    },
+    {
+      "id": 900135,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Diferencio la aplicación práctica del ítem de memoria usando el vínculo entre el plan anual y el horizonte estratégico.",
+      "fuente": "RDL 6/2023 art. 107.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19), Orden TDF/380/2024 arts. 4.1 y 7.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a4) y TREBEP art. 70.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a70)",
+      "revision1": "La tercera conserva ambas reglas. La planificación no tiene vigencia anual ligada a cada oferta, no se limita a revisión final y no es indefinida ni depende solo de modificar una RPT.",
+      "changes": {
+        "question": "Una unidad identifica necesidades de empleo público para varios ejercicios. Al preparar el plan de ámbito general de vigencia anual, ¿qué horizonte y regla de revisión mantiene la planificación estratégica según el artículo 107.1 del Real Decreto-ley 6/2023?",
+        "explanation": "La planificación estratégica establece un escenario plurianual sometido a revisión periódica. La vigencia anual del plan de ámbito general y la aprobación anual de la oferta de empleo público son reglas distintas."
+      }
+    },
+    {
+      "id": 900136,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Ajusto la sintaxis de las cuatro opciones y sustituyo los descartes obvios por fines alternativos en gestión de personal.",
+      "fuente": "RDL 6/2023 art. 107.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19)",
+      "revision1": "La segunda resume la retención del talento y la orientación al servicio público. No se busca renovar de forma generalizada ni conservar puestos cuando cambian necesidades, y la selección externa no es el único objetivo.",
+      "changes": {
+        "options": [
+          "renovación general de efectivos e incremento de las dotaciones",
+          "retención del talento y mejora del servicio",
+          "estabilidad de las plantillas y uniformidad de los puestos",
+          "incorporación de nuevo personal y fijación de créditos salariales"
+        ]
+      }
+    },
+    {
+      "id": 900137,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Formulo un supuesto de perfiles técnicos y sustituyo las exclusiones repetitivas por estrategias alternativas comparables.",
+      "fuente": "RDL 6/2023 art. 107.1–3 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19)",
+      "revision1": "La segunda integra adecuación de perfiles, formación, carrera y motivación. Plazas de nuevo ingreso y previsiones presupuestarias no agotan la planificación. Formación y carrera sí son medios para desarrollar y retener talento.",
+      "changes": {
+        "question": "Un organismo estatal detecta que ciertos puestos requieren competencias nuevas y tiene dificultades para retener al personal cualificado. ¿Qué actuación responde al artículo 107.2 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Mantener los puestos y centrar la planificación en las plazas de nuevo ingreso.",
+          "Adecuar los perfiles a los puestos e impulsar la formación, la carrera y la motivación para retener el talento.",
+          "Trasladar la formación y el desarrollo de carrera a un programa separado de la planificación.",
+          "Dimensionar la plantilla presupuestaria antes de definir perfiles y dejar su estudio para las convocatorias."
+        ]
+      }
+    },
+    {
+      "id": 900138,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Igualo número de elementos y suprimo las marcas «solo». Corrijo la explicación sobre el carácter mínimo.",
+      "fuente": "RDL 6/2023 art. 107.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19)",
+      "revision1": "La tercera enumera oferta, movilidad, provisión y promoción interna. Selección externa no amplía esa enumeración en los términos propuestos. Sanciones, jubilación y retribuciones básicas no son las cuatro actuaciones. La fijación de criterios y medidas es contenido mínimo, no meramente facultativo.",
+      "changes": {
+        "question": "Además de itinerarios formativos y objetivos de desempeño, ¿qué cuatro actuaciones debe contemplar la planificación estratégica según el artículo 107.3 del Real Decreto-ley 6/2023?",
+        "options": [
+          "OEP, movilidad, provisión y evaluación del desempeño",
+          "OEP, retribuciones, provisión y promoción interna",
+          "OEP, movilidad, provisión y promoción interna",
+          "OEP, movilidad, régimen disciplinario y promoción interna"
+        ],
+        "explanation": "La planificación estratégica debe contener criterios y medidas para articular la oferta de empleo público y orientar movilidad, provisión de puestos y promoción interna. También incluye criterios para itinerarios formativos y objetivos de desempeño."
+      }
+    },
+    {
+      "id": 900139,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Planteo la comprobación de contenido mínimo en el borrador de un ministerio.",
+      "fuente": "RDL 6/2023 art. 107.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19)",
+      "revision1": "La tercera contiene las cuatro actuaciones. La primera omite provisión, la segunda omite OEP y promoción interna y la cuarta omite movilidad. Son ámbitos del contenido mínimo del art. 107.3.",
+      "changes": {
+        "question": "Un ministerio prepara un plan estratégico en el que ya figuran itinerarios formativos y objetivos de desempeño. ¿Para qué otras actuaciones debe incorporar criterios y medidas según el artículo 107.3 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Oferta de empleo, selección, movilidad y planificación presupuestaria.",
+          "Movilidad, provisión, retribuciones y planificación presupuestaria.",
+          "Oferta de empleo, movilidad, provisión y promoción interna.",
+          "Oferta de empleo, selección, promoción interna y fijación de retribuciones."
+        ]
+      }
+    },
+    {
+      "id": 900140,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Hago que las cuatro opciones sean listas homogéneas y uso categorías próximas en cada distractor.",
+      "fuente": "RDL 6/2023 art. 107.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19) y Orden TDF/380/2024 art. 3.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a3)",
+      "revision1": "La primera contiene las tres clases. La ley no limita a un plan general, el plan operativo del régimen reglamentario de planes de empleo no es una de esas tres y los planes individuales no constituyen una clase de la norma.",
+      "changes": {
+        "options": [
+          "planes generales, específicos y sectoriales de reestructuración",
+          "planes generales, individuales y territoriales de incorporación",
+          "planes generales, operativos y departamentales de empleo",
+          "planes específicos, individuales y sectoriales de formación"
+        ],
+        "explanation": "La planificación se estructura mediante planes de ámbito general y planes específicos de departamentos ministeriales u organismos públicos. También pueden elaborarse planes de reestructuración de sectores concretos."
+      }
+    },
+    {
+      "id": 900141,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierto la clasificación repetida en una cuestión de convivencia de planes.",
+      "fuente": "RDL 6/2023 art. 107.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19) y Orden TDF/380/2024 arts. 3 y 5–6 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a3)",
+      "revision1": "La primera distingue tres niveles. La segunda omite instrumentos específicos y sectoriales. Un departamento ministerial también puede tener un plan específico. La reestructuración de un sector no sustituye al plan general.",
+      "changes": {
+        "question": "La Administración del Estado dispone de un plan general. Un departamento ministerial necesita ordenar sus propios recursos humanos y otro proyecto afecta a la reestructuración de un sector concreto. ¿Qué instrumentos permite la regulación estatal?",
+        "options": [
+          "Pueden existir planes generales, específicos de departamentos u organismos y de reestructuración de sectores.",
+          "El plan general debe incorporar las dos actuaciones porque no cabe un instrumento específico distinto.",
+          "Puede haber planes específicos de organismos públicos, pero el ministerio debe limitarse al plan general.",
+          "Los planes de reestructuración sectorial desplazan al plan de ámbito general en su conjunto."
+        ]
+      }
+    },
+    {
+      "id": 900142,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso distintas actuaciones consultivas o de participación y armonizo mayúsculas.",
+      "fuente": "RDL 6/2023 art. 107.5 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19), Orden TDF/380/2024 art. 3.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a3) y TREBEP art. 37.1.c y m (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a37)",
+      "revision1": "La tercera es la negociación colectiva previa en su ámbito. Consulta al órgano de selección, aprobación parlamentaria y dictamen del Consejo de Estado no sustituyen ese trámite.",
+      "changes": {
+        "options": [
+          "consulta a los órganos de selección del ámbito correspondiente",
+          "audiencia a las juntas de personal de todos los ámbitos",
+          "negociación colectiva en el ámbito correspondiente",
+          "informe de la Comisión Superior de Personal en cada departamento"
+        ]
+      }
+    },
+    {
+      "id": 900143,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Inserto el trámite en la preparación de un plan específico y dejo que las opciones distingan fases próximas.",
+      "fuente": "RDL 6/2023 art. 107.5 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19) y Orden TDF/380/2024 arts. 3.2 y 7.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-8610#a3)",
+      "revision1": "La primera es la única que coloca la negociación en su momento y ámbito. Adopción anterior, evaluación consumada y convocatoria de la oferta son momentos tardíos ajenos al trámite previo.",
+      "changes": {
+        "question": "Un organismo público ha redactado su plan específico de recursos humanos y va a tramitar su adopción. ¿En qué momento debe realizar la negociación colectiva del artículo 107.5 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Antes de su adopción, en el ámbito correspondiente.",
+          "Después de su aprobación y antes del inicio de su ejecución.",
+          "Al elaborar el informe de evaluación, en la mesa de negociación.",
+          "Al tramitar la oferta de empleo público derivada del plan."
+        ]
+      }
+    },
+    {
+      "id": 900144,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "El enunciado pregunta por la modalidad, no la denominación literal. Acoto a las modalidades de planes de empleo de ese reglamento y doy el nombre normativo en la explicación.",
+      "fuente": "RD 364/1995 art. 2.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2); RDL 6/2023 art. 107.4 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-19)",
+      "revision1": "La primera describe la modalidad integral de los planes de empleo. El nombre reglamentario completo es Plan Integral de Recursos Humanos. La modalidad operativa define medidas concretas, y la oferta específica y la convocatoria unitaria son figuras distintas.",
+      "changes": {
+        "question": "Dentro de las modalidades de planes de empleo del artículo 2.1 del Real Decreto 364/1995, ¿cuál cumple la función de planificación global de los recursos humanos?",
+        "options": [
+          "el plan integral de empleo",
+          "la oferta específica de empleo público",
+          "el plan operativo de empleo",
+          "la convocatoria unitaria de ingreso"
+        ],
+        "explanation": "La modalidad integral del plan de empleo recibe en el reglamento el nombre de Plan Integral de Recursos Humanos y constituye el instrumento básico de planificación global. El Plan Operativo de Recursos Humanos concreta medidas de movilidad, redistribución y asignación de puestos."
+      }
+    },
+    {
+      "id": 900145,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Concreto el ámbito reglamentario sin confundir el trámite con la aprobación de un plan específico del régimen estratégico de 2024.",
+      "fuente": "RD 364/1995 art. 2.1 y 3 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2); RD 210/2024 art. 8 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796#a8)",
+      "revision1": "La tercera combina posible independencia y aprobación por el órgano con rango de Secretaría de Estado competente. No requiere integrarse ni aprobación de Subsecretaría o Consejo de Ministros. Entre sus cometidos sí figuran redistribución, movilidad y asignación.",
+      "changes": {
+        "question": "Un departamento promueve un plan operativo de recursos humanos sin integrarlo en un plan integral. ¿Qué regla resulta aplicable conforme al artículo 2 del Real Decreto 364/1995?",
+        "options": [
+          "Puede ser independiente y lo aprueba la Subsecretaría del departamento afectado.",
+          "Solo puede integrarse en un plan integral y lo aprueba el Consejo de Ministros.",
+          "Puede ser independiente y se aprueba por la Secretaría de Estado competente, con los trámites reglamentarios.",
+          "Puede ser independiente, pero no puede prever medidas de redistribución de efectivos."
+        ],
+        "explanation": "El plan operativo puede desarrollarse dentro de un plan integral o con independencia de él. El artículo 2.3 atribuye la aprobación al titular de la Secretaría de Estado competente en función pública, con informe favorable de Hacienda y negociación previa con las organizaciones sindicales."
+      }
+    },
+    {
+      "id": 900146,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Acoto la pregunta al artículo 2.1 y recojo la denominación literal de la modalidad en la explicación.",
+      "fuente": "RD 364/1995 art. 2.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2)",
+      "revision1": "La cuarta designa la modalidad operativa. El nombre reglamentario completo es Plan Operativo de Recursos Humanos. El integral planifica globalmente, la oferta concreta efectivos para nuevo ingreso y la RPT ordena los puestos.",
+      "changes": {
+        "question": "Según el artículo 2.1 del Real Decreto 364/1995, ¿qué modalidad de plan de empleo determina medidas concretas de movilidad, redistribución de efectivos y asignación de puestos?",
+        "options": [
+          "el plan integral de empleo",
+          "la oferta específica de empleo público",
+          "la relación de puestos de trabajo",
+          "el plan operativo de empleo"
+        ],
+        "explanation": "La modalidad operativa se denomina Plan Operativo de Recursos Humanos y puede desarrollarse como parte de un plan integral o con independencia de él. Concreta las previsiones de movilidad, redistribución y asignación de puestos."
+      }
+    },
+    {
+      "id": 900147,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Planteo aplicación a un programa separado y hago que cada alternativa compare las dos modalidades.",
+      "fuente": "RD 364/1995 art. 2.1 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2)",
+      "revision1": "La cuarta permite ambas formas de desarrollo. Vinculación obligatoria a un integral contradice el texto. El integral tiene alcance global, y los operativos no se limitan a incorporar personal externo, pues ordenan movilidad y redistribución.",
+      "changes": {
+        "question": "Un organismo quiere elaborar un plan operativo de redistribución sin esperar a que se apruebe un plan integral. ¿Qué diferencia entre las dos modalidades establece el artículo 2.1 del Real Decreto 364/1995?",
+        "options": [
+          "Los operativos requieren un plan integral vigente para poder desarrollarse.",
+          "Los integrales dependen de la previa aprobación de un plan operativo.",
+          "Los operativos sustituyen al plan integral de su ámbito desde su aprobación.",
+          "Los operativos pueden desarrollarse dentro de los integrales o con independencia de ellos."
+        ]
+      }
+    },
+    {
+      "id": 900148,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Igualo la formulación de los cuatro órganos, mantengo el anclaje reglamentario y distingo órgano y titular en la explicación.",
+      "fuente": "RD 364/1995 art. 2.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2); RD 210/2024 art. 8 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796#a8)",
+      "revision1": "La primera identifica el órgano cuyo titular tiene atribuida la aprobación. Ni la Subsecretaría, ni el Consejo de Ministros ni la Dirección General de la Función Pública reciben esa atribución en el 2.3. La denominación original era Secretaría de Estado para la Administración Pública.",
+      "changes": {
+        "options": [
+          "la Secretaría de Estado competente en función pública",
+          "la Subsecretaría del departamento afectado",
+          "el Consejo de Ministros",
+          "la Dirección General de la Función Pública"
+        ],
+        "explanation": "El artículo 2.3 atribuye la aprobación de estos planes al titular de la Secretaría de Estado competente en función pública, previo informe favorable de Hacienda y negociación con las organizaciones sindicales."
+      }
+    },
+    {
+      "id": 900149,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Paso de una repetición de memoria a una situación en que ya se cumplieron los trámites previos.",
+      "fuente": "RD 364/1995 art. 2.3 (https://www.boe.es/buscar/act.php?id=BOE-A-1995-8729#a2); RD 210/2024 art. 8 (https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796#a8)",
+      "revision1": "La cuarta es la atribución reglamentaria. Hacienda informa favorablemente, las organizaciones sindicales negocian previamente y la Dirección General, el Consejo y la Subsecretaría no aprueban al amparo de este apartado.",
+      "changes": {
+        "question": "Un plan de empleo del artículo 2 del Real Decreto 364/1995 ya cuenta con informe favorable de Hacienda y se ha sometido a negociación sindical. ¿A qué órgano corresponde su aprobación conforme al apartado 3?",
+        "explanation": "La aprobación corresponde al titular de la Secretaría de Estado competente en función pública. El informe favorable de Hacienda y la negociación previa son trámites del procedimiento."
+      }
+    },
+    {
+      "id": 900150,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Quito marcadores de exclusividad que delatan la clave y hago comparables los pares de instrumentos.",
+      "fuente": "TREBEP arts. 70, 71 y 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74)",
+      "revision1": "La segunda es el instrumento de ordenación de puestos. La plantilla presupuestaria expresa dotaciones, los registros contienen datos de personal y la oferta recoge necesidades de nuevo ingreso. Ninguno sustituye por sí solo la estructura del 74.",
+      "changes": {
+        "options": [
+          "plantillas y anexos presupuestarios de personal",
+          "RPT u otros instrumentos organizativos similares",
+          "registros de personal y sistemas de información de efectivos",
+          "ofertas de empleo público y convocatorias selectivas"
+        ],
+        "explanation": "La relación de puestos de trabajo (RPT) u otro instrumento organizativo similar estructura los puestos. Debe contener los elementos mínimos del artículo 74 y ser de carácter público."
+      }
+    },
+    {
+      "id": 900151,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierto la repetición teórica en un caso de actualización y retiro palabras de exclusividad.",
+      "fuente": "TREBEP arts. 69.2, 70, 71 y 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74)",
+      "revision1": "La tercera recoge la RPT o equivalente. El registro inscribe datos sobre personas, un plan operativo concreta medidas de gestión y la oferta prevé necesidades que exigen nuevo ingreso.",
+      "changes": {
+        "question": "Una Administración quiere identificar los puestos de cada unidad, sus adscripciones y sistemas de provisión, con independencia de que necesite personal de nuevo ingreso. ¿Qué instrumento debe utilizar conforme al artículo 74 del TREBEP?",
+        "options": [
+          "El registro de personal de la Administración correspondiente.",
+          "El plan operativo de empleo que presupueste las necesidades de efectivos.",
+          "La relación de puestos de trabajo u otro instrumento organizativo similar.",
+          "La oferta de empleo público del ejercicio en que se apruebe la estructura."
+        ]
+      }
+    },
+    {
+      "id": 900152,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso cuatro conceptos retributivos, sin «exclusivamente» ni referencias a pensiones ajenas a las retribuciones.",
+      "fuente": "TREBEP arts. 22.2–3, 23 y 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74)",
+      "revision1": "La tercera es la categoría incorporada al mínimo de las RPT. Sueldo y trienios integran retribuciones básicas y las pensiones no forman parte del contenido exigido.",
+      "changes": {
+        "options": [
+          "las retribuciones básicas",
+          "los trienios del titular",
+          "las retribuciones complementarias",
+          "las indemnizaciones por razón del servicio"
+        ],
+        "explanation": "El contenido mínimo de la RPT incluye las retribuciones complementarias. El sueldo y los trienios son retribuciones básicas y no forman parte del mínimo de la RPT."
+      }
+    },
+    {
+      "id": 900153,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso listas con una sustitución sutil de un elemento obligatorio y planteo validación de una ficha.",
+      "fuente": "TREBEP art. 74 y arts. 22.2–3 y 70.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74)",
+      "revision1": "La segunda recoge denominación, grupo profesional, adscripción a cuerpo o escala cuando proceda, provisión y complementarias. Las restantes mezclan retribuciones básicas o variables personales con previsiones de ingreso, oferta, sistemas selectivos u otros datos de aspirantes.",
+      "changes": {
+        "question": "Una unidad revisa el contenido de su nueva relación de puestos de trabajo. ¿Qué conjunto satisface el contenido mínimo del artículo 74 del TREBEP?",
+        "options": [
+          "Denominación, grupos, cuerpos o escalas cuando proceda, sistemas de selección y retribuciones complementarias.",
+          "Denominación, grupos, cuerpos o escalas cuando proceda, sistemas de provisión y retribuciones complementarias.",
+          "Denominación, grupos, cuerpos o escalas cuando proceda, sistemas de provisión y retribuciones básicas.",
+          "Denominación, plantilla presupuestaria, cuerpos o escalas cuando proceda, sistemas de provisión y retribuciones complementarias."
+        ],
+        "explanation": "El mínimo incluye denominación del puesto, grupo de clasificación profesional, cuerpo o escala de adscripción cuando proceda, sistema de provisión y retribuciones complementarias."
+      }
+    },
+    {
+      "id": 900154,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Formulo alternativas sobre distintos regímenes de acceso y mantengo la pregunta de memoria.",
+      "fuente": "TREBEP art. 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74) y RDL 6/2023 art. 109.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21)",
+      "revision1": "La segunda designa el carácter público. No se restringe según clase de personal, año de oferta o representación sindical. Abarca instrumentos organizativos similares.",
+      "changes": {
+        "options": [
+          "reservado hasta que se anuncie la provisión",
+          "público",
+          "limitado al personal del ámbito respectivo",
+          "accesible con acreditación de interés legítimo"
+        ]
+      }
+    },
+    {
+      "id": 900155,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Distingo la aplicación práctica del ítem de memoria y uso restricciones posibles del alcance publicitario.",
+      "fuente": "TREBEP art. 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74) y RDL 6/2023 art. 109.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21)",
+      "revision1": "La primera aplica publicidad a las RPT y equivalentes. Las otras la restringen a puestos funcionariales, provisión o vacantes, limitaciones ausentes del precepto.",
+      "changes": {
+        "question": "Una Administración propone divulgar solo una parte de su relación de puestos de trabajo y conservar el resto para uso interno. ¿Qué exige el artículo 74 del TREBEP?",
+        "explanation": "El artículo 74 atribuye carácter público a las relaciones de puestos de trabajo y a los instrumentos organizativos similares. La regla no depende de la clase de puesto ni de si está vacante."
+      }
+    },
+    {
+      "id": 900156,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo la pregunta de memoria y uso nombres de instrumentos contrapuestos con sintaxis equivalente.",
+      "fuente": "RDL 6/2023 arts. 108 y 109.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21)",
+      "revision1": "La primera designa la naturaleza técnica y planificadora de las RPT. No son registros de nombramientos ni instrumentos de selección o de oferta de nuevo ingreso.",
+      "changes": {
+        "options": [
+          "un instrumento técnico de planificación",
+          "un registro administrativo de personal",
+          "un programa de selección de personal",
+          "un instrumento anual de oferta de empleo"
+        ]
+      }
+    },
+    {
+      "id": 900157,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Uso un supuesto de racionalización de puestos frente a otras tareas de personal.",
+      "fuente": "RDL 6/2023 arts. 108 y 109.1 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21)",
+      "revision1": "La primera encaja con la organización, racionalización y ordenación del personal. Selección de nuevo ingreso, registros de nombramientos y dotación exclusivamente presupuestaria persiguen finalidades distintas.",
+      "changes": {
+        "question": "Un departamento estatal actualiza su relación de puestos de trabajo para reorganizar sus unidades y prestar el servicio con mayor eficacia. ¿Qué naturaleza tiene ese instrumento según el artículo 109.1 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Instrumentos técnicos de planificación para la organización y ordenación del personal.",
+          "Instrumentos técnicos de selección para convocar y ejecutar procesos de nuevo ingreso.",
+          "Instrumentos de registro para inscribir nombramientos y contratos del personal.",
+          "Instrumentos presupuestarios destinados a calcular el crédito para cubrir vacantes."
+        ],
+        "explanation": "Las relaciones de puestos de trabajo permiten organizar, racionalizar y ordenar al personal para una eficaz prestación del servicio público."
+      }
+    },
+    {
+      "id": 900158,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Corrijo que la RPT comprende puestos por su naturaleza y doy a los distractores la misma forma.",
+      "fuente": "RDL 6/2023 art. 109.1, párrafo segundo (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21)",
+      "revision1": "La cuarta conserva las tres naturalezas de puestos y admite una relación conjunta o relaciones separadas. Las otras recortan al personal fijo o de carrera, o excluyen la clase funcionarial. Lo comprendido son puestos existentes, no empleados identificados.",
+      "changes": {
+        "question": "Según el artículo 109.1 del Real Decreto-ley 6/2023, ¿a qué clases de personal pueden corresponder los puestos que incluyen las RPT estatales?",
+        "options": [
+          "funcionario y laboral fijo, conjunta o separadamente",
+          "funcionario de carrera e interino, en relaciones separadas",
+          "laboral y eventual, en una relación conjunta",
+          "funcionario, laboral y eventual, conjunta o separadamente"
+        ],
+        "explanation": "Las RPT estatales han de incluir todos los puestos de naturaleza funcionarial, laboral y eventual existentes. Pueden recogerlos de forma conjunta o separada."
+      }
+    },
+    {
+      "id": 900159,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Formulo la aplicación como una elección entre formatos de RPT. Los distractores discuten tanto cobertura como obligatoriedad del formato.",
+      "fuente": "RDL 6/2023 art. 109.1, párrafo segundo (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21)",
+      "revision1": "La tercera incluye todas las naturalezas en formato conjunto o separado. La primera excluye eventuales, la segunda a laborales y la cuarta circunscribe a funcionarios de carrera.",
+      "changes": {
+        "question": "Un organismo estatal tiene puestos de naturaleza funcionarial, laboral y eventual y estudia si agruparlos en una relación de puestos de trabajo. ¿Qué exige el artículo 109.1 del Real Decreto-ley 6/2023?",
+        "options": [
+          "Los de personal funcionario y laboral, con un registro separado para el eventual.",
+          "Los de personal funcionario y eventual, con una plantilla distinta para el laboral.",
+          "Los de personal funcionario, laboral y eventual, conjunta o separadamente.",
+          "Los de personal funcionario, laboral y eventual, en tres relaciones necesariamente separadas."
+        ],
+        "explanation": "Las relaciones deben incluir todos los puestos existentes de naturaleza funcionarial, laboral y eventual. El artículo 109.1 permite incluirlos conjuntamente o por separado."
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "lote": "104",
+  "fase": "primera_lectura",
+  "conciliado": false,
+  "siguiente_id": 900170,
+  "pendientes": [
+    900170,
+    900171,
+    900172,
+    900173,
+    900174,
+    900175,
+    900176,
+    900177,
+    900178,
+    900179,
+    900180,
+    900181,
+    900182,
+    900183,
+    900184,
+    900185,
+    900186,
+    900187,
+    900188,
+    900189,
+    900190,
+    900191,
+    900192,
+    900193,
+    900194,
+    900195,
+    900196,
+    900197,
+    900198,
+    900199
+  ],
+  "registros": [
+    {
+      "id": 900160,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Preciso el apartado que establece el lenguaje y comparo cuatro criterios de denominación. Mantengo el enunciado de memoria y uso opciones paralelas.",
+      "fuente": "Real Decreto-ley 6/2023, art. 109.2 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758)",
+      "revision1": "El artículo ordena usar lenguaje no sexista y denominaciones tipo según características análogas. El género del titular, el genérico masculino como regla o las denominaciones personales no constituyen el criterio legal.",
+      "changes": {
+        "question": "¿Qué tipo de lenguaje exige el Real Decreto-ley 6/2023 en las denominaciones de los puestos de las relaciones de puestos de trabajo de la Administración del Estado?",
+        "options": [
+          "lenguaje no sexista",
+          "lenguaje adaptado al género de la persona que ocupa el puesto",
+          "lenguaje en masculino como fórmula obligatoria",
+          "lenguaje personalizado según la denominación que elija el titular"
+        ],
+        "explanation": "El artículo 109.2 exige lenguaje no sexista. Los puestos se ordenan atendiendo a denominaciones tipo y a características análogas."
+      }
+    },
+    {
+      "id": 900161,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Planteo quién aplica el instrumento y qué condición técnica debe respetar. Confronto la asimilación legal con otros requisitos organizativos que el artículo no impone.",
+      "fuente": "Real Decreto-ley 6/2023, art. 109.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758) y TREBEP, art. 74 (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74)",
+      "revision1": "La asimilación a la clasificación orgánica y funcional debe ser posible cuando se precise. No se restringe a puestos funcionariales ni desaparece el carácter público ni hay aprobación anual vinculada a la OEP.",
+      "changes": {
+        "question": "Un organismo estatal propone sustituir la relación de puestos de trabajo por otro instrumento de ordenación en un ámbito específico. ¿Qué condición debe respetar ese instrumento según el Real Decreto-ley 6/2023?",
+        "options": [
+          "Que permita su asimilación a la clasificación orgánica y funcional cuando se precise.",
+          "Que permita asimilarlo a la clasificación orgánica, sin necesidad de asimilación funcional.",
+          "Que se reserve al personal funcionario de carrera.",
+          "Que se apruebe cada año junto con la oferta de empleo público."
+        ],
+        "explanation": "En ámbitos específicos pueden utilizarse instrumentos sustitutivos si es posible asimilarlos, cuando se precise, a la clasificación tanto orgánica como funcional. Esa es la condición del artículo 109.3."
+      }
+    },
+    {
+      "id": 900162,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Conservo la pregunta de memoria y preciso el ámbito estatal y la distinción con las excepciones. Los distractores son otras clases de personal previstas en el ordenamiento.",
+      "fuente": "Ley 30/1984, art. 15.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15)",
+      "revision1": "La regla general atribuye el desempeño a funcionarios públicos. No atribuye la prioridad al personal eventual ni al laboral fijo o temporal.",
+      "changes": {
+        "question": "Como regla general, ¿por qué clase de personal deben desempeñarse los puestos de la Administración del Estado según el artículo 15.1.c de la Ley 30/1984?",
+        "explanation": "El artículo 15.1.c establece como regla el desempeño de los puestos por funcionarios públicos. A continuación prevé supuestos concretos que pueden desempeñarse por personal laboral."
+      }
+    },
+    {
+      "id": 900163,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Convierto la repetición literal en un supuesto de clasificación de un puesto sin excepción, manteniendo las distintas clases y modalidades de desempeño.",
+      "fuente": "Ley 30/1984, art. 15.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15)",
+      "revision1": "La regla es funcionarial. Ni el carácter de libre designación ni la inclusión en una convocatoria alteran por sí mismos la clase de personal aplicable, ni hay una regla general de desempeño indistinto.",
+      "changes": {
+        "question": "Un ministerio ordena sus puestos y examina uno para el que no concurre ninguna de las excepciones del artículo 15.1.c de la Ley 30/1984. ¿Qué regla debe aplicar al determinar quién puede desempeñarlo?",
+        "options": [
+          "Corresponde indistintamente a personal funcionario y laboral.",
+          "Corresponde al personal laboral salvo reserva en la convocatoria.",
+          "Corresponde a funcionarios públicos.",
+          "Corresponde a funcionarios únicamente si el puesto se provee por libre designación."
+        ],
+        "explanation": "El desempeño general corresponde al personal funcionario y el personal laboral puede desempeñar los puestos de los supuestos expresamente previstos en el artículo 15.1.c."
+      }
+    },
+    {
+      "id": 900164,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo el reconocimiento de categorías de puestos y sustituyo opciones abiertas por funciones delimitadas y vías de provisión próximas.",
+      "fuente": "Ley 30/1984, art. 15.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15) y TREBEP, art. 9.2, reserva de potestades públicas (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9)",
+      "revision1": "Los puestos de oficios y determinados puestos instrumentales pueden ser desempeñados por personal laboral. La libre designación y la jefatura no crean una excepción en sí, y el ejercicio de potestades públicas está reservado a funcionarios.",
+      "changes": {
+        "question": "¿Qué clase de puestos puede encajar entre las excepciones al desempeño por funcionarios previstas en el artículo 15.1.c de la Ley 30/1984?",
+        "options": [
+          "puestos de jefatura por el solo hecho de dirigir una unidad",
+          "puestos de oficios y tareas instrumentales",
+          "puestos que implican ejercicio de potestades públicas",
+          "puestos provistos por libre designación por el solo hecho de usar ese sistema"
+        ],
+        "explanation": "El artículo 15.1.c incluye, entre otros, los puestos propios de oficios y los de carácter instrumental de determinadas áreas, como mantenimiento y conservación de edificios e instalaciones."
+      }
+    },
+    {
+      "id": 900165,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Presento un caso de mantenimiento con funciones delimitadas. Las alternativas diferencian oficios de otras modalidades de provisión o sectores de actividad.",
+      "fuente": "Ley 30/1984, art. 15.1.c (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15)",
+      "revision1": "Los trabajos instrumentales de mantenimiento y conservación encajan en el apartado. No se trata de puestos reservados, ni se adquiere la excepción por concurso o por quedar vacantes.",
+      "changes": {
+        "question": "Un organismo autónomo necesita puestos para realizar trabajos instrumentales de mantenimiento y conservación de instalaciones. ¿En qué supuesto del artículo 15.1.c de la Ley 30/1984 pueden encajar?",
+        "options": [
+          "Puestos exceptuados por el mero hecho de proveerse mediante concurso.",
+          "Puestos propios de oficios y actividades instrumentales.",
+          "Puestos de dirección reservados a cuerpos generales.",
+          "Puestos exceptuados al quedar temporalmente vacantes."
+        ],
+        "explanation": "El artículo 15.1.c permite el desempeño por personal laboral de puestos propios de oficios y de determinados puestos instrumentales. El caso corresponde al área de mantenimiento y conservación."
+      }
+    },
+    {
+      "id": 900166,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Delimito la adscripción a cuerpos y escalas y presento cuatro reglas comparables. La explicación distingue el fundamento y la decisión formal.",
+      "fuente": "Ley 30/1984, art. 15.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15)",
+      "revision1": "La regla es la adscripción indistinta. La adscripción exclusiva requiere que la naturaleza y función del puesto la hagan necesaria y que así lo determine el Gobierno.",
+      "changes": {
+        "question": "¿Cuál es la regla general de adscripción de los puestos a cuerpos o escalas en la Administración del Estado según la Ley 30/1984?",
+        "options": [
+          "exclusiva al cuerpo de la persona que ocupó el puesto anteriormente",
+          "indistinta, salvo reserva justificada por las funciones",
+          "indistinta incluso cuando la naturaleza del puesto exige una adscripción exclusiva",
+          "exclusiva al cuerpo de mayor grupo de clasificación"
+        ],
+        "explanation": "El artículo 15.2 establece la adscripción indistinta. La adscripción exclusiva solo cabe cuando la naturaleza y la función del puesto la hacen necesaria y el Gobierno así lo determina."
+      }
+    },
+    {
+      "id": 900167,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Planteo una reserva excepcional y pregunto por su fundamento material, sin reducir a él el trámite de decisión. Las opciones contraponen factores de nivel, antecedentes y provisión.",
+      "fuente": "Ley 30/1984, art. 15.2 (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15)",
+      "revision1": "Solo la necesidad que se deriva de la naturaleza y función del puesto puede justificar la adscripción exclusiva. El nivel, el historial y la libre designación no lo hacen por sí mismos.",
+      "changes": {
+        "question": "Un ministerio valora reservar un puesto a un cuerpo o escala concreta. ¿Qué razón material permite apartarse de la adscripción indistinta conforme al artículo 15.2 de la Ley 30/1984?",
+        "options": [
+          "Cuando el puesto tenga un nivel superior al resto de su unidad.",
+          "Cuando lo haya ocupado antes alguien de ese cuerpo o escala.",
+          "Cuando el puesto se provea por libre designación.",
+          "Cuando lo justifique la naturaleza de las funciones a desempeñar."
+        ],
+        "explanation": "La adscripción exclusiva solo cabe cuando resulta necesaria por la naturaleza y función del puesto. El artículo 15.2 exige que así lo determine el Gobierno a propuesta ministerial."
+      }
+    },
+    {
+      "id": 900168,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Mantengo la pregunta de memoria y recupero el supuesto de refundición del artículo. Las alternativas son instrumentos de personal reales y de funciones distintas.",
+      "fuente": "Ley 30/1984, art. 15.1.d (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15)",
+      "revision1": "Las RPT son el instrumento para crear, modificar, refundir y suprimir puestos. La OEP programa nuevo ingreso, las convocatorias cubren puestos y los registros reúnen información de personal.",
+      "changes": {
+        "question": "¿Mediante qué instrumento se crean, modifican, refunden o suprimen los puestos de la Administración del Estado según el artículo 15.1.d de la Ley 30/1984?",
+        "options": [
+          "la oferta de empleo público",
+          "las RPT",
+          "las convocatorias de provisión",
+          "los registros de personal"
+        ],
+        "explanation": "El artículo 15.1.d dispone que la creación, modificación, refundición y supresión de puestos se realiza a través de las relaciones de puestos de trabajo."
+      }
+    },
+    {
+      "id": 900169,
+      "estado": "aprobada",
+      "accion": "reescrita",
+      "motivo": "Concreto la cobertura fija en provisión funcionarial o nuevo contrato laboral fijo. Distingo la RPT de la publicación de la OEP, la convocatoria y el registro.",
+      "fuente": "Ley 30/1984, art. 15.1.f (https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#a15) y Real Decreto-ley 6/2023, art. 109.3 (https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758)",
+      "revision1": "La provisión funcionarial y el nuevo contrato laboral fijo exigen figurar en la RPT según el artículo 15.1.f. La OEP, el anuncio o el registro de personal no sustituyen ese requisito. La excepción de la ley se refiere a determinados contratos temporales.",
+      "changes": {
+        "question": "Un ministerio pretende proveer un puesto funcionarial o formalizar un nuevo contrato laboral fijo sin que el puesto correspondiente figure en su RPT. ¿Qué regla establece el artículo 15.1.f de la Ley 30/1984?",
+        "options": [
+          "La provisión y la formalización de nuevos contratos fijos requieren que el puesto figure en la RPT, salvo excepción legal.",
+          "La publicación de la convocatoria suple siempre la constancia del puesto en la RPT.",
+          "La constancia de la plaza en la última oferta de empleo público basta para cubrir el puesto.",
+          "La inscripción en el registro de personal sustituye en ambos casos la inclusión en la RPT."
+        ],
+        "explanation": "Los puestos deben figurar detallados en la RPT para su provisión por personal funcionario o para formalizar nuevos contratos laborales fijos. El artículo contempla una excepción para ciertas tareas no permanentes mediante contratación temporal con cargo a los créditos que señala."
+      }
+    }
+  ]
+}

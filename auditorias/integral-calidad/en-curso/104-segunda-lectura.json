@@ -1,0 +1,110 @@
+{
+  "lote": "104",
+  "fase": "segunda_lectura",
+  "conciliado": false,
+  "siguiente_id": 900170,
+  "pendientes": [
+    900170,
+    900171,
+    900172,
+    900173,
+    900174,
+    900175,
+    900176,
+    900177,
+    900178,
+    900179,
+    900180,
+    900181,
+    900182,
+    900183,
+    900184,
+    900185,
+    900186,
+    900187,
+    900188,
+    900189,
+    900190,
+    900191,
+    900192,
+    900193,
+    900194,
+    900195,
+    900196,
+    900197,
+    900198,
+    900199
+  ],
+  "registros": [
+    {
+      "id": 900160,
+      "estado": "aprobada",
+      "revision2": "El apartado 2 exige lenguaje no sexista en las denominaciones de puestos y ordenación según denominaciones tipo y características análogas. Usar al titular, el cuerpo de ingreso o una etiqueta singular para cada puesto no es el requisito de lenguaje.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21 (Real Decreto-ley 6/2023, art. 109.2)",
+      "propuesta": "Citar solo el apartado 2. Usar alternativas en minúscula y paralelas que empiecen por «lenguaje», manteniendo el literal de la clave."
+    },
+    {
+      "id": 900161,
+      "estado": "aprobada",
+      "revision2": "El instrumento sustitutivo debe permitir su asimilación a la clasificación orgánica y funcional cuando se precise. No se restringe a puestos de carrera, no pierde publicidad y no exige aprobación conjunta anual con la OEP.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21 (Real Decreto-ley 6/2023, art. 109.1 y .3) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a74 (TREBEP, art. 74)",
+      "propuesta": "Mencionar el Real Decreto-ley 6/2023 en el enunciado y distinguir en la explicación asimilación del instrumento y publicidad de la ordenación."
+    },
+    {
+      "id": 900162,
+      "estado": "aprobada",
+      "revision2": "La regla se refiere a puestos de la Administración del Estado y sus organismos autónomos, y a los de entidades gestoras y servicios comunes de la Seguridad Social. El personal funcionario es la regla, mientras el laboral y el eventual son categorías distintas con sus supuestos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.c))",
+      "propuesta": "Sustituir «puestos de trabajo del Estado» por «puestos de la Administración del Estado contemplados en el artículo 15.1.c)». Igualar mayúsculas de las alternativas a la clave."
+    },
+    {
+      "id": 900163,
+      "estado": "aprobada",
+      "revision2": "Los puestos a los que se refiere la letra c) corresponden en general a funcionarios. El precepto enumera las excepciones de laboral; ni el carácter laboral es la regla, ni es indistinto, ni la reserva se restringe a libre designación.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.c))",
+      "propuesta": "Conservar el inciso «sin perjuicio de sus excepciones» y la referencia expresa al precepto. Puede introducirse el caso de un organismo autónomo estatal."
+    },
+    {
+      "id": 900164,
+      "estado": "aprobada",
+      "revision2": "Los puestos propios de oficios y determinados puestos instrumentales están incluidos entre las excepciones laborizables. La mera jefatura o la decisión unilateral no son excepciones. El ejercicio de potestades públicas está reservado al personal funcionario.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.c)) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9 (TREBEP, art. 9.2)",
+      "propuesta": "Identificar la norma y especificar en la explicación que son las actividades de oficio y los puestos instrumentales descritos por la letra c), como mantenimiento de edificios, equipos o instalaciones."
+    },
+    {
+      "id": 900165,
+      "estado": "aprobada",
+      "revision2": "Los oficios y determinados puestos de carácter instrumental figuran en la lista legal. El sistema de provisión, la reserva a cuerpos generales y la existencia de una vacante permanente no dan por sí solos acceso a la excepción.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.c))",
+      "propuesta": "Remplazar una alternativa genérica por una descripción funcional próxima. Mantener el literal de la clave y nombrar en la explicación el alcance tasado de las actividades instrumentales."
+    },
+    {
+      "id": 900166,
+      "estado": "aprobada",
+      "revision2": "La adscripción a cuerpos y escalas es indistinta. La exclusividad exige que derive necesariamente de la naturaleza y función del puesto y que la determine el Gobierno a propuesta del Ministro de la Presidencia. Titular precedente, exclusividad general y ausencia de excepciones no siguen esta regla.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.2)",
+      "propuesta": "Usar el apartado 2 como referencia y añadir en la explicación la determinación del Gobierno a propuesta del Ministro de la Presidencia."
+    },
+    {
+      "id": 900167,
+      "estado": "aprobada",
+      "revision2": "El nivel, el cuerpo de la persona que ocupó el puesto y el procedimiento de libre designación no justifican por sí mismos su reserva. La naturaleza y función del puesto debe hacerla necesaria y se exige la determinación del Gobierno a propuesta del Ministro de la Presidencia.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.2)",
+      "propuesta": "Pedir el presupuesto material de una adscripción exclusiva. Añadir a la explicación el requisito orgánico sin convertirlo en una segunda opción."
+    },
+    {
+      "id": 900168,
+      "estado": "aprobada",
+      "revision2": "La Ley 30/1984 sitúa en las RPT la creación, modificación, refundición y supresión de puestos. La OEP planifica incorporaciones, la convocatoria provee puestos y el registro de personal tiene otra función. El RDL prevé instrumentos sustitutivos en ámbitos específicos.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.d)) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21 (Real Decreto-ley 6/2023, art. 109.3)",
+      "propuesta": "Acotar a la regla general que enuncia la letra d) y usar opciones de instrumentos con una forma equivalente. Mantener «las RPT»."
+    },
+    {
+      "id": 900169,
+      "estado": "aprobada",
+      "revision2": "Se requiere que conste en la RPT el puesto que vaya a proveerse por funcionario y el de un nuevo contrato laboral fijo. La excepción de la letra f) se refiere a tareas no permanentes mediante contratos de duración determinada con los créditos previstos. OEP y convocatoria no sustituyen ese requisito. «Provisión» no debe entenderse como una regla indiscriminada para movilidad laboral.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aquince (Ley 30/1984, art. 15.1.f)) | https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-21 (Real Decreto-ley 6/2023, art. 109.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a83 (TREBEP, art. 83)",
+      "propuesta": "Especificar en el enunciado que se trata de proveer un puesto funcionarial o de formalizar un nuevo contrato laboral fijo. Explicar por qué la excepción temporal no se aplica al puesto fijo del caso."
+    }
+  ]
+}
