@@ -1,0 +1,312 @@
+[
+  {
+    "id": 341,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Retira la referencia al resumen y distingue solicitud, perspectiva y concesión.",
+    "fuente": "Georgia, Consilium, reunión del Consejo Europeo de 14–15.12.2023 (https://www.consilium.europa.eu/es/policies/georgia/) | https://www.consilium.europa.eu/es/policies/georgia/ (cronología de la adhesión). https://www.consilium.europa.eu/es/press/press-releases/2023/12/14/european-council-conclusions-on-ukraine-enlargement-and-reforms/ (conclusiones de 14.12.2023).",
+    "revision1": "El Consejo Europeo concedió el estatuto en diciembre de 2023, tras solicitud de marzo de 2022. Junio de 2022 se asocia a su perspectiva europea, no a la candidatura. Diciembre de 2022 y junio de 2024 no son la concesión.",
+    "revision2": "diciembre de 2023 coincide con la concesión del estatuto. Junio de 2022 fue el reconocimiento de la perspectiva europea, diciembre de 2022 es anterior y junio de 2024 corresponde a conclusiones posteriores sin nueva concesión. Las cuatro fechas son del mismo tipo.",
+    "huella": "13eee24f9643801a31c06a10b6de8c877265ba94678c61faba47db71a27aa70e"
+  },
+  {
+    "id": 342,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue una solicitud de no ser considerada candidata del rechazo de un tratado.",
+    "fuente": "Comisión Europea, Iceland, solicitud de marzo de 2015 (https://enlargement.ec.europa.eu/enlargement-policy/negotiations-status/iceland_en) | https://www.consilium.europa.eu/es/policies/iceland/ (negociaciones de adhesión, 12.3.2015).",
+    "revision1": "La Comisión registra la solicitud islandesa de no seguir siendo considerada candidata. Noruega no llegó a ingresar en sus referendos e Islandia sí había solicitado adhesión; Montenegro y Turquía no realizaron esa petición en 2015.",
+    "revision2": "Islandia solicitó que dejara de considerársela candidata en marzo de 2015. Noruega no sigue esa cronología. Montenegro y Turquía son distractores homogéneos de ampliación y no formularon la petición islandesa.",
+    "huella": "c9a1b6712a136d8099e016c5ec86e85735e457f596b16b689164e07769ae1d94"
+  },
+  {
+    "id": 343,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Explicita que en 1972 era adhesión a las Comunidades y en 1994 a la UE.",
+    "fuente": "Parlamento Europeo, Norway and the EU, hitos de 1972 y 1994 (https://www.europarl.europa.eu/meetdocs/2014_2019/documents/deea/dv/08-historical_overview_20160309_/08-historical_overview_20160309_en.pdf#page=1) | https://www.eeas.europa.eu/sites/default/files/slikvirkereu15-16.pdf#page=27 (SEAE, Slik virker EU, p. 27, cronología).",
+    "revision1": "Noruega rechazó en ambos referendos. Islandia interrumpió su candidatura, Suiza no celebró esos dos referendos de adhesión y Turquía no protagonizó esos hitos.",
+    "revision2": "La cronología oficial de Noruega registra voto negativo en 1972 y 1994. Suiza, Islandia y Turquía no comparten esa doble consulta. La primera era adhesión a las Comunidades Europeas y la segunda a la UE.",
+    "huella": "dda143d61af7969923342bd78ee196fb02176d2cfacfb455ceea5f616439857f"
+  },
+  {
+    "id": 344,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Da la denominación española del acto y el marco financiero.",
+    "fuente": "Reglamento (UE) 2021/1529, art. 1, período 2021–2027 (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32021R1529)",
+    "revision1": "El instrumento del marco 2021–2027 es IPA III. IPA I e IPA II pertenecen a etapas anteriores y FEDER es un fondo estructural, no el instrumento general de preadhesión.",
+    "revision2": "IPA III es el instrumento de 2021–2027. IPA II e IPA I son las generaciones precedentes. FEDER tiene nombre y finalidad diferentes, y es el único distractor que no es de la serie IAP.",
+    "huella": "529a068191fac2f636befcfec40fc6017abbac985476fadaf188c0e38a85251e"
+  },
+  {
+    "id": 345,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por la primera aplicación y distingue año de aprobación del de inicio.",
+    "fuente": "Reglamento (CE) 1085/2006, disposiciones de aplicación (https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32006R1085) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52009DC0699 (Comisión, introducción: funcionamiento desde 1.1.2007). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32006R1085 (Reglamento constitutivo). | Reglamento (CE) 1085/2006, art. 28 (https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32006R1085)",
+    "revision1": "El primer Reglamento de IPA es de 2006, pero su aplicación comienza el 1 de enero de 2007. Las otras cifras corresponden a hitos de ampliación o etapas diferentes, como IPA II en 2014.",
+    "revision2": "2007 es el inicio de aplicación del instrumento original; 2014 corresponde a la generación siguiente y 1993 y 2004 preceden al Reglamento constitutivo. El año de adopción de este acto fue 2006.",
+    "huella": "9493f54661cc99619d78aab03872b66a79d397addfd7f151d029067a1777799a"
+  },
+  {
+    "id": 346,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Pregunta por el Reglamento oficial y usa identificadores de instrumentos europeos del mismo marco.",
+    "fuente": "Reglamento (UE) 2021/1529, título y art. 1 (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32021R1529) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32021R1529 (art. 1 y título).",
+    "revision1": "La identificación normativa es 2021/1529, con objeto de IPA III. El Reglamento de condicionalidad presupuestaria, protección de datos e iniciativa ciudadana no lo establecen.",
+    "revision2": "2021/1529 es la única norma que establece IPA III. 2020/2092 es otra norma presupuestaria. 2016/679 y 2019/788 remiten a ámbitos independientes de los fondos de preadhesión y permiten reducir las opciones por familiaridad.",
+    "huella": "9af6f73cf41fce7389f367f2b37a1fad3b79e3656a0e9d222eafdf0081624d01"
+  },
+  {
+    "id": 347,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta exige un mínimo y las cuatro cifras próximas son comparables.",
+    "fuente": "TUE 20.2 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa (art. 20.2 TUE).",
+    "revision1": "El Consejo autoriza como último recurso y deben participar al menos nueve Estados. Siete y ocho no llegan al mínimo, y diez lo supera.",
+    "revision2": "Nueve es el umbral mínimo de autorización, dentro de un régimen de último recurso. Siete y ocho quedan por debajo. Diez lo supera, pero el enunciado pregunta por el mínimo. Opciones equilibradas.",
+    "huella": "decb903e8e68d04a1d0678a8a54b48dd050129d1af4a0ff217cb7841d2bc2697"
+  },
+  {
+    "id": 348,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene cuatro artículos contiguos y explica el reparto entre Tratados.",
+    "fuente": "TUE 18–21 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (arts. 18–21 TUE).",
+    "revision1": "El artículo 20 contiene las cooperaciones reforzadas y el título correspondiente. 18 regula al alto representante, 19 al Tribunal de Justicia y 21 la acción exterior.",
+    "revision2": "El art. 20 contiene la regulación del TUE. Los arts. 18, 19 y 21 se refieren al Alto Representante, al TJUE y a la acción exterior, respectivamente. Distractores próximos y de formato idéntico.",
+    "huella": "3bdb2d7a59ee9de83407df15e3836a96330f092b205d53d8545c27e5b2e30085"
+  },
+  {
+    "id": 349,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro distractores son intervalos y el rango se identifica en el Tratado.",
+    "fuente": "TFUE 326–334 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12016E%2FTXT (sexta parte, título III, arts. 326–334). https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa (art. 20.1 TUE).",
+    "revision1": "El título III de la parte sexta abarca los artículos 326 a 334. Los otros intervalos tratan circulación y servicios, normas institucionales o asociación de países y territorios de ultramar.",
+    "revision2": "Los arts. 326–334 forman el título III de la sexta parte. Los bloques 47–55, 223–245 y 198–204 no corresponden a dicho título. Todas las alternativas conservan el formato de intervalos de artículos.",
+    "huella": "232ef990fdd7e130f83122a7a087831caef7e08442e588716a93def74a1d1697"
+  },
+  {
+    "id": 350,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Confronta el no y el sí con dos presuntas excepciones relacionadas.",
+    "fuente": "TUE 20.1; TFUE 329.1 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | TFUE, art. 329.1 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa (art. 20.1 TUE).",
+    "revision1": "Las competencias exclusivas quedan fuera. Ni cuatro quintas partes ni la participación de todos convierten una materia exclusiva en ámbito válido para esta figura.",
+    "revision2": "La clave «No» se ajusta al límite de las competencias no exclusivas. Ninguna de las tres condiciones propuestas convierte en admisible una cooperación reforzada sobre una competencia exclusiva. «No» es la única opción muy breve y sin calificativo.",
+    "huella": "18edc80852202611280fa7dfe1c974025e08e3bd574777ea613a32e0bf06057b"
+  },
+  {
+    "id": 351,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue formalmente la votación de la deliberación y usa agrupaciones plausibles.",
+    "fuente": "TUE 20.3; TFUE 330 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | TFUE, art. 330 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/eli/treaty/teu_2016/art_20/oj/spa (art. 20.3 TUE). https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12016E%2FTXT (art. 330 TFUE).",
+    "revision1": "Todos los miembros del Consejo deliberan. Solo votan quienes representan a Estados participantes. Pertenecer al euro no es el criterio y la Comisión no vota en el Consejo.",
+    "revision2": "Solo los representantes de Estados participantes votan. Los demás miembros del Consejo pueden deliberar. La eurozona no determina el derecho de voto y la Comisión no es miembro del Consejo. «Todos los Estados» confunde participación en la deliberación y voto.",
+    "huella": "9c3134b72183ce3069d06b14cc4dee8857918935dce58cd71cfd1dcfcb0d09d0"
+  },
+  {
+    "id": 352,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan instituciones con funciones reales en ambos cauces.",
+    "fuente": "TFUE 329.1–2 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329 (art. 329.1 TFUE).",
+    "revision1": "Fuera de la PESC se solicita a la Comisión. El Consejo recibe directamente la solicitud PESC; Parlamento aprueba en el cauce general y Consejo Europeo no es el destinatario.",
+    "revision2": "La solicitud se dirige a la Comisión Europea en el supuesto del art. 329.1. El Consejo Europeo no recibe la solicitud, y BCE y TJUE tampoco, aunque ambos son alternativas poco competitivas. El Consejo de la UE sería un distractor plausible porque adopta la autorización.",
+    "huella": "10ffd7eb58a9ffa9dd807960acda108e582390ebda274fb2917dbda0a05407cf"
+  },
+  {
+    "id": 353,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Todas las opciones identifican un trámite parlamentario plausible.",
+    "fuente": "TFUE 329.1–2 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329 (art. 329.1–2 TFUE).",
+    "revision1": "El Consejo autoriza previa aprobación parlamentaria a propuesta de la Comisión. Solo información describe el cauce PESC. Ratificación o ausencia de intervención son incorrectas.",
+    "revision2": "La aprobación del Parlamento es previa a la del Consejo, frente a la información del art. 329.2. La ratificación unánime y la ausencia de participación tampoco corresponden al procedimiento.",
+    "huella": "9c515fb72e46ed08b0808da48f646422f11e5326b3095abde3295d2bde248c6f"
+  },
+  {
+    "id": 354,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Contrasta los actores del circuito real.",
+    "fuente": "TFUE 329.2 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329 (art. 329.2 TFUE).",
+    "revision1": "En PESC la solicitud se dirige al Consejo. Se remite posteriormente a la Comisión y al alto representante para dictámenes y al Parlamento a título informativo.",
+    "revision2": "El destinatario es el Consejo de la UE. La Comisión recibe la solicitud para dictaminar, pero no es destinataria inicial. El BCE y el Consejo de Europa son distractores de baja proximidad funcional.",
+    "huella": "3e6436cc4adf1828958b6479d3ad0e553364f166cacb41e8ec3a68af014d2089"
+  },
+  {
+    "id": 355,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene el mismo decisor en todas las opciones para que se compare el requisito de voto.",
+    "fuente": "TFUE 329.2 y 330 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329 (art. 329.2 TFUE).",
+    "revision1": "El Consejo concede por unanimidad la autorización en PESC. Mayoría simple, absoluta o cualificada no son la regla de autorización.",
+    "revision2": "La autorización inicial se adopta por unanimidad del Consejo. La mayoría simple y la cualificada son procedimientos distintos. La opción de cuatro quintos cambia también de órgano, lo que facilita el descarte.",
+    "huella": "11006aa30c47e2a9f8682bf5323b1440f22c0379a08625c31ae66dfb6af13a4b"
+  },
+  {
+    "id": 356,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue cuatro etapas o tipos de intervención.",
+    "fuente": "TFUE 329.2 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329 (art. 329.2 TFUE).",
+    "revision1": "Se le transmite la solicitud a título informativo. El Parlamento no aprueba ni ratifica y el dictamen de coherencia corresponde al alto representante o la Comisión según el objeto.",
+    "revision2": "El Parlamento es informado en el procedimiento de autorización PESC. El art. 329.2 no exige aprobación por tres quintos o mayoría absoluta ni ratificación. La pregunta actual cubre de forma inespecífica todo el desarrollo de una cooperación.",
+    "huella": "a8e5564f29faaa220012abca6d3c874918699f8b37f8fcc794c7d13ac3243d1c"
+  },
+  {
+    "id": 357,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta pide una institución de la Unión. El obligado a dictaminar es el Alto Representante, que no figura como institución en el artículo 13.1 TUE. Propuesta: «¿Quién emite el dictamen sobre la coherencia de la cooperación reforzada prevista con la PESC?». La Comisión dictamina sobre la coherencia con las demás políticas.",
+    "fuente": "TFUE 329.2 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E329 (art. 329.2 TFUE). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (arts. 13.1 y 18 TUE).",
+    "revision1": "El alto representante dictamina sobre coherencia con PESC. La Comisión examina coherencia con las demás políticas y las otras instituciones no emiten este dictamen.",
+    "revision2": "El Alto Representante sí emite el dictamen de coherencia con la PESC. Sin embargo, la pregunta exige una «institución», categoría que el art. 13.1 TUE no atribuye al Alto Representante. El BCE y el Tribunal de Cuentas sí son instituciones y no dictaminan aquí. El Defensor del Pueblo tampoco es el actor competente.",
+    "huella": "fee7038b8d5a8ec3f57ed26c14c3c1861e65f39ac5488a53cb4ddd2dc7978e51"
+  },
+  {
+    "id": 358,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Ancla el punto de partida y el objeto de la primera confirmación.",
+    "fuente": "TFUE 331.1 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E331 (art. 331.1 TFUE).",
+    "revision1": "Son cuatro meses desde recepción de la notificación para pronunciarse inicialmente. Si faltan condiciones, la Comisión indica disposiciones y fija un plazo para nuevo examen. Seis meses, ocho semanas y dos meses no corresponden a ese trámite.",
+    "revision2": "Cuatro meses desde la recepción de la notificación es el plazo inicial. Seis meses, ocho semanas y dos meses son erróneos. Ocho semanas y dos meses destacan por proximidad aparente y las unidades distintas.",
+    "huella": "db63dcdc4a854bec1cf46c35d5c76ffb86711938ac1a99a1e26e4b07358f7962"
+  },
+  {
+    "id": 359,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Coloca como distracción al alto representante, que sí emite consulta en este trámite.",
+    "fuente": "TFUE 331.2 y 330 (https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E331 (art. 331.2 TFUE). https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A12016E%2FTXT (art. 330 TFUE).",
+    "revision1": "Confirma el Consejo tras consultar al alto representante y comprobar requisitos. Comisión recibe notificación, Parlamento y Tribunal de Cuentas no confirman. Solo votan los miembros participantes, por unanimidad.",
+    "revision2": "El Consejo de la UE confirma la incorporación a una cooperación existente en materia PESC. La Comisión confirma en el procedimiento general. El Parlamento y el Tribunal de Cuentas no tienen esa función. La unanimidad de los participantes corresponde a esta incorporación.",
+    "huella": "a95073166c5e32aa6f12085db4c68ebaa8bc3ed12453e262972f66989de6e2e5"
+  },
+  {
+    "id": 360,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las fechas aportan una distinción de hito y no solo de año.",
+    "fuente": "Reglamento (UE) 1259/2010, título; Decisión 2010/405/UE, título (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32010R1259) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32010R1259 (fecha y título). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02010D0405-20100712 (fecha y título). https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167#page=1 (decisión de patente). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32017R1939 (fecha y título).",
+    "revision1": "La fecha del Reglamento es 20 de diciembre de 2010. Julio fue autorización del mismo procedimiento y marzo de 2011 y octubre de 2017 corresponden a otras cooperaciones.",
+    "revision2": "La fecha 20-12-2010 corresponde al Reglamento 1259/2010. La opción 12-07-2010 pertenece a la decisión de autorización. Las fechas del 10-03-2011 y del 12-10-2017 corresponden a instrumentos de patente unitaria y Fiscalía Europea.",
+    "huella": "ff18635485162920a2fa5add964eede6b4ba6320a4c111c4de3d0200b03fafae"
+  },
+  {
+    "id": 361,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica el acto de autorización sin dar el número que adelantaría el año.",
+    "fuente": "Decisión 2011/167/UE, título (https://eur-lex.europa.eu/eli/dec/2011/167/oj/spa) | https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32011D0167#page=1 (Decisión 2011/167/UE, fecha y título). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32010R1259 (fecha y título). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02010D0405-20100712 (fecha y título). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32017R1939 (fecha y título).",
+    "revision1": "El Consejo autorizó la cooperación para protección mediante patente unitaria el 10 de marzo de 2011. Las otras fechas pertenecen a divorcio o Fiscalía, no a esta autorización.",
+    "revision2": "La decisión de autorización de la patente unitaria es de 10-03-2011. 20-12-2010 y 12-07-2010 son fechas de los dos actos sobre divorcio y 12-10-2017 es la fecha del Reglamento de Fiscalía Europea. La palabra «decisión» permite distinguirla de los reglamentos de ejecución.",
+    "huella": "f4f5bbf49153ea994566b267ba0a9afd138298885b7bbd3544241797bf79744e"
+  },
+  {
+    "id": 362,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Identifica ambos reglamentos y su fecha sin adelantar el año en la pregunta.",
+    "fuente": "Reglamentos (UE) 2016/1103 y 2016/1104, títulos (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R1103) | Reglamento (UE) 2016/1104, título (https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R1104) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R1103 (regímenes económicos matrimoniales, título y fecha). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R1104 (efectos patrimoniales de uniones registradas, título y fecha).",
+    "revision1": "Ambos se adoptaron el 24 de junio de 2016. 2010 y 2011 corresponden a otras cooperaciones, y 2017 a Fiscalía. No confundir adopción con aplicación posterior.",
+    "revision2": "2016 concuerda con la adopción de los dos reglamentos el 24 de junio. 2011, 2010 y 2017 coinciden con otros hitos de cooperación reforzada, pero ninguno corresponde a esos reglamentos.",
+    "huella": "1e80a79da08a018585025fda0879a9e30c14f5931eacdd73c2fc75b7863fd161"
+  },
+  {
+    "id": 363,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue la entrada en vigor del Reglamento de su fecha de adopción y del inicio operativo de la Fiscalía.",
+    "fuente": "Reglamento (UE) 2017/1939, título y art. 1 (https://eur-lex.europa.eu/eli/reg/2017/1939/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32017R1939 (título y art. 120). | Reglamento (UE) 2017/1939, art. 120 (https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82123)",
+    "revision1": "El Reglamento de Fiscalía se adoptó en 2017. 2011 y 2014 se relacionan con otros hitos y 2020 no fue su año de adopción.",
+    "revision2": "2017 es el año de adopción del reglamento constitutivo. 2011, 2014 y 2020 no corresponden a este acto. El ítem comparte exactamente el mismo hecho con 364, que exige la fecha completa.",
+    "huella": "8b3173930a7a109168465a02360f8b2cf0c63a369a0db8f147bcd0b130c07f35"
+  },
+  {
+    "id": 364,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue el Reglamento de creación de los actos de aplicación.",
+    "fuente": "Reglamento (UE) 2017/1939, título y art. 1 (https://eur-lex.europa.eu/eli/reg/2017/1939/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32017R1939 (fecha y título). https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A32021D0856#page=1 (art. 1).",
+    "revision1": "Fue adoptado el 12 de octubre de 2017. Junio de 2021 se refiere al inicio operativo, mientras que diciembre de 2010 y marzo de 2011 son fechas de otras cooperaciones.",
+    "revision2": "El reglamento se adoptó el 12-10-2017. 01-06-2021 marca la asunción de funciones de investigación y ejercicio de la acción penal. 20-12-2010 y 10-03-2011 remiten a actos de otras cooperaciones reforzadas. Los cuatro formatos son iguales.",
+    "huella": "5bb53621cf5993272634cd64c4b88a40f7673b41bf100967211db34ce0401e26"
+  },
+  {
+    "id": 366,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Precisa la autorización inicial y sus límites.",
+    "fuente": "Tratado de Niza, art. 1.6, incorporación del art. 27 B al TUE (https://eur-lex.europa.eu/eli/treaty/nice/sign/mlt) | https://www.boe.es/buscar/doc.php?id=DOUE-Z-2001-70001 (Tratado de Niza, art. 1.6, arts. 27 A y 27 B añadidos al TUE). | Tratado de Niza, art. 1.6, art. 27 B incorporado al TUE (https://www.boe.es/buscar/doc.php?id=DOUE-Z-2001-70001)",
+    "revision1": "Niza introdujo la cooperación reforzada en PESC para aplicar una acción o posición común, excluyendo cuestiones militares o de defensa. Ámsterdam estableció cooperación reforzada en otros ámbitos y Lisboa revisó el marco.",
+    "revision2": "Niza incorporó una cooperación reforzada PESC limitada a la aplicación de acciones y posiciones comunes, excluyendo repercusiones militares o de defensa. Roma y Maastricht no la introdujeron en este ámbito. Lisboa la reformuló.",
+    "huella": "c4d31ce78a75121cb6406c3eeb19ee61eaeebda0c558267ee50c2c3657351b3c"
+  },
+  {
+    "id": 2644,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Diferencia las Comunidades, la creación de la Unión y su personalidad expresa.",
+    "fuente": "TUE 1 y 47; portal oficial de la UE, Tratados de Maastricht y Lisboa (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | Acuerdos fundacionales de la UE, Maastricht y Lisboa (https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es) | https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es (fichas de Maastricht y Lisboa). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (art. 47 TUE).",
+    "revision1": "Maastricht creó la Unión, pero la cláusula expresa de personalidad jurídica se incorpora con Lisboa. Ni Ámsterdam ni Niza son ese hito. La personalidad previa de las Comunidades no equivale a la de la Unión.",
+    "revision2": "Maastricht creó la Unión y Lisboa incorporó la cláusula expresa de personalidad jurídica. Las otras opciones atribuyen esa cláusula a Maastricht, Ámsterdam o Niza. La clave aporta dos hechos mientras las demás se centran en uno.",
+    "huella": "5162d4160437c287e30b8dca667142755bc2fafe0244626e6158926f2075b935"
+  },
+  {
+    "id": 2645,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el problema en una confusión de instituciones y contrasta sus funciones.",
+    "fuente": "TUE 13.1 y 15; Consilium, Consejo Europeo y Consejo de la UE (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | Consilium, diferencias entre los Consejos (https://www.consilium.europa.eu/es/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/) | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (arts. 13.1 y 15 TUE).",
+    "revision1": "El Consejo de Europa es una organización distinta. El Consejo Europeo forma parte de las instituciones de la UE y orienta la política general. El Consejo de Europa no es un órgano consultivo, intergubernamental o interno suyo.",
+    "revision2": "El Consejo Europeo es una institución de la Unión según su lista tasada. El Consejo de Europa queda fuera de ella; no es institución consultiva, órgano de la UE ni comparte organización con el Consejo Europeo. La respuesta acertada es la única de formulación negativa y la más corta.",
+    "huella": "ae55edaaa17c473d2af4913ff3ece976ef0751cd0178bd781464e9dcc4d454c0"
+  },
+  {
+    "id": 2646,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta distingue con claridad la fecha de entrada y la de firma.",
+    "fuente": "Portal oficial de la UE, Acuerdos fundacionales, Tratado de Lisboa (https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es) | https://eur-lex.europa.eu/ES/legal-content/summary/the-treaty-of-lisbon.html?fromSummary=01 (firma y entrada en vigor). https://www.boe.es/buscar/doc.php?id=DOUE-Z-2007-70005 (Tratado de Lisboa, art. 6.2).",
+    "revision1": "Entrada en vigor el 1 de diciembre de 2009, firma el 13 de diciembre de 2007. Enero de 2009 y de 2010 son fechas plausibles pero no coinciden con la vigencia.",
+    "revision2": "La fecha efectiva fue 1 de diciembre de 2009. 13 de diciembre de 2007 es la firma. 1 de enero de 2009 era la fecha condicionada a la ratificación en el Tratado y 1 de enero de 2010 queda fuera de la cronología real. Opciones equilibradas.",
+    "huella": "e387d60c4542e1202a45d150cdfed313af4efeab0bc4a1efef94d5ca50286865"
+  },
+  {
+    "id": 2647,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "El caso conserva el nivel de aplicación de procedimientos con cuatro artículos reales.",
+    "fuente": "TUE 48–50 y 7 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (arts. 7 y 48–50 TUE). https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M050 (art. 50 TUE).",
+    "revision1": "La retirada se rige por 50. 48 es reforma de tratados, 49 adhesión y 7 procedimiento relativo a valores de la Unión.",
+    "revision2": "El art. 50 TUE regula la retirada. El 48 trata de la revisión de los Tratados, el 49 de la adhesión y el 7 del mecanismo de protección de los valores de la Unión. Distractores homogéneos; la situación acota el supuesto.",
+    "huella": "4bc5e05b2169a0af4e2e04a99738136326906cc61b04eabfab465eec73145d52"
+  },
+  {
+    "id": 2648,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta distingue el requisito material de otras condiciones de elegibilidad.",
+    "fuente": "TUE 2 y 49 (https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M049 (art. 49 TUE, primer párrafo). https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (art. 2 TUE).",
+    "revision1": "Se deben respetar y promover los valores. Respetarlos sin compromiso, cumplir solo economía o pertenecer al Consejo de Europa omiten la exigencia. Ser europeo es requisito previo ya dado.",
+    "revision2": "El art. 49 exige simultáneamente respeto y compromiso de promoción de los valores del art. 2. La opción que elimina el compromiso es la más próxima al texto pero incorrecta. Los criterios económicos exclusivos y la pertenencia al Consejo de Europa no sustituyen ese requisito.",
+    "huella": "d8410a8f15f5f728d5293211946a9cf3983f11d14b2ed46dbc91794b266f06f1"
+  },
+  {
+    "id": 2649,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Mantiene un supuesto histórico y homogeneiza las afirmaciones sobre efectos jurídicos.",
+    "fuente": "Portal oficial de la UE, Acuerdos fundacionales, sección Tratado de Lisboa (https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es) | https://eur-lex.europa.eu/ES/legal-content/summary/the-treaty-of-lisbon.html?fromSummary=01 (antecedentes). https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_es (acuerdos fundacionales).",
+    "revision1": "Aunque fue firmado, el tratado constitucional no completó la ratificación y nunca entró en vigor. Los referendos negativos impidieron completar el proceso. Ni vigencia parcial ni ratificación universal tuvieron lugar.",
+    "revision2": "El Tratado por el que se establece una Constitución para Europa nunca entró en vigor. Los referendos de Francia y Países Bajos impidieron completar las ratificaciones. No hubo vigencia parcial ni ratificación completa, y 2007 corresponde a la firma de otro tratado. La clave es considerablemente más breve.",
+    "huella": "8a55968dde6f230fe9bd645977940d03a27c018c7708dc61d9b0a31b58caccbe"
+  }
+]
