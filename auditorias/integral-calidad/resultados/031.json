@@ -1,0 +1,402 @@
+[
+  {
+    "id": 219,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cifras son próximas y las veintisiete representan el número de Estados, una confusión que la explicación despeja.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A01958R0001-20130701 (Reglamento n.º 1, art. 1) y https://www.consilium.europa.eu/es/about-site/language-policy/ (lista de las 24 lenguas oficiales) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A01958R0001-20130701 art. 1 del Reglamento n.º 1",
+    "revision1": "El art. 1 enumera 24 lenguas oficiales y de trabajo. Contar Estados no equivale a contar lenguas y ni 23 ni 22 reproducen la lista vigente.",
+    "revision2": "El art. 1 enumera 24 lenguas oficiales y de trabajo. 27 confunde los Estados miembros con las lenguas. El listado vigente desmiente 22 y 23.",
+    "huella": "d27a30d4931ee853f66246c05577a9dfa17209a460ff21d79375ff225f98e8e6"
+  },
+  {
+    "id": 220,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue el número de apoyos del tamaño del grupo organizador y se reemplaza una remisión que no justificaba la clave.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 11.4) y https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A02019R0788-20240502 (Reglamento (UE) 2019/788, art. 3.1) | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A02019R0788-20240502 art. 3.1 del Reglamento (UE) 2019/788 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M011 art. 11.4 TUE",
+    "revision1": "Se requieren al menos un millón de ciudadanos de la Unión como firmantes para la validez. Cien mil y quinientos mil no alcanzan el umbral y dos millones lo superan sin ser el mínimo.",
+    "revision2": "El umbral de apoyo es un millón de ciudadanos de la Unión. 500.000 y 100.000 quedan cortos y 2.000.000 supera el mínimo. La organización y el apoyo son fases distintas.",
+    "huella": "232302263299c581b22263bc8f518665e58489a5ff5c1fe046579b8abe0541f9"
+  },
+  {
+    "id": 221,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro fracciones son comparables y se identifica que un apoyo aislado de un Estado no basta para cubrir su umbral nacional.",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A02019R0788-20240502 (Reglamento (UE) 2019/788, art. 3.1) | https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A02019R0788-20240502 art. 3.1 del Reglamento (UE) 2019/788",
+    "revision1": "En al menos una cuarta parte de los Estados el número de firmantes debe alcanzar el mínimo del anexo I. Con veintisiete Estados se necesitan al menos siete. La quinta parte es inferior y tercio o mitad no son el mínimo.",
+    "revision2": "El Reglamento exige alcanzar el umbral nacional en al menos un cuarto de los Estados. Un tercio y la mitad exceden el mínimo y un quinto queda por debajo.",
+    "huella": "b7eaae351ece62c1bd6eb038f4eefe858789157caa4dde604a04f0404514b79b"
+  },
+  {
+    "id": 222,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los períodos alternativos son comparables y se sustituye la remisión por la regla del tratado vigente.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 15.5) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M015 art. 15.5 TUE",
+    "revision1": "El Consejo Europeo elige a su presidente por mayoría cualificada para dos años y medio. Cinco años pueden sumar un mandato y su renovación, no se asignan inicialmente. Dos y tres años no corresponden a este mandato.",
+    "revision2": "El mandato dura dos años y medio. Dos, cinco y tres años son duraciones distintas. Cinco años pueden sumar dos mandatos completos.",
+    "huella": "96996ffdd53bc137cb206254854b6dad00dbded6538d0d550691512d74f18400"
+  },
+  {
+    "id": 223,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un conjunto paralelo de posibles números de renovación y se explica la regla sin remisiones externas.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 15.5) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M015 art. 15.5 TUE",
+    "revision1": "El Tratado permite renovar el mandato por una sola vez. No está prohibida la renovación, pero tampoco caben dos o un número ilimitado.",
+    "revision2": "El mandato puede renovarse una vez. No hay prohibición de renovar, segunda renovación ni renovaciones ilimitadas.",
+    "huella": "b10ac883b8fc537d0221c04c30daae92617fe67814f7dd229a10ed5f38099607"
+  },
+  {
+    "id": 224,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan instituciones que representan a los Estados o cumplen otras funciones y se explicita la distinción con la representación ciudadana.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 10.2) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M010 art. 10.2 TUE",
+    "revision1": "El Parlamento representa directamente a los ciudadanos. Los dos Consejos tienen representación estatal y la Comisión no es el cauce de representación directa del art. 10.2.",
+    "revision2": "El Parlamento Europeo representa directamente a los ciudadanos. El Consejo Europeo representa a los Estados y la Comisión y el Tribunal de Cuentas no son el cauce de representación directa.",
+    "huella": "71425483da3f5e313f26088c63eb48c4dc4804eaa6ec338dd03f76878d740fc4"
+  },
+  {
+    "id": 225,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores son instituciones comparables y se explica la distinción entre las dos formaciones que representan a los Estados.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 10.2) y https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 15.2) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M010 art. 10.2 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M015 art. 15.2 TUE",
+    "revision1": "Los jefes de Estado o de Gobierno representan a sus Estados en el Consejo Europeo. En el Consejo intervienen los representantes de los Gobiernos y Parlamento y Comisión tienen bases distintas.",
+    "revision2": "Los Estados están representados por sus jefes de Estado o de Gobierno en el Consejo Europeo. En el Consejo actúan sus Gobiernos. El Parlamento y la Comisión no cumplen esa función.",
+    "huella": "de3d9391726dd6c0b2c1a046b60917e1aec196b4bd981a2f0bdac9eb6cad6cd2"
+  },
+  {
+    "id": 226,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se circunscribe la pregunta a la enumeración jurídica y se completa el nombre del Banco Central Europeo para equilibrar las denominaciones.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 13.1) y https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 18.3 y 4) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M013 art. 13.1 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M018 art. 18.1-4 TUE",
+    "revision1": "Tribunal de Cuentas, Comisión y Banco Central Europeo figuran en la lista de siete. El Alto Representante desempeña un cargo con funciones en el Consejo de Asuntos Exteriores y la Comisión y no se enumera como institución por sí mismo.",
+    "revision2": "El art. 13.1 enumera al Tribunal de Cuentas, la Comisión y el BCE como instituciones. El Alto Representante es un cargo que, entre otras funciones, ejerce una vicepresidencia de la Comisión y preside el Consejo de Asuntos Exteriores.",
+    "huella": "b806dd7497d59ec7fc757fc532bdda2a1334d076c4324b38cac277ddaa39940a"
+  },
+  {
+    "id": 227,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se delimita el derecho de petición y se sustituyen organismos ajenos a la Unión por instituciones de esta.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 20.2.d y 227) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E227 art. 227 TFUE",
+    "revision1": "El derecho de petición se ejerce ante el Parlamento Europeo. Dirigirse a la Comisión o a los Consejos por otras vías no equivale a formular una petición del art. 20.2.d.",
+    "revision2": "El Parlamento Europeo recibe las peticiones del art. 227 TFUE. Las otras tres opciones no son instituciones de la UE y resultan fáciles de descartar por una pista ajena al derecho de petición.",
+    "huella": "c6b9f7659feb6e3711936e9b9013460183a106e4e236a5c0e2073e104dcac34e"
+  },
+  {
+    "id": 228,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas son fracciones y el enunciado distingue el riesgo de la constatación de una violación persistente.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.1 y 2) y https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 354) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.1 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354 art. 354 TFUE",
+    "revision1": "El Consejo constata el riesgo por cuatro quintos de sus miembros y con aprobación parlamentaria previa. El representante del Estado afectado no vota. Las fracciones restantes no rigen esta constatación.",
+    "revision2": "El Consejo constata el riesgo con cuatro quintos y aprobación previa del Parlamento. Tres quintos, dos tercios y mayoría cualificada no son la regla de esta decisión.",
+    "huella": "a24187850746bb8f689d0516c78960f7abac60027cdf6af7c09e9af26e5c4b24"
+  },
+  {
+    "id": 229,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado pregunta qué proporción puede promover la constatación. Tanto un tercio como la mitad reúnen el mínimo aplicable. Propuesta: preguntar «¿Qué proporción mínima de los Estados miembros, sin computar al Estado afectado, puede formular la propuesta motivada del artículo 7.1 TUE?» y conservar la clave 1/3.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.1) y https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 354) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.1 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354 art. 354 TFUE",
+    "revision1": "El Tratado prevé la propuesta motivada de un tercio de los Estados, sin contar al miembro afectado, y también del Parlamento o de la Comisión. Un grupo mayor puede reunir el umbral y por eso la pregunta actual admite dos opciones.",
+    "revision2": "El umbral de propuesta motivada es un tercio de los Estados computables. Un quinto y un cuarto no alcanzan ese umbral, pero la mitad también podría promoverla. El enunciado actual no pregunta por el mínimo.",
+    "huella": "98c4e02d500a3844c612e9af5700d00a6a2cd28f561362a0e059620d9c3d4d78"
+  },
+  {
+    "id": 230,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita qué iniciativas se dan por supuestas y se conservan distractores con distintos papeles en el procedimiento.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.1 y 2) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.1-2 TUE",
+    "revision1": "El Parlamento puede presentar la propuesta de riesgo, al igual que la Comisión o un tercio de los Estados. El Consejo constata el riesgo, el Consejo Europeo interviene en la fase de violación persistente y el Tribunal de Justicia no formula la propuesta.",
+    "revision2": "El Parlamento Europeo puede proponer que se constate el riesgo. El Consejo decide, el Consejo Europeo interviene en la constatación de la infracción persistente y el Tribunal de Justicia no figura entre los proponentes.",
+    "huella": "99b6fe62981ceb659738bbe40c3b2cdddc829ecf95d97e64a2a56e6827010f49"
+  },
+  {
+    "id": 231,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro órganos son intervinientes plausibles y se sustituye una remisión por la explicación de sus papeles.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.1 y 2) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.2 TUE",
+    "revision1": "La constatación persistente corresponde al Consejo Europeo. El Consejo constata el riesgo en la fase anterior, la Comisión puede proponer y el Parlamento debe aprobar previamente.",
+    "revision2": "El Consejo Europeo es competente para la infracción grave y persistente. La Comisión propone, el Parlamento aprueba previamente y el Consejo constata el riesgo o adopta medidas de suspensión según la fase.",
+    "huella": "fd34cebcc5911ef41cdc7709ac73f9e1879a70130696ad095f559159dfb05db4"
+  },
+  {
+    "id": 232,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se escriben los cuatro umbrales de forma paralela y se precisa la distinción respecto del riesgo claro.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.1 y 2) y https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 354) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.2 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354 art. 354 TFUE",
+    "revision1": "La unanimidad se exige al Consejo Europeo para constatar la violación. La no participación del Estado afectado y el régimen de abstenciones se regulan en el art. 354. Los cuatro quintos son la regla de la fase de riesgo ante el Consejo.",
+    "revision2": "El Consejo Europeo debe pronunciarse por unanimidad. Mayoría simple y fracciones de cuatro o tres quintos no son el requisito aplicable.",
+    "huella": "95e51d39fc832ad46c6a4ef7d6d58c01a518c8c1c15801ba92b71bc848add28e"
+  },
+  {
+    "id": 233,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se uniforma la forma de expresar las mayorías y se distingue la suspensión de las dos constataciones.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.2 y 3) y https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 354 y 238.3.b) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.3 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354 art. 354 TFUE",
+    "revision1": "El Consejo usa mayoría cualificada para suspender derechos. La unanimidad del Consejo Europeo y los cuatro quintos del Consejo corresponden a fases distintas. La mayoría simple no es suficiente.",
+    "revision2": "El Consejo puede suspender determinados derechos por mayoría cualificada. Cuatro quintos se aplica al riesgo, unanimidad a la infracción grave y persistente y mayoría simple no es la regla de suspensión.",
+    "huella": "39a2bb59510c9476bbdc1707b34fd26781e722d21a4d7682b7d72824ba913b93"
+  },
+  {
+    "id": 234,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones combinan fracción e institución con la misma estructura, sin que la clave destaque por formato.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 7.1 y 2) y https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 354) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M007 art. 7.2 TUE | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E354 art. 354 TFUE",
+    "revision1": "Un tercio de los Estados o la Comisión pueden formular la propuesta. A diferencia del apartado 1, el Parlamento no es proponente en esta fase. El Consejo Europeo decide y no se contempla un cuarto como umbral.",
+    "revision2": "La Comisión o un tercio de los Estados computables puede presentar propuesta. Un cuarto no llega al umbral. El Parlamento da aprobación previa y la presidencia del Consejo Europeo no propone por sí misma.",
+    "huella": "dee5bbde242988df0e60ef51276c88e891b3a808f58f075012490a891e088c5a"
+  },
+  {
+    "id": 235,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva la distinción entre las instituciones que pueden proponer y aquellas que reciben o examinan el proyecto.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.2) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.2 TUE",
+    "revision1": "La presentación inicial se hace ante el Consejo, que remite el proyecto al Consejo Europeo y lo notifica a los Parlamentos nacionales. La Comisión y el Parlamento pueden presentar, pero no son los destinatarios iniciales.",
+    "revision2": "El Consejo recibe los proyectos. El Consejo Europeo los recibe posteriormente del Consejo. El Parlamento y la Comisión pueden presentarlos. Las cuatro instituciones son distractores o clave pertinentes.",
+    "huella": "b5c5d91864fa79d63041824b540d3bfd712a81bec8acb2691b3ac7b4ab5c7f6d"
+  },
+  {
+    "id": 236,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones identifican órganos que intervienen en el procedimiento y distinguen destinatario, consultados y decisor.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.2 y 3) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.3 TUE",
+    "revision1": "Tras consultar al Parlamento y la Comisión, el Consejo Europeo decide por mayoría simple si examina las modificaciones. El Consejo recibe y remite el proyecto, y las instituciones consultadas no deciden ese examen.",
+    "revision2": "El Consejo Europeo adopta la decisión favorable a examinar por mayoría simple. El Consejo es receptor inicial, Parlamento y Comisión son consultados. También se consulta al BCE en cambios institucionales monetarios.",
+    "huella": "f1bc19863d080794140d78aab970a953e79e7d9894db80e372d88ed489cc972e"
+  },
+  {
+    "id": 237,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se iguala la escritura de los cuatro umbrales y se reemplaza la referencia por la regla de examen.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.3) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.3 TUE",
+    "revision1": "La mayoría simple es el umbral de la decisión favorable a examinar las modificaciones. Ni mayoría cualificada, ni cuatro quintos, ni unanimidad rigen esta decisión.",
+    "revision2": "Mayoría simple para la decisión favorable al examen. La mayoría cualificada, los cuatro quintos y la unanimidad no son el requisito de este paso.",
+    "huella": "721c98f4a00d7eb367210131c5e51513e8450d242e9482c983df88852c5ec2da"
+  },
+  {
+    "id": 238,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se acota al caso en que se reúna la Convención y se contraponen presidencias institucionales.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.3 y 4) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.3-4 TUE",
+    "revision1": "Cuando procede reunir la Convención, la convoca el presidente del Consejo Europeo. El presidente del Consejo convoca la conferencia intergubernamental. Las presidencias de Parlamento y Comisión no convocan la Convención.",
+    "revision2": "La convoca el presidente del Consejo Europeo si procede convocarla. El presidente del Consejo convoca la conferencia intergubernamental y las otras dos presidencias no tienen la atribución.",
+    "huella": "bffe75437c00bc0b8482ddc744fb1b93d45b48b69ee92b9c2cdd453d8c6df3d3"
+  },
+  {
+    "id": 239,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se escriben los umbrales de forma homogénea y se explica la diferencia entre recomendación y aprobación de la reforma.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.3) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.3 TUE",
+    "revision1": "La Convención adopta la recomendación por consenso para dirigirla a la conferencia intergubernamental. No se fija votación por fracción, por mayoría cualificada o por unanimidad formal.",
+    "revision2": "La Convención adopta su recomendación por consenso. Mayoría cualificada y tres quintos no son la regla. Un voto formal unánime no equivale a exigir consenso.",
+    "huella": "fec8c2aa37b114551b3ee9bf6e6958bbaffa279b9d99b171b0fa53505d192566"
+  },
+  {
+    "id": 240,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones designan presidencias comparables y la explicación separa conferencia y Convención.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.3 y 4) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.4 TUE",
+    "revision1": "La conferencia de representantes de los Gobiernos la convoca el presidente del Consejo. El presidente del Consejo Europeo convoca la Convención y las otras presidencias no reciben esta facultad.",
+    "revision2": "El presidente del Consejo convoca la conferencia de Gobiernos. El del Consejo Europeo convoca la Convención y las presidencias de la Comisión y Parlamento no son convocantes de la conferencia.",
+    "huella": "79214d68e841f4904799254a92318fcea6b59b7b23046981f96f4e5eadf67c75"
+  },
+  {
+    "id": 241,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones expresan cómo adopta la conferencia las modificaciones y se elimina una remisión sin fundamento sustantivo.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.4) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.4 TUE",
+    "revision1": "La aprobación por representantes de los Gobiernos es de común acuerdo. No se aplica una mayoría simple, cualificada o de tres quintos.",
+    "revision2": "Los representantes de los Gobiernos deben convenir las modificaciones de común acuerdo. Las mayorías simple, cualificada y de tres quintos no sirven como regla de adopción.",
+    "huella": "e1d794b7882aaba8887a937205bdc2cc149b73d1307efa3632db3f1127b06044"
+  },
+  {
+    "id": 242,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la ratificación total de umbrales y grupos parciales, con alternativas referidas todas a los Estados.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.4 a 6) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.4-5 TUE",
+    "revision1": "Todos los Estados miembros deben ratificar según sus normas constitucionales para que entre en vigor la reforma. Cuatro quintos sirven al examen de dificultades, no a la entrada en vigor, y no basta un subconjunto de Estados.",
+    "revision2": "Todos los Estados miembros ratifican conforme a sus normas constitucionales. Ni la eurozona ni el Parlamento ratifican por el conjunto. Cuatro quintos permiten examinar dificultades al cabo de dos años si se cumplen las demás condiciones.",
+    "huella": "b971934e6e6c6b53cfe4a3ec4f4d733bd57ea460612d37e4a087aaefbb16d3ac"
+  },
+  {
+    "id": 243,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado pregunta qué resultado de voto permite prescindir de la Convención. La mayoría simple es el umbral exigido y una votación unánime también lo satisface, si la importancia de la reforma no justifica la Convención y el Parlamento Europeo ha dado su aprobación previa. Propuesta: «¿Qué mayoría exige el artículo 48.3 TUE al Consejo Europeo para acordar no convocar una Convención cuando la importancia de las modificaciones no lo justifique?».",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.3) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.3 TUE",
+    "revision1": "El Consejo Europeo decide por mayoría simple no convocar si no lo justifica la importancia de las modificaciones, siempre con aprobación parlamentaria previa. La unanimidad y las otras mayorías no son la regla.",
+    "revision2": "El art. 48.3 fija la mayoría simple como requisito. Una decisión unánime también permite prescindir de la Convención si se cumplen los demás requisitos. «Permite» admite así al menos otro resultado de voto incluido en las opciones.",
+    "huella": "54f0207907e12c1b0e5e8c37f5cfaa9e4a42ecb88e80874b48ae9e50e5474368"
+  },
+  {
+    "id": 244,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro actos parlamentarios de formato uniforme y se explica la diferencia con la consulta para examinar el proyecto.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.3) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.3 TUE",
+    "revision1": "Para prescindir de la Convención se exige aprobación previa del Parlamento, no solo consulta, información o ratificación. La consulta tiene un papel distinto en la decisión favorable al examen.",
+    "revision2": "Se exige aprobación previa del Parlamento. La información, ratificación o falta de intervención no cumplen el requisito.",
+    "huella": "5971993cf9f4fdc667de43d690cb3de535085838d69ac17fc3e35607c842b7f7"
+  },
+  {
+    "id": 245,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explicita el inicio desde la firma y se distinguen los dos requisitos que acompañan al plazo.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.4 y 5) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.5 TUE",
+    "revision1": "Tras dos años desde la firma, el Consejo Europeo examina el asunto si cuatro quintos han ratificado y algún Estado encuentra dificultades. Uno, tres y cuatro años no son el plazo que activa ese examen.",
+    "revision2": "El plazo es de dos años a partir de la firma. Uno, tres y cuatro años no son el plazo del art. 48.5 TUE.",
+    "huella": "5532d256a42be8159e4d99075478803deafed4871cc287cbd78a4e8bc9318430"
+  },
+  {
+    "id": 246,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones son fracciones comparables y se reemplaza la remisión por las condiciones completas.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.4 y 5) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.5 TUE",
+    "revision1": "Cuatro quintos es el umbral que permite el examen al cabo de dos años si hay dificultades. Mitad, tres quintos y dos tercios no alcanzan ese umbral. Esta fase no altera la exigencia de ratificación por todos para la entrada en vigor.",
+    "revision2": "Deben haber ratificado cuatro quintos, transcurridos dos años y con dificultades para uno o varios Estados. Mitad, tres quintos y dos tercios quedan por debajo.",
+    "huella": "9c129e6ad7fe431246e4759af4b0fb66b9845d11b4fdfa777254e54eb53e2178"
+  },
+  {
+    "id": 247,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores tienen papeles próximos y se distingue la adopción de la decisión de su posterior entrada en vigor.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.6) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.6 TUE",
+    "revision1": "El Consejo Europeo adopta la decisión de modificación. La Comisión y el Parlamento pueden presentar propuestas y son consultados. Ni esas funciones ni la función del Consejo se confunden con la adopción.",
+    "revision2": "El Consejo Europeo adopta la decisión. Comisión y Parlamento pueden presentar proyectos y son consultados; el Consejo no toma esta decisión.",
+    "huella": "8f73af0ed6fd35c5a9c3f2249df3d82f4eaaca15639ef0b8ac2d17257328ca8e"
+  },
+  {
+    "id": 248,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones expresan órgano y mayoría con longitud comparable.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.6) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.6 TUE",
+    "revision1": "La adopción requiere unanimidad del Consejo Europeo. La mayoría simple o cualificada de este órgano y una mayoría cualificada del Consejo no cumplen el requisito.",
+    "revision2": "La decisión del Consejo Europeo requiere unanimidad. Mayoría simple del mismo órgano, tres quintos del Parlamento y mayoría cualificada del Consejo no son la regla.",
+    "huella": "ff4faac322084ce050e75c58719ba750904c89894a209c80fccb07072fced917"
+  },
+  {
+    "id": 249,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa la consulta exigida en todo caso de la consulta monetaria condicional.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.6) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.6 TUE",
+    "revision1": "La Comisión es consultada junto al Parlamento Europeo en este procedimiento. Consejo, Comité Económico y Social y Tribunal de Justicia no son los consultados exigidos por el apartado. El BCE solo se añade para modificaciones institucionales monetarias.",
+    "revision2": "La Comisión debe ser consultada junto al Parlamento. No se exige consulta al Consejo, al Comité Económico y Social ni al TJUE. Hay consulta al BCE si existen cambios institucionales en el ámbito monetario.",
+    "huella": "6ac9395c9d21768b6a277fc7294eb0386c28d0365769ba9e78e7812b360c6071"
+  },
+  {
+    "id": 250,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan entidades con funciones financieras o económicas cercanas y se explica qué diferencia la consulta monetaria adicional.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.6 y 13.1) y https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es (TFUE, art. 134.2 y 308) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.6 TUE",
+    "revision1": "El Banco Central Europeo es el consultado adicional en modificaciones institucionales monetarias. El Comité Económico y Financiero, el Banco Europeo de Inversiones y el Tribunal de Cuentas tienen funciones distintas.",
+    "revision2": "Se consulta adicionalmente al Banco Central Europeo en cambios institucionales monetarios. Tribunal de Cuentas y BEI no tienen esa intervención. El Consejo de Europa, ajeno a la UE, da una pista de descarte innecesaria.",
+    "huella": "a258d4df3b633737ad142e90f0f741074cf4f8f16e6b07d4a42b4ede71e79c0b"
+  },
+  {
+    "id": 251,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el cauce sujeto a la prohibición expresa de aumentar competencias y se comparan variantes reguladas en el artículo 48.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.2, 6 y 7) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.2,6-7 TUE",
+    "revision1": "La prohibición expresa se dirige a la decisión de revisión de la tercera parte del TFUE. La revisión ordinaria puede aumentar competencias con o sin Convención y la pasarela ajusta la votación o el procedimiento.",
+    "revision2": "La revisión de la tercera parte del TFUE tiene prohibición expresa de aumentar atribuciones. La revisión ordinaria sí puede tener esa finalidad. El tratado de adhesión no es una revisión del art. 48 y «indistintamente» contradice el art. 48.2.",
+    "huella": "3f18010953b39730d3b899b8167ef44e9d103438e53baf193c850e77d8e81baf"
+  },
+  {
+    "id": 252,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparan cambios de regla de voto y la explicación distingue quién autoriza y quién vota.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo primero) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "El Consejo Europeo puede autorizar al Consejo a pasar de unanimidad a mayoría cualificada en los ámbitos admitidos. No habilita el trayecto inverso ni el paso a mayoría simple.",
+    "revision2": "Autoriza pasar de unanimidad a mayoría cualificada en el Consejo en los casos del primer párrafo. La conversión inversa y los cambios de fracciones de los otros dos distractores no corresponden a la cláusula.",
+    "huella": "d896f8be896e204cb935e62688a51584e55d420f8800822a1eeec303cf9a40f3"
+  },
+  {
+    "id": 253,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se limita la pregunta a procedimientos legislativos y se sustituyen adhesión y retirada por cauces próximos.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo segundo) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "La autorización habilita el tránsito de un procedimiento legislativo especial a uno ordinario. La pasarela no convierte directamente el ordinario en especial ni autoriza un procedimiento no legislativo u otro especial.",
+    "revision2": "El segundo párrafo permite adoptar actos por procedimiento legislativo ordinario cuando el TFUE prevé uno especial. No permite el trayecto inverso ni cambia procedimientos de reforma, adhesión o retirada.",
+    "huella": "3acc0f7529edeae3e4c4a5ecbcac68c53dc4befade6050eb0ba4274f169b47e8"
+  },
+  {
+    "id": 254,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el inicio del cómputo y se expresan los cuatro plazos en meses.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo tercero) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "La oposición debe notificarse en el plazo de seis meses desde la transmisión de la iniciativa. No hay un plazo de uno, dos o tres meses para esta oposición.",
+    "revision2": "La oposición puede notificarse dentro de los seis meses desde la transmisión a los parlamentos nacionales. Ocho semanas, tres meses y un mes no son el plazo.",
+    "huella": "f9583282153fca2520f988c39950cd116bfccc70bf507e636a4bd9b9d1e4090a"
+  },
+  {
+    "id": 255,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El enunciado pregunta cuántos Parlamentos bastan. Una oposición basta y dos o un número mayor de oposiciones también impedirían adoptar la decisión. Propuesta: «¿Cuál es el número mínimo de Parlamentos nacionales cuya oposición notificada en plazo impide adoptar una pasarela general?» y mantener la clave Uno.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo tercero) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "La oposición notificada por un Parlamento nacional impide adoptar la decisión. El Tratado no exige una segunda oposición ni una fracción mínima adicional. Con el verbo bastar, las cantidades mayores también son suficientes.",
+    "revision2": "La oposición de un parlamento nacional dentro del plazo impide la adopción. También la impiden dos, un tercio o la mayoría si notifican oposición dentro de plazo. «Bastan» no fija el mínimo de forma expresa.",
+    "huella": "30034e1104fa6a4e2eff197a5ffb732d67c935b85fbed3434670ef5007e3ecfe"
+  },
+  {
+    "id": 256,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro mayorías se escriben de modo paralelo y se explica la diferencia entre la decisión inicial y el voto posterior del Consejo.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo cuarto) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "La decisión del Consejo Europeo que activa la pasarela exige unanimidad y aprobación parlamentaria previa. En uno de los supuestos, su efecto puede ser autorizar mayoría cualificada al Consejo, que no es el umbral de activación.",
+    "revision2": "El Consejo Europeo necesita unanimidad. Mayoría cualificada, cuatro quintos y mayoría simple no son el requisito.",
+    "huella": "55f5ce9aae4ac6df3c3fd85a69d9323fed7da5de6312ea4685d8c128b7420cfe"
+  },
+  {
+    "id": 257,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la base de cálculo de la aprobación y se armonizan los formatos de los umbrales.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo cuarto) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "El Parlamento debe aprobar por mayoría de todos los miembros que lo componen. No basta mayoría de los presentes y no se exige un umbral de dos tercios o tres quintos.",
+    "revision2": "El Parlamento Europeo debe aprobar por mayoría de los miembros que lo componen. La mayoría simple de presentes puede quedarse corta y ni unanimidad ni tres quintos son el requisito.",
+    "huella": "cf003b1a7744b5fe3361905b20b705315217b13613cac02880285e477764988c"
+  },
+  {
+    "id": 258,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones comparan ámbitos de acción de la Unión y la explicación identifica la exclusión expresa.",
+    "fuente": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es (TUE, art. 48.7, párrafo primero) | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M048 art. 48.7 TUE",
+    "revision1": "El propio párrafo excluye las decisiones con repercusiones militares o en defensa. Mercado interior, medio ambiente y empleo no son la materia excluida por esa frase.",
+    "revision2": "El párrafo primero excluye expresamente decisiones con repercusiones militares o en el ámbito de la defensa. Mercado interior, medio ambiente y empleo no están excluidos por ese criterio.",
+    "huella": "198d130c350fd6e2e6180eda7cf5eeeba125b16423f528f99c3272acd86218fc"
+  }
+]
