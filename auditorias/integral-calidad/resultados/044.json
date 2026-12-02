@@ -1,0 +1,392 @@
+[
+  {
+    "id": 3310,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se piden conjuntamente la decisión y su fundamento para evaluar el carácter inclusivo del umbral.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-11 art. 19.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.1 LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://boe.es/buscar/doc.php?id=BOE-A-2023-25764 Orden HFP/1352/2023, art. único.1, umbrales anteriores",
+    "revision1": "La obra es SARA porque el valor estimado iguala el límite de 5.404.000. La cifra anterior era 5.538.000, 216.000 es de otros tipos y la igualdad sí basta.",
+    "revision2": "El art. 20.1 incluye un valor estimado igual a 5.404.000 € y el adjudicador reúne la condición del art. 19.1. No exige superarlo, 5.538.000 € era el umbral anterior y 216.000 € no es el de obras.",
+    "huella": "a1a04a79c853d469f9e235470a4a29d76d12e04cd0497893d18c03aafcea916c"
+  },
+  {
+    "id": 3311,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla y se acota el supuesto sin especialidad del sector de defensa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.1.a y b) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.c) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.1.a–b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1.c LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://boe.es/buscar/doc.php?id=BOE-A-2023-25764 Orden HFP/1352/2023, art. único.1, umbrales anteriores | https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa Reglamento Delegado (UE) 2025/2152, arts. 1–2, umbrales 2026–2027",
+    "revision1": "El umbral para suministros de la AGE es 140.000 fuera de las especialidades de defensa. 216.000 es otro umbral de suministros, 143.000 el previo y 750.000 corresponde a ciertos servicios.",
+    "revision2": "El umbral ordinario estatal de suministro es 140.000 €. 216.000 € corresponde a suministros fuera de la letra a), 143.000 € era el límite estatal anterior y 750.000 € corresponde a servicios del anexo IV.",
+    "huella": "e06073f3e043badf3724fdae3702a37b709e3166cf15999692ae41de79d06c9d"
+  },
+  {
+    "id": 3312,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisan la conclusión y su fundamento para que respuestas afirmativas con fundamento erróneo funcionen como distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.c) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.1.a–b LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://boe.es/buscar/doc.php?id=BOE-A-2023-25764 Orden HFP/1352/2023, art. único.1, umbrales anteriores | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (art. 101.1.a)",
+    "revision1": "140.000 es el umbral inclusivo estatal. 216.000 no es universal; 143.000 es anterior; 80.000, relativo a pequeños lotes, no es el umbral estatal.",
+    "revision2": "En el ministerio civil la cifra de 140.000 € alcanza el umbral inclusivo del art. 21.1.a. No tiene que rebasarlo, 216.000 € no rige para todos y 143.000 € dejó de aplicarse.",
+    "huella": "d97d03df9a5ea04fb970f1fb9cb5380cd0113667b9a01d593998234c3893c7e4"
+  },
+  {
+    "id": 3313,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el umbral en valor estimado y se identifica el servicio municipal ajeno al anexo IV.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.1.a a c) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1 LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://eur-lex.europa.eu/eli/reg_del/2025/2152/oj/spa Reglamento Delegado (UE) 2025/2152, arts. 1–2, umbrales 2026–2027",
+    "revision1": "La adjudicación municipal de un servicio ordinario aplica 216.000. La cifra de 140.000 se refiere a determinados órganos estatales, 750.000 al anexo IV y 5.404.000 a obras y concesiones.",
+    "revision2": "Los servicios municipales ordinarios tienen umbral de 216.000 € en el art. 22.1.b. 140.000 € es para los sujetos de la letra a), 750.000 € para el anexo IV y 5.404.000 € para obras y concesiones.",
+    "huella": "dd39c97e7fa54afc6b80df15efdf60a1f34427dd057de6589a8684a7c2d789b2"
+  },
+  {
+    "id": 3314,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se introducen dos conclusiones afirmativas con fundamentos diferentes y se conserva la comprobación en el límite.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.1.b y c) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1.b–c LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://boe.es/buscar/doc.php?id=BOE-A-2023-25764 Orden HFP/1352/2023, art. único.1, umbrales anteriores",
+    "revision1": "216.000 alcanza el límite para servicio de limpieza municipal no incluido en el anexo IV. El umbral estatal de 140.000 y el de 221.000 anterior no son aplicables.",
+    "revision2": "La limpieza municipal ordinaria queda sujeta al alcanzar 216.000 €. La igualdad basta, 221.000 € era el umbral anterior y el de 750.000 € se reserva a los servicios del anexo IV.",
+    "huella": "752879c413d227805183b96cbc8bfdad1b86fb818fb3503b3bc3b0d515c87f1f"
+  },
+  {
+    "id": 3315,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla y se precisa el valor estimado, sin dar pistas por la formulación de los distractores.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.1.a a c) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1 LCSP",
+    "revision1": "El art. 22.1.c fija 750.000 para servicios del anexo IV. Las cuantías estatales y de otros poderes son ordinarias y el umbral de obras no rige aquí.",
+    "revision2": "El art. 22.1.c fija 750.000 € para servicios sociales y otros específicos del anexo IV. 140.000 y 216.000 € corresponden a otros contratos de servicios, y 5.404.000 € a obras o concesiones.",
+    "huella": "a310391aed8a5c660f81bea2eb65c684057335e2607d3fcbd717a57b962493c2"
+  },
+  {
+    "id": 3316,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la regla a un poder adjudicador concreto sin confundir el umbral especial con el municipal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.1.a a c) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1 LCSP",
+    "revision1": "El servicio social del anexo IV aplica 750.000 aunque lo licite un ayuntamiento. 216.000 es el umbral municipal ordinario, 140.000 el estatal ordinario y 5.404.000 el de obras y concesiones.",
+    "revision2": "Un contrato de servicio social incluido en el anexo IV tiene umbral específico inclusivo de 750.000 €. Las tres cantidades restantes corresponden a contratos ordinarios o a obras y concesiones.",
+    "huella": "c6fa92f974011a9266fcd2da96c7763a289848775eef7f6bb282d9c365b16192"
+  },
+  {
+    "id": 3317,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Distingue la agregación que determina el umbral de la posible excepción posterior para algunos lotes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (Ley 9/2017, art. 101.12) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-13 art. 101.12 LCSP",
+    "revision1": "Se suma el valor de todos los lotes. No se toma el mayor ni la media; solo tras comparar el total se examina si algún lote puede exceptuarse del régimen armonizado.",
+    "revision2": "El umbral de suministro se contrasta con la suma del valor estimado de todos los lotes. Ni el mayor, ni la media, ni una suma tras descontar los de pequeña cuantía son la base legal. La facultad de exceptuar se comprueba después.",
+    "huella": "3fd81552c958afa664a7eed2153c129f15f53404b909ddb2ecb621ba8c95b953"
+  },
+  {
+    "id": 3318,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aclara la sigla de la clave y las cuatro alternativas emplean infinitivos y el mismo término.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (Ley 9/2017, art. 101.12) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-13 art. 101.12 LCSP",
+    "revision1": "La suma total determina si se alcanza el umbral. Tomar el lote mayor, la media o solo lotes que lo superen individualmente excluye importes que la ley obliga a contar.",
+    "revision2": "Se acumulan los seis valores estimados. El valor del lote mayor y la media omiten el criterio agregado; tampoco se descartan previamente los lotes que no alcanzan individualmente el umbral.",
+    "huella": "bdecb4dee11b4811b33ae731efab4b8f306555479976ad30f5f4db806683b0c9"
+  },
+  {
+    "id": 3319,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se identifica el lote de obras y se distinguen los umbrales individuales y del contrato, con opciones que compiten por cuantía e inclusividad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.1–2 LCSP",
+    "revision1": "El lote debe ser estrictamente inferior a un millón, sin que la igualdad baste. El límite de 80.000 y la variante que incluye ese importe no son los criterios aplicables a obras.",
+    "revision2": "El límite individual es estrictamente inferior a un millón. Igual o inferior incluye indebidamente el millón exacto; hasta 5.404.000 confunde el umbral general y superior a un millón invierte el criterio.",
+    "huella": "cbde1e4bb066f241b08532e5de0f8bedfaa5008f8b664b082d5e1c6e194fdc99"
+  },
+  {
+    "id": 3320,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones distinguen umbral individual, cuantía agregada y reglas de otros tipos contractuales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.2 LCSP",
+    "revision1": "Un millón exacto no es inferior a un millón. El 20 % es un requisito adicional, no una dispensa del límite individual. 80.000 no es el límite de las obras.",
+    "revision2": "Un millón exacto no es inferior al millón. El 20 % es una condición acumulada adicional, no reemplaza el requisito individual. 80.000 € corresponde a suministro y servicios.",
+    "huella": "098895e0b5a1b0158820fa32226ef8d58d5d44409d83143176aa2085fec521f7"
+  },
+  {
+    "id": 3321,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "La pregunta pide el límite individual y da por cumplido el límite acumulado, con alternativas que comparan importes legales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.1–2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1–2 LCSP",
+    "revision1": "El límite es inferior a 80.000 también en servicios. La igualdad no se admite y 140.000 y 216.000 corresponden a umbrales generales, no a esta excepción.",
+    "revision2": "El límite individual de suministro y servicios es menor de 80.000 €. El enunciado inclusivo es incorrecto, y 216.000 y 140.000 € pertenecen a los umbrales generales.",
+    "huella": "a6a4db43b592c614222d14cf6301c3dbb6fc2c909a6804a36bc20eda830de3da"
+  },
+  {
+    "id": 3322,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las dos respuestas afirmativas y dos negativas distinguen igualdad, acumulación y cuantías.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.2 LCSP",
+    "revision1": "El lote de 80.000 no cumple el requisito estricto. Incluso con un acumulado inferior al 20 % seguirá sin cumplir. 60.000 no es el tope legal.",
+    "revision2": "El lote de 80.000 € exactos no cumple el requisito de ser inferior a esa cifra. El 20 % no corrige la falta de cumplimiento individual y la ley no fija 60.000 €.",
+    "huella": "f0dbd1a5ad57a48dd987a8d379905a8472c00f7597200e860c7dbae949220afd"
+  },
+  {
+    "id": 3323,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se desarrolla la sigla y se identifica el denominador del porcentaje acumulado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.2 LCSP",
+    "revision1": "No puede superarse el 20 % de todos los lotes. El 10 % es menor pero no es el máximo, y el 30 % y 50 % exceden ese máximo.",
+    "revision2": "El máximo es el 20 % del valor estimado acumulado de todos los lotes. Diez no es el máximo, y treinta y cincuenta lo rebosan.",
+    "huella": "4416508752ec7e277a7a86a0050e698bc4ad964d574998b2803a93f660b5d9ae"
+  },
+  {
+    "id": 3324,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso separa la condición individual de la agregada y sustituye la abreviatura del denominador.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4 (Ley 9/2017, art. 22.2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.2 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.2 LCSP",
+    "revision1": "Aunque cada lote individual cumple su límite, el conjunto no puede superar el 20 % del total. Los otros tres porcentajes no expresan ese máximo.",
+    "revision2": "El máximo agregado es 20 % del valor estimado de todos los lotes. Diez cabría pero no es el máximo; treinta y cincuenta exceden el límite.",
+    "huella": "c72841214aa76b4bfee7753697e7a9213981740276f0dfba04e9ba16873299be"
+  },
+  {
+    "id": 3325,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se especifica el sujeto que subvenciona, el importe del contrato como base y se evita un distractor sin porcentaje.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (Ley 9/2017, art. 23.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-5 art. 23.1 LCSP",
+    "revision1": "La financiación directa debe superar el 50 %. Al menos 50 % admite exactamente ese valor. Las otras cifras fijan límites diferentes y no son el requisito legal.",
+    "revision2": "La subvención directa de poderes adjudicadores debe superar el 50 % del importe. Al menos 50 % admitiría la cifra exacta; 40 % y cualquier porcentaje no satisfacen el requisito legal.",
+    "huella": "11bc51d5cf5f2eda07ee4d9b36ea971130c152709b1dd38641786c1c6db45edc"
+  },
+  {
+    "id": 3326,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se conserva un supuesto de igualdad exacta y se distinguen los dos requisitos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (Ley 9/2017, art. 23.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-5 art. 23.1 LCSP",
+    "revision1": "Exactamente 50 % no es más de 50 %. Cumplir el umbral de contratación no sustituye el requisito financiero, y 75 % no es la condición legal.",
+    "revision2": "El 50 % exacto no cumple la financiación exigida. Tener el valor estimado mínimo no dispensa de ese requisito y 75 % no es el umbral.",
+    "huella": "b2e35472af8ea473b8a258ab26343b828ff7e0e841981ae322d302daefe7f015"
+  },
+  {
+    "id": 3327,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se separa el umbral del servicio del porcentaje de subvención y se fecha el importe vigente.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (Ley 9/2017, art. 23.1.b) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-5 art. 23.1.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1–2 LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1",
+    "revision1": "216.000 es valor estimado del contrato de servicios vinculado. 140.000 pertenece al umbral ordinario estatal, 80.000 a lotes y 750.000 al régimen de anexo IV.",
+    "revision2": "El umbral de servicios vinculados del art. 23.1.b es 216.000 € inclusivo. 140.000 € es umbral ordinario estatal, 80.000 € un límite de lotes y 750.000 € el de servicios del anexo IV.",
+    "huella": "f994f2df405c6996928e6a83674e666067469fe6ddb34cf6c2b210ef7078e9b0"
+  },
+  {
+    "id": 3328,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El ejemplo distingue el valor de las obras del umbral del servicio y la subvención directa del servicio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (Ley 9/2017, art. 23.1.a y b) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-5 art. 23.1.a–b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-4 art. 22.1–2 LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1",
+    "revision1": "La construcción del hospital de la letra a y los servicios vinculados están diferenciados. 216.000 es el umbral del servicio directamente subvencionado. Ninguna de las otras tres cuantías cumple esa función.",
+    "revision2": "El umbral aplicable al contrato de servicios vinculado es 216.000 €. 140.000, 80.000 y 750.000 € cumplen otras funciones. La financiación de la obra no acredita por sí sola la subvención del servicio.",
+    "huella": "711478c14c96b84db0e5c68e7c542f68ec1b1f8163c6c7d82bedad646c3cbef2"
+  },
+  {
+    "id": 3329,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distinguen consecuencias contractuales y requisitos de sujeción, con alternativas del mismo tipo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-11 art. 19.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.1.b LCSP",
+    "revision1": "Los poderes adjudicadores no Administración celebran contratos privados. Si son de tipos y valores del art. 19 y no excluidos, pueden ser SARA; no se convierten en administrativos ni requieren adjudicador Administración.",
+    "revision2": "El contrato de un poder adjudicador no Administración Pública tiene naturaleza privada en el art. 26.1.b y puede cumplir los requisitos armonizados del art. 19.1. Los otros enunciados confunden naturaleza con sujeción a reglas europeas.",
+    "huella": "0aac9fcdc19a3267af3ae7d70bdf5b7edf36bdf6a6d25e8e33bf1170cbf51ae7"
+  },
+  {
+    "id": 3330,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El supuesto especifica ausencia de exclusión y los distractores combinan naturaleza y sujeción.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (Ley 9/2017, art. 3.2 y 3.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a3 art. 3.1.e, 3.2 y 3.3.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-11 art. 19.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.1.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.1.b LCSP",
+    "revision1": "La fundación pública es poder adjudicador sin ser Administración Pública. El suministro es privado y puede ser armonizado por tipo y valor, sin convertirse en administrativo ni quedar exento por la entidad.",
+    "revision2": "La fundación pública es poder adjudicador y su contrato tiene naturaleza privada. Un suministro ordinario que alcanza el umbral y no incurre en excepción está sujeto a regulación armonizada, aunque no sea contrato administrativo.",
+    "huella": "dc31d62a62ebde92bc3098e22911df0b0e2c99ffed315c64e02a0ff65ed8c6c3"
+  },
+  {
+    "id": 3331,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comprueba el efecto de quedar bajo el umbral mediante un caso concreto de servicio municipal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-6 (Ley 9/2017, art. 24) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-11 art. 19 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-6 art. 24 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-7 art. 25 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26 LCSP",
+    "revision1": "El régimen armonizado exige las condiciones del artículo 19. Carecer de sujeción no excluye automáticamente la LCSP, no determina la naturaleza y no restringe la aplicación de la Ley a obras.",
+    "revision2": "Quedar fuera de la regulación armonizada no implica salir de la LCSP ni cambia la naturaleza. El objeto de obra no es condición para que se aplique esta Ley a contratos no armonizados.",
+    "huella": "fbf1d8d813da5c5a7cea290ecee8168894c9f2fcfc41e71ab9889aea6dec5e64"
+  },
+  {
+    "id": 3332,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centra la pregunta en el alcance de una exclusión concreta y se iguala el contenido de los cuatro efectos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.1 y 2.e) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-11 art. 19.2.e LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a4 art. 4 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-7 art. 25.1.b LCSP",
+    "revision1": "El servicio jurídico incluido en 19.2.e no se armoniza, cualquiera que sea su valor estimado. La excepción no saca por sí sola el contrato de toda la LCSP ni lo convierte en administrativo especial.",
+    "revision2": "Los servicios jurídicos enumerados en el art. 19.2.e no se someten a regulación armonizada cualquiera que sea su valor estimado. El precepto no supone exclusión de toda la LCSP y tampoco convierte de suyo el contrato en administrativo especial.",
+    "huella": "f81e6b90f45f8cb592ce15ed598b52829c9bee2ce14a45929f8226f89ff2a11d"
+  },
+  {
+    "id": 3333,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El artículo 25.1.a.2.º da carácter privado a la suscripción por su objeto. La formulación original permite que una suscripción sea contratada como servicio, como acredita un expediente oficial, y ninguno de los tres servicios ordinarios es excepción. Se elimina una premisa tipológica innecesaria para abarcar la regla legal de suscripciones con independencia de su forma.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25.1.a.2.º) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.a y 2) | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=itSY260XTdpwdKFJbzX0qHbGTFRmxUUA5wIKCPPDJGlBfZ5CPcbQYAa%2BNl3UnYqvE8tgklG0EX7JvcEpFXvhUMid0SoCEtn4p%2BlHwJCETGxJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D (PLACSP, expediente 2025/000550, p. 1, suscripción de revistas calificada como servicios, CPV 79980000)",
+    "revision1": "El artículo 25.1.a.2.º incluye expresamente la suscripción a revistas y publicaciones periódicas entre los contratos privados. Limpieza, mantenimiento y vigilancia ordinarios encajan, en general, en los servicios administrativos de la Administración.",
+    "revision2": "La suscripción tiene carácter privado por el art. 25.1.a).2.º. El precepto no la califica necesariamente como contrato de servicios. El caso publicado en la Plataforma la trata como suministro, y limpieza, mantenimiento y vigilancia ordinarios no son excepciones de naturaleza privada.",
+    "huella": "faef344eabe857f63f09b0a0f68a2e8e621f20364b84cefdeba4dd83af61b505"
+  },
+  {
+    "id": 3334,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se explica por qué el carácter privado es compatible con la aplicación de la LCSP a la preparación y adjudicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25.1.a.1.º) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.a y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-7 art. 25.1.a).1.º LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.2 LCSP",
+    "revision1": "Si el espectáculo está comprendido en los CPV exceptuados, el contrato de servicios es privado y está sujeto a la LCSP. Quedan descartadas las dos clases administrativas y la exclusión por la mera naturaleza artística.",
+    "revision2": "Los espectáculos comprendidos en los CPV exceptuados tienen naturaleza privada, conservando el régimen de la LCSP que corresponda. No son servicios administrativos típicos, administrativos especiales ni negocios excluidos de toda la Ley.",
+    "huella": "294aff449d1056b21f577c6b905c4f215df687213c8450a70035c634cf3a888a"
+  },
+  {
+    "id": 3335,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se formula una pregunta directa y se equilibran las cuatro posibilidades jurídicas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.b y c) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.1.b–c LCSP",
+    "revision1": "El art. 26.1 declara privados los contratos de las entidades del sector público no Administración tengan o no condición de poder adjudicador. Tipo de contrato y armonización no cambian esa regla.",
+    "revision2": "El art. 26.1.b y c califica como privados los contratos de entidades del sector público sin condición de Administración Pública. El objeto de obra o suministro, la condición de poder adjudicador y la sujeción armonizada no producen naturaleza administrativa.",
+    "huella": "326947ee8c838df9321fb837fac872e622ee0e5168abc55b31302329bee51eec"
+  },
+  {
+    "id": 3336,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El caso contrasta la naturaleza contractual de una fundación con las clases aplicables a una Administración.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (Ley 9/2017, art. 3.2 y 3.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a3 art. 3.3.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-7 art. 25.1.a LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.1.b LCSP",
+    "revision1": "Una fundación pública es poder adjudicador y no Administración Pública. El contrato de obras no es administrativo típico, especial ni se convierte en administrativo solo por alcanzar el umbral.",
+    "revision2": "Una obra de fundación pública se califica como contrato privado por ser esta un poder adjudicador no Administración Pública. Obra típica, condición de poder adjudicador y eventual armonización no la convierten en administrativa.",
+    "huella": "5f5019ea8c95eb168628c208d17a2e09b28473607247c48531c768358188af0a"
+  },
+  {
+    "id": 3338,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "«Servicios financieros» abarca contratos privados sujetos al artículo 25.1.a.1.º y operaciones excluidas de la LCSP por el artículo 10. Sin identificar la prestación, el artículo 27.1.b no determina por sí solo el orden jurisdiccional. Propuesta: «Un licitador impugna la adjudicación por un ministerio de un contrato privado de seguro de sus edificios sujeto a la LCSP. ¿Qué orden jurisdiccional conoce de la impugnación?». Mantener «Contencioso-administrativo» en su posición original.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-2 (art. 10) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (art. 25.1.a.1.º) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (art. 27.1.b)",
+    "revision1": "La preparación y adjudicación del contrato privado del ministerio se someten al orden contencioso-administrativo. El civil conoce en general de efectos y extinción. No es una controversia penal ni social. El enunciado original tampoco acredita que la prestación financiera quede dentro de la LCSP. El art. 10 impide aplicar directamente el art. 27.1.b a todas las prestaciones comprendidas.",
+    "revision2": "El art. 27.1.b lleva la adjudicación de contratos privados de una Administración al contencioso cuando están sujetos a la LCSP. «Servicios financieros» puede incluir operaciones excluidas de la LCSP por el art. 10. El valor estimado no desplaza al civil un contrato sujeto y servicios no equivale a relación laboral.",
+    "huella": "7c40517eff63ba4bce830688e4452338673d41e374004bff9bc144f6d4fcbb62"
+  },
+  {
+    "id": 3339,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan cuatro órdenes jurisdiccionales y se desarrolla la excepción de modificaciones.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27.1.b y c y 2.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-9 art. 27.1.b–c y 27.2.a LCSP",
+    "revision1": "Para efectos y extinción de contratos privados de poderes adjudicadores es competente el civil, salvo las modificaciones citadas en 27.1.b y c. No se atribuye al contencioso por la entidad o el umbral, ni al orden social o penal.",
+    "revision2": "Efectos y extinción de contratos privados de un poder adjudicador corresponden generalmente al civil. Su condición o el umbral SARA no los trasladan al contencioso, y un contrato de servicios no es por sí mismo relación laboral.",
+    "huella": "34998361b2de0532265d6438f413f028315efb74b18d5921b72edd22a8bc8477"
+  },
+  {
+    "id": 3340,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El litigio se sitúa en el pago durante la ejecución, sin mencionar una exclusión que delate el resultado.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (Ley 9/2017, art. 3.2 y 3.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.b) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27.1.c y 2.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.1.b LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-9 art. 27.1.c y 27.2.a LCSP",
+    "revision1": "La falta de pago debatida por las partes es un efecto de un contrato privado de una fundación pública. El orden civil es competente. No se cuestiona la adjudicación ni una modificación que debió adjudicarse de nuevo, y el asunto carece de materia penal o social.",
+    "revision2": "La disputa entre las partes sobre el pago de una prestación ejecutada pertenece a efectos del contrato privado y va al civil. Ser poder adjudicador o tener contrato SARA no altera la asignación del pago; los servicios no son un vínculo laboral.",
+    "huella": "db613c9d1694a0e5b95e7f8635eae75d81b1dc5eda320e2d0095aec0059a993a"
+  },
+  {
+    "id": 3341,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se presentan cuatro órdenes jurisdiccionales reales y se especifica la fase de la controversia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-9 art. 27.1.a LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#a9 Ley Orgánica 6/1985, art. 9, órdenes jurisdiccionales",
+    "revision1": "El contencioso-administrativo conoce de efectos y extinción de los administrativos. El civil no es el competente por estos conceptos y tampoco lo son el social ni el penal.",
+    "revision2": "El art. 27.1.a encomienda efectos y extinción de contratos administrativos al contencioso. Civil y social no son competentes en el supuesto. Mercantil no es un orden jurisdiccional separado.",
+    "huella": "e1e7303e4abb592aa169e701ba2f44b0615f4cec372f30745db6ceb497b8e496"
+  },
+  {
+    "id": 3342,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la resolución del contrato de la adjudicación y se sustituyen categorías que no son órdenes distintos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-9 art. 27.1.a LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#a9 Ley Orgánica 6/1985, art. 9, órdenes jurisdiccionales",
+    "revision1": "La resolución de un contrato administrativo de obras es una cuestión de extinción, expresamente atribuida al contencioso-administrativo. Civil, social y penal no corresponden a esa pretensión.",
+    "revision2": "La resolución es una forma de extinción de un contrato administrativo, por tanto contencioso-administrativo. Civil y social no corresponden y mercantil no es un orden separado.",
+    "huella": "910e0af0640e0e8666cfa03b8b62e81fd2043b0b79820d8238f9b6c56719e369"
+  },
+  {
+    "id": 3344,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pide el precepto que califica como administrativo el contrato de obras de un organismo autónomo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902 (Ley 9/2017, art. 3.1.c y 2.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-6 (Ley 9/2017, art. 24) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-9 (Ley 9/2017, art. 27) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a3 art. 3.1.c y 3.2.a LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-6 art. 24 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-7 art. 25.1.a LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-9 art. 27 LCSP",
+    "revision1": "El organismo autónomo es Administración a estos efectos. El artículo 25 clasifica sus contratos de obras como administrativos. El 24 enuncia los dos regímenes, el 26 identifica los privados y el 27 ordena la competencia jurisdiccional.",
+    "revision2": "Un organismo autónomo es Administración Pública al efecto, y el art. 25.1.a determina la naturaleza administrativa de sus obras típicas. El 24 distingue regímenes en general, el 26 prevé contratos privados y el 27 atribuye jurisdicción.",
+    "huella": "525fe9e44e22c2efa094bf743405c6ff318ebbca10eb24480d18446057540b16"
+  },
+  {
+    "id": 3345,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "El original indica un importe anual estimado, pero no especifica un precio total. Si se interpreta que el servicio no tiene precio total y se toma la duración prevista de cinco años, el artículo 101.11.d remite a 48 mensualidades (240.000 euros), cifra ausente de las opciones, en vez de las cinco anualidades de la clave. Propuesta: fijar expresamente un precio total de 180.000 euros sin IVA para los tres años iniciales y dos posibles prórrogas de 60.000 euros sin IVA cada una. Conservar «300.000 euros» en la posición original.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13 (art. 101.1.a, 2.a y 11.d)",
+    "revision1": "El valor estimado suma 180.000 y dos prórrogas de 60.000 cada una, todo sin IVA. 180.000 omite prórrogas, 60.000 es una anualidad y 363.000 añade IVA. Hay precio total fijado y no se aplica el cálculo del artículo 101.11.d para servicios sin precio total. La cifra de la clave es válida si existe precio total fijado. El original también admite interpretar que los 60.000 euros son una mera estimación anual y que falta precio total.",
+    "revision2": "Cinco anualidades de 60.000 € sin IVA suman 300.000 € bajo la regla general. 180.000 € excluye prórrogas, 60.000 € es un año y 363.000 € incorpora IVA al cálculo. Dar solo un importe estimado anual no explicita precio total y deja entrar en discusión la regla particular sin precio total del art. 101.11.d.",
+    "huella": "14b67293abfa392ef55edf3da23c138e9c9765c75a083732f0666110de7aaced"
+  },
+  {
+    "id": 3346,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas contrastan el umbral exacto, su cuantía anterior y una cifra legal de lotes.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-3 (Ley 9/2017, art. 21.1.a y 2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.c) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-3 art. 21.1.a y 21.2 LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://boe.es/buscar/doc.php?id=BOE-A-2023-25764 Orden HFP/1352/2023, art. único.1, umbrales anteriores",
+    "revision1": "139.999 es menor que 140.000. 143.000 es la cifra anterior. 80.000 es el tope estricto de pequeños lotes y 139.000 no es un umbral aplicable.",
+    "revision2": "El límite aplicable es 140.000 € y 139.999 € no lo alcanza. 139.000 € no es el umbral, 143.000 € era anterior y 80.000 € es una condición individual de la excepción de lotes, no umbral estatal.",
+    "huella": "69c514b3b47c5bc98ee7bf0d6d835e21a2991fe1cf66a2b5fdf6d1773843a949"
+  },
+  {
+    "id": 3347,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se mantiene un supuesto incluido expresamente en la excepción y se reduce la diferencia de longitud entre las alternativas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-11 (Ley 9/2017, art. 19.2.h.1.º) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2 (Ley 9/2017, art. 20.1) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-11 art. 19.2.h).1.º LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-2 art. 20.1 LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a9 art. 9 LCSP",
+    "revision1": "La explotación de redes fijas de distribución de agua potable al público está excluida del régimen armonizado cualquiera que sea el valor. No se limita a agua envasada, alcanzar el umbral no prevalece sobre la excepción y el supuesto se trata como concesión, no negocio patrimonial.",
+    "revision2": "La concesión de red fija de distribución de agua potable al público queda fuera de regulación armonizada por el art. 19.2.h).1.º aun superando el umbral general del art. 20. El agua embotellada no es el objeto de esta excepción y no se trata de una exclusión patrimonial del art. 9.",
+    "huella": "07ec916dc2993a91906e3e4498b67452b2e1fb86ddf5ac7c484960e103f2542c"
+  },
+  {
+    "id": 3348,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aportan valores estimados inequívocos y se ofrecen cuatro conclusiones comparables sobre qué prestación determina el régimen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-10 (Ley 9/2017, art. 18.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a1-10 art. 18.1.a LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a3-6 art. 34.2 LCSP",
+    "revision1": "70.000 de servicios supera a 25.000 de suministros y decide el objeto principal. El suministro puede ser objeto principal en otros casos, pero no aquí. No se aplica un régimen indistinto para ambas prestaciones ni se elige por el orden de ejecución.",
+    "revision2": "En un contrato mixto de suministro y servicios se toma el mayor valor estimado para determinar el objeto principal. 70.000 € de servicios supera a 25.000 € de suministro. Obras y concesión de obras ni siquiera forman parte del contrato.",
+    "huella": "3cd88e7e4cd14a40d383923c6f1bbef82af13bd7868f9327286dfbe55f658bf0"
+  },
+  {
+    "id": 3349,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se aplica la regla a una categoría teatral identificada en el vocabulario CPV.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7 (Ley 9/2017, art. 25.1.a.1.º) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8 (Ley 9/2017, art. 26.1.a y 2) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-7 art. 25.1.a).1.º LCSP | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-8 art. 26.2 LCSP | https://www.boe.es/buscar/doc.php?id=DOUE-L-2008-80475 (Reglamento 213/2008, anexo I, código 92312110-5)",
+    "revision1": "El espectáculo está en los CPV legalmente exceptuados y tiene carácter privado. La mera excepción no lo excluye de la LCSP, ni es administrativo típico o especial.",
+    "revision2": "Los CPV especificados del espectáculo dan al contrato naturaleza privada, pero su preparación y adjudicación se someten a la LCSP en los términos del art. 26.2. No es administrativo típico o especial ni negocio excluido.",
+    "huella": "836f0b882381e03c61f80f6dd3b7e45a0e79678d83edc0daec0db3127e06db71"
+  },
+  {
+    "id": 3350,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se fecha el caso y se explica por qué concurren la clase de obra, el valor estimado y la financiación directa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-5 (Ley 9/2017, art. 23.1.a y 2) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 (Orden HAC/1517/2025, artículo único.1.a) | https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902&p=20261121&tn=0#a2-5 art. 23.1.a y 23.2 LCSP | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26605 Orden HAC/1517/2025, art. único.1 | https://boe.es/buscar/doc.php?id=BOE-A-2023-25764 Orden HFP/1352/2023, art. único.1, umbrales anteriores",
+    "revision1": "La construcción del centro deportivo pertenece a la letra a, 5.500.000 supera 5.404.000 y 55 % excede 50 %. La regulación alcanza a particulares, no exige 75 % y 5.538.000 era el umbral anterior.",
+    "revision2": "La construcción de un centro deportivo de valor estimado de 5,5 millones entra en la categoría del 23.1.a y supera 5.404.000 €. La subvención del 55 % excede el 50 %, y el art. 23.2 incluye contratos de particulares. Incorrectos 75 %, el umbral anterior de 5.538.000 € y excluir al particular.",
+    "huella": "dfd3ea377bae9c849d530738fd27c1d6f88a4e9b681e42bd5b82b23a3dd754c6"
+  }
+]
