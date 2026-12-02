@@ -1,0 +1,402 @@
+[
+  {
+    "id": 2633,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la repetición de inconstitucionalidad y se plantea un caso de impugnación de una ley por un sujeto legitimado. Las cuatro alternativas son órganos reales.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 — CE, arts. 161.1.a y 162.1.a. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos — LOTC, art. 32.1.c. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 art. 161.1.a CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asegundo art. 2.1.a LOTC",
+    "revision1": "Cincuenta diputados pueden presentar directamente el recurso y el art. 161.1.a lo atribuye al Tribunal Constitucional. El Supremo, la Audiencia Nacional y el TSJ de Madrid no conocen de ese recurso.",
+    "revision2": "El recurso de inconstitucionalidad da lugar a control directo ante el TC. Las salas contenciosas controlan actos y disposiciones administrativas por sus cauces y el CGPJ gobierna el Poder Judicial; este último ni siquiera es órgano jurisdiccional.",
+    "huella": "a0de41cb56988c42d2b9797cdcc413552173fcf03624af5fd770fb5948c604f9"
+  },
+  {
+    "id": 3102,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usa la LOTC como marco directo y se equiparan las cuatro opciones en días.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycinco — LOTC, art. 75.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycinco art. 75.1 LOTC",
+    "revision1": "El art. 75.1 da al trámite adicional un máximo de treinta días. Diez, veinte y quince no son el límite. Tras vencer ese plazo, el Tribunal cuenta con un mes para resolver, tal como señala la explicación.",
+    "revision2": "Treinta días es el tope de las actuaciones complementarias y no el plazo que tiene el TC para dictar sentencia, que es un mes. Diez y veinte no son el límite. Dos meses no es la unidad del plazo previsto.",
+    "huella": "5aec8b3f0766f5a283123f59ef13f781d028bde9ebe3b6c76e2e59d4c55a476f"
+  },
+  {
+    "id": 3103,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Sitúa el conflicto positivo en un ejercicio autonómico de la competencia y una reivindicación estatal de titularidad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaynueve — LOTC, art. 59.1 y 59.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres — art. 63.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayocho — arts. 68 y 71. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaynueve arts. 59.1.a–b LOTC; #asesentaytres y #asesentayseis arts. 63.1 y 66 LOTC; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-2143 STC 6/2012, FJ 3",
+    "revision1": "El positivo discute una asunción competencial y el negativo una declinación o falta de ejercicio. El conflicto local protege la autonomía local, y el de atribuciones se entabla entre los órganos constitucionales legalmente enumerados. El contraste de la explicación coincide con esos supuestos.",
+    "revision2": "El ejemplo describe un conflicto positivo: la titularidad competencial se disputa por un acto que materializa el ejercicio. El negativo nace al rehusar la competencia. La defensa de autonomía local y el conflicto entre órganos constitucionales tienen sujetos y objeto distintos.",
+    "huella": "1a60dce1ba987b1b2df180897ddd7a09c98d90f6184fb48a2219878a75ff4d51"
+  },
+  {
+    "id": 3104,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "Las cuatro opciones computan desde el mismo momento y expresan períodos que permiten comprobar la regla legal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres — LOTC, art. 73.1 y 73.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres art. 73.2 LOTC",
+    "revision1": "La rectificación se puede efectuar durante un mes desde la recepción. Quince días, dos y tres meses no son ese plazo. La explicación separa este primer mes del plazo posterior del órgano que formalice el conflicto.",
+    "revision2": "Se cuenta un mes desde la recepción de la comunicación por el órgano requerido. Ese plazo se distingue del mes siguiente para acudir al Tribunal si no rectifica. Quince días, dos y tres meses son opciones homogéneas y no coinciden con la regla.",
+    "huella": "f717f3db1ae0e953671a00a6b27c69277e5365b576df66e610e5bf8b78bd0ea8"
+  },
+  {
+    "id": 3105,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "El auto de planteamiento se distingue expresamente de la resolución de fondo y los plazos tienen el mismo punto de inicio.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaynueve — LOTC, art. 69.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetenta — art. 70.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaynueve art. 69.2 LOTC; #asetenta art. 70.1 LOTC",
+    "revision1": "El auto se dicta en diez días desde el escrito. Cinco y veinte no resultan del art. 69.2. El mes se emplea para alegaciones y para la sentencia en su fase respectiva, no para el auto inicial.",
+    "revision2": "Los diez días se cuentan desde la presentación del escrito, no desde agotar la vía administrativa. El mes se emplea en las alegaciones y en un paso posterior del proceso. Cinco y veinte días no son el plazo del auto.",
+    "huella": "217a90214a9c7e9bfbf47bee19d54e1b2333ffa0b13aabe5e14e34ae4104b452"
+  },
+  {
+    "id": 3106,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro opciones varían número de cabildos y exigencia poblacional, sin incluir un Parlamento que es ajeno al supuesto.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tercera-2 — LOTC, disposición adicional tercera.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — art. 75 ter.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tercera-2 disposición adicional tercera.2 LOTC; #asetentaycincoter art. 75 ter.1 LOTC",
+    "revision1": "Tres cabildos están legitimados adicionalmente sin mínimo de población. Dos sin mínimo, tres con el mínimo ordinario y cuatro sin mínimo son combinaciones diferentes de la regla especial.",
+    "revision2": "La vía adicional para leyes autonómicas canarias legitima a tres Cabildos sin exigir el porcentaje de población general. No interviene el Parlamento como actor ni se pide unanimidad, y la mayoría de población de un Cabildo no es la regla singular.",
+    "huella": "786322c2fd1bd888a6b93a3c5bf9fdfb77f20e91ec21aae0e7c94c9942bd8b84"
+  },
+  {
+    "id": 3107,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las opciones recogen la regla general con excepciones verosímiles. Se retiran tres afirmaciones categóricas que dejaban aislada la negativa.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreinta — LOTC, art. 30. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 — CE, art. 161.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreinta art. 30 LOTC; https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 art. 161.2 CE",
+    "revision1": "La admisión por sí sola no suspende. No basta que lo soliciten el Defensor del Pueblo, un grupo de senadores o un ejecutivo autonómico. La excepción exige impugnación del Gobierno por medio de su presidente con invocación del art. 161.2 CE.",
+    "revision2": "La admisión por sí sola no suspende leyes estatales ni autonómicas. La excepción exige que el Gobierno invoque la previsión constitucional contra una norma autonómica, no que un particular pida la medida.",
+    "huella": "5f8ffad09b2edbfb3f31a2a673de611d4f2384597ffed8682ef35fddfa5ed40a"
+  },
+  {
+    "id": 3108,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se equipara el detalle del cómputo en todas las opciones y se sustituye el distractor sin plazo por un intervalo plausible.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayocho — LOTC, art. 68.2 y 68.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayocho art. 68.2–3 LOTC",
+    "revision1": "La notificación de la segunda declinatoria inicia el mes. Diez días, dos meses y tres meses son plazos diferentes. Ante el silencio de la segunda Administración, la expiración de su plazo activa el cómputo, como distingue la explicación.",
+    "revision2": "Desde la notificación de la segunda inhibición hay un mes para acudir al TC. Diez días y tres meses son otros plazos, y el silencio de la segunda Administración no elimina el límite temporal.",
+    "huella": "5afe44fdbc9971a2c3b4eef203dc6cbcc7811b8396b2ca06addf6c5c9f3e0fcb"
+  },
+  {
+    "id": 3109,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se dan a todos los distractores dos proposiciones de extensión comparable sobre legitimación y relación con un proceso previo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 — CE, arts. 162.1.a y 163. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaydos — LOTC, arts. 32 y 35.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162 art. 162.1.a CE; #a163 art. 163 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintinueve art. 29.1 LOTC; #atreintaydos art. 32 LOTC; #atreintaycinco art. 35.1 LOTC",
+    "revision1": "El recurso permite impugnación directa de sujetos legitimados. Solo el órgano judicial plantea la cuestión sobre una norma aplicable y relevante para la decisión. Los distractores permutan la relación con el proceso o atribuyen la cuestión a sus partes.",
+    "revision2": "La distinción no depende de la materia penal, sino de la iniciativa y el nexo con un proceso concreto. La cuestión la promueve el órgano judicial si la validez condiciona la decisión, y ni el particular ni el Gobierno la plantean directamente.",
+    "huella": "4caaa3b6cffac0f8794ed997daeda6816b57906486b5ed8e3fea5d52ad878d6f"
+  },
+  {
+    "id": 3110,
+    "estado": "aprobada",
+    "accion": "sin_cambio",
+    "motivo": "La pregunta se refiere a la solicitud del dictamen y todos los períodos arrancan en la publicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquater — LOTC, art. 75 quater.1 y 75 quater.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — art. 75 ter.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.2–3 LOTC; #asetentaycincoquater art. 75 quater.1–2 LOTC",
+    "revision1": "La solicitud se formaliza en tres meses desde publicación. El mes tras recibir el dictamen rige para presentar el conflicto y dos y nueve meses no son el límite de solicitud. La explicación remite al artículo que fija el plazo y al que exige el dictamen.",
+    "revision2": "Los tres meses desde publicación rigen para pedir el dictamen. El mes desde su recepción rige para formalizar el conflicto. Dos y nueve meses no encajan en el primer trámite.",
+    "huella": "a9a6395ccfa8eac45c4faa6f492db3ff6377946bedcb5f79d093ef7558d38db0"
+  },
+  {
+    "id": 3111,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se circunscribe la pregunta a un proceso que terminará por sentencia, preservando la clave y la mención de otras resoluciones en la explicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco — LOTC, art. 35.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.2 LOTC",
+    "revision1": "Si procede sentencia, la LOTC sitúa el planteamiento tras concluir el procedimiento y durante su plazo de dictado. Los momentos de admisión, fase probatoria y firmeza quedan fuera de ese tramo. La explicación incluye correctamente la audiencia previa.",
+    "revision2": "No corresponde esperar a una sentencia firme ni plantear la cuestión antes de resolver sobre la demanda. Debe estar cerrado el procedimiento y en plazo para dictar la resolución final pertinente, que no siempre es sentencia.",
+    "huella": "b513e443a8105624bc6a00b38f1b45b4c0fe3dc77774aa15e5d7c8ade8cf643a"
+  },
+  {
+    "id": 3112,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los distractores describen respuestas procesales plausibles en un conflicto competencial sin repetir un contenido institucional lejano.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaytres — LOTC, art. 63.1 a 63.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycuatro — art. 64.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaydos art. 62 LOTC; #asesentaytres art. 63.1–3 LOTC",
+    "revision1": "En el requerimiento se pide al órgano autor que derogue la disposición o anule la resolución o el acto. No se pide una suspensión como objeto del trámite ni el reconocimiento por el TC. Una modificación sin anular ni derogar no es lo que prevé la LOTC.",
+    "revision2": "El requerimiento se dirige a la autoridad autora y persigue eliminar la disposición o el acto en lo viciado por incompetencia. No se dirige al TC para que suspenda o reconozca judicialmente una competencia ni pretende modificar el Estatuto.",
+    "huella": "a72df41e76add4a0ac90db5d73123407e8bb55eb9dc82a10461a1ce484613afe"
+  },
+  {
+    "id": 3113,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la mención al temario y se pregunta por la regla legal desde el cierre del trámite que corresponda.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycinco — LOTC, art. 65.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycuatro — art. 64.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycinco art. 65.1 LOTC",
+    "revision1": "El Tribunal resuelve en quince días desde que finaliza el plazo de alegaciones o el complementario. Diez y veinte corresponden a otros trámites del art. 64.1. Treinta no es el plazo de decisión del positivo.",
+    "revision2": "Los quince días corren desde el término de las alegaciones o del plazo complementario en su caso. Veinte días figura como tope de alegaciones en el propio procedimiento y diez y treinta no son el plazo para resolver.",
+    "huella": "090b6caaefe506beb6b335884521727642a855bf75445794c54c8fad042cbfd7"
+  },
+  {
+    "id": 3114,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las alternativas proponen cuatro actuaciones iniciales distintas y se incorporan a la explicación el acuerdo previo y el plazo de comunicación.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres — LOTC, art. 73.1 y 73.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres art. 73.1–2 LOTC; #acincuentaynueve art. 59.1.c LOTC",
+    "revision1": "Por acuerdo de su pleno, el órgano comunica al otro la invasión y le pide revocar la decisión. La demanda directa, la conciliación y la solicitud de suspensión ante el Tribunal no sustituyen ese trámite previo.",
+    "revision2": "La reacción es una comunicación al otro órgano con solicitud de revocación. Ir directamente al TC o al Supremo omite ese paso interorgánico previo y el Supremo no resuelve este conflicto.",
+    "huella": "92bf324fd1a94b0eb013a6eef70d65d7d7575e8d5d60275bdf9835f8d86e71f7"
+  },
+  {
+    "id": 3115,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro listas comparten sus tres primeros órganos y varían el cuarto, para que la longitud no identifique la clave.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaynueve — LOTC, art. 59.1.c. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaytres — art. 73.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaynueve art. 59.1.c LOTC",
+    "revision1": "Gobierno, Congreso, Senado y CGPJ son los sujetos enumerados en el art. 59.1.c. Aunque tienen funciones constitucionales, Tribunal Supremo, Defensor del Pueblo y Consejo de Estado no integran ese elenco procesal.",
+    "revision2": "La composición que reúne Gobierno, Congreso, Senado y CGPJ es la única en que cada órgano del elenco está presente. Tribunal Supremo y Defensor del Pueblo no ocupan el lugar del CGPJ. El Consejo de Estado no puede sustituir al Senado.",
+    "huella": "6837021bd98f7b364fd7f798c0c3e2f46761cac8135fd66fc0c042b6bd45bb9a"
+  },
+  {
+    "id": 3116,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por el momento de la cosa juzgada y se construyen cuatro opciones temporales de construcción paralela.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 — CE, art. 164.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayocho — LOTC, art. 38.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 art. 164.1 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintayocho art. 38.1 LOTC",
+    "revision1": "El efecto de cosa juzgada empieza al día siguiente de la publicación, por lo que la fecha del fallo, el mismo día de publicación y la notificación a las partes no coinciden con la regla. La explicación separa este efecto de los efectos generales del art. 38 LOTC.",
+    "revision2": "La cosa juzgada se produce al día siguiente de publicarse la sentencia; se distingue de los efectos generales desde la publicación en los procesos de inconstitucionalidad. No depende de aprobación del Gobierno o unanimidad, ni su alcance admite la limitación general a las partes.",
+    "huella": "f4651676ee312990f8e592aa0bac428619806dca4d1a4c98a1dfb8e93c20f8c3"
+  },
+  {
+    "id": 3117,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se incorporan distracciones verosímiles sobre vías administrativas, sin remedios manifiestamente ajenos al trámite.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayocho — LOTC, art. 68.1 a 68.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayocho art. 68.1 LOTC",
+    "revision1": "La persona agota la vía ante el ministerio correspondiente y después reproduce la pretensión ante el órgano ejecutivo autonómico indicado. Acudir primero a la vía judicial, devolver la pretensión al órgano estatal o reiterarla sin agotar la vía no se ajusta al artículo.",
+    "revision2": "En la primera declinatoria estatal, corresponde agotar la vía administrativa por recurso ante el Ministerio y reproducir la pretensión ante el órgano ejecutivo colegiado autonómico señalado. Amparo, Consejo de Estado y moción de censura no constituyen vías para ello.",
+    "huella": "f666341b80a708b518f3c57c3eb18b1cf05257d5d4977a22aac40419720954e8"
+  },
+  {
+    "id": 3118,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La clave atribuye el voto de calidad al titular de la presidencia del Tribunal sin precisar qué órgano delibera ni quién lo preside. Propuesta: «En una deliberación del Pleno en la que participan sus doce miembros, la votación resulta en empate a seis. ¿Quién lo dirime?» Los distractores admisibles serían el vicepresidente y los magistrados de mayor antigüedad y edad.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventa — LOTC, art. 90.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asexto — LOTC, art. 6.2 y 7.3. https://www.tribunalconstitucional.es/es/jurisprudencia/InformacionRelevante/Tribunal%20Constitucional.%20Estructura%20y%20funcionamiento.pdf#page=13 — Tribunal Constitucional, Estructura y funcionamiento, apartado Las Salas. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoventa art. 90.1 LOTC; #aseptimo art. 7.3 LOTC; https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-294 STC 144/2024, composición de Sala Segunda y voto particular de Enrique Arnaldo Alcubilla, apdo. 1",
+    "revision1": "El art. 90.1 comprende los acuerdos de Pleno, Sala y Sección y asigna el desempate al presidente. El vicepresidente preside la Sala Segunda por el art. 7.3 y puede presidir el Pleno en suplencia por el art. 6.2. La guía oficial del Tribunal confirma el voto de calidad de las presidencias de ambas Salas. Congreso, Fiscalía y menor antigüedad carecen de fundamento. Falta precisar qué órgano delibera y quién ejerce su presidencia.",
+    "revision2": "La clave asume que el titular de la Presidencia del Tribunal siempre preside la formación deliberante. En la Sala Segunda no es así: la STC 144/2024 se aprobó con el voto dirimente de la magistrada que presidía esa Sala. Ninguna opción expresa la regla general.",
+    "huella": "49fd21f1a1124ff795b8faeb0251fd67947d2d8929d1fe8310c088a4b32974b4"
+  },
+  {
+    "id": 3119,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se pregunta por la determinación de la titularidad y se sustituyen dos distractores absolutos por criterios materiales más próximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycinco — LOTC, art. 75.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycinco art. 75.2 LOTC",
+    "revision1": "El Tribunal identifica al órgano titular y anula los actos invasores. Ni determinar la validez de la norma que asigna la atribución, ni precisar solo su alcance, ni declarar el órgano competente para ejecutar su decisión responde a la pregunta.",
+    "revision2": "La sentencia identifica al órgano titular y anula los actos dictados con invasión. No se limita a describir el alcance, no conserva necesariamente los actos invasores ni invalida todo lo que haya dictado el demandado.",
+    "huella": "97fe902cc6d40ad8bb7ce146582e8cf0296d44d0d09e5279accc13bf4c5998a3"
+  },
+  {
+    "id": 3120,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se cambian tres opciones ajenas a las funciones de consulta por organismos que podrían intervenir consultivamente en otros ámbitos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — LOTC, art. 75 ter.3. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.3 LOTC",
+    "revision1": "En varias comunidades o si falta órgano consultivo autonómico corresponde al Consejo de Estado; en otro caso al autonómico. Ni el Consejo de Ministros, ni una diputación, ni la Abogacía del Estado están habilitados para el dictamen previsto.",
+    "revision2": "La división territorial determina si dictamina el órgano consultivo autonómico o el Consejo de Estado. Este último también actúa si la Comunidad Autónoma carece de órgano. Ninguno de los tres órganos propuestos en los distractores tiene la función consultiva prevista.",
+    "huella": "7d99b74e45f525bb69c4cabf170b110db0f8c3df7452fb2898bf8701c8ce8ee3"
+  },
+  {
+    "id": 3121,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina la fórmula valorativa del enunciado y se construyen cuatro condiciones procesales con el mismo comienzo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 — CE, art. 163. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco — LOTC, art. 35.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 art. 163 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.1 LOTC",
+    "revision1": "No basta la duda. La norma ha de tener rango legal, resultar aplicable y ser determinante para resolver. Ni la solicitud conjunta de las partes, ni un recurso de inconstitucionalidad anterior, ni la aplicación previsible en un proceso futuro sustituyen esos requisitos.",
+    "revision2": "La cuestión necesita una norma de rango legal aplicable y relevante para la decisión. Un acto privado no tiene ese rango y una consulta doctrinal o una duda ajena al proceso no satisfacen esa exigencia.",
+    "huella": "c469b5e9b4cc4b733295dbf75f9c23139697aa0bf3c24e648e1aaf71ed6e7f60"
+  },
+  {
+    "id": 3122,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se iguala la estructura de las alternativas y se emplean variaciones sobre el juicio de aplicabilidad y de relevancia.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco — LOTC, art. 35.1 y 35.2. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 — CE, art. 163. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163 art. 163 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco art. 35.1–2 LOTC",
+    "revision1": "La cuestión exige aplicabilidad y relevancia decisoria. Una mera norma citada, una referencia a un litigio relacionado o efectos limitados a la motivación sin repercusión en el fallo no cumplen los dos juicios. La explicación identifica ambos.",
+    "revision2": "El órgano judicial debe motivar sus juicios de aplicabilidad y relevancia. La autorización del Congreso y la impugnación por el Gobierno son ajenas a ellos. Instar la cuestión en el proceso no es lo mismo que interponer un recurso previo.",
+    "huella": "ffe9a6648514713cbcbe106e48891104aedfeb5f4df7dcad80352f5403463fb2"
+  },
+  {
+    "id": 3123,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retira del enunciado la respuesta sobre ausencia de lesión y se acercan los distractores al objeto del recurso.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentaycuatro — LOTC, art. 54. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro — art. 44.1.b. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentayuno art. 41.1–3 LOTC; #acuarentaycuatro art. 44.1 LOTC; https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53 art. 53.2 CE",
+    "revision1": "El control de las resoluciones se ciñe a preservar o restablecer derechos susceptibles de amparo. El agotamiento de la vía judicial es una condición de admisibilidad. Resolver discrepancias interpretativas o comprobar la conformidad con la jurisprudencia ordinaria no delimita el objeto del amparo.",
+    "revision2": "Agotar la vía judicial es distinto de identificar una vulneración de derecho amparable. Una cuestión procesal o una discrepancia con el Supremo, sin lesión, no habilitan revisión general por el TC.",
+    "huella": "20bcfefc936a8aea1a6652456c33b9ac036a298cf1e3f6baf9eeaffc9cc51f65"
+  },
+  {
+    "id": 3124,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se precisa qué parte queda fuera del fallo y se sustituyen afirmaciones sobre todo el ordenamiento por alternativas sobre la misma ley.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 — CE, art. 164.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164 art. 164.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaynueve art. 39.1 LOTC",
+    "revision1": "La parte no afectada sigue en vigor salvo disposición del fallo. Puesto que aquí el fallo guarda silencio sobre el resto, ni se suspende, ni pierde vigor con la publicación, ni necesita aprobarse de nuevo.",
+    "revision2": "La vigencia es la regla para las partes no afectadas, salvo disposición distinta del fallo y con posibilidad de extender nulidad por conexión o consecuencia. Los tres distractores extrapolan el efecto a todo el ordenamiento o a otras leyes y quedan descartados sin Derecho.",
+    "huella": "5e508bcf9f62b4569ad52578c26a699a7e00bc2d0734c9bcf5367c8ecb4aa459"
+  },
+  {
+    "id": 3125,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centran los distractores en consecuencias y plazos del requerimiento, sin consecuencias constitucionales manifiestamente ajenas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayuno — LOTC, art. 71.1 y 71.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaydos — art. 72.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayuno art. 71.1–2 LOTC; #asetentaydos art. 72.1 LOTC",
+    "revision1": "La inactividad durante el plazo que fijó el Gobierno equivale a declinación. No se suple con aceptación, prórroga ni exigencia de resolución expresa. El plazo del requerimiento no puede ser menor de un mes, según la explicación.",
+    "revision2": "El silencio ante el requerimiento de ejercicio se interpreta como declinación de competencia al vencer el plazo fijado, que debe ser de al menos un mes. No equivale a aceptación ni altera el reparto o la existencia de las instituciones.",
+    "huella": "ebde3295f847cec49e36993dba18714d2c343494485d0cd09f306d07e04c1598"
+  },
+  {
+    "id": 3126,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se centra el enunciado en la condición procesal del acto parlamentario y se ofrecen opciones de firmeza y agotamiento de otros trámites.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos — LOTC, art. 42. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaytres — art. 43.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos art. 42 LOTC",
+    "revision1": "La firmeza se determina con arreglo al derecho parlamentario interno. La publicación y el recurso judicial previo no son los requisitos del art. 42, ni cabe anticipar el amparo a la firmeza. El plazo de tres meses y la lesión amparable se añaden a la explicación.",
+    "revision2": "El punto de partida del amparo parlamentario es la firmeza del acto sin valor de ley que vulnere un derecho amparable. No procede por el mero carácter legislativo de una ley o de un decreto-ley ni frente a un acto privado.",
+    "huella": "f68decc630bde52c05d9b3beebcfc6ba5ce5faa40201bfde626be84be688c337"
+  },
+  {
+    "id": 3127,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se sustituyen alternativas que reducían mecánicamente el alcance de la clave por sujetos de procedimientos próximos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayocho — LOTC, art. 68.1 a 68.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayuno — art. 71.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesenta art. 60 LOTC; #asesentayocho art. 68.1–3 LOTC",
+    "revision1": "En el cauce del art. 68, la persona física o jurídica que formuló la pretensión puede promover el conflicto tras la segunda declinatoria o la falta de respuesta afirmativa en plazo. El Gobierno tiene un cauce distinto en el art. 71. El órgano judicial y el Defensor del Pueblo no pueden sustituir a la persona interesada.",
+    "revision2": "La vía particular incluye a personas físicas y jurídicas siempre que sean interesadas y hayan seguido los trámites. No restringe por personalidad ni concede acción popular.",
+    "huella": "708ad0f4253c2e01d452845cdaa71e99e3fd7281642415209aef6c3adae645d3"
+  },
+  {
+    "id": 3128,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan mecanismos de suspensión o de planteamiento regulados en la LOTC para evitar condiciones manifiestamente ajenas al Gobierno.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 — CE, art. 161.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycuatro — LOTC, art. 64.2 y 64.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuentayseis — art. 56. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 art. 161.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycuatro art. 64.2–3 LOTC",
+    "revision1": "La comunicación de la formalización activa la suspensión cuando el Gobierno emplea la invocación constitucional prevista. Plantear directamente el conflicto o pedir medidas por daños de difícil reparación no produce automatismo. El art. 56 regula el amparo.",
+    "revision2": "Cuando el Gobierno invoca el art. 161.2, la comunicación de la formalización por el TC suspende de inmediato la decisión autonómica. Una solicitud cautelar por perjuicios puede servir en otros casos, pero no suspende automáticamente.",
+    "huella": "09579cfd65512a3e6add5fc7ebde4e8aaf1eaff572d3a5115ae3b0ca2cf3e3e2"
+  },
+  {
+    "id": 3129,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se iguala la estructura de las alternativas y se distingue la declaración principal de los efectos sobre los actos.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayseis — LOTC, art. 66. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentayseis art. 66 LOTC",
+    "revision1": "La sentencia atribuye la competencia controvertida y puede anular actuaciones afectadas. No distribuye todas las competencias, no se limita a valorar la validez de la norma y no determina un órgano encargado de las alegaciones.",
+    "revision2": "El fallo declara quién tiene la competencia discutida y acuerda, si procede, la anulación de las actuaciones viciadas. No se limita a anular, no controla toda ley incidental y no redistribuye competencias ajenas al conflicto.",
+    "huella": "b82a50ec8c54534b44d65e5f87268b4b1edbb428ce44aeebbb95a66e085d54e6"
+  },
+  {
+    "id": 3130,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se distingue la legitimación individual prevista por la ley de los umbrales de agrupación municipal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — LOTC, art. 75 ter.1.a, 75 ter.1.b y 75 ter.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.a y 75 ter.2 LOTC; https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/25221 ATC 206/2016, FJ 3",
+    "revision1": "El municipio destinatario único está legitimado sin recurrir al cómputo colectivo. La decisión del alcalde, el acuerdo plenario por sí solo o la condición de mayor población no generan esa legitimación específica.",
+    "revision2": "Un municipio destinatario único material está legitimado sin agrupación, sujeto a trámites como acuerdo del Pleno. La opinión del alcalde, la demanda personal de un concejal y el requisito de dos municipios de la misma provincia no son equivalentes.",
+    "huella": "d864f4ca4d16a4527269f3b34879f730581b6597a56157da5f41cb9f8e7968d4"
+  },
+  {
+    "id": 3131,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se elimina del enunciado la denominación de la vía y se presentan cuatro vías constitucionales en formato paralelo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincobis — LOTC, art. 75 bis.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — art. 75 ter.1. https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161 — CE, art. 161.2 y 162.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincobis art. 75 bis.1 LOTC; #asetentaycincoter art. 75 ter.1 LOTC",
+    "revision1": "La LOTC crea el conflicto en defensa de la autonomía local para estas lesiones por normas con rango de ley. El municipio no figura entre los legitimados generales para el recurso de inconstitucionalidad ni para la impugnación del art. 161.2. El conflicto negativo se refiere a declinación de competencia.",
+    "revision2": "La lesión por una norma con rango de ley exige la vía específica si afecta a la autonomía local constitucionalmente garantizada. El alcalde carece de legitimación directa para el recurso de inconstitucionalidad y el municipio no activa el art. 161.2 CE.",
+    "huella": "8f4a4c85bbfe9146d916b7db1fb66fcbbf1425c924cb6cf1b7f193614517a97d"
+  },
+  {
+    "id": 3132,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se usan sujetos con funciones constitucionales en lugar de distractores ajenos a la iniciativa estatal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95 — CE, art. 95.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho — LOTC, art. 78.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95 art. 95.2 CE; https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho art. 78.1 LOTC",
+    "revision1": "La iniciativa corresponde al Gobierno o a cualquiera de las Cámaras por separado, con texto definitivo y antes del consentimiento. Las dos Cámaras no tienen que actuar conjuntamente y el Defensor del Pueblo y el Consejo de Estado no están legitimados.",
+    "revision2": "Antes del consentimiento y con texto definitivamente fijado, el Gobierno o cualquiera de las Cámaras puede pedir una declaración vinculante. No tienen esa facultad el Fiscal, un magistrado del Supremo ni una representación diplomática.",
+    "huella": "c629fe0eae632b5aab9cde692713d6f86e9be317a68c1562d73d156300234739"
+  },
+  {
+    "id": 3133,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se evita la pista de extensión usando cuatro conceptos procesales breves y se pregunta por la justificación, como prescribe la LOTC.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaynueve — LOTC, art. 49.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta — art. 50.1.b. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaynueve art. 49.1 LOTC; #acincuenta art. 50.1.a–b LOTC",
+    "revision1": "La demanda tiene que justificar de manera específica su especial trascendencia constitucional. Ni el valor económico, ni la cuantía indemnizatoria, ni la existencia de criterios judiciales enfrentados son la exigencia adicional del art. 49.1.",
+    "revision2": "La demanda debe justificar la especial trascendencia del recurso como carga autónoma. La incidencia económica, una cuestión pendiente o dos sentencias contradictorias no son sustitutos de esa justificación.",
+    "huella": "196554ac712c3b0db55491f837afb76bb97b892f318eae5f44e0759b862a133f"
+  },
+  {
+    "id": 3134,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se retiran opciones con absolutos que delataban la clave y se precisa el contraste entre resolución motivada y no motivada.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis — LOTC, art. 86.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis art. 86.1 LOTC",
+    "revision1": "Las otras resoluciones son autos si están motivadas y providencias si no lo están, de acuerdo con su naturaleza. La sentencia decide el proceso y los decretos y diligencias no son las formas que el art. 86.1 atribuye al Tribunal en este caso.",
+    "revision2": "Para las resoluciones procesales restantes, la índole del contenido determina si procede auto motivado o providencia. El auto preceptivo para desistimiento, caducidad e inadmisión inicial tiene su regla propia, con excepciones expresas de la LOTC.",
+    "huella": "3ada2af97b7c1a4c98a72811914aa924cb393b6ff514782f4719d44114f08c0e"
+  },
+  {
+    "id": 3135,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Los cuatro pares expresan número de municipios y población oficial con la misma redacción y se sitúan en un supuesto municipal colectivo.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — LOTC, art. 75 ter.1.b y 75 ter.1.c. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.b LOTC",
+    "revision1": "La regla combina un séptimo de municipios y un sexto de la población oficial del ámbito. Intercambiar fracciones, usar porcentajes provinciales o elevar los umbrales municipales no describe el mínimo legal.",
+    "revision2": "Se exigen conjuntamente un séptimo de municipios y un sexto de la población oficial del ámbito afectado. Un décimo falla en la primera ratio; dos tercios sin mínimo suprime la segunda y la mitad y un tercio son requisitos mayores que el umbral exacto.",
+    "huella": "0bf3f731266625bfa44561a5a4e898b5377fbfb35b4a03f110e968b6f88b2156"
+  },
+  {
+    "id": 3136,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se enuncia un conflicto positivo ya iniciado para distinguir la comunicación del plazo de alegar. Las opciones originales son homogéneas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycuatro — LOTC, art. 64.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycinco — art. 65.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaycuatro art. 64.1 LOTC",
+    "revision1": "El TC fija un plazo de hasta veinte días para aportar documentación y alegaciones. Diez es el plazo para la comunicación, quince para resolver el conflicto y treinta no es el máximo de alegaciones.",
+    "revision2": "El TC fija un plazo de hasta veinte días para documentos y alegaciones. Diez es el plazo para que el Tribunal comunique la iniciación, y quince y treinta no son el límite que el art. 64.1 establece para alegar.",
+    "huella": "e1a8b46e4543329e74881b5cb05a84bb61673145f551ca0d23586716d0c53882"
+  },
+  {
+    "id": 3137,
+    "estado": "bloqueada",
+    "accion": "sin_cambio",
+    "motivo": "La mitad de provincias y de población son mínimos, y un tercio y un cuarto quedan por debajo. Si participa la totalidad de provincias por unanimidad, representa al conjunto de provincias y población y también satisface los umbrales. El enunciado pregunta qué representación permite, no cuál es la mínima. Preguntar por el doble umbral mínimo territorial y poblacional del art. 75 ter.1.c; entonces se puede mantener la clave literal.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — LOTC, art. 75 ter.1.a a 75 ter.1.c. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.1.c y 75 ter.2 LOTC",
+    "revision1": "Se exigen la mitad de las provincias del ámbito de la ley y la mitad de la población oficial. Un séptimo y un sexto corresponde a municipios. Los otros dos pares introducen fracciones distintas para las provincias.",
+    "revision2": "La mitad de provincias y de población son mínimos, y un tercio y un cuarto quedan por debajo. Si participa la totalidad de provincias por unanimidad, representa al conjunto de provincias y población y también satisface los umbrales. El enunciado pregunta qué representación permite, no cuál es la mínima.",
+    "huella": "3d9cafd750ee307194a9b5d8c9c80aae4a609ffb2951c5fe6f174823523ef1ee"
+  },
+  {
+    "id": 3138,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se comparan coaliciones insulares verosímiles, con referencia expresa a la legitimación colectiva adicional.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tercera-2 — LOTC, disposición adicional tercera.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — art. 75 ter.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#tercera-2 disposición adicional tercera.2 LOTC; #asetentaycincoter art. 75 ter.1 LOTC",
+    "revision1": "Dos consejos insulares pueden promover el conflicto frente a leyes o disposiciones baleares con rango de ley aunque no alcancen el mínimo poblacional general. Ni un consejo ni tres son el número mínimo del supuesto especial, y exigir a dos que alcancen el umbral elimina la excepción.",
+    "revision2": "La legitimación insular adicional exige dos Consejos frente a leyes autonómicas baleares incluso sin llegar al porcentaje general. Un solo Consejo no queda legitimado en todos los casos y ni la exclusividad del Gobierno ni la unanimidad son la especialidad prevista.",
+    "huella": "4132917f2c55b2e35c14e1d24cbb2276936711724ea8bfd3bf3acbcceb8c0169"
+  },
+  {
+    "id": 3139,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Se plantea en formato INAP un supuesto de análisis del escrito y se usan distractores con formas de resolución genuinas.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaynueve — LOTC, art. 69.2. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetenta — art. 70.1. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aochentayseis — art. 86.1. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asesentaynueve art. 69.2 LOTC; #asetenta art. 70.1 LOTC",
+    "revision1": "El Tribunal declara el planteamiento mediante auto. La sentencia corresponde al fondo. Una providencia o una diligencia de ordenación no son la resolución de admisión prevista.",
+    "revision2": "Para iniciar este conflicto el TC dicta auto al apreciar que la negativa de las administraciones se basa en una discrepancia de interpretación competencial. Ley y decreto no son resoluciones del Tribunal ni el dictamen resuelve este trámite.",
+    "huella": "e4e67f7245cbf47c4a0b9e96d3dd664c289f091e3bdff2a8494fe9ace9f948f7"
+  },
+  {
+    "id": 3140,
+    "estado": "aprobada",
+    "accion": "reescrita",
+    "motivo": "Las cuatro alternativas cruzan exigencia y fuerza del dictamen en fórmulas paralelas. El enunciado sitúa la consulta en un caso de examen.",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter — LOTC, art. 75 ter.3. https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoquater — art. 75 quater.2. | https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaycincoter art. 75 ter.2–3 LOTC",
+    "revision1": "El dictamen ha de solicitarse, pero su contenido no obliga a desistir ni a plantear el conflicto. Preceptivo y vinculante, facultativo y no vinculante, y facultativo pero vinculante son combinaciones distintas de la fijada.",
+    "revision2": "Después del acuerdo plenario local es obligatorio pedir un dictamen, pero su contenido no condiciona al legitimado, aunque se impugne una norma legal. Las opciones vinculante y opcional invierten uno o ambos atributos.",
+    "huella": "f81a4e2aa12cd2fecce6d75a67cb1a15c97c4067daa54ed892d19a550c6a1066"
+  }
+]
