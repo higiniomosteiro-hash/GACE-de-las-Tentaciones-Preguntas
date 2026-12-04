@@ -1,0 +1,676 @@
+[
+  {
+    "id": 900420,
+    "referencia": "Real Decreto 1125/2024, disposición derogatoria única",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#dd",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DD única del RD 1125/2024. Su derogación expresa es exclusiva. Estatuto de la Agencia, reglamento de actuación electrónica y ENS son funciones de los otros reales decretos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "La derogatoria única del RD 1125/2024 identifica el RD 806/2014; 1118/2024 es el estatuto de la Agencia, 203/2021 regula actuación electrónica y 311/2022 regula el ENS. Clave y explicación coinciden.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900421,
+    "referencia": "Real Decreto 1125/2024, art. 3.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a3",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.2 del RD 1125/2024. Ministerio preside, las dos secretarías son vicepresidencias y la Dirección integra el órgano. Alternativas pertinentes.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "El art. 3.2 asigna presidencia al titular ministerial, vicepresidencias primera y segunda a Función Pública y Digitalización/IA, y vocalía a Dirección de la Agencia. Alternativas homogéneas y explicación precisa.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900422,
+    "referencia": "Real Decreto 1125/2024, art. 8 y 3.3.b)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a8",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 8 y 3.3.b del RD 1125/2024. Iniciativa y propuesta previa de CETIC, elevación ministerial y aprobación gubernamental. Las demás opciones permutan estas competencias.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 3.3.b) y 8: iniciativa/propuesta inicial CETIC, elevación ministerial y aprobación gubernamental. Las demás secuencias intercambian órganos de forma discriminante.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900423,
+    "referencia": "Real Decreto 1125/2024, art. 3.4 y 3.6",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a3",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.4 del RD 1125/2024, informe anual. Art. 3.6 para la explicación sobre reuniones trimestrales, conviene añadirlo en referencia. Ninguna otra periodicidad rige la elevación del informe.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Referencia completada con arts. 3.4 y 3.6 del RD 1125/2024: informe anual y reuniones al menos trimestrales, con clave única."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.4: informe anual al Consejo de Ministros. El trimestre está previsto para la frecuencia mínima de reuniones en el art. 3.6. Semestre y bienio no encajan.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El art. 3.4 fija el informe anual y el 3.6 explica por qué el trimestre se aplica a las reuniones. Las otras periodicidades no corresponden al informe."
+    }
+  },
+  {
+    "id": 900424,
+    "referencia": "Real Decreto 1125/2024, art. 5.1–2 y 5.4.d)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a5",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.1, 5.2 y 5.4.d del RD 1125/2024. La CMAD estudia y prioriza necesidades funcionales y evalúa alternativas. CETIC, Consejo Rector y Comité de Dirección tienen cometidos estatales distintos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.1–2 y 5.4.d): la CMAD estudia, prioriza y valora alternativas propuestas. CETIC es estratégica, Comité coordina con Agencia y Consejo Rector gobierna la Agencia.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900425,
+    "referencia": "Real Decreto 1125/2024, art. 5.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a5",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 5.3 del RD 1125/2024. Agencia convocada, puede asistir con voz sin voto. El precepto carece de excepciones de voto y la salvedad de Defensa en la explicación es exacta.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 5.3 del RD 1125/2024: participación con voz sin voto, sin asunto técnico como requisito fuera de Defensa."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 5.3: correcta la intervención con voz sin voto. «Sin voz y con voto» es un distractor de baja credibilidad. Sustituir por «Puede asistir con voz y sin voto únicamente cuando la CMAD solicite un informe técnico»; no existe tal condición. Voto pleno o en servicios transversales también es incorrecto.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El art. 5.3 permite voz sin voto sin exigir petición técnica; los otros dos distractores atribuyen voto indebidamente. Se preserva la especialidad de Defensa."
+    }
+  },
+  {
+    "id": 900426,
+    "referencia": "Real Decreto 1125/2024, art. 6.1 y 6.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a6",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 6.1–3 del RD 1125/2024. Preside la Dirección de la Agencia y la Dirección General del Dato está representada. Secretaría General y Presidencia de Agencia no presiden.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 6.1 y 6.3: la Dirección de la Agencia preside el Comité. Presidencia y Secretaría General son cargos de la Agencia y la Dirección General del Dato tiene representación, sin presidir.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900427,
+    "referencia": "Real Decreto 1125/2024, art. 9.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a9",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 9.1 del RD 1125/2024. El análisis fundamenta la propuesta del Consejo Rector y la declaración de CETIC, no las permutas de órganos de las alternativas.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 9.1: el Consejo Rector propone y decide la CETIC, tras análisis estratégico y económico. Las demás parejas asignan iniciativa o decisión a órgano distinto. «Varias» puede afinarse a «un número significativo» sin afectar la clave competencial.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900428,
+    "referencia": "Real Decreto 1125/2024, art. 3.3.e) y 9.2–3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a3",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 3.3.e y 9.2–3 del RD 1125/2024. Uso obligatorio y sustitutivo. CETIC excepcionaliza a propuesta del Consejo Rector. Dirección de la Agencia sólo autoriza el supuesto diferente del art. 9.3 que se explica.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 3.3.e y 9.2–3 del RD 1125/2024: la pareja CETIC y Consejo Rector decide y propone la excepción, respectivamente. Redacción y opciones ahora homogéneas."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Arts. 3.3.e) y 9.2: clave material correcta; la única opción que enuncia la regla general y acumula más detalle delata la clave. Preguntar qué órgano concede la excepción y a propuesta de quién y presentar todas las opciones en ese patrón. Añadir art. 9.3 a la referencia si se conserva ese contraste pedagógico.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Se equiparan las alternativas órgano/proponente. La CETIC decide tras propuesta del Consejo Rector por el art. 3.3.e); el art. 9.2–3 distingue sustitución y alternativa compartida."
+    }
+  },
+  {
+    "id": 900429,
+    "referencia": "Real Decreto 1125/2024, art. 9.4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a9",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 9.4 del RD 1125/2024. La Agencia elabora el catálogo, CETIC declara transversalidad y ni CMAD ni Comité de Dirección elaboran este catálogo común. Existen excepciones a la gestión por la Agencia.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 9.4: la Agencia elabora el catálogo, CETIC declara transversalidad y las estructuras de coordinación o departamentales no elaboran ese catálogo estatal. Explicación distingue roles de gestión.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900430,
+    "referencia": "Real Decreto 1125/2024, art. 3.3.f) y 10",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a3",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 3.3.f y 10 del RD 1125/2024. Informe ministerial previo, propuesta del Consejo Rector, declaración por CETIC. Las permutas son incorrectas y la recomendación presupuestaria queda bien caracterizada.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 3.3.f) y 10: CETIC declara a propuesta del Consejo Rector y con informe previo del ministerio competente. Tres permutaciones de estos roles y del Comité son creíbles; la recomendación presupuestaria está en el art. 10.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900431,
+    "referencia": "Real Decreto 1125/2024, art. 11.1 y 11.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a1-3",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 11.1 y 11.3 del RD 1125/2024. La presidencia de la CMAD remite a la Agencia, la Agencia eleva a CETIC y la aprobación es departamental. Los distractores invierten trámites o transfieren indebidamente la aprobación.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 11.1 y 11.3: remisión de la presidencia de la CMAD a la Agencia, informe posterior de CETIC y aprobación departamental. Los distractores permutan etapas u órganos y la explicación recoge carácter potestativo.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900432,
+    "referencia": "Real Decreto 1118/2024, disposición adicional primera.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22929#da",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "DA 1.1 del RD 1118/2024. Hito jurídico correcto por sesión del Consejo, frente a entrada en vigor, contrato inicial o plan. La fecha real de la explicación requiere enlazar la comunicación institucional del 21/02/2025 o retirar ese dato accesorio.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "DA 1.1 del RD 1118/2024: la explicación se ciñe a la celebración de la sesión constitutiva, apoyada íntegramente por la fuente."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "DA 1.1 RD 1118/2024: sesión del Consejo Rector, no el contrato, plan ni vigencia del Estatuto. La fecha real de febrero requiere enlazar la nota ministerial oficial además del BOE, o retirarla de la explicación.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La explicación se limita a hechos jurídicos respaldados por la DA 1.1. El acto constitutivo es la sesión del Consejo, frente a entrada en vigor, contrato y plan."
+    }
+  },
+  {
+    "id": 900433,
+    "referencia": "Real Decreto 1125/2024, art. 4.1, 4.4 y 4.5",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a4",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 4.4–5 del RD 1125/2024. La doble dependencia corresponde a la Agencia, no a CETIC, CMAD ni Subsecretaría. Explicación acierta en enlace departamental y excepción de Presidencia del Gobierno.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 4.4–5: división dependiente de la Agencia en lo orgánico y funcional, enlace en CMAD y excepción de Presidencia. CMAD, Subsecretaría y CETIC son distractores próximos.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900434,
+    "referencia": "Real Decreto 1125/2024, art. 7.1–3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935#a7",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7.1–3 del RD 1125/2024. La unidad TIC desarrolla y soporta servicios sectoriales. CMAD evalúa propuestas, CETIC marca estrategia y Comité de Dirección coordina.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7.1–3: soporte y aplicativos sectoriales corresponden a unidades TIC; CMAD planifica y evalúa, Comité coordina y CETIC marca estrategia. Explicación diferencia funciones.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900435,
+    "referencia": "Ley 40/2015, art. 156.1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a156",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 156.1–2 de la Ley 40/2015. ENI fija criterios de interoperabilidad y ENS los de seguridad, mientras estrategia y política de firma tienen objeto distinto. Competidores pertinentes.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 156.1–2 de la Ley 40/2015: el enunciado describe los criterios del ENI sin anticipar su denominación. Los otros instrumentos no tienen esa finalidad."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 156.1–2 Ley 40/2015: ENI contiene criterios de interoperabilidad y ENS los de seguridad; Estrategia TIC y política de firma tienen objeto distinto. Pregunta básica unívoca.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El nuevo enunciado prueba la finalidad de las decisiones sobre formatos y aplicaciones. Art. 156.1–2: ENI, frente a ENS, Estrategia TIC y política de firma."
+    }
+  },
+  {
+    "id": 900436,
+    "referencia": "Real Decreto 203/2021, art. 2.a)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 2.a del RD 203/2021. El enunciado debe indicar que se utilizan estándares abiertos, pues el reglamento los exige. Sólo complementariamente caben estándares generalizados. Las otras opciones describen principios distintos.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 2.a del RD 203/2021: enunciado recoge uso de estándares abiertos, con generalizados como complemento. Combinaciones alternativas equilibradas."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 2.a) enuncia dos principios, pero el enunciado pregunta por uno y solo la clave enumera dos. Preguntar por la pareja de principios y usar parejas equilibradas. Precisar que se emplean estándares abiertos y se usan estándares generalizados solo como complemento.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El art. 2.a) agrupa neutralidad y adaptabilidad; el nuevo enunciado y las cuatro parejas articulan correctamente la distinción con los restantes principios."
+    }
+  },
+  {
+    "id": 900437,
+    "referencia": "Real Decreto 203/2021, art. 2.f)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.f del RD 203/2021. Precumplimentación y anticipación encajan en el principio de personalización y proactividad. Facilidad de uso es competidor razonable, pero no identifica específicamente esta conducta. Proporcionalidad y neutralidad son principios diferentes.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.f) asocia personalización/proactividad a conocimiento del usuario, precumplimentación y anticipación. La facilidad de uso puede coexistir, pero no describe específicamente esas dos operaciones; neutralidad y proporcionalidad tienen otras finalidades.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900438,
+    "referencia": "Real Decreto 203/2021, art. 2.e)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.e del RD 203/2021. Ajustar medidas a naturaleza y circunstancias es proporcionalidad. Los otros principios se refieren a aspectos de intercambio, independencia o evolución tecnológica.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.e): adecuar garantías y medidas a la naturaleza y circunstancias aplica proporcionalidad. Interoperabilidad regula intercambio y las dos alternativas tecnológicas la elección y progreso.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900439,
+    "referencia": "Real Decreto 203/2021, art. 3.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.2 del RD 203/2021. Cuenta desde la constancia para el órgano competente y se aplica desde el quinto hábil siguiente. Ni primer día ni días naturales ni resolución de aceptación.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.2: quinto día hábil desde el siguiente a la constancia por el órgano, no el siguiente día, el quinto natural ni una resolución posterior. «Deja de elegir» se entiende, aunque «deja de optar por» es más fluido.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900440,
+    "referencia": "Real Decreto 203/2021, art. 3.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.3 del RD 203/2021 y art. 14.3 de la Ley 39/2015. Orden del titular posible y publicación acumulativa en PAGe y sede. Una resolución o sólo uno de los lugares falla.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 3.3: orden del titular del departamento si el procedimiento no exige rango de RD y publicidad acumulativa en PAGe y sede. Dos publicaciones parciales y resolución del gestor son incorrectas.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900441,
+    "referencia": "Real Decreto 203/2021, art. 4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 4.c del RD 203/2021. Redes sociales figura expresamente. Sustituir la sede del proveedor de firma, demasiado impropia, por correo postal u otro canal plausible. Tablón y registro de poderes sirven a funciones diferentes.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 4 del RD 203/2021: únicamente teléfono, redes sociales y correo electrónico forman un trío enumerado. Tableros informativos y correo postal quedan fuera de la enumeración expresa."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 4.c) enumera redes sociales. El tablón edictal, un registro de apoderamientos y la sede de un proveedor no compiten como canales de asistencia. Formular opciones como pares de canales plausibles y pedir el par que figure expresamente, sin usar 060 o «chat» como sinónimos dudosos.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 4: teléfono, redes y correo electrónico están expresamente enumerados; correo postal y tablones informativos no lo están. La explicación distingue correctamente canales enumerados y distractores."
+    }
+  },
+  {
+    "id": 900442,
+    "referencia": "Real Decreto 203/2021, art. 5.1 y 9.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a5",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.1 y 9.1 del RD 203/2021. La página que informa y enlaza es el portal. El enlace por sí solo no constituye sede asociada. Publicidad general y enlace distinguen la página de un área personal y de un registro.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 5.1 y 9.1 del RD 203/2021: dirección informativa con enlace, sin creación como sede, corresponde al portal del organismo."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Arts. 5.1 y 9.1: la conducta descrita también puede darse en una sede que informa y enlaza. Precisar que la primera página se limita a difundir información, no ha sido constituida como sede y remite los trámites a otra dirección. Quitar «por el solo hecho» del distractor, que lo descarta por redacción. No es área autenticada personal ni registro de documentos.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La primera dirección carece de acto de creación como sede y cumple la función de portal del art. 5.1. La sede asociada requiere la condición jurídica excluida y ni Registro ni Carpeta encajan."
+    }
+  },
+  {
+    "id": 900443,
+    "referencia": "Real Decreto 203/2021, art. 7.1–3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a7",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7.1–3 del RD 203/2021. La sede del PAGe facilita acceso a todas las sedes y asociadas en el ámbito de cada Administración. Sin limitación al gestor o a organismos personificados ni sustitución de sedes.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 7.1–3 del RD 203/2021: acceso a todas las sedes y asociadas en el ámbito de la Administración. El nuevo distractor distingue el área personalizada potestativa."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 7.3: acceso a todas las sedes y sedes asociadas. «A cambio de sustituir» es inverosímil como funcionalidad de un punto de acceso. Sustituir por un recorte plausible, p. ej., «Acceder a las sedes que la Administración haya integrado voluntariamente en su área personalizada».",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 7.3: acceso desde la sede del PAGe a todas las sedes y asociadas, sin limitar por personalidad, órgano gestor o integración en área personalizada."
+    }
+  },
+  {
+    "id": 900444,
+    "referencia": "Real Decreto 203/2021, art. 8.1 y 8.3, y Ley 39/2015 art. 6.4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a8",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 8.1.b del RD 203/2021 y art. 6.4.a de la Ley 39/2015. Hace falta poder general inscrito; poder parcial o general sin inscripción insuficientes. El art. 8.3 citado es accesorio.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 8.1.b) y 6.4.a) Ley 39/2015: poder general inscrito; ni poder para un expediente/organismo ni general sin inscripción. La explicación identifica el apartado exacto, que también puede indicarse en la referencia.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900445,
+    "referencia": "Real Decreto 203/2021, art. 8.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a8",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 8.2.a y c del RD 203/2021. La Carpeta puede reunir datos y estado del trámite. DEHú, REA y plataforma de intermediación tienen funciones separadas y ninguna reúne ambas.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 8.2.a) y c): seguimiento y consulta de datos coexisten en Carpeta Ciudadana, con límites legales. DEHú, Registro de Apoderamientos e intermediación se ocupan de funciones distintas. Explicación correcta.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900446,
+    "referencia": "Real Decreto 203/2021, art. 10.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-2",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 10.2 del RD 203/2021. En el ámbito estatal concurren BOE y directorio PAGe tanto para creación como para supresión. Los distractores recortan ámbito o cambian soporte.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 10.2: publicación en boletín oficial y directorio del PAGe correspondiente, tanto por creación como por supresión. En el ámbito estatal el boletín es el BOE; los otros supuestos omiten un cauce o un acto.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900447,
+    "referencia": "Real Decreto 203/2021, art. 11.2.d)–f)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-3",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 11.2.f del RD 203/2021. La clave acierta, pero las otras operaciones son ajenas y la pregunta prácticamente anticipa la opción válida. Aprovechar la distinción con verificación de certificados de sede y sellos de los órganos (art. 11.2.d y e).",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 11.2.d–f del RD 203/2021: la verificación por CSV tiene por objeto el documento. Verificar certificados de sede, sellos del emisor o identidad de usuario son operaciones distintas."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 11.2.f): servicio para comprobar autenticidad e integridad de documentos firmados con CSV generado. El enunciado pregunta por un servicio «para comprobar» y solo la clave dice «comprobación»; los otros usos del CSV son artificiales. Diferenciar la comprobación de documentos, de sellos y de certificado de sede con enunciado no tautológico y distractores homogéneos.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El supuesto distingue servicios del art. 11.2.d)–f): el CSV se vincula al documento y acredita autenticidad e integridad; no verifica el certificado de sede, un sello al margen del documento ni al consultante."
+    }
+  },
+  {
+    "id": 900448,
+    "referencia": "Real Decreto 203/2021, art. 12.1–3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-4",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 12.2 del RD 203/2021. Responde el titular de la sede enlazada, con diligencia del titular de origen respecto a contenidos incorporados en su propia sede. El enlace no transfiere responsabilidad ni la vuelve solidaria.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 12.2: la responsabilidad del contenido corresponde al titular de destino, con diligencia del titular de origen respecto de sus incorporaciones. Enlazar no crea solidaridad, exclusividad ni transferencia.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900449,
+    "referencia": "Ley 40/2015, art. 41.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 41.2 de la Ley 40/2015. Previa asignación de funciones técnicas e impugnación. Los distractores posponen parte de la determinación o señalan unidades sin apoyo en la ley.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 41.2 Ley 40/2015: designación previa técnica y a efectos de impugnación. Firmante o proveedor no sustituyen esos órganos y la supervisión no puede designarse solo a posteriori.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900450,
+    "referencia": "Ley 40/2015, art. 42.a)–b)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 42.a y b de la Ley 40/2015. Sello cualificado o reconocido y CSV son los sistemas previstos. Los certificados de sede, personales y de representación y las claves de persona interesada pertenecen a finalidades distintas.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 42.a)–b) Ley 40/2015: sello con certificado reconocido o cualificado y CSV. Las combinaciones falsas confunden identificación de sede o interesado y firma del empleado con firma automatizada.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900451,
+    "referencia": "Real Decreto 203/2021, art. 21.2.d) y 21.4.e)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2-3",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 21.2.d y 21.4.e del RD 203/2021. En ámbito estatal el mínimo específico es cinco años, ampliable por norma especial por razón de materia. Plazo elegido, de recurso o de un año son distractores incorrectos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 21.2.d) y 21.4.e): el mínimo estatal es cinco años, salvo plazo especial superior, y luego cabe solicitar el documento al emisor. Ni el año, ni un período libre ni el plazo de recurso son el mínimo legal.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900452,
+    "referencia": "Real Decreto 203/2021, art. 30.1 y Ley 39/2015 art. 12.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3-2",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 30.1 del RD 203/2021 y art. 12.2 de la Ley 39/2015. Sistema de firma asignado al habilitado, identificación del interesado y consentimiento expreso. Aclarar opcionalmente la constancia escrita exigida en el reglamento.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 30.1 del RD 203/2021 y art. 12.2 de la Ley 39/2015: explicación completada con la exigencia de constancia escrita del consentimiento expreso."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 30.1 RD 203/2021 y art. 12.2 Ley 39/2015: sistema asignado al funcionario, identificación y consentimiento expreso, con constancia por escrito. Distractores intercambian firma propia, certificado ajeno o sello e identificación/consentimiento.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La constancia escrita se explicita de acuerdo con art. 30.1. Las alternativas siguen diferenciando firma propia del funcionario, sello, certificado ajeno y consentimiento implícito."
+    }
+  },
+  {
+    "id": 900453,
+    "referencia": "Real Decreto 203/2021, art. 31.1.c)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3-3",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 31.1.c del RD 203/2021. La habilitación del inscrito por prestar servicio en la oficina comprende copias auténticas para la unidad competente. No requiere que la oficina haya emitido el original ni otra habilitación separada.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 31.1.c del RD 203/2021: el supuesto ya identifica personal habilitado e inscrito. Su habilitación abarca la expedición de copias auténticas para la unidad competente."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 31.1.c): la inscripción corresponde a personal ya habilitado que presta servicio en oficinas, no a cualquier funcionario por el solo hecho de prestar servicio. Añadir «personal funcionario habilitado e inscrito que presta servicio en esa oficina». La copia auténtica para remitir al expediente es correcta; no exige habilitación separada ni emisión previa del original en oficina.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El supuesto identifica personal habilitado e inscrito. El art. 31.1.c) permite copia auténtica electrónica para remisión sin habilitación separada ni emisión original en la propia oficina."
+    }
+  },
+  {
+    "id": 900454,
+    "referencia": "Real Decreto 203/2021, art. 60",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a6-2",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 60.1–2 del RD 203/2021. SIR es el cauce de interconexión. DEHú notifica, el registro general del Estado no equivale al SIR y la intermediación no interconecta registros.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 60.2: SIR para interconexiones registrales. REG cumple función registral, PID intermedia datos y DEHú sirve para notificación. Explicación coherente.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900455,
+    "referencia": "Real Decreto 203/2021, art. 42.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4-4",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 42.1 del RD 203/2021. Primer acceso válido por interesado o representante. La sede no tiene prioridad y el registro de salida es ajeno al hito. La explicación recoge la sincronización.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 42.1 del RD 203/2021: los cuatro hitos del caso dan distractores homogéneos. Primer acceso al contenido por el representante, 9.15 en DEHú, con independencia de la puesta a disposición."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 42.1: el primer acceso eficaz a las 9.15 es la clave y hay sincronización. «Que conste primero en el registro de salida, aunque el acceso se haya producido después» no identifica un acceso. Dar horas distintas de puesta a disposición en ambos canales y usar hitos reales (las dos puestas a disposición y los dos accesos) como las cuatro alternativas.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Los cuatro hitos son distintos y válidos como distractores. Art. 42.1: primer acceso (en DEHú por representante, 9.15), no primera puesta a disposición ni segundo acceso."
+    }
+  },
+  {
+    "id": 900456,
+    "referencia": "Real Decreto 203/2021, art. 42.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4-4",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 42.2 del RD 203/2021. El acceso voluntario al contenido en sede tiene plenos efectos sin previa elección, notificación en papel ni acceso obligatorio por DEHú.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 42.2 del RD 203/2021: la clave ubica con precisión el efecto en el acceso al contenido en la sede. Las otras opciones añaden requisitos inexistentes."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 42.2: acceso voluntario produce efectos plenos por sí mismo; no requiere papel, confirmación ni DEHú en exclusiva. La clave actual es la única opción muy breve y sin condición. Igualar estructura y longitud: «Produce plenos efectos desde el acceso al contenido en la sede», con distractores de extensión similar.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El acceso voluntario produce plenos efectos desde su fecha, sin depender de papel, confirmación ni DEHú, según art. 42.2. La clave y las alternativas tienen extensión y construcción comparables."
+    }
+  },
+  {
+    "id": 900457,
+    "referencia": "Real Decreto 203/2021, art. 42.5 y 43",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4-4",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 42.5 del RD 203/2021. DEHú es obligatoria para emisores estatales y sede complementaria. Registro general y plataforma de intermediación no son cauces de notificación. El correo puede recoger el aviso según art. 43.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 42.5 y 43 del RD 203/2021: DEHú es el canal obligatorio estatal y se respalda la referencia explicativa al aviso por correo."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 42.5: DEHú obligatoria para notificación de emisor estatal y sede complementaria. Correo puede avisar, REG registra y PID transfiere datos. Explicación exacta.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El apartado 42.5 respalda puesta a disposición estatal en DEHú y la sede complementaria; el 43 apoya la explicación sobre el uso del correo para avisar."
+    }
+  },
+  {
+    "id": 900458,
+    "referencia": "Real Decreto 203/2021, art. 55.1 y 54.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a5-7",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 55.1 del RD 203/2021 define el archivo para expedientes concluidos, frente a documentos en instrucción, asientos registrales o limitación a copias. La URL enlaza al art. 54 y conviene usar #a5-7 para llegar al art. 55.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 55.1 y 54.1 del RD 203/2021: corregido el enlace al artículo principal sobre custodia y recuperación de expedientes de procedimientos finalizados."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 55.1, en contexto del 54.1: documento y expediente electrónico de procedimiento finalizado, entre otras agrupaciones. Los asientos, las copias exclusivamente y expedientes pendientes no describen archivo único.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El enlace abre el art. 55.1, fundamento principal de la custodia tras finalizar procedimientos; art. 54.1 contextualiza conservación electrónica. Nada cambia en la clave."
+    }
+  },
+  {
+    "id": 900459,
+    "referencia": "Real Decreto 203/2021, art. 11.1.f) y g)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-3",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 11.1.f y g del RD 203/2021. Ambos integran el contenido mínimo, con publicación de la ampliación cuando se acuerde. Sustituir «deben anunciarse aunque no exista ninguna ampliación» por una confusión plausible sobre si informar de la incidencia cuando no se acuerde ampliar.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 11.1.f y g del RD 203/2021: información sobre la incidencia es contenido mínimo y la ampliación se incluye cuando se acuerda para un plazo no vencido. Distractores descartan cada condición de forma plausible."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 11.1.f) y g): calendario más información sobre incidencia impeditiva y eventual ampliación. Precisar en el supuesto que la incidencia impide el funcionamiento ordinario del sistema, requisito para la clave. Los otros ítems atribuyen publicación incondicionada, al servicio de sede o a DEHú.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La incidencia del supuesto impide funcionamiento ordinario. Las letras f) y g) incluyen calendario e información de incidencia, más eventual ampliación de un plazo no vencido; los distractores omiten o condicionan indebidamente esas obligaciones."
+    }
+  }
+]
