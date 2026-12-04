@@ -1,0 +1,602 @@
+[
+  {
+    "id": 900500,
+    "referencia": "INE, Contabilidad Nacional Trimestral, PIB en volumen",
+    "fuente": "https://www.ine.es/dyngs/Prensa/es/avCNTR3T26.htm",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "INE, CNTR, PIB en volumen. La comparación interanual usa el mismo trimestre precedente en un año, frente a la consecutiva trimestral y las agrupaciones pluritrimestrales. La explicación distingue las tasas.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "La CNTR diferencia tasa interanual (mismo trimestre del año anterior) e intertrimestral (trimestre anterior). Los otros dos distractores cambian a promedios no comparables y ninguna cifra coyuntural se memoriza.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900501,
+    "referencia": "INE, Contabilidad Nacional Trimestral, PIB en volumen y PIB a precios corrientes",
+    "fuente": "https://www.ine.es/dyngs/Prensa/es/avCNTR3T26.htm",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "INE, CNTR, PIB corriente y volumen. La clave sobre los precios implícitos y la diferencia entre deflactor e IPC es válida. El distractor de periodicidad distinta se descarta porque el enunciado ya fija el mismo período. Puede sustituirse por «La diferencia indica una caída de los precios implícitos del PIB».",
+      "resultado_final": "APROBADA",
+      "revalidacion": "INE, CNTR, PIB corriente y volumen. Con mayor crecimiento nominal que real, el deflactor aumenta, frente a caída o estabilidad, y no tiene por qué igualar el IPC. Se elimina el distractor sobre periodicidad."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "La simultaneidad de ambas tasas hace único el aumento del deflactor implícito, sin equivalencia necesaria con el IPC. «Periodicidad diferente» contradice el enunciado y la inversión nominal/real es demasiado gruesa. Usar aumento, reducción y estabilidad de precios implícitos y una cuarta inferencia tentadora sobre el IPC. El SEC 2010, anexo A, capítulo 10, respalda el marco de precios y volumen.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Con tasas del mismo período y agregado, mayor crecimiento nominal que en volumen implica alza del deflactor. Los distractores comprueban estabilidad, descenso y confusión con IPC."
+    }
+  },
+  {
+    "id": 900502,
+    "referencia": "Reglamento (UE) 2024/1263, art. 2.6 y 2.8",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.6 y 8 del Reglamento 2024/1263. El plan abarca cuatro o cinco años según legislatura; el período de ajuste de cuatro años ampliables es otra magnitud. Los pares temporales alternativos son falsos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.6 del Reglamento 2024/1263: plan de cuatro o cinco años según duración ordinaria de la legislatura; las otras parejas introducen duraciones ajenas y el art. 2.8 distingue el ajuste ampliable.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900503,
+    "referencia": "Reglamento (UE) 2024/1263, arts. 2.3–4, 5 y 9.3",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 2.3–4, 5 y 9.3 del Reglamento 2024/1263. Deuda de 62 % basta para que la Comisión transmita trayectoria; información técnica previa solicitud requiere no superar ambos umbrales. El Consejo no cumple el papel de la Comisión.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 2.3–4, 5 y 9.3: el 62 % de deuda basta pese al 2 % de déficit. Comisión emite trayectoria, no información técnica reservada a los que no superan referencias ni actuación del Consejo.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900504,
+    "referencia": "Reglamento (UE) 2024/1263, art. 2.2; Ley Orgánica 2/2012, art. 12.2",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.2 del Reglamento 2024/1263. El elemento cíclico se descuenta, con independencia de que la norma también trate por separado la cofinanciación de programas UE. Las opciones sobre incluirlo o excluir todo el desempleo son incorrectas.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 2.2 del Reglamento 2024/1263 excluye expresamente la cofinanciación nacional de programas de la Unión. Art. 12.2 LO 2/2012 aplica su exclusión a fondos finalistas procedentes de UE u otras AAPP, por lo que la aportación nacional no queda excluida por el mero hecho de cofinanciar. Las tres alternativas confunden alguno de esos criterios."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.2: excluye elementos cíclicos de prestaciones de desempleo, no la prestación entera ni el componente estructural ni solo cofinanciación. Separa ajustes diferentes del mismo concepto.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 2.2 Reglamento 2024/1263 excluye expresamente la cofinanciación nacional; art. 12.2 LO 2/2012 excluye la parte efectivamente financiada con fondos finalistas de la UE u otras Administraciones. La clave reserva otras posibles exclusiones nacionales con «por sí sola»."
+    }
+  },
+  {
+    "id": 900505,
+    "referencia": "Reglamento (UE) 2024/1263, arts. 2.8 y 14.1–3",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 2.8 y 14.1–2 del Reglamento 2024/1263. Cuatro años, ampliables por hasta tres mediante compromisos que cumplan criterios. Las alternativas confunden legislatura y ajuste o alteran base, extensión o requisitos.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 2.8 y 14.1–3 del Reglamento 2024/1263. Referencia completa para verificabilidad y extensión máxima de tres años sobre cuatro. Alternativas cambian un elemento material."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 2.8 y 14.1–2: máximo de tres años adicionales a cuatro, condicionado a conjunto apto de reformas e inversiones. Los otros límites o presupuestos son incorrectos. Art. 14.3 contiene específicamente la verificabilidad que menciona el supuesto.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 2.8 y 14.1–3 cubren máximo, criterios y verificabilidad. El límite es cuatro años más hasta tres; opciones incorrectas confunden el horizonte o cambian el máximo."
+    }
+  },
+  {
+    "id": 900506,
+    "referencia": "Reglamento (UE) 2024/1263, art. 17.1",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.1 del Reglamento 2024/1263. Previa recomendación de la Comisión, el Consejo de la UE adopta la recomendación que establece la senda; Consejo Europeo y Comité Económico y Financiero no la establecen.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.1: el Consejo establece la senda mediante recomendación basada en la de la Comisión. Consejo Europeo, Comisión y Comité Económico y Financiero son órganos cercanos, con roles distintos.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900507,
+    "referencia": "Reglamento (UE) 2024/1263, art. 21.1–3",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 21.1–3 del Reglamento 2024/1263. El informe de situación se presenta a la Comisión antes o el 30 de abril y se hace público. Fecha, destinatarios alternativos y explicación comprobados.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 21.1–3: informe público, presentado a Comisión a más tardar el 30 de abril. Los distractores permutan destinatario y plazos, sin tomar el controvertido calendario de otros instrumentos por correcto.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900508,
+    "referencia": "Reglamento (UE) 2024/1263, art. 22.2–7",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 22.2–7 del Reglamento 2024/1263. Crédito anual al quedar por debajo, débito al quedar por encima. Superar la deuda no invierte el signo y solo un nuevo plan aprobado restablece la cuenta.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 22.2–7: crédito por desviación a la baja, débito al alza y restablecimiento tras nuevo plan aprobado por el Consejo. El signo no depende de la deuda. El supuesto excluye activación de salvaguardias.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900509,
+    "referencia": "Reglamento (UE) 2024/1263, arts. 25.1 y 26.1",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 25.1 y 26.1 del Reglamento 2024/1263. Circunstancia excepcional no controlable con impacto significativo permite cláusula nacional previa solicitud y recomendación del Consejo basada en la de la Comisión, sujeta a sostenibilidad. No procede cláusula general ni ajuste o reinicio automático.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 25.1 y 26.1: solicitud estatal y recomendaciones Comisión/Consejo en circunstancia excepcional fuera de control, con incidencia significativa y sostenibilidad preservada. Cláusula general, ampliación de ajuste y restablecimiento de cuenta tienen otros supuestos.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900510,
+    "referencia": "Plan Fiscal y Estructural de Medio Plazo de España (2025–2028), horizonte del plan y senda de ajuste",
+    "fuente": "https://portal.mineco.gob.es/es-es/ministerio/estrategias/Paginas/Plan-Fiscal-y-Estructural-de-medio-plazo_2025-2028.aspx",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Portal de Economía y plan español 2025–2028. El primer plan se presentó en octubre de 2024 y la extensión del ajuste a siete años lleva la senda a 2031. Las fechas de los distractores confunden o acortan esos horizontes.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "La ficha oficial de Economía confirma octubre de 2024, plan 2025–2028 y senda hasta 2031 por extensión a siete años. La distinción exige separar dos horizontes de un instrumento identificado.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900511,
+    "referencia": "Informe de Progreso Anual de España 2026, introducción y seguimiento fiscal; Reglamento (UE) 2024/1263, art. 22.6–7",
+    "fuente": "https://portal.mineco.gob.es/MediaArticulo/Informe-Situacion-2026.pdf#page=3",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Informe de Progreso Anual 2026, introducción y escenarios. Dato de ejecución 2025 y previsión 2026 tienen distinto estatuto. Ninguno altera la senda del Consejo ni una proyección sustituye un resultado observado.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 22.6–7 del Reglamento 2024/1263. La condición excluye expresamente una salvaguardia aplicable. Si se registra, se toma el resultado de ejecución de 2026 y no previsión, crédito inicial o extrapolación. La explicación recoge la excepción."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "El Informe 2026 p. 3 diferencia ejecución de 2025 y previsión de 2026. La clave actual repite esa distinción y las demás opciones niegan abiertamente la cronología. Preguntar qué dato se usa para la cuenta de control frente al seguimiento prospectivo y citar art. 22.6 del Reglamento 2024/1263. Puede precisarse que en el informe la ejecución de 2025 incorpora el ajuste por defensa según su nota.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 22.6 ancla las anotaciones, cuando proceden, en el resultado del ejercicio al que se refieren. Previsiones, dotaciones iniciales y extrapolaciones no lo sustituyen. El informe ilustra la diferencia entre estimación y ejecución."
+    }
+  },
+  {
+    "id": 900512,
+    "referencia": "Gobierno de España, Plan de Recuperación, Transformación y Resiliencia, Instrumento Europeo de Recuperación y MRR",
+    "fuente": "https://planderecuperacion.gob.es/preguntas/que-es-el-fondo-de-recuperacion-nextgenerationeu",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Portal oficial PRTR y Reglamento 2021/241, marco de recuperación. MRR es un componente principal de NextGenerationEU, distinto del Fondo de Cohesión, y PRTR español es uno de sus planes nacionales. La explicación ordena bien los tres niveles.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La página oficial específica confirma que MRR constituye la pieza central del instrumento temporal europeo NextGenerationEU. Fondo de Cohesión, capítulo de préstamos y plan español no describen esa relación."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "NextGenerationEU es instrumento temporal y el MRR es su componente principal. Los distractores invierten la dependencia, confunden el MRR con Cohesión o confunden un instrumento europeo con el PRTR español.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El portal oficial enlazado identifica al MRR como núcleo de NextGenerationEU, distinto de fondos ordinarios y del PRTR español. La relación entre los instrumentos queda inequívoca."
+    }
+  },
+  {
+    "id": 900513,
+    "referencia": "Reglamento (UE) 2021/241, arts. 19.1, 20.1 y 24.3–5",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02021R0241-20240301",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 19.1, 20.1 y 24.3–5 del Reglamento 2021/241. La Comisión examina el cumplimiento satisfactorio de los hitos y objetivos pertinentes de la decisión de ejecución del Consejo. No es simple reembolso de costes, control directo del Consejo ni agotamiento del presupuesto. Preferible enlazar el consolidado de EUR-Lex 01/03/2024.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Texto consolidado 01/03/2024 del Reglamento 2021/241, arts. 19.1, 20.1 y 24.3–5. Hitos y objetivos pertinentes de la decisión de ejecución del Consejo fundamentan la evaluación de la Comisión."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 20.1 y 24.3–5 del Reglamento 2021/241: evaluación por Comisión de hitos y objetivos pertinentes de la decisión de ejecución del Consejo. No es liquidación de costes, orden de pago original ni agotamiento del presupuesto anual.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La referencia consolidada mantiene arts. 20.1 y 24.3–5: se verifica cumplimiento satisfactorio de hitos y objetivos pertinentes, no costes declarados, agotamiento presupuestario ni orden del Consejo."
+    }
+  },
+  {
+    "id": 900514,
+    "referencia": "Reglamento (UE) 2021/241, arts. 5.2 y 18.4.d)",
+    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02021R0241-20240301",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Arts. 5.2 y 18.4.d del Reglamento 2021/241 en consolidado 01/03/2024. La formulación absoluta omite la salvedad de medidas acogidas a la excepción REPowerEU del propio Reglamento. Circunscribir el supuesto a inversión ordinaria ajena a ese capítulo y expresar el requisito para ella. Umbral climático agregado, contribución digital y naturaleza de inversión no relevan de la obligación en este caso.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 5.2 y 18.4.d del Reglamento 2021/241 consolidado. El supuesto excluye expresamente REPowerEU y la regla se limita a esa inversión ordinaria. Gasto agregado, carácter digital y distinción inversión/reforma no justifican excepción."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.2 y 18.4.d): DNSH se exige a cada medida apoyada; cuota climática global, objetivo digital o tipo de medida no compensan perjuicio significativo.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "La inversión no pertenece a REPowerEU, por lo que queda fuera de su excepción específica. Arts. 5.2 y 18.4.d) sustentan el principio DNSH en la medida, no compensaciones por contribución digital o clima agregado."
+    }
+  },
+  {
+    "id": 900515,
+    "referencia": "Ley Orgánica 2/2012, DA 7.ª y art. 15.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#daseptima",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DA 7.ª y art. 15.1 de la LO 2/2012. Si una decisión UE exige revisar objetivos existentes, el Gobierno en funciones puede adoptar el acuerdo sin incluir límite de gasto no financiero estatal. No hay revisión limitada a deuda ni acuerdo parlamentario sustitutivo.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DA 7.ª y art. 15.1 LO 2/2012: para revisar objetivos ya fijados por decisión de la UE, Gobierno en funciones puede adoptar el acuerdo sin incluir límite estatal no financiero. Las alternativas alteran alcance, órgano o consecuencia.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900516,
+    "referencia": "Ley Orgánica 2/2012, art. 23.1, párrafos primero y segundo",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a23",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 23.1 de la LO 2/2012. El tiempo entre solicitud y emisión del informe preceptivo se excluye del mes de presentación. No reinicia el plazo ni cambia por sí el de aprobación o puesta en marcha. El banco anterior ejercita el mes general, no esta exclusión.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 23.1: el intervalo entre solicitud y emisión se descuenta exclusivamente del cómputo del mes de presentación. No reinicia ese mes, no extiende aprobación y no exige solicitud tardía.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900517,
+    "referencia": "Ley Orgánica 2/2012, art. 28.1–3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a28",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 28.1–3 de la LO 2/2012. Hacienda mantiene la central pública, con datos de entidades financieras y AAPP y colaboración informativa del Banco de España. No equivale a repositorio AIReF, registro de acceso restringido ni instrumento europeo.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 28.1–3 de la LO 2/2012. Central pública de Hacienda, frente a mecanismo de supervisión de desviaciones a cargo de la Comisión, repositorio AIReF o registro reservado."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 28.1–3: central de información pública de Hacienda, con colaboración de Banco de España y remisión de datos por entidades y Administraciones. Para un distractor técnicamente más exigente, atribuir correctamente la creación de la cuenta de control a la Comisión, que seguiría siendo un instrumento distinto.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 28.1–3: Hacienda mantiene la central pública. La cuenta de control mantenida por la Comisión es una figura real y distinta, del mismo modo que informes de la AIReF y registro reservado."
+    }
+  },
+  {
+    "id": 900518,
+    "referencia": "Ley Orgánica 6/2013, arts. 1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a1",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 1–2 de la LO 6/2013. Evaluación del ciclo presupuestario, endeudamiento y previsiones para garantizar la estabilidad es el cometido propio. Intervención, fiscalización y enjuiciamiento contable, y aprobación se atribuyen a otras instituciones.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 1–2 LO 6/2013: evaluación del ciclo, deuda y previsiones para estabilidad. Las demás opciones describen IGAE, Tribunal de Cuentas o potestades decisorias, de forma comparable.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900519,
+    "referencia": "Ley Orgánica 6/2013, art. 4.2–4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a4",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 4.2–4 de la LO 6/2013. Hacienda es canal preferente y la AIReF puede requerir directamente si faltan datos, fijando plazo según volumen y complejidad. Ni autorización territorial o parlamentaria ni canal exclusivo de Hacienda.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 4.2–3: acceso preferente, no exclusivo, vía Hacienda y requerimiento directo con plazo atento al volumen y complejidad. No necesita habilitación territorial o parlamentaria ni plazo uniforme. Art. 4.4 añade límites de confidencialidad.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900520,
+    "referencia": "Ley Orgánica 6/2013, art. 5.1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a5",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 5.1–2 de la LO 6/2013. Debe motivarse el apartamiento de recomendaciones e incorporarse el informe íntegro. No hay autorización previa ni basta conclusión. Las opiniones permiten apartamiento sin motivación.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 5.1–2: apartarse de recomendaciones de informe obliga a motivar e incorporar el informe al expediente; opiniones admiten separación sin motivación. Exigir autorización o adjuntar únicamente conclusión desfigura la regla.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900521,
+    "referencia": "Ley Orgánica 6/2013, art. 5.2 y art. 23.b)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a5",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.2 y 23.b de la LO 6/2013. Sostenibilidad a largo plazo es materia expresa sobre la que emite opinión de oficio. Las operaciones de fijación, aprobación y autorización corresponden a órganos decisorios.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.2 y 23.b): sostenibilidad a largo plazo es opinión de iniciativa propia expresamente prevista. Los demás son actos decisorios y no figuran en la lista de opiniones.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900522,
+    "referencia": "Ley Orgánica 6/2013, art. 5.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a5",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 5.3 de la LO 6/2013. Al afectarse competencias ajenas, la solicitud debe plantearse por el órgano colegiado competente. Sustituir Comisión Europea, que carece de relación con este circuito interno, por una solicitud directa conjunta de las Administraciones afectadas o una vía nacional próxima.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 5.3 de la LO 6/2013. Si la solicitud afecta competencias ajenas, interviene el órgano colegiado competente. Consenso directo, cotitularidad y Hacienda no sustituyen esa vía."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 5.3: si se afectan competencias ajenas, solicitud por el órgano colegiado competente de los enumerados. La única alternativa que cita el artículo se delata y Comisión Europea o autofinanciación no son distractores competitivos. Usar cauces verosímiles, por ejemplo, solicitud directa con acuerdo de afectados, canal de Hacienda o propuesta conjunta sin elevarla al órgano competente.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 5.3: el órgano colegiado competente solicita el estudio si se afectan competencias ajenas. Acuerdos bilaterales, petición conjunta y canal universal de Hacienda no sustituyen ese cauce."
+    }
+  },
+  {
+    "id": 900523,
+    "referencia": "Ley Orgánica 6/2013, art. 7.1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a7",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7.1–2 de la LO 6/2013. Adscripción puramente organizativa y presupuestaria. Ministerio no dirige publicaciones, conclusiones ni oportunidad de opiniones, con autonomía funcional preservada.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7.1–2: adscripción puramente organizativa y presupuestaria. No permite dirigir la publicación, aprobar conclusiones ni controlar oportunidad de opiniones. Prohibición de instrucciones bien explicada.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900524,
+    "referencia": "Ley Orgánica 6/2013, art. 14.1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a14",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 14.1–2 de la LO 6/2013. Informe solicitado previamente y exigido para las previsiones, indicando si la AIReF las ha avalado. Ni informe posterior, ni sustitución por evaluación de cierre, ni exigencia de resultado favorable.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 14.1–2 exige informe previo de previsiones para proyectos presupuestarios e indicación de aval o ausencia de aval. No se suple con seguimiento de ejecución, informe al final ni exigencia de resultado favorable.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900525,
+    "referencia": "Ley Orgánica 6/2013, art. 19",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a19",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 19 de la LO 6/2013. Informe previo a la aprobación del PEF y del plan de reequilibrio del Estado y CCAA. No se convierte en aprobación y no depende del endeudamiento. Complementa el ítem de cómputo sin repetir su hecho.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 19: informe previo a aprobación en ambos tipos de planes, Administración central y autonómicas. Indica un momento distinto al de presentación del cálculo de plazo tratado en 900516.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900526,
+    "referencia": "Ley Orgánica 6/2013, art. 24.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a24",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 24.2 de la LO 6/2013. Tras comparecencia y quince días sin aceptación, basta mayoría simple de la comisión competente del Senado. Mayoría absoluta corresponde a la comisión del Congreso y el Consejo de Ministros no elude la aceptación.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 24.2: tras quince días desde comparecencia sin aceptación en Comisión del Congreso, basta mayoría simple de Comisión del Senado. Las otras opciones elevan el umbral, sustituyen el órgano o eliminan aceptación.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900527,
+    "referencia": "Ley Orgánica 6/2013, art. 24.6–8",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#a24",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 24.6–8 de la LO 6/2013. Seis años sin renovación y deber anual de comparecencia distinto. Las permutas de duración y renovación restantes son falsas.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 24.6: seis años no renovables; el art. 24.8 regula comparecencia anual. Duración y renovación se prueban con cuatro combinaciones homogéneas.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900528,
+    "referencia": "Ley Orgánica 6/2013, DA 1.ª.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11935#daprimera",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DA 1.ª.1 de la LO 6/2013. INE, Banco de España e IGAE son las tres instituciones representadas. AIReF puede recibir informes, y ni Tribunal de Cuentas, AEAT ni CPFF integran el comité.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DA 1.ª.1: representantes de INE, Banco de España e IGAE. Los distractores combinan organismos públicos relacionados, pero la AIReF recibe los informes y no integra el comité.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900529,
+    "referencia": "IGAE, Clasificación funcional del gasto de las Administraciones Públicas (COFOG), finalidad y diez divisiones",
+    "fuente": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/iacogofseries.aspx",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "IGAE, serie anual COFOG. Clasificación por finalidad en diez divisiones, frente a clasificación económica, orgánica o por financiación. Explicación da ejemplos que distinguen criterios.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "IGAE y Hacienda definen COFOG por finalidad del gasto. Naturaleza económica, órgano y fuente de financiación son dimensiones distintas de clasificación.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900530,
+    "referencia": "IGAE, Clasificación funcional del gasto de las Administraciones Públicas (COFOG), divisiones de salud y protección social; Eurostat, GF07 y GF10",
+    "fuente": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/iacogofseries.aspx",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "IGAE, COFOG, y Eurostat, GF07/GF10. Servicios hospitalarios son gasto de salud y vejez es protección social. Las tres permutas asignan incorrectamente al menos uno de los gastos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "COFOG coloca pensiones de vejez en protección social (10.2) y servicios hospitalarios generales en salud (07.3.1). Las otras parejas combinan divisiones reales de forma incorrecta. El Manual Eurostat de fuentes y métodos COFOG o la clasificación detallada de IGAE permiten una referencia más precisa.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900531,
+    "referencia": "IGAE, Clasificación funcional del gasto de las Administraciones Públicas (COFOG), contabilidad nacional y clasificación funcional",
+    "fuente": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/iacogofseries.aspx",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "IGAE, COFOG. Salarios docentes y material pueden compartir educación aunque su naturaleza económica difiera. La fuente de financiación no determina la función y los recursos no pasan a servicios generales por ser gastos habituales.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "La finalidad educativa puede agrupar remuneraciones y adquisiciones con distinta naturaleza económica. IGAE distingue ambas clasificaciones y fuente de ingresos o carácter transversal no determina la función. Complementa el criterio de 900529 aplicándolo a dos operaciones.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900532,
+    "referencia": "Reglamento (UE) 549/2013 (SEC 2010), anexo A, §§ 2.111–2.117",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-81250",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Anexo A del SEC 2010, §§2.111–2.117. §2.113 clasifica S.13 en central, regional, local y fondos de la seguridad social. La propiedad pública no añade sociedades de mercado ni ISFLSH. Suprimir §2.69 de la referencia, pues trata de los subsectores de seguros y fondos de pensiones.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Anexo A §§2.111–2.117 del SEC 2010. La referencia ya contiene solo el bloque pertinente y la clasificación exacta del §2.113. Las categorías alternativas no pertenecen a los cuatro subsectores de S.13."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "SEC 2010, §§ 2.111–2.117: S.1311–S.1314 son Administración central, regional, local y fondos de la Seguridad Social. Sociedades públicas e ISFLSH no son subsectores de S.13 por su sola denominación.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "SEC 2010, §§ 2.111–2.117 sustentan por sí solos la delimitación de S.13 y sus cuatro subsectores. Las sociedades públicas o instituciones al servicio de hogares no sustituyen la Seguridad Social."
+    }
+  },
+  {
+    "id": 900533,
+    "referencia": "Reglamento (UE) 549/2013 (SEC 2010), anexo A, §§ 1.106 y 20.152–20.157",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-81250",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Anexo A del SEC 2010, §§1.106 y 20.152–20.157. La clave mantiene el gasto final y elimina la transferencia interna, pero la explicación debe referirse específicamente a transferencias intragrupo porque el §20.157 exceptúa la consolidación de compraventas internas de bienes y servicios.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Anexo A §§1.106 y 20.152–20.157 del SEC 2010. La explicación ahora se limita a la transferencia interna y al gasto final externo. No generaliza a la excepción sobre compras internas."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "SEC 2010, §§ 20.152–20.157: se eliminan flujos recíprocos entre las unidades del perímetro y se mantiene el gasto final frente a terceros. Los distractores mantienen doble cómputo o borran partidas frente al exterior.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "SEC 2010: consolidar elimina transferencias intraperímetro y conserva gasto final frente a terceros. La explicación modificada refleja directamente el caso y distingue operaciones internas y externas."
+    }
+  },
+  {
+    "id": 900534,
+    "referencia": "INE, Contabilidad Nacional Trimestral, PIB a precios corrientes; IGAE, ratios de gasto sobre PIB",
+    "fuente": "https://www.ine.es/dyngs/Prensa/es/CNTR2T26.htm",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "PIB corriente INE y ratios IGAE. 400/1000=40 %, 408/1040≈39,2 %. El cociente disminuye; un aumento del numerador no basta para elevarlo y no se requieren magnitudes reales.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "400/1.000 = 40 % y 408/1.040 ≈ 39,23 %. El gasto nominal sube menos que el PIB nominal y no es necesario deflactar la ratio. Ejemplo aritmético sintético sin recitar magnitudes coyunturales.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900535,
+    "referencia": "IGAE, Informe anual de clasificación funcional del gasto, informe 2020–2024, evolución y estructura funcional",
+    "fuente": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Documents/AAPP_A/Funcional%202020-2024.pdf#page=6",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "IGAE, informe anual COFOG. Ganar peso sobre gasto total exige comparar cuotas de la misma función calculadas con idéntico criterio y perímetro. Magnitud nominal, perímetro distinto y denominadores mezclados no resuelven la comparación.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "IGAE, COFOG 2020–2024 provisional, cuadros de gasto por división y estructura. Protección social pasa de 247.445 a 297.532 millones, pero su cuota baja de 42,65 % a 41,04 %. Mantiene el primer peso del gasto. Las cuatro permutas son homogéneas."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Ganar peso en COFOG se mide comparando el cociente función/total con igual perímetro y criterio. No sirven importe nominal, cambio de subsector o denominadores distintos.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "IGAE, informe 2020–2024, págs. 5–6: protección social sube de 247.445 a 297.532 millones, frente a mayor crecimiento del total, por lo que su participación baja de 42,65 % a 41,04 %. Las opciones cruzan signos independientes y el año provisional se declara."
+    }
+  }
+]
