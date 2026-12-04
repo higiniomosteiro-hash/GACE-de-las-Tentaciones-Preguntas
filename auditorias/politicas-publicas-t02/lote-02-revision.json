@@ -1,0 +1,596 @@
+[
+  {
+    "id": 900536,
+    "referencia": "Ley 58/2003, General Tributaria, art. 2.1, segundo párrafo",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a2",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 2.1, segundo párrafo, LGT. Política económica y fines constitucionales son correctos. La sustitución de evaluación de programas por recaudación es un distractor ajeno y la reserva a la AEAT es demasiado extrema. Usar alternativas tributarias próximas, por ejemplo si el fin extrafiscal exige afectación de la recaudación al objetivo perseguido.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 2.1, segundo párrafo, LGT. Las condiciones añadidas en las alternativas suponen reservas o afectaciones que la norma no impone. El fin adicional de política económica y atención a fines constitucionales conserva clave única."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 2.1, segundo párrafo LGT: instrumento de política económica general y de fines constitucionales. La clave es inequívoca, pero el control exclusivo y reservar toda la política económica son distractores inverosímiles. Presentar fines económicos cercanos que el artículo no atribuye, sin reducir la clave a una función solo recaudatoria.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 2.1, segundo párrafo LGT: el tributo puede servir a la política económica y a principios y fines constitucionales. Los distractores añaden restricciones a deducciones, afectación o ausencia de finalidad económica sin respaldo legal."
+    }
+  },
+  {
+    "id": 900537,
+    "referencia": "Constitución Española, art. 31.1–2; LGT art. 3.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "CE 31.1–2 y LGT 3.1 como encuadre. Transferencias orientadas a reducir desigualdad son redistributivas. No se plantea un choque cíclico, suministro en especie ni comprobación ejecutiva de gasto. El supuesto explicita el objetivo determinante.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Transferir a hogares de renta baja para reducir desigualdad prueba redistribución, no respuesta a un choque, provisión en especie o control interno. CE 31 aporta el contexto de justicia y asignación equitativa; el efecto redistributivo como concepto económico también consta en FMI, Fiscal Policy and Income Inequality, p. 23.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900538,
+    "referencia": "Banco de España, Informe Anual 2016, cap. 4, apartado 2.1, estabilizadores automáticos, p. 126",
+    "fuente": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/16/Fich/inf2016.pdf#page=126",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Banco de España, Informe Anual 2016, capítulo 4, p. 126. Fuente y clave confirman estabilizadores ante caída de ingresos y alza de prestaciones sin decisión nueva. La referencia dice «recuadro» y el pasaje está en el cuerpo del capítulo. El distractor de decisión monetaria instrumentada mediante el presupuesto es débil; usar deterioro estructural por cambio permanente de bases o prestaciones.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Banco de España, Informe Anual 2016, capítulo 4, §2.1, p. 126. Fuente y explicación describen estabilización por reacción de ingresos y prestaciones con normas intactas. Las alternativas distinguen medidas discrecionales o estructurales."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Banco de España, Informe Anual 2016, cap. 4, § 2.1, p. 126: la recaudación y las transferencias reaccionan simétricamente al ciclo con las reglas vigentes. La referencia dice «recuadro» pero el pasaje pertenece al cuerpo del apartado. La alternativa monetaria mediante presupuesto es débil; conviene sustituirla por una interpretación fiscal plausible del saldo.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Informe Anual del Banco de España, cap. 4, § 2.1, p. 126: reacción cíclica con normas vigentes. Los distractores atribuyen la reacción a tipos, reforma discrecional o cambios permanentes en prestaciones."
+    }
+  },
+  {
+    "id": 900539,
+    "referencia": "Banco de España, Informe Anual 2016, cap. 4, apartado 2.1, medidas discrecionales, p. 126",
+    "fuente": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/16/Fich/inf2016.pdf#page=126",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Banco de España, Informe Anual 2016, cap. 4, p. 126. Una rebaja deliberada para sostener demanda es discrecional y expansiva. Automatismo y orientación contractiva son distractores adecuados. Sustituir la medida de gasto decidida por el banco central por una falsa interpretación de neutralidad a causa del carácter temporal.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Banco de España, Informe Anual 2016, capítulo 4, §2.1, p. 126. Rebaja tributaria nueva para sostener demanda es discrecional y expansiva. Su duración temporal no la vuelve automática ni neutral y su signo no es contractivo."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Banco de España, Informe Anual 2016, cap. 4, § 2.1: el estímulo se adopta expresamente y es expansivo ceteris paribus; automático y contractivo son buenos distractores. La opción de que el banco central reduce el gasto cíclico carece de credibilidad. Reemplazarla por un distractor fiscal homogéneo.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Informe Anual del Banco de España, cap. 4, § 2.1, p. 126: una bajada tributaria expresamente aprobada es discrecional y, a igualdad de condiciones, expansiva. Su temporalidad no la neutraliza ni la vuelve automática."
+    }
+  },
+  {
+    "id": 900540,
+    "referencia": "Reglamento (UE) 2024/1263, art. 2.10–11",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.10–11 Reglamento 2024/1263. Saldo estructural corrige ciclo y medidas puntuales; la magnitud primaria excluye además intereses. Reincluir ciclo o descontar amortización principal o todas las prestaciones confunde conceptos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 2.10–11 Reglamento 2024/1263: partiendo del saldo estructural, se excluyen gastos por intereses. Reintroducir ciclo, ajustar por principal o excluir todas las prestaciones confunde magnitudes.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900541,
+    "referencia": "Reglamento (UE) 2024/1263, art. 2.10; Banco de España, Informe Anual 2016, cap. 4",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.10 Reglamento 2024/1263. Si el ingreso es una medida puntual a efectos de la estimación, mejora el saldo observado sin trasladarse al estructural. «En principio» acota bien el supuesto. Intereses solo se excluyen al pasar a la magnitud primaria.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.10: el estructural corrige ciclo y medidas puntuales, a diferencia del observado. Las demás opciones invierten el efecto, trasladan íntegramente el ingreso extraordinario o confunden saldo estructural con primario.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900542,
+    "referencia": "Ley 47/2003, art. 33.2.e); AIReF, Spending Review sobre beneficios fiscales",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 33.2.e de la LGP y estudio de beneficios fiscales de AIReF de 2020. Correcta diferencia entre recaudación no obtenida y ayuda directa; especificar tributo del Estado en el escenario o acotar la explicación, pues el art. 33.2.e se refiere a la estimación de beneficios fiscales que afecten a los tributos del Estado.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 33.2.e LGP y estudio AIReF de beneficios fiscales. El supuesto ya limita la deducción a un tributo del Estado. Se distingue coste recaudatorio de desembolso, base, recaudación total e intereses."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 33.2.e) LGP exige estimación de beneficios fiscales y el estudio de AIReF los vincula a menor ingreso respecto del régimen de referencia. Devoluciones indebidas, base imponible e intereses no son el coste del incentivo. Es más directo enlazar también la ficha de AIReF sobre beneficios fiscales.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El supuesto ahora se refiere a un tributo del Estado, ámbito del art. 33.2.e) LGP. La deducción implica una merma recaudatoria distinta de una transferencia presupuestaria. Base imponible, devoluciones e intereses no describen esa diferencia."
+    }
+  },
+  {
+    "id": 900543,
+    "referencia": "AIReF, Spending Review, Evaluación del gasto público y beneficios fiscales",
+    "fuente": "https://www.airef.es/es/spending-review/",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Portal oficial Spending Review de AIReF. Evaluar intervenciones y formular mejoras es la función. Control previo de justificantes, certificación decisoria europea y no disponibilidad de crédito son cometidos distintos.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "La página oficial Spending Review acredita evaluación de programas e intervenciones, incluidos beneficios fiscales. Certificación europea, intervención previa y no disponibilidad son funciones de otra naturaleza.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900544,
+    "referencia": "Reglamento (UE) 2024/1263, art. 14.2.a)–b) y 14.3",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80630",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 14.2.a–b del Reglamento 2024/1263 fundamenta crecimiento y sostenibilidad, pero el requisito de verificabilidad está en art. 14.3. Añadirlo y enlazar la norma, pudiendo mantener el plan español como ejemplo. Las tres propuestas alternativas carecen del conjunto de compromisos pertinente.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 14.2.a–b y 14.3 del Reglamento 2024/1263. Referencia completa para verificabilidad individual y contribución conjunta al potencial de crecimiento y la sostenibilidad. Las otras propuestas carecen de compromisos adecuados."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "El art. 14.2.a)–b) exige potencial de crecimiento y sostenibilidad fiscal y el 14.3 establece verificabilidad. Añadir ese apartado a la referencia; conviene que el enlace primario sea el Reglamento, pues el supuesto pregunta por requisitos europeos y no por uno de los compromisos de España. Las alternativas sin actuaciones, basadas en previsión o que prescinden de sostenibilidad quedan descartadas.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 14.2.a)–b) y 14.3 del Reglamento 2024/1263 respaldan crecimiento, sostenibilidad y verificabilidad. Fuente primaria ya enlazada y explicación no presenta esos criterios como la lista completa."
+    }
+  },
+  {
+    "id": 900545,
+    "referencia": "Constitución Española, art. 139.2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "CE art. 139.2. Protege circulación y establecimiento de las personas y libre circulación de bienes dentro de España frente a obstáculos directos o indirectos. Capitales, exclusión del establecimiento o restricción a relaciones UE no describen el precepto.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "CE 139.2 protege circulación y establecimiento de las personas y circulación de bienes dentro de España. Los distractores sustituyen establecimiento por capitales, lo eliminan o trasladan el ámbito a la Unión.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900546,
+    "referencia": "STC 79/2017, fundamentos jurídicos 12–14 y fallo, punto 1.º",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-8464",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "STC 79/2017, FJ 12 y punto 2 del fallo. Nulos íntegramente arts. 19 y 20 originarios y DA 10.ª por reconocimiento extraterritorial incondicionado que excedía el título estatal. Esta nulidad no afecta a toda cooperación ni se limita a bienes.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "STC 79/2017, FJ 12–14 y fallo 1.º, comprobado en BOE. Declaración de nulidad de los arts. 19 y 20 originarios y DA 10.ª, sin mantener los servicios ni anular toda cooperación."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "La nulidad de los arts. 19 y 20 y DA 10 está en el fallo 1.º, no el 2.º, de la STC 79/2017. FJ 12–14 explican la equivalencia de protección origen/destino y la aplicación a los preceptos. La clave distingue el esquema originario de la cooperación vigente; las otras respuestas restringen indebidamente fallo o intercambian qué se anuló.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "FJ 12–14 y fallo 1.º STC 79/2017 amparan la ratio y la nulidad de los arts. 19 y 20 y DA 10 originarios. La cooperación con equivalencia sigue siendo distinguible del régimen anulado."
+    }
+  },
+  {
+    "id": 900547,
+    "referencia": "Ley 20/2013, art. 2.1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a2",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.1–2 Ley 20/2013. Deslinde expreso del ámbito tributario; servicios empresariales, comercio y prestaciones privadas de mercado no son categorías excluidas por esos rasgos. Correcta referencia al acceso y ejercicio por operador establecido.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 2.1–2 LGUM excluye expresamente ámbito tributario. Las otras opciones describen actividades de mercado que pueden entrar en la ley sin una exclusión por su propia naturaleza.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900548,
+    "referencia": "Ley 20/2013, arts. 3.2, 9.2.c) y 18.2.a).1.º",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a3",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Arts. 3.2 y 18.2.a.1.º Ley 20/2013 respaldan clave: domicilio local en adjudicación es discriminatorio. Añadir art. 9.2.c, que incluye literalmente pliegos y cláusulas, para cubrir la explicación. Solvencia uniforme o coexistencia de LCSP no convalidan la barrera.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 3.2, 9.2.c y 18.2.a.1.º Ley 20/2013. Fuente expresa para pliegos y prohibición del domicilio territorial discriminatorio. Supuesta solvencia, necesidad presumida y exclusión por LCSP no convalidan la cláusula."
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 3.2 y 18.2.a).1.º: exigir domicilio territorial previo en el pliego es discriminatorio, incluso bajo etiquetas de solvencia o intervención. Para la afirmación de la explicación sobre inclusión de pliegos conviene añadir también art. 9.2.c).",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Arts. 3.2, 9.2.c) y 18.2.a).1.º LGUM: la ley alcanza a los pliegos y excluye requisitos territoriales discriminatorios. Calificar el domicilio previo de solvencia o intervención no altera la respuesta."
+    }
+  },
+  {
+    "id": 900549,
+    "referencia": "Ley 20/2013, art. 4, párrafos segundo y tercero",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a4",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 4, párrafos segundo y tercero, Ley 20/2013. Equivalencia de protección permite ejercicio nacional sin identidad literal ni autorización estatal única. No hay reconocimiento incondicionado si falla equivalencia.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 4: equivalencia de protección permite diferencias técnicas y obliga a velar por ejercicio nacional del operador establecido. Ni identidad literal, ni permiso estatal único, ni aplicación indiscriminada del estándar de origen.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900550,
+    "referencia": "Ley 20/2013, art. 5.1–2; Ley 17/2009, art. 3.11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a5",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 5.1–2 Ley 20/2013 y 3.11 Ley 17/2009. Invocar salud requiere motivar necesidad y descarta imponer restricción si una alternativa equivalente es menos gravosa. Rango, mera invocación o mismo medio no eliminan la comparación.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 5.1–2 y remisión al art. 3.11 Ley 17/2009: razón imperiosa más motivación y medio menos restrictivo eficaz. El rango de ley, la invocación aislada y compartir tipo de medio no dispensan proporcionalidad.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900551,
+    "referencia": "Ley 20/2013, art. 5.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a5",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 5.3 Ley 20/2013 remite al RD 472/2021, transposición de la Directiva 2018/958 para nuevas regulaciones de profesiones. Protección de datos, evaluación de políticas y evaluación ambiental no son el test específico.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 5.3 remite al RD 472/2021 para profesiones reguladas. Las evaluaciones de protección de datos, políticas públicas y ambientales son instrumentos existentes con objetos diferentes.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900552,
+    "referencia": "Ley 20/2013, art. 7",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a7",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7 Ley 20/2013. Concurrencia de autoridades no puede traducirse en mayores cargas para el operador. Coordinación no legitima acumularlas ni obliga a transferir competencias a una sola autoridad.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 7: pluralidad de autoridades no puede imponer más cargas que una sola; no se acumula por mera previsión o coordinación y tampoco se desplazan las competencias.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900553,
+    "referencia": "Ley 20/2013, art. 10.1 y 10.4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a10",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 10.1 y 10.4 Ley 20/2013. La Conferencia Sectorial indicada es el órgano de cooperación encargado del seguimiento. CNMC, Comisión Delegada y Conferencia de Presidentes no asumen esa función.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 10.1 y 10.4: Conferencia Sectorial para la Mejora Regulatoria y el Clima de Negocios sigue la Ley 20/2013 y coordina actividad sectorial. CNMC, Comisión Delegada y Conferencia de Presidentes no asumen ese seguimiento.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900554,
+    "referencia": "Ley 20/2013, arts. 10.4.g) y 11.g)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a10",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 10.4.g y 11.g Ley 20/2013. Elabora la Secretaría técnica y aprueba la Conferencia Sectorial. Los distractores permutan tareas o incorporan órganos sin atribución.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 10.4.g) y 11.g): Secretaría prepara informe y memoria de los mecanismos y Conferencia Sectorial aprueba. Las alternativas invierten funciones o atribuyen una a CNMC o Comisión Delegada.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900555,
+    "referencia": "Ley 20/2013, art. 12.1–3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a12",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 12.1–3 Ley 20/2013. En materias autonómicas o locales se adoptan acuerdos sobre estándares equivalentes. No se transfiere potestad reglamentaria ni se impone autorización nacional por Secretaría o CNMC.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 12.2.b) y 12.3: acuerdos sobre estándares equivalentes y colaboración entre secretarías; no se transfiere potestad reglamentaria ni se sustituye por autorización singular o estatal.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900556,
+    "referencia": "Ley 20/2013, art. 17.1.a)–c)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a17",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.1, párrafo introductorio y letra c, Ley 20/2013. La limitación de operadores por dominio público permite autorización, con motivación y requisitos coherentes. Comunicación y declaración responsable no son exigencias únicas, y la inscripción habilitante a solicitud se equipara a autorización.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.1.c): utilización de dominio público que limita operadores justifica autorización motivada y requisitos coherentes. Comunicación y declaración responsable no son opciones únicas, y la inscripción habilitante a solicitud se equipara a autorización.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900557,
+    "referencia": "Ley 20/2013, art. 17.1, último párrafo",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a17",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.1, último párrafo, Ley 20/2013. Inscripción habilitante no practicada de oficio tiene carácter de autorización a todos los efectos. Los tres medios alternativos no comparten esa doble condición y efecto.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.1, último párrafo: inscripción habilitante no practicada de oficio equivale a autorización. Se distingue de comunicación, declaración responsable e inscripción informativa.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900558,
+    "referencia": "Ley 20/2013, art. 17.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a17",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.3 Ley 20/2013. Necesidad por razón imperiosa de conocer el número de operadores puede justificar comunicación. Autorización, declaración de requisitos e inscripción habilitante añaden efectos ajenos al supuesto.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.3: conocer número de operadores por razón imperiosa habilita comunicación; autorización e inscripción habilitante y acreditación responsable de requisitos son finalidades diferentes.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900559,
+    "referencia": "Ley 20/2013, art. 17.2–4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a17",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.4 Ley 20/2013. Aplicada necesidad y proporcionalidad al mismo acceso se elige un único medio. Ventanilla, autoridad común o menor intensidad no justifican acumulación.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 17.4: tras el examen se elige un único medio para el acceso descrito. Coexistencia de autoridades o expediente y ventanilla únicos no permiten la acumulación propuesta.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900560,
+    "referencia": "Ley 20/2013, art. 21.2.a)–b)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a21",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 21.2.a–b Ley 20/2013, subsistente tras anulación de la letra c. Origen supervisa acceso y destino ejercicio cuando la supervisión no es estatal. Exclusividad de uno o inversión de papeles son falsas.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 21.2.a)–b): en supervisión no estatal, origen controla requisitos de acceso y destino ejercicio. Las opciones exclusivas o invertidas son inequívocamente erróneas.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900561,
+    "referencia": "Ley 20/2013, art. 21.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a21",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 21.3 Ley 20/2013. Comunicación a origen y medidas oportunas, incluidas sancionadoras, son correctas. El precepto dice «se detectara el incumplimiento»: usar incumplimiento detectado o constatado en vez de meros indicios. Los restantes órganos no sustituyen a la autoridad de origen.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 21.3 Ley 20/2013. La autoridad de destino constata el incumplimiento y lo comunica a origen para medidas oportunas, incluidas las sancionadoras. La CNMC, destino y Conferencia no sustituyen esa actuación."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 21.3 exige que se detecte incumplimiento, no únicamente «indicios». Cambiar a «constata que el operador incumple los requisitos de acceso». Procede comunicar a origen para medidas, incluidas sancionadoras; la autoridad de destino, la CNMC y la Conferencia no sustituyen ese cauce.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "El supuesto ahora constata incumplimiento, conforme al art. 21.3. Destino lo comunica a origen para medidas oportunas, incluso sancionadoras; la CNMC y la Conferencia no sustituyen esa competencia."
+    }
+  },
+  {
+    "id": 900562,
+    "referencia": "Ley 20/2013, art. 26.1",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a26",
+    "posicion_correcta": 4,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.1 Ley 20/2013. Veinte días desde el inicio para vía de hecho. Plazo mensual general, terminación o acto de comprobación no son correctos para el supuesto.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.1: vía de hecho tiene veinte días desde aquel en que se inicia. El mes general, el cese y el primer acto de comprobación no son referencias de ese caso.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900563,
+    "referencia": "Ley 20/2013, art. 26.1, tercer párrafo, y 26.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a26",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.1, tercero, y 26.3 de la Ley 20/2013. Acto susceptible de recurso especial se excluye aunque no se haya recurrido. Acumulación, aviso a tribunal o ausencia de recurso interpuesto no salvan la exclusión.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.1, tercer párrafo, y 26.3: susceptibilidad de recurso especial excluye la reclamación, incluso si aún no se interpuso. No cabe acumular ni sanear mediante comunicación al tribunal de recursos.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900564,
+    "referencia": "Ley 20/2013, art. 26.4",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a26",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 26.4 Ley 20/2013. CNMC integra la red, con Secretaría, departamentos y autoridades autonómicas designadas. AEAT representando a todas las entidades locales es inverosímil; usar una institución próxima, por ejemplo Federación Española de Municipios y Provincias, sin alterar la clave.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 26.4 y DA 9.2 de la Ley 20/2013. La CNMC integra la red; la representación local en el órgano del Régimen 20 no se añade por ese solo carácter a los puntos de contacto. Conferencia de Presidentes y Comisión Delegada tampoco figuran."
+    },
+    "lectura_B": {
+      "resultado_inicial": "CORREGIR",
+      "observacion": "Art. 26.4 incluye a CNMC. «AEAT en nombre de todas las entidades locales» es artificial. Una alternativa competitiva es la representación local en el Régimen 20, que forma parte de ese órgano por DA 9.ª.2 pero no integra por sí la red del art. 26.4.",
+      "resultado_final": "APROBADA",
+      "revalidacion": "Art. 26.4 incluye a CNMC. La representación local integra el órgano nuevo conforme a DA 9.ª.2, pero no es por sí miembro de la red, igual que Conferencia de Presidentes y Comisión Delegada."
+    }
+  },
+  {
+    "id": 900565,
+    "referencia": "Ley 20/2013, art. 26.5.b)",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a26",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.5.b Ley 20/2013. Actuación que no agota vía: autoridad competente para el recurso ordinario pertinente, no el autor por defecto. La Secretaría tramita y emite valoración no vinculante; la CNMC no resuelve.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.5.b): autoridad competente es quien habría conocido del recurso ordinario pertinente, no necesariamente autor del acto. Secretaría tramita y emite informe, y CNMC dispone de legitimación judicial, no de esta resolución.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900566,
+    "referencia": "Ley 20/2013, art. 26.7–8",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a26",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 26.7–8 Ley 20/2013. A los quince días sin resolución hay desestimación por silencio y mantenimiento del criterio. No es estimación, caducidad ni sustitución por la Secretaría. La referencia recoge también notificación si se resuelve.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 26.7–8: transcurridos quince días sin resolver, desestimación por silencio y mantenimiento del criterio. La Secretaría notifica la resolución que reciba y no resuelve sustitutoriamente.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900567,
+    "referencia": "Ley 20/2013, arts. 26.8–9 y 27.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a26",
+    "posicion_correcta": 1,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 26.8–9 y 27.3 Ley 20/2013. Cinco días desde notificación de Secretaría para solicitar y veinte para valorar si se interpone recurso. Los distractores permutan o sustituyen ambas cifras; el segundo no es plazo de interposición.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 26.8–9 y 27.3: cinco días desde notificación de Secretaría para la solicitud, y veinte desde que se presenta la petición para valorar la acción. Los pares alternativos concuerdan en forma y sólo una combinación respeta la ley.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900568,
+    "referencia": "Ley 20/2013, art. 27.1–2",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a27",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 27.1–2 Ley 20/2013. La CNMC puede interponer contencioso-administrativo de oficio y también a petición. No anula en vía administrativa ni ordena resolver judicialmente a la Secretaría.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 27.1–2: CNMC puede acudir de oficio o a petición a la vía contenciosa, no declarar por sí nulidad ni asumir o encomendar la resolución judicial a la Secretaría.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900569,
+    "referencia": "Ley 20/2013, art. 28.1 y 28.8",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a28",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Arts. 28.1 y 28.8 Ley 20/2013. Consumidor que recurrió judicialmente sin utilizar los mecanismos previos puede pedir informe a la Secretaría durante el proceso. No concurre reclamación alternativa ni intervención que sustituya a la jurisdicción.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 28.8: cabe pedir informe a Secretaría durante el proceso si antes se omitieron ambos mecanismos. Art. 26.3 excluye reclamar tras recurso interpuesto; ni conferencia ni Secretaría sustituyen la jurisdicción.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900570,
+    "referencia": "Ley 20/2013, art. 28.3",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#a28",
+    "posicion_correcta": 3,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 28.3 Ley 20/2013. La Secretaría inicia de oficio y otros puntos pueden solicitarle el inicio. La Conferencia Sectorial y la Comisión Delegada carecen de otra atribución de iniciativa de oficio aquí.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "Art. 28.3: iniciar de oficio corresponde a Secretaría para la Unidad de Mercado; demás puntos pueden pedirle inicio, no acordarlo unilateralmente. Conferencia y Comisión Delegada tienen otra función.",
+      "resultado_final": "APROBADA"
+    }
+  },
+  {
+    "id": 900571,
+    "referencia": "Ley 20/2013, DA 9.ª.1–4, redacción de noviembre de 2026",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888#danovena",
+    "posicion_correcta": 2,
+    "lectura_A": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DA 9.ª.3 Ley 20/2013, redacción del art. 5 RDL 43/2026, publicada 25/11 y en vigor desde 26/11/2026. Dirige Secretaría para la Unidad de Mercado; representantes autonómico y local ejercen adjuntías rotatorias. CNMC no asume la dirección.",
+      "resultado_final": "APROBADA"
+    },
+    "lectura_B": {
+      "resultado_inicial": "APROBADA",
+      "observacion": "DA 9.ª.3, redacción del art. 5 del RDL 43/2026 vigente desde el 26 de noviembre, asigna dirección a Secretaría para la Unidad de Mercado y adjuntías rotatorias a las representaciones territorial y local. CNMC integra la red de puntos de contacto, sin dirigir por ello el órgano.",
+      "resultado_final": "APROBADA"
+    }
+  }
+]
