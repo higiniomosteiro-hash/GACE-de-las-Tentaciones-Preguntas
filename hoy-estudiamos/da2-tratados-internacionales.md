@@ -1,0 +1,40 @@
+# Tratados internacionales y Derecho interno
+
+Un tratado internacional es un acuerdo escrito entre España y otro u otros sujetos de Derecho Internacional, regido por ese ordenamiento, cualquiera que sea su denominación y conste en uno o varios instrumentos conexos. El nombre del documento no determina su naturaleza. La Ley 25/2014 distingue el tratado del acuerdo internacional administrativo, que puede celebrarse para ejecutar o concretar un tratado que lo prevea, y del acuerdo internacional no normativo, que contiene compromisos de actuación sin constituir fuente de obligaciones internacionales. La calificación importa porque determina qué trámites y efectos deben examinarse.
+
+## Intervención del Gobierno, las Cortes y el Rey
+
+El Gobierno dirige la política exterior conforme al artículo 97 de la Constitución. La Ley 25/2014 atribuye al Consejo de Ministros la autorización de la firma o acto equivalente y el acuerdo sobre la manifestación del consentimiento del Estado, de acuerdo con la Constitución, las leyes y lo convenido por los negociadores. El artículo 63.2 de la Constitución atribuye al Rey manifestar el consentimiento del Estado para obligarse internacionalmente conforme a la Constitución y las leyes. El artículo 16 de la Ley 25/2014 regula el acuerdo gubernamental y su artículo 20 los instrumentos y su canje o depósito. Se deben distinguir el acuerdo interno, la intervención de las Cortes cuando sea preceptiva y la manifestación externa del consentimiento.
+
+| Tipo de tratado por su trámite constitucional | Intervención de las Cortes | Precepto |
+| --- | --- | --- |
+| Atribuye a una organización o institución internacional el ejercicio de competencias derivadas de la Constitución | Autorización mediante ley orgánica | Artículo 93 CE |
+| Es político o militar, afecta a la integridad territorial o a derechos y deberes fundamentales del título I, implica obligaciones financieras para la Hacienda Pública, o supone modificar o derogar una ley o adoptar medidas legislativas de ejecución | Autorización previa de las Cortes para prestar el consentimiento | Artículo 94.1 CE |
+| Restantes tratados | Información inmediata al Congreso y al Senado de su conclusión | Artículo 94.2 CE |
+
+En el artículo 93 la atribución se refiere al ejercicio de competencias constitucionales. La garantía del cumplimiento del tratado y de las resoluciones del organismo corresponde a las Cortes o al Gobierno según el caso. En el artículo 94.1 basta con que concurra uno de los supuestos enumerados para exigir autorización previa. La autorización se tramita como decisión de las Cortes conforme al artículo 74.2. El procedimiento comienza por el Congreso y requiere mayoría en cada Cámara. Si discrepan, se intenta un acuerdo en Comisión Mixta de igual número de diputados y senadores. Si el texto de la Comisión no se aprueba en la forma establecida, decide el Congreso por mayoría absoluta. La información inmediata del artículo 94.2 se dirige a ambas Cámaras. La Ley 25/2014 exige remitir el texto completo y la documentación correspondiente.
+
+En un supuesto de cooperación técnica conviene leer las estipulaciones antes de calificar el trámite. Que la cooperación se refiera a una materia ordinaria no excluye la autorización si el tratado crea obligaciones financieras para la Hacienda Pública o exige una ley de ejecución. Si atribuye a una institución internacional el ejercicio de competencias derivadas de la Constitución, el cauce específico es el artículo 93.
+
+## Contradicción con la Constitución y aplicación provisional
+
+La Constitución debe revisarse antes de celebrar un tratado que mantenga cláusulas contradictorias con ella. El Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe esa contradicción. El artículo 78 de la LOTC precisa que el texto ha de estar definitivamente fijado y que el consentimiento aún no se ha prestado. El solicitante y los demás órganos legitimados disponen de un mes para expresar su opinión fundada. El Tribunal emite su declaración dentro del mes siguiente al vencimiento de ese plazo, con la posible ampliación por las aclaraciones previstas en el artículo 78.3. La declaración tiene carácter vinculante. Un tratado ya incorporado puede ser objeto del control de constitucionalidad posterior por los cauces previstos en el título II de la LOTC.
+
+La Ley 25/2014 contempla la aplicación provisional total o parcial antes de la entrada en vigor, con autorización por el Consejo de Ministros y comunicación del acuerdo a las Cortes en los términos del artículo 15. Los tratados comprendidos en el artículo 93 de la Constitución están excluidos de esa autorización. Si un tratado del artículo 94.1 se aplica provisionalmente y las Cortes deniegan la autorización, se comunica de inmediato a los demás contratantes que lo aplican provisionalmente la intención de España de no llegar a ser parte. La aplicación provisional termina en ese momento. Cuando se acuerda, su publicación es inmediata, y después se publica la fecha en que el tratado entra en vigor para España o termina la aplicación provisional.
+
+## Incorporación, aplicabilidad y prevalencia
+
+Los tratados válidamente celebrados se incorporan al ordenamiento español tras su publicación oficial. El Código Civil y la Ley 25/2014 exigen publicación íntegra en el BOE. Conforme al artículo 23, se publica al tiempo de la entrada en vigor para España o antes si se conoce con certeza la fecha. La publicación incluye instrumentos anexos o complementarios y otros elementos del artículo 24. Para resolver cuándo produce efectos un tratado, el artículo 28.2 manda atender a la fecha que determine el propio tratado o, en su defecto, a su entrada en vigor. Una ratificación y un anuncio parcial por sí solos no satisfacen la publicación íntegra.
+
+Una vez incorporado, el tratado se aplica directamente por regla general. Si de su texto resulta que una estipulación necesita leyes o disposiciones reglamentarias, la aplicación directa queda condicionada al desarrollo pertinente. El Gobierno remite a las Cortes los proyectos de ley que requiera la ejecución. El Gobierno, las comunidades autónomas y las ciudades de Ceuta y Melilla adoptan las medidas necesarias en el ámbito de sus respectivas competencias. La existencia de una obligación internacional no borra el reparto interno.
+
+El artículo 31 de la Ley 25/2014 establece la prevalencia de las normas del tratado válido y oficialmente publicado en caso de conflicto con el Derecho interno, con la excepción de las normas de rango constitucional. Según la STC 140/2018, fundamento jurídico 6, un tribunal ordinario puede aplicar con preferencia una cláusula internacional que proceda aplicar y desplazar la ley interna incompatible en el caso concreto. La ley interna permanece en el ordenamiento. Esta distinción entre aplicabilidad y validez evita atribuir al tribunal ordinario una potestad de anulación general por el solo conflicto convencional.
+
+Las disposiciones del tratado solo pueden derogarse, modificarse o suspenderse en la forma prevista en él o conforme a las normas generales del Derecho Internacional. Una ley posterior incompatible no altera por sí sola el texto internacional. Para la denuncia, el artículo 96.2 de la Constitución remite al mismo procedimiento que el artículo 94 prevé para la aprobación. La publicación, la aplicación directa y la prevalencia son comprobaciones sucesivas en un caso práctico. Cada una debe justificarse con su precepto y con los datos del tratado.
+
+## Referencias
+
+- [Constitución Española, arts. 63, 74 y 93 a 97](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
+- [Ley 25/2014, arts. 2, 14 a 20, 23 a 24 y 28 a 32](https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326).
+- [Código Civil, art. 1.5](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1) · [Ley Orgánica 2/1979, arts. 27 y 78](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709).
+- [STC 140/2018, fundamento jurídico 6](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-957).

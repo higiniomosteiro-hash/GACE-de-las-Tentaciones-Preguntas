@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "startDate": "2026-11-16",
   "timezone": "Europe/Madrid",
   "order": [
@@ -32,7 +32,12 @@
     "rrhh2-acceso",
     "rrhh2-organos-sistemas",
     "rrhh2-convocatorias",
-    "rrhh2-condicion"
+    "rrhh2-condicion",
+    "da2-reglamento",
+    "da2-elaboracion-reglamentos",
+    "da2-control-reglamentos",
+    "da2-costumbre-y-principios",
+    "da2-tratados-internacionales"
   ],
   "published": [
     {
@@ -2087,6 +2092,195 @@
           900417,
           900418,
           900419
+        ]
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "id": "da2-reglamento",
+      "title": "El reglamento: concepto, clases y límites",
+      "subtitle": "Disposición general, competencia, reserva de ley e inderogabilidad singular",
+      "group": "Derecho Administrativo",
+      "law": "CE arts. 9, 97, 103 y 106 · Ley 50/1997 arts. 4, 5 y 24 · Ley 39/2015 arts. 37, 47 y 128",
+      "path": "hoy-estudiamos/da2-reglamento.md",
+      "exam": {
+        "count": 20,
+        "excludeInactive": true,
+        "includeSubtopics": [],
+        "includeIds": [
+          716,
+          2846,
+          900572,
+          900573,
+          900574,
+          900575,
+          900576,
+          900577,
+          900578,
+          900579,
+          900580,
+          900581,
+          900582,
+          900583,
+          900584,
+          900585,
+          900586,
+          900587,
+          900588,
+          900589
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "id": "da2-elaboracion-reglamentos",
+      "title": "Elaboración, planificación y vigencia de los reglamentos",
+      "subtitle": "Consulta, audiencia, MAIN, informes, urgencia y evaluación",
+      "group": "Derecho Administrativo",
+      "law": "Ley 50/1997 arts. 23 y 25 a 28 · Ley 39/2015 arts. 129 a 133 · STC 55/2018",
+      "path": "hoy-estudiamos/da2-elaboracion-reglamentos.md",
+      "exam": {
+        "count": 24,
+        "excludeInactive": true,
+        "includeSubtopics": [],
+        "includeIds": [
+          900590,
+          900591,
+          900592,
+          900593,
+          900594,
+          900595,
+          900596,
+          900597,
+          900598,
+          900599,
+          900600,
+          900601,
+          900602,
+          900603,
+          900604,
+          900605,
+          900606,
+          900607,
+          900608,
+          900609,
+          900610,
+          900611,
+          900612,
+          900613
+        ]
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "id": "da2-control-reglamentos",
+      "title": "Reglamentos ilegales y vías de control",
+      "subtitle": "Recursos, cuestión de ilegalidad, revisión de oficio y control constitucional",
+      "group": "Derecho Administrativo",
+      "law": "Ley 29/1998 arts. 25 a 27, 46, 71 a 73 y 123 a 126 · Ley 39/2015 arts. 47 y 106 · LOTC",
+      "path": "hoy-estudiamos/da2-control-reglamentos.md",
+      "exam": {
+        "count": 28,
+        "excludeInactive": true,
+        "includeSubtopics": [],
+        "includeIds": [
+          727,
+          968,
+          3103,
+          900614,
+          900615,
+          900616,
+          900617,
+          900618,
+          900619,
+          900620,
+          900621,
+          900622,
+          900623,
+          900624,
+          900625,
+          900626,
+          900627,
+          900628,
+          900629,
+          900630,
+          900631,
+          900632,
+          900633,
+          900634,
+          900635,
+          900636,
+          900637,
+          900638,
+          900639
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "id": "da2-costumbre-y-principios",
+      "title": "Costumbre, precedente y principios generales del Derecho",
+      "subtitle": "Sistema de fuentes, cambio de criterio y control de la discrecionalidad",
+      "group": "Derecho Administrativo",
+      "law": "Código Civil art. 1 · Ley 39/2015 arts. 35 y 129 · Ley 40/2015 arts. 3 y 4",
+      "path": "hoy-estudiamos/da2-costumbre-y-principios.md",
+      "exam": {
+        "count": 16,
+        "excludeInactive": true,
+        "includeSubtopics": [],
+        "includeIds": [
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          713,
+          900640,
+          900641,
+          900642,
+          900643,
+          900644,
+          900645,
+          900646,
+          900647,
+          900648
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "id": "da2-tratados-internacionales",
+      "title": "Tratados internacionales y Derecho interno",
+      "subtitle": "Autorización, control previo, publicación y aplicación preferente",
+      "group": "Derecho Administrativo",
+      "law": "CE arts. 63, 74 y 93 a 96 · Ley 25/2014 · LOTC art. 78 · STC 140/2018",
+      "path": "hoy-estudiamos/da2-tratados-internacionales.md",
+      "exam": {
+        "count": 20,
+        "excludeInactive": true,
+        "includeSubtopics": [],
+        "includeIds": [
+          122,
+          551,
+          712,
+          922,
+          3132,
+          3163,
+          3775,
+          900649,
+          900650,
+          900651,
+          900652,
+          900653,
+          900654,
+          900655,
+          900656,
+          900657,
+          900658,
+          900659,
+          900660,
+          900661
         ]
       }
     }
