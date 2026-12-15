@@ -15,6 +15,33 @@ Las Cortes Generales representan al pueblo español. Dentro de ellas, la Constit
 
 La excepción insular afecta a la elección senatorial. En las elecciones al Congreso, los votos de distintas islas pertenecientes a una misma provincia se integran en la circunscripción provincial. En Ceuta y Melilla, en cambio, cada ciudad funciona como circunscripción propia también para el Congreso.
 
+## Composición del Senado en la XVI Legislatura (2026)
+
+La [comunicación oficial del Senado de 30 de noviembre de 2026](https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?21_ESPINABIFIDA_=&lang=es_ES&lang=gl_ES) cifra la composición prevista de la XVI Legislatura en **269 escaños**. Son **209 de elección directa** (elecciones del 29 de noviembre de 2026) y **60 de designación autonómica**. La sesión constitutiva está convocada para el 23 de diciembre de 2026. Se trata de la composición de una legislatura concreta, no de una cifra fija constitucional ni necesariamente del número de senadores que hayan adquirido su condición plena en una fecha determinada.
+
+| Concepto | XV Legislatura | XVI Legislatura |
+| --- | ---: | ---: |
+| Elección directa | 208 | 209 |
+| Designación autonómica | 58 | 60 |
+| Total | 266 | 269 |
+
+El aumento de un escaño electo procede de Formentera. Los dos autonómicos adicionales corresponden a Cataluña (de ocho a nueve) y a la Comunidad de Madrid (de siete a ocho), de acuerdo con el [cuadro de cupos autonómicos del Senado](https://www.senado.es/web/conocersenado/temasclave/composicionsenadoelecciones/detalle/index.html).
+
+### Mayorías y umbrales de la XVI Legislatura
+
+Si los 269 escaños están cubiertos, los mínimos calculados sobre los miembros de la Cámara son:
+
+| Umbral | Número mínimo |
+| --- | ---: |
+| Mayoría absoluta | 135 |
+| Tres quintos | 162 |
+| Dos tercios | 180 |
+| Una décima parte | 27 |
+
+Para la válida adopción de acuerdos, el artículo 79.1 CE exige la asistencia de la mayoría de los miembros: 135 en este supuesto. No debe confundirse el cuórum con la mayoría simple de los presentes ni con las mayorías cualificadas que exige cada procedimiento. Se redondean hacia arriba las fracciones cuando se exige alcanzar al menos ese umbral.
+
+Fuentes: [Constitución, arts. 69, 79, 90, 159, 167 y 168](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229); [RD 806/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742); [LO 2/2026 de adaptación de la LOREG](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14329).
+
 ## Cómo se distribuyen los 350 puestos
 
 Los límites constitucionales son 300 y 400 diputados. La Ley Orgánica del Régimen Electoral General, en adelante LOREG, fija la composición efectiva en 350. El sistema se puede reconstruir sin memorizar de forma aislada todas sus cifras.
