@@ -1,6 +1,6 @@
 # Susceptible de examen · Poder legislativo
 
-Selección editorial de **47 preguntas nuevas**. La prioridad deriva de la utilidad jurídica de cada distinción, con independencia del nivel asignado. Ninguna se atribuye a un examen oficial del INAP. No se ha documentado una serie de convocatorias que acredite recurrencia. El formato `inap` indica estilo de práctica.
+Selección editorial de **57 preguntas nuevas** (47 de la ampliación original y 10 de la actualización sobre los 269 escaños). La prioridad deriva de la utilidad jurídica de cada distinción, con independencia del nivel asignado. Ninguna se atribuye a un examen oficial del INAP. No se ha documentado una serie de convocatorias que acredite recurrencia. El formato `inap` indica estilo de práctica.
 
 El caso práctico del CEF, de tres páginas, contiene una pregunta sobre la aplicación de la Ley General Presupuestaria al Congreso. Solo se atribuye coincidencia temática a 900768. El supuesto no pregunta literalmente la regla de coordinación. El PDF no incluye una plantilla de soluciones y no se presume ninguna respuesta de la academia.
 
@@ -55,5 +55,22 @@ La última columna enlaza al texto oficial aplicable. La selección queda fuera 
 | 900849 | Sin mayoría del conjunto enmendado se recupera la versión inicial del Congreso. | [Reglamento del Congreso, art. 132.2.ª](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#art132) |
 | 900850 | Jurisprudencia constitucional de 2025 sobre el alcance de la urgencia en las proposiciones de ley. | [STC 63/2025, de 12 de marzo, FFJJ 10 y 11 y fallo](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-7429) |
 | 900851 | La redacción de 2025 diferencia las correcciones técnicas de las enmiendas que sí obligan a volver al Congreso. | [Reglamento del Senado, art. 126 ter, apartados 2 y 3](https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830#a1-5) |
+
+## Actualización del 15 de diciembre de 2026: Senado de la XVI Legislatura
+
+Las diez altas 900852–900861 se añaden a la selección editorial prioritaria. No se les atribuye procedencia oficial INAP. Cifras verificadas en la comunicación oficial del Senado del 30/11/2026; los umbrales se calculan suponiendo cubiertos los 269 escaños. No se altera el calendario ni se modifica ninguna pregunta anterior.
+
+| ID | Motivo y evidencia disponible | Precepto o fuente |
+| --- | --- | --- |
+| 900852 | Composición total de la XVI Legislatura; dato oficial fechado. | [Senado de España, comunicación de 30/11/2026; CE, art. 69](https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?21_ESPINABIFIDA_=&lang=es_ES&lang=gl_ES) |
+| 900853 | Número de senadores de elección directa tras la reforma insular. | [Senado de España, comunicación de 30/11/2026; CE, art. 69; RD 806/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742) |
+| 900854 | Cupo autonómico de la XVI Legislatura. | [Senado de España, comunicación de 30/11/2026; CE, art. 69; cuadro de cupos autonómicos](https://www.senado.es/web/conocersenado/temasclave/composicionsenadoelecciones/detalle/index.html) |
+| 900855 | Diferencia entre los dos mecanismos de incremento de la composición. | [Senado de España, comunicación de 30/11/2026; CE, art. 69; cuadro de cupos autonómicos](https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?21_ESPINABIFIDA_=&lang=es_ES&lang=gl_ES) |
+| 900856 | Identifica los dos aumentos autonómicos y los distingue del escaño directo de Formentera. | [Senado de España, cuadro de evolución del cupo autonómico; CE, art. 69.5](https://www.senado.es/web/conocersenado/temasclave/composicionsenadoelecciones/detalle/index.html) |
+| 900857 | Distingue cuórum de asistencia y mayoría de votación con 269 miembros. | [CE, art. 79.1; composición de la XVI Legislatura anunciada por el Senado](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79) |
+| 900858 | Aplicación de la mayoría absoluta al veto legislativo. | [CE, art. 90.2; composición de la XVI Legislatura anunciada por el Senado](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90) |
+| 900859 | Cálculo de la mayoría de tres quintos en una atribución constitucional del Senado. | [CE, art. 159.1; composición de la XVI Legislatura anunciada por el Senado](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159) |
+| 900860 | Cálculo de los dos tercios en el procedimiento agravado. | [CE, art. 168.1; composición de la XVI Legislatura anunciada por el Senado](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168) |
+| 900861 | Cálculo de la décima parte para solicitar referéndum de reforma ordinaria. | [CE, art. 167.3; composición de la XVI Legislatura anunciada por el Senado](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167) |
 
 Los cambios de 2026 se pueden contrastar directamente en la [disposición transitoria de la reforma constitucional](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-10881) y en la [disposición final de la reforma del Reglamento del Congreso](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-16353). Las modificaciones senatoriales se comprueban en el [texto consolidado del Senado](https://www.boe.es/buscar/act.php?id=BOE-A-1994-10830).
