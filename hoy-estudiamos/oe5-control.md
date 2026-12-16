@@ -16,23 +16,34 @@ En un Congreso de 350 diputados, 160 votos favorables pueden bastar para adoptar
 | 300 | 160 | 130 | 10 | Hay mayoría simple, insuficiente para la censura |
 | 300 | 176 | 120 | 4 | Se alcanza también la mayoría absoluta |
 
-Si al votar falta cuórum en el Congreso o en uno de sus órganos, la votación se pospone hasta un máximo de dos horas. Si sigue sin poder celebrarse válidamente, el asunto queda para la siguiente sesión. El aplazamiento no supone el rechazo de la propuesta.
+La aprobación de los Presupuestos Generales del Estado en el Congreso sigue la regla ordinaria de mayoría simple. Su aprobación está reservada al Pleno. Si el Senado opone un veto, se aplican las mayorías específicas para resolverlo.
 
 ## Publicidad, voto y responsabilidad individual
 
-La publicidad de las sesiones plenarias admite las excepciones previstas en el artículo 80 de la Constitución. La forma de votar constituye una cuestión diferente. En el Congreso existen votaciones por asentimiento, ordinarias, públicas por llamamiento y secretas. La investidura, la moción de censura y la cuestión de confianza se votan siempre públicamente por llamamiento. Tampoco cabe votación secreta en el procedimiento legislativo.
+Las sesiones plenarias son públicas salvo acuerdo en contrario de la Cámara por mayoría absoluta o con arreglo al Reglamento. El voto es personal e indelegable. En el Congreso se puede votar por asentimiento, de forma ordinaria, públicamente por llamamiento o en secreto.
 
-El artículo 82 del Reglamento del Congreso permite solicitar el voto telemático por circunstancias tasadas, entre ellas determinadas situaciones de salud, cuidado familiar y representación internacional. El escrito se dirige a la Mesa. Para justificar inicialmente la causa basta la declaración responsable, sin perjuicio de que se requiera documentación adicional. La autorización no se presume por el mero hecho de presentar la solicitud.
+| Supuesto en el Congreso | Regla |
+| --- | --- |
+| Investidura, moción de censura o cuestión de confianza | Votación pública por llamamiento obligatoria |
+| Procedimiento legislativo o acuerdo por voto ponderado | Se excluye la votación secreta |
+| Votación secreta electrónica | Se acredita el resultado total sin identificar a los votantes |
+| Votación secreta por papeletas | Se llama a cada diputado para que deposite la papeleta en la urna |
+
+En el llamamiento público, una Secretaría sigue el orden alfabético del primer apellido desde un nombre extraído por sorteo. Cada parlamentario responde de viva voz y el Gobierno y la Mesa votan al final. Cuando se llama a los diputados para depositar una papeleta secreta, sigue siendo reservado el sentido de cada voto.
+
+En el Senado, la votación nominal es secreta para designar cargos que carezcan de provisión automática. La autorización individual para votar a distancia en Pleno del artículo 92.3 excluye el asentimiento y exige preservar el secreto cuando corresponda.
+
+La Mesa del Congreso puede autorizar el voto telemático en los supuestos del artículo 82, entre ellos determinados cuidados familiares. La solicitud escrita y la autorización son dos actos distintos.
 
 ## Información, comparecencias e investigación
 
-Las Cámaras y sus comisiones pueden recabar información y ayuda a través de las Presidencias de las Cámaras. Pueden dirigirse al Gobierno, a sus departamentos y a autoridades estatales o autonómicas. También pueden reclamar la presencia de miembros del Gobierno. La responsabilidad política solidaria del Gobierno se exige ante el Congreso, pero el Senado conserva instrumentos ordinarios de control.
+Las Cámaras y sus comisiones pueden pedir información a las administraciones a través de sus Presidencias y reclamar la presencia de miembros del Gobierno. La responsabilidad política solidaria del Gobierno se exige ante el Congreso. El Senado también dispone de instrumentos de control.
 
-Los reglamentos deben reservar un tiempo mínimo semanal a preguntas e interpelaciones. Una interpelación puede desembocar en una moción mediante la que la Cámara fija posición. El empleo de la palabra moción no implica por sí mismo la sustitución del Gobierno. Para producir ese efecto debe seguirse el procedimiento específico de censura.
+Los reglamentos reservan un tiempo mínimo semanal a preguntas e interpelaciones. Una interpelación puede desembocar en una moción para que la Cámara fije su posición. La sustitución del Gobierno exige el procedimiento específico de censura.
 
 Una comisión de investigación puede ser nombrada por cualquiera de las Cámaras o por ambas conjuntamente sobre un asunto de interés público. Comparecer a requerimiento de las Cámaras es obligatorio. Sus conclusiones carecen de efecto vinculante para los tribunales y dejan intactas las resoluciones judiciales. Los resultados pueden comunicarse al Ministerio Fiscal para el eventual ejercicio de acciones.
 
-Las peticiones individuales o colectivas se formulan por escrito y se prohíbe su presentación directa mediante manifestaciones ciudadanas. Si una Cámara transmite una petición al Gobierno y exige explicaciones sobre su contenido, este debe darlas. Explicar la actuación y conceder lo solicitado son obligaciones diferentes.
+Las peticiones se formulan por escrito, individual o colectivamente. Se prohíbe presentarlas directamente mediante manifestaciones ciudadanas. Si una Cámara transmite una petición al Gobierno y exige explicaciones, este debe darlas.
 
 ## Confianza y censura comparadas
 
@@ -44,11 +55,11 @@ Las peticiones individuales o colectivas se formulan por escrito y se prohíbe s
 | Mayoría favorable | Simple | Absoluta |
 | Si el Gobierno pierde el respaldo | Dimisión y procedimiento del artículo 99 | Dimisión y nombramiento del candidato incluido |
 
-La confianza se presenta mediante escrito motivado ante la Mesa con la certificación del Consejo de Ministros. Un resultado adverso obliga al Gobierno a presentar su dimisión al Rey. Se inicia el procedimiento de designación de presidente. No existe aquí la segunda votación a las cuarenta y ocho horas que se prevé para la investidura.
+Denegada la confianza se abre la investidura. El Rey consulta a los representantes designados por los grupos políticos con representación parlamentaria y propone candidato a través de la Presidencia del Congreso. El candidato expone su programa y solicita la confianza ante el Congreso. Necesita mayoría absoluta en primera votación o simple en la segunda, cuarenta y ocho horas después. En la censura aprobada, el candidato ya cuenta con la confianza y el Rey lo nombra.
 
-La censura exige al menos 35 firmantes en un Congreso de 350. Durante los dos primeros días pueden presentarse mociones alternativas con los mismos requisitos. La Presidencia, oída la Junta de Portavoces, puede reunir los debates. Las votaciones siguen siendo separadas, por orden de presentación, y se detienen si alguna moción prospera. La candidatura vencedora se entiende investida de la confianza y el Rey procede al nombramiento.
+En un Congreso de 350 diputados bastan 35 firmas para presentar la moción y se necesitan 176 votos para aprobarla. Los dos primeros días se admiten mociones alternativas con los mismos requisitos.
 
-Quienes firman una moción rechazada no pueden firmar otra dentro del mismo período de sesiones. Si se presenta en el intervalo entre períodos, se imputa al siguiente. Mientras esté en trámite una moción de censura tampoco puede proponerse la disolución prevista en el artículo 115 de la Constitución.
+Quienes firman una moción rechazada tienen prohibido presentar otra dentro del mismo período de sesiones. Votar a favor sin ser firmante deja al diputado fuera de esa prohibición. Mientras esté en trámite una moción de censura tampoco puede proponerse la disolución prevista en el artículo 115 de la Constitución.
 
 ## Funciones que requieren a las dos Cámaras
 
@@ -56,6 +67,16 @@ Las competencias no legislativas del título II atribuidas expresamente a las Co
 
 Si discrepan las Cámaras, una comisión mixta con igual número de diputados y senadores intenta elaborar un texto común. Ambas Cámaras lo votan. Si no queda aprobado en la forma exigida, decide el Congreso por mayoría absoluta. Así, la Cámara que inicia la tramitación puede ser distinta de la que resuelve el desacuerdo final.
 
-La designación de consejeros del Tribunal de Cuentas ilustra otro reparto. Cada Cámara designa seis por mayoría de tres quintos para un período de nueve años. Los doce puestos se reparten por igual, con una votación propia en cada Cámara. Este esquema no permite compensar una mayoría insuficiente en el Senado con un exceso de votos en el Congreso.
+## Designaciones y función financiera
 
-**Base normativa.** Constitución Española, artículos 67, 74, 76 a 80 y 108 a 115. Reglamento del Congreso, artículos 78 a 85 y 173 a 179. Ley Orgánica 2/1982, del Tribunal de Cuentas, artículo 30.
+| Institución | Intervención parlamentaria |
+| --- | --- |
+| Defensor del Pueblo | Tres quintos en cada Cámara en la primera propuesta. En las sucesivas se mantienen los tres quintos del Congreso y basta la mayoría absoluta del Senado |
+| Tribunal Constitucional | Cuatro magistrados a propuesta de cada Cámara por tres quintos |
+| Consejo General del Poder Judicial | Diez vocales por Cámara por tres quintos, seis del turno judicial y cuatro juristas |
+| Tribunal de Cuentas | Seis consejeros por Cámara por tres quintos, para nueve años y con un mínimo del 40 % de cada sexo en cada designación de seis |
+| Consejo de Transparencia y Buen Gobierno | La comisión competente del Congreso refrenda el nombramiento de su presidente por mayoría absoluta |
+
+El Tribunal de Cuentas examina la Cuenta General del Estado por delegación de las Cortes. Dispone de seis meses desde la rendición. La autorización por ley para que el Estado y las comunidades autónomas emitan deuda o contraigan crédito opera antes de esas operaciones. También se exige ley para establecer beneficios fiscales que afecten a tributos estatales, acordar la intervención de empresas por interés general o planificar la actividad económica general.
+
+**Base normativa.** Constitución Española, artículos 67, 74 a 80, 99, 108 a 115, 122, 128, 131, 133 a 136 y 159. Reglamento del Congreso, artículos 78 a 87 y 173 a 179. Reglamento del Senado, artículos 92 a 97. Leyes orgánicas 3/1981, artículo 2, 2/1982, artículos 10 y 30, y 6/1985, artículo 567. Ley 19/2013, artículo 37.

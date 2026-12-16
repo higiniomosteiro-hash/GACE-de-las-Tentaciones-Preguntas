@@ -6,7 +6,7 @@ La primera persona que preside una reunión del Senado tras las elecciones puede
 
 El Congreso electo debe ser convocado dentro de los veinticinco días siguientes a la celebración de las elecciones. El real decreto de convocatoria señala el día y la hora de la sesión constitutiva. Entre los electos presentes preside inicialmente la persona de mayor edad, asistida por las dos más jóvenes en las Secretarías.
 
-Abierta la sesión, se da lectura al real decreto de convocatoria, a la relación de electos y a los recursos contencioso-electorales interpuestos, con indicación de quienes puedan verse afectados. A continuación se elige la Mesa. La secuencia importa porque la dirección provisional permite organizar la elección en la que se decide quién asumirá la Presidencia de la Cámara.
+Se leen el decreto de convocatoria, la relación de electos y los recursos electorales interpuestos. A continuación, el Pleno elige la Mesa.
 
 Una vez realizadas las votaciones, los miembros elegidos ocupan sus puestos. La Presidencia presta juramento o promesa de acatar la Constitución y lo solicita a los demás por orden alfabético. Después declara constituido el Congreso y levanta la sesión. La constitución se comunica a la Corona, al Senado y al Gobierno.
 
@@ -21,11 +21,7 @@ La apertura solemne tiene lugar dentro de los quince días siguientes a la sesi�
 | Acatamiento constitucional | Primero la Presidencia de edad y a continuación los demás senadores | Se presta juramento o promesa |
 | Elección de la Mesa | Los senadores mediante papeletas | Se proveen los cargos de dirección de la Cámara |
 
-El artículo 4 bis del Reglamento del Senado precisa el orden del acatamiento. Un secretario de la Mesa de edad recibe la declaración de quien preside. A continuación, la Presidencia toma la declaración de los restantes senadores, empezando por los secretarios y siguiendo después el orden alfabético.
-
-Las impugnaciones de la proclamación de senadores de elección directa pueden determinar una constitución interina. El supuesto se produce cuando alcanzan el veinte por ciento o más de esos escaños. Los senadores de designación autonómica quedan fuera de la base de cálculo. La interinidad dura hasta que las impugnaciones resueltas confirmen la proclamación de al menos el ochenta por ciento de los de elección directa.
-
-Durante esa situación, la Cámara se ocupa en principio del examen de incompatibilidades. Puede ser indispensable deliberar sobre otras cuestiones por iniciativa parlamentaria o como consecuencia de comunicaciones del Gobierno. Para la iniciativa parlamentaria se exige la firma de un grupo o de veinticinco senadores. La limitación de asuntos no impide elegir una Mesa interina. Al pasar a la constitución definitiva sus miembros quedan confirmados salvo que, como mínimo, un grupo pida nuevas elecciones.
+Antes de elegir los cargos conviene comparar las dos Mesas de edad. En el Congreso se sientan inicialmente tres personas, contando a quien preside. En el Senado se sientan cinco. Una vez elegidas las Mesas, las dos Cámaras tienen cuatro Secretarías cada una. Confundir los puestos provisionales con los definitivos cambia la respuesta incluso si se ha identificado bien la Cámara.
 
 ## Dos Mesas, dos reglas para las papeletas
 
@@ -40,20 +36,28 @@ En el Congreso se necesita en primera votación la mayoría absoluta de los miem
 
 En el Senado la primera mayoría absoluta se refiere a los miembros acreditados hasta ese momento. Si hay 254 acreditados, hacen falta 128 apoyos aunque asistan menos senadores. Si falta esa mayoría, la nueva elección se celebra entre quienes hayan empatado con el mayor número de votos o, en su defecto, entre quienes hayan obtenido las dos mayores votaciones. En la segunda basta obtener más votos.
 
-El Congreso ofrece un supuesto posterior de nueva elección de la Mesa. Si las sentencias de recursos electorales cambian la titularidad de más del diez por ciento de los escaños, se elige de nuevo una vez adquirida la condición plena por los nuevos miembros. Para 350 puestos, la frontera está entre 35 y 36 cambios. En el Senado, en cambio, el veinte por ciento exacto ya cuenta para la interinidad al comenzar la legislatura.
+## Elección simultánea, empates y vacantes
+
+En el Congreso se eligen simultáneamente las cuatro Vicepresidencias. Cada diputado escribe un solo nombre y los cuatro candidatos más votados ocupan los puestos según el orden de los resultados. Se realiza una elección distinta para las cuatro Secretarías siguiendo el mismo procedimiento. Un diputado que quisiera apoyar a una persona para cada cargo tendría que hacerlo en dos votaciones diferentes.
+
+Si tres candidatos ya han obtenido claramente los tres primeros puestos y dos empatan por el cuarto, solo vuelven a concurrir los empatados. Se repite la votación entre ellos hasta dirimir el empate. En el Senado también se repite entre los igualados para una Vicepresidencia o Secretaría. Para elegir a sus cuatro secretarios cada senador escribe dos nombres, aunque se cubran los cuatro cargos a la vez.
+
+Una vacante durante la legislatura se cubre en el Congreso mediante elección del Pleno. Se adapta el procedimiento al número de puestos que hayan quedado libres. Si dimite una secretaria, las otras tres conservan sus puestos. El grupo al que perteneciera la dimisionaria carece de facultad para designar directamente a la persona que la reemplazará.
+
+La renovación completa de la Mesa del Congreso por sentencias electorales requiere que cambie la titularidad de más del diez por ciento de los escaños. En un Congreso de 350, cambiar 35 escaños deja el porcentaje justo en el límite. Con 36 se supera y la elección se celebra una vez adquirida la plena condición por los nuevos miembros.
 
 ## Quién decide dentro de la Cámara
 
-La Mesa del Congreso es el órgano rector y ostenta la representación colegiada en los actos a los que asiste. Califica escritos y documentos, decide su admisión y ordena su tramitación. Si discrepa un diputado o un grupo, puede solicitar reconsideración de estas decisiones. La propia Mesa resuelve motivadamente después de oír a la Junta de Portavoces.
+La Mesa del Congreso es el órgano rector y ostenta la representación colegiada en los actos a los que asiste. Califica escritos y documentos, decide su admisión y ordena su tramitación.
 
-La Presidencia representa a la Cámara, dirige los debates y mantiene el orden. Interpreta el Reglamento cuando surgen dudas y suple sus omisiones. Para dictar una resolución general que cubra una laguna necesita el parecer favorable de la Mesa y de la Junta de Portavoces. Una audiencia que termina con parecer contrario no satisface esa exigencia.
+La Presidencia representa a la Cámara, dirige los debates y mantiene el orden. El artículo 72.3 de la Constitución le atribuye en nombre de la Cámara los poderes administrativos y las facultades de policía en el interior de su sede. En las reuniones conjuntas preside quien ocupa la Presidencia del Congreso.
 
 ## Autonomía reglamentaria y presupuestaria
 
 Cada Cámara aprueba su Reglamento y sus reformas mediante votación final sobre la totalidad por mayoría absoluta. El Estatuto del Personal de las Cortes se regula de común acuerdo. El Reglamento de las Cortes Generales previsto para las sesiones conjuntas exige mayoría absoluta de cada Cámara. La suma de los votos de todos los parlamentarios podría ocultar una insuficiencia en una de ellas.
 
-La autonomía presupuestaria significa que cada Cámara aprueba su propio presupuesto. En el Congreso la Mesa elabora el proyecto, dirige y controla la ejecución y presenta un informe final al Pleno. Salvo delegación, la Mesa ordena los gastos y la Presidencia ordena los pagos. Un expediente puede pasar por ambos órganos sin que exista duplicación de funciones.
+La autonomía presupuestaria significa que cada Cámara aprueba su propio presupuesto. Las Cortes, en ejercicio de su función presupuestaria general, examinan, enmiendan y aprueban los Presupuestos Generales del Estado que elabora el Gobierno. Importa identificar a qué presupuesto se refiere la pregunta.
 
 La Ley General Presupuestaria excluye a las Cortes Generales de su aplicación por esa autonomía. Sin embargo, mantiene la coordinación necesaria para elaborar el proyecto de Ley de Presupuestos Generales del Estado. Coordinar la preparación del documento general no confiere al Ejecutivo la facultad de aprobar el presupuesto propio de una Cámara.
 
-**Base normativa.** Constitución Española, artículos 68.6 y 72. Reglamento del Congreso, artículos 1 a 5, 30 a 39 y 90. Reglamento del Senado, artículos 1 a 9. Ley 47/2003, General Presupuestaria, artículo 2.3.
+**Base normativa.** Constitución Española, artículos 68.6, 72 y 134. Reglamento del Congreso, artículos 1 a 5, 30 a 39 y 90. Reglamento del Senado, artículos 1 a 9. Ley 47/2003, General Presupuestaria, artículo 2.3.

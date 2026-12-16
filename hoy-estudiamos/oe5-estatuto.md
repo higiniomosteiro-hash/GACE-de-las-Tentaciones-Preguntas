@@ -12,9 +12,9 @@ En el Congreso, el artículo 20 del Reglamento exige reunir tres requisitos.
 - Cumplimentar la declaración de actividades en los términos de la legislación electoral.
 - Prestar juramento o promesa de acatamiento de la Constitución en la primera sesión plenaria a la que se asista.
 
-Los derechos y las prerrogativas son efectivos desde la proclamación. Existe, sin embargo, un límite que se cuenta por sesiones plenarias celebradas. Cuando han tenido lugar tres sin que la persona elegida adquiera la condición plena, queda sin derechos ni prerrogativas hasta que complete la adquisición. La regla no convierte la falta de cumplimiento en una renuncia automática. La vacante por renuncia y la falta temporal de derechos producen consecuencias distintas para quien sigue en la lista.
+Los derechos y las prerrogativas de un diputado surten efecto desde la proclamación como electo. La adquisición plena se completa cuando concurren los tres requisitos. Presentar la credencial y cumplimentar la declaración de actividades deja todavía pendiente el acatamiento constitucional. El artículo 20 del Reglamento del Congreso delimita el ejercicio de los derechos mientras siga pendiente ese trámite.
 
-En el Senado también importa el origen del título. Los senadores de elección directa presentan la credencial electoral. Los de designación autonómica presentan la expedida por el órgano correspondiente de la asamblea. Cuando el período de designación no coincide con la legislatura senatorial, tras las elecciones pueden acreditar la vigencia de su designación mediante la nueva credencial o certificación prevista en el artículo 1 del Reglamento del Senado.
+En el Senado también importa el origen del título. Los senadores de elección directa presentan la credencial electoral. Los de designación autonómica presentan la expedida por el órgano correspondiente de la asamblea.
 
 ## Inelegibilidad, incompatibilidad y opción
 
@@ -27,37 +27,45 @@ El artículo 70 de la Constitución fija un contenido mínimo para la ley electo
 | Actas del Congreso y del Senado | La Constitución impide acumularlas |
 | Asamblea autonómica y Congreso | También se prohíbe esa acumulación |
 | Asamblea autonómica y Senado por designación de la comunidad | La ley electoral contempla la coincidencia y establece un régimen retributivo específico |
-| Profesor universitario que ejerce el mandato | Puede colaborar excepcionalmente en docencia o investigación en los términos de la LOREG |
+| Miembro del Gobierno o secretario de Estado y escaño en las Cortes | La Ley 3/2015 permite compatibilizarlos en los términos de la legislación electoral |
 
-La persona designada senadora por una comunidad que conserva su escaño autonómico percibe por regla general la remuneración de senador. Puede optar expresamente por la que le corresponda como parlamentaria autonómica. Una cosa es la posibilidad de desempeñar ambos mandatos y otra la de acumular remuneraciones.
+El artículo 70 también alcanza a militares profesionales y miembros de las fuerzas y cuerpos de seguridad y policía en activo. Al leer una lista de posibles candidatos conviene comprobar en cada caso la situación exigida por el precepto. Un juez en servicio activo pertenece a la enumeración constitucional. La sola mención de una persona que ejerció la judicatura en el pasado deja sin resolver su situación actual.
 
-En la colaboración universitaria hay varias condiciones simultáneas. Debe desarrollarse en la propia universidad, tener carácter extraordinario y dejar al margen la dirección y el control de los servicios. Solo cabe percibir las indemnizaciones reglamentarias. La compatibilidad de una colaboración ocasional no permite mantener sin más una actividad docente ordinaria retribuida.
+La comisión competente examina la posible incompatibilidad y formula una propuesta. Corresponde al Pleno de la respectiva Cámara resolver. El control judicial sobre actas y credenciales responde a otra cuestión, la validez del título electoral.
 
-## Ocho días con dos formas de contar
+## Representación y retribución
 
-La comisión competente formula una propuesta motivada y el Pleno decide sobre la incompatibilidad. Si se declara y notifica, se abre el plazo para optar. La falta de opción supone la renuncia al escaño, un efecto especialmente importante cuando el enunciado afirma que el interesado ha guardado silencio.
+Las Cortes representan al pueblo español y ejercen la potestad legislativa del Estado. También aprueban sus presupuestos y controlan la acción del Gobierno. La Constitución declara inviolables a las propias Cortes Generales. Cuando el sujeto del enunciado sea una diputada o un senador habrá que acudir al artículo 71 para identificar su protección individual.
 
-| Cámara | Plazo para optar | Fundamento |
-| --- | --- | --- |
-| Congreso | Ocho días hábiles según la regla reglamentaria general | Artículos 19.3 y 90 del Reglamento del Congreso |
-| Senado | Ocho días naturales expresamente previstos | Artículo 17.1 del Reglamento del Senado |
+Los parlamentarios quedan libres de mandato imperativo. Un grupo puede fijar una posición política, pero cada miembro conserva su voto personal e indelegable. Si un diputado está ausente, una instrucción suya al portavoz para que vote dos veces carece de eficacia. El voto telemático autorizado permite que sea el propio diputado quien exprese su decisión.
 
-En el Congreso la Comisión del Estatuto dispone de veinte días para elevar su propuesta, a contar desde la plena asunción de la condición o desde la comunicación del cambio en la declaración de incompatibilidades. Este primer plazo concierne al órgano instructor. El de ocho días se dirige al parlamentario una vez declarada y notificada la incompatibilidad.
+Ambas Cámaras se eligen por cuatro años. Una disolución anticipada puede afectar solo a una de ellas con arreglo al artículo 115 de la Constitución. El decreto de disolución debe fijar la fecha de las elecciones.
+
+La asignación de los miembros de cada Cámara la fija la Cámara respectiva. El desempeño simultáneo de cargos compatibles requiere comprobar por separado las reglas retributivas.
+
+- Una senadora designada por su comunidad que sigue siendo diputada autonómica percibe por regla general la remuneración de senadora. Puede optar expresamente por la que le corresponda como parlamentaria autonómica.
+- Un secretario de Estado que también sea diputado solo puede percibir remuneración por uno de sus dos cargos. Se mantienen las indemnizaciones que procedan legalmente. Esta regla se aplica asimismo a los miembros del Gobierno que compatibilicen su cargo con un escaño.
 
 ## Qué protege cada prerrogativa
 
 **La inviolabilidad** cubre las opiniones manifestadas en el ejercicio de la función. El hecho decisivo es la conexión funcional. Una intervención en un debate parlamentario conserva su protección tras el cese. La sola condición de parlamentario no convierte cualquier manifestación privada en ejercicio del cargo.
 
-**La inmunidad** opera durante el mandato. La detención queda limitada al flagrante delito. Para inculpar o procesar se requiere autorización previa de la Cámara respectiva. El carácter grave de los hechos, por sí solo, no sustituye la flagrancia. Si se detiene a un senador, la detención se comunica a la Presidencia del Senado en las veinticuatro horas siguientes.
+**La inmunidad** opera durante el mandato. La detención queda limitada al flagrante delito. Para inculpar o procesar se requiere autorización previa de la Cámara respectiva. El carácter grave de los hechos, por sí solo, resulta insuficiente para apreciar flagrancia.
 
 **El aforamiento** identifica al órgano judicial competente. En las causas penales contra diputados y senadores corresponde conocer a la Sala de lo Penal del Tribunal Supremo. Al decidir sobre el suplicatorio, la Cámara no ocupa la posición del tribunal ni declara acreditada la responsabilidad penal.
 
-## El suplicatorio paso a paso
+## Cómo resolver un caso de responsabilidad penal
 
-En el Congreso, la Presidencia remite el suplicatorio a la Comisión del Estatuto previo acuerdo de la Mesa, en cinco días. La comisión debe concluir sus trabajos en un máximo de treinta días y oír al interesado, que puede responder por escrito o comparecer oralmente. La cuestión se lleva al primer Pleno ordinario. La Presidencia comunica el acuerdo a la autoridad judicial en ocho días.
+Una senadora interviene en comisión el último día de la legislatura. Meses después se cuestionan las opiniones que expresó al defender una enmienda. La conexión entre esas opiniones y el ejercicio del cargo determina la inviolabilidad. La terminación del mandato deja intacta la protección de aquella intervención.
 
-El silencio tiene aquí una regla propia. Si la Cámara no se pronuncia en sesenta días naturales, computados durante el período de sesiones desde el día siguiente a la recepción, el suplicatorio se entiende denegado. El carácter natural de los días y la limitación al período de sesiones son compatibles. Por ejemplo, aunque los días de un receso sean días naturales, quedan fuera del tramo que el artículo 14.2 permite computar.
+Ahora supongamos que, durante el mandato, se atribuyen a la misma persona hechos ajenos al debate parlamentario. La secuencia de comprobaciones cambia.
 
-En el Senado actúa la Comisión de Suplicatorios. Emite dictamen con audiencia del interesado en un máximo de treinta días y celebra sus sesiones en secreto. Concedido el suplicatorio y firme el auto de procesamiento, la Cámara puede acordar la suspensión temporal por mayoría absoluta de sus miembros, atendiendo a los hechos imputados. La autorización para procesar y la decisión sobre la suspensión son actos diferentes.
+| Pregunta | Dato decisivo |
+| --- | --- |
+| ¿Es posible detenerla? | Debe concurrir flagrante delito |
+| ¿Puede acordarse el procesamiento? | Se necesita la autorización previa del Senado |
+| ¿Qué órgano conoce de la causa penal? | La Sala de lo Penal del Tribunal Supremo |
 
-**Base normativa.** Constitución Española, artículos 67, 70 y 71. Ley Orgánica 5/1985, artículos 155 a 160. Reglamento del Congreso, artículos 10 a 14, 19 a 21 y 90. Reglamento del Senado, artículos 1, 17, 21 y 22.
+El suplicatorio es la solicitud dirigida a la Cámara competente para obtener la autorización. Si el afectado fuera diputado, se pediría al Congreso. El órgano judicial competente sería el mismo en ambos casos. Incluso si concurre flagrancia, la excepción constitucional afecta a la detención. La posterior decisión de procesar exige examinar de nuevo el requisito de autorización.
+
+**Base normativa.** Constitución Española, artículos 66, 67, 70, 71 y 79. Ley Orgánica 5/1985, artículos 155 a 160. Ley 3/2015, artículo 13. Reglamento del Congreso, artículos 10 a 14 y 19 a 20. Reglamento del Senado, artículos 1, 12, 17, 21 y 22.

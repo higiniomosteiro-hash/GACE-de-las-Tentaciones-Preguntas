@@ -23,7 +23,7 @@ La Mesa ordena publicar el texto y remitirlo al Gobierno. El Ejecutivo puede exp
 
 Transcurridos treinta días sin negativa expresa a la tramitación, la proposición queda en condiciones de figurar en el orden del día del Pleno. Se aplica el cómputo reglamentario de días hábiles. La inclusión permite que la Cámara decida si asume la iniciativa. Solo después de la toma en consideración favorable se envía el texto a la comisión y se abre el plazo de enmiendas.
 
-Imaginemos que quienes presentaron la proposición desean retirarla porque consideran que otra iniciativa responde mejor al problema. Antes de la toma en consideración pueden hacerlo por su sola voluntad. Una vez adoptado ese acuerdo, necesitan que el Pleno acepte la retirada. El punto de cambio es la decisión de la Cámara, aunque aún no haya empezado el debate del articulado.
+Antes de la toma en consideración los proponentes pueden retirar la iniciativa por su sola voluntad. Una vez adoptado ese acuerdo, necesitan que el Pleno acepte la retirada.
 
 ## La especialidad del Senado
 
@@ -43,20 +43,23 @@ La Ley Orgánica 3/1984 permite ejercer la iniciativa a ciudadanos españoles ma
 
 Quedan excluidas las materias propias de ley orgánica, las tributarias, las internacionales y las relativas a la prerrogativa de gracia. La ley incluye también las materias de los artículos 131 y 134.1 de la Constitución. Reunir más firmas de las exigidas no permite superar una exclusión material.
 
-La Mesa comprueba además la homogeneidad del texto. Existe causa de inadmisión si un proyecto o proposición sobre el mismo objeto está en cualquiera de las Cámaras en fase de enmiendas o posterior al presentarse la iniciativa. También la hay si reproduce otra popular igual o sustancialmente equivalente presentada durante esa legislatura. Frente a la inadmisión, la Comisión Promotora puede recurrir en amparo ante el Tribunal Constitucional.
+La Comisión Promotora puede interponer recurso de amparo ante el Tribunal Constitucional frente a la inadmisión. El órgano que examina los requisitos es la Mesa del Congreso. La Junta Electoral Central interviene, una vez admitida la iniciativa, para garantizar la regularidad de la recogida de firmas.
 
-## El calendario de las firmas
+## Del registro a la toma en consideración
 
-| Actuación | Plazo o condición |
+| Actuación | Regla que determina el siguiente paso |
 | --- | --- |
+| Presentación fuera del período de sesiones | Los plazos empiezan a computarse en el período siguiente |
 | Pronunciamiento de la Mesa sobre admisibilidad | Quince días |
-| Corrección de defectos subsanables | Un mes |
-| Entrega de firmas a la Junta Electoral Central | Nueve meses desde la notificación de admisión por la Junta |
-| Posible prórroga | Tres meses por causa mayor apreciada por la Mesa del Congreso |
-| Inclusión para toma en consideración | Máximo de seis meses una vez acreditadas las firmas |
+| Notificación de que se han acreditado las firmas necesarias | La Mesa ordena publicar la proposición |
+| Inclusión en el orden del día del Pleno para su toma en consideración | Plazo máximo de seis meses desde esa notificación |
 
-Cuando la documentación se presenta fuera del período de sesiones los plazos comienzan a computarse en el período siguiente. Admitida la iniciativa, la Junta Electoral Central garantiza la regularidad de la recogida y notifica la admisión a los promotores. La Oficina del Censo Electoral comprueba la inscripción y realiza el recuento inicial. La Junta practica el definitivo y eleva al Congreso la certificación de firmas válidas.
+Un grupo de ciudadanos quiere modificar una norma ordinaria sobre información al consumidor. La materia puede admitir esta vía si reúne los demás requisitos. En cambio, aunque un grupo reuniera 600.000 firmas para modificar el régimen electoral general, la reserva de ley orgánica impediría la iniciativa popular. Para decidir conviene comprobar primero la materia y después el número de firmas acreditadas.
 
-Antes del debate de toma en consideración, la persona designada por la Comisión Promotora debe ser llamada a la comisión competente para explicar los motivos de la propuesta. Si se disuelve la Cámara durante la tramitación, la iniciativa sobrevive. La Mesa puede retrotraerla al trámite que decida y se conserva la certificación del mínimo de firmas. En cambio, dejar vencer el plazo de recogida sin entregar las firmas produce la caducidad.
+Supongamos ahora que la iniciativa ya ha acreditado las firmas cuando se disuelve la Cámara. Subsiste la proposición y la Mesa puede retrotraer su tramitación. La certificación del mínimo de firmas conserva su eficacia.
 
-**Base normativa.** Constitución Española, artículos 87 a 89 y 134.6. Reglamento del Congreso, artículos 90 y 124 a 129. Reglamento del Senado, artículo 108. Ley Orgánica 3/1984, artículos 1 a 7 y 11 a 14.
+## Qué decide el Pleno
+
+Tomar en consideración una proposición permite iniciar su tramitación legislativa. Aún pueden presentarse enmiendas y cambiar el contenido. Si se trata de una proposición de diputados que el Congreso ya ha tomado en consideración, queda excluida la enmienda de totalidad que se limite a pedir su devolución. La Cámara ya se ha pronunciado sobre la conveniencia de tramitarla.
+
+**Base normativa.** Constitución Española, artículos 87 a 89, 134.6 y 166. Reglamento del Congreso, artículos 90 y 124 a 129. Reglamento del Senado, artículo 108. Ley Orgánica 3/1984, artículos 1 a 7 y 13 a 14.
